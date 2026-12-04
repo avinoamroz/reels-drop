@@ -43,3 +43,8 @@ IG ids: @noamroz__ 17841400746045382, @expressenglishcom 17841406916610308. Reel
 ## 4. Commit
 Commit only `posting/fb_perf_queue.json` and this file. `git -c gc.auto=0 push`. Never prune, gc or reflog expire.
 Do not touch `posting/queue.json` or the Launch Map. Never read Make data store 94072, never print tokens.
+
+## Known issue (4 Dec 2026, 12:40 Israel)
+FB1 list runs succeed in Make (status SUCCESS, 4 ops) but nothing new lands on webhook 2850117 after 2 Dec 13:41 UTC
+(queue 1068 of 5336, hook enabled). Graph GET with the user token cannot list page videos (empty data, or "Page access token required").
+So the spacing guard and post-publish verification cannot run. Runs post nothing until results land on 2850117 again.
