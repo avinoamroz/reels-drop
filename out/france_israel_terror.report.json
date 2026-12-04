@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*10* years of terror.|Sound familiar?",
- "duration": 79.1,
+ "duration": 58.3,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/france_israel_terror.mp4",
@@ -32,7 +32,8 @@
    "label": "Attacks 2015 to 2025: French courts and prosecutors",
    "at": -0.6,
    "until": "L1",
-   "year": 2025
+   "year": 2025,
+   "y": 1540
   },
   {
    "label": "Paris special criminal court, Jan 2015 attacks trial",
@@ -102,7 +103,7 @@
   }
  ],
  "transcript": {
-  "score": 0.953,
+  "score": 0.941,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -111,43 +112,43 @@
     "flag": "ok"
    },
    {
-    "line": "January 2015: Charlie Hebdo. Then the Hyper Cacher kosher supermarket.",
-    "score": 0.846,
+    "line": "January 2015: Charlie Hebdo, then the Hyper Cacher.",
+    "score": 0.818,
     "flag": "ok"
    },
    {
-    "line": "17 people murdered in three days.",
+    "line": "17 murdered in three days.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "November 13: Bataclan, cafes, the stadium. 130 killed.",
-    "score": 0.909,
-    "flag": "ok"
-   },
-   {
-    "line": "Nice, 2016: a truck on the seafront. 86 killed.",
+    "line": "Then Paris, November 13: 130 killed.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Teachers: Samuel Paty, 2020. Dominique Bernard, Arras, 2023.",
-    "score": 0.867,
-    "flag": "ok"
-   },
-   {
-    "line": "And Jews. Toulouse, 2012: a Jewish school. A rabbi and three children.",
+    "line": "Nice, 2016: a truck. 86 killed.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Sarah Halimi, 2017. Mireille Knoll, a Holocaust survivor, 2018.",
-    "score": 0.867,
+    "line": "Teachers: Samuel Paty. Dominique Bernard.",
+    "score": 0.8,
     "flag": "ok"
    },
    {
-    "line": "Antisemitic acts in France: 436 in 2022. After October 7th: 1,676.",
-    "score": 0.962,
+    "line": "And Jews: a rabbi and three children at a Toulouse school.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Sarah Halimi. Mireille Knoll, a Holocaust survivor.",
+    "score": 0.571,
+    "flag": "MISS"
+   },
+   {
+    "line": "Antisemitic acts: 436 in 2022. After October 7th: 1,676.",
+    "score": 0.958,
     "flag": "ok"
    },
    {
@@ -156,13 +157,13 @@
     "flag": "ok"
    },
    {
-    "line": "France's answer: soldiers on its streets, and two years of emergency rule.",
-    "score": 1.0,
+    "line": "France's answer: Operation Sentinelle. Soldiers on its streets.",
+    "score": 0.875,
     "flag": "ok"
    },
    {
-    "line": "Israel knows this terror. Bataclan: 90 killed. Nova festival, October 7th: 378.",
-    "score": 0.941,
+    "line": "Israel knows this terror. Bataclan: 90 killed. Nova festival: 378.",
+    "score": 0.929,
     "flag": "ok"
    },
    {
@@ -171,12 +172,12 @@
     "flag": "ok"
    },
    {
-    "line": "Officer Ahmed Merabet, killed outside Charlie Hebdo, was Muslim. So were 30-plus victims in Nice.",
-    "score": 0.875,
+    "line": "Ahmed Merabet, the officer killed at Charlie Hebdo, was Muslim. So were 30 in Nice.",
+    "score": 0.933,
     "flag": "ok"
    },
    {
-    "line": "Terror's victims are of every faith. Its target is all of us.",
+    "line": "Terror's victims are of every faith.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -192,7 +193,7 @@
    },
    {
     "line": "Follow to connect the next dot.",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    },
    {
@@ -201,17 +202,17 @@
     "flag": "ok"
    }
   ],
-  "heard": "10 years of jihadist terror. Sound familiar? January 2015. Charlie Hebdo. Then a hyper-kasha kosher supermarket. 17 people murdered in 3 days. November 13. Bad o'clock. Cafes. The stadium. 130 killed. Nice. 2016. A truck on the seafront. 86 killed. Teachers. Samuel Pate. 2020. Dominique Bernard. Barras. 2023. And Jews. Toulouse. 2012. A Jewish school. A rabbi and three children. Sarah Halimi, 2017. Moreno, a Holocaust survivor, 2018. Anti-Semitic acts in France, 436 in 2022. After October 7th, 1,676. Jews, under 1% of France, yet 62% of anti-religious acts. France's answer, soldiers on its streets and two years of emergency rule. Israel knows this terror. Bataclon, 90 killed. Nova Festival, October 7th, 378. France got sympathy. Israel got condemned. Why? Officer Ahmed Marabay, killed outside Charlie Hebdo, was Muslim. So we're 30 plus victims in Nice. Terror's victims are of every faith. Its target is all of us. France is one dot. Israel is another. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next dot. Because for France, it's been.",
+  "heard": "10 years of jihadist terror. Sound familiar? January 2015. Charlie Hebdo, then the hyperkosher. 17 murdered in three days. Then Paris. November 13, 130 killed. Nice, 2016, a truck. 86 killed, teachers. Samuel Pate, Dominique Bernard, and Jews. A rabbi and three children at a Toulouse school. Sarah Halini, Mirrenal, a Holocaust survivor. Anti-Semitic acts. 436 in 2022. After October 7th, 1,676. Jews, under 1% of France, yet 62% of anti-religious acts. France's answer, Operation Santino. Soldiers on its streets. Israel knows this terror. Batacla, 90 killed. Nova Festival, 378. France got sympathy. Israel got condemned. Why? Ahmed Marabay, the officer killed at Charlie Hebdo, was Muslim. So were 30 in Nice. Terror's victims are of every faith. France is one dot. Israel is another. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next dots. Because for France, it's been.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "body_s": 79.11,
+ "body_s": 58.31,
  "opener": null,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 169.3
+ "render_s": 102.2
 }
