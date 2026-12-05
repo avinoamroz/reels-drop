@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "whiteboard_math",
  "hook": "Up to *1M* detained. Resolutions: 0?",
- "duration": 69.2,
+ "duration": 58.97,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/thats_why_un.mp4",
@@ -29,30 +29,28 @@
  ],
  "sources": [
   {
-   "label": "UN CERD est. 2018; HRC vote 6 Oct 2022; UNGA per UN Watch, 2015 to 2024",
+   "label": "UN CERD est. 2018; HRC vote 2022; UNGA: UN Watch, 2015 to 2024",
    "at": 0.0,
-   "until": "L6"
+   "until": "L5"
   },
   {
-   "label": "Deaths: Ghent Univ. (Nyssen) est.; UNGA per UN Watch",
-   "year": 2023,
-   "at": "L6",
-   "until": "L11"
+   "label": "Deaths: Ghent Univ. (Nyssen) est. 2023; UNGA: UN Watch",
+   "at": "L5",
+   "until": "L10"
   },
   {
    "label": "UN SG Panel of Experts 2011; HRC res. S-11/1, 2009",
-   "at": "L11",
+   "at": "L10",
    "until": "L16"
   },
   {
-   "label": "UN Watch: UNGA resolutions, 2015 to 2024",
-   "year": 2025,
+   "label": "UN Watch tally (2025): UNGA, 2015 to 2024",
    "at": "L16",
    "until": "L22"
   }
  ],
  "transcript": {
-  "score": 0.986,
+  "score": 0.983,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -77,12 +75,7 @@
    },
    {
     "line": "No. China. The Human Rights Council voted down even a debate. 19 to 17.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "You know what I say? It's because it's China. That's why.",
-    "score": 1.0,
+    "score": 0.929,
     "flag": "ok"
    },
    {
@@ -121,7 +114,12 @@
     "flag": "ok"
    },
    {
-    "line": "No. Sri Lanka, 2009. The rights council commended the government.",
+    "line": "No. Sri Lanka.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The rights council commended the government.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -151,7 +149,7 @@
     "flag": "ok"
    },
    {
-    "line": "173. Everyone else on Earth, combined: 80. 2015 to 2024.",
+    "line": "173. Everyone else on Earth, combined: 80.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -166,9 +164,9 @@
     "flag": "ok"
    },
    {
-    "line": "China, Ethiopia, Sri Lanka, Israel. Four dots, one pattern.",
-    "score": 0.778,
-    "flag": "MISS"
+    "line": "Four dots, one pattern.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
@@ -177,7 +175,7 @@
    },
    {
     "line": "Follow to connect the next dot.",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    },
    {
@@ -186,14 +184,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "So up to a million of your own people in camps. No war. The UN General Assembly gives you a resolution No, a debate. No, China. The Human Rights Council voted down even a debate 19 to 17 You know what I say? It's because it's China. That's why. Which means a war where hundreds of thousands of civilians die gets a resolution No, Ethiopia, Tigray, zero. Half a resolution. No, why would you think? Which means up to 40,000 civilians killed in a war's final months gets a resolution No. Sri Lanka. 2009. The Rights Council commended the government. Commended? You know what I'm saying? It's because Sri Lanka wrote it. That's why. Okay. So Israel gets it? Yes. Yes? 173. Everyone else on earth combined. 80. 2015 to 2024. You know what I'm saying? Same UN. Different rules. One country is the Jewish state. That's why. Criticizing Israel's government is fair. The double standard is the point. China. Ethiopia. Israel four dots one pattern elsewhere you get scattered facts here We connect the dots so you can be Israel's best advocate follow to connect the next dot. Okay from the top",
+  "heard": "So, up to a million of your own people in camps. No war. The UN General Assembly gives you A resolution? No. A debate? No. China. The Human Rights Council voted down even a debate. 19-17. Which means a war where hundreds of thousands of civilians die gets A resolution? No. Ethiopia? Tigray? Zero. Half a resolution? No. Why would you think? Which means up to 40,000 civilians killed in a war's final months gets A resolution? No. Sri Lanka. commended the government. Commended? You know what I say? It's because Sri Lanka wrote it. That's why. Okay, so Israel gets... Yes. Yes? 173. Everyone else on earth combined. 80. You know what I say? Same UN. Different rules. One country is the Jewish state. That's why. Criticizing Israel's government is fair. The double standard is the point. Four dots. One pattern. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. Follow to connect the next stop. Okay, from the top.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
- "voice": "cached voice (script unchanged)",
+ "voice": "pre-made voice file voice/thats_why_un_v2.wav",
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -2.2
  },
  "avatar_slot": {
   "x": 20,
@@ -204,8 +202,10 @@
  "pages": 5,
  "photos": 3,
  "lint_warnings": [
-  "source without year: UN CERD est. 2018; HRC vote 6 Oct 2022; UNGA per UN Watch, 2015 to 2024",
-  "source without year: UN SG Panel of Experts 2011; HRC res. S-11/1, 2009"
+  "source without year: UN CERD est. 2018; HRC vote 2022; UNGA: UN Watch, 2015 to 2024",
+  "source without year: Deaths: Ghent Univ. (Nyssen) est. 2023; UNGA: UN Watch",
+  "source without year: UN SG Panel of Experts 2011; HRC res. S-11/1, 2009",
+  "source without year: UN Watch tally (2025): UNGA, 2015 to 2024"
  ],
- "render_s": 52.9
+ "render_s": 52.7
 }
