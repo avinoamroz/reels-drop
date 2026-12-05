@@ -204,7 +204,7 @@ def pron_plan(S):
     for L in S["lines"]:
         if not L.get("say", "").strip() or L.get("wav"): continue
         lg = line_lang(S, L); txt = DASH_RE.sub(",", L["say"].strip())
-        plan.append((L, lg, line_voice(S, lg), PR.prepare(txt, lg, S.get("pron"), L, notes)))
+        plan.append((L, lg, L.get("voice_id") or line_voice(S, lg), PR.prepare(txt, lg, S.get("pron"), L, notes)))   # line voice_id: a second speaker
     return plan, notes
 
 

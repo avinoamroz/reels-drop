@@ -39,6 +39,8 @@ data keys:
   loop_at       anchor: board wipes and page 0's pre lines are rewritten for the loop (default: start of the last line)
   subs_y        subtitle centre y (default 1600)
   squeak_db     marker squeak level (default -21)
+  sfx           [{at, kind, db, shift}] extra sound cues: common SFX (buzz, ding, pop...) or "applause:<dur>" (synth, licence-free)
+  Two speakers: a spec line can set "voice_id" (another Cartesia voice), see specs/thats_why_un.json
 Example: specs/whiteboard_un_math.json
 """
 import os, sys, math, re
@@ -81,12 +83,24 @@ def rub(d, seed=1):
     return y * np.sin(np.pi * np.clip(x / d, 0, 1)) ** 0.5
 
 
+def applause(d=2.5, seed=11):
+    """synth studio applause (licence-free): many random hand claps, swell in, fade out"""
+    rng = np.random.default_rng(seed); n = int(d * SR); out = np.zeros(n)
+    for _ in range(int(d * 260)):
+        t0 = rng.uniform(0, d - 0.05); m = int(0.035 * SR); x = np.arange(m) / SR
+        c = _band_noise(m, rng.uniform(800, 1400), rng.uniform(3500, 6000), rng) * np.exp(-x * rng.uniform(90, 160))
+        i = int(t0 * SR); out[i:i + m] += c[:n - i] * rng.uniform(0.3, 1.0)
+    x = np.arange(n) / SR; env = np.clip(x / 0.35, 0, 1) * np.clip((d - x) / 0.9, 0, 1)
+    out *= env; return out / (np.abs(out).max() + 1e-9)
+
+
 class _SFX(dict):
     """common._sfx_lib() plus "squeak:<dur>:<seed>" and "rub:<dur>" kinds"""
     def __missing__(self, k):
         p = k.split(":")
         if p[0] == "squeak": return lambda: squeak(float(p[1]), int(p[2]) if len(p) > 2 else 0)
         if p[0] == "rub": return lambda: rub(float(p[1]))
+        if p[0] == "applause": return lambda: applause(float(p[1]) if len(p) > 1 else 2.5)
         raise KeyError(k)
 
 
@@ -420,6 +434,7 @@ def run(S):
         ev += [(DT["t0"] + 0.25, "squeak:1.6:400", sq_db - 2), (DT["t0"] + 1.0, "squeak:1.0:401", sq_db), (DT["t0"] + 2.0, "squeak:0.9:402", sq_db), (DT["erase_t"], "rub:0.7", -27)]
     for s in (TOT or {}).get("steps", []): ev.append((s["t"], "squeak:0.6:500", sq_db))
     for p in PH: ev.append((p["t0"], "thud", -26))
+    for x in D.get("sfx", []): ev.append((A(x["at"]) + float(x.get("shift", 0)), x["kind"], float(x.get("db", -22))))   # spec SFX: buzz, ding, applause:<dur> ...
     aud = build_mix(S, T, work, ev)
     final = os.path.join(REPO, "out", f"{S['id']}.mp4"); os.makedirs(os.path.dirname(final), exist_ok=True)
     encode(frame, T.END, f"{work}/mix.m4a", final, loop=True)
