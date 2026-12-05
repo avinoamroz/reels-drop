@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "name_rain",
  "hook": "*1* *in* *4* names|is Hebrew.",
- "duration": 67.67,
+ "duration": 60.67,
  "audio": {
-  "lufs": -16.2,
+  "lufs": -16.1,
   "true_peak": -1.5
  },
  "outputs": {
@@ -49,7 +49,7 @@
   }
  ],
  "transcript": {
-  "score": 0.967,
+  "score": 0.993,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -68,7 +68,7 @@
     "flag": "ok"
    },
    {
-    "line": "Michael: who is like God? Gabriel: God is my strong man. Raphael: God heals.",
+    "line": "Michael: who is like God?",
     "score": 1.0,
     "flag": "ok"
    },
@@ -78,7 +78,7 @@
     "flag": "ok"
    },
    {
-    "line": "These hide God's name too, Yahweh.",
+    "line": "These hide Yahweh, God's name.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -88,14 +88,14 @@
     "flag": "ok"
    },
    {
-    "line": "Isaac: he will laugh. Caleb: dog. Rachel: a ewe. Deborah: a bee.",
-    "score": 0.833,
+    "line": "Caleb means dog.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "And Noah? Rest.",
-    "score": 0.667,
-    "flag": "MISS"
+    "line": "Noah means rest.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Hebrew is so ancient, the names you use every day come from the Bible.",
@@ -103,9 +103,9 @@
     "flag": "ok"
    },
    {
-    "line": "Jews, Christians and Muslims share them: Mikhail, Jibril, Dawud.",
-    "score": 0.778,
-    "flag": "MISS"
+    "line": "Jews, Christians and Muslims share these names, each in their own form.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "What does your name mean? Tell me below.",
@@ -129,72 +129,72 @@
    },
    {
     "line": "Still think it's just a few names?",
-    "score": 1.0,
+    "score": 0.857,
     "flag": "ok"
    }
   ],
-  "heard": "One in four of America's top baby names is Hebrew, 53 of the top 200 of the 2020s. So about 40 of the 150 people you know. Michael, who is like God? Gabriel, God is my strong man. Raphael, God heals. See the ending? El. In Hebrew, El means God. These hide God's name too, Yahweh. The rest? Very literal. Isaac, he will laugh. Caleb. Dog. Rachel. At you. Deborah. A bee. And no one. Rest. Hebrew is so ancient. The names you use every day come from the Bible. Jews. Christians and Muslims? Share them. Mikhail. Jabril. Or the wood. What does your name mean? Tell me below. is one dot. Hebrew is another. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. Follow to connect the next dot. Still think it's just a few names?",
+  "heard": "One in four of America's top baby names is Hebrew. 53 of the top 200 of the 2020s. So about 40 of the 150 people you know. Michael, who is like God? See the ending. El. In Hebrew, El means God. These hide Yahweh, God's name. The rest? Very literal. Caleb means dog, Noah means rest, Hebrew is so ancient, the names you use every day come from the Bible. Jews, Christians and Muslims share these names, each in their own form. What does your name mean? Tell me below, your name is one dot, Hebrew is another, elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next dot. think it's just a few names.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.2,
+  "lufs": -16.1,
   "true_peak": -1.5
  },
  "avatar_slot": {
   "x": 20,
-  "y": 1440,
+  "y": 1480,
   "w": 430,
-  "h": 480,
+  "h": 440,
   "phases": [
    [
     0.0,
-    3.45
+    3.41
    ],
    [
-    44.92,
-    67.65
+    37.3,
+    60.67
    ]
   ]
  },
  "card_secs": [
-  2.9,
-  3.16,
-  2.4,
-  0.83,
-  0.83,
-  0.83,
-  0.83,
-  0.83,
-  0.83,
-  0.83,
-  0.83,
-  0.7,
-  0.7,
-  0.7,
-  0.7,
-  0.7,
+  2.15,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
+  0.96,
   0.84,
   0.84,
   0.84,
   0.84,
   0.84,
-  0.84,
-  0.84,
-  0.84,
-  0.84,
-  1.94,
-  2.12,
-  2.39,
-  1.63,
-  2.01
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.9,
+  0.8,
+  0.8,
+  0.8,
+  1.79
  ],
  "n_cards": 30,
  "montage": [
-  8.69,
-  44.92
+  8.22,
+  37.3
  ],
  "lint_warnings": [],
- "render_s": 158.1
+ "render_s": 85.3
 }
