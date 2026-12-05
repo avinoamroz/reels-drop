@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_rain",
  "hook": "*1* *in* *4* names|is Hebrew.",
- "duration": 71.77,
+ "duration": 67.67,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -1.6
+  "true_peak": -1.5
  },
  "outputs": {
   "mp4": "out/hebrew_names_30.mp4",
@@ -33,23 +33,23 @@
    "label": "Dunbar's number: R. Dunbar, Behavioral and Brain Sciences",
    "year": 1993,
    "at": "L2",
-   "until": "L3-0.15"
+   "until": "L3-0.1"
   },
   {
    "label": "Meanings: Behind the Name (Matthew: Wikipedia)",
    "year": 2026,
    "at": "L3",
-   "until": "L11e+0.4"
+   "until": "L8e+0.4"
   },
   {
    "label": "Arabic and Russian forms: Behind the Name",
    "year": 2026,
-   "at": "L13",
-   "until": "L13e+0.2"
+   "at": "L10",
+   "until": "L10e+0.2"
   }
  ],
  "transcript": {
-  "score": 0.977,
+  "score": 0.967,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -58,22 +58,17 @@
     "flag": "ok"
    },
    {
-    "line": "I checked the top two hundred names of the 2020s. Fifty three are Hebrew.",
+    "line": "Fifty three of the top two hundred of the 2020s.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Most of us know about a hundred and fifty people. So roughly forty of yours have a Hebrew name.",
-    "score": 0.947,
-    "flag": "ok"
-   },
-   {
-    "line": "Let's meet them. Michael: who is like God?",
+    "line": "So about forty of the hundred and fifty people you know.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Gabriel: God is my strong man. Raphael: God heals.",
+    "line": "Michael: who is like God? Gabriel: God is my strong man. Raphael: God heals.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -83,8 +78,8 @@
     "flag": "ok"
    },
    {
-    "line": "These hide God's own name too: Yah.",
-    "score": 0.857,
+    "line": "These hide God's name too, Yahweh.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -93,24 +88,14 @@
     "flag": "ok"
    },
    {
-    "line": "Isaac: he will laugh.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "Caleb: dog.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "Rachel: a female sheep. Deborah: a bee.",
-    "score": 1.0,
+    "line": "Isaac: he will laugh. Caleb: dog. Rachel: a ewe. Deborah: a bee.",
+    "score": 0.833,
     "flag": "ok"
    },
    {
     "line": "And Noah? Rest.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.667,
+    "flag": "MISS"
    },
    {
     "line": "Hebrew is so ancient, the names you use every day come from the Bible.",
@@ -118,9 +103,9 @@
     "flag": "ok"
    },
    {
-    "line": "And we share them. Jews, Christians and Muslims: Mikhail, Jibril, Dawud.",
-    "score": 0.818,
-    "flag": "ok"
+    "line": "Jews, Christians and Muslims share them: Mikhail, Jibril, Dawud.",
+    "score": 0.778,
+    "flag": "MISS"
    },
    {
     "line": "What does your name mean? Tell me below.",
@@ -148,71 +133,68 @@
     "flag": "ok"
    }
   ],
-  "heard": "One in four of America's top baby names is Hebrew. I checked the top 200 names of the 2020s. 53 are Hebrew. Most of us know about 150 people, so roughly 40 of yours have a Hebrew name. Let's meet them. Michael, who is like God? Gabriel. God is my strong man. Raphael. God heals. See the ending. El. In Hebrew, El means God. These hide God's own name too. Yeah? The rest? Very literal. Isaac, he will laugh. Caleb, dog. Rachel, a female sheep. Deborah, a bee. And Noah? Rest. Hebrew is so ancient. The names you use every day come from the Bible. And we share them. Jews, Christians and Muslims. Mikhail, Jabril, Dawood. What does your name mean? Tell me below. Your name is one dot. Hebrew is another. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next dot. Still think it's just a few names.",
+  "heard": "One in four of America's top baby names is Hebrew, 53 of the top 200 of the 2020s. So about 40 of the 150 people you know. Michael, who is like God? Gabriel, God is my strong man. Raphael, God heals. See the ending? El. In Hebrew, El means God. These hide God's name too, Yahweh. The rest? Very literal. Isaac, he will laugh. Caleb. Dog. Rachel. At you. Deborah. A bee. And no one. Rest. Hebrew is so ancient. The names you use every day come from the Bible. Jews. Christians and Muslims? Share them. Mikhail. Jabril. Or the wood. What does your name mean? Tell me below. is one dot. Hebrew is another. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. Follow to connect the next dot. Still think it's just a few names?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.2,
-  "true_peak": -1.6
+  "true_peak": -1.5
  },
  "avatar_slot": {
   "x": 20,
-  "y": 1480,
+  "y": 1440,
   "w": 430,
-  "h": 440,
+  "h": 480,
   "phases": [
    [
     0.0,
-    3.03
+    3.45
    ],
    [
-    48.77,
-    71.78
+    44.92,
+    67.65
    ]
   ]
  },
  "card_secs": [
-  2.14,
-  2.5,
-  1.88,
-  0.96,
-  0.96,
-  0.96,
-  0.96,
-  0.96,
-  0.96,
-  0.96,
-  0.96,
-  0.79,
-  0.79,
-  0.79,
-  0.79,
-  0.79,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  0.8,
-  1.42,
-  1.52,
-  1.88,
-  1.69,
-  1.72
+  2.9,
+  3.16,
+  2.4,
+  0.83,
+  0.83,
+  0.83,
+  0.83,
+  0.83,
+  0.83,
+  0.83,
+  0.83,
+  0.7,
+  0.7,
+  0.7,
+  0.7,
+  0.7,
+  0.84,
+  0.84,
+  0.84,
+  0.84,
+  0.84,
+  0.84,
+  0.84,
+  0.84,
+  0.84,
+  1.94,
+  2.12,
+  2.39,
+  1.63,
+  2.01
  ],
- "n_cards": 33,
+ "n_cards": 30,
  "montage": [
-  12.76,
-  48.72
+  8.69,
+  44.92
  ],
  "lint_warnings": [],
- "render_s": 95.3
+ "render_s": 158.1
 }
