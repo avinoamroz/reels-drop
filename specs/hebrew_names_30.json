@@ -15,77 +15,65 @@
  "lines": [
   {
    "say": "One in four of America's top baby names is Hebrew.",
-   "gap": 0.15
-  },
-  {
-   "say": "I checked the top two hundred names of the 2020s. Fifty three are Hebrew.",
-   "gap": 0.15
-  },
-  {
-   "say": "Most of us know about a hundred and fifty people. So roughly forty of yours have a Hebrew name.",
-   "gap": 0.2
-  },
-  {
-   "say": "Let's meet them. Michael: who is like God?",
-   "gap": 0.15
-  },
-  {
-   "say": "Gabriel: God is my strong man. Raphael: God heals.",
-   "gap": 0.15
-  },
-  {
-   "say": "See the ending? El. In Hebrew, El means God.",
-   "gap": 3.6
-  },
-  {
-   "say": "These hide God's own name too: Yah.",
-   "gap": 1.6
-  },
-  {
-   "say": "The rest? Very literal.",
-   "gap": 7.6
-  },
-  {
-   "say": "Isaac: he will laugh.",
    "gap": 0.1
   },
   {
-   "say": "Caleb: dog.",
-   "gap": 0.15
+   "say": "Fifty three of the top two hundred of the 2020s.",
+   "gap": 0.1
   },
   {
-   "say": "Rachel: a female sheep. Deborah: a bee.",
-   "gap": 0.15
+   "say": "So about forty of the hundred and fifty people you know.",
+   "gap": 0.12
+  },
+  {
+   "say": "Michael: who is like God? Gabriel: God is my strong man. Raphael: God heals.",
+   "gap": 0.1
+  },
+  {
+   "say": "See the ending? El. In Hebrew, El means God.",
+   "gap": 2.3
+  },
+  {
+   "say": "These hide God's name too, Yahweh.",
+   "gap": 1.7
+  },
+  {
+   "say": "The rest? Very literal.",
+   "gap": 5.6
+  },
+  {
+   "say": "Isaac: he will laugh. Caleb: dog. Rachel: a ewe. Deborah: a bee.",
+   "gap": 0.1
   },
   {
    "say": "And Noah? Rest.",
-   "gap": 0.4
+   "gap": 0.3
   },
   {
    "say": "Hebrew is so ancient, the names you use every day come from the Bible.",
    "screen": "The names you use daily come from the *Bible*",
-   "gap": 0.2,
-   "until": "L12e+0.2"
+   "until": "L9e+0.2",
+   "gap": 0.12
   },
   {
-   "say": "And we share them. Jews, Christians and Muslims: Mikhail, Jibril, Dawud.",
-   "gap": 0.2
+   "say": "Jews, Christians and Muslims share them: Mikhail, Jibril, Dawud.",
+   "gap": 0.12
   },
   {
    "say": "What does your name mean? Tell me below.",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
    "say": "Your name is one dot. Hebrew is another.",
-   "gap": 0.12
+   "gap": 0.1
   },
   {
    "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
-   "gap": 0.12
+   "gap": 0.1
   },
   {
    "say": "Follow to connect the next dot.",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
    "say": "Still think it's just a few names?",
@@ -905,20 +893,20 @@
   },
   "grid": {
    "at": 0.6,
-   "flip_at": "L1:fifty",
+   "flip_at": "L1:fifty+0.3",
    "until": "L2",
-   "label": "*53* of *200* are Hebrew"
+   "label": "*53* of the top *200* are Hebrew"
   },
   "people": {
    "at": "L2",
-   "until": "L3-0.15",
+   "until": "L3-0.1",
    "n": 150,
    "hl": 40,
    "label": "About *40* of the 150 people you know *(est.)*"
   },
   "montage": {
    "at": "L3:michael",
-   "until": "L11e+0.5",
+   "until": "L8e+0.45",
    "counter_label": "Hebrew names you already know"
   },
   "cards": [
@@ -950,7 +938,7 @@
      ]
     ],
     "mean": "God is my strong man",
-    "at": "L4:gabriel"
+    "at": "L3:gabriel"
    },
    {
     "en": "Rapha*el*",
@@ -965,7 +953,7 @@
      ]
     ],
     "mean": "God heals",
-    "at": "L4:raphael"
+    "at": "L3:raphael"
    },
    {
     "en": "Dani*el*",
@@ -980,7 +968,7 @@
      ]
     ],
     "mean": "God is my judge",
-    "at": "L5"
+    "at": "L4"
    },
    {
     "en": "Samu*el*",
@@ -1093,7 +1081,7 @@
      ]
     ],
     "mean": "Yahweh is gracious",
-    "at": "L6"
+    "at": "L5"
    },
    {
     "en": "*Jo*nathan",
@@ -1152,27 +1140,6 @@
     "mean": "Yahweh will exalt"
    },
    {
-    "en": "Ethan",
-    "he": [
-     [
-      "איתן",
-      0
-     ]
-    ],
-    "mean": "solid, enduring",
-    "at": "L7"
-   },
-   {
-    "en": "Asher",
-    "he": [
-     [
-      "אשר",
-      0
-     ]
-    ],
-    "mean": "happy, blessed"
-   },
-   {
     "en": "Benjamin",
     "he": [
      [
@@ -1180,7 +1147,8 @@
       0
      ]
     ],
-    "mean": "son of the right hand"
+    "mean": "son of the right hand",
+    "at": "L6"
    },
    {
     "en": "Joseph",
@@ -1212,16 +1180,6 @@
      ]
     ],
     "mean": "beloved"
-   },
-   {
-    "en": "Adam",
-    "he": [
-     [
-      "אדם",
-      0
-     ]
-    ],
-    "mean": "man"
    },
    {
     "en": "Eve",
@@ -1283,7 +1241,7 @@
      ]
     ],
     "mean": "he will laugh",
-    "at": "L8:isaac"
+    "at": "L7:isaac"
    },
    {
     "en": "Caleb",
@@ -1294,7 +1252,7 @@
      ]
     ],
     "mean": "dog",
-    "at": "L9:caleb",
+    "at": "L7:caleb",
     "sub": "Hebrew \"kelev\" = dog"
    },
    {
@@ -1306,7 +1264,7 @@
      ]
     ],
     "mean": "ewe",
-    "at": "L10:rachel",
+    "at": "L7:rachel",
     "sub": "a female sheep"
    },
    {
@@ -1318,7 +1276,7 @@
      ]
     ],
     "mean": "bee",
-    "at": "L10:deborah"
+    "at": "L7:deborah"
    },
    {
     "en": "Noah",
@@ -1329,7 +1287,7 @@
      ]
     ],
     "mean": "rest",
-    "at": "L11:noah"
+    "at": "L8:noah"
    }
   ],
   "groups": [
@@ -1383,8 +1341,8 @@
    },
    {
     "cards": [
-     32,
-     32
+     29,
+     29
     ],
     "file": "templates/photos/hebrew_names_no1/hn_noah_hicks.jpg",
     "credit": "Noah's Ark, Edward Hicks, 1846, CC0",
@@ -1399,8 +1357,8 @@
     "dim": 0.32
    },
    {
-    "at": "L12-0.1",
-    "until": "L12e+0.1",
+    "at": "L9-0.1",
+    "until": "L9e+0.1",
     "file": "templates/photos/hebrew_names_no1/hn_isaiah.jpg",
     "credit": "Shrine of the Book, Jerusalem: deror_avi, CC BY-SA 3.0",
     "kb": [
@@ -1414,8 +1372,8 @@
     "dim": 0.34
    },
    {
-    "at": "L15",
-    "until": "L15e+0.1",
+    "at": "L12",
+    "until": "L12e+0.1",
     "file": "templates/photos/hebrew_names_no1/hn_tlv_sign.jpg",
     "credit": "Tel Aviv street sign: Korenn, CC BY-SA 4.0",
     "kb": [
@@ -1430,74 +1388,74 @@
    }
   ],
   "balance": {
-   "at": "L13",
-   "until": "L13e+0.2",
+   "at": "L10",
+   "until": "L10e+0.2",
    "title": "Shared by *Jews, Christians and Muslims*",
    "rows": [
     [
      "Michael",
      "Mikhail",
-     "L13:mikhail"
+     "L10:mikhail"
     ],
     [
      "Gabriel",
      "Jibril",
-     "L13:jibril"
+     "L10:jibril"
     ],
     [
      "David",
      "Dawud",
-     "L13:dawud"
+     "L10:dawud"
     ],
     [
      "Joseph",
      "Yusuf",
-     "L13:dawud+0.45"
+     "L10:dawud+0.45"
     ]
    ]
   },
   "ask": {
-   "at": "L14",
-   "until": "L14e+0.2",
+   "at": "L11",
+   "until": "L11e+0.2",
    "text": "What does *your* name mean?",
    "pill": "Tell me below"
   },
   "dots": {
-   "at": "L15",
-   "until": "L17e+0.2",
+   "at": "L12",
+   "until": "L14e+0.2",
    "nodes": [
     [
      "Your name",
-     "L15:your"
+     "L12:your"
     ],
     [
      "Hebrew",
-     "L15:hebrew"
+     "L12:hebrew"
     ],
     [
      "The Bible",
-     "L16:scattered"
+     "L13:scattered"
     ],
     [
      "Israel",
-     "L16:israel's"
+     "L13:israel's"
     ],
     [
      "You",
-     "L16:advocate"
+     "L13:advocate"
     ]
    ],
    "text": "We connect the *dots.*",
-   "text_at": "L16:connect",
+   "text_at": "L13:connect",
    "sub": "Follow *@noamroz__*",
-   "sub_at": "L17"
+   "sub_at": "L14"
   },
-  "hook_back": "L18",
+  "hook_back": "L15",
   "slot": {
    "x": 20,
-   "y": 1480,
+   "y": 1440,
    "w": 430,
-   "h": 440
+   "h": 480
   },
   "slot_phases": [
    [
@@ -1505,7 +1463,7 @@
     "L1"
    ],
    [
-    "L12",
+    "L9",
     "END"
    ]
   ]
@@ -1521,19 +1479,19 @@
    "label": "Dunbar's number: R. Dunbar, Behavioral and Brain Sciences",
    "year": 1993,
    "at": "L2",
-   "until": "L3-0.15"
+   "until": "L3-0.1"
   },
   {
    "label": "Meanings: Behind the Name (Matthew: Wikipedia)",
    "year": 2026,
    "at": "L3",
-   "until": "L11e+0.4"
+   "until": "L8e+0.4"
   },
   {
    "label": "Arabic and Russian forms: Behind the Name",
    "year": 2026,
-   "at": "L13",
-   "until": "L13e+0.2"
+   "at": "L10",
+   "until": "L10e+0.2"
   }
  ],
  "cover": {
