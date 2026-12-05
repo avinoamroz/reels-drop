@@ -10,9 +10,10 @@
   "duck_db": 14
  },
  "voice": {
+  "file": "voice/thats_why_un_v2.wav",
   "tempo": 1.15,
-  "gap": 0.1,
-  "maxpause": 0.18,
+  "gap": 0.08,
+  "maxpause": 0.14,
   "lead": 0.15
  },
  "subs_replace": {
@@ -23,94 +24,96 @@
    "say": "So. Up to a million of your own people, in camps. No war. The UN General Assembly gives you..."
   },
   {
-   "say": "A resolution?",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "A resolution?"
   },
   {
-   "say": "No.",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "No."
   },
   {
-   "say": "A debate?",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "A debate?"
   },
   {
-   "say": "No. China. The Human Rights Council voted down even a debate. 19 to 17."
-  },
-  {
-   "say": "You know what I say? It's because it's China. That's why.",
+   "say": "No. China. The Human Rights Council voted down even a debate. 19 to 17.",
    "gap": 0.25
   },
   {
    "say": "Which means a war where hundreds of thousands of civilians die gets..."
   },
   {
-   "say": "A resolution?",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "A resolution?"
   },
   {
-   "say": "No. Ethiopia, Tigray. Zero.",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "No. Ethiopia, Tigray. Zero."
   },
   {
-   "say": "Half a resolution?",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "Half a resolution?"
   },
   {
-   "say": "No. Why would you think?",
-   "gap": 0.25
+   "gap": 0.25,
+   "say": "No. Why would you think?"
   },
   {
    "say": "Which means up to 40,000 civilians killed in a war's final months gets..."
   },
   {
-   "say": "A resolution?",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "A resolution?"
   },
   {
-   "say": "No. Sri Lanka, 2009. The rights council commended the government."
+   "say": "No. Sri Lanka.",
+   "gap": 0.08
   },
   {
-   "say": "Commended?",
+   "say": "The rights council commended the government."
+  },
+  {
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "Commended?"
   },
   {
-   "say": "You know what I say? It's because Sri Lanka wrote it. That's why.",
-   "gap": 0.25
+   "gap": 0.25,
+   "say": "You know what I say? It's because Sri Lanka wrote it. That's why."
   },
   {
-   "say": "Okay. So Israel gets...",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "Okay. So Israel gets..."
   },
   {
-   "say": "Yes.",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "Yes."
   },
   {
-   "say": "Yes?",
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
-   "gap": 0.06
+   "gap": 0.06,
+   "say": "Yes?"
   },
   {
-   "say": "173. Everyone else on Earth, combined: 80. 2015 to 2024."
+   "say": "173. Everyone else on Earth, combined: 80.",
+   "gap": 0.12
   },
   {
-   "say": "You know what I say? Same UN. Different rules. One country is the Jewish state. That's why.",
-   "gap": 0.35
+   "gap": 0.35,
+   "say": "You know what I say? Same UN. Different rules. One country is the Jewish state. That's why."
   },
   {
-   "say": "Criticising Israel's government is fair. The double standard is the point.",
-   "gap": 0.25
+   "gap": 0.25,
+   "say": "Criticising Israel's government is fair. The double standard is the point."
   },
   {
-   "say": "China, Ethiopia, Sri Lanka, Israel. Four dots, one pattern."
+   "say": "Four dots, one pattern."
   },
   {
    "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
@@ -119,8 +122,8 @@
    "say": "Follow to connect the next dot."
   },
   {
-   "say": "Okay. From the top.",
-   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02"
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "Okay. From the top."
   }
  ],
  "data": {
@@ -183,42 +186,43 @@
     "lines": [
      {
       "text": "Ethiopia, Tigray war",
-      "at": "L6:war",
+      "at": "L5:war",
       "dur": 0.8
      },
      {
       "text": "*311,000 to 808,000*",
-      "at": "L6:hundreds",
+      "at": "L5:hundreds",
       "dur": 1.0
      },
      {
       "text": "civilian deaths (est.)",
-      "at": "L6:civilians",
+      "at": "L5:civilians",
       "dur": 0.7
      },
      {
       "text": "Resolution?",
-      "at": "L7",
+      "at": "L6",
       "color": "blue",
       "dur": 0.5,
-      "strike_at": "L8"
+      "strike_at": "L7"
      },
      {
       "text": "0",
-      "at": "L8:zero",
+      "at": "L7:zero",
       "color": "red",
       "size": 130,
       "dur": 0.3,
       "x": 340,
       "mark": "circle",
-      "mark_at": "L8:zero+0.25"
+      "mark_at": "L7:zero+0.25"
      },
      {
       "text": "Half? Still 0",
-      "at": "L9:half",
+      "at": "L8:half",
       "color": "red",
       "dur": 0.6,
-      "x": 380
+      "x": 380,
+      "gap": 34
      }
     ]
    },
@@ -226,24 +230,24 @@
     "lines": [
      {
       "text": "Sri Lanka, 2009",
-      "at": "L11:which",
+      "at": "L10:which",
       "dur": 0.7
      },
      {
       "text": "Up to *40,000* civilians",
-      "at": "L11:40",
+      "at": "L10:40",
       "dur": 1.0
      },
      {
       "text": "Resolution?",
-      "at": "L12",
+      "at": "L11",
       "color": "blue",
       "dur": 0.5,
-      "strike_at": "L13"
+      "strike_at": "L12"
      },
      {
       "text": "UN General Assembly: 0",
-      "at": "L13",
+      "at": "L12",
       "color": "red",
       "dur": 0.8
      },
@@ -295,7 +299,7 @@
      },
      {
       "text": "UNGA, 2015 to 2024",
-      "at": "L19:2015",
+      "at": "L19:combined",
       "dur": 0.8
      },
      {
@@ -330,11 +334,12 @@
       "mark": "underline",
       "mark_at": "L21e"
      }
-    ]
+    ],
+    "erase_at": "L22-0.05"
    }
   ],
   "dots": {
-   "at": "L22",
+   "at": "L22+0.65",
    "text": "We connect the dots.",
    "sub": "Follow @noamroz__",
    "n": 4
@@ -346,12 +351,12 @@
     "db": -27
    },
    {
-    "at": "L8",
+    "at": "L7",
     "kind": "buzz",
     "db": -27
    },
    {
-    "at": "L13",
+    "at": "L12",
     "kind": "buzz",
     "db": -27
    },
@@ -371,11 +376,11 @@
    {
     "file": "templates/photos/whiteboard_un_math/hrc_room.jpg",
     "at": "L4:human",
-    "until": "L5:that",
+    "until": "L5",
     "credit": "US State Dept, public domain",
-    "x": 790,
-    "y": 1200,
-    "w": 380,
+    "x": 870,
+    "y": 1010,
+    "w": 300,
     "rot": -3,
     "focus": [
      0.5,
@@ -387,9 +392,9 @@
     "at": "L13:rights",
     "until": "L15:you",
     "credit": "BriYYZ, CC BY-SA 2.0",
-    "x": 820,
-    "y": 690,
-    "w": 360,
+    "x": 800,
+    "y": 1265,
+    "w": 340,
     "rot": 3
    },
    {
@@ -406,24 +411,22 @@
  },
  "sources": [
   {
-   "label": "UN CERD est. 2018; HRC vote 6 Oct 2022; UNGA per UN Watch, 2015 to 2024",
+   "label": "UN CERD est. 2018; HRC vote 2022; UNGA: UN Watch, 2015 to 2024",
    "at": 0.0,
-   "until": "L6"
+   "until": "L5"
   },
   {
-   "label": "Deaths: Ghent Univ. (Nyssen) est.; UNGA per UN Watch",
-   "year": 2023,
-   "at": "L6",
-   "until": "L11"
+   "label": "Deaths: Ghent Univ. (Nyssen) est. 2023; UNGA: UN Watch",
+   "at": "L5",
+   "until": "L10"
   },
   {
    "label": "UN SG Panel of Experts 2011; HRC res. S-11/1, 2009",
-   "at": "L11",
+   "at": "L10",
    "until": "L16"
   },
   {
-   "label": "UN Watch: UNGA resolutions, 2015 to 2024",
-   "year": 2025,
+   "label": "UN Watch tally (2025): UNGA, 2015 to 2024",
    "at": "L16",
    "until": "L22"
   }
