@@ -10,7 +10,7 @@
   "duck_db": 14
  },
  "voice": {
-  "file": "voice/thats_why_un_v2.wav",
+  "file": "voice/thats_why_un_v3.wav",
   "tempo": 1.15,
   "gap": 0.08,
   "maxpause": 0.14,
@@ -105,21 +105,8 @@
    "gap": 0.12
   },
   {
-   "gap": 0.35,
+   "gap": 1.2,
    "say": "You know what I say? Same UN. Different rules. One country is the Jewish state. That's why."
-  },
-  {
-   "gap": 0.25,
-   "say": "Criticising Israel's government is fair. The double standard is the point."
-  },
-  {
-   "say": "Four dots, one pattern."
-  },
-  {
-   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
-  },
-  {
-   "say": "Follow to connect the next dot."
   },
   {
    "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
@@ -311,39 +298,8 @@
       "mark_at": "L20:one"
      }
     ]
-   },
-   {
-    "lines": [
-     {
-      "text": "Criticism = fair",
-      "at": "L21:criticising",
-      "dur": 0.8,
-      "gap": 60
-     },
-     {
-      "text": "Double standard",
-      "at": "L21:double",
-      "color": "red",
-      "dur": 0.7
-     },
-     {
-      "text": "= the point",
-      "at": "L21:point",
-      "color": "red",
-      "dur": 0.5,
-      "mark": "underline",
-      "mark_at": "L21e"
-     }
-    ],
-    "erase_at": "L22-0.05"
    }
   ],
-  "dots": {
-   "at": "L22+0.65",
-   "text": "We connect the dots.",
-   "sub": "Follow @noamroz__",
-   "n": 4
-  },
   "sfx": [
    {
     "at": "L2",
@@ -428,7 +384,7 @@
   {
    "label": "UN Watch tally (2025): UNGA, 2015 to 2024",
    "at": "L16",
-   "until": "L22"
+   "until": "L21"
   }
  ],
  "hashtags": [
