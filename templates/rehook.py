@@ -13,6 +13,8 @@ data keys:
   count      {from, to, prefix, suffix, dec, label}  the moving number on the card
   hook_y     default 760
   peek_blur, peek_dim, text_panels   background blur (default 16), brightness (default 0.36), dark panels behind the text
+  peek_src   optional repo path of another clip for the card's background (e.g. a pre-rendered frame-0 map), default the source
+  peek_speed playback speed of the background clip (default 0.6); peek_zoom extra slow zoom over the card (default 0.08)
 """
 import os, sys, math, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core"))
@@ -33,12 +35,13 @@ def run(S):
     VO = None; CH = []
     if S.get("lines"):                       # spoken new hook (Cartesia via the normal voice path): the card lasts as long as the line
         J = build_voice(S, work); T = Timing(J, 0.35); VO = f"{work}/vo.wav"; hd = max(hd, T.END + 0.15); CH = sub_chunks(T, S.get("subs_replace"))
-    peek = float(D.get("peek", L * 0.6)); PF = read_frames(src, peek, hd * 0.6 + 0.2)
+    PS = float(D.get("peek_speed", 0.6)); psrc = os.path.join(REPO, D["peek_src"]) if D.get("peek_src") else src
+    peek = float(D.get("peek", 0.0 if D.get("peek_src") else L * 0.6)); PF = read_frames(psrc, peek, hd * PS + 0.2)
     hook_img = HK.make(S["_hook"], 130); HY = D.get("hook_y", 760); CT = D.get("count")
     BR = D.get("brand")
 
     def frame(t):
-        k = min(len(PF) - 1, int(t * 0.6 * FPS)); z = 1.0 + 0.08 * (t / hd)
+        k = min(len(PF) - 1, int(t * PS * FPS)); z = 1.0 + float(D.get("peek_zoom", 0.08)) * (t / hd)
         bl = float(D.get("peek_blur", 16)); bg = (cv2.GaussianBlur(PF[k], (0, 0), bl) if bl > 0 else PF[k]).astype(np.float32)
         M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z); bg = cv2.warpAffine(bg, M, (W, H), borderMode=cv2.BORDER_REFLECT) * float(D.get("peek_dim", 0.36))
         cv = Canvas(bg)
