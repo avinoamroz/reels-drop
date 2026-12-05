@@ -48,3 +48,4 @@ Do not touch `posting/queue.json` or the Launch Map. Never read Make data store 
 FB1 list runs succeed in Make (status SUCCESS, 4 ops) but nothing new lands on webhook 2850117 after 2 Dec 13:41 UTC
 (queue 1068 of 5336, hook enabled). Graph GET with the user token cannot list page videos (empty data, or "Page access token required").
 So the spacing guard and post-publish verification cannot run. Runs post nothing until results land on 2850117 again.
+Still the case on 5 Dec 2026, 09:38 Israel: FB1 list execution a9c95a78 SUCCESS (4 ops), nothing new on 2850117 (latest item still 2 Dec 13:41 UTC). Posted nothing.
