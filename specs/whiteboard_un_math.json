@@ -1,0 +1,286 @@
+{
+ "id": "whiteboard_un_math",
+ "account": "noamroz__",
+ "template": "whiteboard_math",
+ "hook": "How the *UN* does math:",
+ "music": {
+  "bed": "skip",
+  "lufs": -16,
+  "bed_lufs": -20,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.14,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.2
+ },
+ "subs_replace": {
+  "U.N.": "UN"
+ },
+ "lines": [
+  {
+   "say": "U.N. General Assembly, 2025. Resolutions against Israel: 15."
+  },
+  {
+   "say": "Against the rest of the world, combined: 11."
+  },
+  {
+   "say": "Russia: 6. North Korea: 1. Iran: 1."
+  },
+  {
+   "say": "China and Sudan: zero.",
+   "gap": 0.3
+  },
+  {
+   "say": "So one country beats the other 192 combined."
+  },
+  {
+   "say": "Now repeat that for 10 years, 2015 to 2024."
+  },
+  {
+   "say": "173 against Israel. 80 against everyone else.",
+   "gap": 0.3
+  },
+  {
+   "say": "Bonus round. The Human Rights Council has 10 permanent agenda items."
+  },
+  {
+   "say": "Only one is about one specific region. Item 7. Guess who."
+  },
+  {
+   "say": "Even the U.N. Secretary General said he was disappointed, back in 2007.",
+   "gap": 0.3
+  },
+  {
+   "say": "Final answer: one country out of 193 gets 68 percent of the condemnations.",
+   "gap": 0.35
+  },
+  {
+   "say": "Criticising Israel's government is fair. The ratio is the point.",
+   "gap": 0.3
+  },
+  {
+   "say": "U.N. math is one dot. The headlines that quote it are another."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "say": "Because this is how the U.N. does math."
+  }
+ ],
+ "data": {
+  "caption": "How the *UN* does math:",
+  "pages": [
+   {
+    "lines": [
+     {
+      "text": "Israel = *15*",
+      "pre": true
+     },
+     {
+      "text": "Rest of world = *11*",
+      "at": "L1:rest"
+     },
+     {
+      "text": "Russia = 6",
+      "at": "L2:russia",
+      "dur": 0.6
+     },
+     {
+      "text": "N. Korea = 1, Iran = 1",
+      "at": "L2:north",
+      "dur": 1.1
+     },
+     {
+      "text": "China, Sudan = *0*",
+      "at": "L3:china",
+      "dur": 0.8
+     },
+     {
+      "text": "1 country > 192",
+      "at": "L4:one",
+      "mark": "underline",
+      "mark_at": "L4:combined",
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "lines": [
+     {
+      "text": "x 10 years (2015 to 2024)",
+      "at": "L5:repeat",
+      "dur": 1.2
+     },
+     {
+      "text": "Israel = *173*",
+      "at": "L6:173",
+      "gap": 10
+     },
+     {
+      "text": "Everyone else = *80*",
+      "at": "L6:80",
+      "mark": "box",
+      "mark_at": "L6:everyone"
+     }
+    ]
+   },
+   {
+    "lines": [
+     {
+      "text": "Human Rights Council",
+      "at": "L7:human",
+      "mark": "underline",
+      "color": "blue",
+      "dur": 1.0
+     },
+     {
+      "text": "Agenda items = *10*",
+      "at": "L7:10"
+     },
+     {
+      "text": "About 1 region = *1*",
+      "at": "L8:only"
+     },
+     {
+      "text": "Item 7 = Israel",
+      "at": "L8:item",
+      "mark": "circle",
+      "mark_at": "L8:guess"
+     },
+     {
+      "text": "UN chief: \"disappointed\"",
+      "at": "L9:secretary",
+      "dur": 1.1,
+      "gap": 6
+     }
+    ]
+   },
+   {
+    "lines": [
+     {
+      "text": "1 country of 193",
+      "at": "L10:one",
+      "dur": 0.9
+     },
+     {
+      "text": "= *68%* of condemnations",
+      "at": "L10:68",
+      "mark": "circle",
+      "mark_at": "L10:condemnations",
+      "dur": 1.0
+     },
+     {
+      "text": "Criticism = fair",
+      "at": "L11:criticising",
+      "gap": 16,
+      "dur": 0.8
+     },
+     {
+      "text": "The ratio = the point",
+      "at": "L11:ratio",
+      "color": "red",
+      "dur": 0.9
+     }
+    ]
+   }
+  ],
+  "dots": {
+   "at": "L12:one",
+   "text": "We connect the dots.",
+   "sub": "Follow @noamroz__"
+  },
+  "photos": [
+   {
+    "file": "templates/photos/whiteboard_un_math/ga_hall.jpg",
+    "at": "L0:resolutions",
+    "until": "L1:combined",
+    "credit": "Basil D Soufi, CC BY-SA 3.0",
+    "x": 760,
+    "y": 1150,
+    "w": 440,
+    "rot": 4
+   },
+   {
+    "file": "templates/photos/whiteboard_un_math/hrc_room.jpg",
+    "at": "L7:council",
+    "until": "L7:items",
+    "credit": "US State Dept, public domain",
+    "x": 720,
+    "y": 1220,
+    "w": 480,
+    "rot": -3,
+    "focus": [
+     0.5,
+     0.18
+    ]
+   },
+   {
+    "file": "templates/photos/whiteboard_un_math/hrc_empty.jpg",
+    "at": "L8:region",
+    "until": "L8:item",
+    "credit": "BriYYZ, CC BY-SA 2.0",
+    "x": 740,
+    "y": 1230,
+    "w": 440,
+    "rot": 3
+   }
+  ],
+  "size": 100,
+  "row_h": 136,
+  "src_y": 1530,
+  "subs_y": 1640
+ },
+ "sources": [
+  {
+   "label": "UN Watch tally of UNGA resolutions",
+   "year": 2025,
+   "at": 0.0,
+   "until": "L5"
+  },
+  {
+   "label": "UN Watch: 2015 to 2024, 173 vs 80",
+   "year": 2025,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "UN HRC resolution 5/1, agenda",
+   "year": 2007,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "UN press release SG/SM/11053",
+   "year": 2007,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "UN Watch, UNGA tally 2015 to 2024",
+   "year": 2026,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "hashtags": [
+  "#UnitedNations",
+  "#Israel",
+  "#IsraelFacts"
+ ],
+ "cover": {
+  "bg": "frame",
+  "t": 16.0,
+  "big": "15 vs 11",
+  "text": "How the *UN*|does math",
+  "label": "UN General Assembly, 2025 (UN Watch tally)"
+ },
+ "is_ai_generated": true,
+ "caption_en": "I asked the UN to do some math. It showed its work. 🧮\n\nUN General Assembly, 2025 (UN Watch tally of condemnatory resolutions):\n• Israel: 15\n• The rest of the world, combined: 11 (Russia 6, USA 2, North Korea 1, Iran 1, Myanmar 1)\n• China, Sudan, Venezuela: 0\n\n2015 to 2024: 173 resolutions against Israel, 80 against every other country. One country of 193 got 68.4% of the country-specific resolutions.\n\nBonus: the UN Human Rights Council has 10 permanent agenda items. Only one is about a specific region: Item 7, on Israel. In 2007 UN Secretary-General Ban Ki-moon said he was \"disappointed at the Council's decision to single out only one specific regional item\".\n\nCriticising Israel's government is fair, like any government. The ratio is the point.\n\nIs the UN fair to Israel? Tell me in the comments.\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: UN Watch, UNGA resolutions on Israel vs rest of the world (2024, 2025) and UNGA issue brief (2026); UN Human Rights Council resolution 5/1 (2007); UN press release SG/SM/11053 (20 June 2007).\nPhotos (Wikimedia Commons): UN General Assembly hall, Basil D Soufi (CC BY-SA 3.0); Human Rights Council chamber, US State Department (public domain); Room XX, BriYYZ (CC BY-SA 2.0).\nAI voice (Noam's cloned voice).",
+ "caption_he": "עצרת האו\"ם, 2025: 15 החלטות נגד ישראל, 11 נגד כל שאר העולם ביחד. סין וסודן: אפס. 2015 עד 2024: 173 מול 80. מדינה אחת מתוך 193 קיבלה 68% מההחלטות. ובמועצת זכויות האדם: סעיף קבוע אחד בלבד על אזור מסוים, סעיף 7, על ישראל. לבקר את ממשלת ישראל זה לגיטימי, כמו כל ממשלה. היחס הוא העניין.\n\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}
