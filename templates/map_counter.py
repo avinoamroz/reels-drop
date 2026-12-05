@@ -38,6 +38,10 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
   overlays    [{at, until, text, y, size, pill, cue}]   extra on-screen text not tied to a spoken line (*word* yellow):
               pill: background colour (e.g. "#45A4DD") or omitted for a dark pill; cue: true draws the sky chevron cue below
   brand       {text, show: [[at, until], ...]}   small mark top left (default "Israel Facts", shown on the hook and the loop end)
+  timeline    {at, until, y, x0, x1, ticks: [{year, label}], connect, connect_s}   thin timeline bar (default y 1505) whose
+              marker follows the clock's year; ticks are evenly spaced stops (grey until the clock passes them, then red);
+              a tick with "label" gets a 36 px label under the bar; `connect` (anchor) joins the dots with a sky line and turns
+              them yellow over connect_s s (default 1.4), for the connect-the-dots ending. Needs `clock`.
 """
 import os, sys, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core"))
@@ -193,6 +197,48 @@ def run(S):
             if y0 <= y <= y1 and y1 > y0: return a0 + (a1 - a0) * (y - y0) / (y1 - y0)
         return st[-1][0]
     def AY(it, key="at"): return TY(float(it["year"])) if it.get("year") is not None and CLK else A(it[key])
+    def CY(t):
+        """the clock's (fractional) year at t"""
+        st = CLK["st"]; yr = st[0][1]
+        for k_ in range(len(st)):
+            if t >= st[k_][0]:
+                yr = st[k_][1] if k_ + 1 >= len(st) else st[k_][1] + (st[k_ + 1][1] - st[k_][1]) * min(1.0, (t - st[k_][0]) / max(1e-3, st[k_ + 1][0] - st[k_][0]))
+        return yr
+    TL = D.get("timeline")
+    if TL and CLK:
+        TL = dict(TL, t0=A(TL.get("at"), 0.0), t1=A(TL.get("until"), T.END - 0.6), tc=A(TL["connect"]) if TL.get("connect") is not None else None,
+                  yrs=[float(k_["year"]) for k_ in TL["ticks"]])
+    else: TL = None
+
+    def draw_timeline(cv, t):
+        ta = (1.0 - seg(t, TL["t1"] - 0.3, TL["t1"])) if TL["t0"] <= 0.01 else win(t, TL["t0"] - 0.1, TL["t1"], 0.3, 0.3)
+        if ta <= 0.01: return
+        y = TL.get("y", 1505); x0, x1 = TL.get("x0", 110), TL.get("x1", 970); ys = TL["yrs"]; n = len(ys)
+        xs = [x0 + (x1 - x0) * k_ / max(1, n - 1) for k_ in range(n)]
+        yr = CY(t)
+        if yr <= ys[0]: mx = x0
+        elif yr >= ys[-1]: mx = x1
+        else:
+            k_ = max(j for j in range(n - 1) if ys[j] <= yr); mx = xs[k_] + (xs[k_ + 1] - xs[k_]) * (yr - ys[k_]) / max(1e-6, ys[k_ + 1] - ys[k_])
+        cv.rrect(x0 - 30, y - 30, x1 - x0 + 60, 60, 30, "#0B1730", 0.7 * ta)
+        cv.line([(x0, y), (x1, y)], "#9FB0C8", 4, 0.55 * ta)
+        cv.line([(x0, y), (mx, y)], RED, 6, 0.9 * ta)
+        cu = seg(t, TL["tc"], TL["tc"] + float(TL.get("connect_s", 1.4)), lambda u: u) if TL["tc"] is not None else 0.0
+        if cu > 0:
+            sub, _ = _poly_cut([(x_, y - 0.0) for x_ in xs], cu)
+            if len(sub) > 1: cv.line(sub, SKY, 8, ta)
+        for k_, (x_, y_r) in enumerate(zip(xs, ys)):
+            passed = yr >= y_r - 1e-6
+            joined = cu > 0 and x_ <= x0 + (x1 - x0) * cu + 1
+            if joined: cv.circ(x_, y, 13, YEL, ta)
+            elif passed: cv.circ(x_, y, 11, RED, ta)
+            else: cv.circ(x_, y, 9, "#9FB0C8", 0.8 * ta)
+            lab = TL["ticks"][k_].get("label")
+            if lab: cv.text(lab, x_, y + 56, 36, "#C9D6EA", ta, bold=False, maxw=260, minsz=36)
+        if cu <= 0:
+            pr = (t * 0.9) % 1.0
+            c_ = cv.c; c_.new_path(); c_.arc(mx, y, 16 + 22 * pr, 0, 2 * math.pi); cv.col(YEL, ta * (1 - pr)); c_.set_line_width(3); c_.stroke(); c_.new_path()
+            cv.circ(mx, y, 16, YEL, ta)
     HL = [(AY(h), A(h.get("until"), T.END), h["code"], h) for h in D.get("highlight", [])]
     ISR_AT = A(D["israel_at"]) if D.get("israel_at") is not None else None
     PINS = [dict(p, t0=A(p["at"]), t1=A(p.get("until"), T.END - 0.6)) for p in D.get("pins", [])]
@@ -387,6 +433,7 @@ def run(S):
                 ky = CLK.get("y", 470); ks = CLK.get("size", 170)
                 if CLK.get("label"): cv.text(CLK["label"], 540, ky - ks * 0.62, 44, "#C9D6EA", ka, maxw=900)
                 cv.text(ytxt, 540, ky, ks, YEL if CLK.get("color", "yellow") == "yellow" else WHITE, ka, maxw=1000)
+        if TL: draw_timeline(cv, t)
         for b in BARS:
             ba = win(t, b["t0"] - 0.1, b["t1"], 0.4, 0.4)
             if ba > 0.01:
