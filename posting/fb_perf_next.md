@@ -49,3 +49,5 @@ FB1 list runs succeed in Make (status SUCCESS, 4 ops) but nothing new lands on w
 (queue 1068 of 5336, hook enabled). Graph GET with the user token cannot list page videos (empty data, or "Page access token required").
 So the spacing guard and post-publish verification cannot run. Runs post nothing until results land on 2850117 again.
 Still the case on 5 Dec 2026, 09:38 Israel: FB1 list execution a9c95a78 SUCCESS (4 ops), nothing new on 2850117 (latest item still 2 Dec 13:41 UTC). Posted nothing.
+5 Dec 2026, 12:37 Israel: same. FB1 list execution 0ac4d116 SUCCESS, nothing on 2850117. Likely cause from the FB1 blueprint: the list branch starts with a data store search for a `meta_token` record with continueWhenNoRes=false, so if that record is gone the run ends silently as SUCCESS (an expired token would fail at the HTTP step instead). Not inspected (data store is off limits). Noam was notified once on 5 Dec 12:40; later runs should not notify again for this issue.
+Note: the FB1 publish branch uses connection 4787335, not 653317.
