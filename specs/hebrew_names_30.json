@@ -10,7 +10,8 @@
  },
  "voice": {
   "tempo": 1.1,
-  "gap": 0.15
+  "gap": 0.15,
+  "file": "voice/hebrew_names_30_v2.wav"
  },
  "lines": [
   {
@@ -30,20 +31,80 @@
    "gap": 0.1
   },
   {
-   "say": "See the ending? El. In Hebrew, El means God.",
-   "gap": 4.6
+   "say": "See the ending? El means God.",
+   "gap": 0.12
+  },
+  {
+   "say": "Gabriel: God is my strong man.",
+   "gap": 0.12
+  },
+  {
+   "say": "Raphael: God heals.",
+   "gap": 0.12
+  },
+  {
+   "say": "Daniel: God is my judge.",
+   "gap": 0.12
+  },
+  {
+   "say": "Samuel: name of God.",
+   "gap": 0.29
+  },
+  {
+   "say": "Elijah: my God is Yahweh.",
+   "gap": 0.12
+  },
+  {
+   "say": "Elizabeth: my God is an oath.",
+   "gap": 0.12
   },
   {
    "say": "These hide Yahweh, God's name.",
-   "gap": 2.2
+   "gap": 0.12
+  },
+  {
+   "say": "John: Yahweh is gracious.",
+   "gap": 0.12
+  },
+  {
+   "say": "Matthew: gift of God.",
+   "gap": 0.12
+  },
+  {
+   "say": "Joshua: Yahweh is salvation.",
+   "gap": 0.12
   },
   {
    "say": "The rest? Very literal.",
-   "gap": 6.5
+   "gap": 0.12
+  },
+  {
+   "say": "Benjamin: son of the right hand.",
+   "gap": 0.12
+  },
+  {
+   "say": "Joseph: he will add.",
+   "gap": 0.15
+  },
+  {
+   "say": "Jacob: holder of the heel.",
+   "gap": 0.12
+  },
+  {
+   "say": "David: beloved.",
+   "gap": 0.43
+  },
+  {
+   "say": "Hannah: grace.",
+   "gap": 0.24
+  },
+  {
+   "say": "Sarah: princess.",
+   "gap": 0.12
   },
   {
    "say": "Caleb means dog.",
-   "gap": 1.2
+   "gap": 0.34
   },
   {
    "say": "Noah means rest.",
@@ -52,7 +113,7 @@
   {
    "say": "Hebrew is so ancient, the names you use every day come from the Bible.",
    "screen": "The names you use daily come from the *Bible*",
-   "until": "L9e+0.2",
+   "until": "L24e+0.2",
    "gap": 0.12
   },
   {
@@ -85,6 +146,444 @@
  },
  "data": {
   "mark": "Israel Facts",
+  "grid": {
+   "at": 0.6,
+   "flip_at": "L1:fifty+0.3",
+   "until": "L2",
+   "label": "*53* of *200* are Hebrew"
+  },
+  "people": {
+   "at": "L2",
+   "until": "L3-0.1",
+   "n": 150,
+   "hl": 40,
+   "label": "About *40* of the 150 people you know *(est.)*"
+  },
+  "montage": {
+   "at": "L3:michael",
+   "until": "L23e+0.45",
+   "counter_label": "Hebrew names you already know"
+  },
+  "groups": [
+   {
+    "from": 0,
+    "to": 6,
+    "text": "*-EL* = God",
+    "he": "אל"
+   },
+   {
+    "from": 7,
+    "to": 9,
+    "text": "*YAH* = God's name",
+    "he": "יה"
+   }
+  ],
+  "photos": [
+   {
+    "cards": [
+     1,
+     2
+    ],
+    "file": "templates/photos/hebrew_names_no1/hn_gabriel.jpg",
+    "credit": "The Annunciation, Fra Angelico, public domain",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.3
+   },
+   {
+    "cards": [
+     5,
+     5
+    ],
+    "file": "templates/photos/hebrew_names_no1/hn_elijah.jpg",
+    "credit": "Elijah Fed by the Raven, Savoldo, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "cards": [
+     17,
+     17
+    ],
+    "file": "templates/photos/hebrew_names_no1/hn_noah_hicks.jpg",
+    "credit": "Noah's Ark, Edward Hicks, 1846, CC0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.32
+   },
+   {
+    "at": "L24-0.1",
+    "until": "L24e+0.1",
+    "file": "templates/photos/hebrew_names_no1/hn_isaiah.jpg",
+    "credit": "Shrine of the Book, Jerusalem: deror_avi, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.15
+    ],
+    "dim": 0.34
+   },
+   {
+    "at": "L27",
+    "until": "L27e+0.1",
+    "file": "templates/photos/hebrew_names_no1/hn_tlv_sign.jpg",
+    "credit": "Tel Aviv street sign: Korenn, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.3
+   }
+  ],
+  "balance": {
+   "at": "L25",
+   "until": "L25e+0.2",
+   "title": "Shared by *Jews, Christians and Muslims*",
+   "rows": [
+    [
+     "Michael",
+     "Mikhail",
+     "L25:share"
+    ],
+    [
+     "Gabriel",
+     "Jibril",
+     "L25:share+0.4"
+    ],
+    [
+     "David",
+     "Dawud",
+     "L25:share+0.8"
+    ],
+    [
+     "Joseph",
+     "Yusuf",
+     "L25:share+1.2"
+    ]
+   ]
+  },
+  "ask": {
+   "at": "L26",
+   "until": "L26e+0.2",
+   "text": "What does *your* name mean?",
+   "pill": "Tell me below"
+  },
+  "dots": {
+   "at": "L27",
+   "until": "L29e+0.2",
+   "nodes": [
+    [
+     "Your name",
+     "L27:your"
+    ],
+    [
+     "Hebrew",
+     "L27:hebrew"
+    ],
+    [
+     "The Bible",
+     "L28:scattered"
+    ],
+    [
+     "Israel",
+     "L28:israel's"
+    ],
+    [
+     "You",
+     "L28:advocate"
+    ]
+   ],
+   "text": "We connect the *dots.*",
+   "text_at": "L28:connect",
+   "sub": "Follow *@noamroz__*",
+   "sub_at": "L29"
+  },
+  "hook_back": "L30",
+  "slot": {
+   "x": 20,
+   "y": 1480,
+   "w": 430,
+   "h": 440
+  },
+  "slot_phases": [
+   [
+    0,
+    "L1"
+   ],
+   [
+    "L24",
+    "END"
+   ]
+  ],
+  "cards": [
+   {
+    "en": "Micha*el*",
+    "he": [
+     [
+      "מיכ",
+      0
+     ],
+     [
+      "אל",
+      1
+     ]
+    ],
+    "mean": "who is like God?",
+    "at": "L3:michael"
+   },
+   {
+    "en": "Gabri*el*",
+    "he": [
+     [
+      "גברי",
+      0
+     ],
+     [
+      "אל",
+      1
+     ]
+    ],
+    "mean": "God is my strong man",
+    "at": "L5"
+   },
+   {
+    "en": "Rapha*el*",
+    "he": [
+     [
+      "רפ",
+      0
+     ],
+     [
+      "אל",
+      1
+     ]
+    ],
+    "mean": "God heals",
+    "at": "L6"
+   },
+   {
+    "en": "Dani*el*",
+    "he": [
+     [
+      "דני",
+      0
+     ],
+     [
+      "אל",
+      1
+     ]
+    ],
+    "mean": "God is my judge",
+    "at": "L7"
+   },
+   {
+    "en": "Samu*el*",
+    "he": [
+     [
+      "שמו",
+      0
+     ],
+     [
+      "אל",
+      1
+     ]
+    ],
+    "mean": "name of God",
+    "at": "L8"
+   },
+   {
+    "en": "*El*ijah",
+    "he": [
+     [
+      "אל",
+      1
+     ],
+     [
+      "יהו",
+      0
+     ]
+    ],
+    "mean": "my God is Yahweh",
+    "at": "L9"
+   },
+   {
+    "en": "*El*izabeth",
+    "he": [
+     [
+      "אל",
+      1
+     ],
+     [
+      "ישבע",
+      0
+     ]
+    ],
+    "mean": "my God is an oath",
+    "at": "L10"
+   },
+   {
+    "en": "*Jo*hn",
+    "he": [
+     [
+      "יו",
+      1
+     ],
+     [
+      "חנן",
+      0
+     ]
+    ],
+    "mean": "Yahweh is gracious",
+    "at": "L11"
+   },
+   {
+    "en": "Matthew",
+    "he": [
+     [
+      "מתת",
+      0
+     ],
+     [
+      "יהו",
+      1
+     ]
+    ],
+    "mean": "gift of God",
+    "at": "L13"
+   },
+   {
+    "en": "*Jo*shua",
+    "he": [
+     [
+      "יהו",
+      1
+     ],
+     [
+      "שע",
+      0
+     ]
+    ],
+    "mean": "Yahweh is salvation",
+    "at": "L14"
+   },
+   {
+    "en": "Benjamin",
+    "he": [
+     [
+      "בנימין",
+      0
+     ]
+    ],
+    "mean": "son of the right hand",
+    "at": "L15"
+   },
+   {
+    "en": "Joseph",
+    "he": [
+     [
+      "יוסף",
+      0
+     ]
+    ],
+    "mean": "he will add",
+    "at": "L17"
+   },
+   {
+    "en": "Jacob",
+    "he": [
+     [
+      "יעקב",
+      0
+     ]
+    ],
+    "mean": "holder of the heel",
+    "sub": "James comes from it too",
+    "at": "L18"
+   },
+   {
+    "en": "David",
+    "he": [
+     [
+      "דוד",
+      0
+     ]
+    ],
+    "mean": "beloved",
+    "at": "L19"
+   },
+   {
+    "en": "Hannah",
+    "he": [
+     [
+      "חנה",
+      0
+     ]
+    ],
+    "mean": "grace",
+    "sub": "Anna too",
+    "at": "L20"
+   },
+   {
+    "en": "Sarah",
+    "he": [
+     [
+      "שרה",
+      0
+     ]
+    ],
+    "mean": "princess",
+    "at": "L21"
+   },
+   {
+    "en": "Caleb",
+    "he": [
+     [
+      "כלב",
+      0
+     ]
+    ],
+    "mean": "dog",
+    "at": "L22",
+    "sub": "Hebrew \"kelev\" = dog"
+   },
+   {
+    "en": "Noah",
+    "he": [
+     [
+      "נח",
+      0
+     ]
+    ],
+    "mean": "rest",
+    "at": "L23"
+   }
+  ],
   "top": {
    "boys": [
     [
@@ -890,578 +1389,7 @@
      0
     ]
    ]
-  },
-  "grid": {
-   "at": 0.6,
-   "flip_at": "L1:fifty+0.3",
-   "until": "L2",
-   "label": "*53* of *200* are Hebrew"
-  },
-  "people": {
-   "at": "L2",
-   "until": "L3-0.1",
-   "n": 150,
-   "hl": 40,
-   "label": "About *40* of the 150 people you know *(est.)*"
-  },
-  "montage": {
-   "at": "L3:michael",
-   "until": "L8e+0.45",
-   "counter_label": "Hebrew names you already know"
-  },
-  "cards": [
-   {
-    "en": "Micha*el*",
-    "he": [
-     [
-      "מיכ",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "who is like God?",
-    "at": "L3:michael"
-   },
-   {
-    "en": "Gabri*el*",
-    "he": [
-     [
-      "גברי",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "God is my strong man",
-    "at": "L4"
-   },
-   {
-    "en": "Rapha*el*",
-    "he": [
-     [
-      "רפ",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "God heals"
-   },
-   {
-    "en": "Dani*el*",
-    "he": [
-     [
-      "דני",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "God is my judge"
-   },
-   {
-    "en": "Samu*el*",
-    "he": [
-     [
-      "שמו",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "name of God"
-   },
-   {
-    "en": "Nathani*el*",
-    "he": [
-     [
-      "נתנ",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "God has given"
-   },
-   {
-    "en": "Ezeki*el*",
-    "he": [
-     [
-      "יחזק",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "God will strengthen"
-   },
-   {
-    "en": "Jo*el*",
-    "he": [
-     [
-      "יו",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "Yahweh is God"
-   },
-   {
-    "en": "Isra*el*",
-    "he": [
-     [
-      "ישר",
-      0
-     ],
-     [
-      "אל",
-      1
-     ]
-    ],
-    "mean": "God contends"
-   },
-   {
-    "en": "*El*ijah",
-    "he": [
-     [
-      "אל",
-      1
-     ],
-     [
-      "יהו",
-      0
-     ]
-    ],
-    "mean": "my God is Yahweh"
-   },
-   {
-    "en": "*El*izabeth",
-    "he": [
-     [
-      "אל",
-      1
-     ],
-     [
-      "ישבע",
-      0
-     ]
-    ],
-    "mean": "my God is an oath"
-   },
-   {
-    "en": "*Jo*hn",
-    "he": [
-     [
-      "יו",
-      1
-     ],
-     [
-      "חנן",
-      0
-     ]
-    ],
-    "mean": "Yahweh is gracious",
-    "at": "L5"
-   },
-   {
-    "en": "*Jo*nathan",
-    "he": [
-     [
-      "יהו",
-      1
-     ],
-     [
-      "נתן",
-      0
-     ]
-    ],
-    "mean": "Yahweh has given"
-   },
-   {
-    "en": "Matthew",
-    "he": [
-     [
-      "מתת",
-      0
-     ],
-     [
-      "יהו",
-      1
-     ]
-    ],
-    "mean": "gift of God"
-   },
-   {
-    "en": "*Jo*shua",
-    "he": [
-     [
-      "יהו",
-      1
-     ],
-     [
-      "שע",
-      0
-     ]
-    ],
-    "mean": "Yahweh is salvation"
-   },
-   {
-    "en": "Jeremi*ah*",
-    "he": [
-     [
-      "ירמ",
-      0
-     ],
-     [
-      "יהו",
-      1
-     ]
-    ],
-    "mean": "Yahweh will exalt"
-   },
-   {
-    "en": "Benjamin",
-    "he": [
-     [
-      "בנימין",
-      0
-     ]
-    ],
-    "mean": "son of the right hand",
-    "at": "L6"
-   },
-   {
-    "en": "Joseph",
-    "he": [
-     [
-      "יוסף",
-      0
-     ]
-    ],
-    "mean": "he will add"
-   },
-   {
-    "en": "Jacob",
-    "he": [
-     [
-      "יעקב",
-      0
-     ]
-    ],
-    "mean": "holder of the heel",
-    "sub": "James comes from it too"
-   },
-   {
-    "en": "David",
-    "he": [
-     [
-      "דוד",
-      0
-     ]
-    ],
-    "mean": "beloved"
-   },
-   {
-    "en": "Eve",
-    "he": [
-     [
-      "חוה",
-      0
-     ]
-    ],
-    "mean": "to breathe"
-   },
-   {
-    "en": "Hannah",
-    "he": [
-     [
-      "חנה",
-      0
-     ]
-    ],
-    "mean": "grace",
-    "sub": "Anna too"
-   },
-   {
-    "en": "Sarah",
-    "he": [
-     [
-      "שרה",
-      0
-     ]
-    ],
-    "mean": "princess"
-   },
-   {
-    "en": "Abigail",
-    "he": [
-     [
-      "אביגיל",
-      0
-     ]
-    ],
-    "mean": "my father is joy"
-   },
-   {
-    "en": "Naomi",
-    "he": [
-     [
-      "נעמי",
-      0
-     ]
-    ],
-    "mean": "my pleasantness"
-   },
-   {
-    "en": "Isaac",
-    "he": [
-     [
-      "יצחק",
-      0
-     ]
-    ],
-    "mean": "he will laugh"
-   },
-   {
-    "en": "Caleb",
-    "he": [
-     [
-      "כלב",
-      0
-     ]
-    ],
-    "mean": "dog",
-    "at": "L7",
-    "sub": "Hebrew \"kelev\" = dog"
-   },
-   {
-    "en": "Rachel",
-    "he": [
-     [
-      "רחל",
-      0
-     ]
-    ],
-    "mean": "ewe",
-    "sub": "a female sheep"
-   },
-   {
-    "en": "Deborah",
-    "he": [
-     [
-      "דבורה",
-      0
-     ]
-    ],
-    "mean": "bee"
-   },
-   {
-    "en": "Noah",
-    "he": [
-     [
-      "נח",
-      0
-     ]
-    ],
-    "mean": "rest",
-    "at": "L8"
-   }
-  ],
-  "groups": [
-   {
-    "from": 0,
-    "to": 10,
-    "text": "*-EL* = God",
-    "he": "אל"
-   },
-   {
-    "from": 11,
-    "to": 15,
-    "text": "*YAH* = God's name",
-    "he": "יה"
-   }
-  ],
-  "photos": [
-   {
-    "cards": [
-     1,
-     2
-    ],
-    "file": "templates/photos/hebrew_names_no1/hn_gabriel.jpg",
-    "credit": "The Annunciation, Fra Angelico, public domain",
-    "kb": [
-     0.5,
-     0.4,
-     1.0,
-     0.5,
-     0.45,
-     1.12
-    ],
-    "dim": 0.3
-   },
-   {
-    "cards": [
-     9,
-     9
-    ],
-    "file": "templates/photos/hebrew_names_no1/hn_elijah.jpg",
-    "credit": "Elijah Fed by the Raven, Savoldo, public domain",
-    "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.5,
-     1.1
-    ],
-    "dim": 0.3
-   },
-   {
-    "cards": [
-     29,
-     29
-    ],
-    "file": "templates/photos/hebrew_names_no1/hn_noah_hicks.jpg",
-    "credit": "Noah's Ark, Edward Hicks, 1846, CC0",
-    "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.45,
-     1.12
-    ],
-    "dim": 0.32
-   },
-   {
-    "at": "L9-0.1",
-    "until": "L9e+0.1",
-    "file": "templates/photos/hebrew_names_no1/hn_isaiah.jpg",
-    "credit": "Shrine of the Book, Jerusalem: deror_avi, CC BY-SA 3.0",
-    "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.5,
-     1.15
-    ],
-    "dim": 0.34
-   },
-   {
-    "at": "L12",
-    "until": "L12e+0.1",
-    "file": "templates/photos/hebrew_names_no1/hn_tlv_sign.jpg",
-    "credit": "Tel Aviv street sign: Korenn, CC BY-SA 4.0",
-    "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.5,
-     1.12
-    ],
-    "dim": 0.3
-   }
-  ],
-  "balance": {
-   "at": "L10",
-   "until": "L10e+0.2",
-   "title": "Shared by *Jews, Christians and Muslims*",
-   "rows": [
-    [
-     "Michael",
-     "Mikhail",
-     "L10:share"
-    ],
-    [
-     "Gabriel",
-     "Jibril",
-     "L10:share+0.4"
-    ],
-    [
-     "David",
-     "Dawud",
-     "L10:share+0.8"
-    ],
-    [
-     "Joseph",
-     "Yusuf",
-     "L10:share+1.2"
-    ]
-   ]
-  },
-  "ask": {
-   "at": "L11",
-   "until": "L11e+0.2",
-   "text": "What does *your* name mean?",
-   "pill": "Tell me below"
-  },
-  "dots": {
-   "at": "L12",
-   "until": "L14e+0.2",
-   "nodes": [
-    [
-     "Your name",
-     "L12:your"
-    ],
-    [
-     "Hebrew",
-     "L12:hebrew"
-    ],
-    [
-     "The Bible",
-     "L13:scattered"
-    ],
-    [
-     "Israel",
-     "L13:israel's"
-    ],
-    [
-     "You",
-     "L13:advocate"
-    ]
-   ],
-   "text": "We connect the *dots.*",
-   "text_at": "L13:connect",
-   "sub": "Follow *@noamroz__*",
-   "sub_at": "L14"
-  },
-  "hook_back": "L15",
-  "slot": {
-   "x": 20,
-   "y": 1480,
-   "w": 430,
-   "h": 440
-  },
-  "slot_phases": [
-   [
-    0,
-    "L1"
-   ],
-   [
-    "L9",
-    "END"
-   ]
-  ]
+  }
  },
  "sources": [
   {
@@ -1480,13 +1408,13 @@
    "label": "Meanings: Behind the Name (Matthew: Wikipedia)",
    "year": 2026,
    "at": "L3",
-   "until": "L8e+0.4"
+   "until": "L23e+0.4"
   },
   {
    "label": "Arabic and Russian forms: Behind the Name",
    "year": 2026,
-   "at": "L10",
-   "until": "L10e+0.2"
+   "at": "L25",
+   "until": "L25e+0.2"
   }
  ],
  "cover": {
