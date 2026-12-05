@@ -1,0 +1,187 @@
+{
+ "id": "jews_on_the_map",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*3,000* years.|*1* target.",
+ "duration": 80.37,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/jews_on_the_map.mp4",
+  "cover": "covers/jews_on_the_map_cover.jpg",
+  "preview": "previews/jews_on_the_map_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/jews_on_the_map_0.jpg",
+  "1": "out/frames/jews_on_the_map_1.jpg",
+  "3": "out/frames/jews_on_the_map_3.jpg",
+  "last": "out/frames/jews_on_the_map_last.jpg"
+ },
+ "caption_en": "The excuse changed every time. Watch what didn't. 🗺️\n\n586 BCE: Babylon destroys Jerusalem. Exile.\n70 CE: Rome destroys the Second Temple.\n1096: Crusaders massacre the Jews of Speyer, Worms and Mainz, \"the murderers of Christ\".\n1290: England expels all its Jews. France: 1306 and 1394.\n1349: the Black Death. Jews accused of poisoning the wells.\n1492: Spain's Alhambra Decree: Jews \"subvert\" Christians. Portugal, 1497. Refuge: Ottoman Empire, North Africa, Amsterdam.\n1881: Russian pogroms after false rumours blamed Jews for the Tsar's murder. About 2 million leave, mostly for the US (YIVO).\n1939 to 1945: the Holocaust. 6 million murdered (USHMM, US Holocaust Memorial Museum).\n1948 to 1972: about 820,000 Jews leave Arab countries, 586,000 to Israel (Jewish Virtual Library).\nUSSR: \"rootless cosmopolitans\". 1989 to 2006: about 979,000 to Israel (Mark Tolts).\n7 Oct 2023: HAMAS (Islamic Resistance Movement) kills about 1,200 in Israel (Israeli government) and calls it \"resistance\".\n\nNot every century, not every country. But again and again, somewhere.\n\nWhich excuse did you not know? 👇\n\nSources: Britannica, Jewish Virtual Library, UK National Archives, YIVO, USHMM, Tolts.\nImages: Arch of Titus (PD); Li Muisis chronicle, 1350 (PD); Emilio Sala, 1889 (PD); Ellis Island, 1904, LOC (PD); Fritz Cohen, GPO (PD); Tsvika Israeli, GPO (CC BY-SA 3.0); Oren Rozen (CC BY-SA 4.0).\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "התירוץ משתנה. המטרה לא.\nבבל, רומא, מסעי הצלב (״רצחו את ישו״), גירוש אנגליה וצרפת (״ריבית״), המוות השחור (״הרעילו את הבארות״), גירוש ספרד, הפוגרומים ברוסיה (״רצחו את הצאר״), השואה (6 מיליון), ארצות ערב (כ-820,000), ברית המועצות, ו-7 באוקטובר (כ-1,200 נרצחו).\nלא בכל מאה, לא בכל מדינה. אבל שוב ושוב, איפשהו.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#Antisemitism",
+  "#Jewish"
+ ],
+ "sources": [
+  {
+   "label": "Britannica: Babylonian Exile; Siege of Jerusalem",
+   "year": "586 BCE, 70 CE",
+   "at": "L1",
+   "until": "L2e",
+   "y": 1405
+  },
+  {
+   "label": "Jewish Virtual Library: The Crusades",
+   "year": 1096,
+   "at": "L3",
+   "until": "L3e",
+   "y": 1405
+  },
+  {
+   "label": "UK National Archives: Jews in England",
+   "year": 1290,
+   "at": "L4",
+   "until": "L4e",
+   "y": 1405
+  },
+  {
+   "label": "Jewish Virtual Library: The Black Death",
+   "year": 1349,
+   "at": "L5",
+   "until": "L5e",
+   "y": 1405
+  },
+  {
+   "label": "Alhambra Decree, 31 March",
+   "year": 1492,
+   "at": "L6",
+   "until": "L6e",
+   "y": 1405
+  },
+  {
+   "label": "Britannica: Pogrom",
+   "year": 1881,
+   "at": "L7",
+   "until": "L7e",
+   "y": 1405
+  },
+  {
+   "label": "HAMAS's own term for the attack",
+   "year": 2024,
+   "at": "END+5"
+  }
+ ],
+ "transcript": {
+  "score": 0.97,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Three thousand years. One target.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "586 BCE. Babylon burns Jerusalem. Exile.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "70 CE. Rome burns the Temple. Exile again.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "1096. Crusaders massacre the Jews of the Rhine. Excuse: they killed Jesus.",
+    "score": 0.938,
+    "flag": "ok"
+   },
+   {
+    "line": "1290. England expels every Jew. France follows. Excuse: usury.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "1349. The Black Death. Excuse: they poisoned the wells.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "1492. Spain expels them. Excuse: they subvert Christians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "1881. Russian pogroms. Excuse: they killed the Tsar.",
+    "score": 0.929,
+    "flag": "ok"
+   },
+   {
+    "line": "About two million flee, most of them to America.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "1939. The excuse is race. Six million murdered.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "1948. Arab states. Excuse: Zionists. About 820,000 Jews leave.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Soviet Union. Excuse: rootless cosmopolitans. Nearly a million come to Israel.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "October 7, 2023. HAMAS calls it resistance. About 1,200 killed.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Not every century, not every country. But somewhere, again and again.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The excuse changes. The target doesn't.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every one of these is a dot. Here we connect them.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow to connect the next dot.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Because it's been",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "3,000 meters, 1 target, 586 BCE, Babylon burns Jerusalem, exile, 70 CE, Rome burns the temple, exile again, 1096, Crusaders massacre the Jews of the Rhine, excuse, they kill Jesus, 1290, England expels every Jew, France follows, excuse, usury, 1349, the Black Death, excuse, They poisoned the wells, 1492. Spain expels them, excuse. They subvert Christians, 1881. Russian pogroms, excuse. They kill Dazar, about 2 million flee, most of them to America, 1939. The excuses race, 6 million murdered, 1948. Arab states, excuse. Zionists, about 820,000 Jews leave, Soviet Union, excuse. countless cosmopolitans. Nearly a million come to Israel. October 7, 2023. Hamas calls it resistance. About 1,200 killed. Not every century. Not every country. But somewhere, again and again, the excuse changes. The target doesn't. Every one of these is a dot. Here we connect them. Follow to connect the next dot, because it's been.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "body_s": 80.36,
+ "opener": null,
+ "mix": {
+  "lufs": -16.3,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 123.8
+}
