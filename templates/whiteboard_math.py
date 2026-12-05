@@ -41,6 +41,18 @@ data keys:
   squeak_db     marker squeak level (default -21)
   sfx           [{at, kind, db, shift}] extra sound cues: common SFX (buzz, ding, pop...) or "applause:<dur>" (synth, licence-free)
   Two speakers: a spec line can set "voice_id" (another Cartesia voice), see specs/thats_why_un.json
+  GRID MODE (5 Dec 2026, specs/double_standard_101.json, Noam's own whiteboard table):
+  grid          {title: {text, y, size, color, underline}, draw_at, cols: [{text, x, at}], head_y, head_size,
+                 rows: [{text: [line, ...], y, at}], label_x, label_size, lines_y: [...], line_x: [x0, x1],
+                 cells: [{row, col, kind: "x" | "tick" | "ticks", at, color, r}], boxes: [{col | row, at, color}],
+                 erase_at}. A hand-drawn table: rules drawn from draw_at, headers and row labels written on their
+                 anchors, X and ticks drawn on the beat with squeaks; boxes = red box round a whole column/row.
+                 The title stays on the board all reel (frame 0 and the loop frame match).
+  scrawls       [{text, x, y, at, until, size, color, rot, dur}] free handwriting anywhere (notes like "Resistance").
+  stickies      [{at, until, x, y, w, rot, lines: [{text, size, color}]}] yellow sticky notes slapped on the board.
+  tag           {text, color} persistent pill top right (e.g. "SATIRE").
+  speakers      {"<voice_id>": "PROFESSOR", "default": "NOAM"} speaker pill above the subtitles; speaker_colors same keys.
+  cam           [{at, z, cx, cy, dur}] camera keys on the board layer (zoom z around cx, cy; eased over dur).
 Example: specs/whiteboard_un_math.json
 """
 import os, sys, math, re
@@ -301,6 +313,71 @@ def run(S):
         pc = pc.rotate(float(p.get("rot", (-3 if k % 2 else 3))), resample=Image.BICUBIC, expand=True)
         PH.append(dict(img=np.asarray(pc), t0=A(p["at"]), t1=A(p.get("until"), A(p["at"]) + 2.5),
                        x=float(p.get("x", B["x"] + B["w"] - 260)), y=float(p.get("y", B["y"] + 330))))
+    # ---------------- grid mode
+    G = D.get("grid"); GI = {}
+    if G:
+        gsz = max(64, int(G.get("head_size", 84))); lsz = max(64, int(G.get("label_size", 72)))
+        GI["t_draw"] = A(G.get("draw_at"), 0.15)
+        GI["erase"] = G.get("erase_at")
+        GI["lines"] = [dict(y=float(y), x0=float((G.get("line_x") or [80, 1010])[0]), x1=float((G.get("line_x") or [80, 1010])[1]),
+                            t0=GI["t_draw"] + 0.28 * k) for k, y in enumerate(G.get("lines_y", []))]
+        GI["texts"] = []; sd = 600
+        if G.get("title"):
+            tt_ = G["title"]; sd += 1
+            GI["title"] = dict(img=hand_img(tt_["text"], max(64, int(tt_.get("size", 84))), tt_.get("color", "navy"), sd),
+                               y=float(tt_.get("y", B["y"] + 85)), ul=tt_.get("underline", "red"))
+        for k, c in enumerate(G.get("cols", [])):
+            sd += 1; GI["texts"].append(dict(img=hand_img(c["text"], gsz, c.get("color", "navy"), sd), cx=float(c["x"]),
+                                             cy=float(G.get("head_y", 620)), t0=A(c.get("at"), GI["t_draw"] + 0.2 + 0.4 * k), dur=0.5, seed=sd))
+        for r in G.get("rows", []):
+            txts = r["text"] if isinstance(r["text"], list) else [r["text"]]; n_ = len(txts); t_r = A(r.get("at"), GI["t_draw"])
+            for j, tx in enumerate(txts):
+                sd += 1; im = hand_img(tx, lsz, r.get("color", "navy"), sd)
+                cy_ = float(r["y"]) + (j - (n_ - 1) / 2) * lsz * 1.05
+                GI["texts"].append(dict(img=im, cx=float(G.get("label_x", 85)) + im.shape[1] / 2, cy=cy_, t0=t_r + 0.45 * j, dur=0.45, seed=sd))
+        cxs = [float(c["x"]) for c in G.get("cols", [])]; rys = [float(r["y"]) for r in G.get("rows", [])]
+        GI["cells"] = [dict(cx=cxs[c["col"]], cy=rys[c["row"]], kind=c.get("kind", "x"), t0=A(c["at"]), col=c.get("color", "#1F66CC"),
+                            r=float(c.get("r", G.get("mark_r", 62)))) for c in G.get("cells", [])]
+        ly = sorted(float(y) for y in G.get("lines_y", []))
+        GI["boxes"] = []
+        for b in G.get("boxes", []):
+            if "col" in b:
+                x0, x1 = cxs[b["col"]] - 130, cxs[b["col"]] + 130; y0, y1 = (ly[0] - 150 if ly else 560), (ly[-1] + 10 if ly else 1150)
+            else:
+                x0, x1 = float(G.get("label_x", 85)) - 15, (ly and float((G.get("line_x") or [80, 1010])[1]) or 1010); y0, y1 = rys[b["row"]] - 100, rys[b["row"]] + 100
+            GI["boxes"].append(dict(x0=x0, y0=y0, x1=x1, y1=y1, t0=A(b["at"]), col=b.get("color", "#D63031")))
+    SCR = []
+    for k, s_ in enumerate(D.get("scrawls", [])):
+        im = hand_img(s_["text"], max(64, int(s_.get("size", 64))), s_.get("color", "blue"), 700 + k)
+        if s_.get("rot"): im = np.asarray(Image.fromarray(im).rotate(float(s_["rot"]), resample=Image.BICUBIC, expand=True))
+        nch = len(s_["text"].replace("*", ""))
+        t0_ = A(s_["at"]); SCR.append(dict(img=im, cx=float(s_["x"]), cy=float(s_["y"]), t0=t0_, t1=t0_ + float(s_.get("dur", min(1.3, max(0.4, 0.05 * nch)))),
+                                           until=A(s_.get("until"), 1e9) if s_.get("until") is not None else None, seed=700 + k))
+    STK = []
+    for k, st in enumerate(D.get("stickies", [])):
+        w_ = int(st.get("w", 460)); ims = []
+        for j, ln in enumerate(st["lines"]):
+            im = hand_img(ln["text"], max(64, int(ln.get("size", 64))), ln.get("color", "navy"), 800 + 10 * k + j)
+            if im.shape[1] > w_ - 40:
+                import cv2 as _c; kk = (w_ - 40) / im.shape[1]
+                im = _c.resize(im, (int(im.shape[1] * kk), int(im.shape[0] * kk)), interpolation=_c.INTER_AREA)
+            ims.append(im)
+        h_ = int(sum(i.shape[0] for i in ims) + 22 * (len(ims) - 1) + 70)
+        card = Image.new("RGBA", (w_ + 40, h_ + 40), (0, 0, 0, 0)); dc = ImageDraw.Draw(card)
+        dc.rectangle([26, 30, w_ + 30, h_ + 34], fill=(0, 0, 0, 55))                              # shadow
+        dc.rectangle([14, 14, w_ + 14, h_ + 14], fill=(255, 226, 92, 255))                        # sticky
+        dc.rectangle([14, 14, w_ + 14, 48], fill=(246, 210, 70, 255))                             # glue strip
+        yk = 14 + 40
+        for im in ims:
+            pim = Image.fromarray(im); card.alpha_composite(pim, (int(14 + (w_ - im.shape[1]) / 2), int(yk))); yk += im.shape[0] + 22
+        card = card.rotate(float(st.get("rot", 3 if k % 2 else -3)), resample=Image.BICUBIC, expand=True)
+        STK.append(dict(img=np.asarray(card), x=float(st["x"]), y=float(st["y"]), t0=A(st["at"]), t1=A(st.get("until"), A(st["at"]) + 3)))
+    CAM = [dict(t=A(c["at"]), z=float(c.get("z", 1.0)), cx=float(c.get("cx", 540)), cy=float(c.get("cy", 960)), dur=float(c.get("dur", 0.6)))
+           for c in D.get("cam", [])]
+    SPK = D.get("speakers") or {}; SPC = D.get("speaker_colors") or {}
+    SAYL = [L for L in S["lines"] if L.get("say", "").strip()]
+    LSPK = [(T.S(i), T.E(i), SPK.get(L.get("voice_id") or "default"), SPC.get(L.get("voice_id") or "default", "#45A4DD")) for i, L in enumerate(SAYL)]
+    TAG = D.get("tag")
     CH = sub_chunks(T, S.get("subs_replace")); SUBY = D.get("subs_y", 1600)
     CAP = D.get("caption") or S.get("hook", "").replace("|", " ")
     MARK = D.get("mark", "Israel Facts"); MY = D.get("mark_y", 150)
@@ -400,6 +477,51 @@ def run(S):
             if DT["sub_img"] is not None:
                 p2 = seg(t, DT["t0"] + 2.0, DT["t0"] + 2.9, _lin)
                 cv.image(reveal(DT["sub_img"], p2), bx + bw / 2, by + 720, min(1.0, (bw - 100) / DT["sub_img"].shape[1]), a)
+        if G:
+            g_er = A(GI["erase"]) if GI["erase"] is not None else ((DT["t0"] - 0.8) if DT else LOOP - 0.8)
+            ga = wipe_alpha(t, g_er) if t >= g_er else 1.0
+            if "title" in GI:     # the course title: on the board all reel
+                ti = GI["title"]; cv.image(ti["img"], bx + bw / 2, ti["y"], 1.0, 1.0)
+                if ti["ul"]:
+                    xl = bx + bw / 2 - ti["img"].shape[1] / 2; yb = ti["y"] + ti["img"].shape[0] / 2 + 4
+                    hand_line(cv, xl, yb, xl + ti["img"].shape[1], yb - 5, 1.0, RED_ if ti["ul"] == "red" else ti["ul"], 7, 1.0)
+            if ga > 0.01 and t >= GI["t_draw"] - 0.05:
+                for ln in GI["lines"]:
+                    q = seg(t, ln["t0"], ln["t0"] + 0.45, _lin)
+                    if q > 0: hand_line(cv, ln["x0"], ln["y"], ln["x1"], ln["y"] + 10, q, "#1F66CC", 6, ga, bow=-6)
+                for tx in GI["texts"]:
+                    if t < tx["t0"]: continue
+                    p = seg(t, tx["t0"], tx["t0"] + tx["dur"], _lin); cv.image(reveal(tx["img"], p), tx["cx"], tx["cy"], 1.0, ga)
+                    if 0 < p < 1: marker_pen(cv, tx["cx"] - tx["img"].shape[1] / 2 + p * tx["img"].shape[1], tx["cy"] + 8, "#163261", ga)
+                for c in GI["cells"]:
+                    if t < c["t0"]: continue
+                    q = seg(t, c["t0"], c["t0"] + 0.45, _lin); r = c["r"]; x, y = c["cx"], c["cy"]; col = c["col"]
+                    if c["kind"] == "x":
+                        hand_line(cv, x - r, y - r, x + r, y + r, q * 2, col, 10, ga, bow=3)
+                        hand_line(cv, x + r, y - r, x - r, y + r, q * 2 - 1, col, 10, ga, bow=-3)
+                    else:
+                        offs = [(-r * 0.75, 0.0), (r * 0.55, -r * 0.12)] if c["kind"] == "ticks" else [(0.0, 0.0)]
+                        for j, (ox, oy) in enumerate(offs):
+                            qq = q * len(offs) - j; kx = x + ox; ky = y + oy; rr = r * (0.8 if len(offs) > 1 else 1.0)
+                            hand_line(cv, kx - rr * 0.55, ky, kx - rr * 0.1, ky + rr * 0.5, qq * 2.5, col, 10, ga, bow=0)
+                            hand_line(cv, kx - rr * 0.1, ky + rr * 0.5, kx + rr * 0.65, ky - rr * 0.85, qq * 2.5 - 1, col, 10, ga, bow=-4)
+                for b in GI["boxes"]:
+                    if t < b["t0"]: continue
+                    q = seg(t, b["t0"], b["t0"] + 0.6, _lin)
+                    segs = [(b["x0"], b["y0"], b["x1"], b["y0"] - 4), (b["x1"], b["y0"] - 4, b["x1"] + 4, b["y1"]),
+                            (b["x1"] + 4, b["y1"], b["x0"], b["y1"] + 3), (b["x0"], b["y1"] + 3, b["x0"] - 3, b["y0"])]
+                    for k, sg in enumerate(segs): hand_line(cv, *sg, q * 4 - k, b["col"], 10, ga, bow=2)
+            for s_ in SCR:
+                if t < s_["t0"]: continue
+                sa_ = ga if s_["until"] is None else ga * (1 - seg(t, s_["until"], s_["until"] + 0.3))
+                if s_["t0"] >= g_er + 0.7: sa_ = 1.0 if s_["until"] is None else (1 - seg(t, s_["until"], s_["until"] + 0.3))
+                p = seg(t, s_["t0"], s_["t1"], _lin); cv.image(reveal(s_["img"], p), s_["cx"], s_["cy"], 1.0, sa_)
+                if 0 < p < 1: marker_pen(cv, s_["cx"] - s_["img"].shape[1] / 2 + p * s_["img"].shape[1], s_["cy"] + 8, "#D63031", sa_)
+        for st in STK:
+            if not (st["t0"] - 0.05 <= t <= st["t1"] + 0.3): continue
+            s2 = back(seg(t, st["t0"], st["t0"] + 0.3, _lin)) * (1 - 0.1 * seg(t, st["t1"], st["t1"] + 0.3))
+            a2_ = seg(t, st["t0"], st["t0"] + 0.1) * (1 - seg(t, st["t1"], st["t1"] + 0.3))
+            cv.image(st["img"], st["x"], st["y"], s2, a2_)
         for l in loop_lines: draw_line(cv, l, t, 1.0)
         # polaroids
         for p in PH:
@@ -409,6 +531,16 @@ def run(S):
             cv.rrect(p["x"] - p["img"].shape[1] / 2 * s + 14, p["y"] - p["img"].shape[0] / 2 * s + 18, p["img"].shape[1] * s, p["img"].shape[0] * s, 6, "#000000", 0.25 * a)
             cv.image(p["img"], p["x"], p["y"], s, a)
             cv.circ(p["x"], p["y"] - p["img"].shape[0] / 2 * s + 26, 22 * s, RED_, a, stroke="#8E1B1C", lw=3)
+        if CAM:       # camera: zoom the board layer only (top line, tag, sources and subtitles stay put)
+            z, zx, zy = 1.0, 540.0, 960.0
+            for c in CAM:
+                if t >= c["t"]:
+                    u = ease(seg(t, c["t"], c["t"] + c["dur"], _lin))
+                    z, zx, zy = z + (c["z"] - z) * u, zx + (c["cx"] - zx) * u, zy + (c["cy"] - zy) * u
+            if abs(z - 1) > 1e-3:
+                M = np.float32([[z, 0, zx - zx * z], [0, z, zy - zy * z]])
+                arr = cv2.warpAffine(cv.out(), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+                cv = Canvas(arr.astype(np.float32))
         # top: mark + scene line
         w_ = cv.tw(MARK, 38) + 56
         cv.rrect(70, MY - 32, w_, 64, 32, "#0B1730", 0.8, stroke=SKY, lw=2, sa=0.7); cv.circ(100, MY, 9, YEL, 1.0)
@@ -418,6 +550,17 @@ def run(S):
         if D.get("show_slot"):
             cv.line([(SL["x"], SL["y"]), (SL["x"] + SL["w"], SL["y"]), (SL["x"] + SL["w"], SL["y"] + SL["h"]), (SL["x"], SL["y"] + SL["h"]), (SL["x"], SL["y"])], "#FF4FD8", 4, 0.9, dash=[18, 12])
             cv.text("avatar slot", SL["x"] + SL["w"] / 2, SL["y"] + 60, 40, "#FF4FD8", 0.9)
+        if TAG:
+            tw_ = cv.tw(TAG.get("text", "SATIRE"), 42) + 60
+            cv.rrect(1010 - tw_, MY - 34, tw_, 68, 34, TAG.get("color", "#D63031"), 0.95, stroke="#FFFFFF", lw=3, sa=0.9)
+            cv.text(TAG.get("text", "SATIRE"), 1010 - tw_ / 2, MY, 42, WHITE, 1.0, shadow=False)
+        for (s0, s1, lab, col) in reversed(LSPK):
+            if lab and s0 - 0.1 <= t <= s1 + 0.25:
+                la = min(1, (t - s0 + 0.1) / 0.1) * min(1, (s1 + 0.25 - t) / 0.1 + 1e-4)
+                lw_ = cv.tw(lab, 40) + 44
+                cv.rrect(540 - lw_ / 2, SUBY - 112, lw_, 54, 27, col, 0.95 * la)
+                cv.text(lab, 540, SUBY - 85, 40, "#0B1730" if col in ("#FFD84D", "#45A4DD") else WHITE, la, shadow=False)
+                break
         draw_subs(cv, CH, t, SUBY)
         return np.clip(cv.out(), 0, 255).astype(np.uint8)
 
@@ -434,6 +577,15 @@ def run(S):
         ev += [(DT["t0"] + 0.25, "squeak:1.6:400", sq_db - 2), (DT["t0"] + 1.0, "squeak:1.0:401", sq_db), (DT["t0"] + 2.0, "squeak:0.9:402", sq_db), (DT["erase_t"], "rub:0.7", -27)]
     for s in (TOT or {}).get("steps", []): ev.append((s["t"], "squeak:0.6:500", sq_db))
     for p in PH: ev.append((p["t0"], "thud", -26))
+    if G:
+        for ln in GI["lines"]: ev.append((ln["t0"], "squeak:0.4:%d" % int(ln["y"]), sq_db - 2))
+        for tx in GI["texts"]: ev.append((tx["t0"], f"squeak:{tx['dur']:.2f}:{tx['seed']}", sq_db))
+        for c in GI["cells"]: ev.append((c["t0"], "squeak:0.45:%d" % int(c["cx"] + c["cy"]), sq_db + 1))
+        for b in GI["boxes"]: ev.append((b["t0"], "squeak:0.6:77", sq_db))
+        g_er = A(GI["erase"]) if GI["erase"] is not None else ((DT["t0"] - 0.8) if DT else LOOP - 0.8)
+        ev.append((g_er, "rub:0.7", -27))
+    for s_ in SCR: ev.append((s_["t0"], f"squeak:{s_['t1'] - s_['t0']:.2f}:{s_['seed']}", sq_db))
+    for st in STK: ev.append((st["t0"], "thud", -26))
     for x in D.get("sfx", []): ev.append((A(x["at"]) + float(x.get("shift", 0)), x["kind"], float(x.get("db", -22))))   # spec SFX: buzz, ding, applause:<dur> ...
     aud = build_mix(S, T, work, ev)
     final = os.path.join(REPO, "out", f"{S['id']}.mp4"); os.makedirs(os.path.dirname(final), exist_ok=True)
