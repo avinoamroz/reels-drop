@@ -11,7 +11,7 @@
   "lufs": -16
  },
  "voice": {
-  "tempo": 1.12,
+  "tempo": 1.15,
   "gap": 0.08,
   "maxpause": 0.16
  },
@@ -365,43 +365,6 @@
     "draw": 1.0
    },
    {
-    "at": "L10",
-    "until": "L11",
-    "path": [
-     [
-      34.2453,
-      31.2083
-     ],
-     [
-      34.3483,
-      31.2929
-     ],
-     [
-      34.3502,
-      31.3627
-     ],
-     [
-      34.5256,
-      31.5256
-     ],
-     [
-      34.5241,
-      31.5417
-     ],
-     [
-      34.4773,
-      31.5849
-     ]
-    ],
-    "kind": "wall",
-    "draw": 0.01,
-    "label": "Israel: closed since 2007",
-    "label_at": [
-     34.56,
-     31.36
-    ]
-   },
-   {
     "at": "L11:connect",
     "until": "L13e",
     "kind": "line",
@@ -482,7 +445,6 @@
     "until": "L13e",
     "lon": 34.249,
     "lat": 31.211,
-    "label": "Kerem Shalom",
     "color": "yellow"
    },
    {
@@ -537,20 +499,6 @@
   },
   "photos": [
    {
-    "file": "templates/photos/evil_blockade/ks_sign.jpg",
-    "at": "L0:israel",
-    "until": "L1-0.2",
-    "credit": "Kerem Shalom: U.S. Army, public domain",
-    "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.5,
-     1.12
-    ]
-   },
-   {
     "file": "templates/photos/gaza_who_blocks/gwb_rafah.jpg",
     "at": "L8",
     "until": "L8:said",
@@ -577,6 +525,20 @@
      0.55,
      1.1
     ]
+   },
+   {
+    "file": "templates/photos/evil_blockade/ks_sign.jpg",
+    "at": "L10",
+    "until": "L10:both",
+    "credit": "Kerem Shalom: U.S. Army, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
    }
   ],
   "photo_box": [
@@ -585,6 +547,18 @@
    960,
    560,
    28
+  ],
+  "names": [
+   {
+    "at": "L11:connect+0.3",
+    "until": "L13e",
+    "text": "Kerem Shalom",
+    "lon": 34.249,
+    "lat": 31.211,
+    "dx": 150,
+    "dy": 55,
+    "size": 40
+   }
   ]
  },
  "sources": [
