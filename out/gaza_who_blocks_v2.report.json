@@ -1,6 +1,109 @@
 {
-  "id": "gaza_who_blocks_v2",
-  "status": "FAILED",
-  "run": "48413964025",
-  "log": "voice ok: pre-made voice file voice/gaza_who_blocks_v2_kept.wav voice/gaza_who_blocks_v2_kept.wav\n[21:53:58] voice: pre-made voice file voice/gaza_who_blocks_v2_kept.wav\n[21:54:09] frame 0/1835\n[21:54:23] frame 300/1835\n[21:54:35] frame 600/1835\n[21:54:47] frame 900/1835\n"
+ "id": "gaza_who_blocks_v2",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Gaza's *13 km* wall.|*Whose?*",
+ "duration": 62.67,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/gaza_who_blocks_v2.mp4",
+  "cover": "covers/gaza_who_blocks_v2_cover.jpg",
+  "preview": "previews/gaza_who_blocks_v2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/gaza_who_blocks_v2_0.jpg",
+  "1": "out/frames/gaza_who_blocks_v2_1.jpg",
+  "3": "out/frames/gaza_who_blocks_v2_3.jpg",
+  "last": "out/frames/gaza_who_blocks_v2_last.jpg"
+ },
+ "caption_en": "Gaza's 13 km wall. Built by Egypt. Now compare the trucks. 🇪🇬\n\nBefore 2000, over 26,000 Gazans crossed into Israel every day. From 2021 to 2023, Israeli work permits for Gazans rose from about 7,000 to 18,000. Egypt: no work scheme for Gazans found. Exits in 2022: 424,417 via Erez, 144,899 via Rafah.\n\nPre-war, into Gaza:\n🚚 Truckloads in 2022: 74,096 from Israel, 32,353 from Egypt (mostly via Salah al-Din, from 2018)\n⚡ Electricity: 120 MW from Israel. Egypt: 20 to 28 MW, cut off in 2018.\n💧 Water in 2022: 18.5 million m³ from Israel's Mekorot. From Egypt: none.\n\nOn the Egypt side: a concrete wall 6 m high and 5 m underground (2020), 3,255 buildings razed for a buffer zone (2013 to 2015), and a Rafah crossing closed about 9 days in 10 from 2015 to 2017, after attacks on Egyptian forces in Sinai. From 2018 it opened more often, with limits.\n\nIsrael has also restricted Gaza since HAMAS took over in 2007, after rocket fire and attacks. Its stated reason: security. Both borders are closed. Only one gets the cameras.\n\nSources: Al-Monitor 2020; HRW 2015; Gisha 2016; Times of Israel 2021; ACAPS, Reuters 2023; OCHA 2016, 2018, 2023; Mada Masr 2023; PCBS 2023; Washington Institute 2019; Israel MFA 2007; COGAT 2010; AP 2026. AI voice.\n\nSend this to someone who says Israel alone blocks Gaza.",
+ "caption_he": "החומה של עזה, 13 ק\"מ. מי בנה אותה? מצרים.\n\nלפני שנת 2000, יותר מ־26,000 עזתים נכנסו לישראל כל יום. בין 2021 ל־2023 היתרי העבודה לעזתים בישראל עלו מכ־7,000 ל־18,000. במצרים: לא נמצאה תוכנית עבודה לעזתים.\n\nלפני המלחמה, לתוך עזה:\n🚚 משאיות ב־2022: 74,096 מישראל, 32,353 ממצרים\n⚡ חשמל: 120 מגה־וואט מישראל. ממצרים: 20 עד 28, נותקו ב־2018.\n💧 מים ב־2022: 18.5 מיליון מ\"ק ממקורות. ממצרים: אפס.\n\nבצד המצרי: חומת בטון בגובה 6 מטר ו־5 מטר מתחת לאדמה (2020), 3,255 מבנים שנהרסו לטובת אזור חיץ (2013 עד 2015), ומעבר רפיח שהיה סגור כ־9 ימים מתוך 10 בין 2015 ל־2017, אחרי פיגועים נגד כוחות מצריים בסיני. מ־2018 הוא נפתח יותר, עם מגבלות.\n\nגם ישראל מגבילה את עזה מאז שחמאס השתלט עליה ב־2007, אחרי ירי רקטות ופיגועים. הסיבה המוצהרת: ביטחון. שני הגבולות סגורים. רק על אחד מהם מצלמים.\n\nשלחו את זה למי שאומר שרק ישראל חוסמת את עזה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Egypt"
+ ],
+ "sources": [
+  {
+   "label": "Al-Monitor 2020; border length: HRW",
+   "year": 2015,
+   "at": "L0:thirteen",
+   "until": "L3-0.1"
+  },
+  {
+   "label": "Gisha, Erez exits",
+   "year": 2016,
+   "at": "L3",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "Times of Israel 2021; ACAPS, Reuters",
+   "year": 2023,
+   "at": "L4",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "OCHA, Movement in and out of Gaza in 2022",
+   "year": 2023,
+   "at": "L6",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "OCHA 2016, 2018; Mada Masr",
+   "year": 2023,
+   "at": "L7",
+   "until": "L8-0.1"
+  },
+  {
+   "label": "PCBS water statistics (2022 data)",
+   "year": 2023,
+   "at": "L8",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "Human Rights Watch",
+   "year": 2015,
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "OCHA, Gaza access 2015 to 2017",
+   "year": 2018,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "ACAPS 2023; OCHA, Movement in and out of Gaza in 2022",
+   "year": 2023,
+   "at": "L11",
+   "until": "L13-0.1"
+  },
+  {
+   "label": "Israel MFA 2007; COGAT 2010; OCHA",
+   "year": 2022,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "transcript": {
+  "score": null,
+  "error": "Got: HfHubHTTPError: (Request ID: Root=1-6b19d124-697b20663f3c56a25f40dc6d;2539fd83-13af-45e4-acd2-ca2ca713fbbc)\n\n429 Too Many Requests: you have reached your 'api' rate limit.\nRetry after 24 seconds (0/500 requests remaining in current 300s window).\nUrl: https://huggingface.co/api/models/Systran/fa"
+ },
+ "status": "rendered, not posted",
+ "voice": "pre-made voice file voice/gaza_who_blocks_v2_kept.wav",
+ "body_s": 61.18,
+ "opener": {
+  "style": "map_tear_v2",
+  "opener_s": 2.4,
+  "narration_starts": 1.5
+ },
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 163.0
 }
