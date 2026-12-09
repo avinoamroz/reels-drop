@@ -1,0 +1,144 @@
+{
+ "id": "s3000_conflict",
+ "account": "noamroz__",
+ "template": "claim_split",
+ "hook": "Jews arrived in *1948?*|Really?",
+ "duration": 67.0,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/s3000_conflict.mp4",
+  "cover": "covers/s3000_conflict_cover.jpg",
+  "preview": "previews/s3000_conflict_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/s3000_conflict_0.jpg",
+  "1": "out/frames/s3000_conflict_1.jpg",
+  "3": "out/frames/s3000_conflict_3.jpg",
+  "last": "out/frames/s3000_conflict_last.jpg"
+ },
+ "caption_en": "The claim has a date. The stones have older ones. 🪨\n\n\"Jews arrived in 1948.\" Let's check the record:\n1️⃣ About 1208 BCE: the Merneptah Stele. An Egyptian pharaoh lists his victories, and one name is Israel. Its oldest known mention outside the Bible.\n2️⃣ 9th century BCE: the Tel Dan Stele names \"the House of David\".\n3️⃣ About 700 BCE: workers sign a water tunnel under Jerusalem, in Hebrew (the Siloam inscription).\n4️⃣ 132 to 135 CE: under Roman rule, Jews mint coins reading \"for the freedom of Jerusalem\".\n5️⃣ Rome crushes the revolt. Many Jews are killed or sent away. But they never fully left: at the lowest point, around 1690, about 2,000 Jews lived here. Today there are more than 7 million.\n\nSo not 1948. More than 3,200 years on the record.\n\nOther peoples lived here too, and they still do. Both stories are real.\n\nWhich stone surprised you? Tell me in the comments.",
+ "caption_he": "\"היהודים הגיעו ב-1948\"? באמת? בואו נבדוק את הרישומים:\n1208 לפנה\"ס: מצבת מרנפתח, פרעה מונה את ניצחונותיו, ואחד השמות הוא ישראל.\nהמאה ה-9 לפנה\"ס: כתובת תל דן, \"בית דוד\".\nבערך 700 לפנה\"ס: כתובת השילוח, בעברית.\n132 לספירה: מטבעות בר כוכבא, \"לחרות ירושלים\".\nרומא מנצחת, רבים נהרגים או מוגלים. אבל היהודים אף פעם לא עזבו לגמרי: בנקודה הנמוכה ביותר, בערך ב-1690, חיו כאן כ-2,000 יהודים. היום: יותר מ-7 מיליון.\nלא 1948. יותר מ-3,200 שנה ברישומים.\nגם עמים אחרים חיו כאן, והם עדיין כאן. שני הסיפורים אמיתיים.",
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#Archaeology"
+ ],
+ "sources": [
+  {
+   "label": "Merneptah Stele, Egyptian Museum, Cairo",
+   "year": "about 1208 BCE",
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Tel Dan Stele, Israel Museum",
+   "year": "9th c. BCE",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Siloam inscription",
+   "year": "about 700 BCE",
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Bar Kokhba revolt coins",
+   "year": "132 to 135 CE",
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "DellaPergola 2001 (Bachi 1975); Israel CBS",
+   "year": 2026,
+   "at": "L7",
+   "until": "L9"
+  }
+ ],
+ "transcript": {
+  "score": 0.97,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Jews arrived in 1948? Really?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Okay. Let's check the paperwork. The really old paperwork.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "1208 BCE. An Egyptian pharaoh brags about his wins, in stone. One name on his list: Israel.",
+    "score": 0.955,
+    "flag": "ok"
+   },
+   {
+    "line": "Centuries later, a stone at Tel Dan names the House of David.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Around 700 BCE, workers dig a tunnel under Jerusalem. Then they sign it. In Hebrew.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "132 CE. Rome rules, but Jews make their own coins: for the freedom of Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Rome crushes the revolt. Many Jews are killed or sent away.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The part people skip? Even at the lowest point, around 1690, about 2,000 Jews still lived here.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Today? More than 7 million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So no, not 1948. More than 3,200 years on the record.",
+    "score": 0.95,
+    "flag": "ok"
+   },
+   {
+    "line": "Other peoples lived here too, and they still do. Both stories are real.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "One stone is a dot. Five stones and a people that stayed make a line.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, when did Jews arrive?",
+    "score": 0.6,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "Jews arrived in 1948? Really? Okay, let's check the paperwork. The really old paperwork. 1208 BCE. An Egyptian pharaoh brags about his winds in stone. One name on his list, Israel. Centuries later, a stone at Teldan names the House of David. Around 700 BCE, workers dig a tunnel under Jerusalem. Then they sign it, in Hebrew. 132 CE. Rome rules, but Jews make their own coins for the freedom of Jerusalem. Rome crushes the revolt. Many Jews are killed or sent away. The part people skip? Even at the lowest point, around 1690, about 2,000 Jews still lived here. Today, more than 7 million. So no. Not 1,948. More than 3,200 years on the wrecked. Other peoples lived here too, and they still do. Both stories are real. One stone is a dot. Five stones and a people that stayed make a line. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, when did you survive?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "scenes": 11,
+ "lint_warnings": [],
+ "render_s": 196.5
+}
