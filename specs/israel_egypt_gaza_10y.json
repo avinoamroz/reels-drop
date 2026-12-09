@@ -17,59 +17,56 @@
  },
  "lines": [
   {
-   "say": "Who kept Gaza alive in the ten years before October seventh? Israel, or Egypt?"
+   "say": "Who kept Gaza alive before October seventh? Israel, or Egypt?"
   },
   {
-   "say": "Jobs: about eighteen thousand Gazans had permits to work in Israel. In Egypt, we found no such scheme.",
+   "say": "Jobs: eighteen thousand Gazan work permits in Israel. Egypt: none found.",
    "screen": "Before Oct 7: *Israel* vs *Egypt*",
    "at": "L1",
-   "until": "L9-0.1"
+   "until": "L8-0.1"
   },
   {
-   "say": "People out in twenty twenty-two: four hundred twenty-four thousand via Israel. One hundred forty-five thousand via Egypt."
+   "say": "People out: four hundred twenty-four thousand via Israel, a hundred forty-five thousand via Egypt."
   },
   {
    "say": "Trucks in: seventy-four thousand from Israel, thirty-two thousand from Egypt."
   },
   {
-   "say": "Power: one hundred twenty megawatts from Israel. From Egypt, zero since twenty eighteen."
+   "say": "Power: one hundred twenty megawatts from Israel. Egypt: zero since twenty eighteen."
   },
   {
-   "say": "Water: eighteen and a half million cubic meters from Israel. From Egypt, none."
+   "say": "Water: eighteen and a half million cubic meters. Egypt: none."
   },
   {
    "say": "Fuel is Egypt's win: ninety-one percent of Gaza's petrol and diesel."
   },
   {
-   "say": "Patients, in one month: fourteen hundred permits via Israel, one hundred sixty-two transfers via Egypt. Different counts."
+   "say": "Patients, one month: fourteen hundred via Israel, one hundred sixty-two via Egypt. Different counts."
   },
   {
-   "say": "Exports out: fifty-eight hundred truckloads via Israel, seventeen hundred via Egypt."
-  },
-  {
-   "say": "Egypt's side: in twenty fourteen, militants in Sinai killed about thirty of its soldiers. Egypt said weapons came through Gaza's tunnels. HAMAS denied it.",
+   "say": "Egypt's side: in twenty fourteen, Sinai militants killed about thirty soldiers. Egypt said arms came through Gaza's tunnels. HAMAS denied it.",
    "screen": "Egypt's side: *Sinai* attacks, *2014*",
    "screen_icon": "🇪🇬",
-   "at": "L9"
+   "at": "L8"
   },
   {
    "say": "Egypt closed Rafah and razed over three thousand buildings on the border.",
    "screen": "Rafah closed. *3,255* buildings razed.",
    "screen_icon": "🏚️",
-   "at": "L10"
+   "at": "L9"
   },
   {
    "say": "Israel restricts Gaza too, since HAMAS took over in two thousand seven. Both say: security.",
    "screen": "Israel too, since *2007*: for *security*",
    "screen_icon": "🚧",
-   "at": "L11",
-   "until": "L12"
+   "at": "L10",
+   "until": "L11"
   },
   {
    "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
    "screen": "We connect the dots. Follow *@noamroz__*",
-   "at": "L12",
-   "until": "L14e"
+   "at": "L11",
+   "until": "L13e"
   },
   {
    "say": "Follow to connect the next dot."
@@ -101,7 +98,7 @@
     "dur": 1.6
    },
    {
-    "at": "L9-0.3",
+    "at": "L8-0.3",
     "view": [
      34.235,
      31.265,
@@ -111,7 +108,7 @@
     "dur": 1.2
    },
    {
-    "at": "L11-0.3",
+    "at": "L10-0.3",
     "view": [
      34.4,
      31.4,
@@ -121,7 +118,7 @@
     "dur": 1.0
    },
    {
-    "at": "L12-0.2",
+    "at": "L11-0.2",
     "view": [
      34.4,
      31.4,
@@ -131,7 +128,7 @@
     "dur": 1.0
    },
    {
-    "at": "L15-0.3",
+    "at": "L14-0.3",
     "view": [
      34.75,
      31.45,
@@ -168,7 +165,7 @@
         "value": 18000
        },
        {
-        "at": "L1:no",
+        "at": "L1:none",
         "value": 0,
         "txt": "None found"
        }
@@ -185,7 +182,7 @@
         "value": 424417
        },
        {
-        "at": "L2:one",
+        "at": "L2:a",
         "value": 144899
        }
       ]
@@ -210,7 +207,7 @@
    },
    {
     "at": "L4-0.1",
-    "until": "L7-0.15",
+    "until": "L6-0.15",
     "y": 470,
     "cols": [
      {
@@ -259,7 +256,24 @@
         "txt": "0"
        }
       ]
+     }
+    ]
+   },
+   {
+    "at": "L6-0.1",
+    "until": "L8-0.15",
+    "y": 470,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
      },
+     {
+      "flag": "EG",
+      "label": "Egypt"
+     }
+    ],
+    "rows": [
      {
       "at": "L6",
       "emo": "⛽",
@@ -277,24 +291,7 @@
         "suffix": "%"
        }
       ]
-     }
-    ]
-   },
-   {
-    "at": "L7-0.1",
-    "until": "L9-0.15",
-    "y": 470,
-    "cols": [
-     {
-      "flag": "IL",
-      "label": "Israel"
      },
-     {
-      "flag": "EG",
-      "label": "Egypt"
-     }
-    ],
-    "rows": [
      {
       "at": "L7",
       "emo": "🚑",
@@ -306,24 +303,8 @@
         "value": 1433
        },
        {
-        "at": "L7:one",
+        "at": "L7:one#2",
         "value": 162
-       }
-      ]
-     },
-     {
-      "at": "L8",
-      "emo": "📦",
-      "label": "Exports out, 2022",
-      "sub": "truckloads",
-      "cells": [
-       {
-        "at": "L8:fifty",
-        "value": 5834
-       },
-       {
-        "at": "L8:seventeen",
-        "value": 1696
        }
       ]
      }
@@ -332,7 +313,7 @@
   ],
   "routes": [
    {
-    "at": "L10:razed",
+    "at": "L9:razed",
     "until": "END-0.8",
     "path": [
      [
@@ -352,7 +333,7 @@
     "draw": 1.0
    },
    {
-    "at": "L11",
+    "at": "L10",
     "until": "END-0.8",
     "path": [
      [
@@ -384,8 +365,8 @@
     "draw": 1.0
    },
    {
-    "at": "L11",
-    "until": "L12",
+    "at": "L10",
+    "until": "L11",
     "path": [
      [
       34.2453,
@@ -421,8 +402,8 @@
     ]
    },
    {
-    "at": "L12:connect",
-    "until": "L14e",
+    "at": "L11:connect",
+    "until": "L13e",
     "kind": "line",
     "color": "sky",
     "path": [
@@ -449,8 +430,8 @@
   ],
   "zones": [
    {
-    "at": "L10:razed",
-    "until": "L11",
+    "at": "L9:razed",
+    "until": "L10",
     "poly": [
      [
       34.1981,
@@ -489,32 +470,32 @@
   ],
   "pins": [
    {
-    "at": "L12:connect",
-    "until": "L14e",
+    "at": "L11:connect",
+    "until": "L13e",
     "lon": 34.523,
     "lat": 31.537,
     "label": "Erez",
     "color": "yellow"
    },
    {
-    "at": "L12:connect+0.3",
-    "until": "L14e",
+    "at": "L11:connect+0.3",
+    "until": "L13e",
     "lon": 34.249,
     "lat": 31.211,
     "label": "Kerem Shalom",
     "color": "yellow"
    },
    {
-    "at": "L12:connect+0.6",
-    "until": "L14e",
+    "at": "L11:connect+0.6",
+    "until": "L13e",
     "lon": 34.23,
     "lat": 31.247,
     "label": "Rafah",
     "color": "yellow"
    },
    {
-    "at": "L12:connect+0.9",
-    "until": "L14e",
+    "at": "L11:connect+0.9",
+    "until": "L13e",
     "lon": 34.223,
     "lat": 31.265,
     "color": "yellow"
@@ -522,8 +503,8 @@
   ],
   "icons": [
    {
-    "at": "L10",
-    "until": "L11",
+    "at": "L9",
+    "until": "L10",
     "lon": 34.23,
     "lat": 31.247,
     "emo": "🔒",
@@ -534,8 +515,8 @@
   ],
   "overlays": [
    {
-    "at": "L11:both",
-    "until": "L12",
+    "at": "L10:both",
+    "until": "L11",
     "text": "Which number surprised you?",
     "y": 1330,
     "size": 64
@@ -549,7 +530,7 @@
      "L1"
     ],
     [
-     "L15",
+     "L14",
      "END"
     ]
    ]
@@ -571,8 +552,8 @@
    },
    {
     "file": "templates/photos/gaza_who_blocks/gwb_rafah.jpg",
-    "at": "L9",
-    "until": "L9:egypt",
+    "at": "L8",
+    "until": "L8:said",
     "credit": "Rafah crossing, 2023: A. Amra, CC BY-SA 3.0 IGO",
     "kb": [
      0.55,
@@ -585,8 +566,8 @@
    },
    {
     "file": "templates/photos/gaza_who_blocks/gwb_tunnel.jpg",
-    "at": "L9:egypt",
-    "until": "L10",
+    "at": "L8:said",
+    "until": "L9",
     "credit": "Egypt border tunnel, 2006: IDF, CC BY 2.0",
     "kb": [
      0.5,
@@ -629,24 +610,24 @@
    "label": "WHO oPt, Dec 2022; OCHA 2022",
    "year": 2023,
    "at": "L7",
-   "until": "L9-0.1"
+   "until": "L8-0.1"
   },
   {
    "label": "HRW 2015; Al-Monitor 2014",
    "year": 2015,
-   "at": "L9",
-   "until": "L11-0.1"
+   "at": "L8",
+   "until": "L10-0.1"
   },
   {
    "label": "Israel MFA 2007; COGAT 2010",
    "year": 2010,
-   "at": "L11",
-   "until": "L12"
+   "at": "L10",
+   "until": "L11"
   }
  ],
  "end": {
-  "at": "L11:both",
-  "until": "L11e+0.3",
+  "at": "L10:both",
+  "until": "L10e+0.3",
   "balance": "Both borders closed. Both cite *security.*",
   "y": 1000
  },
