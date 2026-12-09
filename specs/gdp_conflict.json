@@ -4,70 +4,319 @@
  "template": "claim_split",
  "parent": "gdp_tug_of_war",
  "hook": "Israel lives on *US aid?*|Really?",
- "music": {"bed": "journey", "lufs": -16, "duck_db": 14},
- "voice": {"tempo": 1.1, "gap": 0.18},
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.18
+ },
  "lines": [
-  {"say": "Israel lives on US aid? Really?", "gap": 0.3},
-  {"say": "American military aid: 3.8 billion dollars a year. Sounds huge."},
-  {"say": "Next to Israel's economy? About 0.6 percent."},
-  {"say": "It still matters. For years, it paid about a fifth of the defence budget."},
-  {"say": "Now a real test: GDP per person. One Israeli against nine countries."},
-  {"say": "Israel: 54,291 dollars. Turkey: 15,914. Iraq: 6,388. Egypt: 3,594."},
-  {"say": "Add up eight of them, Turkey included: 42,480. Israel still wins."},
-  {"say": "It takes all nine, with oil rich Oman, to pull past one Israeli."},
-  {"say": "War and sanctions hold Syria and Yemen back, and oil lifts the Gulf. This is about economies, not people."},
-  {"say": "Aid is one dot. What Israelis build is the bigger picture."},
-  {"say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."},
-  {"follow": true},
-  {"say": "So, does Israel live on US aid?"}
+  {
+   "say": "Israel lives on US aid? Really?",
+   "gap": 0.3
+  },
+  {
+   "say": "American military aid: 3.8 billion dollars a year. Sounds huge."
+  },
+  {
+   "say": "Next to Israel's economy? About 0.6 percent."
+  },
+  {
+   "say": "It still matters. For years, it paid about a fifth of the defence budget."
+  },
+  {
+   "say": "Now a real test: GDP per person. One Israeli against nine countries."
+  },
+  {
+   "say": "Israel: 54,291 dollars. Turkey: 15,914. Iraq: 6,388. Egypt: 3,594."
+  },
+  {
+   "say": "Add up eight of them, Turkey included: 42,480. Israel still wins."
+  },
+  {
+   "say": "It takes all nine, with oil rich Oman, to pull past one Israeli."
+  },
+  {
+   "say": "War and sanctions hold Syria and Yemen back, and oil lifts the Gulf. This is about economies, not people."
+  },
+  {
+   "say": "Aid is one dot. What Israelis build is the bigger picture."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, does Israel live on US aid?"
+  }
  ],
  "data": {
   "brand": "Israel Facts",
   "scenes": [
-   {"kind": "claim", "at": 0.0, "label": "THE CLAIM", "label2": "THE NUMBERS",
-    "teaser": {"from": 100, "value": 0.6, "dec": 1, "suffix": "%", "dur": 1.1, "delay": 0.2, "sub": "US military aid, share of Israel's GDP"},
-    "stamp": {"text": "LET'S COUNT", "at": "L1"}},
-   {"kind": "split", "at": "L1:american", "title": "Aid *vs* economy", "unit": "share of Israel's GDP",
-    "left": {"label": "Israel's GDP", "flag": "IL", "value": 100, "suffix": "%", "sub": "the whole economy", "at": "L2:israel"},
-    "right": {"label": "US military aid", "flag": "US", "value": 0.6, "dec": 1, "suffix": "%", "sub": "$3.8B a year", "at": "L2:percent"},
-    "punch": {"txt": "Under 1%", "at": "L2e", "y": 880}},
-   {"kind": "card", "at": "L3", "emo": "🛡️", "title": "It still *matters:* about a fifth of the defence budget", "sub": "for most of the last 15 years"},
-   {"kind": "photo", "at": "L4", "file": "photos/ik_intel.jpg", "credit": "Intel, Haifa. xiquinhosilva, CC BY 2.0",
-    "kb": [0.5, 0.5, 1.0, 0.5, 0.5, 1.2], "year": "GDP per person", "title": "*1* Israeli vs *9* countries", "sub": "IMF, 2024, US dollars"},
-   {"kind": "rank", "at": "L5", "title": "GDP per person, *2024*", "unit": "US dollars", "vmax": 56000,
+   {
+    "kind": "claim",
+    "at": 0.0,
+    "label": "THE CLAIM",
+    "label2": "THE NUMBERS",
+    "teaser": {
+     "from": 0,
+     "value": 0.6,
+     "dec": 1,
+     "suffix": "%",
+     "dur": 1.1,
+     "delay": 0.2,
+     "sub": "US military aid, share of Israel's GDP"
+    },
+    "stamp": {
+     "text": "LET'S COUNT",
+     "at": "L1"
+    }
+   },
+   {
+    "kind": "split",
+    "at": "L1:american",
+    "title": "Aid *vs* economy",
+    "unit": "share of Israel's GDP",
+    "left": {
+     "label": "Israel's GDP",
+     "flag": "IL",
+     "value": 100,
+     "suffix": "%",
+     "sub": "the whole economy",
+     "at": "L2:israel"
+    },
+    "right": {
+     "label": "US military aid",
+     "flag": "US",
+     "value": 0.6,
+     "dec": 1,
+     "suffix": "%",
+     "sub": "$3.8B a year",
+     "at": "L2:percent"
+    },
+    "punch": {
+     "txt": "Under 1%",
+     "at": "L2e",
+     "y": 880
+    }
+   },
+   {
+    "kind": "card",
+    "at": "L3",
+    "emo": "🛡️",
+    "title": "It still *matters:* about a fifth of the defence budget",
+    "sub": "for most of the last 15 years"
+   },
+   {
+    "kind": "photo",
+    "at": "L4",
+    "file": "photos/ik_intel.jpg",
+    "credit": "Intel, Haifa. xiquinhosilva, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.2
+    ],
+    "year": "GDP per person",
+    "title": "*1* Israeli vs *9* countries",
+    "sub": "IMF, 2024, US dollars"
+   },
+   {
+    "kind": "rank",
+    "at": "L5",
+    "title": "GDP per person, *2024*",
+    "unit": "US dollars",
+    "vmax": 56000,
     "rows": [
-     {"label": "Israel", "flag": "IL", "value": 54291, "hl": true, "at": "L5:israel"},
-     {"label": "Oman", "flag": "OM", "value": 20529},
-     {"label": "Turkey", "flag": "TR", "value": 15914},
-     {"label": "Iraq", "flag": "IQ", "value": 6388},
-     {"label": "Lebanon", "flag": "LB", "value": 5248},
-     {"label": "Jordan", "flag": "JO", "value": 5003},
-     {"label": "Iran", "flag": "IR", "value": 4834},
-     {"label": "Egypt", "flag": "EG", "value": 3594},
-     {"label": "Syria", "flag": "SY", "value": 1057, "txt": "1,057 ('22)"},
-     {"label": "Yemen", "flag": "YE", "value": 442}]},
-   {"kind": "split", "at": "L6", "title": "*1* vs *8* combined", "unit": "GDP per person, US$, 2024",
-    "left": {"label": "1 Israeli", "flag": "IL", "value": 54291, "at": "L6+0.2"},
-    "right": {"label": "8 countries", "emo": "🌍", "value": 42480, "sub": "8 neighbours, summed", "at": "L6:42,480"},
-    "punch": {"txt": "Israel holds", "at": "L6:wins", "y": 880}},
-   {"kind": "verdict", "at": "L7", "claim": "Israel lives on *US aid*", "strike_at": "L7:nine",
-    "big": {"value": 63009, "from": 42480, "txt": "63,009", "sub": "all nine together, *with Oman*"}, "stamp": {"text": "NOT REALLY", "at": "L7:israeli"}},
-   {"kind": "card", "at": "L8", "emo": "⚖️", "title": "About *economies,* not people", "sub": "War and sanctions hold Syria and Yemen back. Oil lifts the Gulf.",
-    "photo": {"file": "photos/pb_azrieli.jpg", "credit": "Azrieli Towers, Tel Aviv. Justin McIntosh, CC BY 2.0", "dim": 0.66}},
-   {"kind": "dots", "at": "L9", "text_at": "L10:here",
-    "dots": [{"label": "$3.8B", "at": "L9:aid"}, {"label": "0.6%", "at": "L9:one"}, {"label": "$54,291", "at": "L9:what"},
-             {"label": "42,480", "at": "L9:build"}, {"label": "9 vs 1", "at": "L9:bigger"}, {"label": "Builders", "at": "L9:picture"}],
-    "text": "We connect the *dots.*", "follow": "Follow *@noamroz__*"},
-   {"kind": "claim", "at": "L12", "label": "THE CLAIM", "label2": "THE NUMBERS",
-    "teaser": {"from": 100, "value": 100, "dec": 1, "suffix": "%", "dur": 0.1, "delay": 0.0, "sub": ""}}
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 54291,
+      "hl": true,
+      "at": "L5:israel"
+     },
+     {
+      "label": "Oman",
+      "flag": "OM",
+      "value": 20529
+     },
+     {
+      "label": "Turkey",
+      "flag": "TR",
+      "value": 15914
+     },
+     {
+      "label": "Iraq",
+      "flag": "IQ",
+      "value": 6388
+     },
+     {
+      "label": "Lebanon",
+      "flag": "LB",
+      "value": 5248
+     },
+     {
+      "label": "Jordan",
+      "flag": "JO",
+      "value": 5003
+     },
+     {
+      "label": "Iran",
+      "flag": "IR",
+      "value": 4834
+     },
+     {
+      "label": "Egypt",
+      "flag": "EG",
+      "value": 3594
+     },
+     {
+      "label": "Syria",
+      "flag": "SY",
+      "value": 1057,
+      "txt": "1,057 ('22)"
+     },
+     {
+      "label": "Yemen",
+      "flag": "YE",
+      "value": 442
+     }
+    ]
+   },
+   {
+    "kind": "split",
+    "at": "L6",
+    "title": "*1* vs *8* combined",
+    "unit": "GDP per person, US$, 2024",
+    "left": {
+     "label": "1 Israeli",
+     "flag": "IL",
+     "value": 54291,
+     "at": "L6+0.2"
+    },
+    "right": {
+     "label": "8 countries",
+     "emo": "🌍",
+     "value": 42480,
+     "sub": "8 neighbours, summed",
+     "at": "L6:42,480"
+    },
+    "punch": {
+     "txt": "Israel holds",
+     "at": "L6:wins",
+     "y": 880
+    }
+   },
+   {
+    "kind": "verdict",
+    "at": "L7",
+    "claim": "Israel lives on *US aid*",
+    "strike_at": "L7:nine",
+    "big": {
+     "value": 63009,
+     "from": 42480,
+     "txt": "63,009",
+     "sub": "all nine together, *with Oman*"
+    },
+    "stamp": {
+     "text": "NOT REALLY",
+     "at": "L7:israeli"
+    }
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "emo": "⚖️",
+    "title": "About *economies,* not people",
+    "sub": "War and sanctions hold Syria and Yemen back. Oil lifts the Gulf.",
+    "photo": {
+     "file": "photos/pb_azrieli.jpg",
+     "credit": "Azrieli Towers, Tel Aviv. Justin McIntosh, CC BY 2.0",
+     "dim": 0.66
+    }
+   },
+   {
+    "kind": "dots",
+    "at": "L9",
+    "text_at": "L10:here",
+    "dots": [
+     {
+      "label": "$3.8B",
+      "at": "L9:aid"
+     },
+     {
+      "label": "0.6%",
+      "at": "L9:one"
+     },
+     {
+      "label": "$54,291",
+      "at": "L9:what"
+     },
+     {
+      "label": "42,480",
+      "at": "L9:build"
+     },
+     {
+      "label": "9 vs 1",
+      "at": "L9:bigger"
+     },
+     {
+      "label": "Builders",
+      "at": "L9:picture"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "follow": "Follow *@noamroz__*"
+   },
+   {
+    "kind": "claim",
+    "at": "L12",
+    "label": "THE CLAIM",
+    "label2": "THE NUMBERS",
+    "teaser": {
+     "from": 0,
+     "value": 0,
+     "dec": 1,
+     "suffix": "%",
+     "dur": 0.1,
+     "delay": 0.0,
+     "sub": ""
+    }
+   }
   ]
  },
  "sources": [
-  {"label": "US-Israel MOU 2019 to 2028; Israel Policy Forum", "year": 2026, "at": "L1", "until": "L4"},
-  {"label": "IMF WEO Oct 2026, GDP per capita (2024); Syria: World Bank 2022", "year": 2026, "at": "L5", "until": "L8"}
+  {
+   "label": "US-Israel MOU 2019 to 2028; Israel Policy Forum",
+   "year": 2026,
+   "at": "L1",
+   "until": "L4"
+  },
+  {
+   "label": "IMF WEO Oct 2026, GDP per capita (2024); Syria: World Bank 2022",
+   "year": 2026,
+   "at": "L5",
+   "until": "L8"
+  }
  ],
  "caption_en": "3.8 billion dollars sounds huge. Until you see the other bar. 📊\n\n\"Israel lives on US aid.\" Let's count:\n💵 US military aid under the 2019 to 2028 MOU: $3.8 billion a year. That's about 0.6% of Israel's GDP (Israel Policy Forum, 2026).\n🛡️ It still matters: for most of the last 15 years it paid about a fifth of Israel's defence budget.\n\nGDP per person, 2024 (IMF, US$):\n🇮🇱 Israel 54,291\n🇴🇲 Oman 20,529\n🇹🇷 Turkey 15,914\n🇮🇶 Iraq 6,388\n🇱🇧 Lebanon 5,248\n🇯🇴 Jordan 5,003\n🇮🇷 Iran 4,834\n🇪🇬 Egypt 3,594\n🇸🇾 Syria 1,057 (World Bank, 2022, latest)\n🇾🇪 Yemen 442\n\n8 countries together, Turkey included: 42,480. Israel holds. It takes all 9, with Oman: 63,009.\n\nAdding up per person numbers is a playful scoreboard, not an economic statistic. It shows the size of the gap.\n\nWar and sanctions hold Syria and Yemen back, and oil lifts the Gulf. This is about economies, not people.\n\nSend this to someone who says Israel lives on aid.",
  "caption_he": "\"ישראל חיה מהסיוע האמריקאי\"? באמת?\nהסיוע הצבאי האמריקאי: 3.8 מיליארד דולר בשנה, בערך 0.6% מהתוצר של ישראל. וזה עדיין חשוב: רוב 15 השנים האחרונות הוא מימן כחמישית מתקציב הביטחון.\nתוצר לנפש 2024: ישראל 54,291 דולר. שמונה מדינות ביחד, כולל טורקיה: 42,480. ישראל מחזיקה. רק כל ה-9, עם עומאן: 63,009.\nמלחמות וסנקציות מעכבות את סוריה ותימן, והנפט מרים את המפרץ. זה על כלכלות, לא על אנשים.",
- "hashtags": ["#Israel", "#Economy", "#MiddleEast"],
- "cover": {"t": 6.0, "text": "Israel lives on *US aid?*|Really?", "big": "0.6%"}
+ "hashtags": [
+  "#Israel",
+  "#Economy",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "t": 6.0,
+  "text": "Israel lives on *US aid?*|Really?",
+  "big": "0.6%"
+ }
 }
