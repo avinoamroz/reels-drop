@@ -69,7 +69,7 @@
    "say": "Numbers are one dot. Intent is another. Here we connect the dots, so you can be Israel's best advocate.",
    "screen": "We connect the dots. Follow *@noamroz__*",
    "at": "L13",
-   "until": "L14e"
+   "until": "L13e"
   },
   {
    "follow": true
@@ -150,7 +150,7 @@
      "size": 44
     }
    ],
-   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+   "credit": "Map: Green Line in green"
   },
   "horse": {
    "x": -3000,
@@ -195,9 +195,9 @@
    },
    {
     "file": "templates/photos/war_genocide_rwanda/potocari.jpg",
-    "at": "L12",
+    "at": "L11",
     "until": "L13",
-    "dim": 0.35,
+    "dim": 0.45,
     "kb": [
      0.5,
      0.5,
@@ -262,6 +262,24 @@
     "sub2": "Gaza's count does not separate fighters",
     "y": 930,
     "size": 170
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.1",
+    "txt": "75% vs 3.4%",
+    "head": "My take",
+    "sub": "not the same thing",
+    "y": 930,
+    "size": 150
+   },
+   {
+    "at": "L10",
+    "until": "L11-0.1",
+    "txt": "Intent",
+    "sub": "the aim to destroy a people",
+    "sub2": "Genocide Convention, Art. II, 1948",
+    "y": 930,
+    "size": 170
    }
   ],
   "listcard": [
@@ -269,10 +287,10 @@
     "at": "L8",
     "until": "L10-0.1",
     "title": "Share of the group killed",
-    "y": 930,
+    "y": 960,
     "vx": 380,
     "vsize": 96,
-    "lsize": 54,
+    "lsize": 56,
     "rows": [
      {
       "v": "75%",
@@ -285,7 +303,7 @@
       "v": "21%",
       "label": "Cambodia",
       "flag": "KH",
-      "sub": "all deaths; genocide of Cham, Vietnamese",
+      "sub": "all deaths; genocide ruling",
       "at": "L8+0.2"
      },
      {
@@ -298,20 +316,82 @@
       "v": "~1%",
       "label": "Rohingya 2017",
       "flag": "MM",
-      "sub": "est.; genocide, ICJ 2026",
+      "sub": "est.; genocide, ICJ",
       "at": "L9:rohingya"
      },
      {
       "v": "0.8%",
       "label": "Yazidis 2014",
-      "sub": "genocide, German court 2021",
+      "sub": "genocide, German court",
       "at": "L8:yazidis"
+     }
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "END-0.6",
+    "title": "Share of the group killed",
+    "y": 960,
+    "vx": 380,
+    "vsize": 96,
+    "lsize": 56,
+    "rows": [
+     {
+      "v": "75%",
+      "label": "Rwanda 1994",
+      "flag": "RW",
+      "sub": "genocide, UN tribunal",
+      "at": "L13+0.0"
+     },
+     {
+      "v": "21%",
+      "label": "Cambodia",
+      "flag": "KH",
+      "sub": "all deaths; genocide ruling",
+      "at": "L13+0.1"
+     },
+     {
+      "v": "3.4%",
+      "label": "Gaza",
+      "sub": "fighters incl.; no ruling",
+      "at": "L13+0.3"
+     },
+     {
+      "v": "~1%",
+      "label": "Rohingya 2017",
+      "flag": "MM",
+      "sub": "est.; genocide, ICJ",
+      "at": "L13+0.4"
+     },
+     {
+      "v": "0.8%",
+      "label": "Yazidis 2014",
+      "sub": "genocide, German court",
+      "at": "L13+0.6"
      }
     ]
    }
   ],
   "end_until": "L12e",
-  "title_y": 300
+  "title_y": 300,
+  "chips": [
+   {
+    "at": 0.55,
+    "until": "L1",
+    "big": "75%",
+    "sub": "Tutsi, Rwanda 1994",
+    "y": 1290,
+    "x": 60
+   },
+   {
+    "at": 0.95,
+    "until": "L1",
+    "big": "3.4%",
+    "sub": "Gaza, fighters incl.",
+    "y": 1290,
+    "x": 560
+   }
+  ]
  },
  "sources": [
   {
@@ -353,7 +433,7 @@
  ],
  "end": {
   "at": "L11",
-  "balance": "UN inquiry, Amnesty, HRW: genocide. Israel *rejects it.* ICJ: no ruling yet.",
+  "balance": "UN inquiry, Amnesty, HRW: genocide. *Israel rejects it.*",
   "cta": "Send this to *someone*",
   "cta_size": 54
  },

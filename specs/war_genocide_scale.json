@@ -81,7 +81,7 @@
    "say": "Rwanda is one dot. Gaza is another. Here we connect the dots, so you can be Israel's best advocate.",
    "screen": "We connect the dots. Follow *@noamroz__*",
    "at": "L13",
-   "until": "L14e"
+   "until": "L13e"
   },
   {
    "follow": true
@@ -162,7 +162,7 @@
      "size": 44
     }
    ],
-   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+   "credit": "Map: Green Line in green"
   },
   "horse": {
    "x": -3000,
@@ -194,7 +194,7 @@
     "file": "templates/photos/war_genocide_scale/leaflet.jpg",
     "at": "L9",
     "until": "L10:let",
-    "dim": 0.35,
+    "dim": 0.3,
     "kb": [
      0.5,
      0.45,
@@ -209,7 +209,7 @@
     "file": "templates/photos/war_genocide_scale/trucks.jpg",
     "at": "L10:let",
     "until": "L11",
-    "dim": 0.35,
+    "dim": 0.3,
     "kb": [
      0.5,
      0.5,
@@ -221,10 +221,25 @@
     "credit": "U.S. Army, public domain"
    },
    {
+    "file": "templates/photos/war_genocide_scale/peace_palace.jpg",
+    "at": "L11",
+    "until": "L12",
+    "dim": 0.45,
+    "kb": [
+     0.5,
+     0.5,
+     1.12,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "credit": "Velvet, CC BY-SA 4.0, Commons"
+   },
+   {
     "file": "templates/photos/war_genocide_scale/potocari.jpg",
     "at": "L13",
-    "until": "L13:gaza",
-    "dim": 0.35,
+    "until": "L15",
+    "dim": 0.4,
     "kb": [
      0.5,
      0.5,
@@ -238,62 +253,87 @@
   ],
   "ladder": {
    "at": "L4",
-   "until": "L8e+0.3",
-   "top": 430,
-   "pitch": 150,
+   "until": "L12e+0.2",
+   "top": 410,
+   "pitch": 160,
    "rows": [
     {
      "label": "Rwanda 1994",
      "flag": "RW",
-     "sub": "About 3 in 4 Tutsi killed|UN tribunal: genocide",
+     "sub": "3 in 4 Tutsi killed. UN court: genocide",
      "col": "red",
-     "at": "L5:rwanda"
+     "at": "L5:rwanda",
+     "size": 64
     },
     {
      "label": "Cambodia 1975 to 1979",
      "flag": "KH",
-     "sub": "About 1.7 million died, 21%|UN-backed court, 2018: genocide",
+     "sub": "1.7M died. Court 2018: genocide",
      "col": "red",
-     "at": "L5:cambodia"
+     "at": "L5:cambodia",
+     "size": 64
     },
     {
      "label": "Srebrenica 1995",
      "flag": "BA",
-     "sub": "About 8,000 men and boys|UN tribunal and ICJ: genocide",
+     "sub": "8,000 men and boys. ICJ: genocide",
      "col": "red",
-     "at": "L5:srebrenica"
+     "at": "L5:srebrenica",
+     "size": 64
     },
     {
      "label": "Yazidis 2014, by ISIS",
-     "sub": "About 3,100 killed, 6,800 taken, 0.8%|German court, 2021: genocide",
+     "sub": "0.8% killed. Court 2021: genocide",
      "col": "red",
-     "at": "L5:yazidis"
+     "at": "L5:yazidis",
+     "size": 64
     },
     {
      "label": "Rohingya 2017",
      "flag": "MM",
-     "sub": "At least 10,000 killed|ICJ, Nov 2026: genocide",
+     "sub": "10,000+ killed. ICJ 2026: genocide",
      "col": "red",
-     "at": "L5:rohingya"
+     "at": "L5:rohingya",
+     "size": 64
     },
     {
      "label": "Gaza 2023 to 2025",
-     "sub": "74,808 dead, fighters included, 3.4%|UN inquiry: genocide. ICJ: no ruling yet",
+     "sub": "3.4% dead, fighters incl.|UN inquiry: genocide. No court ruling",
      "col": "sky",
      "hl": true,
-     "at": "L7:gaza"
+     "at": "L7:gaza",
+     "size": 64
     },
     {
      "label": "Mosul 2016 to 2017",
      "flag": "IQ",
-     "sub": "9,000 to 11,000 civilians killed|Urban war on ISIS. No genocide case",
+     "sub": "Up to 11,000 civilians. Urban war",
      "col": "yellow",
-     "at": "L6:mosul"
+     "at": "L6:mosul",
+     "size": 64
     }
    ]
   },
-  "end_until": "L12e",
-  "title_y": 300
+  "end_until": "L11e+0.2",
+  "title_y": 300,
+  "chips": [
+   {
+    "at": 0.55,
+    "until": "L1",
+    "big": "3 in 4",
+    "sub": "Tutsi killed, Rwanda 1994",
+    "y": 1290,
+    "x": 60
+   },
+   {
+    "at": 0.95,
+    "until": "L1",
+    "big": "3.4%",
+    "sub": "Gaza dead, fighters incl.",
+    "y": 1290,
+    "x": 560
+   }
+  ]
  },
  "sources": [
   {
@@ -335,7 +375,7 @@
  ],
  "end": {
   "at": "L11",
-  "balance": "UN inquiry, Amnesty, HRW: genocide. Israel *rejects it.* ICJ: no ruling yet.",
+  "balance": "UN inquiry, Amnesty, HRW: genocide. *Israel rejects it.*",
   "cta": "Send this to *someone*",
   "cta_size": 54
  },

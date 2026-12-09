@@ -8,7 +8,7 @@
   "lufs": -16
  },
  "voice": {
-  "tempo": 1.12,
+  "tempo": 1.15,
   "gap": 0.1,
   "lead": 0.1,
   "maxpause": 0.18
@@ -21,19 +21,19 @@
    "say": "Gaza: an open-air prison? Let's put it on a scale."
   },
   {
-   "say": "First, two words. A blockade is a legal term: a closure in war, with rules to let aid pass.",
+   "say": "Blockade is a legal term: a closure in war, with rules for aid.",
    "screen": "Blockade: a *legal* term",
    "at": "L1",
    "until": "L1e"
   },
   {
-   "say": "Open-air prison is a political phrase. David Cameron said prison camp, in 2010. Human Rights Watch says open-air prison.",
+   "say": "Open-air prison is a political phrase. Human Rights Watch uses it.",
    "screen": "Open-air prison: a *political* phrase",
    "at": "L2",
    "until": "L2e"
   },
   {
-   "say": "So let's rank closed places by two tests. Can people leave? Can goods get in?",
+   "say": "Two tests. Can people leave? Can goods get in?",
    "screen": "Can people *leave?* Can goods *get in?*",
    "at": "L3",
    "until": "L3e"
@@ -42,40 +42,37 @@
    "say": "Most open: Cuba, under the US embargo. Its airports and ports work."
   },
   {
-   "say": "Qatar, 2017 to 2021: the land border was shut, but planes and ships kept going."
+   "say": "Qatar, 2017 to 2021: land border shut, planes and ships still going."
   },
   {
-   "say": "Gaza, 2022: no airport, no sea port, and permits to leave."
+   "say": "Gaza, 2022: no airport, no port, permits to leave. Still, 569,316 exits, and over 106,000 truckloads in."
   },
   {
-   "say": "Still: 569,316 exits, and over 106,000 truckloads in."
+   "say": "North Korea: in 2019, 1,047 escaped to the South."
   },
   {
-   "say": "North Korea: people can't leave freely. In 2019, 1,047 escaped to the South."
+   "say": "Nagorno-Karabakh, 2023: its only road cut for 9 months."
   },
   {
-   "say": "Nagorno-Karabakh, 2023: its only road cut for 9 months. The world court ordered it open."
+   "say": "Leningrad, under siege: about 650,000 died in 1942 alone."
   },
   {
-   "say": "And Leningrad, under siege: about 650,000 died in 1942 alone."
+   "say": "Gaza was really closed, by Israel and Egypt, with severe limits. The UN calls it a blockade."
   },
   {
-   "say": "Gaza was really closed, by Israel and by Egypt, with severe limits. The UN calls it a blockade."
-  },
-  {
-   "say": "Both cited <<h|ɑ|ˈ|m|ɑ|s>> rule and attacks. In 2011, a UN panel called the sea blockade a legitimate security measure."
+   "say": "Both cited <<h|ɑ|ˈ|m|ɑ|s>> rule and attacks. A 2011 UN panel called the sea blockade a legitimate security measure."
   },
   {
    "say": "My take: closed, yes. Sealed, no.",
    "screen": "My take: closed, *yes.* Sealed, *no.*",
-   "at": "L13",
-   "until": "L13e+0.2"
+   "at": "L12",
+   "until": "L12e+0.2"
   },
   {
    "say": "Gaza is one dot. Leningrad is another. Here we connect the dots, so you can be Israel's best advocate.",
    "screen": "We connect the dots. Follow *@noamroz__*",
-   "at": "L14",
-   "until": "L15e"
+   "at": "L13",
+   "until": "L13e"
   },
   {
    "follow": true
@@ -156,7 +153,7 @@
      "size": 44
     }
    ],
-   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+   "credit": "Map: Green Line in green"
   },
   "horse": {
    "x": -3000,
@@ -216,70 +213,109 @@
    },
    {
     "file": "templates/photos/prison_blockade_scale/trucks.jpg",
-    "at": "L11",
-    "until": "L12:panel",
-    "dim": 0.35,
+    "at": "L10",
+    "until": "L13:leningrad",
+    "dim": 0.4,
     "kb": [
      0.5,
      0.5,
      1.0,
-     0.52,
-     0.48,
-     1.12
+     0.55,
+     0.5,
+     1.15
     ],
     "credit": "U.S. Army, public domain"
+   },
+   {
+    "file": "templates/photos/prison_blockade_scale/ladoga.jpg",
+    "at": "L13:leningrad",
+    "until": "L15",
+    "dim": 0.4,
+    "kb": [
+     0.5,
+     0.5,
+     1.1,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "credit": "Boris Kudoyarov (RIA Novosti), CC BY-SA 3.0, Commons"
    }
   ],
   "ladder": {
    "at": "L4",
-   "until": "L10e+0.3",
-   "top": 430,
-   "pitch": 160,
+   "until": "L9e+0.3",
+   "top": 420,
+   "pitch": 185,
    "rows": [
     {
      "label": "Cuba, US embargo",
      "flag": "CU",
      "sub": "Airports and ports open|Trades with most of the world",
      "col": "green",
-     "at": "L4:cuba"
+     "at": "L4:cuba",
+     "size": 64
     },
     {
      "label": "Qatar 2017 to 2021",
      "flag": "QA",
-     "sub": "Land border, neighbours' airspace shut|Airport and sea port kept working",
+     "sub": "Land border, nearby airspace shut|Airport and sea port working",
      "col": "green",
-     "at": "L5:qatar"
+     "at": "L5:qatar",
+     "size": 64
     },
     {
      "label": "Gaza 2022",
-     "sub": "569,316 exits, 106,449 truckloads in|No airport or sea port; exit permits",
+     "sub": "569,316 exits, 106,449 truckloads in|No airport or sea port; permits",
      "col": "sky",
      "hl": true,
-     "at": "L6:gaza"
+     "at": "L6:gaza",
+     "size": 64
     },
     {
      "label": "North Korea",
      "flag": "KP",
      "sub": "Citizens may not leave freely|1,047 escaped to the South, 2019",
      "col": "orange",
-     "at": "L8:north"
+     "at": "L7:north",
+     "size": 64
     },
     {
      "label": "Nagorno-Karabakh 2023",
      "sub": "Only road cut for 9 months|ICJ ordered it reopened, Feb 2023",
      "col": "red",
-     "at": "L9:nagorno"
+     "at": "L8:nagorno",
+     "size": 64
     },
     {
      "label": "Leningrad 1941 to 1944",
      "sub": "872 days of siege|About 650,000 died in 1942 alone",
      "col": "red",
-     "at": "L10:leningrad"
+     "at": "L9:leningrad",
+     "size": 64
     }
    ]
   },
-  "end_until": "L12e",
-  "title_y": 300
+  "end_until": "L11e",
+  "title_y": 300,
+  "chips": [
+   {
+    "at": 0.55,
+    "until": "L1",
+    "big": "569,316",
+    "sub": "exits from Gaza, 2022",
+    "y": 1290,
+    "x": 60
+   },
+   {
+    "at": 0.95,
+    "until": "L1",
+    "big": "1,047",
+    "sub": "escaped North Korea, 2019",
+    "y": 1290,
+    "x": 560
+   }
+  ]
  },
  "sources": [
   {
@@ -289,7 +325,7 @@
    "until": "L2"
   },
   {
-   "label": "Cameron, Ankara speech 2010; HRW, 14 Jun",
+   "label": "Human Rights Watch, 14 Jun",
    "year": 2022,
    "at": "L2",
    "until": "L3"
@@ -310,36 +346,36 @@
    "label": "OCHA, Movement in and out of Gaza in 2022",
    "year": 2023,
    "at": "L6",
-   "until": "L8"
+   "until": "L7"
   },
   {
    "label": "South Korea Ministry of Unification",
    "year": 2024,
-   "at": "L8",
-   "until": "L9"
+   "at": "L7",
+   "until": "L8"
   },
   {
    "label": "ICJ order, Armenia v. Azerbaijan, 22 Feb",
    "year": 2023,
-   "at": "L9",
-   "until": "L10"
+   "at": "L8",
+   "until": "L9"
   },
   {
    "label": "Britannica, Siege of Leningrad",
    "year": 2024,
-   "at": "L10",
-   "until": "L11"
+   "at": "L9",
+   "until": "L10"
   },
   {
-   "label": "Israel MFA 2007; HRW 2015; UN Palmer report",
+   "label": "OCHA; Israel MFA 2007; HRW 2015; UN Palmer report",
    "year": 2011,
-   "at": "L11",
-   "until": "L13"
+   "at": "L10",
+   "until": "L12"
   }
  ],
  "end": {
-  "at": "L11",
-  "balance": "A real closure by *Israel and Egypt.* The UN calls it a blockade.",
+  "at": "L10",
+  "balance": "Real closure by *Israel and Egypt.* UN: a blockade.",
   "cta": "Send this to *someone*",
   "cta_size": 54
  },
