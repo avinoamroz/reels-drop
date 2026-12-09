@@ -112,10 +112,16 @@ def run(S):
     nod = [p for p in P if p["nod"]]
     for p in P:
         if not p["nod"]: p["ax"], p["ay"] = fx(p["x"]), fy(p["y"])
-    for k, p in enumerate(nod):
-        if p.get("x") is not None: p["ax"] = fx(p["x"])
-        else: p["ax"] = BX1 - 60 - 150 * k
-        p["ay"] = LANE_Y
+    # lane: at their own x when known and few; else left to right by name width (names to the right of the flags)
+    SEQ = any(p.get("x") is None for p in nod) or len(nod) > 2
+    if SEQ:
+        tmp0 = Canvas(BG.copy()); ws_ = [tmp0.tw(p["name"].split("|")[0], 36) + 26 for p in nod]
+        need = sum(2 * R0 + 12 + w for w in ws_); gap = max(6.0, (1060 - 20 - need) / max(1, len(nod)))
+        x_ = 20 + R0 + gap / 2
+        for p, w in zip(nod, ws_): p["ax"] = x_; x_ += 2 * R0 + 12 + w + gap
+    else:
+        for p in nod: p["ax"] = fx(p["x"])
+    for p in nod: p["ay"] = LANE_Y
 
     # relax flags apart (zoom 1); thin leader from the exact dot where a flag had to move
     pos = {p["code"]: np.array([p["ax"], p["ay"]], float) for p in P}
@@ -146,6 +152,7 @@ def run(S):
         cands = [(x + g, y - h / 2), (x - g - w, y - h / 2), (x - w / 2, y - g - h), (x - w / 2, y + g),
                  (x + g * 0.75, y - g * 0.75 - h), (x - g * 0.75 - w, y - g * 0.75 - h), (x + g * 0.75, y + g * 0.75), (x - g * 0.75 - w, y + g * 0.75)]
         best = None
+        if p["nod"] and SEQ: cands = cands[:1]
         for k, (lx, ly) in enumerate(cands):
             r = (lx, ly, lx + w, ly + h)
             sc = sum(ov(r, fb) for fb in flag_boxes) * 2 + sum(ov(r, q) for q in placed) * 3 + k * 40
@@ -232,8 +239,12 @@ def run(S):
         c.save(); c.translate(40, (BY0 + BY1) / 2); c.rotate(-math.pi / 2)
         cv.text(Y["label"], 0, 0, 44, WHITE, a, maxw=BH, minsz=36); c.restore()
         if nod:
-            cv.text(D.get("nodata", "No data"), 30, LANE_Y, 38, "#8FA3C0", a, align="l", bold=False, maxw=200)
-            cv.line([(30 + cv.tw(D.get("nodata", "No data"), 38, False) + 16, LANE_Y), (1050, LANE_Y)], "#3A527A", 2, 0.8 * a, dash=[6, 10])
+            if SEQ:
+                cv.text(D.get("nodata", "No data") + ":", 24, BY1 + 86, 38, "#8FA3C0", a, align="l", bold=False, maxw=240)
+                cv.line([(20, LANE_Y), (1060, LANE_Y)], "#3A527A", 2, 0.8 * a, dash=[6, 10])
+            else:
+                cv.text(D.get("nodata", "No data"), 30, LANE_Y, 38, "#8FA3C0", a, align="l", bold=False, maxw=200)
+                cv.line([(30 + cv.tw(D.get("nodata", "No data"), 38, False) + 16, LANE_Y), (1050, LANE_Y)], "#3A527A", 2, 0.8 * a, dash=[6, 10])
         # axis sources, small, always with the chart
         sy0 = LANE_Y + 62 if nod else BY1 + 128
         for k, s in enumerate([s for s in (X.get("src"), Y.get("src")) if s]):
@@ -316,6 +327,8 @@ def run(S):
             ox, oy, w, h, ls = p["lab"]
             sc = s if s > 1 else 1
             lx, ly = fx_ + ox * sc, fy_ + oy * sc
+            if clip and (lx < BX0 + 4 or lx + w > BX1 - 4 or ly < BY0 + 4 or ly + h > BY1 - 4):
+                c.restore(); continue          # zoomed in: a name the box edge would cut is left out
             hl = p.get("hl")
             cv.rrect(lx, ly, w, h, 20, YEL if hl else DARK, (0.95 if hl else 0.85) * la, stroke=None if hl else "#4A6590", lw=1.5, sa=0.8 * la)
             for k, txt in enumerate(ls):
