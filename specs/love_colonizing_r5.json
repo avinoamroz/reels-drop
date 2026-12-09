@@ -122,11 +122,11 @@
     "dur": 1.3
    },
    {
-    "at": "L2",
+    "at": "L3",
     "view": [
-     20.0,
-     20.0,
-     215.0,
+     25.0,
+     22.0,
+     175.0,
      930
     ],
     "dur": 1.0
@@ -531,43 +531,6 @@
   ],
   "bars": [
    {
-    "at": "L3:quarter",
-    "until": "L5-0.1",
-    "title": "Share of the world's land, at peak",
-    "y": 1180,
-    "vmax": 27,
-    "rows": [
-     {
-      "label": "British Empire",
-      "flag": "GB",
-      "value": 26.3,
-      "txt": "26%",
-      "at": "L3:quarter"
-     },
-     {
-      "label": "Russian Empire",
-      "flag": "RU",
-      "value": 16.9,
-      "txt": "17%",
-      "at": "L4:seventeen"
-     },
-     {
-      "label": "Spanish Empire",
-      "flag": "ES",
-      "value": 10.2,
-      "txt": "10%",
-      "at": "L4:ten"
-     },
-     {
-      "label": "French Empire",
-      "flag": "FR",
-      "value": 8.5,
-      "txt": "8.5%",
-      "at": "L4:eight"
-     }
-    ]
-   },
-   {
     "at": "L7:zero+1.6",
     "until": "L9-0.1",
     "title": "Share of the world's land, at peak",
@@ -621,8 +584,8 @@
     "from": 26.3,
     "suffix": "%",
     "dec": 2,
-    "sub": "Israel, Judea and Samaria (West Bank), Gaza",
-    "y": 1250
+    "sub": "Israel + Judea and Samaria (West Bank) + Gaza",
+    "y": 950
    }
   ],
   "zones": [
@@ -736,7 +699,39 @@
   ],
   "names": [
    {
-    "at": "L5",
+    "at": "L3:quarter",
+    "until": "L5",
+    "text": "British Empire 26%",
+    "lon": 80.0,
+    "lat": 30.0,
+    "size": 52
+   },
+   {
+    "at": "L4:seventeen",
+    "until": "L5",
+    "text": "Russia 17%",
+    "lon": 95.0,
+    "lat": 64.0,
+    "size": 52
+   },
+   {
+    "at": "L4:ten",
+    "until": "L5",
+    "text": "Spain 10%",
+    "lon": -62.0,
+    "lat": -12.0,
+    "size": 52
+   },
+   {
+    "at": "L4:eight",
+    "until": "L5",
+    "text": "France 8.5%",
+    "lon": 2.0,
+    "lat": 12.0,
+    "size": 52
+   },
+   {
+    "at": "L5+1.4",
     "until": "L7",
     "text": "Judea and Samaria (West Bank)",
     "lon": 35.25,
@@ -818,11 +813,23 @@
      "year": 1982
     },
     {
+     "at": "L11-0.35",
+     "year": 1982
+    },
+    {
      "at": "L11",
      "year": 1995
     },
     {
+     "at": "L12-0.35",
+     "year": 1995
+    },
+    {
      "at": "L12",
+     "year": 2005
+    },
+    {
+     "at": "L13-0.35",
      "year": 2005
     },
     {
@@ -870,7 +877,7 @@
     "file": "templates/photos/israel_spirit_animal/beach.jpg",
     "at": "L1",
     "until": "L2+0.1",
-    "credit": "Tel Aviv beach: Dan Harrelson, CC BY 2.0",
+    "credit": "Tel Aviv: Dan Harrelson, CC BY 2.0",
     "kb": [
      0.5,
      0.5,
@@ -884,7 +891,7 @@
     "file": "templates/photos/faiths_tree/bm_hebron.jpg",
     "at": "L6:jewish",
     "until": "L7",
-    "credit": "Cave of the Patriarchs, Hebron: Djampa, CC BY-SA 4.0",
+    "credit": "Hebron: Djampa, CC BY-SA 4.0",
     "kb": [
      0.5,
      0.5,
@@ -898,7 +905,7 @@
     "file": "templates/photos/peace_treaties_r2/sadatbegin.jpg",
     "at": "L10:peace-0.6",
     "until": "L11",
-    "credit": "Sadat and Begin, 1977: Israel GPO, CC BY-SA 3.0",
+    "credit": "Sadat and Begin: GPO, CC BY-SA 3.0",
     "kb": [
      0.5,
      0.45,
@@ -912,7 +919,7 @@
     "file": "templates/photos/terror_state_if/tsi_gaza05.jpg",
     "at": "L12:every",
     "until": "L13",
-    "credit": "IDF leaves Gaza, 2005: IDF, CC BY-SA 2.0",
+    "credit": "Gaza 2005: IDF, CC BY-SA 2.0",
     "kb": [
      0.5,
      0.5,
@@ -926,7 +933,7 @@
     "file": "templates/photos/us_aid_share/ua_irondome.jpg",
     "at": "L13:rockets+0.6",
     "until": "L14",
-    "credit": "Iron Dome: IDF Spokesperson's Unit, CC BY-SA 3.0",
+    "credit": "Iron Dome: IDF, CC BY-SA 3.0",
     "kb": [
      0.5,
      0.4,

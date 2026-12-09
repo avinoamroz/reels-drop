@@ -79,8 +79,8 @@
  "data": {
   "caption": "Colonization Olympics: Israel scored *0.02%*",
   "caption_size": 76,
-  "size": 80,
-  "row_h": 112,
+  "size": 92,
+  "row_h": 128,
   "src_y": 1548,
   "subs_y": 1685,
   "tag": {
@@ -211,47 +211,62 @@
     ]
    }
   ],
-  "scrawls": [
-   {
-    "text": "LIVE",
-    "x": 930,
-    "y": 560,
-    "at": 0.4,
-    "until": "L1",
-    "size": 64,
-    "color": "red",
-    "rot": -8,
-    "dur": 0.4
-   },
-   {
-    "text": "on horses!",
-    "x": 830,
-    "y": 905,
-    "at": "L3:horses",
-    "until": "L5",
-    "size": 64,
-    "color": "blue",
-    "rot": -6,
-    "dur": 0.5
-   },
-   {
-    "text": "Fairest scoreboard? Your call.",
-    "x": 560,
-    "y": 1180,
-    "at": "L12:colonizer+0.4",
-    "until": "L13",
-    "size": 64,
-    "color": "blue",
-    "rot": -2,
-    "dur": 1.0
-   }
-  ],
   "stickies": [
+   {
+    "at": 0.0,
+    "until": "L1:event",
+    "x": 800,
+    "y": 1120,
+    "w": 420,
+    "rot": 4,
+    "lines": [
+     {
+      "text": "LIVE"
+     },
+     {
+      "text": "from the stadium"
+     }
+    ]
+   },
+   {
+    "at": "L3:horses",
+    "until": "L4:bronze",
+    "x": 790,
+    "y": 1180,
+    "w": 400,
+    "rot": -5,
+    "lines": [
+     {
+      "text": "*on horses!*",
+      "size": 76
+     }
+    ]
+   },
+   {
+    "at": "L5:still",
+    "until": "L6:zero",
+    "x": 760,
+    "y": 1250,
+    "w": 460,
+    "rot": 3,
+    "lines": [
+     {
+      "text": "ISRAEL"
+     },
+     {
+      "text": "*DNF*",
+      "size": 96
+     },
+     {
+      "text": "did not finish"
+     }
+    ]
+   },
    {
     "at": "L9:sends",
     "until": "L10-0.2",
     "x": 330,
-    "y": 1050,
+    "y": 1060,
     "w": 440,
     "rot": -4,
     "lines": [
@@ -266,16 +281,33 @@
       "text": "Israel and Jordan"
      }
     ]
+   },
+   {
+    "at": "L12:colonizer+0.3",
+    "until": "L13:each-0.6",
+    "x": 560,
+    "y": 1100,
+    "w": 620,
+    "rot": -3,
+    "lines": [
+     {
+      "text": "Fairest scoreboard?"
+     },
+     {
+      "text": "*Your call.*",
+      "size": 84
+     }
+    ]
    }
   ],
   "photos": [
    {
     "file": "templates/photos/colonizer_tax/ctx_eih1.jpg",
     "at": "L2:british",
-    "until": "L3:mongols",
+    "until": "L3:silver",
     "credit": "East India House, c. 1800, CC0",
     "x": 790,
-    "y": 1250,
+    "y": 1200,
     "w": 400,
     "rot": 4
    },
