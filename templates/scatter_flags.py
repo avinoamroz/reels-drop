@@ -280,6 +280,7 @@ def run(S):
                 lx = min(max(cx, w / 2 + 20), W - w / 2 - 20)
                 cv.rrect(lx - w / 2, ly - 36, w, 72, 36, YEL, 0.95 * la); cv.text(txt.replace("*", ""), lx, ly, 46, DARK, la, maxw=w - 30, shadow=False)
         zc = cm[2]; mg = max(0.0, 1 - (zc - 1) / 0.35)
+        pills = []
         for p in P:
             if p["code"] not in res: continue
             fx_, fy_, ax, ay, a, s, lp = res[p["code"]]
@@ -306,14 +307,19 @@ def run(S):
             if p.get("crowd") and not p.get("hl"):
                 inclub = max([win(t, cl["t0"], cl["t1"], 0.3, 0.3) for cl in CLB if p["code"] in cl["codes"]] + [0])
                 la *= max(win(t, p["t0"] + 0.3, p["t0"] + 2.6, 0.2, 0.35), g, inclub)
-            if la > 0.01:
-                ox, oy, w, h, ls = p["lab"]
-                sc = s if s > 1 else 1
-                lx, ly = fx_ + ox * sc, fy_ + oy * sc
-                hl = p.get("hl")
-                cv.rrect(lx, ly, w, h, 20, YEL if hl else DARK, (0.95 if hl else 0.78) * la, stroke=None if hl else "#4A6590", lw=1.5, sa=0.8 * la)
-                for k, txt in enumerate(ls):
-                    cv.text(txt, lx + w / 2, ly + 26 + 46 * k, LS, DARK if hl else WHITE, la, maxw=w - 16, shadow=False)
+            if la > 0.01: pills.append((p, fx_, fy_, s, la, clip))
+            if clip: c.restore()
+        # name pills on top of every flag (a later flag never hides a name); callouts (crowded) last
+        for p, fx_, fy_, s, la, clip in sorted(pills, key=lambda x: (bool(x[0].get("crowd")) and not x[0].get("hl"), bool(x[0].get("hl")))):
+            if clip:
+                c.save(); c.rectangle(BX0 - 160 * mg, BY0 - 60 * mg, BW + 200 * mg, BH + 90 * mg); c.clip()
+            ox, oy, w, h, ls = p["lab"]
+            sc = s if s > 1 else 1
+            lx, ly = fx_ + ox * sc, fy_ + oy * sc
+            hl = p.get("hl")
+            cv.rrect(lx, ly, w, h, 20, YEL if hl else DARK, (0.95 if hl else 0.85) * la, stroke=None if hl else "#4A6590", lw=1.5, sa=0.8 * la)
+            for k, txt in enumerate(ls):
+                cv.text(txt, lx + w / 2, ly + 26 + 46 * k, LS, DARK if hl else WHITE, la, maxw=w - 16, shadow=False)
             if clip: c.restore()
         # focus tags
         for f in FOC:
