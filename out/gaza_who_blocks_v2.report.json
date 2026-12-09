@@ -89,8 +89,92 @@
   }
  ],
  "transcript": {
-  "score": null,
-  "error": "Got: HfHubHTTPError: (Request ID: Root=1-6b19d124-697b20663f3c56a25f40dc6d;2539fd83-13af-45e4-acd2-ca2ca713fbbc)\n\n429 Too Many Requests: you have reached your 'api' rate limit.\nRetry after 24 seconds (0/500 requests remaining in current 300s window).\nUrl: https://huggingface.co/api/models/Systran/fa"
+  "score": 0.951,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Gaza's thirteen kilometer wall. This is how Gaza is blocked.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Six meters high. Five meters underground. Built by Egypt.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt? Wait. Isn't Israel the one blocking Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Before two thousand, over twenty-six thousand Gazans crossed into Israel daily.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "From twenty twenty-one to twenty twenty-three, work permits went from seven thousand to eighteen thousand.",
+    "score": 0.882,
+    "flag": "ok"
+   },
+   {
+    "line": "Building and farming, all over Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Trucks in twenty twenty-two: seventy-four thousand from Israel. Thirty-two thousand from Egypt.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Power: one hundred and twenty megawatts from Israel. Egypt's lines? Cut off in twenty eighteen.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Water: eighteen point five million cubic meters from Israel. From Egypt: zero.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And Egypt's side? Over three thousand buildings razed for a buffer zone.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "From twenty fifteen to twenty seventeen, after attacks in Sinai, Egypt kept Rafah closed nine days in ten.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "So why does no one talk about this border?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Maybe Egypt is the one blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel restricts Gaza too, since HAMAS took over in two thousand seven, after rockets and attacks. Its stated reason: security.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Both borders are closed. Only one gets the cameras.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, who really blocks Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Gaza's 13-kilometer wall. This is how Gaza is blocked. 6 meters high, 5 meters underground. Built by Egypt. Egypt? Wait, isn't Israel the one blocking Gaza? Before 2000, over 26,000 Gazans crossed into Israel daily. From 2021 to 2023, work permits went from 7,000 to 18,000, building and farming all over Israel. Trucks in 2022, 74,000 from Israel, 32,000 from Egypt. Power 120 megawatts from Israel. Egypt's lines cut off in 2018. Water 18.5 million cubic meters from Israel. From Egypt, zero. And Egypt's side, over 3,000 buildings raised for a buffer zone. From 2015 to 2017, after attacks in Sinai, Egypt kept Rafa closed 9 days in 10. So why does no one talk about this border? Maybe Egypt is the one blockading Gaza. Israel restricts Gaza too, since Hamas took over in 2007 after rockets and attacks. It's state of reason. Security. Both borders are closed, only one gets the cameras. So, who really blocks Gaza?",
+  "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "pre-made voice file voice/gaza_who_blocks_v2_kept.wav",
@@ -105,5 +189,5 @@
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 163.0
+ "render_s": 212.1
 }
