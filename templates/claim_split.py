@@ -18,7 +18,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
     rank     title, unit, rows [{label, flag, emo, value (null = "no data"), dec, prefix, suffix, txt, hl, at}] best first,
              vmax, punch {txt, sub, at}, note
     photo    file (repo path, pulled into the sparse CI checkout), credit, kb [cx0, cy0, z0, cx1, cy1, z1], dim,
-             year (big yellow chip), title (*word* yellow), sub
+             year (big yellow chip), title (*word* yellow), sub, low (true: text block lower, for portraits)
     duel     two photos side by side (left/right halves): left {file, credit, kb, tag}, right {...}, title, sub
     verdict  claim (text in the crimson half), strike_at, strike (default true; false = the claim only fades), big {value, from, dec, prefix, suffix, era, txt, sub}, stamp {text, at}
     card     title (*word* yellow), sub, emo, photo {file, credit, kb, dim}
@@ -267,7 +267,7 @@ def run(S):
             cv.text(fmt_val(v, r, u > 0.995), xb + w1 + 18, y, 58, YEL if r.get("hl") else WHITE, ra, align="l",
                     maxw=1060 - xb - w1 - 18, minsz=40)
         if s.get("punch"): sticker(cv, s["punch"], s.get("pt"), t, min(1420, y0 + n * rowh + 50), 1.0)
-        if s.get("note"): cv.text(s["note"], 540, 1470, 42, LAB, seg(lt, 0.4, 0.8), bold=False, maxw=980, minsz=36)
+        if s.get("note"): credit(cv, s["note"], 1450, seg(lt, 0.4, 0.8))
         return cv.out().astype(np.float32)
 
     VIG = None
@@ -283,12 +283,12 @@ def run(S):
         img = img * (1 - dim) * VIG + _bgr(NV0) * (1 - VIG) * 0.9
         cv = Canvas(img); lt = t - s["t0"]
         if s.get("year"):
-            ya = seg(lt, 0.15, 0.45); w = cv.tw(s["year"], 96) + 80; yy = 1060
+            ya = seg(lt, 0.15, 0.45); w = cv.tw(s["year"], 96) + 80; yy = 1060 + (170 if s.get("low") else 0)
             c = cv.c; c.save(); c.translate(540, yy); c.scale(0.9 + 0.1 * ya, 0.9 + 0.1 * ya); c.translate(-540, -yy)
             cv.rrect(540 - w / 2, yy - 70, w, 140, 36, YEL, ya); cv.text(s["year"], 540, yy, 96, DARK, ya, maxw=w - 30, shadow=False)
             c.restore()
-        if s.get("title"): wrapped(cv, s["title"], 1215, seg(lt, 0.3, 0.6), 72, 960)
-        if s.get("sub"): cv.text(s["sub"], 540, 1335, 46, LAB, seg(lt, 0.45, 0.75), bold=False, maxw=980, minsz=36)
+        if s.get("title"): wrapped(cv, s["title"], 1215 + (130 if s.get("low") else 0), seg(lt, 0.3, 0.6), 72, 960)
+        if s.get("sub"): cv.text(s["sub"], 540, 1335 + (95 if s.get("low") else 0), 46, LAB, seg(lt, 0.45, 0.75), bold=False, maxw=980, minsz=36)
         if s.get("credit"): credit(cv, "Photo: " + s["credit"], 312, 0.85 * seg(lt, 0.2, 0.5))
         return cv.out().astype(np.float32)
 

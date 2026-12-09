@@ -1,0 +1,327 @@
+{
+ "id": "muslims_freest",
+ "account": "noamroz__",
+ "template": "claim_split",
+ "hook": "Jews oppress Muslims in *Israel?*|Really?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.18
+ },
+ "lines": [
+  {
+   "say": "Jews oppress Muslims in Israel? Really?",
+   "gap": 0.3
+  },
+  {
+   "say": "Same test for every government around Israel: how free can you be?"
+  },
+  {
+   "say": "Freedom House, out of 100. Israel: 73."
+  },
+  {
+   "say": "Lebanon: 41. Jordan: 34. Egypt: 18. Syria and Iran: 10. Saudi Arabia: 9."
+  },
+  {
+   "say": "Press freedom? A tie. Lebanon ranks 115th, Israel 116th."
+  },
+  {
+   "say": "October 2026: Arab parties win 19 of 120 seats in the Knesset."
+  },
+  {
+   "say": "Weeks earlier, an election committee tried to ban them. The Supreme Court overruled it."
+  },
+  {
+   "say": "On that court sits Justice Khaled Kabub, a Muslim, since 2022."
+  },
+  {
+   "say": "Perfect? No. 79 percent of Arab citizens told Pew that Muslims face a lot of discrimination."
+  },
+  {
+   "say": "So, oppressed by law? They vote, they judge, they win seats. Equality isn't finished."
+  },
+  {
+   "say": "Freedom is one dot. Who gets a vote is the bigger picture."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, do Jews oppress Muslims in Israel?"
+  }
+ ],
+ "data": {
+  "brand": "Israel Facts",
+  "scenes": [
+   {
+    "kind": "claim",
+    "at": 0.0,
+    "label": "THE CLAIM",
+    "label2": "THE RECORD",
+    "teaser": {
+     "from": 0,
+     "value": 19,
+     "dur": 1.1,
+     "delay": 0.2,
+     "sub": "Knesset seats won by Arab parties, 2026"
+    },
+    "stamp": {
+     "text": "LET'S COMPARE",
+     "at": "L1"
+    }
+   },
+   {
+    "kind": "photo",
+    "at": "L1:same",
+    "file": "photos/bh_aqsa.jpg",
+    "credit": "Al-Aqsa Mosque, Jerusalem. Godot13, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.15
+    ],
+    "year": "One test",
+    "title": "How *free* can you be?",
+    "sub": "Governments, not peoples"
+   },
+   {
+    "kind": "rank",
+    "at": "L2",
+    "title": "Freedom score, *2026*",
+    "unit": "Freedom House, out of 100",
+    "vmax": 100,
+    "rows": [
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 73,
+      "hl": true,
+      "at": "L2:israel"
+     },
+     {
+      "label": "Lebanon",
+      "flag": "LB",
+      "value": 41,
+      "at": "L3:lebanon"
+     },
+     {
+      "label": "Jordan",
+      "flag": "JO",
+      "value": 34,
+      "at": "L3:jordan"
+     },
+     {
+      "label": "Egypt",
+      "flag": "EG",
+      "value": 18,
+      "at": "L3:egypt"
+     },
+     {
+      "label": "Syria",
+      "flag": "SY",
+      "value": 10,
+      "at": "L3:syria"
+     },
+     {
+      "label": "Iran",
+      "flag": "IR",
+      "value": 10,
+      "at": "L3:iran"
+     },
+     {
+      "label": "Saudi Arabia",
+      "flag": "SA",
+      "value": 9,
+      "at": "L3:saudi"
+     }
+    ],
+    "note": "Israel's score excludes Judea and Samaria (West Bank) and Gaza"
+   },
+   {
+    "kind": "card",
+    "at": "L4",
+    "emo": "📰",
+    "title": "Press freedom: *a tie*",
+    "sub": "Lebanon 115th, Israel 116th of 180. Jordan 142nd, Iran 177th."
+   },
+   {
+    "kind": "photo",
+    "at": "L5",
+    "file": "photos/jl_il_knesset.jpg",
+    "credit": "The Knesset. Clema12, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.2
+    ],
+    "year": "Oct 2026",
+    "title": "Arab parties: *19* of 120 seats",
+    "sub": "Joint List 11, Ra'am 8"
+   },
+   {
+    "kind": "photo",
+    "at": "L6",
+    "file": "photos/npz_court.jpg",
+    "credit": "Supreme Court, Jerusalem. Fallaner, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.15
+    ],
+    "year": "Oct 2026",
+    "title": "The ban? *Overruled*",
+    "sub": "Israel's Supreme Court"
+   },
+   {
+    "kind": "photo",
+    "at": "L7",
+    "file": "photos/hic_kab.jpg",
+    "credit": "Justice Khaled Kabub. Judiciary of Israel, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.4,
+     1.08
+    ],
+    "dim": 0.05,
+    "year": "Since 2022",
+    "title": "Justice Khaled *Kabub*",
+    "sub": "First Muslim permanent Supreme Court justice",
+    "low": true
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "emo": "⚖️",
+    "stroke": "#FF5A64",
+    "title": "*79%* of Arab citizens: Muslims face a lot of discrimination",
+    "sub": "Pew Research Center, 2016"
+   },
+   {
+    "kind": "verdict",
+    "at": "L9",
+    "claim": "Jews oppress Muslims in *Israel?*",
+    "strike": false,
+    "strike_at": "L9:vote",
+    "big": {
+     "value": 19,
+     "from": 0,
+     "suffix": " seats",
+     "sub": "They vote, judge, win seats. *Equality isn't finished.*"
+    },
+    "stamp": {
+     "text": "BY LAW? NO",
+     "at": "L9:seats"
+    }
+   },
+   {
+    "kind": "dots",
+    "at": "L10",
+    "text_at": "L11:here",
+    "dots": [
+     {
+      "label": "73/100",
+      "at": "L10:freedom"
+     },
+     {
+      "label": "116th",
+      "at": "L10:one"
+     },
+     {
+      "label": "19 seats",
+      "at": "L10:who"
+     },
+     {
+      "label": "Court",
+      "at": "L10:vote"
+     },
+     {
+      "label": "Kabub",
+      "at": "L10:bigger"
+     },
+     {
+      "label": "79%",
+      "at": "L10:picture"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "follow": "Follow *@noamroz__*"
+   },
+   {
+    "kind": "claim",
+    "at": "L13",
+    "label": "THE CLAIM",
+    "label2": "THE RECORD",
+    "teaser": {
+     "from": 0,
+     "value": 0,
+     "dur": 0.1,
+     "delay": 0.0,
+     "sub": ""
+    }
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Freedom House, Freedom in the World",
+   "year": 2026,
+   "at": "L2",
+   "until": "L4"
+  },
+  {
+   "label": "RSF, World Press Freedom Index",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Central Elections Committee, final results",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Supreme Court ruling, 2 Oct",
+   "year": 2026,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Pew Research Center, Israel's Religiously Divided Society",
+   "year": 2016,
+   "at": "L8",
+   "until": "L9"
+  }
+ ],
+ "caption_en": "Same test for every government. 🗳️\n\n\"Jews oppress Muslims in Israel.\" Let's compare governments, not peoples.\n\nFreedom House 2026 (out of 100): 🇮🇱 Israel 73, 🇱🇧 Lebanon 41, 🇯🇴 Jordan 34, 🇪🇬 Egypt 18, 🇸🇾 Syria 10, 🇮🇷 Iran 10, 🇸🇦 Saudi Arabia 9. Israel's score excludes Judea and Samaria (West Bank) and Gaza, rated separately.\n\nPress freedom (RSF 2026, of 180): Lebanon 115th, Israel 116th, Syria 141st, Jordan 142nd, Egypt 169th, Saudi Arabia 176th, Iran 177th. Honestly, a tie at the top.\n\nOctober 2026: Arab parties won 19 of 120 Knesset seats (Joint List 11, Ra'am 8). Weeks earlier the election committee voted to ban them; the Supreme Court overruled it. Justice Khaled Kabub, a Muslim, has sat on that court since 2022.\n\nPerfect? No. 79% of Arab citizens told Pew that Muslims face a lot of discrimination, and a record 252 Arab citizens were murdered in 2025.\n\nThey vote, they judge, they win seats. Equality isn't finished.",
+ "caption_he": "\"היהודים מדכאים את המוסלמים בישראל\"? באמת? משווים ממשלות, לא עמים. Freedom House 2026: ישראל 73, לבנון 41, ירדן 34, מצרים 18, סוריה ואיראן 10, סעודיה 9. חופש עיתונות: לבנון 115, ישראל 116, כמעט תיקו. באוקטובר 2026 המפלגות הערביות זכו ב-19 מושבים, אחרי שבית המשפט העליון ביטל את פסילתן. השופט חאלד כבוב, מוסלמי, בעליון מאז 2022. מושלם? לא. 79% מהאזרחים הערבים אמרו ל-Pew שיש הרבה אפליה נגד מוסלמים. השוויון עוד לא הושלם.",
+ "hashtags": [
+  "#Israel",
+  "#Freedom",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "t": 12.0,
+  "text": "Jews oppress Muslims in *Israel?*|Really?",
+  "big": "73 vs 9"
+ }
+}
