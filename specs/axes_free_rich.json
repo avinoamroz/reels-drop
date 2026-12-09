@@ -1,0 +1,489 @@
+{
+ "id": "axes_free_rich",
+ "account": "noamroz__",
+ "template": "scatter_flags",
+ "hook": "Free AND rich?|Only *1* here.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.15,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "Free and rich? In this whole region, only one country is both."
+  },
+  {
+   "say": "Left to right: how free people are. Bottom to top: money per person."
+  },
+  {
+   "say": "Egypt, Jordan, Lebanon, Syria: bottom left. Less freedom, less money."
+  },
+  {
+   "say": "Iraq and Iran, the same corner. Turkey, a bit richer."
+  },
+  {
+   "say": "North Africa joins them."
+  },
+  {
+   "say": "Now the Gulf. Rich. Very rich. Free? Not so much.",
+   "screen": "The Gulf: *rich.* Free? Not so much."
+  },
+  {
+   "say": "Qatar makes more per person than America, but scores 25 out of 100 on freedom.",
+   "screen": "Qatar: richer than *America.* Freedom: *25/100*"
+  },
+  {
+   "say": "Now the West: America, Britain, Germany, France. Free and rich."
+  },
+  {
+   "say": "And one flag from this region lands right next to them."
+  },
+  {
+   "say": "Israel. 73 out of 100 on freedom, about 60,000 dollars per person.",
+   "screen": "*Israel:* freedom *73/100,* about *$60k* each"
+  },
+  {
+   "say": "Fair is fair: four Gulf states are richer per person than Israel.",
+   "screen": "*4* Gulf states are richer per person"
+  },
+  {
+   "say": "Freedom House scores Judea and Samaria, also called the West Bank, at 22, and Gaza at 2.",
+   "screen": "Rated separately: *22* and *2*"
+  },
+  {
+   "say": "And these scores are one group's judgement. So what matters more to you: free, or rich?"
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true,
+   "screen": ""
+  },
+  {
+   "say": "So, free and rich. Who makes the cut?"
+  }
+ ],
+ "data": {
+  "x": {
+   "label": "Freedom score (0 to 100)",
+   "min": 0,
+   "max": 100,
+   "ticks": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "split": 50,
+   "src": "Freedom: Freedom House, Freedom in the World 2026"
+  },
+  "y": {
+   "label": "GDP per person (PPP, int. $)",
+   "min": 0,
+   "max": 140000,
+   "ticks": [
+    0,
+    40000,
+    80000,
+    120000
+   ],
+   "tick_fmt": "k$",
+   "split": 24248,
+   "split_label": "World average",
+   "src": "Money: World Bank, latest year (2024/25)"
+  },
+  "quads": {
+   "tr": "Free and rich",
+   "tl": "Rich, not free",
+   "br": "Free, not rich",
+   "bl": "Neither"
+  },
+  "points": [
+   {
+    "code": "IL",
+    "name": "Israel",
+    "x": 73,
+    "y": 59717,
+    "flag": "IL",
+    "hl": true
+   },
+   {
+    "code": "EG",
+    "name": "Egypt",
+    "x": 18,
+    "y": 20204,
+    "flag": "EG"
+   },
+   {
+    "code": "JO",
+    "name": "Jordan",
+    "x": 34,
+    "y": 12631,
+    "flag": "JO"
+   },
+   {
+    "code": "LB",
+    "name": "Lebanon",
+    "x": 41,
+    "y": 12575,
+    "flag": "LB"
+   },
+   {
+    "code": "SY",
+    "name": "Syria",
+    "x": 10,
+    "y": 4650,
+    "flag": "SY"
+   },
+   {
+    "code": "IQ",
+    "name": "Iraq",
+    "x": 31,
+    "y": 14267,
+    "flag": "IQ"
+   },
+   {
+    "code": "IR",
+    "name": "Iran",
+    "x": 10,
+    "y": 19699,
+    "flag": "IR"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "x": 9,
+    "y": 71243,
+    "flag": "SA"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "x": 18,
+    "y": 79344,
+    "flag": "AE"
+   },
+   {
+    "code": "QA",
+    "name": "Qatar",
+    "x": 25,
+    "y": 128883,
+    "flag": "QA"
+   },
+   {
+    "code": "KW",
+    "name": "Kuwait",
+    "x": 30,
+    "y": 56468,
+    "flag": "KW"
+   },
+   {
+    "code": "BH",
+    "name": "Bahrain",
+    "x": 12,
+    "y": 70997,
+    "flag": "BH"
+   },
+   {
+    "code": "OM",
+    "name": "Oman",
+    "x": 24,
+    "y": 42295,
+    "flag": "OM"
+   },
+   {
+    "code": "YE",
+    "name": "Yemen",
+    "x": 10,
+    "y": null,
+    "flag": "YE",
+    "note": "World Bank: no data"
+   },
+   {
+    "code": "TR",
+    "name": "Turkey",
+    "x": 32,
+    "y": 45288,
+    "flag": "TR"
+   },
+   {
+    "code": "TN",
+    "name": "Tunisia",
+    "x": 42,
+    "y": 15234,
+    "flag": "TN"
+   },
+   {
+    "code": "MA",
+    "name": "Morocco",
+    "x": 37,
+    "y": 10305,
+    "flag": "MA"
+   },
+   {
+    "code": "DZ",
+    "name": "Algeria",
+    "x": 31,
+    "y": 18586,
+    "flag": "DZ"
+   },
+   {
+    "code": "LY",
+    "name": "Libya",
+    "x": 10,
+    "y": 16521,
+    "flag": "LY"
+   },
+   {
+    "code": "WB",
+    "name": "Judea and Samaria|(West Bank)",
+    "x": 22,
+    "y": 4371,
+    "flag": "PS",
+    "note": "money: West Bank and Gaza combined"
+   },
+   {
+    "code": "GZ",
+    "name": "Gaza",
+    "x": 2,
+    "y": 4371,
+    "flag": "PS",
+    "note": "money: West Bank and Gaza combined"
+   },
+   {
+    "code": "US",
+    "name": "USA",
+    "x": 81,
+    "y": 90027,
+    "flag": "US"
+   },
+   {
+    "code": "GB",
+    "name": "UK",
+    "x": 92,
+    "y": 64607,
+    "flag": "GB"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "x": 95,
+    "y": 75407,
+    "flag": "DE"
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "x": 89,
+    "y": 63975,
+    "flag": "FR"
+   }
+  ],
+  "groups": [
+   {
+    "at": 1.1,
+    "codes": [
+     "EG",
+     "JO",
+     "LB",
+     "SY"
+    ]
+   },
+   {
+    "at": "L1:left",
+    "codes": [
+     "IQ",
+     "IR",
+     "TR",
+     "YE",
+     "WB",
+     "GZ"
+    ]
+   },
+   {
+    "at": "L4",
+    "codes": [
+     "TN",
+     "MA",
+     "DZ",
+     "LY"
+    ]
+   },
+   {
+    "at": "L5:Rich",
+    "codes": [
+     "SA",
+     "AE",
+     "QA",
+     "KW",
+     "BH",
+     "OM"
+    ]
+   },
+   {
+    "at": "L7:America",
+    "codes": [
+     "US",
+     "GB",
+     "DE",
+     "FR"
+    ]
+   },
+   {
+    "at": "L8:lands",
+    "codes": [
+     "IL"
+    ]
+   }
+  ],
+  "focus": [
+   {
+    "at": "L2",
+    "until": "L2e+0.2",
+    "codes": [
+     "EG",
+     "JO",
+     "LB",
+     "SY"
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L3e+0.2",
+    "codes": [
+     "IQ",
+     "IR",
+     "TR"
+    ]
+   },
+   {
+    "at": "L4",
+    "until": "L4e+0.3",
+    "codes": [
+     "TN",
+     "MA",
+     "DZ",
+     "LY"
+    ]
+   },
+   {
+    "at": "L5:Free",
+    "until": "L5e+0.2",
+    "codes": [
+     "SA",
+     "AE",
+     "QA",
+     "KW",
+     "BH",
+     "OM"
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L6e+0.2",
+    "codes": [
+     "QA",
+     "US"
+    ]
+   },
+   {
+    "at": "L10",
+    "until": "L10e+0.2",
+    "codes": [
+     "QA",
+     "AE",
+     "SA",
+     "BH"
+    ]
+   },
+   {
+    "at": "L11",
+    "until": "L11e+0.2",
+    "codes": [
+     "WB",
+     "GZ"
+    ]
+   }
+  ],
+  "cams": [
+   {
+    "at": "L8:lands+0.3",
+    "x": 84,
+    "y": 72000,
+    "z": 2.0,
+    "dur": 1.3
+   },
+   {
+    "at": "L10",
+    "z": 1,
+    "dur": 1.0
+   }
+  ],
+  "club": [
+   {
+    "at": "L9:out",
+    "until": "L9e+0.4",
+    "codes": [
+     "IL",
+     "US",
+     "GB",
+     "DE",
+     "FR"
+    ],
+    "label": "Free AND rich"
+   }
+  ],
+  "dots": {
+   "at": "L13",
+   "until": "L14e",
+   "codes": [
+    "GZ",
+    "WB",
+    "SY",
+    "EG",
+    "JO",
+    "LB",
+    "IQ",
+    "TR",
+    "QA",
+    "US",
+    "IL"
+   ]
+  },
+  "exit": "L15:Who"
+ },
+ "end": {
+  "at": "L12",
+  "until": "L12e+0.3",
+  "balance": "Freedom scores are *one group's* judgement.",
+  "balance2": "Free or rich: which matters more to you?"
+ },
+ "sources": [
+  {
+   "label": "Freedom House, Freedom in the World",
+   "year": 2026
+  },
+  {
+   "label": "World Bank, GDP per capita PPP, latest year",
+   "year": "2024/25"
+  }
+ ],
+ "caption_en": "Free AND rich? In this whole region, only one makes the cut.\n\nFreedom score (Freedom House 2026, 0 to 100) | GDP per person (PPP, World Bank):\n🇶🇦 Qatar 25 | $128.9k\n🇦🇪 UAE 18 | $79.3k\n🇸🇦 Saudi Arabia 9 | $71.2k\n🇧🇭 Bahrain 12 | $71.0k\n🇮🇱 Israel 73 | $59.7k\n🇰🇼 Kuwait 30 | $56.5k\n🇹🇷 Turkey 32 | $45.3k\n🇴🇲 Oman 24 | $42.3k\n🇪🇬 Egypt 18 | $20.2k\n🇮🇷 Iran 10 | $19.7k\n🇩🇿 Algeria 31 | $18.6k\n🇱🇾 Libya 10 | $16.5k\n🇹🇳 Tunisia 42 | $15.2k\n🇮🇶 Iraq 31 | $14.3k\n🇯🇴 Jordan 34 | $12.6k\n🇱🇧 Lebanon 41 | $12.6k\n🇲🇦 Morocco 37 | $10.3k\n🇸🇾 Syria 10 | $4.7k\nJudea and Samaria (West Bank) 22, Gaza 2 | $4.4k (one figure for both)\n🇾🇪 Yemen 10 | no data\nBenchmarks: 🇺🇸 USA 81 | $90.0k, 🇩🇪 Germany 95 | $75.4k, 🇬🇧 UK 92 | $64.6k, 🇫🇷 France 89 | $64.0k\n\nFair is fair: four Gulf states are richer per person than Israel. Freedom House rates the West Bank and Gaza separately, and low. And freedom scores are one organisation's judgement.\n\nFree or rich: which matters more to you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "חופשיות וגם עשירות? באזור כולו רק מדינה אחת עומדת בשניהם. ציר אחד: ציון החופש של Freedom House לשנת 2026 (0 עד 100). ציר שני: תוצר לנפש לפי כוח קנייה (הבנק העולמי). ישראל: 73 מתוך 100, כ-60 אלף דולר לנפש, באותה פינה עם ארה\"ב, בריטניה, גרמניה וצרפת. המפרץ עשיר מאוד אבל לא חופשי: קטאר מייצרת לנפש יותר מאמריקה, וציון החופש שלה 25. בהגינות: ארבע ממדינות המפרץ עשירות מישראל לנפש, Freedom House מדרג את יהודה ושומרון (הגדה המערבית) ואת עזה בנפרד ובציון נמוך (22 ו-2), וציוני חופש הם שיפוט של ארגון אחד. מה חשוב לכם יותר: חופש או עושר?\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#MiddleEast",
+  "#Freedom"
+ ],
+ "cover": {
+  "t": 22.0,
+  "text": "Free AND rich?|Only *one.*"
+ },
+ "caption_src": "Sources: Freedom House, Freedom in the World 2026 (covers 2025). World Bank, GDP per capita, PPP (current international $), latest year 2024/25; world average $24,248. Yemen: no World Bank figure. Flags: Noto Emoji (Apache 2.0)."
+}
