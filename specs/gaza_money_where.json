@@ -71,7 +71,7 @@
    "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
    "screen": "We connect the dots. Follow *@noamroz__*",
    "at": "L11",
-   "until": "L13e"
+   "until": "L13-0.05"
   },
   {
    "say": "Follow to connect the next dot."
@@ -89,7 +89,7 @@
    31.45,
    3.2
   ],
-  "hook_y": 930,
+  "hook_y": 300,
   "title_y": 330,
   "cams": [
    {
@@ -97,7 +97,7 @@
     "view": [
      34.45,
      31.4,
-     1.0,
+     1.6,
      1000
     ],
     "dur": 1.4
@@ -105,9 +105,9 @@
    {
     "at": "L7:HAMAS-0.2",
     "view": [
-     34.39,
+     34.42,
      31.42,
-     0.62,
+     1.0,
      1000
     ],
     "dur": 1.0
@@ -116,8 +116,8 @@
     "at": "L9-0.2",
     "view": [
      34.45,
-     31.42,
-     0.85,
+     31.4,
+     1.3,
      1000
     ],
     "dur": 1.0
@@ -138,8 +138,8 @@
     "at": 0,
     "until": "END",
     "text": "Israel",
-    "lon": 34.78,
-    "lat": 31.3,
+    "lon": 34.72,
+    "lat": 31.33,
     "size": 48
    },
    {
@@ -155,16 +155,16 @@
     "at": 0,
     "until": "END",
     "text": "Egypt",
-    "lon": 34.05,
-    "lat": 31.02,
+    "lon": 34.12,
+    "lat": 31.12,
     "size": 48
    },
    {
     "at": 0,
     "until": "END",
     "text": "Mediterranean Sea",
-    "lon": 34.0,
-    "lat": 31.78,
+    "lon": 34.12,
+    "lat": 31.6,
     "size": 42
    },
    {
@@ -437,10 +437,7 @@
     "lon": 34.33,
     "lat": 31.39,
     "emo": "💧",
-    "size": 90,
-    "label": "Never built",
-    "label_dy": -80,
-    "col": "red"
+    "size": 90
    },
    {
     "at": "L7+0.2",
@@ -448,10 +445,7 @@
     "lon": 34.46,
     "lat": 31.5,
     "emo": "⚡",
-    "size": 90,
-    "label": "Never built",
-    "label_dy": -80,
-    "col": "red"
+    "size": 90
    }
   ],
   "pins": [
@@ -650,7 +644,7 @@
     "label": "Tunnels",
     "at": "L7:tunnels",
     "until": "L8-0.1",
-    "y": 1260,
+    "y": 1290,
     "steps": [
      {
       "at": "L7:five",
@@ -663,7 +657,7 @@
     "label": "Rockets before 7 Oct",
     "at": "L8",
     "until": "L9-0.1",
-    "y": 1260,
+    "y": 1290,
     "steps": [
      {
       "at": "L8:eighteen",
@@ -675,10 +669,18 @@
   ],
   "overlays": [
    {
+    "at": "L7",
+    "until": "L7:HAMAS",
+    "text": "*Neither* was built",
+    "y": 700,
+    "size": 76,
+    "pill": "#E5484D"
+   },
+   {
     "at": "L7:tunnels+0.6",
     "until": "L8-0.1",
     "text": "IDF: about *$3M* per tunnel (2015)",
-    "y": 1500,
+    "y": 1380,
     "size": 48
    },
    {
@@ -776,9 +778,9 @@
   ],
   "photo_box": [
    60,
-   600,
-   960,
    560,
+   960,
+   500,
    28
   ]
  },
