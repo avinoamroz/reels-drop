@@ -1,6 +1,141 @@
 {
-  "id": "muslims_freest",
-  "status": "FAILED",
-  "run": "48305006644",
-  "log": ""
+ "id": "muslims_freest",
+ "account": "noamroz__",
+ "template": "claim_split",
+ "hook": "Jews oppress Muslims in *Israel?*|Really?",
+ "duration": 65.23,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/muslims_freest.mp4",
+  "cover": "covers/muslims_freest_cover.jpg",
+  "preview": "previews/muslims_freest_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/muslims_freest_0.jpg",
+  "1": "out/frames/muslims_freest_1.jpg",
+  "3": "out/frames/muslims_freest_3.jpg",
+  "last": "out/frames/muslims_freest_last.jpg"
+ },
+ "caption_en": "Same test for every government. 🗳️\n\n\"Jews oppress Muslims in Israel.\" Let's compare governments, not peoples.\n\nFreedom House 2026 (out of 100): 🇮🇱 Israel 73, 🇱🇧 Lebanon 41, 🇯🇴 Jordan 34, 🇪🇬 Egypt 18, 🇸🇾 Syria 10, 🇮🇷 Iran 10, 🇸🇦 Saudi Arabia 9. Israel's score excludes Judea and Samaria (West Bank) and Gaza, rated separately.\n\nPress freedom (RSF 2026, of 180): Lebanon 115th, Israel 116th, Syria 141st, Jordan 142nd, Egypt 169th, Saudi Arabia 176th, Iran 177th. Honestly, a tie at the top.\n\nOctober 2026: Arab parties won 19 of 120 Knesset seats (Joint List 11, Ra'am 8). Weeks earlier the election committee voted to ban them; the Supreme Court overruled it. Justice Khaled Kabub, a Muslim, has sat on that court since 2022.\n\nPerfect? No. 79% of Arab citizens told Pew that Muslims face a lot of discrimination, and a record 252 Arab citizens were murdered in 2025.\n\nThey vote, they judge, they win seats. Equality isn't finished.",
+ "caption_he": "\"היהודים מדכאים את המוסלמים בישראל\"? באמת? משווים ממשלות, לא עמים. Freedom House 2026: ישראל 73, לבנון 41, ירדן 34, מצרים 18, סוריה ואיראן 10, סעודיה 9. חופש עיתונות: לבנון 115, ישראל 116, כמעט תיקו. באוקטובר 2026 המפלגות הערביות זכו ב-19 מושבים, אחרי שבית המשפט העליון ביטל את פסילתן. השופט חאלד כבוב, מוסלמי, בעליון מאז 2022. מושלם? לא. 79% מהאזרחים הערבים אמרו ל-Pew שיש הרבה אפליה נגד מוסלמים. השוויון עוד לא הושלם.",
+ "hashtags": [
+  "#Israel",
+  "#Freedom",
+  "#MiddleEast"
+ ],
+ "sources": [
+  {
+   "label": "Freedom House, Freedom in the World",
+   "year": 2026,
+   "at": "L2",
+   "until": "L4"
+  },
+  {
+   "label": "RSF, World Press Freedom Index",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Central Elections Committee, final results",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Supreme Court ruling, 2 Oct",
+   "year": 2026,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Pew Research Center, Israel's Religiously Divided Society",
+   "year": 2016,
+   "at": "L8",
+   "until": "L9"
+  }
+ ],
+ "transcript": {
+  "score": 0.994,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Jews oppress Muslims in Israel? Really?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Same test for every government around Israel: how free can you be?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Freedom House, out of 100. Israel: 73.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Lebanon: 41. Jordan: 34. Egypt: 18. Syria and Iran: 10. Saudi Arabia: 9.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Press freedom? A tie. Lebanon ranks 115th, Israel 116th.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "October 2026: Arab parties win 19 of 120 seats in the Knesset.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Weeks earlier, an election committee tried to ban them. The Supreme Court overruled it.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "On that court sits Justice Khaled Kabub, a Muslim, since 2022.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Perfect? No. 79 percent of Arab citizens told Pew that Muslims face a lot of discrimination.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, oppressed by law? They vote, they judge, they win seats. Equality isn't finished.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Freedom is one dot. Who gets a vote is the bigger picture.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, do Jews oppress Muslims in Israel?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Jews oppress Muslims in Israel. Really? Same test for every government around Israel. How free can you be? Freedom House, out of 100. Israel, 73. Lebanon, 41. Jordan, 34. Egypt, 18. Syria and Iran, 10. Saudi Arabia, 9. Press Freedom, a tie. Lebanon ranks 115th. Israel, 116th. October, 2026. Arab parties win 19 of 120 seats in the Knesset. Weeks earlier, an election committee tried to ban them. The Supreme Court overruled it. On that court sits Justice Khaled Khabib, a Muslim, since 2022. Perfect? No. 79% of Arab citizens told Pew that Muslims face a lot of discrimination. So, oppressed by law, they vote, they judge, they win seats. Equality isn't finished. Freedom is one dot. Who gets a vote is the bigger picture. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So do Jews oppress Muslims in Israel?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "scenes": 11,
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 138.8
 }
