@@ -38,6 +38,12 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
   overlays    [{at, until, text, y, size, pill, cue}]   extra on-screen text not tied to a spoken line (*word* yellow):
               pill: background colour (e.g. "#45A4DD") or omitted for a dark pill; cue: true draws the sky chevron cue below
   brand       {text, show: [[at, until], ...]}   small mark top left (default "Israel Facts", shown on the hook and the loop end)
+  versus      [{at, until, y, cols: [{flag, label}, {flag, label}], rows: [{at, emo, label, sub,
+                cells: [{at, value, prefix, suffix, dec, txt, note}, {...}]}]}]   big full-width "A vs B" scoreboard (e.g. "Into
+              Gaza: Israel vs Egypt"): a row appears at its `at`, each cell's yellow number counts up at its own `at`, and a
+              tug-of-war bar per row grows out from the centre (left = col 0, right = col 1, scaled to the row's bigger value);
+              `txt` shows text instead of a number; row `sub` is a small grey line under the row label (>= 36 px).
+              The map is dimmed behind it. Example: specs/gaza_who_blocks_v2.json
   timeline    {at, until, y, x0, x1, ticks: [{year, label}], connect, connect_s}   thin timeline bar (default y 1505) whose
               marker follows the clock's year; ticks are evenly spaced stops (grey until the clock passes them, then red);
               a tick with "label" gets a 36 px label under the bar; `connect` (anchor) joins the dots with a sky line and turns
@@ -262,7 +268,13 @@ def run(S):
     for b in BARS:
         for k, r in enumerate(b["rows"]): r["_at"] = A(r["at"]) if r.get("at") is not None else b["t0"] + 0.35 + 0.18 * k
     BIG = [dict(g, t0=A(g["at"]), t1=A(g.get("until"), T.END - 0.6)) for g in D.get("big", [])]
+    VS = [dict(v, t0=A(v["at"]), t1=A(v.get("until"), T.END - 0.6)) for v in D.get("versus", [])]
+    for v in VS:
+        for r in v["rows"]:
+            r["_at"] = A(r.get("at"), v["t0"])
+            for c in r["cells"]: c["_at"] = A(c.get("at"), r["_at"])
     DIM = [(A(d_["at"]), A(d_.get("until"), T.END)) for d_ in D.get("dim", [])] + [(b["t0"], b["t1"]) for b in BARS] + [(g["t0"], g["t1"]) for g in BIG]
+    DIM += [(v["t0"], v["t1"]) for v in VS]
     if S.get("end"): DIM.append((A(S["end"].get("at"), T.S(len(T.L) - 2)), T.END))
     cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace")); hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 930)
     CMT = D.get("comment"); CMW = [(A(w_[0]), A(w_[1]), (w_[2] if len(w_) > 2 else None)) for w_ in (CMT or {}).get("show", [])]   # optional 3rd item: text for that window
@@ -443,6 +455,39 @@ def run(S):
                 rows = [dict(label=r["label"], flag=r.get("flag"), emo=r.get("emo"), value=float(r["value"]), at=r["_at"],
                              color=YEL if r.get("hl") else r.get("color", RED), txt=r.get("txt"), tcol=YEL if r.get("hl") else WHITE) for r in b["rows"]]
                 WG.bars(cv, rows, t, ba, y0, rowh=rowh, vmax=b.get("vmax"), lab_w=b.get("lab_w", 400))
+        for v in VS:
+            va = win(t, v["t0"] - 0.1, v["t1"], 0.4, 0.4)
+            if va <= 0.01: continue
+            n = len(v["rows"]); rh = v.get("rowh", 270); y0 = v.get("y", 470); hh = 130
+            nv = sum(eout((t - r["_at"] + 0.1) / 0.4) for r in v["rows"] if t >= r["_at"] - 0.1)   # panel grows with the rows
+            cv.rrect(30, y0, 1020, hh + rh * nv + 30, 36, "#0B1A3C", 0.97 * va, stroke=SKY, lw=3, sa=0.6 * va)
+            XC = (290, 790)
+            for j, c in enumerate(v["cols"]):
+                tw_ = cv.tw(c["label"], 68); fx = XC[j] - tw_ / 2 - 44
+                if c.get("flag"): WG.flag(cv, c["flag"], fx, y0 + 72, 68, va)
+                cv.text(c["label"], XC[j] + 30, y0 + 72, 68, WHITE, va, maxw=380)
+            cv.line([(540, y0 + 30), (540, y0 + hh - 20)], "#45A4DD", 3, 0.5 * va)
+            for k, r in enumerate(v["rows"]):
+                ra = va * seg(t, r["_at"] - 0.1, r["_at"] + 0.25)
+                if ra <= 0.01: continue
+                yr = y0 + hh + k * rh
+                cv.line([(70, yr), (1010, yr)], "#45A4DD", 2, 0.35 * ra)
+                lab = r["label"]; lw_ = cv.tw(lab, 64)
+                if r.get("emo"): WG.emo(cv, r["emo"], 540 - lw_ / 2 - 46, yr + 56, 64, ra)
+                cv.text(lab, 540 + (24 if r.get("emo") else 0), yr + 56, 64, WHITE, ra, maxw=860)
+                if r.get("sub"): cv.text(r["sub"], 540, yr + 112, 40, "#C9D6EA", ra, bold=False, maxw=900, minsz=36)
+                vals = [float(c.get("value", 0)) for c in r["cells"]]; vm = max(vals + [1e-9])
+                for j, c in enumerate(r["cells"]):
+                    ca = ra * seg(t, c["_at"] - 0.05, c["_at"] + 0.25)
+                    if ca <= 0.01: continue
+                    u = eout((t - c["_at"]) / 0.9); val = vals[j] * u
+                    txt = c.get("txt") or WG.fmtn(val, c.get("dec", 0), c.get("prefix", ""), c.get("suffix", ""))
+                    sc_ = 0.85 + 0.15 * back(seg(t, c["_at"], c["_at"] + 0.35, lambda q: q))
+                    cc = cv.c; cc.save(); cc.translate(XC[j], yr + 178); cc.scale(sc_, sc_); cc.translate(-XC[j], -(yr + 178))
+                    cv.text(txt, XC[j], yr + 178, 96, YEL, ca, maxw=440, minsz=56); cc.restore()
+                    bw = 440 * (val / vm); bh = 22; by = yr + 240
+                    if j == 0: cv.rrect(530 - max(8, bw), by - bh / 2, max(8, bw), bh, 10, SKY, ca)
+                    else: cv.rrect(550, by - bh / 2, max(8, bw), bh, 10, SKY if vals[1] > 0 else RED, ca)
         for g in BIG:
             ga = win(t, g["t0"] - 0.1, g["t1"], 0.35, 0.35)
             if ga > 0.01:
@@ -472,6 +517,7 @@ def run(S):
 
     ev = [(p["t0"], "pop", -22) for p in PINS] + [(b["t0"] - 0.2, "whoosh", -24) for b in BARS] + [(g["t0"], "roll", g["t0"] + 1.2) for g in BIG]
     ev += [(g["t0"] + 1.2, "ding", -26) for g in BIG]
+    ev += [(v["t0"] - 0.2, "whoosh", -24) for v in VS] + [(c["_at"], "pop", -26) for v in VS for r in v["rows"] for c in r["cells"]]
     for CT in CTS: ev += [(t0, "roll", t0 + 0.7) if not tx_ else (t0, "pop", -26) for (t0, _), (_, tx_, _s) in zip(CT["st"], CT["tx"])]
     if CLK and CLK.get("tick"):
         for k_ in range(len(CLK["st"]) - 1):

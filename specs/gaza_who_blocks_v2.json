@@ -1,0 +1,944 @@
+{
+ "id": "gaza_who_blocks_v2",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Gaza's *13 km* wall.|*Whose?*",
+ "opener": {
+  "style": "map_tear_v2"
+ },
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "lines": [
+  {
+   "say": "Gaza's thirteen kilometer wall. This is how Gaza is blocked.",
+   "gap": 0.2
+  },
+  {
+   "say": "Six meters high. Five meters underground. Built by Egypt.",
+   "gap": 0.2,
+   "screen": "*6 m* high. *5 m* underground.",
+   "screen_icon": "🧱",
+   "at": "L1"
+  },
+  {
+   "say": "Egypt? Wait. Isn't Israel the one blocking Gaza?",
+   "gap": 0.2,
+   "screen": "Wait. Isn't it *Israel?*",
+   "screen_icon": "🤔",
+   "at": "L2:wait"
+  },
+  {
+   "say": "Before two thousand, over twenty-six thousand Gazans crossed into Israel daily.",
+   "gap": 0.2,
+   "screen": "Before *2000:* 26,000+ a day",
+   "screen_icon": "🚶",
+   "at": "L3"
+  },
+  {
+   "say": "From twenty twenty-one to twenty twenty-three, work permits went from seven thousand to eighteen thousand.",
+   "gap": 0.2,
+   "screen": "Work permits: *7,000* to *18,000*",
+   "screen_icon": "👷",
+   "at": "L4"
+  },
+  {
+   "say": "Building and farming, all over Israel.",
+   "gap": 0.2
+  },
+  {
+   "say": "Trucks in twenty twenty-two: seventy-four thousand from Israel. Thirty-two thousand from Egypt.",
+   "gap": 0.2,
+   "screen": "Into Gaza: *Israel* vs *Egypt*",
+   "at": "L6",
+   "until": "L9-0.1"
+  },
+  {
+   "say": "Power: one hundred and twenty megawatts from Israel. Egypt's lines? Cut off in twenty eighteen.",
+   "gap": 0.2
+  },
+  {
+   "say": "Water: eighteen point five million cubic meters from Israel. From Egypt: zero.",
+   "gap": 0.2
+  },
+  {
+   "say": "And Egypt's side? Over three thousand buildings razed for a buffer zone.",
+   "gap": 0.2,
+   "screen": "Egypt's *buffer zone*",
+   "screen_icon": "🏚️",
+   "at": "L9"
+  },
+  {
+   "say": "From twenty fifteen to twenty seventeen, after attacks in Sinai, Egypt kept Rafah closed nine days in ten.",
+   "gap": 0.2,
+   "wav": "ref/follow_tts/gwbA_take2.wav",
+   "screen": "Rafah, *2015 to 2017:* closed *9 days in 10*",
+   "screen_icon": "🔒",
+   "at": "L10",
+   "screen_y": 440
+  },
+  {
+   "say": "So why does no one talk about this border?",
+   "gap": 0.2,
+   "screen": "Why does no one talk about *this* border?",
+   "screen_icon": "🤫",
+   "at": "L11"
+  },
+  {
+   "say": "Maybe Egypt is the one blockading Gaza?",
+   "gap": 0.2,
+   "wav": "ref/follow_tts/gwbB_l12.wav",
+   "screen": "Maybe *Egypt* is blockading Gaza?",
+   "screen_icon": "🤨",
+   "at": "L12",
+   "screen_y": 440
+  },
+  {
+   "say": "Israel restricts Gaza too, since HAMAS took over in two thousand seven, after rockets and attacks. Its stated reason: security.",
+   "gap": 0.2,
+   "wav": "ref/follow_tts/gwbB_l13.wav",
+   "screen": "Israel too, since *2007*: for *security*",
+   "screen_icon": "🚧",
+   "at": "L13",
+   "until": "L14",
+   "screen_y": 440
+  },
+  {
+   "say": "Both borders are closed. Only one gets the cameras.",
+   "gap": 0.4
+  },
+  {
+   "say": "So, who really blocks Gaza?"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.1,
+   31.45,
+   4.0
+  ],
+  "hook_y": 930,
+  "title_y": 330,
+  "cams": [
+   {
+    "at": "L0-0.1",
+    "view": [
+     34.235,
+     31.265,
+     0.42,
+     860
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L2:isn't",
+    "view": [
+     34.66,
+     31.66,
+     2.4,
+     900
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L6-0.3",
+    "view": [
+     34.22,
+     31.21,
+     0.6,
+     820
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L7-0.3",
+    "view": [
+     34.36,
+     31.38,
+     0.85,
+     860
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L9-0.3",
+    "view": [
+     34.235,
+     31.265,
+     0.42,
+     860
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L11-0.2",
+    "view": [
+     34.36,
+     31.38,
+     0.85,
+     860
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L15-0.3",
+    "view": [
+     35.1,
+     31.45,
+     4.0,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "routes": [
+   {
+    "at": "L0:thirteen",
+    "until": "END-0.8",
+    "path": [
+     [
+      34.1981,
+      31.3226
+     ],
+     [
+      34.2125,
+      31.2923
+     ],
+     [
+      34.2453,
+      31.2083
+     ]
+    ],
+    "kind": "wall",
+    "draw": 1.0
+   },
+   {
+    "at": "L3",
+    "until": "L6-0.2",
+    "kind": "flow",
+    "path": [
+     [
+      34.45,
+      31.49
+     ],
+     [
+      34.523,
+      31.537
+     ],
+     [
+      34.62,
+      31.7
+     ],
+     [
+      34.78,
+      32.06
+     ]
+    ],
+    "draw": 1.0
+   },
+   {
+    "at": "L3+0.2",
+    "until": "L6-0.2",
+    "kind": "flow",
+    "path": [
+     [
+      34.45,
+      31.49
+     ],
+     [
+      34.523,
+      31.537
+     ],
+     [
+      34.57,
+      31.66
+     ]
+    ],
+    "draw": 0.8
+   },
+   {
+    "at": "L3+0.4",
+    "until": "L6-0.2",
+    "kind": "flow",
+    "path": [
+     [
+      34.45,
+      31.49
+     ],
+     [
+      34.523,
+      31.537
+     ],
+     [
+      34.68,
+      31.45
+     ],
+     [
+      34.79,
+      31.25
+     ]
+    ],
+    "draw": 1.0
+   },
+   {
+    "at": "L3+0.6",
+    "until": "L6-0.2",
+    "kind": "flow",
+    "path": [
+     [
+      34.45,
+      31.49
+     ],
+     [
+      34.523,
+      31.537
+     ],
+     [
+      34.66,
+      31.55
+     ]
+    ],
+    "draw": 0.8
+   },
+   {
+    "at": "L6:seventy",
+    "until": "L7-0.2",
+    "kind": "flow",
+    "color": "yellow",
+    "path": [
+     [
+      34.4,
+      31.1
+     ],
+     [
+      34.249,
+      31.211
+     ],
+     [
+      34.3,
+      31.31
+     ]
+    ],
+    "emo": "🚚",
+    "label": "Israel: 74,096",
+    "label_at": [
+     34.4,
+     31.11
+    ],
+    "draw": 0.8
+   },
+   {
+    "at": "L6:thirty",
+    "until": "L7-0.2",
+    "kind": "flow",
+    "color": "yellow",
+    "path": [
+     [
+      34.06,
+      31.17
+     ],
+     [
+      34.223,
+      31.265
+     ],
+     [
+      34.29,
+      31.33
+     ]
+    ],
+    "emo": "🚚",
+    "label": "Egypt: 32,353",
+    "label_at": [
+     34.06,
+     31.26
+    ],
+    "draw": 0.8
+   },
+   {
+    "at": "L7:one",
+    "until": "L8-0.2",
+    "kind": "power",
+    "color": "#FF8C1A",
+    "path": [
+     [
+      34.66,
+      31.49
+     ],
+     [
+      34.42,
+      31.45
+     ]
+    ],
+    "emo": "⚡",
+    "label": "Israel: 120 MW",
+    "label_at": [
+     34.6,
+     31.53
+    ]
+   },
+   {
+    "at": "L7:one+0.15",
+    "until": "L8-0.2",
+    "kind": "power",
+    "color": "#FF8C1A",
+    "path": [
+     [
+      34.62,
+      31.36
+     ],
+     [
+      34.33,
+      31.34
+     ]
+    ]
+   },
+   {
+    "at": "L7:one+0.3",
+    "until": "L8-0.2",
+    "kind": "power",
+    "color": "#FF8C1A",
+    "path": [
+     [
+      34.58,
+      31.24
+     ],
+     [
+      34.29,
+      31.27
+     ]
+    ]
+   },
+   {
+    "at": "L7:egypt's",
+    "until": "L8-0.2",
+    "kind": "power",
+    "color": "#FF8C1A",
+    "path": [
+     [
+      34.04,
+      31.2
+     ],
+     [
+      34.25,
+      31.29
+     ]
+    ],
+    "cut": "L7:cut",
+    "emo": "⚡",
+    "label": "Egypt: 20 to 28 MW",
+    "cut_label": "Egypt: 0 since 2018",
+    "label_at": [
+     34.13,
+     31.31
+    ]
+   },
+   {
+    "at": "L8:eighteen",
+    "until": "L9-0.2",
+    "kind": "pipe",
+    "path": [
+     [
+      34.66,
+      31.52
+     ],
+     [
+      34.47,
+      31.5
+     ]
+    ],
+    "emo": "💧",
+    "label": "Israel: 18.5M m³",
+    "label_at": [
+     34.6,
+     31.56
+    ]
+   },
+   {
+    "at": "L8:eighteen+0.15",
+    "until": "L9-0.2",
+    "kind": "pipe",
+    "path": [
+     [
+      34.6,
+      31.38
+     ],
+     [
+      34.37,
+      31.37
+     ]
+    ]
+   },
+   {
+    "at": "L8:eighteen+0.3",
+    "until": "L9-0.2",
+    "kind": "pipe",
+    "path": [
+     [
+      34.56,
+      31.25
+     ],
+     [
+      34.3,
+      31.28
+     ]
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "END-0.8",
+    "path": [
+     [
+      34.2453,
+      31.2083
+     ],
+     [
+      34.3483,
+      31.2929
+     ],
+     [
+      34.3502,
+      31.3627
+     ],
+     [
+      34.5256,
+      31.5256
+     ],
+     [
+      34.5241,
+      31.5417
+     ],
+     [
+      34.4773,
+      31.5849
+     ]
+    ],
+    "kind": "wall",
+    "draw": 1.0
+   },
+   {
+    "at": "L13",
+    "until": "L14",
+    "path": [
+     [
+      34.2453,
+      31.2083
+     ],
+     [
+      34.3483,
+      31.2929
+     ],
+     [
+      34.3502,
+      31.3627
+     ],
+     [
+      34.5256,
+      31.5256
+     ],
+     [
+      34.5241,
+      31.5417
+     ],
+     [
+      34.4773,
+      31.5849
+     ]
+    ],
+    "kind": "wall",
+    "draw": 1.0,
+    "label": "Israel: closed since 2007",
+    "label_at": [
+     34.56,
+     31.36
+    ]
+   }
+  ],
+  "zones": [
+   {
+    "at": "L9:buildings",
+    "until": "L10",
+    "poly": [
+     [
+      34.1981,
+      31.3226
+     ],
+     [
+      34.2125,
+      31.2923
+     ],
+     [
+      34.2453,
+      31.2083
+     ],
+     [
+      34.2313,
+      31.2023
+     ],
+     [
+      34.1985,
+      31.2863
+     ],
+     [
+      34.1841,
+      31.3166
+     ]
+    ],
+    "color": "red",
+    "alpha": 0.5,
+    "emo": "🏚️",
+    "label": "3,255 buildings razed",
+    "label_at": [
+     34.1,
+     31.3
+    ]
+   }
+  ],
+  "icons": [
+   {
+    "at": "L0:wall",
+    "until": "L2",
+    "lon": 34.13,
+    "lat": 31.27,
+    "emo": "🧱",
+    "size": 80,
+    "label": "13 km",
+    "label_dy": 80
+   },
+   {
+    "at": "L1:egypt",
+    "until": "L2e",
+    "lon": 34.09,
+    "lat": 31.16,
+    "emo": "🇪🇬",
+    "size": 96
+   },
+   {
+    "at": "L5:building",
+    "until": "L6-0.2",
+    "lon": 34.8,
+    "lat": 31.98,
+    "emo": "🏗️",
+    "size": 80
+   },
+   {
+    "at": "L5:farming",
+    "until": "L6-0.2",
+    "lon": 34.78,
+    "lat": 31.38,
+    "emo": "🚜",
+    "size": 80
+   },
+   {
+    "at": "L8:zero",
+    "until": "L9-0.2",
+    "lon": 34.12,
+    "lat": 31.22,
+    "emo": "🚱",
+    "size": 80,
+    "label": "Egypt: 0",
+    "label_dy": 75
+   },
+   {
+    "at": "L10:rafah",
+    "until": "L10:egypt",
+    "lon": 34.23,
+    "lat": 31.247,
+    "emo": "🔒",
+    "size": 96,
+    "label": "Rafah",
+    "label_dy": -80
+   }
+  ],
+  "pins": [
+   {
+    "at": "L3",
+    "until": "L6-0.2",
+    "lon": 34.523,
+    "lat": 31.537,
+    "label": "Erez",
+    "color": "yellow"
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.2",
+    "lon": 34.249,
+    "lat": 31.211,
+    "label": "Kerem Shalom",
+    "color": "yellow"
+   },
+   {
+    "at": "L6:thirty",
+    "until": "L7-0.2",
+    "lon": 34.223,
+    "lat": 31.265,
+    "label": "Salah al-Din gate",
+    "color": "red"
+   }
+  ],
+  "counter": [
+   {
+    "label": "Gazans into Israel, per day",
+    "at": "L3-0.2",
+    "until": "L4-0.1",
+    "y": 1250,
+    "suffix": "+",
+    "steps": [
+     {
+      "at": "L3:over",
+      "value": 26000
+     }
+    ]
+   },
+   {
+    "label": "Gaza work permits in Israel",
+    "at": "L4-0.1",
+    "until": "L6-0.2",
+    "y": 1250,
+    "steps": [
+     {
+      "at": "L4:seven",
+      "value": 7000
+     },
+     {
+      "at": "L4:eighteen",
+      "value": 18000
+     }
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/gaza_who_blocks/gwb_tunnel.jpg",
+    "at": "L1:five",
+    "until": "L2",
+    "credit": "Egypt border tunnel, 2006: IDF, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.55,
+     1.1
+    ]
+   },
+   {
+    "file": "templates/photos/gaza_who_blocks/gwb_rafah.jpg",
+    "at": "L10",
+    "until": "L10:to",
+    "credit": "Rafah crossing, 2023: A. Amra, CC BY-SA 3.0 IGO",
+    "kb": [
+     0.55,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ]
+   }
+  ],
+  "photo_box": [
+   60,
+   600,
+   960,
+   560,
+   28
+  ],
+  "versus": [
+   {
+    "at": "L6-0.2",
+    "until": "L9-0.2",
+    "y": 470,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "EG",
+      "label": "Egypt"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L6:trucks",
+      "emo": "🚚",
+      "label": "Truckloads, 2022",
+      "sub": "food, aid and goods",
+      "cells": [
+       {
+        "at": "L6:seventy",
+        "value": 74096
+       },
+       {
+        "at": "L6:thirty",
+        "value": 32353
+       }
+      ]
+     },
+     {
+      "at": "L7:power",
+      "emo": "⚡",
+      "label": "Electricity",
+      "sub": "Egypt's lines gave 20 to 28 MW until 2018",
+      "cells": [
+       {
+        "at": "L7:one",
+        "value": 120,
+        "suffix": " MW"
+       },
+       {
+        "at": "L7:cut",
+        "value": 0,
+        "txt": "0 MW"
+       }
+      ]
+     },
+     {
+      "at": "L8:water",
+      "emo": "💧",
+      "label": "Water, 2022",
+      "sub": "cubic meters a year",
+      "cells": [
+       {
+        "at": "L8:eighteen",
+        "value": 18.5,
+        "dec": 1,
+        "suffix": "M"
+       },
+       {
+        "at": "L8:zero",
+        "value": 0,
+        "txt": "0"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "bars": [
+   {
+    "at": "L10:to",
+    "until": "L11",
+    "y": 780,
+    "title": "Rafah open days a year",
+    "vmax": 365,
+    "lab_w": 330,
+    "rows": [
+     {
+      "label": "2015",
+      "flag": "EG",
+      "value": 32,
+      "txt": "32 of 365"
+     },
+     {
+      "label": "2016",
+      "flag": "EG",
+      "value": 44,
+      "txt": "44 of 365"
+     },
+     {
+      "label": "2017",
+      "flag": "EG",
+      "value": 36,
+      "txt": "36 of 365"
+     }
+    ]
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L10:closed",
+    "until": "L11",
+    "text": "From *2018:* open more often,|with limits",
+    "y": 1250,
+    "size": 64
+   },
+   {
+    "at": "L12:egypt",
+    "until": "L13",
+    "text": "Egypt's power and water|into Gaza: *0*",
+    "y": 1250,
+    "size": 64,
+    "pill": "#163261"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Al-Monitor 2020; border length: HRW",
+   "year": 2015,
+   "at": "L0:thirteen",
+   "until": "L3-0.1"
+  },
+  {
+   "label": "Gisha, Erez exits",
+   "year": 2016,
+   "at": "L3",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "Times of Israel 2021; ACAPS, Reuters",
+   "year": 2023,
+   "at": "L4",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "OCHA, Movement in and out of Gaza in 2022",
+   "year": 2023,
+   "at": "L6",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "OCHA 2016, 2018; Mada Masr",
+   "year": 2023,
+   "at": "L7",
+   "until": "L8-0.1"
+  },
+  {
+   "label": "PCBS water statistics (2022 data)",
+   "year": 2023,
+   "at": "L8",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "Human Rights Watch",
+   "year": 2015,
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "OCHA, Gaza access 2015 to 2017",
+   "year": 2018,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "Israel MFA 2007; COGAT 2010; OCHA",
+   "year": 2022,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "end": {
+  "at": "L14",
+  "balance": "Both borders are closed. Only one gets the *cameras.*",
+  "cta": "Send this to *someone*"
+ },
+ "caption_en": "Gaza's 13 km wall. Built by Egypt. Now compare the trucks. 🇪🇬\n\nBefore 2000, over 26,000 Gazans crossed into Israel every day. From 2021 to 2023, Israeli work permits for Gazans rose from about 7,000 to 18,000.\n\nPre-war, into Gaza:\n🚚 Truckloads in 2022: 74,096 from Israel, 32,353 from Egypt (mostly via Salah al-Din, from 2018)\n⚡ Electricity: 120 MW from Israel. Egypt: 20 to 28 MW, cut off in 2018.\n💧 Water in 2022: 18.5 million m³ from Israel's Mekorot. From Egypt: none.\n\nOn the Egypt side: a concrete wall 6 m high and 5 m underground (2020), 3,255 buildings razed for a buffer zone (2013 to 2015), and a Rafah crossing closed about 9 days in 10 from 2015 to 2017 (open 32, 44 and 36 days), after attacks on Egyptian forces in Sinai. From 2018 it opened more often, with limits. Rafah reopened on 2 Feb 2026 for limited foot traffic.\n\nIsrael has also restricted Gaza since HAMAS took over in 2007, after rocket fire and attacks. Its stated reason: security, keeping weapons out. Both borders are closed. Only one gets the cameras.\n\nSources: Al-Monitor 2020; HRW 2015; Gisha 2016; Times of Israel 2021; ACAPS, Reuters 2023; OCHA 2016, 2018, 2023; Mada Masr 2023; PCBS 2023; Washington Institute 2019; Israel MFA 2007; COGAT 2010; AP 2026. AI voice.\n\nSend this to someone who says Israel alone blocks Gaza.",
+ "caption_he": "החומה של עזה, 13 ק\"מ. מי בנה אותה? מצרים.\n\nלפני שנת 2000, יותר מ־26,000 עזתים נכנסו לישראל כל יום. בין 2021 ל־2023 היתרי העבודה לעזתים בישראל עלו מכ־7,000 ל־18,000.\n\nלפני המלחמה, לתוך עזה:\n🚚 משאיות ב־2022: 74,096 מישראל, 32,353 ממצרים\n⚡ חשמל: 120 מגה־וואט מישראל. ממצרים: 20 עד 28, נותקו ב־2018.\n💧 מים ב־2022: 18.5 מיליון מ\"ק ממקורות. ממצרים: אפס.\n\nבצד המצרי: חומת בטון בגובה 6 מטר ו־5 מטר מתחת לאדמה (2020), 3,255 מבנים שנהרסו לטובת אזור חיץ (2013 עד 2015), ומעבר רפיח שהיה סגור כ־9 ימים מתוך 10 בין 2015 ל־2017, אחרי פיגועים נגד כוחות מצריים בסיני. מ־2018 הוא נפתח יותר, עם מגבלות.\n\nגם ישראל מגבילה את עזה מאז שחמאס השתלט עליה ב־2007, אחרי ירי רקטות ופיגועים. הסיבה המוצהרת: ביטחון, למנוע כניסת נשק. שני הגבולות סגורים. רק על אחד מהם מצלמים.\n\nשלחו את זה למי שאומר שרק ישראל חוסמת את עזה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Egypt"
+ ],
+ "cover": {
+  "t": 6.0,
+  "big": "13 km",
+  "text": "Gaza's wall.|*Whose?*"
+ },
+ "voice": {
+  "file": "voice/gaza_who_blocks_v2_kept.wav",
+  "note": "kept voice of gaza_who_blocks (lines 0 to 9, 11, 14, 15); lines 10, 12, 13 spliced from ref/follow_tts gwbA_/gwbB_ takes (9 Dec)"
+ }
+}
