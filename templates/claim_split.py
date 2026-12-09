@@ -20,7 +20,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
     photo    file (repo path, pulled into the sparse CI checkout), credit, kb [cx0, cy0, z0, cx1, cy1, z1], dim,
              year (big yellow chip), title (*word* yellow), sub
     duel     two photos side by side (left/right halves): left {file, credit, kb, tag}, right {...}, title, sub
-    verdict  claim (text in the crimson half), strike_at, big {value, from, dec, prefix, suffix, era, txt, sub}, stamp {text, at}
+    verdict  claim (text in the crimson half), strike_at, strike (default true; false = the claim only fades), big {value, from, dec, prefix, suffix, era, txt, sub}, stamp {text, at}
     card     title (*word* yellow), sub, emo, photo {file, credit, kb, dim}
     dots     dots [{label, at}] (this reel's facts), text ("We connect the dots."), follow ("Follow *@noamroz__*"), text_at
   brand    "Israel Facts" ("" = none);  subs_y (1650), subs_size (64), src_y (1532)
@@ -88,7 +88,10 @@ def fmt_val(v, d, done=True):
     if d.get("era"):
         y = int(round(v))
         return f"{-y} BCE" if y < 0 else (f"{y} CE" if y < 1000 else f"{y}")
-    return WG.fmtn(v, int(d.get("dec", 0)), d.get("prefix", ""), d.get("suffix", ""))
+    dec = d.get("dec")
+    if dec is None:
+        vv = d.get("value"); dec = len(repr(float(vv)).split(".")[1].rstrip("0")) if isinstance(vv, float) else 0
+    return WG.fmtn(v, int(dec), d.get("prefix", ""), d.get("suffix", ""))
 
 
 def run(S):
@@ -220,7 +223,7 @@ def run(S):
         if s.get("unit"): cv.text(s["unit"], 540, 470, 44, LAB, seg(lt, 0.1, 0.4), bold=False, maxw=960)
         L, R = s["left"], s["right"]
         vmax = s.get("vmax") or max(L.get("value") or 0, R.get("value") or 0) or 1
-        base_y, hmax = 1400, 380
+        base_y, hmax = 1400, 340
         for side, cx, col in ((L, 280, YEL), (R, 800, SKY)):
             ra = seg(t, side["t"] - 0.15, side["t"] + 0.2)
             if ra <= 0.01: continue
@@ -237,7 +240,7 @@ def run(S):
         # VS badge on the seam
         va = seg(lt, 0.2, 0.5)
         cv.circ(540, 690, 62 * (0.9 + 0.1 * va), DARK, 0.95 * va, stroke=WHITE, lw=4); cv.text("VS", 540, 690, 52, WHITE, va, shadow=False)
-        if s.get("punch"): sticker(cv, s["punch"], s.get("pt"), t, 1250, 1.0)
+        if s.get("punch"): sticker(cv, s["punch"], s.get("pt"), t, s["punch"].get("y", 870), 1.0)
         return cv.out().astype(np.float32)
 
     def sc_rank(s, t):
@@ -315,10 +318,11 @@ def run(S):
         base = G_CLAIM * top * 0.8 + (G_REC + _grid(t) + GLOW * _bgr(YEL) * 0.06) * (1 - top)
         cv = Canvas(base)
         pill(cv, s.get("label", "THE CLAIM"), 540, 330, CRH, 0.9, sz=40)
-        ca = 1 - 0.45 * seg(t, s["sk"] + 0.2, s["sk"] + 0.6)
+        ST = s.get("strike", True)
+        ca = 1 - 0.45 * seg(t, s["sk"] + 0.2, s["sk"] + 0.6) * (1 if ST else 0.5)
         wrapped(cv, s["claim"], 560, ca, s.get("claim_size", 84), 940)
         u = seg(t, s["sk"], s["sk"] + 0.35)
-        if u > 0:
+        if u > 0 and ST:
             cw = min(960, max(cv.tw(x.replace("*", ""), s.get("claim_size", 84)) for x in s["claim"].split("|")) + 60)
             cv.line([(540 - cw / 2, 590), (540 - cw / 2 + cw * u, 530)], CRH, 14, 0.95)
         pill(cv, s.get("label2", "THE RECORD"), 540, sy + 160, SKY, 0.95, fg=DARK, sz=40)
@@ -408,7 +412,7 @@ def run(S):
         if s.get("pt") is not None: ev.append((s["pt"], "ding", -26))
         if s["kind"] == "rank": ev += [(r["t"], "tick", -30) for r in s["rows"]]
         if s["kind"] == "split": ev += [(s[k]["t"], "pop", -28) for k in ("left", "right")]
-        if s["kind"] == "verdict": ev.append((s["sk"], "buzz", -30))
+        if s["kind"] == "verdict" and s.get("strike", True): ev.append((s["sk"], "buzz", -30))
         if s["kind"] == "dots": ev += [(d["t"], "tick", -26) for d in s["dots"]]
         if s["kind"] == "claim" and s.get("teaser"): ev.append((s["t0"] + 0.25, "roll", s["t0"] + 1.3))
     aud = build_mix(S, T, work, ev)
