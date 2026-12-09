@@ -1,0 +1,284 @@
+{
+ "id": "axes_free_rich",
+ "account": "noamroz__",
+ "template": "scatter_flags",
+ "hook": "Free AND rich?|Only *1* here.",
+ "duration": 65.87,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -0.9
+ },
+ "outputs": {
+  "mp4": "out/axes_free_rich.mp4",
+  "cover": "covers/axes_free_rich_cover.jpg",
+  "preview": "previews/axes_free_rich_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/axes_free_rich_0.jpg",
+  "1": "out/frames/axes_free_rich_1.jpg",
+  "3": "out/frames/axes_free_rich_3.jpg",
+  "last": "out/frames/axes_free_rich_last.jpg"
+ },
+ "caption_en": "Free AND rich? In this whole region, only one makes the cut.\n\nFreedom score (Freedom House 2026, 0 to 100) | GDP per person (PPP, World Bank):\n🇶🇦 Qatar 25 | $128.9k\n🇦🇪 UAE 18 | $79.3k\n🇸🇦 Saudi Arabia 9 | $71.2k\n🇧🇭 Bahrain 12 | $71.0k\n🇮🇱 Israel 73 | $59.7k\n🇰🇼 Kuwait 30 | $56.5k\n🇹🇷 Turkey 32 | $45.3k\n🇴🇲 Oman 24 | $42.3k\n🇪🇬 Egypt 18 | $20.2k\n🇮🇷 Iran 10 | $19.7k\n🇩🇿 Algeria 31 | $18.6k\n🇱🇾 Libya 10 | $16.5k\n🇹🇳 Tunisia 42 | $15.2k\n🇮🇶 Iraq 31 | $14.3k\n🇯🇴 Jordan 34 | $12.6k\n🇱🇧 Lebanon 41 | $12.6k\n🇲🇦 Morocco 37 | $10.3k\n🇸🇾 Syria 10 | $4.7k\nJudea and Samaria (West Bank) 22, Gaza 2 | $4.4k (one figure for both)\n🇾🇪 Yemen 10 | no data\nBenchmarks: 🇺🇸 USA 81 | $90.0k, 🇩🇪 Germany 95 | $75.4k, 🇬🇧 UK 92 | $64.6k, 🇫🇷 France 89 | $64.0k\n\nFair is fair: four Gulf states are richer per person than Israel. Freedom House rates the West Bank and Gaza separately, and low. And freedom scores are one organisation's judgement.\n\nFree or rich: which matters more to you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "חופשיות וגם עשירות? באזור כולו רק מדינה אחת עומדת בשניהם. ציר אחד: ציון החופש של Freedom House לשנת 2026 (0 עד 100). ציר שני: תוצר לנפש לפי כוח קנייה (הבנק העולמי). ישראל: 73 מתוך 100, כ-60 אלף דולר לנפש, באותה פינה עם ארה\"ב, בריטניה, גרמניה וצרפת. המפרץ עשיר מאוד אבל לא חופשי: קטאר מייצרת לנפש יותר מאמריקה, וציון החופש שלה 25. בהגינות: ארבע ממדינות המפרץ עשירות מישראל לנפש, Freedom House מדרג את יהודה ושומרון (הגדה המערבית) ואת עזה בנפרד ובציון נמוך (22 ו-2), וציוני חופש הם שיפוט של ארגון אחד. מה חשוב לכם יותר: חופש או עושר?\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#MiddleEast",
+  "#Freedom"
+ ],
+ "sources": [
+  {
+   "label": "Freedom House, Freedom in the World",
+   "year": 2026
+  },
+  {
+   "label": "World Bank, GDP per capita PPP, latest year",
+   "year": "2024/25"
+  }
+ ],
+ "transcript": {
+  "score": 0.984,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Free and rich? In this whole region, only one country is both.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Left to right: how free people are. Bottom to top: money per person.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt, Jordan, Lebanon, Syria: bottom left. Less freedom, less money.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iraq and Iran, the same corner. Turkey, a bit richer.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "North Africa joins them.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now the Gulf. Rich. Very rich. Free? Not so much.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Qatar makes more per person than America, but scores 25 out of 100 on freedom.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now the West: America, Britain, Germany, France. Free and rich.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And one flag from this region lands right next to them.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel. 73 out of 100 on freedom, about 60,000 dollars per person.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Fair is fair: four Gulf states are richer per person than Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Freedom House scores Judea and Samaria, also called the West Bank, at 22, and Gaza at 2.",
+    "score": 0.944,
+    "flag": "ok"
+   },
+   {
+    "line": "And these scores are one group's judgement. So what matters more to you: free, or rich?",
+    "score": 0.938,
+    "flag": "ok"
+   },
+   {
+    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, free and rich. Who makes the cut?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Free and rich? In this whole region, only one country is both. Left to right. How free people are. Bottom to top. Money per person. Egypt. Jordan. Lebanon. Syria. Bottom left. Less freedom. Less money. Iraq and Iran. The same corner. Turkey. A bit richer. North Africa joins them. Now the Gulf. Rich. Very rich. Free? Not so much. Qatar makes more per person than America, but scores 25 out of 100 on freedom. Now the West. America. Britain. Germany. France. Free and rich. And one flag from this region lands right next to them. Israel. 73 out of 100 on freedom. About $60,000 per person. Fair is fair. 4 Gulf states are richer per person than Israel. Freedom House scores Judea and Samaria. Also call the West Bank at 22 and Gaza at 2. And these scores are one group's judgment. So what matters more to you? Free or rich? Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So free and rich, who makes the cut?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -0.9
+ },
+ "points": [
+  {
+   "name": "Israel",
+   "x": 73,
+   "y": 59717,
+   "note": null
+  },
+  {
+   "name": "Egypt",
+   "x": 18,
+   "y": 20204,
+   "note": null
+  },
+  {
+   "name": "Jordan",
+   "x": 34,
+   "y": 12631,
+   "note": null
+  },
+  {
+   "name": "Lebanon",
+   "x": 41,
+   "y": 12575,
+   "note": null
+  },
+  {
+   "name": "Syria",
+   "x": 10,
+   "y": 4650,
+   "note": null
+  },
+  {
+   "name": "Iraq",
+   "x": 31,
+   "y": 14267,
+   "note": null
+  },
+  {
+   "name": "Iran",
+   "x": 10,
+   "y": 19699,
+   "note": null
+  },
+  {
+   "name": "Saudi Arabia",
+   "x": 9,
+   "y": 71243,
+   "note": null
+  },
+  {
+   "name": "UAE",
+   "x": 18,
+   "y": 79344,
+   "note": null
+  },
+  {
+   "name": "Qatar",
+   "x": 25,
+   "y": 128883,
+   "note": null
+  },
+  {
+   "name": "Kuwait",
+   "x": 30,
+   "y": 56468,
+   "note": null
+  },
+  {
+   "name": "Bahrain",
+   "x": 12,
+   "y": 70997,
+   "note": null
+  },
+  {
+   "name": "Oman",
+   "x": 24,
+   "y": 42295,
+   "note": null
+  },
+  {
+   "name": "Yemen",
+   "x": 10,
+   "y": null,
+   "note": "World Bank: no data"
+  },
+  {
+   "name": "Turkey",
+   "x": 32,
+   "y": 45288,
+   "note": null
+  },
+  {
+   "name": "Tunisia",
+   "x": 42,
+   "y": 15234,
+   "note": null
+  },
+  {
+   "name": "Morocco",
+   "x": 37,
+   "y": 10305,
+   "note": null
+  },
+  {
+   "name": "Algeria",
+   "x": 31,
+   "y": 18586,
+   "note": null
+  },
+  {
+   "name": "Libya",
+   "x": 10,
+   "y": 16521,
+   "note": null
+  },
+  {
+   "name": "Judea and Samaria (West Bank)",
+   "x": 22,
+   "y": 4371,
+   "note": "money: West Bank and Gaza combined"
+  },
+  {
+   "name": "Gaza",
+   "x": 2,
+   "y": 4371,
+   "note": "money: West Bank and Gaza combined"
+  },
+  {
+   "name": "USA",
+   "x": 81,
+   "y": 90027,
+   "note": null
+  },
+  {
+   "name": "UK",
+   "x": 92,
+   "y": 64607,
+   "note": null
+  },
+  {
+   "name": "Germany",
+   "x": 95,
+   "y": 75407,
+   "note": null
+  },
+  {
+   "name": "France",
+   "x": 89,
+   "y": 63975,
+   "note": null
+  }
+ ],
+ "x_axis": "Freedom: Freedom House, Freedom in the World 2026",
+ "y_axis": "Money: World Bank, latest year (2024/25)",
+ "lint_warnings": [],
+ "render_s": 143.8
+}
