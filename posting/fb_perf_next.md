@@ -57,3 +57,4 @@ Note: the FB1 publish branch uses connection 4787335, not 653317.
 7 Dec 2026, 12:37 Israel: same. FB1 list execution a2d58d26 started, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
 8 Dec 2026, 09:47 Israel: same. FB1 list execution fe428dad started, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
 8 Dec 2026, 12:37 Israel: same. FB1 list execution 2b59e00d started, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
+9 Dec 2026, 09:38 Israel: same. FB1 list execution f8f0ae78 SUCCESS, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
