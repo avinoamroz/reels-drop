@@ -289,7 +289,7 @@ def run(S):
             c.restore()
         if s.get("title"): wrapped(cv, s["title"], 1215, seg(lt, 0.3, 0.6), 72, 960)
         if s.get("sub"): cv.text(s["sub"], 540, 1335, 46, LAB, seg(lt, 0.45, 0.75), bold=False, maxw=980, minsz=36)
-        if s.get("credit"): credit(cv, "Photo: " + s["credit"], 1440, 0.85 * seg(lt, 0.2, 0.5))
+        if s.get("credit"): credit(cv, "Photo: " + s["credit"], 312, 0.85 * seg(lt, 0.2, 0.5))
         return cv.out().astype(np.float32)
 
     def sc_duel(s, t):
@@ -306,7 +306,7 @@ def run(S):
         for side, cx in (("left", 270), ("right", 810)):
             d = s[side]
             if d.get("tag"): pill(cv, d["tag"], cx, 560, YEL if side == "left" else SKY, seg(lt, 0.2, 0.45), fg=DARK, sz=44)
-            if d.get("credit"): credit(cv, d["credit"], 1440, 0.85, cx, 500)
+            if d.get("credit"): credit(cv, d["credit"], 330, 0.85, cx, 500)
         if s.get("title"): wrapped(cv, s["title"], 1240, seg(lt, 0.3, 0.6), 72, 960)
         if s.get("sub"): cv.text(s["sub"], 540, 1390, 46, LAB, seg(lt, 0.45, 0.75), bold=False, maxw=980, minsz=36)
         return cv.out().astype(np.float32)
@@ -351,7 +351,7 @@ def run(S):
         WG.panel(cv, 60, 760, 960, 520, seg(lt, 0.0, 0.3), stroke=s.get("stroke", SKY))
         wrapped(cv, s.get("title", ""), 960, seg(lt, 0.1, 0.4), s.get("size", 72), 880)
         if s.get("sub"): wrapped(cv, s["sub"], 1190, seg(lt, 0.35, 0.65), 46, 880, LAB)
-        if s.get("photo", {}).get("credit"): credit(cv, "Photo: " + s["photo"]["credit"], 1440)
+        if s.get("photo", {}).get("credit"): credit(cv, "Photo: " + s["photo"]["credit"], 312)
         return cv.out().astype(np.float32)
 
     DOTP = [(170, 760), (420, 600), (700, 700), (900, 540), (820, 900), (520, 1000), (260, 1080), (640, 1220)]
