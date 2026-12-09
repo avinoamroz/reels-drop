@@ -1,0 +1,176 @@
+{
+ "id": "war_genocide_scale",
+ "account": "noamroz__",
+ "template": "high_horse",
+ "hook": "War or genocide?|*1* test.",
+ "duration": 57.07,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/war_genocide_scale.mp4",
+  "cover": "covers/war_genocide_scale_cover.jpg",
+  "preview": "previews/war_genocide_scale_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/war_genocide_scale_0.jpg",
+  "1": "out/frames/war_genocide_scale_1.jpg",
+  "3": "out/frames/war_genocide_scale_3.jpg",
+  "last": "out/frames/war_genocide_scale_last.jpg"
+ },
+ "caption_en": "The word everyone uses. The test almost no one checks. ⚖️\n\nGenocide Convention (1948), Art. II: acts \"committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such\". Intent is the core test.\n\nThe scale (findings, not a verdict):\n🔴 Courts ruled genocide: Rwanda 1994 (about 3 in 4 Tutsi, HRW). Cambodia 1975 to 1979 (1.7M died, 21%, Yale; court 2018: Cham, Vietnamese). Srebrenica 1995 (about 8,000 men and boys; ICTY, ICJ). Yazidis 2014 (3,100 killed, 6,800 taken, PLOS Med; German court 2021). Rohingya 2017 (10,000+ killed; ICJ, Nov 2026).\n🔵 Gaza: 74,808 dead incl. fighters (Gaza MoH via UN OCHA, 2 Dec 2026), about 3.4%. UN Commission of Inquiry (2025), Amnesty, HRW (2024) and the genocide scholars' association (2025) say genocide. Israel rejects it. ICJ: no ruling yet.\n🟡 Mosul 2016 to 2017: 9,000 to 11,000 civilians killed (AP).\n\nIsrael's case: the aims are HAMAS and the hostages; it warned civilians (IDF, 2024) and let aid in (COGAT, 2025). Critics cite officials' words (ICJ, 2024), famine (IPC, 2025) and destruction.\n\nWhere would you put Gaza?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: Velvet, J. J. Badwan (CC BY-SA 4.0); U.S. Army (PD); miketnorton (CC BY 2.0). Made with AI tools.",
+ "caption_he": "מלחמה או רצח עם? לפי אמנת רצח העם (1948) המבחן הוא כוונה להשמיד קבוצה. בתי משפט קבעו רצח עם ברואנדה, בקמבודיה, בסרברניצה, ביזידים וברוהינגה. על עזה: ועדת חקירה של האו\"ם, אמנסטי ו-HRW אומרים רצח עם, ישראל דוחה, ובית הדין בהאג עוד לא פסק. זה דירוג של ממצאים, לא פסק דין.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Genocide"
+ ],
+ "sources": [
+  {
+   "label": "Genocide Convention, Art. II",
+   "year": 1948,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "HRW; Yale CGP; ICTY; PLOS Med 2017; ICJ",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "AP, Mosul toll",
+   "year": 2017,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Gaza MoH via UN OCHA, 2 Dec; UN COI 2025; Amnesty, HRW 2024",
+   "year": 2026,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "Israel PMO war aims 2023; IDF Jan 2024; COGAT Jun",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11"
+  },
+  {
+   "label": "ICJ order, 26 Jan 2024; IPC, Aug",
+   "year": 2025,
+   "at": "L11",
+   "until": "L12"
+  }
+ ],
+ "transcript": {
+  "score": 0.971,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "War or genocide? There is one test.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The Genocide Convention, 1948.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Genocide means acts done with intent to destroy a group, in whole or in part.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So the test is not only how many died. It is why.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Here is a scale. At the top: what courts ruled genocide.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Rwanda, 1994. Cambodia. Srebrenica. The Yazidis. And last month, the Rohingya.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "At the bottom: urban war. Mosul, against ISIS. Up to 11,000 civilians killed.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And Gaza? UN investigators, Amnesty and Human Rights Watch say genocide.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel rejects it. The world court has not ruled.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel's case: the war aim is <<h|ɑ|ˈ|m|ɑ|s>> and the hostages, not a people.",
+    "score": 0.733,
+    "flag": "MISS"
+   },
+   {
+    "line": "It warned civilians to leave, and let aid in.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Critics point to officials' words, the hunger and the destruction.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This scale ranks what was found, not a verdict.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Rwanda is one dot. Gaza is another. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So: war, or genocide?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "War or genocide? There is one test. The Genocide Convention, 1948. Genocide means acts done with intent to destroy a group, in whole or in part. So the test is not only how many died, it is why. Here is a scale. At the top, what courts rule genocide? Rwanda, 1994. Cambodia, Srebrenica. The Yazidis. And last month, the Rohingya. At the bottom, urban war. Mosul, against ISIS. Up to 11,000 civilians killed. And a Gaza? UN investigators. Amnesty and human rights watch say genocide. Israel rejects it. The world court has not ruled. Israel's case. The war aimed is Hamas and the hostages, not a people. It warns civilians to leave and let aid in. Critics point to officials' words, the hunger and the destruction. This scale ranks what was found, not a verdict. Rwanda is one dot. Gaza is another. Here we connect the dots, so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, war or genocide.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "templates/photos/war_genocide_scale/peace_palace.jpg",
+   "credit": "Velvet, CC BY-SA 4.0, Commons"
+  },
+  {
+   "file": "templates/photos/war_genocide_scale/leaflet.jpg",
+   "credit": "Jaber Jehad Badwan, CC BY-SA 4.0, Commons"
+  },
+  {
+   "file": "templates/photos/war_genocide_scale/trucks.jpg",
+   "credit": "U.S. Army, public domain"
+  },
+  {
+   "file": "templates/photos/war_genocide_scale/potocari.jpg",
+   "credit": "miketnorton, CC BY 2.0, Commons"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 193.3
+}
