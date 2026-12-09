@@ -1,6 +1,118 @@
 {
-  "id": "gdp_conflict",
-  "status": "FAILED",
-  "run": "48304465149",
-  "log": ""
+ "id": "gdp_conflict",
+ "account": "noamroz__",
+ "template": "claim_split",
+ "hook": "Israel lives on *US aid?*|Really?",
+ "duration": 62.27,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/gdp_conflict.mp4",
+  "cover": "covers/gdp_conflict_cover.jpg",
+  "preview": "previews/gdp_conflict_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/gdp_conflict_0.jpg",
+  "1": "out/frames/gdp_conflict_1.jpg",
+  "3": "out/frames/gdp_conflict_3.jpg",
+  "last": "out/frames/gdp_conflict_last.jpg"
+ },
+ "caption_en": "3.8 billion dollars sounds huge. Until you see the other bar. 📊\n\n\"Israel lives on US aid.\" Let's count:\n💵 US military aid under the 2019 to 2028 MOU: $3.8 billion a year. That's about 0.6% of Israel's GDP (Israel Policy Forum, 2026).\n🛡️ It still matters: for most of the last 15 years it paid about a fifth of Israel's defence budget.\n\nGDP per person, 2024 (IMF, US$):\n🇮🇱 Israel 54,291\n🇴🇲 Oman 20,529\n🇹🇷 Turkey 15,914\n🇮🇶 Iraq 6,388\n🇱🇧 Lebanon 5,248\n🇯🇴 Jordan 5,003\n🇮🇷 Iran 4,834\n🇪🇬 Egypt 3,594\n🇸🇾 Syria 1,057 (World Bank, 2022, latest)\n🇾🇪 Yemen 442\n\n8 countries together, Turkey included: 42,480. Israel holds. It takes all 9, with Oman: 63,009.\n\nAdding up per person numbers is a playful scoreboard, not an economic statistic. It shows the size of the gap.\n\nWar and sanctions hold Syria and Yemen back, and oil lifts the Gulf. This is about economies, not people.\n\nSend this to someone who says Israel lives on aid.",
+ "caption_he": "\"ישראל חיה מהסיוע האמריקאי\"? באמת?\nהסיוע הצבאי האמריקאי: 3.8 מיליארד דולר בשנה, בערך 0.6% מהתוצר של ישראל. וזה עדיין חשוב: רוב 15 השנים האחרונות הוא מימן כחמישית מתקציב הביטחון.\nתוצר לנפש 2024: ישראל 54,291 דולר. שמונה מדינות ביחד, כולל טורקיה: 42,480. ישראל מחזיקה. רק כל ה-9, עם עומאן: 63,009.\nמלחמות וסנקציות מעכבות את סוריה ותימן, והנפט מרים את המפרץ. זה על כלכלות, לא על אנשים.",
+ "hashtags": [
+  "#Israel",
+  "#Economy",
+  "#MiddleEast"
+ ],
+ "sources": [
+  {
+   "label": "US-Israel MOU 2019 to 2028; Israel Policy Forum",
+   "year": 2026,
+   "at": "L1",
+   "until": "L4"
+  },
+  {
+   "label": "IMF WEO Oct 2026, GDP per capita (2024); Syria: World Bank 2022",
+   "year": 2026,
+   "at": "L5",
+   "until": "L8"
+  }
+ ],
+ "transcript": {
+  "score": 0.965,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Israel lives on US aid? Really?",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "American military aid: 3.8 billion dollars a year. Sounds huge.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Next to Israel's economy? About 0.6 percent.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It still matters. For years, it paid about a fifth of the defence budget.",
+    "score": 0.929,
+    "flag": "ok"
+   },
+   {
+    "line": "Now a real test: GDP per person. One Israeli against nine countries.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel: 54,291 dollars. Turkey: 15,914. Iraq: 6,388. Egypt: 3,594.",
+    "score": 0.97,
+    "flag": "ok"
+   },
+   {
+    "line": "Add up eight of them, Turkey included: 42,480. Israel still wins.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It takes all nine, with oil rich Oman, to pull past one Israeli.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "War and sanctions hold Syria and Yemen back, and oil lifts the Gulf. This is about economies, not people.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Aid is one dot. What Israelis build is the bigger picture.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "So, does Israel live on US aid?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Israel lives on USAID? Really? American Military Aid? $3.8 billion a year. Sounds huge. Next to Israel's economy? About 0.6%. It still matters. For years, it paid about a fifth of the defense budget, now a real test, GDP per person. One Israeli against nine countries. Israel? $54,291. Turkey? $15,914. Iraq? $6,388. Egypt? $3,594. Add up 8 of them. Turkey included. $42,480. Israel still wins. It ticks all 9, with oil rich Oman to pull past one Israeli. War and sanctions hold Syria and Yemen back. And oil lifts the Gulf. This is about economies, not people. Aid is one dot. What Israelis build is the bigger picture. That's where you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So, does Israel live on US aid?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "scenes": 10,
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 167.4
 }
