@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "high_horse",
  "hook": "Open-air prison?|*6* places, *1* scale.",
- "duration": 80.27,
+ "duration": 69.57,
  "audio": {
   "lufs": -16.1,
   "true_peak": -2.0
@@ -34,7 +34,7 @@
    "until": "L2"
   },
   {
-   "label": "Cameron, Ankara speech 2010; HRW, 14 Jun",
+   "label": "Human Rights Watch, 14 Jun",
    "year": 2022,
    "at": "L2",
    "until": "L3"
@@ -55,35 +55,35 @@
    "label": "OCHA, Movement in and out of Gaza in 2022",
    "year": 2023,
    "at": "L6",
-   "until": "L8"
+   "until": "L7"
   },
   {
    "label": "South Korea Ministry of Unification",
    "year": 2024,
-   "at": "L8",
-   "until": "L9"
+   "at": "L7",
+   "until": "L8"
   },
   {
    "label": "ICJ order, Armenia v. Azerbaijan, 22 Feb",
    "year": 2023,
-   "at": "L9",
-   "until": "L10"
+   "at": "L8",
+   "until": "L9"
   },
   {
    "label": "Britannica, Siege of Leningrad",
    "year": 2024,
-   "at": "L10",
-   "until": "L11"
+   "at": "L9",
+   "until": "L10"
   },
   {
-   "label": "Israel MFA 2007; HRW 2015; UN Palmer report",
+   "label": "OCHA; Israel MFA 2007; HRW 2015; UN Palmer report",
    "year": 2011,
-   "at": "L11",
-   "until": "L13"
+   "at": "L10",
+   "until": "L12"
   }
  ],
  "transcript": {
-  "score": 0.967,
+  "score": 0.978,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -92,17 +92,17 @@
     "flag": "ok"
    },
    {
-    "line": "First, two words. A blockade is a legal term: a closure in war, with rules to let aid pass.",
+    "line": "Blockade is a legal term: a closure in war, with rules for aid.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Open-air prison is a political phrase. David Cameron said prison camp, in 2010. Human Rights Watch says open-air prison.",
+    "line": "Open-air prison is a political phrase. Human Rights Watch uses it.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "So let's rank closed places by two tests. Can people leave? Can goods get in?",
+    "line": "Two tests. Can people leave? Can goods get in?",
     "score": 1.0,
     "flag": "ok"
    },
@@ -112,43 +112,38 @@
     "flag": "ok"
    },
    {
-    "line": "Qatar, 2017 to 2021: the land border was shut, but planes and ships kept going.",
+    "line": "Qatar, 2017 to 2021: land border shut, planes and ships still going.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Gaza, 2022: no airport, no sea port, and permits to leave.",
-    "score": 0.867,
-    "flag": "ok"
-   },
-   {
-    "line": "Still: 569,316 exits, and over 106,000 truckloads in.",
+    "line": "Gaza, 2022: no airport, no port, permits to leave. Still, 569,316 exits, and over 106,000 truckloads in.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "North Korea: people can't leave freely. In 2019, 1,047 escaped to the South.",
+    "line": "North Korea: in 2019, 1,047 escaped to the South.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Nagorno-Karabakh, 2023: its only road cut for 9 months. The world court ordered it open.",
+    "line": "Nagorno-Karabakh, 2023: its only road cut for 9 months.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "And Leningrad, under siege: about 650,000 died in 1942 alone.",
+    "line": "Leningrad, under siege: about 650,000 died in 1942 alone.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Gaza was really closed, by Israel and by Egypt, with severe limits. The UN calls it a blockade.",
+    "line": "Gaza was really closed, by Israel and Egypt, with severe limits. The UN calls it a blockade.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Both cited <<h|ɑ|ˈ|m|ɑ|s>> rule and attacks. In 2011, a UN panel called the sea blockade a legitimate security measure.",
-    "score": 0.833,
+    "line": "Both cited <<h|ɑ|ˈ|m|ɑ|s>> rule and attacks. A 2011 UN panel called the sea blockade a legitimate security measure.",
+    "score": 0.87,
     "flag": "ok"
    },
    {
@@ -163,11 +158,11 @@
    },
    {
     "line": "So: open-air prison?",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    }
   ],
-  "heard": "Gaza, an open-air prison. Let's put it on a scale. First, two words. A blockade is a legal term. A closure in war, with rules to let aid pass. Open-air prison is a political phrase. David Cameron said prison camp in 2010. Human Rights Watch says open-air prison. So let's rank closed places by two tests. Can people leave? Can goods get in? Most open. Cuba, under the U.S. embargo. It's airports and ports work. Qatar, 2017 to 2021. The land border was shut, but planes and ships kept going. Gaza, 2022, no airport, no seaport, and permits to leave. Still, 569,316 exits, and over 106,000 truckloads in, North Korea, people can't leave freely. In 2019, 1,047 escaped to the south. Nagorno-Karabakh, 2023, its only road cut for 9 months. The world court ordered it open, and Leningrad, under siege, about 650,000 died in 1942 alone. Gaza was really closed by Israel and by Egypt, with severe limits. The UN calls it a blockade. Both cited Hamas rule and attacks. In 2011, a UN panel called the C blockade a legitimate security measure. My take? Closed? Yes. Sealed? No. Gaza is one dot. Leningrad is another. Here we connect the dots, so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So open our prison?",
+  "heard": "Gaza. An open-air prison. Let's put it on a scale. Blockade is a legal term. A closure in war with rules for aid. Open-air prison is a political phrase. Human Rights Watch uses it. Two tests. Can people leave? Can goods get in? Most open. Cuba. Under the U.S. embargo. It's airports and ports work. Qatar. 2017 to 2021. Land border shut. Planes and ships still going. Gaza. 2022. No airport. No port. Permits to leave. Still, 569,316 exits and over 106,000 truckloads in. North Korea, in 2019, 1047 escaped to the south. Nagorno-Karabakh, 2023, its only road cut for nine months. Leningrad, under siege, about 650,000 died in 1942 alone. Gaza was really closed, by Israel and Egypt, with severe limits. The UN calls it a blockade. Both cited Hamas rule and attacks. A 2011 UN panel called the sea blockade a legitimate security measure. My take. Closed yes. Sealed no. Gaza is one dot. Leningrad is another. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So open air prison.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -192,8 +187,12 @@
   {
    "file": "templates/photos/prison_blockade_scale/trucks.jpg",
    "credit": "U.S. Army, public domain"
+  },
+  {
+   "file": "templates/photos/prison_blockade_scale/ladoga.jpg",
+   "credit": "Boris Kudoyarov (RIA Novosti), CC BY-SA 3.0, Commons"
   }
  ],
  "lint_warnings": [],
- "render_s": 209.1
+ "render_s": 198.1
 }
