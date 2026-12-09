@@ -1,0 +1,665 @@
+{
+ "id": "israel_egypt_gaza_10y",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Who kept Gaza alive?|*10* years.",
+ "opener": {
+  "style": "map_tear_v2"
+ },
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.08,
+  "maxpause": 0.16
+ },
+ "lines": [
+  {
+   "say": "Who kept Gaza alive in the ten years before October seventh? Israel, or Egypt?"
+  },
+  {
+   "say": "Jobs: about eighteen thousand Gazans had permits to work in Israel. In Egypt, we found no such scheme.",
+   "screen": "Before Oct 7: *Israel* vs *Egypt*",
+   "at": "L1",
+   "until": "L9-0.1"
+  },
+  {
+   "say": "People out in twenty twenty-two: four hundred twenty-four thousand via Israel. One hundred forty-five thousand via Egypt."
+  },
+  {
+   "say": "Trucks in: seventy-four thousand from Israel, thirty-two thousand from Egypt."
+  },
+  {
+   "say": "Power: one hundred twenty megawatts from Israel. From Egypt, zero since twenty eighteen."
+  },
+  {
+   "say": "Water: eighteen and a half million cubic meters from Israel. From Egypt, none."
+  },
+  {
+   "say": "Fuel is Egypt's win: ninety-one percent of Gaza's petrol and diesel."
+  },
+  {
+   "say": "Patients, in one month: fourteen hundred permits via Israel, one hundred sixty-two transfers via Egypt. Different counts."
+  },
+  {
+   "say": "Exports out: fifty-eight hundred truckloads via Israel, seventeen hundred via Egypt."
+  },
+  {
+   "say": "Egypt's side: in twenty fourteen, militants in Sinai killed about thirty of its soldiers. Egypt said weapons came through Gaza's tunnels. HAMAS denied it.",
+   "screen": "Egypt's side: *Sinai* attacks, *2014*",
+   "screen_icon": "🇪🇬",
+   "at": "L9"
+  },
+  {
+   "say": "Egypt closed Rafah and razed over three thousand buildings on the border.",
+   "screen": "Rafah closed. *3,255* buildings razed.",
+   "screen_icon": "🏚️",
+   "at": "L10"
+  },
+  {
+   "say": "Israel restricts Gaza too, since HAMAS took over in two thousand seven. Both say: security.",
+   "screen": "Israel too, since *2007*: for *security*",
+   "screen_icon": "🚧",
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L12",
+   "until": "L14e"
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, who really kept Gaza alive?"
+  }
+ ],
+ "data": {
+  "cam0": [
+   34.75,
+   31.45,
+   3.2
+  ],
+  "hook_y": 930,
+  "title_y": 330,
+  "cams": [
+   {
+    "at": "L0-0.1",
+    "view": [
+     34.42,
+     31.38,
+     0.95,
+     900
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L9-0.3",
+    "view": [
+     34.235,
+     31.265,
+     0.42,
+     860
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L11-0.3",
+    "view": [
+     34.4,
+     31.4,
+     0.85,
+     860
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L12-0.2",
+    "view": [
+     34.4,
+     31.4,
+     0.8,
+     900
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L15-0.3",
+    "view": [
+     34.75,
+     31.45,
+     3.2,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "versus": [
+   {
+    "at": "L1-0.2",
+    "until": "L4-0.15",
+    "y": 470,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "EG",
+      "label": "Egypt"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L1",
+      "emo": "👷",
+      "label": "Work permits, 2023",
+      "sub": "Gazans allowed to work there",
+      "cells": [
+       {
+        "at": "L1:eighteen",
+        "value": 18000
+       },
+       {
+        "at": "L1:no",
+        "value": 0,
+        "txt": "None found"
+       }
+      ]
+     },
+     {
+      "at": "L2",
+      "emo": "🚶",
+      "label": "Exits from Gaza, 2022",
+      "sub": "people out via Erez vs Rafah",
+      "cells": [
+       {
+        "at": "L2:four",
+        "value": 424417
+       },
+       {
+        "at": "L2:one",
+        "value": 144899
+       }
+      ]
+     },
+     {
+      "at": "L3",
+      "emo": "🚚",
+      "label": "Truckloads in, 2022",
+      "sub": "food, aid and goods",
+      "cells": [
+       {
+        "at": "L3:seventy",
+        "value": 74096
+       },
+       {
+        "at": "L3:thirty",
+        "value": 32353
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L4-0.1",
+    "until": "L7-0.15",
+    "y": 470,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "EG",
+      "label": "Egypt"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L4",
+      "emo": "⚡",
+      "label": "Electricity",
+      "sub": "Egypt's lines gave 20 to 28 MW until 2018",
+      "cells": [
+       {
+        "at": "L4:one",
+        "value": 120,
+        "suffix": " MW"
+       },
+       {
+        "at": "L4:zero",
+        "value": 0,
+        "txt": "0 MW"
+       }
+      ]
+     },
+     {
+      "at": "L5",
+      "emo": "💧",
+      "label": "Water, 2022",
+      "sub": "cubic meters a year",
+      "cells": [
+       {
+        "at": "L5:eighteen",
+        "value": 18.5,
+        "dec": 1,
+        "suffix": "M"
+       },
+       {
+        "at": "L5:none",
+        "value": 0,
+        "txt": "0"
+       }
+      ]
+     },
+     {
+      "at": "L6",
+      "emo": "⛽",
+      "label": "Petrol and diesel, 2022",
+      "sub": "share of Gaza's supply",
+      "cells": [
+       {
+        "at": "L6:ninety",
+        "value": 9,
+        "suffix": "%"
+       },
+       {
+        "at": "L6:ninety",
+        "value": 91,
+        "suffix": "%"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L7-0.1",
+    "until": "L9-0.15",
+    "y": 470,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "EG",
+      "label": "Egypt"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L7",
+      "emo": "🚑",
+      "label": "Patients, Dec 2022",
+      "sub": "WHO: exit permits vs ambulance transfers",
+      "cells": [
+       {
+        "at": "L7:fourteen",
+        "value": 1433
+       },
+       {
+        "at": "L7:one",
+        "value": 162
+       }
+      ]
+     },
+     {
+      "at": "L8",
+      "emo": "📦",
+      "label": "Exports out, 2022",
+      "sub": "truckloads",
+      "cells": [
+       {
+        "at": "L8:fifty",
+        "value": 5834
+       },
+       {
+        "at": "L8:seventeen",
+        "value": 1696
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "at": "L10:razed",
+    "until": "END-0.8",
+    "path": [
+     [
+      34.1981,
+      31.3226
+     ],
+     [
+      34.2125,
+      31.2923
+     ],
+     [
+      34.2453,
+      31.2083
+     ]
+    ],
+    "kind": "wall",
+    "draw": 1.0
+   },
+   {
+    "at": "L11",
+    "until": "END-0.8",
+    "path": [
+     [
+      34.2453,
+      31.2083
+     ],
+     [
+      34.3483,
+      31.2929
+     ],
+     [
+      34.3502,
+      31.3627
+     ],
+     [
+      34.5256,
+      31.5256
+     ],
+     [
+      34.5241,
+      31.5417
+     ],
+     [
+      34.4773,
+      31.5849
+     ]
+    ],
+    "kind": "wall",
+    "draw": 1.0
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "path": [
+     [
+      34.2453,
+      31.2083
+     ],
+     [
+      34.3483,
+      31.2929
+     ],
+     [
+      34.3502,
+      31.3627
+     ],
+     [
+      34.5256,
+      31.5256
+     ],
+     [
+      34.5241,
+      31.5417
+     ],
+     [
+      34.4773,
+      31.5849
+     ]
+    ],
+    "kind": "wall",
+    "draw": 0.01,
+    "label": "Israel: closed since 2007",
+    "label_at": [
+     34.56,
+     31.36
+    ]
+   },
+   {
+    "at": "L12:connect",
+    "until": "L14e",
+    "kind": "line",
+    "color": "sky",
+    "path": [
+     [
+      34.523,
+      31.537
+     ],
+     [
+      34.249,
+      31.211
+     ],
+     [
+      34.23,
+      31.247
+     ],
+     [
+      34.223,
+      31.265
+     ]
+    ],
+    "draw": 1.2,
+    "width": 6
+   }
+  ],
+  "zones": [
+   {
+    "at": "L10:razed",
+    "until": "L11",
+    "poly": [
+     [
+      34.1981,
+      31.3226
+     ],
+     [
+      34.2125,
+      31.2923
+     ],
+     [
+      34.2453,
+      31.2083
+     ],
+     [
+      34.2313,
+      31.2023
+     ],
+     [
+      34.1985,
+      31.2863
+     ],
+     [
+      34.1841,
+      31.3166
+     ]
+    ],
+    "color": "red",
+    "alpha": 0.5,
+    "emo": "🏚️",
+    "label": "3,255 buildings razed",
+    "label_at": [
+     34.1,
+     31.3
+    ]
+   }
+  ],
+  "pins": [
+   {
+    "at": "L12:connect",
+    "until": "L14e",
+    "lon": 34.523,
+    "lat": 31.537,
+    "label": "Erez",
+    "color": "yellow"
+   },
+   {
+    "at": "L12:connect+0.3",
+    "until": "L14e",
+    "lon": 34.249,
+    "lat": 31.211,
+    "label": "Kerem Shalom",
+    "color": "yellow"
+   },
+   {
+    "at": "L12:connect+0.6",
+    "until": "L14e",
+    "lon": 34.23,
+    "lat": 31.247,
+    "label": "Rafah",
+    "color": "yellow"
+   },
+   {
+    "at": "L12:connect+0.9",
+    "until": "L14e",
+    "lon": 34.223,
+    "lat": 31.265,
+    "color": "yellow"
+   }
+  ],
+  "icons": [
+   {
+    "at": "L10",
+    "until": "L11",
+    "lon": 34.23,
+    "lat": 31.247,
+    "emo": "🔒",
+    "size": 96,
+    "label": "Rafah",
+    "label_dy": -80
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L11:both",
+    "until": "L12",
+    "text": "Which number surprised you?",
+    "y": 1330,
+    "size": 64
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L1"
+    ],
+    [
+     "L15",
+     "END"
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/evil_blockade/ks_sign.jpg",
+    "at": "L0:israel",
+    "until": "L1-0.2",
+    "credit": "Kerem Shalom: U.S. Army, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/gaza_who_blocks/gwb_rafah.jpg",
+    "at": "L9",
+    "until": "L9:egypt",
+    "credit": "Rafah crossing, 2023: A. Amra, CC BY-SA 3.0 IGO",
+    "kb": [
+     0.55,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ]
+   },
+   {
+    "file": "templates/photos/gaza_who_blocks/gwb_tunnel.jpg",
+    "at": "L9:egypt",
+    "until": "L10",
+    "credit": "Egypt border tunnel, 2006: IDF, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.55,
+     1.1
+    ]
+   }
+  ],
+  "photo_box": [
+   60,
+   600,
+   960,
+   560,
+   28
+  ]
+ },
+ "sources": [
+  {
+   "label": "Israel MFA; OCHA",
+   "year": 2023,
+   "at": "L0",
+   "until": "L1-0.1"
+  },
+  {
+   "label": "ACAPS 2023; OCHA, Movement in and out of Gaza in 2022",
+   "year": 2023,
+   "at": "L1",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "OCHA 2016, 2018; PCBS water 2022; OCHA fuel 2022",
+   "year": 2023,
+   "at": "L4",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "WHO oPt, Dec 2022; OCHA 2022",
+   "year": 2023,
+   "at": "L7",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "HRW 2015; Al-Monitor 2014",
+   "year": 2015,
+   "at": "L9",
+   "until": "L11-0.1"
+  },
+  {
+   "label": "Israel MFA 2007; COGAT 2010",
+   "year": 2010,
+   "at": "L11",
+   "until": "L12"
+  }
+ ],
+ "end": {
+  "at": "L11:both",
+  "until": "L11e+0.3",
+  "balance": "Both borders closed. Both cite *security.*",
+  "y": 1000
+ },
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Egypt"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "10 years",
+  "text": "Israel or Egypt:|who kept Gaza *alive?*"
+ },
+ "caption_en": "Israel or Egypt: who kept Gaza going? 8 numbers. 🇮🇱🇪🇬\n\nThe 10 years before 7 Oct 2023:\n👷 Work: about 18,000 Gazans held Israeli work permits (2023). Egypt: no work scheme for Gazans found.\n🚶 Exits, 2022: 424,417 via Erez (Israel), 144,899 via Rafah (Egypt).\n🚚 Truckloads in, 2022: 74,096 from Israel, 32,353 from Egypt.\n⚡ Power: 120 MW from Israel. Egypt's lines gave 20 to 28 MW until 2018.\n💧 Water, 2022: 18.5 million m³ from Israel. From Egypt: none.\n⛽ Fuel, 2022: Egypt supplied over 91% of Gaza's petrol and diesel. All power plant diesel came from Israel.\n🚑 Patients, Dec 2022: 1,433 exit permits via Israel, 162 ambulance transfers via Egypt (different counts).\n📦 Exports, 2022: 5,834 truckloads via Israel, 1,696 via Egypt.\n\nEgypt's side: in Oct 2014, Sinai militants (Ansar Beit al-Maqdis, later ISIS Sinai Province) killed about 30 Egyptian soldiers. Egypt said weapons came through Gaza's tunnels; HAMAS denied it. Egypt closed Rafah and razed 3,255 buildings (HRW).\nIsrael restricts Gaza too, since HAMAS took over in 2007, after rocket fire. Both cite security.\n\nWhich number surprised you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: ACAPS 2023; OCHA 2016, 2018, 2022; PCBS 2023; WHO oPt Dec 2022; HRW 2015; Al-Monitor 2014; Israel MFA 2007; COGAT 2010. Photos: U.S. Army, public domain; A. Amra, CC BY-SA 3.0 IGO; IDF, CC BY 2.0. Made with AI tools.",
+ "caption_he": "ישראל או מצרים: מי החזיק את עזה? 10 השנים שלפני 7 באוקטובר.\nעבודה: כ־18,000 עזתים עם היתרי עבודה בישראל. במצרים: לא נמצאה תוכנית כזו. יציאות ב־2022: 424,417 דרך ארז, 144,899 דרך רפיח. משאיות: 74,096 מישראל, 32,353 ממצרים. חשמל: 120 מגה־וואט מישראל, ממצרים 0 מאז 2018. מים: 18.5 מיליון מ\"ק מישראל, ממצרים אפס. דלק: מצרים סיפקה מעל 91% מהבנזין והסולר. יצוא: 5,834 משאיות דרך ישראל, 1,696 דרך מצרים.\nהצד של מצרים: ב־2014 מחבלים בסיני הרגו כ־30 חיילים מצרים. מצרים טענה שנשק עבר במנהרות מעזה, וחמאס הכחיש. גם ישראל מגבילה את עזה מאז השתלטות חמאס ב־2007. שני הצדדים: ביטחון.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}
