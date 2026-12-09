@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Who kept Gaza alive?|*10* years.",
- "duration": 76.07,
+ "duration": 65.5,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -1.7
+  "lufs": -16.1,
+  "true_peak": -0.6
  },
  "outputs": {
   "mp4": "out/israel_egypt_gaza_10y.mp4",
@@ -49,38 +49,38 @@
    "label": "WHO oPt, Dec 2022; OCHA 2022",
    "year": 2023,
    "at": "L7",
-   "until": "L9-0.1"
+   "until": "L8-0.1"
   },
   {
    "label": "HRW 2015; Al-Monitor 2014",
    "year": 2015,
-   "at": "L9",
-   "until": "L11-0.1"
+   "at": "L8",
+   "until": "L10-0.1"
   },
   {
    "label": "Israel MFA 2007; COGAT 2010",
    "year": 2010,
-   "at": "L11",
-   "until": "L12"
+   "at": "L10",
+   "until": "L11"
   }
  ],
  "transcript": {
-  "score": 0.939,
+  "score": 0.931,
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "Who kept Gaza alive in the ten years before October seventh? Israel, or Egypt?",
-    "score": 0.929,
+    "line": "Who kept Gaza alive before October seventh? Israel, or Egypt?",
+    "score": 0.9,
     "flag": "ok"
    },
    {
-    "line": "Jobs: about eighteen thousand Gazans had permits to work in Israel. In Egypt, we found no such scheme.",
+    "line": "Jobs: eighteen thousand Gazan work permits in Israel. Egypt: none found.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "People out in twenty twenty-two: four hundred twenty-four thousand via Israel. One hundred forty-five thousand via Egypt.",
-    "score": 0.95,
+    "line": "People out: four hundred twenty-four thousand via Israel, a hundred forty-five thousand via Egypt.",
+    "score": 0.938,
     "flag": "ok"
    },
    {
@@ -89,13 +89,13 @@
     "flag": "ok"
    },
    {
-    "line": "Power: one hundred twenty megawatts from Israel. From Egypt, zero since twenty eighteen.",
-    "score": 0.923,
+    "line": "Power: one hundred twenty megawatts from Israel. Egypt: zero since twenty eighteen.",
+    "score": 0.917,
     "flag": "ok"
    },
    {
-    "line": "Water: eighteen and a half million cubic meters from Israel. From Egypt, none.",
-    "score": 0.769,
+    "line": "Water: eighteen and a half million cubic meters. Egypt: none.",
+    "score": 0.7,
     "flag": "MISS"
    },
    {
@@ -104,18 +104,13 @@
     "flag": "ok"
    },
    {
-    "line": "Patients, in one month: fourteen hundred permits via Israel, one hundred sixty-two transfers via Egypt. Different counts.",
-    "score": 0.889,
+    "line": "Patients, one month: fourteen hundred via Israel, one hundred sixty-two via Egypt. Different counts.",
+    "score": 0.867,
     "flag": "ok"
    },
    {
-    "line": "Exports out: fifty-eight hundred truckloads via Israel, seventeen hundred via Egypt.",
-    "score": 0.833,
-    "flag": "ok"
-   },
-   {
-    "line": "Egypt's side: in twenty fourteen, militants in Sinai killed about thirty of its soldiers. Egypt said weapons came through Gaza's tunnels. HAMAS denied it.",
-    "score": 0.958,
+    "line": "Egypt's side: in twenty fourteen, Sinai militants killed about thirty soldiers. Egypt said arms came through Gaza's tunnels. HAMAS denied it.",
+    "score": 0.905,
     "flag": "ok"
    },
    {
@@ -125,7 +120,7 @@
    },
    {
     "line": "Israel restricts Gaza too, since HAMAS took over in two thousand seven. Both say: security.",
-    "score": 0.933,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -135,7 +130,7 @@
    },
    {
     "line": "Follow to connect the next dot.",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    },
    {
@@ -144,21 +139,21 @@
     "flag": "ok"
    }
   ],
-  "heard": "Who kept Gaza alive in the 10 years before October 7th? Israel or Egypt? Jobs. About 18,000 Gazans had permits to work in Israel. In Egypt, we found no such scheme. People out in 2022, 424,000 via Israel, 145,000 via Egypt, trucks in, 74,000 from Israel, 32,000 from Egypt, power, 120 megawatts from Israel. From Egypt, zero since 2018, water, 18.5 million cubic meters from Israel. From Egypt, none. Fuel is Egypt's win, 91% of Gaza's petrol and diesel. Patience in one month, 1,400 permits via Israel, 162 transfers via Egypt. Different counts, exports out, 5,800 truckloads via Israel, 1,700 via Egypt. Egypt's side, in 2014, militants in Sinai killed about 30 of its soldiers. Egypt said weapons came through Gaza's tunnels. Hamas denied it. Egypt closed Rafah and raised over 3,000 buildings on the border. Israel restricts Gaza too, since Hamas took over in 2007. Both stay. Security. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next dot. If you love Israeli facts, follow Noam Ra's for more. So who really kept Gaza alive?",
+  "heard": "Who kept Gaza alive before October 7th? Israel or Egypt? Jobs. 18,000 Gazan work, permits in Israel. Egypt? None. Found. People out. 424,000 via Israel. 145,000 via Egypt. Trucks in. 74,000 from Israel. 32,000 from Egypt. Power. 120 megawatts from Israel. Egypt. Zero. Since 2018. Water. 18.5 million cubic meters. Egypt? None. Fuel is Egypt's win, 91% of Gaza's petrol and diesel. Patience, one month, 1,400 via Israel, 162 via Egypt. Different counts, Egypt's side. In 2014, Sinai militants killed about 30 soldiers. Egypt set arms came through Gaza's tunnels. Hamas denied it. Egypt closed Rafah and raised over 3,000 buildings on the border. Israel restricts Gaza too, since Hamas took over in 2007. Both say security. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next stop. If you love Israeli facts, follow Noam Roz for more. So, who really kept Gaza alive?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "body_s": 74.57,
+ "body_s": 64.0,
  "opener": {
   "style": "map_tear_v2",
   "opener_s": 2.4,
   "narration_starts": 1.5
  },
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 260.0
+ "render_s": 184.1
 }
