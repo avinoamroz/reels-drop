@@ -6,7 +6,7 @@
  "duration": 50.67,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/colonize_olympics_r3.mp4",
@@ -58,7 +58,7 @@
   }
  ],
  "transcript": {
-  "score": 0.988,
+  "score": 0.976,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -73,8 +73,8 @@
    },
    {
     "line": "Gold: the British Empire. A quarter of the planet.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.778,
+    "flag": "MISS"
    },
    {
     "line": "Silver: the Mongols. On horses!",
@@ -147,14 +147,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "Welcome to the Colonization Olympics. Today's event. Who can grab the most land? Gold. The British Empire. A quarter of the planet. Silver. The Mongols. On horses. Bronze. The Russian Empire. 17%. And Israel. Still tying its shoes. Final score with Judea and Samaria. Also called the West Bank. And Gaza. 0.02%. Look at them. Centuries of practice. We haven't even started. So we stepped off the track. And handed out water. Really. Since the 1994 peace treaty, Israel sends water to Jordan. Then we found our real event, drippy radiation, a camera you swallow, cars that see the road, zero medals in grabbing, a lot of medals in giving. Israel's borders are still debated, fair, but colonizer, the water, the inventions, the peace. Each one is a dot. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect with the next dot. Ladies and gentlemen.",
+  "heard": "Welcome to the Colonization Olympics. Today's event. Who can grab the most land? Gold. The British Empire. Order of the Planet. Silver. The Mongols. On Horses. Bronze. The Russian Empire. 17%. And Israel. Still tying its shoes. Final score with Judea and Samaria. Also called the West Bank. And Gaza. 0.02%. Look at them. Centuries of practice. We haven't even started. So we stepped off the track. And handed out water. Really. Since the 1994 peace treaty. Israel sends water to Jordan. Then we found our real event, drippy radiation, a camera you swallow, cars that see the road, zero medals in grabbing, a lot of medals in giving. Israel's borders are still debated, fair, but colonizer, the water, the inventions, the peace. Each one is a dot. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect with the next dot, ladies and gentlemen.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.2,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "avatar_slot": {
   "x": 20,
@@ -167,5 +167,5 @@
  "lint_warnings": [
   "source without year: Satire"
  ],
- "render_s": 63.8
+ "render_s": 59.4
 }
