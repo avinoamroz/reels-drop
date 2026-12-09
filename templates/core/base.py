@@ -63,7 +63,7 @@ class MapR:
             mt.fill(cv, M, s.country(code), mt.hexc(hc) if hc else mt.RED, a, vb, outline=mt.hexc("FFFFFF" if hc else "FFB3B5"), lw=lw * 1.2, oalpha=0.6 if hc else 0.9)
         if israel:
             mt.fill(cv, M, s.sinai, s.LAND, 1.0, vb, outline=s.LAND_B, lw=lw, oalpha=0.55)
-            if "SYR" in hi: mt.fill(cv, M, s.golan, mt.RED, (hi_a or {}).get("SYR", 0.88), vb)
+            if "SYR" in hi and not (hi_c or {}).get("SYR"): mt.fill(cv, M, s.golan, mt.RED, (hi_a or {}).get("SYR", 0.88), vb)
             else: mt.fill(cv, M, s.golan, s.LAND, 1.0, vb, outline=s.LAND_B, lw=lw, oalpha=0.55)
             mt.fill(cv, M, s.isr, mt.GOLD, 1.0, vb)
             mt.fill(cv, M, s.terr, mt.hexc("D9A93F") * 0.78 + mt.hexc("7A5A10") * 0.22, 1.0, vb, outline=mt.GREEN if v.k > 25 else None, lw=max(2, min(v.k / 45, 5)), oalpha=0.95)
