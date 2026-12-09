@@ -1,0 +1,416 @@
+{
+ "id": "war_genocide_signs",
+ "account": "noamroz__",
+ "template": "high_horse",
+ "hook": "Genocide?|Check *3* signs.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.18
+ },
+ "subs_replace": {
+  "<<h|ɑ|ˈ|m|ɑ|s>>": "HAMAS"
+ },
+ "lines": [
+  {
+   "say": "Genocide? Check 3 signs."
+  },
+  {
+   "say": "Sign 1: what leaders said they wanted.",
+   "screen": "Sign 1: the *stated aim*",
+   "at": "L1",
+   "until": "L1e+0.2"
+  },
+  {
+   "say": "In Rwanda, hate radio called Tutsi cockroaches. A UN inquiry says ISIS made no secret of its intent to destroy the Yazidis."
+  },
+  {
+   "say": "Israel's stated war aims: destroy <<h|ɑ|ˈ|m|ɑ|s>>, and bring the hostages home."
+  },
+  {
+   "say": "Critics quote officials, like a defence minister saying human animals."
+  },
+  {
+   "say": "Sign 2: warnings.",
+   "screen": "Sign 2: *warnings*",
+   "at": "L5",
+   "until": "L5e+0.2"
+  },
+  {
+   "say": "In Srebrenica, men and boys were separated and shot. No warning."
+  },
+  {
+   "say": "Israel says it dropped 7.2 million leaflets and sent 13.7 million texts by January 2024."
+  },
+  {
+   "say": "The UN said no place in Gaza was safe."
+  },
+  {
+   "say": "Sign 3: food.",
+   "screen": "Sign 3: *food*",
+   "at": "L9",
+   "until": "L9e+0.2"
+  },
+  {
+   "say": "Israel says 1.8 million tons of supplies went in by June 2025."
+  },
+  {
+   "say": "But in August 2025, famine was confirmed in Gaza City. Israel disputed the method."
+  },
+  {
+   "say": "My take: in these genocides, all 3 signs point one way. In Gaza, each one is argued.",
+   "screen": "My take: in Gaza, *each sign is argued*",
+   "at": "L12",
+   "until": "L12e"
+  },
+  {
+   "say": "The world court will weigh it. Its filings run to 2029."
+  },
+  {
+   "say": "Words are one dot. Actions are another. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L14",
+   "until": "L15e"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, which signs do you see?"
+  }
+ ],
+ "data": {
+  "hook_y": 300,
+  "map": {
+   "view": [
+    35.0,
+    31.75,
+    6.2,
+    1120
+   ],
+   "until": "L1",
+   "labels": [
+    {
+     "text": "Israel",
+     "lon": 34.85,
+     "lat": 30.85,
+     "size": 52
+    },
+    {
+     "text": "Gaza",
+     "lon": 33.95,
+     "lat": 31.35,
+     "size": 46
+    },
+    {
+     "text": "Judea and Samaria",
+     "lon": 35.95,
+     "lat": 32.2,
+     "size": 40
+    },
+    {
+     "text": "(West Bank)",
+     "lon": 35.95,
+     "lat": 31.98,
+     "size": 40
+    },
+    {
+     "text": "Dead Sea",
+     "lon": 35.85,
+     "lat": 31.45,
+     "size": 40
+    },
+    {
+     "text": "Egypt",
+     "lon": 33.3,
+     "lat": 30.2,
+     "size": 50
+    },
+    {
+     "text": "Jordan",
+     "lon": 36.75,
+     "lat": 31.05,
+     "size": 50
+    },
+    {
+     "text": "Lebanon",
+     "lon": 35.7,
+     "lat": 33.85,
+     "size": 46
+    },
+    {
+     "text": "Syria",
+     "lon": 37.0,
+     "lat": 33.3,
+     "size": 50
+    },
+    {
+     "text": "Mediterranean Sea",
+     "lon": 33.35,
+     "lat": 32.65,
+     "size": 44
+    }
+   ],
+   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+  },
+  "horse": {
+   "x": -3000,
+   "y": 1440,
+   "sc": 0.5,
+   "climb": [
+    0.05,
+    0.1
+   ],
+   "until": 0.15
+  },
+  "photos": [
+   {
+    "file": "templates/photos/war_genocide_signs/potocari.jpg",
+    "at": "L5",
+    "until": "L6e",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "miketnorton, CC BY 2.0, Commons"
+   },
+   {
+    "file": "templates/photos/war_genocide_signs/leaflet.jpg",
+    "at": "L7",
+    "until": "L7:sent",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.42,
+     1.12
+    ],
+    "credit": "Jaber Jehad Badwan, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/war_genocide_signs/trucks.jpg",
+    "at": "L9",
+    "until": "L10:went",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "U.S. Army, public domain"
+   },
+   {
+    "file": "templates/photos/war_genocide_signs/peace_palace.jpg",
+    "at": "L13",
+    "until": "L14:actions",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Velvet, CC BY-SA 4.0, Commons"
+   }
+  ],
+  "versus": [
+   {
+    "at": "L2",
+    "until": "L5-0.1",
+    "y0": 420,
+    "pitch": 200,
+    "fsz": 44,
+    "left": {
+     "title": "Genocides",
+     "col": "red",
+     "mark": "N",
+     "items": [
+      {
+       "text": "Rwanda radio: Tutsi are cockroaches",
+       "src": "UN tribunal (ICTR), 2003",
+       "at": "L2:cockroaches"
+      },
+      {
+       "text": "ISIS: no secret of intent to destroy Yazidis",
+       "src": "UN inquiry, 2016",
+       "at": "L2:isis"
+      }
+     ]
+    },
+    "right": {
+     "title": "Gaza: Israel's case",
+     "col": "sky",
+     "mark": "Y",
+     "items": [
+      {
+       "text": "War aims: destroy HAMAS, free hostages",
+       "src": "Israel PMO, Oct 2023",
+       "at": "L3:destroy"
+      }
+     ],
+     "note": "Critics: \"human animals\" quote, ICJ 2024",
+     "note_at": "L4:human"
+    }
+   },
+   {
+    "at": "L6",
+    "until": "L9-0.1",
+    "y0": 420,
+    "pitch": 200,
+    "fsz": 44,
+    "left": {
+     "title": "Genocides",
+     "col": "red",
+     "mark": "N",
+     "items": [
+      {
+       "text": "Srebrenica: men separated and shot",
+       "src": "UN tribunal (ICTY), 2004",
+       "at": "L6:srebrenica"
+      }
+     ]
+    },
+    "right": {
+     "title": "Gaza: Israel's case",
+     "col": "sky",
+     "mark": "Y",
+     "items": [
+      {
+       "text": "7.2M leaflets, 13.7M texts",
+       "src": "IDF figures, Jan 2024",
+       "at": "L7:leaflets"
+      }
+     ],
+     "note": "UN: no place in Gaza was safe",
+     "note_at": "L8:no"
+    }
+   },
+   {
+    "at": "L10:went",
+    "until": "L12-0.1",
+    "y0": 420,
+    "pitch": 200,
+    "fsz": 44,
+    "left": {
+     "title": "Genocides",
+     "col": "red",
+     "mark": "N",
+     "items": [
+      {
+       "text": "Cambodia: about 1.7 million died, many of hunger",
+       "src": "Yale CGP",
+       "at": "L10:went"
+      }
+     ]
+    },
+    "right": {
+     "title": "Gaza: Israel's case",
+     "col": "sky",
+     "mark": "Y",
+     "items": [
+      {
+       "text": "1.8M tons of supplies in",
+       "src": "COGAT, Jun 2025",
+       "at": "L10:went+0.3"
+      }
+     ],
+     "note": "Famine confirmed, Gaza City, Aug 2025",
+     "note_at": "L11:famine"
+    }
+   }
+  ],
+  "end_until": "L13e",
+  "title_y": 300
+ },
+ "sources": [
+  {
+   "label": "ICTR Media case 2003; UN COI on Syria",
+   "year": 2016,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Israel PMO, war aims",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "ICJ order quoting Israeli officials, 26 Jan",
+   "year": 2024,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "ICTY, Krstic",
+   "year": 2004,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "IDF figures via Jewish Press, Jan",
+   "year": 2024,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "UNRWA and UNICEF statements",
+   "year": 2024,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "COGAT via JNS, Jun",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "IPC, 22 Aug",
+   "year": 2025,
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "ICJ order, South Africa v. Israel, May",
+   "year": 2026,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "end": {
+  "at": "L13",
+  "balance": "UN inquiry, Amnesty, HRW: genocide. Israel *rejects it.* ICJ: no ruling yet.",
+  "cta": "Send this to *someone*",
+  "cta_size": 54
+ },
+ "caption_en": "Three signs separate war from genocide. Check them yourself. 🔍\n\n1️⃣ The stated aim. Rwanda's hate radio called Tutsi \"cockroaches\" (ICTR, 2003). ISIS made \"no secret of its intent to destroy the Yazidis\" (UN inquiry, 2016). Israel's war aims: destroy HAMAS, return the hostages (PMO, Oct 2023). Critics cite officials' words, like \"human animals\", quoted by the ICJ (Jan 2024).\n2️⃣ Warnings. Srebrenica: men and boys separated and shot (ICTY, 2004). Israel: 7.2M leaflets and 13.7M texts by Jan 2024 (IDF). UN agencies said no place in Gaza was safe.\n3️⃣ Food. COGAT: 1.8M tons of supplies by Jun 2025. IPC: famine confirmed in Gaza City, Aug 2025; Israel disputed the method.\n\nMy take: in these genocides all 3 signs point one way; in Gaza each one is argued. The UN Commission of Inquiry, Amnesty and HRW say genocide. Israel rejects it. The ICJ has not ruled.\n\nWhich sign matters most to you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: miketnorton (CC BY 2.0); J. J. Badwan, Velvet (CC BY-SA 4.0); U.S. Army (PD). Made with AI tools.",
+ "caption_he": "שלושה סימנים: מה המנהיגים אמרו שהם רוצים, האם הזהירו, והאם הכניסו אוכל. ברצח עם אמיתי כולם מצביעים לאותו כיוון. בעזה כל סימן שנוי במחלוקת: אזהרות וסיוע מצד אחד, ציטוטים ורעב מצד שני. בהאג עוד לא פסקו.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Genocide"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "3 signs",
+  "text": "Genocide?|Check *3* signs"
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "id": "war_genocide_rwanda",
+ "account": "noamroz__",
+ "template": "high_horse",
+ "hook": "Rwanda *75%.*|Gaza *3.4%.*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.18
+ },
+ "subs_replace": {
+  "<<h|ɑ|ˈ|m|ɑ|s>>": "HAMAS"
+ },
+ "lines": [
+  {
+   "say": "If Gaza is genocide, what was Rwanda?"
+  },
+  {
+   "say": "Let's compare one number: the share of the targeted group killed.",
+   "screen": "Share of the group *killed*",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "say": "Rwanda, 1994: about 3 in 4 Tutsi. In about 100 days."
+  },
+  {
+   "say": "Cambodia, 1975 to 1979: about 1.7 million dead. 21% of the whole country."
+  },
+  {
+   "say": "Gaza, since October 2023: 74,808 dead, fighters included. About 3.4%."
+  },
+  {
+   "say": "Israel says at least 22,000 were fighters. That is Israel's claim."
+  },
+  {
+   "say": "My take: Rwanda and Gaza are not the same thing.",
+   "screen": "My take: *not the same thing*",
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "say": "Now the honest part."
+  },
+  {
+   "say": "The Yazidis, 2014: under 1%. Genocide."
+  },
+  {
+   "say": "The Rohingya, 2017: about 1%. Last month, the world court ruled genocide."
+  },
+  {
+   "say": "So numbers alone don't decide it. Intent does: the aim to destroy a people.",
+   "screen": "Not numbers. *Intent.*",
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "say": "Israel says its aim is <<h|ɑ|ˈ|m|ɑ|s>>, not Gazans. UN investigators and rights groups say the intent is there."
+  },
+  {
+   "say": "The world court has not ruled. Its filings run to 2029."
+  },
+  {
+   "say": "Numbers are one dot. Intent is another. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L13",
+   "until": "L14e"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Rwanda: 3 in 4. Remember that number."
+  }
+ ],
+ "data": {
+  "hook_y": 300,
+  "map": {
+   "view": [
+    35.0,
+    31.75,
+    6.2,
+    1120
+   ],
+   "until": "L1",
+   "labels": [
+    {
+     "text": "Israel",
+     "lon": 34.85,
+     "lat": 30.85,
+     "size": 52
+    },
+    {
+     "text": "Gaza",
+     "lon": 33.95,
+     "lat": 31.35,
+     "size": 46
+    },
+    {
+     "text": "Judea and Samaria",
+     "lon": 35.95,
+     "lat": 32.2,
+     "size": 40
+    },
+    {
+     "text": "(West Bank)",
+     "lon": 35.95,
+     "lat": 31.98,
+     "size": 40
+    },
+    {
+     "text": "Dead Sea",
+     "lon": 35.85,
+     "lat": 31.45,
+     "size": 40
+    },
+    {
+     "text": "Egypt",
+     "lon": 33.3,
+     "lat": 30.2,
+     "size": 50
+    },
+    {
+     "text": "Jordan",
+     "lon": 36.75,
+     "lat": 31.05,
+     "size": 50
+    },
+    {
+     "text": "Lebanon",
+     "lon": 35.7,
+     "lat": 33.85,
+     "size": 46
+    },
+    {
+     "text": "Syria",
+     "lon": 37.0,
+     "lat": 33.3,
+     "size": 50
+    },
+    {
+     "text": "Mediterranean Sea",
+     "lon": 33.35,
+     "lat": 32.65,
+     "size": 44
+    }
+   ],
+   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+  },
+  "horse": {
+   "x": -3000,
+   "y": 1440,
+   "sc": 0.5,
+   "climb": [
+    0.05,
+    0.1
+   ],
+   "until": 0.15
+  },
+  "photos": [
+   {
+    "file": "templates/photos/war_genocide_rwanda/peace_palace.jpg",
+    "at": "L0e",
+    "until": "L2",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Velvet, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/war_genocide_rwanda/lalish.jpg",
+    "at": "L7",
+    "until": "L8:yazidis",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Levi Clancy, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/war_genocide_rwanda/potocari.jpg",
+    "at": "L12",
+    "until": "L13",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "miketnorton, CC BY 2.0, Commons"
+   }
+  ],
+  "big": [
+   {
+    "at": "L2",
+    "until": "L3-0.1",
+    "value": 75,
+    "from": 1,
+    "suffix": "%",
+    "roll": 1.0,
+    "head": "Rwanda, 1994",
+    "flag": "RW",
+    "sub": "of Tutsi killed, in about 100 days",
+    "sub2": "HRW: at least 500,000. UN: up to 800,000",
+    "y": 930,
+    "size": 200
+   },
+   {
+    "at": "L3",
+    "until": "L4-0.1",
+    "value": 21,
+    "from": 1,
+    "suffix": "%",
+    "roll": 1.0,
+    "head": "Cambodia, 1975 to 1979",
+    "flag": "KH",
+    "sub": "of all Cambodians died: about 1.7 million",
+    "sub2": "Court, 2018: genocide of Cham and Vietnamese",
+    "y": 930,
+    "size": 200
+   },
+   {
+    "at": "L4",
+    "until": "L5-0.1",
+    "value": 3.4,
+    "from": 0.1,
+    "dec": 1,
+    "suffix": "%",
+    "roll": 1.0,
+    "head": "Gaza, Oct 2023 to Dec 2026",
+    "sub": "74,808 dead of about 2.2 million",
+    "sub2": "Fighters included. Gaza MoH figure via UN OCHA",
+    "y": 930,
+    "size": 200
+   },
+   {
+    "at": "L5",
+    "until": "L6-0.1",
+    "txt": "22,000+",
+    "head": "Israel's claim, 2025",
+    "flag": "IL",
+    "sub": "fighters among the dead",
+    "sub2": "Gaza's count does not separate fighters",
+    "y": 930,
+    "size": 170
+   }
+  ],
+  "listcard": [
+   {
+    "at": "L8",
+    "until": "L10-0.1",
+    "title": "Share of the group killed",
+    "y": 930,
+    "vx": 380,
+    "vsize": 96,
+    "lsize": 54,
+    "rows": [
+     {
+      "v": "75%",
+      "label": "Rwanda 1994",
+      "flag": "RW",
+      "sub": "genocide, UN tribunal",
+      "at": "L8"
+     },
+     {
+      "v": "21%",
+      "label": "Cambodia",
+      "flag": "KH",
+      "sub": "all deaths; genocide of Cham, Vietnamese",
+      "at": "L8+0.2"
+     },
+     {
+      "v": "3.4%",
+      "label": "Gaza",
+      "sub": "fighters incl.; no ruling",
+      "at": "L8+0.4"
+     },
+     {
+      "v": "~1%",
+      "label": "Rohingya 2017",
+      "flag": "MM",
+      "sub": "est.; genocide, ICJ 2026",
+      "at": "L9:rohingya"
+     },
+     {
+      "v": "0.8%",
+      "label": "Yazidis 2014",
+      "sub": "genocide, German court 2021",
+      "at": "L8:yazidis"
+     }
+    ]
+   }
+  ],
+  "end_until": "L12e",
+  "title_y": 300
+ },
+ "sources": [
+  {
+   "label": "HRW, Leave None to Tell the Story",
+   "year": 1999,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Yale Cambodian Genocide Program; ECCC",
+   "year": 2018,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Gaza MoH via UN OCHA, 2 Dec; PCBS population",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "IDF figure via Times of Israel, Jan",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "PLOS Med 2017 (Sinjar); ICJ, Gambia v. Myanmar, Nov",
+   "year": 2026,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "UN COI Sep 2025; Amnesty, HRW 2024; ICJ order, May",
+   "year": 2026,
+   "at": "L11",
+   "until": "L13"
+  }
+ ],
+ "end": {
+  "at": "L11",
+  "balance": "UN inquiry, Amnesty, HRW: genocide. Israel *rejects it.* ICJ: no ruling yet.",
+  "cta": "Send this to *someone*",
+  "cta_size": 54
+ },
+ "caption_en": "Two numbers. Then the part most posts leave out. 📊\n\nShare of the targeted group killed:\n🇷🇼 Rwanda 1994: about 75% of Tutsi, in about 100 days (HRW: at least 500,000; UN: up to 800,000).\n🇰🇭 Cambodia 1975 to 1979: about 1.7M, 21% of all Cambodians (Yale CGP). Court 2018: genocide of Cham and Vietnamese.\nGaza, Oct 2023 to Dec 2026: 74,808 dead of about 2.2M, 3.4%, fighters included (Gaza MoH via UN OCHA). Israel says at least 22,000 were fighters (IDF, 2025): Israel's claim.\nYazidis 2014: 0.8% of Sinjar's Yazidis killed (PLOS Med 2017). Genocide (German court, 2021).\n🇲🇲 Rohingya 2017: at least 10,000 killed, about 1% (est.). Genocide (ICJ, Nov 2026).\n\nSo numbers alone don't decide it. Intent does. Israel says its aim is HAMAS, not Gazans. The UN Commission of Inquiry (2025), Amnesty and HRW (2024) say the intent is there. The ICJ has not ruled; filings run to 2029.\n\nMy take: Rwanda and Gaza are not the same thing. Every death in Gaza is still a tragedy.\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: Velvet, Levi Clancy (CC BY-SA 4.0); miketnorton (CC BY 2.0). Made with AI tools.",
+ "caption_he": "רואנדה: כ-75% מהטוטסי נרצחו. עזה: כ-3.4%, כולל לוחמים. אבל ביזידים (0.8%) וברוהינגה (כ-1%) נקבע רצח עם, כי המבחן הוא כוונה ולא מספרים. ישראל אומרת שהמטרה היא חמאס. ועדת האו\"ם, אמנסטי ו-HRW אומרים אחרת. בהאג עוד לא פסקו.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Rwanda"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "75% vs 3.4%",
+  "text": "Rwanda *75%.*|Gaza *3.4%.*"
+ }
+}

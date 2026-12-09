@@ -1,0 +1,358 @@
+{
+ "id": "prison_blockade_scale",
+ "account": "noamroz__",
+ "template": "high_horse",
+ "hook": "Open-air prison?|*6* places, *1* scale.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.18
+ },
+ "subs_replace": {
+  "<<h|ɑ|ˈ|m|ɑ|s>>": "HAMAS"
+ },
+ "lines": [
+  {
+   "say": "Gaza: an open-air prison? Let's put it on a scale."
+  },
+  {
+   "say": "First, two words. A blockade is a legal term: a closure in war, with rules to let aid pass.",
+   "screen": "Blockade: a *legal* term",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "say": "Open-air prison is a political phrase. David Cameron said prison camp, in 2010. Human Rights Watch says open-air prison.",
+   "screen": "Open-air prison: a *political* phrase",
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "say": "So let's rank closed places by two tests. Can people leave? Can goods get in?",
+   "screen": "Can people *leave?* Can goods *get in?*",
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "say": "Most open: Cuba, under the US embargo. Its airports and ports work."
+  },
+  {
+   "say": "Qatar, 2017 to 2021: the land border was shut, but planes and ships kept going."
+  },
+  {
+   "say": "Gaza, 2022: no airport, no sea port, and permits to leave."
+  },
+  {
+   "say": "Still: 569,316 exits, and over 106,000 truckloads in."
+  },
+  {
+   "say": "North Korea: people can't leave freely. In 2019, 1,047 escaped to the South."
+  },
+  {
+   "say": "Nagorno-Karabakh, 2023: its only road cut for 9 months. The world court ordered it open."
+  },
+  {
+   "say": "And Leningrad, under siege: about 650,000 died in 1942 alone."
+  },
+  {
+   "say": "Gaza was really closed, by Israel and by Egypt, with severe limits. The UN calls it a blockade."
+  },
+  {
+   "say": "Both cited <<h|ɑ|ˈ|m|ɑ|s>> rule and attacks. In 2011, a UN panel called the sea blockade a legitimate security measure."
+  },
+  {
+   "say": "My take: closed, yes. Sealed, no.",
+   "screen": "My take: closed, *yes.* Sealed, *no.*",
+   "at": "L13",
+   "until": "L13e+0.2"
+  },
+  {
+   "say": "Gaza is one dot. Leningrad is another. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L14",
+   "until": "L15e"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So: open-air prison?"
+  }
+ ],
+ "data": {
+  "hook_y": 300,
+  "map": {
+   "view": [
+    35.0,
+    31.75,
+    6.2,
+    1120
+   ],
+   "until": "L1",
+   "labels": [
+    {
+     "text": "Israel",
+     "lon": 34.85,
+     "lat": 30.85,
+     "size": 52
+    },
+    {
+     "text": "Gaza",
+     "lon": 33.95,
+     "lat": 31.35,
+     "size": 46
+    },
+    {
+     "text": "Judea and Samaria",
+     "lon": 35.95,
+     "lat": 32.2,
+     "size": 40
+    },
+    {
+     "text": "(West Bank)",
+     "lon": 35.95,
+     "lat": 31.98,
+     "size": 40
+    },
+    {
+     "text": "Dead Sea",
+     "lon": 35.85,
+     "lat": 31.45,
+     "size": 40
+    },
+    {
+     "text": "Egypt",
+     "lon": 33.3,
+     "lat": 30.2,
+     "size": 50
+    },
+    {
+     "text": "Jordan",
+     "lon": 36.75,
+     "lat": 31.05,
+     "size": 50
+    },
+    {
+     "text": "Lebanon",
+     "lon": 35.7,
+     "lat": 33.85,
+     "size": 46
+    },
+    {
+     "text": "Syria",
+     "lon": 37.0,
+     "lat": 33.3,
+     "size": 50
+    },
+    {
+     "text": "Mediterranean Sea",
+     "lon": 33.35,
+     "lat": 32.65,
+     "size": 44
+    }
+   ],
+   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+  },
+  "horse": {
+   "x": -3000,
+   "y": 1440,
+   "sc": 0.5,
+   "climb": [
+    0.05,
+    0.1
+   ],
+   "until": 0.15
+  },
+  "photos": [
+   {
+    "file": "templates/photos/prison_blockade_scale/ladoga.jpg",
+    "at": "L1",
+    "until": "L2",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Boris Kudoyarov (RIA Novosti), CC BY-SA 3.0, Commons"
+   },
+   {
+    "file": "templates/photos/prison_blockade_scale/havana.jpg",
+    "at": "L3",
+    "until": "L3:goods",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Ezarate, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/prison_blockade_scale/pyongyang.jpg",
+    "at": "L3:goods",
+    "until": "L4",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Jan Engelhardt, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/prison_blockade_scale/trucks.jpg",
+    "at": "L11",
+    "until": "L12:panel",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "U.S. Army, public domain"
+   }
+  ],
+  "ladder": {
+   "at": "L4",
+   "until": "L10e+0.3",
+   "top": 430,
+   "pitch": 160,
+   "rows": [
+    {
+     "label": "Cuba, US embargo",
+     "flag": "CU",
+     "sub": "Airports and ports open|Trades with most of the world",
+     "col": "green",
+     "at": "L4:cuba"
+    },
+    {
+     "label": "Qatar 2017 to 2021",
+     "flag": "QA",
+     "sub": "Land border, neighbours' airspace shut|Airport and sea port kept working",
+     "col": "green",
+     "at": "L5:qatar"
+    },
+    {
+     "label": "Gaza 2022",
+     "sub": "569,316 exits, 106,449 truckloads in|No airport or sea port; exit permits",
+     "col": "sky",
+     "hl": true,
+     "at": "L6:gaza"
+    },
+    {
+     "label": "North Korea",
+     "flag": "KP",
+     "sub": "Citizens may not leave freely|1,047 escaped to the South, 2019",
+     "col": "orange",
+     "at": "L8:north"
+    },
+    {
+     "label": "Nagorno-Karabakh 2023",
+     "sub": "Only road cut for 9 months|ICJ ordered it reopened, Feb 2023",
+     "col": "red",
+     "at": "L9:nagorno"
+    },
+    {
+     "label": "Leningrad 1941 to 1944",
+     "sub": "872 days of siege|About 650,000 died in 1942 alone",
+     "col": "red",
+     "at": "L10:leningrad"
+    }
+   ]
+  },
+  "end_until": "L12e",
+  "title_y": 300
+ },
+ "sources": [
+  {
+   "label": "San Remo Manual, paras 93 to 104",
+   "year": 1994,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Cameron, Ankara speech 2010; HRW, 14 Jun",
+   "year": 2022,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "US State Dept; UNGA vote on Cuba embargo",
+   "year": 2025,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Reuters, Al-Ula declaration",
+   "year": 2021,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "OCHA, Movement in and out of Gaza in 2022",
+   "year": 2023,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "South Korea Ministry of Unification",
+   "year": 2024,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "ICJ order, Armenia v. Azerbaijan, 22 Feb",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "Britannica, Siege of Leningrad",
+   "year": 2024,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "Israel MFA 2007; HRW 2015; UN Palmer report",
+   "year": 2011,
+   "at": "L11",
+   "until": "L13"
+  }
+ ],
+ "end": {
+  "at": "L11",
+  "balance": "A real closure by *Israel and Egypt.* The UN calls it a blockade.",
+  "cta": "Send this to *someone*",
+  "cta_size": 54
+ },
+ "caption_en": "Six closed places. One of them gets called a prison. 🚧\n\nBlockade: a legal term, a closure in war with rules for humanitarian passage (San Remo Manual, 1994). \"Open-air prison\": a political phrase. David Cameron called Gaza a \"prison camp\" (2010); HRW calls it an \"open-air prison\" (2022).\n\nTwo tests: can people leave, can goods get in?\n🇨🇺 Cuba, US embargo: airports and ports work.\n🇶🇦 Qatar 2017 to 2021: land border and neighbours' airspace shut; airport and port kept working.\nGaza 2022: no airport or sea port, exit permits. Still 569,316 exits (Erez 424,417, Rafah 144,899) and 106,449 truckloads in (OCHA).\n🇰🇵 North Korea: citizens may not leave freely; 1,047 reached the South in 2019 (Seoul).\nNagorno-Karabakh 2023: only road cut for 9 months; ICJ ordered it reopened (Feb 2023).\nLeningrad 1941 to 1944: 872 days; about 650,000 died in 1942 alone (Britannica).\n\nFair line: Gaza was under a real closure by Israel and Egypt, with severe limits. The UN calls it a blockade. Both cited HAMAS rule and attacks. A UN panel (Palmer, 2011) called the sea blockade a legitimate security measure.\n\nMy take: closed, yes. Sealed, no.\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: B. Kudoyarov (CC BY-SA 3.0); Ezarate, J. Engelhardt (CC BY-SA 4.0); U.S. Army (PD). Made with AI tools.",
+ "caption_he": "כלא פתוח? עזה הייתה סגורה באמת, על ידי ישראל ומצרים, עם מגבלות קשות, והאו\"ם קורא לזה מצור. ובכל זאת, ב-2022 היו 569,316 יציאות ו-106,449 משאיות. בצפון קוריאה, בקרבאך ובלנינגרד אי אפשר היה לצאת בכלל.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Blockade"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "6 places",
+  "text": "Open-air prison?|*1* scale"
+ }
+}

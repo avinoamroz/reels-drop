@@ -1,0 +1,354 @@
+{
+ "id": "war_genocide_scale",
+ "account": "noamroz__",
+ "template": "high_horse",
+ "hook": "War or genocide?|*1* test.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.18
+ },
+ "subs_replace": {
+  "<<h|ɑ|ˈ|m|ɑ|s>>": "HAMAS"
+ },
+ "lines": [
+  {
+   "say": "War or genocide? There is one test."
+  },
+  {
+   "say": "The Genocide Convention, 1948.",
+   "screen": "Genocide Convention, *1948*",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "say": "Genocide means acts done with intent to destroy a group, in whole or in part.",
+   "screen": "Intent to *destroy* a group, in whole or in part",
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "say": "So the test is not only how many died. It is why.",
+   "screen": "Not only *how many.* Why.",
+   "at": "L3",
+   "until": "L3e+0.1"
+  },
+  {
+   "say": "Here is a scale. At the top: what courts ruled genocide."
+  },
+  {
+   "say": "Rwanda, 1994. Cambodia. Srebrenica. The Yazidis. And last month, the Rohingya."
+  },
+  {
+   "say": "At the bottom: urban war. Mosul, against ISIS. Up to 11,000 civilians killed."
+  },
+  {
+   "say": "And Gaza? UN investigators, Amnesty and Human Rights Watch say genocide."
+  },
+  {
+   "say": "Israel rejects it. The world court has not ruled."
+  },
+  {
+   "say": "Israel's case: the war aim is <<h|ɑ|ˈ|m|ɑ|s>> and the hostages, not a people.",
+   "screen": "Israel's case: the aim is *HAMAS*",
+   "at": "L9",
+   "until": "L9e"
+  },
+  {
+   "say": "It warned civilians to leave, and let aid in.",
+   "screen": "Warnings, and *aid* in",
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "say": "Critics point to officials' words, the hunger and the destruction.",
+   "screen": "Critics: *words,* hunger, destruction",
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "say": "This scale ranks what was found, not a verdict.",
+   "screen": "A ranking of findings, *not a verdict*",
+   "at": "L12",
+   "until": "L12e"
+  },
+  {
+   "say": "Rwanda is one dot. Gaza is another. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L13",
+   "until": "L14e"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So: war, or genocide?"
+  }
+ ],
+ "data": {
+  "hook_y": 300,
+  "map": {
+   "view": [
+    35.0,
+    31.75,
+    6.2,
+    1120
+   ],
+   "until": "L1",
+   "labels": [
+    {
+     "text": "Israel",
+     "lon": 34.85,
+     "lat": 30.85,
+     "size": 52
+    },
+    {
+     "text": "Gaza",
+     "lon": 33.95,
+     "lat": 31.35,
+     "size": 46
+    },
+    {
+     "text": "Judea and Samaria",
+     "lon": 35.95,
+     "lat": 32.2,
+     "size": 40
+    },
+    {
+     "text": "(West Bank)",
+     "lon": 35.95,
+     "lat": 31.98,
+     "size": 40
+    },
+    {
+     "text": "Dead Sea",
+     "lon": 35.85,
+     "lat": 31.45,
+     "size": 40
+    },
+    {
+     "text": "Egypt",
+     "lon": 33.3,
+     "lat": 30.2,
+     "size": 50
+    },
+    {
+     "text": "Jordan",
+     "lon": 36.75,
+     "lat": 31.05,
+     "size": 50
+    },
+    {
+     "text": "Lebanon",
+     "lon": 35.7,
+     "lat": 33.85,
+     "size": 46
+    },
+    {
+     "text": "Syria",
+     "lon": 37.0,
+     "lat": 33.3,
+     "size": 50
+    },
+    {
+     "text": "Mediterranean Sea",
+     "lon": 33.35,
+     "lat": 32.65,
+     "size": 44
+    }
+   ],
+   "credit": "Map: Green Line in green; West Bank and Gaza shaded"
+  },
+  "horse": {
+   "x": -3000,
+   "y": 1440,
+   "sc": 0.5,
+   "climb": [
+    0.05,
+    0.1
+   ],
+   "until": 0.15
+  },
+  "photos": [
+   {
+    "file": "templates/photos/war_genocide_scale/peace_palace.jpg",
+    "at": "L1",
+    "until": "L3e+0.1",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "Velvet, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/war_genocide_scale/leaflet.jpg",
+    "at": "L9",
+    "until": "L10:let",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.42,
+     1.12
+    ],
+    "credit": "Jaber Jehad Badwan, CC BY-SA 4.0, Commons"
+   },
+   {
+    "file": "templates/photos/war_genocide_scale/trucks.jpg",
+    "at": "L10:let",
+    "until": "L11",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "U.S. Army, public domain"
+   },
+   {
+    "file": "templates/photos/war_genocide_scale/potocari.jpg",
+    "at": "L13",
+    "until": "L13:gaza",
+    "dim": 0.35,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.52,
+     0.48,
+     1.12
+    ],
+    "credit": "miketnorton, CC BY 2.0, Commons"
+   }
+  ],
+  "ladder": {
+   "at": "L4",
+   "until": "L8e+0.3",
+   "top": 430,
+   "pitch": 150,
+   "rows": [
+    {
+     "label": "Rwanda 1994",
+     "flag": "RW",
+     "sub": "About 3 in 4 Tutsi killed|UN tribunal: genocide",
+     "col": "red",
+     "at": "L5:rwanda"
+    },
+    {
+     "label": "Cambodia 1975 to 1979",
+     "flag": "KH",
+     "sub": "About 1.7 million died, 21%|UN-backed court, 2018: genocide",
+     "col": "red",
+     "at": "L5:cambodia"
+    },
+    {
+     "label": "Srebrenica 1995",
+     "flag": "BA",
+     "sub": "About 8,000 men and boys|UN tribunal and ICJ: genocide",
+     "col": "red",
+     "at": "L5:srebrenica"
+    },
+    {
+     "label": "Yazidis 2014, by ISIS",
+     "sub": "About 3,100 killed, 6,800 taken, 0.8%|German court, 2021: genocide",
+     "col": "red",
+     "at": "L5:yazidis"
+    },
+    {
+     "label": "Rohingya 2017",
+     "flag": "MM",
+     "sub": "At least 10,000 killed|ICJ, Nov 2026: genocide",
+     "col": "red",
+     "at": "L5:rohingya"
+    },
+    {
+     "label": "Gaza 2023 to 2025",
+     "sub": "74,808 dead, fighters included, 3.4%|UN inquiry: genocide. ICJ: no ruling yet",
+     "col": "sky",
+     "hl": true,
+     "at": "L7:gaza"
+    },
+    {
+     "label": "Mosul 2016 to 2017",
+     "flag": "IQ",
+     "sub": "9,000 to 11,000 civilians killed|Urban war on ISIS. No genocide case",
+     "col": "yellow",
+     "at": "L6:mosul"
+    }
+   ]
+  },
+  "end_until": "L12e",
+  "title_y": 300
+ },
+ "sources": [
+  {
+   "label": "Genocide Convention, Art. II",
+   "year": 1948,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "HRW; Yale CGP; ICTY; PLOS Med 2017; ICJ",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "AP, Mosul toll",
+   "year": 2017,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Gaza MoH via UN OCHA, 2 Dec; UN COI 2025; Amnesty, HRW 2024",
+   "year": 2026,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "Israel PMO war aims 2023; IDF Jan 2024; COGAT Jun",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11"
+  },
+  {
+   "label": "ICJ order, 26 Jan 2024; IPC, Aug",
+   "year": 2025,
+   "at": "L11",
+   "until": "L12"
+  }
+ ],
+ "end": {
+  "at": "L11",
+  "balance": "UN inquiry, Amnesty, HRW: genocide. Israel *rejects it.* ICJ: no ruling yet.",
+  "cta": "Send this to *someone*",
+  "cta_size": 54
+ },
+ "caption_en": "The word everyone uses. The test almost no one checks. ⚖️\n\nGenocide Convention (1948), Art. II: acts \"committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such\". Intent is the core test.\n\nThe scale (findings, not a verdict):\n🔴 Courts ruled genocide: Rwanda 1994 (about 3 in 4 Tutsi, HRW). Cambodia 1975 to 1979 (1.7M died, 21%, Yale; court 2018: Cham, Vietnamese). Srebrenica 1995 (about 8,000 men and boys; ICTY, ICJ). Yazidis 2014 (3,100 killed, 6,800 taken, PLOS Med; German court 2021). Rohingya 2017 (10,000+ killed; ICJ, Nov 2026).\n🔵 Gaza: 74,808 dead incl. fighters (Gaza MoH via UN OCHA, 2 Dec 2026), about 3.4%. UN Commission of Inquiry (2025), Amnesty, HRW (2024) and the genocide scholars' association (2025) say genocide. Israel rejects it. ICJ: no ruling yet.\n🟡 Mosul 2016 to 2017: 9,000 to 11,000 civilians killed (AP).\n\nIsrael's case: the aims are HAMAS and the hostages; it warned civilians (IDF, 2024) and let aid in (COGAT, 2025). Critics cite officials' words (ICJ, 2024), famine (IPC, 2025) and destruction.\n\nWhere would you put Gaza?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: Velvet, J. J. Badwan (CC BY-SA 4.0); U.S. Army (PD); miketnorton (CC BY 2.0). Made with AI tools.",
+ "caption_he": "מלחמה או רצח עם? לפי אמנת רצח העם (1948) המבחן הוא כוונה להשמיד קבוצה. בתי משפט קבעו רצח עם ברואנדה, בקמבודיה, בסרברניצה, ביזידים וברוהינגה. על עזה: ועדת חקירה של האו\"ם, אמנסטי ו-HRW אומרים רצח עם, ישראל דוחה, ובית הדין בהאג עוד לא פסק. זה דירוג של ממצאים, לא פסק דין.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Genocide"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "1 test",
+  "text": "War or genocide?|*1* test"
+ }
+}
