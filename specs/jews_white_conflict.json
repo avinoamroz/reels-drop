@@ -4,63 +4,285 @@
  "template": "claim_split",
  "parent": "jews_white",
  "hook": "Jews are all *white?*|Really?",
- "music": {"bed": "journey", "lufs": -16, "duck_db": 14},
- "voice": {"tempo": 1.1, "gap": 0.18},
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.18
+ },
  "lines": [
-  {"say": "Jews are all white? Really?", "gap": 0.3},
-  {"say": "Great. Let's do a quick headcount at the airport."},
-  {"say": "1949. Planes from Yemen bring almost 49,000 Jews home."},
-  {"say": "1951. More than 120,000 arrive from Iraq."},
-  {"say": "Morocco. India. Iran. Kurdistan. And Poland. Okay, Poland is pretty white."},
-  {"say": "1991. Operation Solomon: more than 14,000 Ethiopian Jews in just 36 hours."},
-  {"say": "So who lives here today? 48 percent of Israeli Jews are Mizrahi or Sephardi. 45 percent are Ashkenazi."},
-  {"say": "And almost 180,000 Israelis are of Ethiopian origin."},
-  {"say": "Is there racism in Israel? Yes. Ethiopian Israelis have marched against it, and they're right to."},
-  {"say": "But Jews aren't a skin colour. We're a people."},
-  {"say": "Every homeland is a dot. Together, they draw one people."},
-  {"say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."},
-  {"follow": true},
-  {"say": "So, are Jews all white?"}
+  {
+   "say": "Jews are all white? Really?",
+   "gap": 0.3
+  },
+  {
+   "say": "Great. Let's do a quick headcount at the airport."
+  },
+  {
+   "say": "1949. Planes from Yemen bring almost 49,000 Jews home."
+  },
+  {
+   "say": "1951. More than 120,000 arrive from Iraq."
+  },
+  {
+   "say": "Morocco. India. Iran. Kurdistan. And Poland. Okay, Poland is pretty white."
+  },
+  {
+   "say": "1991. Operation Solomon: more than 14,000 Ethiopian Jews in just 36 hours."
+  },
+  {
+   "say": "So who lives here today? 48 percent of Israeli Jews are Mizrahi or Sephardi. 45 percent are Ashkenazi."
+  },
+  {
+   "say": "And almost 180,000 Israelis are of Ethiopian origin."
+  },
+  {
+   "say": "Is there racism in Israel? Yes. Ethiopian Israelis have marched against it, and they're right to."
+  },
+  {
+   "say": "But Jews aren't a skin colour. We're a people."
+  },
+  {
+   "say": "Every homeland is a dot. Together, they draw one people."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, are Jews all white?"
+  }
  ],
  "data": {
   "brand": "Israel Facts",
   "scenes": [
-   {"kind": "claim", "at": 0.0, "label": "THE CLAIM", "label2": "THE HEADCOUNT",
-    "teaser": {"from": 0, "value": 48, "suffix": "%", "dur": 1.1, "delay": 0.2, "sub": "of Israeli Jews: Mizrahi or Sephardi"},
-    "stamp": {"text": "HEADCOUNT", "at": "L1:headcount"}},
-   {"kind": "photo", "at": "L2", "file": "photos/n8_mc_plane.jpg", "credit": "Operation Magic Carpet plane. Fritz Cohen, public domain",
-    "kb": [0.5, 0.5, 1.0, 0.5, 0.5, 1.2], "year": "1949", "title": "From *Yemen:* almost 49,000", "sub": "Operation Magic Carpet"},
-   {"kind": "card", "at": "L3", "emo": "✈️", "title": "From *Iraq:* 120,000+", "sub": "Operation Ezra and Nehemiah, 1951"},
-   {"kind": "duel", "at": "L4", "left": {"file": "photos/bh_mellah1.jpg", "tag": "Morocco", "credit": "Tetouan. TomiValny, CC BY-SA 4.0"},
-    "right": {"file": "photos/bh_beneisrael2.jpg", "tag": "India", "credit": "Bene Israel. SMU Libraries, no restrictions"},
-    "title": "Morocco, India, Iran, *Kurdistan*", "sub": "and Poland. Fine, Poland is pretty white."},
-   {"kind": "photo", "at": "L5", "file": "photos/bh_solomon2.jpg", "credit": "Operation Solomon. Tsvika Israeli, GPO, CC BY-SA 3.0",
-    "kb": [0.5, 0.4, 1.0, 0.5, 0.45, 1.15], "year": "1991", "title": "*14,000+* in 36 hours", "sub": "Ethiopian Jews, Operation Solomon"},
-   {"kind": "split", "at": "L6", "title": "Israeli Jews *today*", "unit": "how they identify",
-    "left": {"label": "Mizrahi or Sephardi", "emo": "🌍", "value": 48, "suffix": "%", "at": "L6:48"},
-    "right": {"label": "Ashkenazi", "emo": "🌍", "value": 45, "suffix": "%", "at": "L6:45"},
-    "punch": {"txt": "Roughly half and half", "at": "L6e-0.3", "y": 880}},
-   {"kind": "verdict", "at": "L7", "claim": "Jews are all *white*", "strike_at": "L7:180,000",
-    "big": {"value": 180000, "from": 1000, "prefix": "", "txt": "~180,000", "sub": "Israelis of *Ethiopian* origin"}, "stamp": {"text": "NOPE", "at": "L7:ethiopian"}},
-   {"kind": "card", "at": "L8", "emo": "📣", "title": "Racism in Israel? *Yes.* Ethiopian Israelis march against it.", "sub": "And they're right to."},
-   {"kind": "card", "at": "L9", "emo": "🤝", "title": "Not a skin colour. *A people.*", "stroke": "#FFD23F"},
-   {"kind": "dots", "at": "L10", "text_at": "L11:here",
-    "dots": [{"label": "Yemen", "at": "L10:every"}, {"label": "Iraq", "at": "L10:homeland"}, {"label": "Morocco", "at": "L10:dot"},
-             {"label": "India", "at": "L10:together"}, {"label": "Ethiopia", "at": "L10:draw"}, {"label": "Poland", "at": "L10:people"}],
-    "text": "We connect the *dots.*", "follow": "Follow *@noamroz__*"},
-   {"kind": "claim", "at": "L13", "label": "THE CLAIM", "label2": "THE HEADCOUNT",
-    "teaser": {"from": 0, "value": 0, "suffix": "%", "dur": 0.1, "delay": 0.0, "sub": ""}}
+   {
+    "kind": "claim",
+    "at": 0.0,
+    "label": "THE CLAIM",
+    "label2": "THE HEADCOUNT",
+    "teaser": {
+     "from": 0,
+     "value": 48,
+     "suffix": "%",
+     "dur": 1.1,
+     "delay": 0.2,
+     "sub": "of Israeli Jews: Mizrahi or Sephardi"
+    },
+    "stamp": {
+     "text": "HEADCOUNT",
+     "at": "L1:headcount"
+    }
+   },
+   {
+    "kind": "photo",
+    "at": "L2",
+    "file": "photos/n8_mc_plane.jpg",
+    "credit": "Operation Magic Carpet plane. Fritz Cohen, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.2
+    ],
+    "year": "1949",
+    "title": "From *Yemen:* almost 49,000",
+    "sub": "Operation Magic Carpet"
+   },
+   {
+    "kind": "card",
+    "at": "L3",
+    "emo": "✈️",
+    "title": "From *Iraq:* 120,000+",
+    "sub": "Operation Ezra and Nehemiah, 1951"
+   },
+   {
+    "kind": "duel",
+    "at": "L4",
+    "left": {
+     "file": "photos/bh_mellah1.jpg",
+     "tag": "Morocco",
+     "credit": "Tetouan. TomiValny, CC BY-SA 4.0"
+    },
+    "right": {
+     "file": "photos/bh_beneisrael2.jpg",
+     "tag": "India",
+     "credit": "Bene Israel. SMU Libraries, no restrictions"
+    },
+    "title": "Morocco, India, Iran, *Kurdistan*",
+    "sub": "and Poland. Fine, Poland is pretty white."
+   },
+   {
+    "kind": "photo",
+    "at": "L5",
+    "file": "photos/bh_solomon2.jpg",
+    "credit": "Operation Solomon. Tsvika Israeli, GPO, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ],
+    "year": "1991",
+    "title": "*14,000+* in 36 hours",
+    "sub": "Ethiopian Jews, Operation Solomon"
+   },
+   {
+    "kind": "split",
+    "at": "L6",
+    "title": "Israeli Jews *today*",
+    "unit": "how they identify",
+    "left": {
+     "label": "Mizrahi or Sephardi",
+     "emo": "🌍",
+     "value": 48,
+     "suffix": "%",
+     "at": "L6:48"
+    },
+    "right": {
+     "label": "Ashkenazi",
+     "emo": "🌍",
+     "value": 45,
+     "suffix": "%",
+     "at": "L6:45"
+    },
+    "punch": {
+     "txt": "Roughly half and half",
+     "at": "L6e-0.3",
+     "y": 880
+    }
+   },
+   {
+    "kind": "verdict",
+    "at": "L7",
+    "claim": "Jews are all *white*",
+    "strike_at": "L7:180,000",
+    "big": {
+     "value": 180000,
+     "from": 1000,
+     "prefix": "",
+     "txt": "~180,000",
+     "sub": "Israelis of *Ethiopian* origin"
+    },
+    "stamp": {
+     "text": "NOPE",
+     "at": "L7:ethiopian"
+    }
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "emo": "📣",
+    "title": "Racism in Israel? *Yes.* Ethiopian Israelis march against it.",
+    "sub": "And they're right to."
+   },
+   {
+    "kind": "card",
+    "at": "L9",
+    "emo": "🤝",
+    "title": "Not a skin colour. *A people.*",
+    "stroke": "#FFD23F"
+   },
+   {
+    "kind": "dots",
+    "at": "L10",
+    "text_at": "L11:here",
+    "dots": [
+     {
+      "label": "Yemen",
+      "at": "L10:every"
+     },
+     {
+      "label": "Iraq",
+      "at": "L10:homeland"
+     },
+     {
+      "label": "Morocco",
+      "at": "L10:dot"
+     },
+     {
+      "label": "India",
+      "at": "L10:together"
+     },
+     {
+      "label": "Ethiopia",
+      "at": "L10:draw"
+     },
+     {
+      "label": "Poland",
+      "at": "L10:people"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "follow": "Follow *@noamroz__*"
+   },
+   {
+    "kind": "claim",
+    "at": "L13",
+    "label": "THE CLAIM",
+    "label2": "THE HEADCOUNT",
+    "teaser": {
+     "from": 48,
+     "value": 48,
+     "suffix": "%",
+     "dur": 0.1,
+     "delay": 0.0,
+     "sub": ""
+    }
+   }
   ]
  },
  "sources": [
-  {"label": "Jewish Virtual Library, Operation Magic Carpet", "year": 1950, "at": "L2", "until": "L3"},
-  {"label": "Jewish Virtual Library, Operation Ezra and Nehemiah", "year": 1952, "at": "L3", "until": "L4"},
-  {"label": "JDC, Operation Solomon", "year": 1991, "at": "L5", "until": "L6"},
-  {"label": "Pew Research Center, Israel's Religiously Divided Society", "year": 2016, "at": "L6", "until": "L7"},
-  {"label": "Israel CBS, Sigd release", "year": 2026, "at": "L7", "until": "L8"}
+  {
+   "label": "Jewish Virtual Library, Operation Magic Carpet",
+   "year": 1950,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Jewish Virtual Library, Operation Ezra and Nehemiah",
+   "year": 1952,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "JDC, Operation Solomon",
+   "year": 1991,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Pew Research Center, Israel's Religiously Divided Society",
+   "year": 2016,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Israel CBS, Sigd release",
+   "year": 2026,
+   "at": "L7",
+   "until": "L8"
+  }
  ],
  "caption_en": "The airport has the real answer. ✈️\n\n\"Jews are all white.\" Let's do a headcount:\n🇾🇪 1949 to 1950: almost 49,000 Jews flown in from Yemen (Operation Magic Carpet).\n🇮🇶 1951: more than 120,000 from Iraq (Operation Ezra and Nehemiah).\n🇲🇦🇮🇳🇮🇷 Morocco, India, Iran, Kurdistan. And Poland. Fine, Poland is pretty white.\n🇪🇹 1991: more than 14,000 Ethiopian Jews in 36 hours (Operation Solomon).\n\nToday 48% of Israeli Jews identify as Mizrahi or Sephardi and 45% as Ashkenazi (Pew Research Center, 2016). Almost 180,000 Israelis are of Ethiopian origin (Israel CBS, 2026).\n\nIs there racism in Israel? Yes. Ethiopian Israelis have marched against it, and they're right to.\n\nBut Jews aren't a skin colour. We're a people.\n\nWhich Jewish kitchen wins: Yemenite, Moroccan, Iraqi or Ethiopian? Tell me.",
  "caption_he": "\"כל היהודים לבנים\"? באמת? ספירת ראש בשדה התעופה:\n1949 עד 1950: כמעט 49,000 יהודים מתימן (מבצע מרבד הקסמים).\n1951: יותר מ-120,000 מעיראק (מבצע עזרא ונחמיה).\nמרוקו, הודו, איראן, כורדיסטן. ופולין. טוב, פולין די לבנה.\n1991: יותר מ-14,000 יהודי אתיופיה ב-36 שעות (מבצע שלמה).\nהיום 48% מהיהודים בישראל מזרחים או ספרדים, 45% אשכנזים. כמעט 180,000 ישראלים ממוצא אתיופי.\nיש גזענות בישראל? כן. יוצאי אתיופיה הפגינו נגדה, ובצדק.\nאבל יהודים הם לא צבע עור. אנחנו עם.",
- "hashtags": ["#Israel", "#JewishHistory", "#Mizrahi"],
- "cover": {"t": 25.0, "text": "Jews are all *white?*|Really?", "big": "48%"}
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#Mizrahi"
+ ],
+ "cover": {
+  "t": 25.0,
+  "text": "Jews are all *white?*|Really?",
+  "big": "48%"
+ }
 }
