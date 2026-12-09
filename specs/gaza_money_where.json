@@ -1,0 +1,871 @@
+{
+ "id": "gaza_money_where",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*$1.1* billion.|Where did it go?",
+ "opener": {
+  "style": "map_tear_v2"
+ },
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.17,
+  "gap": 0.08,
+  "maxpause": 0.16
+ },
+ "lines": [
+  {
+   "say": "One point one billion dollars. Qatar's money to Gaza, twenty twelve to twenty eighteen."
+  },
+  {
+   "say": "Then Israel let Qatari cash in: up to thirty million dollars a month.",
+   "screen": "From *2018*: Qatari cash, let in by Israel",
+   "at": "L1",
+   "until": "L2-0.1"
+  },
+  {
+   "say": "Donors pledged three and a half billion more after the twenty fourteen war."
+  },
+  {
+   "say": "And HAMAS taxed about three hundred sixty million a year."
+  },
+  {
+   "say": "Gaza needed clean water: a desalination plant, about four hundred fifty-five million.",
+   "screen": "Gaza's water plant: *$455M*",
+   "screen_icon": "💧",
+   "at": "L4",
+   "until": "L5-0.1"
+  },
+  {
+   "say": "And power: a gas plant for its five hundred megawatts, about four hundred sixty million."
+  },
+  {
+   "say": "Both: just over nine hundred million. Less than Qatar alone sent."
+  },
+  {
+   "say": "Neither was built. HAMAS built tunnels: five hundred kilometers, its leader claimed.",
+   "screen": "What HAMAS built *instead*",
+   "at": "L7:HAMAS",
+   "until": "L9-0.1"
+  },
+  {
+   "say": "Plus eighteen to thirty thousand rockets."
+  },
+  {
+   "say": "So Gaza still bought its power and water from Israel.",
+   "screen": "Still bought from *Israel*",
+   "screen_icon": "🔌",
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "say": "Yes, Israel and Egypt limited cement and steel, and the split between HAMAS and the Palestinian Authority stalled projects. Still, HAMAS chose tunnels.",
+   "screen": "Israel and Egypt limited *cement* and *steel*",
+   "screen_icon": "🚧",
+   "at": "L10",
+   "until": "L10:still"
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L11",
+   "until": "L13e"
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, where did the money go?"
+  }
+ ],
+ "data": {
+  "cam0": [
+   34.75,
+   31.45,
+   3.2
+  ],
+  "hook_y": 930,
+  "title_y": 330,
+  "cams": [
+   {
+    "at": "L0-0.1",
+    "view": [
+     34.45,
+     31.4,
+     1.0,
+     1000
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L7:HAMAS-0.2",
+    "view": [
+     34.39,
+     31.42,
+     0.62,
+     1000
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     34.45,
+     31.42,
+     0.85,
+     1000
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L14-0.3",
+    "view": [
+     34.75,
+     31.45,
+     3.2,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "names": [
+   {
+    "at": 0,
+    "until": "END",
+    "text": "Israel",
+    "lon": 34.78,
+    "lat": 31.3,
+    "size": 48
+   },
+   {
+    "at": 0,
+    "until": "END",
+    "text": "Gaza",
+    "lon": 34.3,
+    "lat": 31.5,
+    "size": 48,
+    "dx": -40
+   },
+   {
+    "at": 0,
+    "until": "END",
+    "text": "Egypt",
+    "lon": 34.05,
+    "lat": 31.02,
+    "size": 48
+   },
+   {
+    "at": 0,
+    "until": "END",
+    "text": "Mediterranean Sea",
+    "lon": 34.0,
+    "lat": 31.78,
+    "size": 42
+   },
+   {
+    "at": 0,
+    "until": "END",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.22,
+    "lat": 31.95,
+    "size": 40
+   },
+   {
+    "at": 0,
+    "until": "END",
+    "text": "Jordan",
+    "lon": 35.95,
+    "lat": 31.25,
+    "size": 44
+   }
+  ],
+  "routes": [
+   {
+    "at": "L0:one",
+    "until": "L2",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 12,
+    "path": [
+     [
+      35.6,
+      30.95
+     ],
+     [
+      35.0,
+      31.2
+     ],
+     [
+      34.45,
+      31.43
+     ]
+    ],
+    "draw": 1.0,
+    "emo": "💵",
+    "label": "From Qatar",
+    "label_at": [
+     35.05,
+     31.12
+    ]
+   },
+   {
+    "at": "L7:tunnels",
+    "until": "L9-0.2",
+    "kind": "line",
+    "color": "red",
+    "width": 9,
+    "path": [
+     [
+      34.515,
+      31.565
+     ],
+     [
+      34.475,
+      31.52
+     ],
+     [
+      34.44,
+      31.48
+     ],
+     [
+      34.395,
+      31.43
+     ],
+     [
+      34.35,
+      31.38
+     ],
+     [
+      34.31,
+      31.335
+     ],
+     [
+      34.27,
+      31.29
+     ]
+    ],
+    "draw": 1.2
+   },
+   {
+    "at": "L7:tunnels+0.3",
+    "until": "L9-0.2",
+    "kind": "line",
+    "color": "red",
+    "width": 7,
+    "path": [
+     [
+      34.475,
+      31.52
+     ],
+     [
+      34.5,
+      31.505
+     ],
+     [
+      34.52,
+      31.53
+     ]
+    ],
+    "draw": 0.6
+   },
+   {
+    "at": "L7:tunnels+0.5",
+    "until": "L9-0.2",
+    "kind": "line",
+    "color": "red",
+    "width": 7,
+    "path": [
+     [
+      34.44,
+      31.48
+     ],
+     [
+      34.41,
+      31.5
+     ],
+     [
+      34.425,
+      31.455
+     ],
+     [
+      34.46,
+      31.45
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L7:tunnels+0.7",
+    "until": "L9-0.2",
+    "kind": "line",
+    "color": "red",
+    "width": 7,
+    "path": [
+     [
+      34.35,
+      31.38
+     ],
+     [
+      34.325,
+      31.4
+     ],
+     [
+      34.37,
+      31.35
+     ],
+     [
+      34.39,
+      31.37
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L7:tunnels+0.9",
+    "until": "L9-0.2",
+    "kind": "line",
+    "color": "red",
+    "width": 7,
+    "path": [
+     [
+      34.31,
+      31.335
+     ],
+     [
+      34.285,
+      31.35
+     ],
+     [
+      34.33,
+      31.3
+     ],
+     [
+      34.3,
+      31.27
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L9:power",
+    "until": "L10-0.1",
+    "kind": "power",
+    "path": [
+     [
+      34.68,
+      31.56
+     ],
+     [
+      34.55,
+      31.53
+     ],
+     [
+      34.46,
+      31.5
+     ]
+    ],
+    "draw": 0.8,
+    "label": "120 MW",
+    "label_at": [
+     34.64,
+     31.6
+    ],
+    "label_dy": 0
+   },
+   {
+    "at": "L9:water",
+    "until": "L10-0.1",
+    "kind": "pipe",
+    "path": [
+     [
+      34.55,
+      31.3
+     ],
+     [
+      34.42,
+      31.33
+     ],
+     [
+      34.34,
+      31.34
+     ]
+    ],
+    "draw": 0.8,
+    "label": "18.5M m³ water",
+    "label_at": [
+     34.57,
+     31.25
+    ],
+    "label_dy": 0
+   },
+   {
+    "at": "L11:connect",
+    "until": "L13e",
+    "kind": "line",
+    "color": "sky",
+    "width": 6,
+    "path": [
+     [
+      34.46,
+      31.5
+     ],
+     [
+      34.33,
+      31.39
+     ],
+     [
+      34.4,
+      31.43
+     ],
+     [
+      34.34,
+      31.34
+     ]
+    ],
+    "draw": 1.2
+   }
+  ],
+  "icons": [
+   {
+    "at": "L7",
+    "until": "L7:HAMAS",
+    "lon": 34.33,
+    "lat": 31.39,
+    "emo": "💧",
+    "size": 90,
+    "label": "Never built",
+    "label_dy": -80,
+    "col": "red"
+   },
+   {
+    "at": "L7+0.2",
+    "until": "L7:HAMAS",
+    "lon": 34.46,
+    "lat": 31.5,
+    "emo": "⚡",
+    "size": 90,
+    "label": "Never built",
+    "label_dy": -80,
+    "col": "red"
+   }
+  ],
+  "pins": [
+   {
+    "at": "L11:connect",
+    "until": "L13e",
+    "lon": 34.46,
+    "lat": 31.5,
+    "label": "Power",
+    "color": "yellow"
+   },
+   {
+    "at": "L11:connect+0.3",
+    "until": "L13e",
+    "lon": 34.33,
+    "lat": 31.39,
+    "label": "Water",
+    "color": "yellow"
+   },
+   {
+    "at": "L11:connect+0.6",
+    "until": "L13e",
+    "lon": 34.4,
+    "lat": 31.43,
+    "label": "Tunnels",
+    "color": "yellow"
+   },
+   {
+    "at": "L11:connect+0.9",
+    "until": "L13e",
+    "lon": 34.34,
+    "lat": 31.34,
+    "label": "Money",
+    "color": "yellow"
+   }
+  ],
+  "big": [
+   {
+    "at": "L0:one",
+    "until": "L1-0.1",
+    "value": 1.1,
+    "from": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "dec": 1,
+    "sub": "Qatar to Gaza, 2012 to 2018",
+    "y": 1180
+   },
+   {
+    "at": "L1:thirty",
+    "until": "L2-0.1",
+    "value": 30,
+    "from": 0,
+    "prefix": "$",
+    "suffix": "M",
+    "sub": "a month, by 2021",
+    "y": 1180
+   }
+  ],
+  "bars": [
+   {
+    "at": "L2",
+    "until": "L3-0.1",
+    "title": "Money into Gaza",
+    "y": 640,
+    "lab_w": 520,
+    "rows": [
+     {
+      "label": "Qatar, 2012 to 2018",
+      "value": 1.1,
+      "txt": "$1.1B",
+      "color": "#45A4DD",
+      "at": "L2",
+      "flag": "QA"
+     },
+     {
+      "label": "Donors pledged, 2014",
+      "emo": "🤝",
+      "value": 3.5,
+      "txt": "$3.5B",
+      "color": "#45A4DD",
+      "at": "L2:three"
+     },
+     {
+      "label": "Arrived by mid 2016",
+      "emo": "📦",
+      "value": 1.6,
+      "txt": "$1.6B",
+      "color": "#45A4DD",
+      "at": "L2:war"
+     }
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L4-0.1",
+    "title": "HAMAS's own money, a year",
+    "y": 700,
+    "lab_w": 520,
+    "rows": [
+     {
+      "label": "Taxes on goods",
+      "emo": "🧾",
+      "value": 360,
+      "txt": "$360M",
+      "color": "#E5484D",
+      "at": "L3:taxed"
+     },
+     {
+      "label": "Iran, to armed groups",
+      "value": 100,
+      "txt": "up to $100M",
+      "color": "#E5484D",
+      "at": "L3:year",
+      "flag": "IR"
+     }
+    ]
+   },
+   {
+    "at": "L5",
+    "until": "L6-0.1",
+    "title": "Electricity, 2022",
+    "y": 700,
+    "lab_w": 500,
+    "rows": [
+     {
+      "label": "Peak demand",
+      "emo": "⚡",
+      "value": 500,
+      "txt": "500 MW",
+      "color": "#45A4DD",
+      "at": "L5:five"
+     },
+     {
+      "label": "Supply",
+      "emo": "🔌",
+      "value": 190,
+      "txt": "190 MW",
+      "color": "#E5484D",
+      "at": "L5:five+0.4"
+     },
+     {
+      "label": "Gas plant, 500 MW",
+      "emo": "🏭",
+      "value": 460,
+      "txt": "~$460M",
+      "color": "#FFD23F",
+      "at": "L5:four"
+     }
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.1",
+    "title": "The bill Gaza needed",
+    "y": 640,
+    "lab_w": 480,
+    "rows": [
+     {
+      "label": "Water plant",
+      "emo": "💧",
+      "value": 455,
+      "txt": "$455M",
+      "color": "#45A4DD",
+      "at": "L6"
+     },
+     {
+      "label": "Power plant",
+      "emo": "⚡",
+      "value": 460,
+      "txt": "~$460M",
+      "color": "#45A4DD",
+      "at": "L6+0.25"
+     },
+     {
+      "label": "Both",
+      "emo": "🧾",
+      "value": 915,
+      "txt": "$915M",
+      "color": "#45A4DD",
+      "at": "L6:both"
+     },
+     {
+      "label": "Qatar alone",
+      "value": 1100,
+      "txt": "$1.1B",
+      "hl": true,
+      "at": "L6:less",
+      "flag": "QA"
+     }
+    ]
+   }
+  ],
+  "counter": [
+   {
+    "label": "Tunnels",
+    "at": "L7:tunnels",
+    "until": "L8-0.1",
+    "y": 1260,
+    "steps": [
+     {
+      "at": "L7:five",
+      "text": "500 km",
+      "src": "HAMAS leader's claim, 2021"
+     }
+    ]
+   },
+   {
+    "label": "Rockets before 7 Oct",
+    "at": "L8",
+    "until": "L9-0.1",
+    "y": 1260,
+    "steps": [
+     {
+      "at": "L8:eighteen",
+      "text": "18,000 to 30,000",
+      "src": "Israeli estimate, INSS 2024"
+     }
+    ]
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L7:tunnels+0.6",
+    "until": "L8-0.1",
+    "text": "IDF: about *$3M* per tunnel (2015)",
+    "y": 1500,
+    "size": 48
+   },
+   {
+    "at": "L10:still",
+    "until": "L11",
+    "text": "Which number surprised you?",
+    "y": 1330,
+    "size": 64
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L1"
+    ],
+    [
+     "L14",
+     "END"
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "file": "photos/gmw_desal.jpg",
+    "at": "L4:desalination",
+    "until": "L5",
+    "credit": "Sorek desalination plant, Israel: M. Neyman, CC BY-SA 3.0",
+    "kb": [
+     0.78,
+     0.62,
+     1.7,
+     0.8,
+     0.6,
+     1.85
+    ]
+   },
+   {
+    "file": "templates/photos/evil_blockade/pow1.jpg",
+    "at": "L5",
+    "until": "L5:five",
+    "credit": "Power line, Israel: Mattes, public domain",
+    "kb": [
+     0.6,
+     0.35,
+     1.2,
+     0.62,
+     0.35,
+     1.32
+    ]
+   },
+   {
+    "file": "templates/photos/evil_blockade/tun1.jpg",
+    "at": "L7:claimed",
+    "until": "L8",
+    "credit": "Gaza tunnel: IDF, CC BY-SA 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.55,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/gmw_iron.jpg",
+    "at": "L8",
+    "until": "L9-0.1",
+    "credit": "Iron Dome battery, Ashkelon: IDF, CC BY 2.0",
+    "kb": [
+     0.55,
+     0.6,
+     1.1,
+     0.55,
+     0.55,
+     1.2
+    ]
+   },
+   {
+    "file": "templates/photos/evil_blockade/ks_sign.jpg",
+    "at": "L10",
+    "until": "L10:still",
+    "credit": "Kerem Shalom crossing: U.S. Army, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   }
+  ],
+  "photo_box": [
+   60,
+   600,
+   960,
+   560,
+   28
+  ]
+ },
+ "sources": [
+  {
+   "label": "Israeli cabinet figures, via Times of Israel",
+   "year": 2019,
+   "at": "L0",
+   "until": "L1-0.1"
+  },
+  {
+   "label": "New York Times",
+   "year": 2023,
+   "at": "L1",
+   "until": "L2-0.1"
+  },
+  {
+   "label": "World Bank, Gaza pledges",
+   "year": 2016,
+   "at": "L2",
+   "until": "L3-0.1"
+  },
+  {
+   "label": "The Economist 2023; US officials",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "Union for the Mediterranean",
+   "year": 2012,
+   "at": "L4",
+   "until": "L5-0.1"
+  },
+  {
+   "label": "UN AHLC report 2023; US EIA plant costs",
+   "year": 2025,
+   "at": "L5",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "UfM 2012; US EIA 2025; Times of Israel 2019",
+   "year": 2025,
+   "at": "L6",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "Sinwar, May 2021; IDF 2015",
+   "year": 2021,
+   "at": "L7",
+   "until": "L8-0.1"
+  },
+  {
+   "label": "INSS, Israeli estimate",
+   "year": 2024,
+   "at": "L8",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "UN AHLC 2023; PCBS water 2022",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "UN AHLC 2023; Israel MFA",
+   "year": 2023,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "end": {
+  "at": "L10:still",
+  "until": "L10e+0.3",
+  "balance": "HAMAS's choice. *Not* the people of Gaza.",
+  "y": 1000
+ },
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#HAMAS"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "$1.1B",
+  "text": "Gaza got the money.|Where did it *go?*"
+ },
+ "caption_en": "Gaza got the money. Follow it to the end. 💵\n\nBefore 7 Oct 2023:\n💵 Qatar sent over $1.1B to Gaza in 2012 to 2018: roads, homes, salaries, fuel. From 2018, Israel let Qatari cash in, about $30M a month by 2021.\n🤝 After the 2014 war, donors pledged $3.5B for Gaza. About $1.6B arrived by mid 2016.\n🧾 HAMAS taxed goods: about $360M a year. Iran gives Palestinian armed groups up to $100M a year (US officials).\n💧 Gaza's central desalination plant: 55M m³ a year, $455M. Tender cancelled in 2022. Never built.\n⚡ Power, 2022: demand up to 500 MW, supply about 190 MW. A 500 MW gas plant: about $460M.\n🕳️ Tunnels: 500 km, HAMAS's leader claimed (2021). IDF: about $3M per tunnel (2015).\n🚀 Rockets: 18,000 to 30,000 when the war began (Israeli estimate).\n🔌 Gaza still bought 120 MW of power and 18.5M m³ of water a year from Israel.\n\nFair: Israel and Egypt restricted dual-use materials (cement, steel, pipes), which made big projects harder. Funding gaps and the HAMAS split with the Palestinian Authority stalled projects too. This is about HAMAS's choices, not the people of Gaza.\n\nWhich number surprised you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: Times of Israel 2019; NYT 2023; World Bank 2016; Economist 2023; CRS 2024; UfM 2012; UN AHLC 2023; US EIA 2025; Sinwar 2021; IDF 2015; INSS 2024; PCBS 2023. Photos: M. Neyman CC BY-SA 3.0; IDF CC BY-SA 2.0, CC BY 2.0; Mattes and U.S. Army, public domain. Made with AI tools.",
+ "caption_he": "עזה קיבלה את הכסף. לאן הוא הלך?\nקטאר העבירה לעזה מעל 1.1 מיליארד דולר ב־2012 עד 2018, ומ־2018 ישראל אפשרה להכניס מזומן קטארי, כ־30 מיליון דולר בחודש. אחרי 2014 הובטחו לעזה 3.5 מיליארד דולר. חמאס גבה כ־360 מיליון דולר בשנה במסים.\nמתקן התפלה (455 מיליון דולר) ותחנת כוח בגז (כ־460 מיליון) לא נבנו. שניהם יחד: פחות ממה שקטאר לבדה שלחה.\nבמקום זה: 500 ק\"מ מנהרות לפי מנהיג חמאס, ו־18,000 עד 30,000 רקטות לפי הערכה ישראלית. ועזה עדיין קנתה חשמל ומים מישראל.\nהוגנות: ישראל ומצרים הגבילו מלט ופלדה, והפיצול בין חמאס לרשות עיכב פרויקטים. זו בחירה של חמאס, לא של תושבי עזה.\nכאן מחברים את הנקודות. עקבו לנקודה הבאה."
+}
