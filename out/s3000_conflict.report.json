@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "claim_split",
  "hook": "Jews arrived in *1948?*|Really?",
- "duration": 67.0,
+ "duration": 58.87,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -1.9
+  "lufs": -16.1,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/s3000_conflict.mp4",
@@ -59,7 +59,7 @@
   }
  ],
  "transcript": {
-  "score": 0.97,
+  "score": 0.979,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -68,13 +68,13 @@
     "flag": "ok"
    },
    {
-    "line": "Okay. Let's check the paperwork. The really old paperwork.",
+    "line": "Okay. Let's check the really old paperwork.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "1208 BCE. An Egyptian pharaoh brags about his wins, in stone. One name on his list: Israel.",
-    "score": 0.955,
+    "line": "1208 BCE. A pharaoh brags in stone about his wins. One name on the list: Israel.",
+    "score": 0.952,
     "flag": "ok"
    },
    {
@@ -83,8 +83,8 @@
     "flag": "ok"
    },
    {
-    "line": "Around 700 BCE, workers dig a tunnel under Jerusalem. Then they sign it. In Hebrew.",
-    "score": 1.0,
+    "line": "Around 700 BCE, workers dig a tunnel under Jerusalem and sign it. In Hebrew.",
+    "score": 0.933,
     "flag": "ok"
    },
    {
@@ -93,12 +93,12 @@
     "flag": "ok"
    },
    {
-    "line": "Rome crushes the revolt. Many Jews are killed or sent away.",
+    "line": "Rome wins. Many Jews are killed or sent away.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "The part people skip? Even at the lowest point, around 1690, about 2,000 Jews still lived here.",
+    "line": "Even at the lowest point, around 1690, about 2,000 Jews still lived here.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -108,8 +108,8 @@
     "flag": "ok"
    },
    {
-    "line": "So no, not 1948. More than 3,200 years on the record.",
-    "score": 0.95,
+    "line": "So no, not 1948. More than 3,200 years of history.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -118,7 +118,7 @@
     "flag": "ok"
    },
    {
-    "line": "One stone is a dot. Five stones and a people that stayed make a line.",
+    "line": "One stone is a dot. Together, they make a line.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -128,17 +128,17 @@
     "flag": "ok"
    },
    {
-    "line": "So, when did Jews arrive?",
-    "score": 0.6,
-    "flag": "MISS"
+    "line": "So, did Jews arrive in 1948?",
+    "score": 1.0,
+    "flag": "ok"
    }
   ],
-  "heard": "Jews arrived in 1948? Really? Okay, let's check the paperwork. The really old paperwork. 1208 BCE. An Egyptian pharaoh brags about his winds in stone. One name on his list, Israel. Centuries later, a stone at Teldan names the House of David. Around 700 BCE, workers dig a tunnel under Jerusalem. Then they sign it, in Hebrew. 132 CE. Rome rules, but Jews make their own coins for the freedom of Jerusalem. Rome crushes the revolt. Many Jews are killed or sent away. The part people skip? Even at the lowest point, around 1690, about 2,000 Jews still lived here. Today, more than 7 million. So no. Not 1,948. More than 3,200 years on the wrecked. Other peoples lived here too, and they still do. Both stories are real. One stone is a dot. Five stones and a people that stayed make a line. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, when did you survive?",
+  "heard": "Jews arrived in 1948. Really? Okay. Let's check the really old paperwork. 1208 BCE. A pharaoh brags in stone about his winds. One name on the list. Israel. Centuries later, a stone at Teldan names the House of David. Around 700 BCE, workers dig a tunnel into Jerusalem and sign it. In Hebrew, 132 CE. Rome rules, but Jews make their own coins. For the freedom of Jerusalem. Rome wins. Many Jews are killed or sent away. Even at the lowest point, around 1690, about 2,000 Jews still lived here. Today, more than 7 million. So no, not 1,948. More than 3,200 years of history. Other peoples lived here too, and they still do. Both stories are real. One stone is a dot. Together, they make a line. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, Follow Noam Roz for more. So did Jews arrive in 1948?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "scenes": 11,
  "lint_warnings": [],
- "render_s": 196.5
+ "render_s": 107.1
 }
