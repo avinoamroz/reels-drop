@@ -1,0 +1,458 @@
+{
+ "id": "axes_free_long",
+ "account": "noamroz__",
+ "template": "scatter_flags",
+ "hook": "*82* years. Does freedom|help?",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.14,
+  "gap": 0.15,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "Israelis live 82 years on average. Does freedom have anything to do with it?"
+  },
+  {
+   "say": "Left to right: freedom. Bottom to top: how long people live."
+  },
+  {
+   "say": "Yemen, Libya, Egypt, Iraq, Syria: little freedom, and shorter lives."
+  },
+  {
+   "say": "Now the Gulf. Not free, but long lives. The Emirates: almost 83.",
+   "screen": "UAE: *not free,* almost *83* years",
+   "until": "L3e+0.2"
+  },
+  {
+   "say": "Europe and America: free, and long lives. France: 83. America: 79."
+  },
+  {
+   "say": "And Israel: free, and 82 years. Longer than America, Germany and Britain.",
+   "screen": "*Israel:* free, and *82* years",
+   "until": "L5e+0.3"
+  },
+  {
+   "say": "Fair is fair: the Emirates and Qatar live as long as Israel, without freedom. Money and medicine matter too.",
+   "screen": "UAE *82.9.* Qatar *82.4.* Israel *82.4*",
+   "until": "L6e+0.2"
+  },
+  {
+   "say": "And Palestinians in Judea and Samaria, also called the West Bank, and Gaza: 65 years in 2023, a war year.",
+   "screen": "Palestinians: *65* years in 2023",
+   "until": "L7e+0.2"
+  },
+  {
+   "say": "So what keeps people alive longer: freedom, or money?"
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true,
+   "screen": ""
+  },
+  {
+   "say": "So: free, and 82 years. Coincidence?"
+  }
+ ],
+ "data": {
+  "x": {
+   "label": "Freedom score (0 to 100)",
+   "min": 0,
+   "max": 100,
+   "ticks": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "split": 50,
+   "src": "Freedom: Freedom House, Freedom in the World 2026"
+  },
+  "y": {
+   "label": "Life expectancy (years)",
+   "min": 60,
+   "max": 90,
+   "ticks": [
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90
+   ],
+   "split": 73.17,
+   "split_label": "World average",
+   "src": "Life: UN World Population Prospects (2023 estimates)"
+  },
+  "quads": {
+   "tl": "Long lives, not free",
+   "tr": "Free, long lives",
+   "bl": "Neither",
+   "br": "Free, shorter lives"
+  },
+  "points": [
+   {
+    "code": "IL",
+    "name": "Israel",
+    "x": 73,
+    "y": 82.41,
+    "flag": "IL",
+    "hl": true
+   },
+   {
+    "code": "EG",
+    "name": "Egypt",
+    "x": 18,
+    "y": 71.63,
+    "flag": "EG"
+   },
+   {
+    "code": "JO",
+    "name": "Jordan",
+    "x": 34,
+    "y": 77.81,
+    "flag": "JO"
+   },
+   {
+    "code": "LB",
+    "name": "Lebanon",
+    "x": 41,
+    "y": 77.82,
+    "flag": "LB"
+   },
+   {
+    "code": "SY",
+    "name": "Syria",
+    "x": 10,
+    "y": 72.12,
+    "flag": "SY"
+   },
+   {
+    "code": "IQ",
+    "name": "Iraq",
+    "x": 31,
+    "y": 72.32,
+    "flag": "IQ"
+   },
+   {
+    "code": "IR",
+    "name": "Iran",
+    "x": 10,
+    "y": 77.65,
+    "flag": "IR"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "x": 9,
+    "y": 78.73,
+    "flag": "SA"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "x": 18,
+    "y": 82.91,
+    "flag": "AE"
+   },
+   {
+    "code": "QA",
+    "name": "Qatar",
+    "x": 25,
+    "y": 82.37,
+    "flag": "QA"
+   },
+   {
+    "code": "KW",
+    "name": "Kuwait",
+    "x": 30,
+    "y": 80.41,
+    "flag": "KW"
+   },
+   {
+    "code": "BH",
+    "name": "Bahrain",
+    "x": 12,
+    "y": 81.28,
+    "flag": "BH"
+   },
+   {
+    "code": "OM",
+    "name": "Oman",
+    "x": 24,
+    "y": 80.03,
+    "flag": "OM"
+   },
+   {
+    "code": "YE",
+    "name": "Yemen",
+    "x": 10,
+    "y": 69.3,
+    "flag": "YE"
+   },
+   {
+    "code": "TR",
+    "name": "Turkey",
+    "x": 32,
+    "y": 77.16,
+    "flag": "TR"
+   },
+   {
+    "code": "TN",
+    "name": "Tunisia",
+    "x": 42,
+    "y": 76.51,
+    "flag": "TN"
+   },
+   {
+    "code": "MA",
+    "name": "Morocco",
+    "x": 37,
+    "y": 75.31,
+    "flag": "MA"
+   },
+   {
+    "code": "DZ",
+    "name": "Algeria",
+    "x": 31,
+    "y": 76.26,
+    "flag": "DZ"
+   },
+   {
+    "code": "LY",
+    "name": "Libya",
+    "x": 10,
+    "y": 69.34,
+    "flag": "LY"
+   },
+   {
+    "code": "US",
+    "name": "USA",
+    "x": 81,
+    "y": 79.3,
+    "flag": "US"
+   },
+   {
+    "code": "GB",
+    "name": "UK",
+    "x": 92,
+    "y": 81.3,
+    "flag": "GB"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "x": 95,
+    "y": 81.38,
+    "flag": "DE"
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "x": 89,
+    "y": 83.33,
+    "flag": "FR"
+   },
+   {
+    "code": "WB",
+    "name": "Judea and Samaria|(West Bank)",
+    "x": 22,
+    "y": 65.17,
+    "flag": "PS",
+    "note": "Y: one figure for West Bank and Gaza together"
+   },
+   {
+    "code": "GZ",
+    "name": "Gaza",
+    "x": 2,
+    "y": 65.17,
+    "flag": "PS",
+    "note": "Y: one figure for West Bank and Gaza together"
+   }
+  ],
+  "groups": [
+   {
+    "at": 0.6,
+    "codes": [
+     "YE",
+     "LY",
+     "EG",
+     "IQ",
+     "SY"
+    ]
+   },
+   {
+    "at": "L1:Left",
+    "codes": [
+     "JO",
+     "LB",
+     "IR",
+     "TR",
+     "TN",
+     "MA",
+     "DZ",
+     "WB",
+     "GZ"
+    ]
+   },
+   {
+    "at": "L3",
+    "codes": [
+     "SA",
+     "AE",
+     "QA",
+     "KW",
+     "BH",
+     "OM"
+    ]
+   },
+   {
+    "at": "L4",
+    "codes": [
+     "US",
+     "GB",
+     "DE",
+     "FR"
+    ]
+   },
+   {
+    "at": "L5:Israel",
+    "codes": [
+     "IL"
+    ]
+   }
+  ],
+  "focus": [
+   {
+    "at": "L2",
+    "until": "L2e+0.2",
+    "codes": [
+     "YE",
+     "LY",
+     "EG",
+     "IQ",
+     "SY"
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L3e+0.2",
+    "codes": [
+     "SA",
+     "AE",
+     "QA",
+     "KW",
+     "BH",
+     "OM"
+    ]
+   },
+   {
+    "at": "L4",
+    "until": "L4e+0.2",
+    "codes": [
+     "US",
+     "GB",
+     "DE",
+     "FR"
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L6e+0.2",
+    "codes": [
+     "AE",
+     "QA",
+     "IL"
+    ]
+   },
+   {
+    "at": "L7",
+    "until": "L7e+0.2",
+    "codes": [
+     "WB",
+     "GZ"
+    ]
+   }
+  ],
+  "cams": [
+   {
+    "at": "L5:Israel+0.3",
+    "x": 84,
+    "y": 81.5,
+    "z": 1.9,
+    "dur": 1.3
+   },
+   {
+    "at": "L5e+0.2",
+    "z": 1,
+    "dur": 1.0
+   }
+  ],
+  "club": [
+   {
+    "at": "L5:Longer",
+    "until": "L5e+0.2",
+    "codes": [
+     "IL",
+     "US",
+     "DE",
+     "GB"
+    ],
+    "label": "Longer than all three"
+   }
+  ],
+  "dots": {
+   "at": "L9",
+   "until": "L10e",
+   "codes": [
+    "GZ",
+    "WB",
+    "YE",
+    "LY",
+    "EG",
+    "IQ",
+    "SA",
+    "AE",
+    "QA",
+    "US",
+    "IL"
+   ]
+  },
+  "exit": "L11:Coincidence"
+ },
+ "end": {
+  "at": "L8",
+  "until": "L8e+0.3",
+  "balance": "Long lives need *more* than freedom.",
+  "balance2": "Freedom or money: what matters more?"
+ },
+ "sources": [
+  {
+   "label": "Freedom House, Freedom in the World",
+   "year": 2026
+  },
+  {
+   "label": "UN World Population Prospects, 2023 estimates",
+   "year": 2024
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#LifeExpectancy",
+  "#Freedom"
+ ],
+ "cover": {
+  "t": 30.0,
+  "text": "*82* years.|Does freedom help?"
+ },
+ "caption_en": "82 years. Does freedom have anything to do with it?\n\nFreedom (Freedom House 2026, 0 to 100) | life expectancy at birth (UN, 2023):\n🇫🇷 France 89 | 83.3\n🇦🇪 UAE 18 | 82.9\n🇮🇱 Israel 73 | 82.4\n🇶🇦 Qatar 25 | 82.4\n🇩🇪 Germany 95 | 81.4\n🇬🇧 UK 92 | 81.3\n🇧🇭 Bahrain 12 | 81.3\n🇰🇼 Kuwait 30 | 80.4\n🇴🇲 Oman 24 | 80.0\n🇺🇸 USA 81 | 79.3\n🇸🇦 Saudi Arabia 9 | 78.7\n🇱🇧 Lebanon 41 | 77.8\n🇯🇴 Jordan 34 | 77.8\n🇮🇷 Iran 10 | 77.7\n🇹🇷 Turkey 32 | 77.2\n🇹🇳 Tunisia 42 | 76.5\n🇩🇿 Algeria 31 | 76.3\n🇲🇦 Morocco 37 | 75.3\n🇮🇶 Iraq 31 | 72.3\n🇸🇾 Syria 10 | 72.1\n🇪🇬 Egypt 18 | 71.6\n🇱🇾 Libya 10 | 69.3\n🇾🇪 Yemen 10 | 69.3\nJudea and Samaria (West Bank) 22, Gaza 2 | 65.2 (one UN figure for both, 2023, a war year)\nWorld average: 73.2.\n\nFair is fair: the UAE and Qatar live as long as Israel without freedom. Money and medicine matter too. Freedom scores are one organisation's judgement.\n\nFreedom or money: what keeps people alive longer?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "82 שנה. האם לחופש יש קשר? בישראל תוחלת החיים 82.4 שנים וציון החופש 73, יותר מארה\"ב (79.3), גרמניה ובריטניה. במפרץ: לא חופשי, אבל חיים ארוכים, באמירויות כמעט 83. בהגינות: באמירויות ובקטאר חיים כמו בישראל בלי חופש, כסף ורפואה חשובים גם הם. אצל הפלסטינים ביהודה ושומרון (הגדה המערבית) ובעזה: 65 שנים ב-2023, שנת מלחמה. מה חשוב יותר לחיים ארוכים: חופש או כסף?\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "caption_src": "Sources: Freedom House, Freedom in the World 2026 (covers 2025). UN World Population Prospects, life expectancy at birth, both sexes, 2023 estimates. Flags: Noto Emoji (Apache 2.0)."
+}

@@ -113,7 +113,7 @@ def run(S):
     for p in P:
         if not p["nod"]: p["ax"], p["ay"] = fx(p["x"]), fy(p["y"])
     # lane: at their own x when known and few; else left to right by name width (names to the right of the flags)
-    SEQ = any(p.get("x") is None for p in nod) or len(nod) > 2
+    SEQ = any(p.get("x") is None for p in nod) or len(nod) >= 2
     if SEQ:
         tmp0 = Canvas(BG.copy()); ws_ = [tmp0.tw(p["name"].split("|")[0], 36) + 26 for p in nod]
         need = sum(2 * R0 + 12 + w for w in ws_); gap = max(6.0, (1060 - 20 - need) / max(1, len(nod)))
