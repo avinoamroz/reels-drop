@@ -1,0 +1,199 @@
+{
+ "id": "war_genocide_signs",
+ "account": "noamroz__",
+ "template": "high_horse",
+ "hook": "Genocide?|Check *3* signs.",
+ "duration": 60.2,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/war_genocide_signs.mp4",
+  "cover": "covers/war_genocide_signs_cover.jpg",
+  "preview": "previews/war_genocide_signs_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/war_genocide_signs_0.jpg",
+  "1": "out/frames/war_genocide_signs_1.jpg",
+  "3": "out/frames/war_genocide_signs_3.jpg",
+  "last": "out/frames/war_genocide_signs_last.jpg"
+ },
+ "caption_en": "Three signs separate war from genocide. Check them yourself. 🔍\n\n1️⃣ The stated aim. Rwanda's hate radio called Tutsi \"cockroaches\" (ICTR, 2003). ISIS made \"no secret of its intent to destroy the Yazidis\" (UN inquiry, 2016). Israel's war aims: destroy HAMAS, return the hostages (PMO, Oct 2023). Critics cite officials' words, like \"human animals\", quoted by the ICJ (Jan 2024).\n2️⃣ Warnings. Srebrenica: men and boys separated and shot (ICTY, 2004). Israel: 7.2M leaflets and 13.7M texts by Jan 2024 (IDF). UN agencies said no place in Gaza was safe.\n3️⃣ Food. COGAT: 1.8M tons of supplies by Jun 2025. IPC: famine confirmed in Gaza City, Aug 2025; Israel disputed the method.\n\nMy take: in these genocides all 3 signs point one way; in Gaza each one is argued. The UN Commission of Inquiry, Amnesty and HRW say genocide. Israel rejects it. The ICJ has not ruled.\n\nWhich sign matters most to you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: miketnorton (CC BY 2.0); J. J. Badwan, Velvet (CC BY-SA 4.0); U.S. Army (PD). Made with AI tools.",
+ "caption_he": "שלושה סימנים: מה המנהיגים אמרו שהם רוצים, האם הזהירו, והאם הכניסו אוכל. ברצח עם אמיתי כולם מצביעים לאותו כיוון. בעזה כל סימן שנוי במחלוקת: אזהרות וסיוע מצד אחד, ציטוטים ורעב מצד שני. בהאג עוד לא פסקו.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Genocide"
+ ],
+ "sources": [
+  {
+   "label": "ICTR Media case 2003; UN COI on Syria",
+   "year": 2016,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Israel PMO, war aims",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "ICJ order quoting Israeli officials, 26 Jan",
+   "year": 2024,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "ICTY, Krstic",
+   "year": 2004,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "IDF figures via Jewish Press, Jan",
+   "year": 2024,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "UNRWA and UNICEF statements",
+   "year": 2024,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "COGAT via JNS, Jun",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "IPC, 22 Aug",
+   "year": 2025,
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "ICJ order, South Africa v. Israel, May",
+   "year": 2026,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "transcript": {
+  "score": 0.96,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Genocide? Check 3 signs.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Sign 1: what leaders said they wanted.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "In Rwanda, hate radio called Tutsi cockroaches. A UN inquiry says ISIS made no secret of its intent to destroy the Yazidis.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel's stated war aims: destroy <<h|ɑ|ˈ|m|ɑ|s>>, and bring the hostages home.",
+    "score": 0.692,
+    "flag": "MISS"
+   },
+   {
+    "line": "Critics quote officials, like a defence minister saying human animals.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Sign 2: warnings.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In Srebrenica, men and boys were separated and shot. No warning.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel says it dropped 7.2 million leaflets and sent 13.7 million texts by January 2024.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The UN said no place in Gaza was safe.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Sign 3: food.",
+    "score": 0.667,
+    "flag": "MISS"
+   },
+   {
+    "line": "Israel says 1.8 million tons of supplies went in by June 2025.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But in August 2025, famine was confirmed in Gaza City. Israel disputed the method.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "My take: in these genocides, all 3 signs point one way. In Gaza, each one is argued.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The world court will weigh it. Its filings run to 2029.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Words are one dot. Actions are another. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which signs do you see?",
+    "score": 0.833,
+    "flag": "ok"
+   }
+  ],
+  "heard": "genocide. Check three signs. Sign one. What leader said they wanted? In Rwanda, hate radio called Tutsi cockroaches. A UN inquiry says ISIS made no secret of its intent to destroy the Yazidis. Israel stated war aims, destroy Hamas, and bring the hostages home. Critics quote officials like a defense minister saying human animals. Sign two. Warnings. In Srebrenica, men and boys were separated and shot. No warning. Israel says it dropped 7.2 million leaflets and sent 13.7 million texts by January 2024. The UN said no place in Gaza was safe. Sign through. Food. Israel says 1.8 million tons of supplies went in by June 2025. But in August 2025, famine was confirmed in Gaza City. Israel disputed the method. My take. In these genocides, all three signs point one way. In Gaza, each one is argued. The world court will weigh it. Its filings run to 2029. Words are one dot. Actions are another. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So, which size do you see?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "templates/photos/war_genocide_signs/potocari.jpg",
+   "credit": "miketnorton, CC BY 2.0, Commons"
+  },
+  {
+   "file": "templates/photos/war_genocide_signs/leaflet.jpg",
+   "credit": "Jaber Jehad Badwan, CC BY-SA 4.0, Commons"
+  },
+  {
+   "file": "templates/photos/war_genocide_signs/trucks.jpg",
+   "credit": "U.S. Army, public domain"
+  },
+  {
+   "file": "templates/photos/war_genocide_signs/peace_palace.jpg",
+   "credit": "Velvet, CC BY-SA 4.0, Commons"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 161.4
+}
