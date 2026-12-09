@@ -1,0 +1,467 @@
+{
+ "id": "axes_cost_income",
+ "account": "noamroz__",
+ "template": "scatter_flags",
+ "hook": "Prices like America.|Pay like *Germany.*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.14,
+  "gap": 0.15,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "Prices like America, pay like Germany. Which country is that?"
+  },
+  {
+   "say": "Left to right: how expensive life is, with America at 100. Bottom to top: income per person, in dollars."
+  },
+  {
+   "say": "Egypt and Iran: very cheap, and low pay."
+  },
+  {
+   "say": "Jordan, Iraq, North Africa: cheap, and low pay too."
+  },
+  {
+   "say": "The Gulf: higher pay, and prices from 43 to 63.",
+   "screen": "Gulf: *higher pay,* lower prices",
+   "until": "L4e+0.2"
+  },
+  {
+   "say": "Europe: Britain 89, Germany 80, France 77.",
+   "screen": "UK *89.* Germany *80.* France *77.*",
+   "until": "L5e+0.2"
+  },
+  {
+   "say": "And Israel? Prices: 101. A bit more expensive than America.",
+   "screen": "*Israel:* prices *101.* USA: *100*",
+   "until": "L6e+0.2"
+  },
+  {
+   "say": "Income: about 60,000 dollars a person. The same as Germany.",
+   "screen": "Income: *$60k,* like Germany",
+   "until": "L7e+0.2"
+  },
+  {
+   "say": "So Israelis earn like Germans, and pay American prices."
+  },
+  {
+   "say": "Fair is fair: in dollars, only Qatar earns more in this region. Israel is expensive, but it is also rich.",
+   "screen": "Only *Qatar* earns more here",
+   "until": "L9e+0.2"
+  },
+  {
+   "say": "Syria and Yemen have no data. So tell me: is Israel worth the price?"
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true,
+   "screen": ""
+  },
+  {
+   "say": "So, American prices, German pay. Who is it?"
+  }
+ ],
+ "data": {
+  "x": {
+   "label": "Price level (USA = 100)",
+   "min": 0,
+   "max": 110,
+   "ticks": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "split": 50,
+   "src": "Prices: World Bank GDP at market rates vs PPP, 2025"
+  },
+  "y": {
+   "label": "Income: GDP per person ($)",
+   "min": 0,
+   "max": 100000,
+   "ticks": [
+    0,
+    25000,
+    50000,
+    75000,
+    100000
+   ],
+   "tick_fmt": "k$",
+   "split": 14406,
+   "split_label": "World average",
+   "src": "Income: World Bank, GDP per person, 2025"
+  },
+  "quads": {
+   "tl": "Cheap and rich",
+   "tr": "Pricey and rich",
+   "bl": "Cheap, low pay",
+   "br": "Pricey, low pay"
+  },
+  "points": [
+   {
+    "code": "IL",
+    "name": "Israel",
+    "x": 101,
+    "y": 60337,
+    "flag": "IL",
+    "hl": true
+   },
+   {
+    "code": "EG",
+    "name": "Egypt",
+    "x": 15,
+    "y": 3086,
+    "flag": "EG"
+   },
+   {
+    "code": "JO",
+    "name": "Jordan",
+    "x": 42,
+    "y": 5348,
+    "flag": "JO"
+   },
+   {
+    "code": "LB",
+    "name": "Lebanon",
+    "x": 36,
+    "y": 4473,
+    "flag": "LB",
+    "note": "income 2024"
+   },
+   {
+    "code": "SY",
+    "name": "Syria",
+    "x": null,
+    "y": null,
+    "flag": "SY",
+    "note": "World Bank income only for 2022: left out of the price calculation"
+   },
+   {
+    "code": "IQ",
+    "name": "Iraq",
+    "x": 38,
+    "y": 5410,
+    "flag": "IQ"
+   },
+   {
+    "code": "IR",
+    "name": "Iran",
+    "x": 20,
+    "y": 3924,
+    "flag": "IR"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "x": 48,
+    "y": 34537,
+    "flag": "SA"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "x": 63,
+    "y": 50274,
+    "flag": "AE",
+    "note": "income 2024"
+   },
+   {
+    "code": "QA",
+    "name": "Qatar",
+    "x": 56,
+    "y": 72525,
+    "flag": "QA"
+   },
+   {
+    "code": "KW",
+    "name": "Kuwait",
+    "x": 57,
+    "y": 32312,
+    "flag": "KW"
+   },
+   {
+    "code": "BH",
+    "name": "Bahrain",
+    "x": 43,
+    "y": 30597,
+    "flag": "BH"
+   },
+   {
+    "code": "OM",
+    "name": "Oman",
+    "x": 47,
+    "y": 19947,
+    "flag": "OM"
+   },
+   {
+    "code": "YE",
+    "name": "Yemen",
+    "x": null,
+    "y": null,
+    "flag": "YE",
+    "note": "no World Bank PPP or recent income figure"
+   },
+   {
+    "code": "TR",
+    "name": "Turkey",
+    "x": 41,
+    "y": 18599,
+    "flag": "TR"
+   },
+   {
+    "code": "TN",
+    "name": "Tunisia",
+    "x": 31,
+    "y": 4657,
+    "flag": "TN"
+   },
+   {
+    "code": "MA",
+    "name": "Morocco",
+    "x": 45,
+    "y": 4673,
+    "flag": "MA"
+   },
+   {
+    "code": "DZ",
+    "name": "Algeria",
+    "x": 33,
+    "y": 6051,
+    "flag": "DZ"
+   },
+   {
+    "code": "LY",
+    "name": "Libya",
+    "x": 39,
+    "y": 6449,
+    "flag": "LY"
+   },
+   {
+    "code": "PS",
+    "name": "Palestine",
+    "x": 73,
+    "y": 3171,
+    "flag": "PS",
+    "note": "as listed by the World Bank: West Bank and Gaza"
+   },
+   {
+    "code": "US",
+    "name": "USA",
+    "x": 100,
+    "y": 90027,
+    "flag": "US"
+   },
+   {
+    "code": "GB",
+    "name": "UK",
+    "x": 89,
+    "y": 57602,
+    "flag": "GB"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "x": 80,
+    "y": 60496,
+    "flag": "DE"
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "x": 77,
+    "y": 48986,
+    "flag": "FR"
+   }
+  ],
+  "groups": [
+   {
+    "at": 0.6,
+    "codes": [
+     "EG",
+     "IR"
+    ]
+   },
+   {
+    "at": "L1:Left",
+    "codes": [
+     "JO",
+     "IQ",
+     "LB",
+     "TN",
+     "MA",
+     "DZ",
+     "LY",
+     "PS",
+     "TR"
+    ]
+   },
+   {
+    "at": "L4",
+    "codes": [
+     "SA",
+     "AE",
+     "QA",
+     "KW",
+     "BH",
+     "OM"
+    ]
+   },
+   {
+    "at": "L5",
+    "codes": [
+     "GB",
+     "DE",
+     "FR",
+     "US"
+    ]
+   },
+   {
+    "at": "L6:Israel",
+    "codes": [
+     "IL"
+    ]
+   },
+   {
+    "at": "L10",
+    "codes": [
+     "SY",
+     "YE"
+    ]
+   }
+  ],
+  "focus": [
+   {
+    "at": "L2",
+    "until": "L2e+0.2",
+    "codes": [
+     "EG",
+     "IR"
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L3e+0.2",
+    "codes": [
+     "JO",
+     "IQ",
+     "TN",
+     "MA",
+     "DZ",
+     "LY"
+    ]
+   },
+   {
+    "at": "L4",
+    "until": "L4e+0.2",
+    "codes": [
+     "SA",
+     "AE",
+     "QA",
+     "KW",
+     "BH",
+     "OM"
+    ]
+   },
+   {
+    "at": "L5",
+    "until": "L5e+0.2",
+    "codes": [
+     "GB",
+     "DE",
+     "FR"
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L9e+0.2",
+    "codes": [
+     "QA",
+     "IL"
+    ]
+   },
+   {
+    "at": "L10",
+    "until": "L10:So",
+    "codes": [
+     "SY",
+     "YE"
+    ]
+   }
+  ],
+  "cams": [
+   {
+    "at": "L6:Israel+0.4",
+    "x": 88,
+    "y": 66000,
+    "z": 1.9,
+    "dur": 1.3
+   },
+   {
+    "at": "L8e",
+    "z": 1,
+    "dur": 1.0
+   }
+  ],
+  "club": [
+   {
+    "at": "L8",
+    "until": "L8e+0.3",
+    "codes": [
+     "IL",
+     "US",
+     "DE"
+    ],
+    "label": "German pay, American prices"
+   }
+  ],
+  "dots": {
+   "at": "L11",
+   "until": "L12e",
+   "codes": [
+    "EG",
+    "IR",
+    "JO",
+    "IQ",
+    "PS",
+    "TR",
+    "SA",
+    "QA",
+    "GB",
+    "US",
+    "IL"
+   ]
+  },
+  "exit": "L13:Who"
+ },
+ "end": {
+  "at": "L10:So",
+  "until": "L10e+0.3",
+  "balance": "Israel is *expensive,* and rich.",
+  "balance2": "Is it worth the price?"
+ },
+ "sources": [
+  {
+   "label": "World Bank, GDP per capita (current US$ and PPP)",
+   "year": 2025
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#CostOfLiving",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "t": 30.0,
+  "text": "Prices like America.|Pay like *Germany.*"
+ },
+ "caption_en": "Prices like America, pay like Germany. Which country?\n\nPrice level (USA = 100) | income, GDP per person (World Bank, 2025):\n🇺🇸 USA 100 | $90.0k\n🇶🇦 Qatar 56 | $72.5k\n🇩🇪 Germany 80 | $60.5k\n🇮🇱 Israel 101 | $60.3k\n🇬🇧 UK 89 | $57.6k\n🇦🇪 UAE 63 | $50.3k\n🇫🇷 France 77 | $49.0k\n🇸🇦 Saudi Arabia 48 | $34.5k\n🇰🇼 Kuwait 57 | $32.3k\n🇧🇭 Bahrain 43 | $30.6k\n🇴🇲 Oman 47 | $19.9k\n🇹🇷 Turkey 41 | $18.6k\n🇱🇾 Libya 39 | $6.4k\n🇩🇿 Algeria 33 | $6.1k\n🇮🇶 Iraq 38 | $5.4k\n🇯🇴 Jordan 42 | $5.3k\n🇲🇦 Morocco 45 | $4.7k\n🇹🇳 Tunisia 31 | $4.7k\n🇱🇧 Lebanon 36 | $4.5k\n🇮🇷 Iran 20 | $3.9k\n🇵🇸 Palestine 73 | $3.2k\n🇪🇬 Egypt 15 | $3.1k\n🇸🇾 Syria, 🇾🇪 Yemen: no data.\nPrice level = GDP per person at market rates divided by GDP per person at PPP, USA = 100. Lebanon and UAE income: 2024. Palestine as listed by the World Bank: West Bank and Gaza.\n\nIsrael: prices 101, about $60k a person, same as Germany ($60.5k).\n\nFair is fair: only Qatar earns more in this region. Israel is expensive, but it is also rich.\n\nIs it worth the price?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "מחירים כמו באמריקה, משכורת כמו בגרמניה. רמת המחירים בישראל 101 (ארה\"ב = 100), וההכנסה כ-60 אלף דולר לנפש, כמו בגרמניה. במפרץ ההכנסה גבוהה ורמת המחירים בין 43 ל-63. בהגינות: רק קטאר מרוויחה יותר לנפש באזור. ישראל יקרה, אבל גם עשירה. לסוריה ולתימן אין נתונים. האם זה שווה את המחיר?\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "caption_src": "Sources: World Bank, GDP per capita (current US$) and GDP per capita, PPP (current international $), latest year 2025 (Lebanon and UAE 2024); world average income $14,406. Flags: Noto Emoji (Apache 2.0)."
+}
