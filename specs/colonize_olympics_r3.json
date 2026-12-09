@@ -1,0 +1,428 @@
+{
+ "id": "colonize_olympics_r3",
+ "account": "noamroz__",
+ "template": "whiteboard_math",
+ "hook": "Colonization Olympics: Israel scored *0.02%*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.15,
+  "lead": 0.15
+ },
+ "lines": [
+  {
+   "say": "Welcome to the Colonization Olympics!",
+   "gap": 0.15
+  },
+  {
+   "say": "Today's event: who can grab the most land."
+  },
+  {
+   "say": "Gold: the British Empire. A quarter of the planet."
+  },
+  {
+   "say": "Silver: the Mongols. On horses!"
+  },
+  {
+   "say": "Bronze: the Russian Empire. Seventeen percent.",
+   "gap": 0.2
+  },
+  {
+   "say": "And Israel? Still tying its shoes.",
+   "gap": 0.15
+  },
+  {
+   "say": "Final score, with Judea and Samaria, also called the West Bank, and Gaza: zero point zero two percent.",
+   "gap": 0.2
+  },
+  {
+   "say": "Look at them. Centuries of practice. We haven't even started."
+  },
+  {
+   "say": "So we stepped off the track... and handed out water.",
+   "gap": 0.15
+  },
+  {
+   "say": "Really. Since the 1994 peace treaty, Israel sends water to Jordan."
+  },
+  {
+   "say": "Then we found our real event. Drip irrigation. A camera you swallow. Cars that see the road."
+  },
+  {
+   "say": "Zero medals in grabbing. A lot of medals in giving.",
+   "gap": 0.15
+  },
+  {
+   "say": "Israel's borders are still debated. Fair. But colonizer?",
+   "gap": 0.15
+  },
+  {
+   "say": "The water, the inventions, the peace: each one is a dot."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "say": "Ladies and gentlemen...",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "caption": "Colonization Olympics: Israel scored *0.02%*",
+  "caption_size": 76,
+  "size": 80,
+  "row_h": 112,
+  "src_y": 1548,
+  "subs_y": 1685,
+  "tag": {
+   "text": "SATIRE",
+   "color": "#D63031"
+  },
+  "pages": [
+   {
+    "lines": [
+     {
+      "text": "COLONIZATION OLYMPICS",
+      "pre": true,
+      "align": "c",
+      "color": "navy",
+      "mark": "underline",
+      "mark_at": 0.5
+     },
+     {
+      "text": "Event: grab the most land",
+      "at": "L1:event",
+      "dur": 1.1
+     },
+     {
+      "text": "Gold: Britain = *26%*",
+      "at": "L2:gold",
+      "mark": "circle",
+      "mark_at": "L2:quarter"
+     },
+     {
+      "text": "Silver: Mongols = *18%*",
+      "at": "L3:silver"
+     },
+     {
+      "text": "Bronze: Russia = *17%*",
+      "at": "L4:bronze"
+     },
+     {
+      "text": "Israel = still tying shoes",
+      "at": "L5:israel",
+      "color": "blue",
+      "dur": 1.2
+     },
+     {
+      "text": "Israel = *0.02%*",
+      "at": "L6:zero",
+      "color": "red",
+      "mark": "box",
+      "mark_at": "L6:percent"
+     }
+    ]
+   },
+   {
+    "lines": [
+     {
+      "text": "Them: centuries of practice",
+      "at": "L7:centuries",
+      "dur": 1.1
+     },
+     {
+      "text": "Us: not even started",
+      "at": "L7:started",
+      "dur": 0.9
+     },
+     {
+      "text": "Plan B: hand out *water*",
+      "at": "L8:handed",
+      "mark": "underline",
+      "mark_at": "L8:water"
+     },
+     {
+      "text": "Water to Jordan since *1994*",
+      "at": "L9:since",
+      "dur": 1.1
+     }
+    ]
+   },
+   {
+    "lines": [
+     {
+      "text": "New event: *GIVING*",
+      "at": "L10:real",
+      "mark": "underline",
+      "mark_at": "L10:event"
+     },
+     {
+      "text": "Drip irrigation (1965)",
+      "at": "L10:drip",
+      "dur": 0.9
+     },
+     {
+      "text": "Camera you swallow (2001)",
+      "at": "L10:camera",
+      "dur": 0.9
+     },
+     {
+      "text": "Cars that see (1999)",
+      "at": "L10:cars",
+      "dur": 0.9
+     },
+     {
+      "text": "Grabbing = 0 medals",
+      "at": "L11:zero",
+      "dur": 0.8
+     },
+     {
+      "text": "Giving = *GOLD*",
+      "at": "L11:giving",
+      "color": "red",
+      "mark": "circle",
+      "mark_at": "L11e"
+     }
+    ]
+   },
+   {
+    "lines": [
+     {
+      "text": "Borders debated? Fair.",
+      "at": "L12:borders",
+      "dur": 1.0
+     },
+     {
+      "text": "Colonizer? *0.02%*",
+      "at": "L12:colonizer",
+      "color": "red",
+      "mark": "box",
+      "mark_at": "L12e"
+     }
+    ]
+   }
+  ],
+  "scrawls": [
+   {
+    "text": "LIVE",
+    "x": 930,
+    "y": 560,
+    "at": 0.4,
+    "until": "L1",
+    "size": 64,
+    "color": "red",
+    "rot": -8,
+    "dur": 0.4
+   },
+   {
+    "text": "on horses!",
+    "x": 830,
+    "y": 905,
+    "at": "L3:horses",
+    "until": "L5",
+    "size": 64,
+    "color": "blue",
+    "rot": -6,
+    "dur": 0.5
+   },
+   {
+    "text": "Fairest scoreboard? Your call.",
+    "x": 560,
+    "y": 1180,
+    "at": "L12:colonizer+0.4",
+    "until": "L13",
+    "size": 64,
+    "color": "blue",
+    "rot": -2,
+    "dur": 1.0
+   }
+  ],
+  "stickies": [
+   {
+    "at": "L9:sends",
+    "until": "L10-0.2",
+    "x": 330,
+    "y": 1050,
+    "w": 440,
+    "rot": -4,
+    "lines": [
+     {
+      "text": "PEACE TREATY"
+     },
+     {
+      "text": "*1994*",
+      "size": 84
+     },
+     {
+      "text": "Israel and Jordan"
+     }
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/colonizer_tax/ctx_eih1.jpg",
+    "at": "L2:british",
+    "until": "L3:mongols",
+    "credit": "East India House, c. 1800, CC0",
+    "x": 790,
+    "y": 1250,
+    "w": 400,
+    "rot": 4
+   },
+   {
+    "file": "templates/photos/manual_water/jordan.jpg",
+    "at": "L9:really",
+    "until": "L10-0.1",
+    "credit": "Rabin and King Hussein: Israel GPO, CC BY-SA 3.0",
+    "x": 760,
+    "y": 1200,
+    "w": 440,
+    "rot": 3
+   },
+   {
+    "file": "templates/photos/hate_the_jews/drip2.jpg",
+    "at": "L10:drip",
+    "until": "L10:camera",
+    "credit": "Drip irrigation: Alan.ca, public domain",
+    "x": 800,
+    "y": 1300,
+    "w": 380,
+    "rot": -3
+   },
+   {
+    "file": "templates/photos/hate_the_jews/pill.jpg",
+    "at": "L10:camera",
+    "until": "L10:cars",
+    "credit": "Capsule camera: public domain",
+    "x": 800,
+    "y": 1300,
+    "w": 380,
+    "rot": 3
+   },
+   {
+    "file": "templates/photos/hate_the_jews/mobileye.jpg",
+    "at": "L10:cars",
+    "until": "L11:zero",
+    "credit": "Mobileye: U.S. Embassy Tel Aviv, CC BY 2.0",
+    "x": 800,
+    "y": 1300,
+    "w": 380,
+    "rot": -2
+   }
+  ],
+  "dots": {
+   "at": "L13:each",
+   "text": "We connect the dots.",
+   "sub": "Follow @noamroz__"
+  },
+  "cam": [
+   {
+    "at": -1.0,
+    "z": 1.0,
+    "cx": 540,
+    "cy": 930,
+    "dur": 0.01
+   },
+   {
+    "at": 0.25,
+    "z": 1.08,
+    "cx": 540,
+    "cy": 760,
+    "dur": 1.3
+   },
+   {
+    "at": "L6:zero",
+    "z": 1.15,
+    "cx": 540,
+    "cy": 1150,
+    "dur": 0.6
+   },
+   {
+    "at": "L7",
+    "z": 1.0,
+    "cx": 540,
+    "cy": 930,
+    "dur": 0.6
+   },
+   {
+    "at": "L16",
+    "z": 1.08,
+    "cx": 540,
+    "cy": 760,
+    "dur": 0.6
+   }
+  ],
+  "sfx": [
+   {
+    "at": "L2:gold",
+    "kind": "ding",
+    "db": -25
+   },
+   {
+    "at": "L6:zero",
+    "kind": "buzz",
+    "db": -27
+   },
+   {
+    "at": "L11:giving",
+    "kind": "ding",
+    "db": -24
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Satire",
+   "at": 0.0,
+   "until": "L2"
+  },
+  {
+   "label": "Peak areas: Taagepera via Wikipedia; world land 134.7M km2 (CIA)",
+   "year": 1997,
+   "at": "L2",
+   "until": "L6"
+  },
+  {
+   "label": "Israel CBS 22,072 km2; CIA: West Bank 5,860, Gaza 360; our maths",
+   "year": 2024,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Israel-Jordan peace treaty, Annex II (water)",
+   "year": 1994,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "Netafim 1965; Given Imaging FDA 2001; Mobileye 1999",
+   "year": 2001,
+   "at": "L10",
+   "until": "L12"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#Satire",
+  "#Colonialism"
+ ],
+ "cover": {
+  "bg": "frame",
+  "t": 17.0,
+  "text": "Colonization|*Olympics*",
+  "label": "Satire. Final score inside."
+ },
+ "is_ai_generated": true,
+ "caption_en": "Israel entered the Colonization Olympics. It did not go well. (satire)\n\nThe event: who grabbed the most of the planet. Share of the world's land at each empire's peak:\nGold: British Empire 26%\nSilver: Mongols 18%\nBronze: Russian Empire 17%\nIsrael, with Judea and Samaria (West Bank) and Gaza: about 28,300 km2, or 0.02%.\n\nSo Israel switched events:\nWater: since the 1994 peace treaty, Israel sends water to Jordan every year.\nModern drip irrigation: Netafim, Kibbutz Hatzerim, 1965.\nA camera you swallow: PillCam, Given Imaging, FDA clearance 2001.\nCars that see the road: Mobileye, Jerusalem, 1999.\n\nIsrael's borders are still debated, and that debate is fair. But colonizer?\n\nWhat's the fairest scoreboard? Your call.\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "אולימפיאדת הקולוניזציה (סאטירה)\nהאירוע: מי תפס הכי הרבה מכדור הארץ. זהב: האימפריה הבריטית 26% מהיבשה בעולם. כסף: המונגולים 18%. ארד: האימפריה הרוסית 17%.\nישראל, עם יהודה ושומרון (הגדה המערבית) ועזה: 0.02%.\nאז ישראל עברה לאירוע אחר: מאז הסכם השלום ב-1994 ישראל מעבירה מים לירדן. טפטוף (נטפים, 1965), מצלמה שבולעים (PillCam), מכוניות שרואות את הכביש (מובילאיי).\nהגבולות של ישראל עדיין שנויים במחלוקת, וזה הוגן. אבל קולוניאליסטית?\n\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}

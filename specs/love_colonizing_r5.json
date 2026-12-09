@@ -1,0 +1,1038 @@
+{
+ "id": "love_colonizing_r5",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "I love *colonizing.*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.08,
+  "maxpause": 0.16
+ },
+ "lines": [
+  {
+   "say": "I love colonizing.",
+   "gap": 0.25
+  },
+  {
+   "say": "My friends and I do it on Sundays.",
+   "screen": "My friends and I do it on *Sundays.*",
+   "gap": 0.2
+  },
+  {
+   "say": "Problem is, all the good spots were taken.",
+   "screen": "All the good spots: *taken.*"
+  },
+  {
+   "say": "Britain took a quarter of the world's land.",
+   "screen": "Britain: *a quarter* of the world"
+  },
+  {
+   "say": "Russia, seventeen percent. Spain, ten. France, eight.",
+   "screen": "Russia. Spain. *France.*"
+  },
+  {
+   "say": "So we colonized Judea and Samaria, also called the West Bank.",
+   "screen": "We \"colonized\" *Judea and Samaria (West Bank)*"
+  },
+  {
+   "say": "Small problem: Jewish history started there. Hard to colonize your own home.",
+   "screen": "Hard to colonize your *own home*"
+  },
+  {
+   "say": "And we're tiny. All of it, Gaza too: zero point zero two percent of the world's land.",
+   "screen": "And we're *tiny.*"
+  },
+  {
+   "say": "Colonizers, huh?",
+   "screen": "Colonizers, *huh?*",
+   "gap": 0.2
+  },
+  {
+   "say": "Worst colonizers ever. We keep giving land back.",
+   "screen": "We keep *giving it back*"
+  },
+  {
+   "say": "1982: Sinai goes back to Egypt. Almost three times our size. For peace.",
+   "screen": "*1982:* Sinai back to Egypt, for peace"
+  },
+  {
+   "say": "1995: the big Palestinian cities go to the Palestinian Authority.",
+   "screen": "*1995:* cities to the Palestinian Authority"
+  },
+  {
+   "say": "2005: we leave Gaza. Every soldier, every family.",
+   "screen": "*2005:* we leave Gaza"
+  },
+  {
+   "say": "Then HAMAS takes over, and the rockets come.",
+   "screen": "*2007:* HAMAS takes over. Rockets."
+  },
+  {
+   "say": "That's not colonizing. It's more like babysitting...",
+   "screen": "Not colonizing. More like *babysitting.*",
+   "gap": 0.12
+  },
+  {
+   "say": "waiting for them to want to live more than they want us to die.",
+   "screen": "Until they want to *live* more than they want us to die"
+  },
+  {
+   "say": "Palestinians see it very differently, of course."
+  },
+  {
+   "say": "Sinai, Gaza, the rockets: each one is a dot.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "until": "L19e"
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "say": "So, honestly?",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   20.0,
+   28.0,
+   220.0
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1060,
+  "cams": [
+   {
+    "at": 0.35,
+    "view": [
+     15.0,
+     25.0,
+     200.0,
+     930
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L2",
+    "view": [
+     20.0,
+     20.0,
+     215.0,
+     930
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L5",
+    "view": [
+     35.1,
+     31.7,
+     4.6,
+     930
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L7:tiny",
+    "view": [
+     30.0,
+     30.0,
+     110.0,
+     930
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L9",
+    "view": [
+     34.0,
+     30.4,
+     9.0,
+     930
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L11",
+    "view": [
+     35.1,
+     31.8,
+     3.4,
+     930
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L12",
+    "view": [
+     34.6,
+     31.5,
+     2.8,
+     930
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L14",
+    "view": [
+     34.6,
+     31.0,
+     9.0,
+     930
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L20",
+    "view": [
+     20.0,
+     28.0,
+     220.0,
+     930
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L3:britain",
+    "until": "L5",
+    "code": "GBR",
+    "color": "#D63031",
+    "alpha": 0.9
+   },
+   {
+    "at": "L3:britain+0.15",
+    "until": "L5",
+    "code": "IND",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:britain+0.15",
+    "until": "L5",
+    "code": "PAK",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:britain+0.15",
+    "until": "L5",
+    "code": "BGD",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:britain+0.15",
+    "until": "L5",
+    "code": "MMR",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:britain+0.25",
+    "until": "L5",
+    "code": "CAN",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:britain+0.35",
+    "until": "L5",
+    "code": "AUS",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:britain+0.35",
+    "until": "L5",
+    "code": "NZL",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "ZAF",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "EGY",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "SDN",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "NGA",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "KEN",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "TZA",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "UGA",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "ZMB",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "ZWE",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "BWA",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "GHA",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "MYS",
+    "color": "#D63031"
+   },
+   {
+    "at": "L3:quarter",
+    "until": "L5",
+    "code": "IRQ",
+    "color": "#D63031"
+   },
+   {
+    "at": "L4:russia",
+    "until": "L5",
+    "code": "RUS",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.15",
+    "until": "L5",
+    "code": "KAZ",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.15",
+    "until": "L5",
+    "code": "UZB",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.15",
+    "until": "L5",
+    "code": "TKM",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.15",
+    "until": "L5",
+    "code": "KGZ",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.15",
+    "until": "L5",
+    "code": "TJK",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.2",
+    "until": "L5",
+    "code": "UKR",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.2",
+    "until": "L5",
+    "code": "BLR",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:russia+0.2",
+    "until": "L5",
+    "code": "FIN",
+    "color": "#45A4DD"
+   },
+   {
+    "at": "L4:spain",
+    "until": "L5",
+    "code": "ESP",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "MEX",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "COL",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "VEN",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "PER",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "BOL",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "ARG",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "CHL",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "ECU",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "GTM",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "CUB",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:spain+0.1",
+    "until": "L5",
+    "code": "PHL",
+    "color": "#F39C12"
+   },
+   {
+    "at": "L4:france",
+    "until": "L5",
+    "code": "FRA",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "DZA",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "MLI",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "NER",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "TCD",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "MRT",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "MAR",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "TUN",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "MDG",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "VNM",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "LAO",
+    "color": "#8E6CEF"
+   },
+   {
+    "at": "L4:france+0.1",
+    "until": "L5",
+    "code": "KHM",
+    "color": "#8E6CEF"
+   }
+  ],
+  "bars": [
+   {
+    "at": "L3:quarter",
+    "until": "L5-0.1",
+    "title": "Share of the world's land, at peak",
+    "y": 1180,
+    "vmax": 27,
+    "rows": [
+     {
+      "label": "British Empire",
+      "flag": "GB",
+      "value": 26.3,
+      "txt": "26%",
+      "at": "L3:quarter"
+     },
+     {
+      "label": "Russian Empire",
+      "flag": "RU",
+      "value": 16.9,
+      "txt": "17%",
+      "at": "L4:seventeen"
+     },
+     {
+      "label": "Spanish Empire",
+      "flag": "ES",
+      "value": 10.2,
+      "txt": "10%",
+      "at": "L4:ten"
+     },
+     {
+      "label": "French Empire",
+      "flag": "FR",
+      "value": 8.5,
+      "txt": "8.5%",
+      "at": "L4:eight"
+     }
+    ]
+   },
+   {
+    "at": "L7:zero+1.6",
+    "until": "L9-0.1",
+    "title": "Share of the world's land, at peak",
+    "y": 1180,
+    "vmax": 27,
+    "rows": [
+     {
+      "label": "British Empire",
+      "flag": "GB",
+      "value": 26.3,
+      "txt": "26%",
+      "at": "L7:zero+1.6"
+     },
+     {
+      "label": "Russian Empire",
+      "flag": "RU",
+      "value": 16.9,
+      "txt": "17%",
+      "at": "L7:zero+1.6"
+     },
+     {
+      "label": "Spanish Empire",
+      "flag": "ES",
+      "value": 10.2,
+      "txt": "10%",
+      "at": "L7:zero+1.6"
+     },
+     {
+      "label": "French Empire",
+      "flag": "FR",
+      "value": 8.5,
+      "txt": "8.5%",
+      "at": "L7:zero+1.6"
+     },
+     {
+      "label": "Israel, all of it",
+      "flag": "IL",
+      "value": 0.02,
+      "txt": "0.02%",
+      "at": "L8",
+      "hl": true
+     }
+    ]
+   }
+  ],
+  "big": [
+   {
+    "at": "L7:zero",
+    "until": "L7:zero+1.6",
+    "value": 0.02,
+    "from": 26.3,
+    "suffix": "%",
+    "dec": 2,
+    "sub": "Israel, Judea and Samaria (West Bank), Gaza",
+    "y": 1250
+   }
+  ],
+  "zones": [
+   {
+    "at": "L10:sinai",
+    "until": "L11",
+    "poly": [
+     [
+      32.35,
+      31.15
+     ],
+     [
+      32.75,
+      31.05
+     ],
+     [
+      33.6,
+      31.15
+     ],
+     [
+      34.22,
+      31.32
+     ],
+     [
+      34.9,
+      29.5
+     ],
+     [
+      34.45,
+      28.2
+     ],
+     [
+      34.25,
+      27.75
+     ],
+     [
+      33.75,
+      28.05
+     ],
+     [
+      33.2,
+      28.6
+     ],
+     [
+      32.6,
+      29.9
+     ],
+     [
+      32.35,
+      30.6
+     ]
+    ],
+    "color": "#45A4DD",
+    "alpha": 0.55,
+    "label": "Sinai, back to Egypt",
+    "label_at": [
+     33.6,
+     29.6
+    ]
+   }
+  ],
+  "icons": [
+   {
+    "at": "L11:big",
+    "until": "L12",
+    "lon": 35.3,
+    "lat": 32.46,
+    "emo": "🏙️",
+    "size": 54
+   },
+   {
+    "at": "L11:big+0.1",
+    "until": "L12",
+    "lon": 35.03,
+    "lat": 32.31,
+    "emo": "🏙️",
+    "size": 54
+   },
+   {
+    "at": "L11:big+0.2",
+    "until": "L12",
+    "lon": 35.26,
+    "lat": 32.22,
+    "emo": "🏙️",
+    "size": 54
+   },
+   {
+    "at": "L11:big+0.3",
+    "until": "L12",
+    "lon": 34.97,
+    "lat": 32.19,
+    "emo": "🏙️",
+    "size": 54
+   },
+   {
+    "at": "L11:big+0.4",
+    "until": "L12",
+    "lon": 35.2,
+    "lat": 31.9,
+    "emo": "🏙️",
+    "size": 54
+   },
+   {
+    "at": "L11:big+0.5",
+    "until": "L12",
+    "lon": 35.2,
+    "lat": 31.7,
+    "emo": "🏙️",
+    "size": 54
+   }
+  ],
+  "names": [
+   {
+    "at": "L5",
+    "until": "L7",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.25,
+    "lat": 32.0,
+    "dx": 0,
+    "dy": -60,
+    "size": 40
+   },
+   {
+    "at": "L12",
+    "until": "L14",
+    "text": "Gaza",
+    "lon": 34.38,
+    "lat": 31.42,
+    "dx": -110,
+    "size": 48
+   }
+  ],
+  "routes": [
+   {
+    "at": "L13:rockets",
+    "until": "L14",
+    "path": [
+     [
+      34.45,
+      31.48
+     ],
+     [
+      34.53,
+      31.6
+     ],
+     [
+      34.57,
+      31.67
+     ]
+    ],
+    "kind": "flow",
+    "color": "#D63031",
+    "draw": 0.5,
+    "width": 8,
+    "label": "Rockets",
+    "label_at": [
+     34.75,
+     31.75
+    ]
+   },
+   {
+    "at": "L13:rockets+0.15",
+    "until": "L14",
+    "path": [
+     [
+      34.45,
+      31.42
+     ],
+     [
+      34.53,
+      31.48
+     ],
+     [
+      34.6,
+      31.52
+     ]
+    ],
+    "kind": "flow",
+    "color": "#D63031",
+    "draw": 0.5,
+    "width": 8
+   }
+  ],
+  "clock": {
+   "at": "L10",
+   "until": "L13e",
+   "y": 470,
+   "size": 128,
+   "tick": true,
+   "steps": [
+    {
+     "at": "L10",
+     "year": 1982
+    },
+    {
+     "at": "L11",
+     "year": 1995
+    },
+    {
+     "at": "L12",
+     "year": 2005
+    },
+    {
+     "at": "L13",
+     "year": 2007
+    }
+   ]
+  },
+  "timeline": {
+   "at": "L10",
+   "until": "END-0.4",
+   "y": 1470,
+   "x0": 160,
+   "x1": 920,
+   "connect": "L17",
+   "connect_s": 1.4,
+   "ticks": [
+    {
+     "year": 1982,
+     "label": "1982"
+    },
+    {
+     "year": 1995,
+     "label": "1995"
+    },
+    {
+     "year": 2005,
+     "label": "2005"
+    },
+    {
+     "year": 2007,
+     "label": "2007"
+    }
+   ]
+  },
+  "photo_box": [
+   110,
+   590,
+   860,
+   520,
+   28
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/israel_spirit_animal/beach.jpg",
+    "at": "L1",
+    "until": "L2+0.1",
+    "credit": "Tel Aviv beach: Dan Harrelson, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.55,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/faiths_tree/bm_hebron.jpg",
+    "at": "L6:jewish",
+    "until": "L7",
+    "credit": "Cave of the Patriarchs, Hebron: Djampa, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/peace_treaties_r2/sadatbegin.jpg",
+    "at": "L10:peace-0.6",
+    "until": "L11",
+    "credit": "Sadat and Begin, 1977: Israel GPO, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.55,
+     0.4,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/terror_state_if/tsi_gaza05.jpg",
+    "at": "L12:every",
+    "until": "L13",
+    "credit": "IDF leaves Gaza, 2005: IDF, CC BY-SA 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/us_aid_share/ua_irondome.jpg",
+    "at": "L13:rockets+0.6",
+    "until": "L14",
+    "credit": "Iron Dome: IDF Spokesperson's Unit, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.35,
+     1.15
+    ]
+   }
+  ],
+  "dim": [
+   {
+    "at": "L14",
+    "until": "L17"
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L15:waiting",
+    "until": "L17",
+    "text": "Land for peace: did it work? *Your call.*",
+    "y": 1250,
+    "size": 56
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L1"
+    ],
+    [
+     "L20",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Satire",
+   "at": 0.0,
+   "until": "L2",
+   "y": 1405
+  },
+  {
+   "label": "Peak areas: Taagepera via Wikipedia; world land 134.7M km2 (CIA)",
+   "year": 1997,
+   "at": "L3",
+   "until": "L5",
+   "y": 1405
+  },
+  {
+   "label": "Hebron, Shiloh, Bethel: Britannica; Hebrew Bible",
+   "year": 2024,
+   "at": "L6",
+   "until": "L7",
+   "y": 1405
+  },
+  {
+   "label": "Israel CBS 22,072 km2; CIA: West Bank 5,860, Gaza 360",
+   "year": 2024,
+   "at": "L7",
+   "until": "L9",
+   "y": 1405
+  },
+  {
+   "label": "Egypt-Israel treaty 1979; Sinai back 25 April 1982; Sinai about 60,000 km2 (Britannica)",
+   "year": 1982,
+   "at": "L10",
+   "until": "L11",
+   "y": 1405
+  },
+  {
+   "label": "Oslo II Interim Agreement",
+   "year": 1995,
+   "at": "L11",
+   "until": "L12",
+   "y": 1405
+  },
+  {
+   "label": "Gaza disengagement; HAMAS takeover 2007; Israel MFA",
+   "year": 2005,
+   "at": "L12",
+   "until": "L14",
+   "y": 1405
+  }
+ ],
+ "end": {
+  "at": "L16",
+  "until": "L16e+0.1",
+  "balance": "Palestinians see it *very differently,* of course.",
+  "y": 1000
+ },
+ "cover": {
+  "t": 14.5,
+  "big": "0.02%",
+  "text": "I love|*colonizing.*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Colonialism",
+  "#Satire"
+ ],
+ "caption_en": "My Sunday hobby got a little out of hand. (satire)\n\nThe real colonizers took the good spots first. Share of the world's land at each empire's peak:\nBritish Empire 26%\nRussian Empire 17%\nSpanish Empire 10%\nFrench Empire 8.5%\n\nIsrael, with Judea and Samaria (West Bank) and Gaza: about 28,300 km2. That's 0.02% of the world's land. Judea and Samaria is where Jewish history began: Hebron, Shiloh, Bethel.\n\nAnd the land keeps going back:\n1982: Sinai, almost 3 times Israel's size, back to Egypt for peace.\n1995: the big Palestinian cities handed to the Palestinian Authority (Oslo II).\n2005: every soldier and every family leaves Gaza.\n2007: HAMAS takes over Gaza. The rockets come.\n\nPalestinians see it very differently, of course.\n\nLand for peace: did it work? Your call.\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "התחביב שלי בימי ראשון יצא קצת משליטה. (סאטירה)\n\nהקולוניאליסטים האמיתיים תפסו את המקומות הטובים: האימפריה הבריטית 26% מהיבשה בעולם, הרוסית 17%, הספרדית 10%, הצרפתית 8.5%.\nישראל, עם יהודה ושומרון (הגדה המערבית) ועזה: 0.02%.\n1982: סיני חוזר למצרים תמורת שלום. 1995: הערים הפלסטיניות הגדולות לרשות הפלסטינית. 2005: יוצאים מעזה. 2007: החמאס משתלט, והרקטות מגיעות.\nהפלסטינים רואים את זה אחרת לגמרי, כמובן.\n\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}
