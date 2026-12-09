@@ -814,6 +814,57 @@
       ]
      }
     ]
+   },
+   {
+    "at": "L11-0.1",
+    "until": "L13+1.4",
+    "y": 560,
+    "rowh": 270,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "EG",
+      "label": "Egypt"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L11",
+      "emo": "👷",
+      "label": "Gaza work permits, 2023",
+      "sub": "Gazans allowed to work there",
+      "cells": [
+       {
+        "at": "L11:no",
+        "value": 18000
+       },
+       {
+        "at": "L11:talk",
+        "value": 0,
+        "txt": "None found"
+       }
+      ]
+     },
+     {
+      "at": "L12",
+      "emo": "🚶",
+      "label": "Exits from Gaza, 2022",
+      "sub": "people out via Erez vs Rafah",
+      "cells": [
+       {
+        "at": "L12:egypt",
+        "value": 424417
+       },
+       {
+        "at": "L12:blockading",
+        "value": 144899
+       }
+      ]
+     }
+    ]
    }
   ],
   "bars": [
@@ -853,14 +904,6 @@
     "text": "From *2018:* open more often,|with limits",
     "y": 1250,
     "size": 64
-   },
-   {
-    "at": "L12:egypt",
-    "until": "L13",
-    "text": "Egypt's power and water|into Gaza: *0*",
-    "y": 1250,
-    "size": 64,
-    "pill": "#163261"
    }
   ]
  },
@@ -914,6 +957,12 @@
    "until": "L11"
   },
   {
+   "label": "ACAPS 2023; OCHA, Movement in and out of Gaza in 2022",
+   "year": 2023,
+   "at": "L11",
+   "until": "L13-0.1"
+  },
+  {
    "label": "Israel MFA 2007; COGAT 2010; OCHA",
    "year": 2022,
    "at": "L13",
@@ -925,8 +974,8 @@
   "balance": "Both borders are closed. Only one gets the *cameras.*",
   "cta": "Send this to *someone*"
  },
- "caption_en": "Gaza's 13 km wall. Built by Egypt. Now compare the trucks. 🇪🇬\n\nBefore 2000, over 26,000 Gazans crossed into Israel every day. From 2021 to 2023, Israeli work permits for Gazans rose from about 7,000 to 18,000.\n\nPre-war, into Gaza:\n🚚 Truckloads in 2022: 74,096 from Israel, 32,353 from Egypt (mostly via Salah al-Din, from 2018)\n⚡ Electricity: 120 MW from Israel. Egypt: 20 to 28 MW, cut off in 2018.\n💧 Water in 2022: 18.5 million m³ from Israel's Mekorot. From Egypt: none.\n\nOn the Egypt side: a concrete wall 6 m high and 5 m underground (2020), 3,255 buildings razed for a buffer zone (2013 to 2015), and a Rafah crossing closed about 9 days in 10 from 2015 to 2017 (open 32, 44 and 36 days), after attacks on Egyptian forces in Sinai. From 2018 it opened more often, with limits. Rafah reopened on 2 Feb 2026 for limited foot traffic.\n\nIsrael has also restricted Gaza since HAMAS took over in 2007, after rocket fire and attacks. Its stated reason: security, keeping weapons out. Both borders are closed. Only one gets the cameras.\n\nSources: Al-Monitor 2020; HRW 2015; Gisha 2016; Times of Israel 2021; ACAPS, Reuters 2023; OCHA 2016, 2018, 2023; Mada Masr 2023; PCBS 2023; Washington Institute 2019; Israel MFA 2007; COGAT 2010; AP 2026. AI voice.\n\nSend this to someone who says Israel alone blocks Gaza.",
- "caption_he": "החומה של עזה, 13 ק\"מ. מי בנה אותה? מצרים.\n\nלפני שנת 2000, יותר מ־26,000 עזתים נכנסו לישראל כל יום. בין 2021 ל־2023 היתרי העבודה לעזתים בישראל עלו מכ־7,000 ל־18,000.\n\nלפני המלחמה, לתוך עזה:\n🚚 משאיות ב־2022: 74,096 מישראל, 32,353 ממצרים\n⚡ חשמל: 120 מגה־וואט מישראל. ממצרים: 20 עד 28, נותקו ב־2018.\n💧 מים ב־2022: 18.5 מיליון מ\"ק ממקורות. ממצרים: אפס.\n\nבצד המצרי: חומת בטון בגובה 6 מטר ו־5 מטר מתחת לאדמה (2020), 3,255 מבנים שנהרסו לטובת אזור חיץ (2013 עד 2015), ומעבר רפיח שהיה סגור כ־9 ימים מתוך 10 בין 2015 ל־2017, אחרי פיגועים נגד כוחות מצריים בסיני. מ־2018 הוא נפתח יותר, עם מגבלות.\n\nגם ישראל מגבילה את עזה מאז שחמאס השתלט עליה ב־2007, אחרי ירי רקטות ופיגועים. הסיבה המוצהרת: ביטחון, למנוע כניסת נשק. שני הגבולות סגורים. רק על אחד מהם מצלמים.\n\nשלחו את זה למי שאומר שרק ישראל חוסמת את עזה.",
+ "caption_en": "Gaza's 13 km wall. Built by Egypt. Now compare the trucks. 🇪🇬\n\nBefore 2000, over 26,000 Gazans crossed into Israel every day. From 2021 to 2023, Israeli work permits for Gazans rose from about 7,000 to 18,000. Egypt: no work scheme for Gazans found. Exits in 2022: 424,417 via Erez, 144,899 via Rafah.\n\nPre-war, into Gaza:\n🚚 Truckloads in 2022: 74,096 from Israel, 32,353 from Egypt (mostly via Salah al-Din, from 2018)\n⚡ Electricity: 120 MW from Israel. Egypt: 20 to 28 MW, cut off in 2018.\n💧 Water in 2022: 18.5 million m³ from Israel's Mekorot. From Egypt: none.\n\nOn the Egypt side: a concrete wall 6 m high and 5 m underground (2020), 3,255 buildings razed for a buffer zone (2013 to 2015), and a Rafah crossing closed about 9 days in 10 from 2015 to 2017, after attacks on Egyptian forces in Sinai. From 2018 it opened more often, with limits.\n\nIsrael has also restricted Gaza since HAMAS took over in 2007, after rocket fire and attacks. Its stated reason: security. Both borders are closed. Only one gets the cameras.\n\nSources: Al-Monitor 2020; HRW 2015; Gisha 2016; Times of Israel 2021; ACAPS, Reuters 2023; OCHA 2016, 2018, 2023; Mada Masr 2023; PCBS 2023; Washington Institute 2019; Israel MFA 2007; COGAT 2010; AP 2026. AI voice.\n\nSend this to someone who says Israel alone blocks Gaza.",
+ "caption_he": "החומה של עזה, 13 ק\"מ. מי בנה אותה? מצרים.\n\nלפני שנת 2000, יותר מ־26,000 עזתים נכנסו לישראל כל יום. בין 2021 ל־2023 היתרי העבודה לעזתים בישראל עלו מכ־7,000 ל־18,000. במצרים: לא נמצאה תוכנית עבודה לעזתים.\n\nלפני המלחמה, לתוך עזה:\n🚚 משאיות ב־2022: 74,096 מישראל, 32,353 ממצרים\n⚡ חשמל: 120 מגה־וואט מישראל. ממצרים: 20 עד 28, נותקו ב־2018.\n💧 מים ב־2022: 18.5 מיליון מ\"ק ממקורות. ממצרים: אפס.\n\nבצד המצרי: חומת בטון בגובה 6 מטר ו־5 מטר מתחת לאדמה (2020), 3,255 מבנים שנהרסו לטובת אזור חיץ (2013 עד 2015), ומעבר רפיח שהיה סגור כ־9 ימים מתוך 10 בין 2015 ל־2017, אחרי פיגועים נגד כוחות מצריים בסיני. מ־2018 הוא נפתח יותר, עם מגבלות.\n\nגם ישראל מגבילה את עזה מאז שחמאס השתלט עליה ב־2007, אחרי ירי רקטות ופיגועים. הסיבה המוצהרת: ביטחון. שני הגבולות סגורים. רק על אחד מהם מצלמים.\n\nשלחו את זה למי שאומר שרק ישראל חוסמת את עזה.",
  "hashtags": [
   "#Israel",
   "#Gaza",
