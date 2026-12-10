@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "shield_scenes",
  "hook": "He's shooting. *3* cases.|Now what?",
- "duration": 49.23,
+ "duration": 55.8,
  "audio": {
   "lufs": -16.0,
   "true_peak": -2.0
@@ -28,13 +28,13 @@
  ],
  "sources": [
   {
-   "label": "UN Basic Principles on Force and Firearms, principle 9; Geneva Protocol I, Art. 48, 1977",
+   "label": "UN Basic Principles on Force and Firearms, principle 9, 1990; Geneva Protocol I, Art. 48, 1977",
    "year": 1990,
    "at": "L1",
    "until": "L2"
   },
   {
-   "label": "College of Policing (UK), armed deployment guidance; UN Basic Principles, 1990",
+   "label": "College of Policing (UK), armed deployment guidance, 2024; UN Basic Principles, 1990",
    "year": 2024,
    "at": "L3",
    "until": "L4"
@@ -46,13 +46,13 @@
    "until": "L6"
   },
   {
-   "label": "Geneva Protocol I, Art. 51(8) and Art. 57",
+   "label": "Geneva Protocol I, Art. 51(8) and Art. 57, 1977",
    "year": 1977,
    "at": "L6",
    "until": "L7"
   },
   {
-   "label": "NATO (North Atlantic Treaty Organization) StratCom centre",
+   "label": "NATO (North Atlantic Treaty Organization) StratCom centre, 2019",
    "year": 2019,
    "at": "L9",
    "until": "L10"
@@ -64,26 +64,32 @@
    "until": "L11"
   },
   {
-   "label": "Israel Supreme Court, HCJ 3799/02, Adalah v. Central Command",
-   "year": 2005,
+   "label": "White House (John Kirby), Nov 2023; HAMAS denied",
+   "year": 2023,
    "at": "L11",
    "until": "L12"
   },
   {
-   "label": "New York Times, 2024; Associated Press, 2025; IDF statements",
-   "year": 2025,
+   "label": "Israel Supreme Court, HCJ 3799/02, Adalah v. Central Command, 2005",
+   "year": 2005,
    "at": "L12",
    "until": "L13"
   },
   {
-   "label": "Amnesty International, Feb",
+   "label": "New York Times, 2024; Associated Press, 2025; IDF statements",
+   "year": 2025,
+   "at": "L13",
+   "until": "L14"
+  },
+  {
+   "label": "Amnesty International, Feb 2024",
    "year": 2024,
-   "at": "L14",
-   "until": "L15"
+   "at": "L15",
+   "until": "L16"
   }
  ],
  "transcript": {
-  "score": 0.932,
+  "score": 0.919,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -92,7 +98,7 @@
     "flag": "ok"
    },
    {
-    "line": "Case one: alone. Shoot back.",
+    "line": "Case one: he's alone. You can shoot back.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -102,7 +108,7 @@
     "flag": "ok"
    },
    {
-    "line": "Police contain and wait. The boy's life counts.",
+    "line": "Police contain, talk and wait. The boy's life counts too.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -137,8 +143,13 @@
     "flag": "MISS"
    },
    {
-    "line": "Armed groups hid weapons in three UN schools.",
-    "score": 0.75,
+    "line": "A UN inquiry found weapons hidden in three UN schools.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "US intelligence says <<h|ɑ|ˈ|m|ɑ|s>> ran a command node in a hospital. <<h|ɑ|ˈ|m|ɑ|s>> denies it.",
+    "score": 0.667,
     "flag": "MISS"
    },
    {
@@ -177,12 +188,12 @@
     "flag": "ok"
    }
   ],
-  "heard": "He's shooting at you. Now what? Case 1. Alone. Shoot back. Case 2. He fires. Holding his son. Police contain. And wait. The boy's life counts. Case 3. Fighters fire from among civilians. Shields are banned. It's a war crime. But shields stay protected. The attacker must still take care. Case 4. He holds your child. My take. That's the bet. You care more than he does. Hamas? A NATO study says it fights from civilian areas. On purpose. This hid weapons in three UN schools. Israel's top court banned human shields in 2005. Soldiers were accused in this war. The army? Forbidden? Investigating. My take. Israel bans it. Hamas builds on it. Critics say some Israeli strikes failed the precautions test. Three or four. What would you do? The law is one dot. Hamas is another. We connect them so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So picture it again.",
+  "heard": "He's shooting at you. Now what? Case 1. He's alone. You can shoot back. Case 2. He fires. Holding his son. Police contain. Talk and wait. The boy's life counts too. Case 3. Fighters fire from among civilians. Shields are banned. It's a war crime. But shields stay protected. The attacker must still take care. Case 4. He holds your child. My take. That's the bet. You care more than he does. Hamas? A NATO study says it fights from civilian areas. On purpose. The UN inquiry found weapons hidden in three UN schools. US intelligence says Hamas ran a command node in a hospital. Hamas denies it. Israel's top court banned human shields in 2005. Soldiers were accused in this war. The army, forbidden, investigating. My take, Israel bans it. Hamas builds on it. Critics say some Israeli strikes failed the precautions test. Three or four, what would you do? The law is one dot. Hamas is another. We connect them so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, picture it again.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "scenes": 15,
+ "scenes": 16,
  "photos": [
   {
    "file": "photos/ia_hamas_tunnel.jpg",
@@ -202,5 +213,5 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 104.8
+ "render_s": 94.1
 }
