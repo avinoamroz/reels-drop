@@ -15,7 +15,8 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "END-2"):
   listcard [{at, until, title, rows: [{v, label, flag, sub, at}], y, vx, vsize, lsize}]   rows pop in at their anchors (yellow value + white label)
   versus   [{at, until, y0, pitch, left: {title, flag, col, mark: "N", items: [{text, src, at}]}, right: {..., mark: "Y", note, note_at}}]
            split screen, two columns of items with a red cross or green tick each
-  ladder   {at, until, rows: [{label, sub ("|" = 2 lines), flag, col, at, hl}], top (y of first row, default 470), pitch (default 150)}
+  ladder   {at, until, rows: [{label, sub ("|" = 2 lines), flag, col, at, hl}], top (y of first row, default 470), pitch (default 150),
+           bottom (y of the lowest visible row slot; rows fade outside top..bottom), scroll: [{at, dy, dur}] (moves all rows by dy px, eased)}
   hook_y default 300; title_y default 300; src_y 1488; subs_y 1612; credit_y 1712
 """
 import os, sys, math
@@ -94,6 +95,7 @@ def run(S):
     LD = D.get("ladder")
     if LD:
         LD = dict(LD, t0=A(LD["at"]), t1=A(LD.get("until"), T.END - 0.6)); LD["rows"] = [dict(r, t0=A(r.get("at"), LD["t0"] + 0.2 * k)) for k, r in enumerate(LD["rows"])]
+        LD["scroll"] = [dict(s_, t0=A(s_["at"])) for s_ in LD.get("scroll", [])]
     y_ = np.arange(H, dtype=np.float32)[:, None]
     VIG = (1 - np.maximum(np.clip(1 - y_ / 560, 0, 1) ** 1.5 * 0.62, np.clip((y_ - 1150) / 770, 0, 1) ** 1.1 * 0.7))[..., None]
     def ph_alpha(p, t): return min(seg(t, p["t0"] - 0.25, p["t0"]), 1 - seg(t, p["t1"] - 0.25, p["t1"]))
@@ -222,9 +224,12 @@ def run(S):
             la = win(t, LD["t0"] - 0.1, LD["t1"], 0.35, 0.35) * (1 - pa)
             if la > 0.01:
                 top = LD.get("top", 470); P_ = LD.get("pitch", 150); n = len(LD["rows"])
-                ax = 104; cv.line([(ax, top), (ax, top + P_ * (n - 1))], "#3A4E6E", 10, la)
+                off = sum(s_["dy"] * seg(t, s_["t0"], s_["t0"] + s_.get("dur", 0.6)) for s_ in LD["scroll"])
+                bot = LD.get("bottom", top + P_ * (n - 1)); lo, hi = top - 0.5 * P_, bot + 0.5 * P_
+                def vis(y): return max(0.0, min(1.0, (y - lo) / (0.5 * P_), (hi - y) / (0.5 * P_)))
+                ax = 104; cv.line([(ax, max(top, top + off)), (ax, min(bot, top + P_ * (n - 1) + off))], "#3A4E6E", 10, la)
                 for k, r in enumerate(LD["rows"]):
-                    ra = la * seg(t, r["t0"] - 0.05, r["t0"] + 0.3); y = top + P_ * k
+                    y = top + P_ * k + off; ra = la * seg(t, r["t0"] - 0.05, r["t0"] + 0.3) * vis(y)
                     if ra <= 0.01: continue
                     col = COLS.get(r.get("col", "grey"), r.get("col"))
                     if r.get("hl"): cv.rrect(50, y - P_ / 2 + 10, 980, P_ - 20, 26, SKY, 0.16 * ra, stroke=SKY, lw=3, sa=0.8 * ra)
