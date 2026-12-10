@@ -10,9 +10,9 @@
   "duck_db": 15
  },
  "voice": {
-  "tempo": 1.12,
-  "gap": 0.1,
-  "maxpause": 0.16
+  "tempo": 1.17,
+  "gap": 0.08,
+  "maxpause": 0.13
  },
  "subs_replace": {
   "U.N.": "UN"
@@ -27,24 +27,21 @@
    "screen": "Reconstitute: bring back *what was there*"
   },
   {
-   "say": "So the League of Nations did not create a Jewish home. It said the home was coming back.",
+   "say": "So the League of Nations didn't create a Jewish home. It said: it's coming back.",
    "screen": "Not created. *Coming back.*"
   },
   {
-   "say": "Then Britain got a to do list."
+   "say": "Britain's to do list: secure the home, recognise a Jewish agency, help Jews come and settle."
   },
   {
-   "say": "Secure the home. Recognise a Jewish agency. Help Jews immigrate, and settle the land."
-  },
-  {
-   "say": "First, in 1922, Britain split off Transjordan, about 77% of the land, and took the Jewish home rules out there.",
+   "say": "First, Britain split off Transjordan, about 77% of the land, without the Jewish home.",
    "screen": "*1922:* Transjordan split off"
   },
   {
    "say": "Jews came anyway. About 84,000 in 1922. 608,000 by 1946."
   },
   {
-   "say": "Then, in 1939, as Jews ran from the Nazis, Britain's White Paper capped them: 75,000 in five years.",
+   "say": "In 1939, as Jews fled the Nazis, Britain capped them: 75,000 in five years.",
    "screen": "*May 1939:* the White Paper"
   },
   {
@@ -93,8 +90,7 @@
      0.5,
      0.5,
      1.0
-    ],
-    "credit": "Map: today's borders; yellow line: Mandate area, 1922"
+    ]
    },
    {
     "file": "templates/photos/mandate_reconstitute/mr_league1.jpg",
@@ -126,7 +122,7 @@
    },
    {
     "file": "templates/photos/mandate_reconstitute/mr_map1.jpg",
-    "at": "L5",
+    "at": "L4",
     "dim": 0.0,
     "kb": [
      0.5,
@@ -135,12 +131,11 @@
      0.5,
      0.5,
      1.0
-    ],
-    "credit": "Map: Jordan today; share of the Mandate area (Israel MFA)"
+    ]
    },
    {
     "file": "templates/photos/mandate_reconstitute/mr_imm.jpg",
-    "at": "L6",
+    "at": "L5",
     "dim": 0.3,
     "kb": [
      0.5,
@@ -154,7 +149,7 @@
    },
    {
     "file": "templates/photos/mandate_reconstitute/mr_wp2.jpg",
-    "at": "L7",
+    "at": "L6",
     "dim": 0.3,
     "kb": [
      0.5,
@@ -168,7 +163,7 @@
    },
    {
     "file": "templates/photos/europe_jews_map_v2c_r2/bI_ej_exodus47.jpg",
-    "at": "L8",
+    "at": "L7",
     "dim": 0.3,
     "kb": [
      0.5,
@@ -182,7 +177,7 @@
    },
    {
     "file": "templates/photos/n8/n8_dec_bg.jpg",
-    "at": "L9",
+    "at": "L8",
     "dim": 0.3,
     "kb": [
      0.5,
@@ -196,7 +191,7 @@
    },
    {
     "file": "templates/photos/mandate_reconstitute/mr_wp1.jpg",
-    "at": "L10",
+    "at": "L9",
     "dim": 0.35,
     "gray": true,
     "kb": [
@@ -211,7 +206,7 @@
    },
    {
     "file": "templates/photos/mandate_reconstitute/mr_map0b.jpg",
-    "at": "L11",
+    "at": "L10",
     "dim": 0.0,
     "kb": [
      0.5,
@@ -220,8 +215,7 @@
      0.5,
      0.5,
      1.0
-    ],
-    "credit": "Map: today's borders; yellow line: Mandate area, 1922"
+    ]
    }
   ],
   "quote": [
@@ -234,8 +228,8 @@
     "y": 980
    },
    {
-    "at": "L9:cited",
-    "until": "L10-0.1",
+    "at": "L8:cited",
+    "until": "L9-0.1",
     "text": "the right of the Jewish people to *rebuild* its National Home",
     "who": "Israel's Declaration of Independence, 1948",
     "y": 980
@@ -244,7 +238,7 @@
   "math": [
    {
     "at": "L3",
-    "until": "L5-0.1",
+    "until": "L4-0.1",
     "title": "The Mandate tells *Britain*:",
     "rows": [
      "Art. 2: secure the Jewish national home",
@@ -257,16 +251,16 @@
   ],
   "big": [
    {
-    "at": "L6:about",
-    "until": "L7-0.1",
+    "at": "L5:about",
+    "until": "L6-0.1",
     "value": 608000,
     "from": 84000,
     "sub": "Jews in the land, 1922 to 1946",
     "y": 960
    },
    {
-    "at": "L7:capped",
-    "until": "L8-0.1",
+    "at": "L6:capped",
+    "until": "L7-0.1",
     "value": 75000,
     "from": 0,
     "sub": "Jewish immigrants allowed in 5 years",
@@ -285,44 +279,44 @@
    "label": "Mandate for Palestine, Art. 2, 4, 6",
    "year": 1922,
    "at": "L3",
-   "until": "L5-0.1"
+   "until": "L4-0.1"
   },
   {
    "label": "Art. 25; League Council, 16 Sep 1922; area: Israel MFA",
+   "at": "L4",
+   "until": "L5-0.1"
+  },
+  {
+   "label": "Census of 1922; UN study, 1978",
    "at": "L5",
    "until": "L6-0.1"
   },
   {
-   "label": "Census of 1922; UN study, 1978",
+   "label": "British White Paper, May 1939; UN study, 1978",
    "at": "L6",
    "until": "L7-0.1"
   },
   {
-   "label": "British White Paper, May 1939; UN study, 1978",
+   "label": "UN General Assembly Res. 181, 29 Nov",
+   "year": 1947,
    "at": "L7",
    "until": "L8-0.1"
   },
   {
-   "label": "UN General Assembly Res. 181, 29 Nov",
-   "year": 1947,
+   "label": "Declaration of Independence, 14 May",
+   "year": 1948,
    "at": "L8",
    "until": "L9-0.1"
   },
   {
-   "label": "Declaration of Independence, 14 May",
-   "year": 1948,
+   "label": "UN study 1978; McMahon letters, 1915 to 1916",
    "at": "L9",
    "until": "L10-0.1"
-  },
-  {
-   "label": "UN study 1978; McMahon letters, 1915 to 1916",
-   "at": "L10",
-   "until": "L11-0.1"
   }
  ],
  "end": {
-  "at": "L10",
-  "until": "L11-0.05",
+  "at": "L9",
+  "until": "L10-0.05",
   "balance": "Arab leaders: a *broken British promise*",
   "y": 1000
  },
