@@ -1,0 +1,353 @@
+{
+ "id": "human_shields_law",
+ "account": "noamroz__",
+ "template": "shield_scenes",
+ "hook": "He's shooting. *3* cases.|Now what?",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "subs_replace": {
+  "<<h|ɑ|ˈ|m|ɑ|s>>": "HAMAS"
+ },
+ "lines": [
+  {
+   "say": "He's shooting at you. Now what?"
+  },
+  {
+   "say": "Case one: alone. Shoot back."
+  },
+  {
+   "say": "Case two: he fires, holding his son."
+  },
+  {
+   "say": "Police contain and wait. The boy's life counts."
+  },
+  {
+   "say": "Case three: fighters fire from among civilians."
+  },
+  {
+   "say": "Shields are banned. It's a war crime."
+  },
+  {
+   "say": "But shields stay protected. The attacker must still take care."
+  },
+  {
+   "say": "Case four: he holds your child."
+  },
+  {
+   "say": "My take: that's the bet. You care more than he does."
+  },
+  {
+   "say": "<<h|ɑ|ˈ|m|ɑ|s>>? A NATO study says it fights from civilian areas, on purpose."
+  },
+  {
+   "say": "Armed groups hid weapons in three UN schools."
+  },
+  {
+   "say": "Israel's top court banned human shields in 2005."
+  },
+  {
+   "say": "Soldiers were accused in this war. The army: forbidden, investigating."
+  },
+  {
+   "say": "My take: Israel bans it. <<h|ɑ|ˈ|m|ɑ|s>> builds on it."
+  },
+  {
+   "say": "Critics say some Israeli strikes failed the precautions test."
+  },
+  {
+   "say": "Three or four: what would you do?"
+  },
+  {
+   "say": "The law is one dot. <<h|ɑ|ˈ|m|ɑ|s>> is another. We connect them, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, picture it again."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "stage",
+    "set": "alone",
+    "at": 0.0,
+    "hook": true,
+    "ask_at": 0.55
+   },
+   {
+    "kind": "stage",
+    "set": "alone",
+    "at": "L1",
+    "cut": true,
+    "case": "CASE 1",
+    "point_at": "L1:shoot",
+    "card": {
+     "at": "L1",
+     "title": "Alone? *Shoot back.*",
+     "lines": [
+      "Police: only against a threat to life",
+      "War: enemy fighters are lawful targets"
+     ]
+    }
+   },
+   {
+    "kind": "stage",
+    "set": "house",
+    "at": "L2",
+    "case": "CASE 2",
+    "talk_at": "L3:contain",
+    "card": {
+     "at": "L3",
+     "title": "Contain. Talk. *Wait.*",
+     "lines": [
+      "Force only to protect life. His son's too."
+     ]
+    }
+   },
+   {
+    "kind": "stage",
+    "set": "crowd",
+    "at": "L4",
+    "case": "CASE 3",
+    "card": {
+     "at": "L5",
+     "title": "Human shields: *banned*",
+     "quote": "...shall not be used to render certain points or areas immune...",
+     "label": "Geneva Protocol I, Art. 51(7), 1977",
+     "stamp": {
+      "text": "WAR CRIME",
+      "at": "L5:war"
+     }
+    }
+   },
+   {
+    "kind": "stage",
+    "set": "crowd",
+    "at": "L6",
+    "cut": true,
+    "case": "CASE 3",
+    "glow_at": "L6:stay",
+    "card": {
+     "at": "L6",
+     "title": "Shields *stay* protected",
+     "quote": "...shall not release the Parties... from their legal obligations",
+     "label": "Geneva Protocol I, Art. 51(8), 1977"
+    }
+   },
+   {
+    "kind": "stage",
+    "set": "yours",
+    "at": "L7",
+    "case": "CASE 4",
+    "ask_at": "L7:child",
+    "zoom": true,
+    "mytake": {
+     "at": "L8",
+     "text": "They bet *you care more* than they do."
+    }
+   },
+   {
+    "kind": "photo",
+    "at": "L9",
+    "file": "photos/ia_hamas_tunnel.jpg",
+    "credit": "Israel Defense Forces, CC BY-SA 2.0 (tunnel, Gaza, 2009)",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.55,
+     1.15
+    ],
+    "title": "HAMAS fights from civilian areas, *on purpose*",
+    "sub": "NATO StratCom centre report, 2019"
+   },
+   {
+    "kind": "photo",
+    "at": "L10",
+    "file": "photos/wbun_hq2.jpg",
+    "credit": "Jakub Hałun, CC BY 4.0 (UN headquarters)",
+    "year": "2014",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "title": "Weapons hidden in *3* UN schools",
+    "sub": "UN Board of Inquiry summary, 2015"
+   },
+   {
+    "kind": "photo",
+    "at": "L11",
+    "file": "photos/npz_court.jpg",
+    "credit": "Fallaner, CC BY-SA 4.0 (Israel Supreme Court)",
+    "year": "2005",
+    "kb": [
+     0.35,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.12
+    ],
+    "title": "Top court: *no human shields*",
+    "sub": "Case HCJ 3799/02"
+   },
+   {
+    "kind": "card",
+    "at": "L12",
+    "emo": "⚖️",
+    "title": "Accused in this war. Army: *forbidden, investigating.*",
+    "sub": "Reports: New York Times 2024, AP 2025"
+   },
+   {
+    "kind": "card",
+    "at": "L13",
+    "tag": "MY TAKE",
+    "title": "Israel *bans* it. HAMAS *builds* on it."
+   },
+   {
+    "kind": "card",
+    "at": "L14",
+    "title": "Critics: some strikes failed the *precautions* test",
+    "sub": "Amnesty International, Feb 2024",
+    "photo": {
+     "file": "photos/wbun_pdn.jpg",
+     "credit": "Yann, CC BY-SA 3.0 (UN, Geneva)",
+     "dim": 0.6
+    }
+   },
+   {
+    "kind": "stage",
+    "set": "debate",
+    "at": "L15",
+    "title": "Case 3 or 4: what would *you* do?"
+   },
+   {
+    "kind": "dots",
+    "at": "L16",
+    "dots": [
+     {
+      "label": "Self-defence",
+      "at": "L16+0.1"
+     },
+     {
+      "label": "Police wait",
+      "at": "L16+0.35"
+     },
+     {
+      "label": "Shields banned",
+      "at": "L16+0.6"
+     },
+     {
+      "label": "Still protected",
+      "at": "L16+0.85"
+     },
+     {
+      "label": "Your child",
+      "at": "L16+1.1"
+     },
+     {
+      "label": "HAMAS",
+      "at": "L16+1.35"
+     },
+     {
+      "label": "2005 ruling",
+      "at": "L16+1.6"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L16:connect",
+    "follow": "Follow *@noamroz__*"
+   },
+   {
+    "kind": "stage",
+    "set": "alone",
+    "at": "L18",
+    "hook": true,
+    "ask_at": "L18"
+   }
+  ],
+  "hook_y": 480
+ },
+ "sources": [
+  {
+   "label": "UN Basic Principles on Force and Firearms, principle 9; Geneva Protocol I, Art. 48, 1977",
+   "year": 1990,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "College of Policing (UK), armed deployment guidance; UN Basic Principles, 1990",
+   "year": 2024,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Geneva Protocol I, Art. 51(7), 1977; Rome Statute, Art. 8(2)(b)(xxiii), 1998",
+   "year": 1998,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Geneva Protocol I, Art. 51(8) and Art. 57",
+   "year": 1977,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "NATO (North Atlantic Treaty Organization) StratCom centre",
+   "year": 2019,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "UN Board of Inquiry summary, 2015 (Gaza war, 2014)",
+   "year": 2015,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "Israel Supreme Court, HCJ 3799/02, Adalah v. Central Command",
+   "year": 2005,
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "New York Times, 2024; Associated Press, 2025; IDF statements",
+   "year": 2025,
+   "at": "L12",
+   "until": "L13"
+  },
+  {
+   "label": "Amnesty International, Feb",
+   "year": 2024,
+   "at": "L14",
+   "until": "L15"
+  }
+ ],
+ "caption_en": "Case four is the one nobody wants to answer. 🛡️\n\n1️⃣ Shooter alone: police may fire only against an imminent threat to life (UN Basic Principles, principle 9, 1990). In war, enemy fighters are lawful targets (Geneva Protocol I, 1977).\n2️⃣ He holds his son, police at the door: contain, negotiate, buy time (College of Policing, UK, 2024).\n3️⃣ Fighters among civilians: civilians \"shall not be used to render certain points or areas immune from military operations\" (Protocol I, Art. 51(7)). A war crime (Rome Statute, Art. 8(2)(b)(xxiii)). But shields keep their protection: the attacker must still take precautions (Art. 51(8), 57).\n4️⃣ He holds YOUR child: same rules.\n\nHAMAS: a NATO (North Atlantic Treaty Organization) StratCom centre report (2019) found it fights from civilian areas as a strategy. A UN inquiry (2015) found weapons hidden in three UN schools in 2014. US intelligence (2023) said HAMAS used Al-Shifa hospital as a command node; HAMAS denied it.\nIsrael: its Supreme Court banned using Palestinians as shields in 2005 (HCJ 3799/02). In this war soldiers were accused of it (NYT 2024, AP 2025). The Israel Defense Forces (IDF) say it is forbidden and are investigating.\n\nMy take: Israel bans it. HAMAS builds on it.\nCritics like Amnesty (2024) say some Israeli strikes failed the precautions test.\n\nCase 3 or 4: what would you do?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: IDF CC BY-SA 2.0; Jakub Hałun CC BY 4.0; Fallaner CC BY-SA 4.0; Yann CC BY-SA 3.0. Made with AI tools.",
+ "caption_he": "הוא יורה עליך. מה עושים? 4 מקרים:\n1. לבד: מותר להשיב אש. שוטר רק מול סכנת חיים.\n2. מחזיק את בנו מול המשטרה: מכתרים, מדברים, מחכים.\n3. לוחמים בין אזרחים: מגן אנושי אסור ופשע מלחמה. אבל המגינים נשארים מוגנים, והתוקף חייב לנקוט זהירות.\n4. מחזיק את הילד שלך: אותם כללים.\nחמאס נלחם מתוך אזורים אזרחיים במכוון (נאט\"ו, 2019). ישראל: בג\"ץ אסר מגן אנושי ב-2005. חיילים הואשמו במלחמה הזו, וצה\"ל בודק.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#HAMAS",
+  "#InternationalLaw"
+ ],
+ "cover": {
+  "t": 20.0,
+  "text": "He's holding|*your* child.|Now what?"
+ }
+}
