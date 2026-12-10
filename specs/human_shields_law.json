@@ -21,13 +21,13 @@
    "say": "He's shooting at you. Now what?"
   },
   {
-   "say": "Case one: alone. Shoot back."
+   "say": "Case one: he's alone. You can shoot back."
   },
   {
    "say": "Case two: he fires, holding his son."
   },
   {
-   "say": "Police contain and wait. The boy's life counts."
+   "say": "Police contain, talk and wait. The boy's life counts too."
   },
   {
    "say": "Case three: fighters fire from among civilians."
@@ -48,7 +48,10 @@
    "say": "<<h|ɑ|ˈ|m|ɑ|s>>? A NATO study says it fights from civilian areas, on purpose."
   },
   {
-   "say": "Armed groups hid weapons in three UN schools."
+   "say": "A UN inquiry found weapons hidden in three UN schools."
+  },
+  {
+   "say": "US intelligence says <<h|ɑ|ˈ|m|ɑ|s>> ran a command node in a hospital. <<h|ɑ|ˈ|m|ɑ|s>> denies it."
   },
   {
    "say": "Israel's top court banned human shields in 2005."
@@ -190,8 +193,15 @@
     "sub": "UN Board of Inquiry summary, 2015"
    },
    {
-    "kind": "photo",
+    "kind": "card",
     "at": "L11",
+    "emo": "🏥",
+    "title": "US: HAMAS command node in Al-Shifa hospital. *HAMAS denies it.*",
+    "sub": "US intelligence, as stated by the White House, 2023"
+   },
+   {
+    "kind": "photo",
+    "at": "L12",
     "file": "photos/npz_court.jpg",
     "credit": "Fallaner, CC BY-SA 4.0 (Israel Supreme Court)",
     "year": "2005",
@@ -208,20 +218,20 @@
    },
    {
     "kind": "card",
-    "at": "L12",
+    "at": "L13",
     "emo": "⚖️",
     "title": "Accused in this war. Army: *forbidden, investigating.*",
     "sub": "Reports: New York Times 2024, AP 2025"
    },
    {
     "kind": "card",
-    "at": "L13",
+    "at": "L14",
     "tag": "MY TAKE",
     "title": "Israel *bans* it. HAMAS *builds* on it."
    },
    {
     "kind": "card",
-    "at": "L14",
+    "at": "L15",
     "title": "Critics: some strikes failed the *precautions* test",
     "sub": "Amnesty International, Feb 2024",
     "photo": {
@@ -233,65 +243,65 @@
    {
     "kind": "stage",
     "set": "debate",
-    "at": "L15",
+    "at": "L16",
     "title": "Case 3 or 4: what would *you* do?"
    },
    {
     "kind": "dots",
-    "at": "L16",
+    "at": "L17",
     "dots": [
      {
       "label": "Self-defence",
-      "at": "L16+0.1"
+      "at": "L17+0.1"
      },
      {
       "label": "Police wait",
-      "at": "L16+0.35"
+      "at": "L17+0.35"
      },
      {
       "label": "Shields banned",
-      "at": "L16+0.6"
+      "at": "L17+0.6"
      },
      {
       "label": "Still protected",
-      "at": "L16+0.85"
+      "at": "L17+0.85"
      },
      {
       "label": "Your child",
-      "at": "L16+1.1"
+      "at": "L17+1.1"
      },
      {
       "label": "HAMAS",
-      "at": "L16+1.35"
+      "at": "L17+1.35"
      },
      {
       "label": "2005 ruling",
-      "at": "L16+1.6"
+      "at": "L17+1.6"
      }
     ],
     "text": "We connect the *dots.*",
-    "text_at": "L16:connect",
+    "text_at": "L17:connect",
     "follow": "Follow *@noamroz__*"
    },
    {
     "kind": "stage",
     "set": "alone",
-    "at": "L18",
+    "at": "L19",
     "hook": true,
-    "ask_at": "L18"
+    "ask_at": "L19"
    }
   ],
   "hook_y": 480
  },
  "sources": [
   {
-   "label": "UN Basic Principles on Force and Firearms, principle 9; Geneva Protocol I, Art. 48, 1977",
+   "label": "UN Basic Principles on Force and Firearms, principle 9, 1990; Geneva Protocol I, Art. 48, 1977",
    "year": 1990,
    "at": "L1",
    "until": "L2"
   },
   {
-   "label": "College of Policing (UK), armed deployment guidance; UN Basic Principles, 1990",
+   "label": "College of Policing (UK), armed deployment guidance, 2024; UN Basic Principles, 1990",
    "year": 2024,
    "at": "L3",
    "until": "L4"
@@ -303,13 +313,13 @@
    "until": "L6"
   },
   {
-   "label": "Geneva Protocol I, Art. 51(8) and Art. 57",
+   "label": "Geneva Protocol I, Art. 51(8) and Art. 57, 1977",
    "year": 1977,
    "at": "L6",
    "until": "L7"
   },
   {
-   "label": "NATO (North Atlantic Treaty Organization) StratCom centre",
+   "label": "NATO (North Atlantic Treaty Organization) StratCom centre, 2019",
    "year": 2019,
    "at": "L9",
    "until": "L10"
@@ -321,22 +331,28 @@
    "until": "L11"
   },
   {
-   "label": "Israel Supreme Court, HCJ 3799/02, Adalah v. Central Command",
-   "year": 2005,
+   "label": "White House (John Kirby), Nov 2023; HAMAS denied",
+   "year": 2023,
    "at": "L11",
    "until": "L12"
   },
   {
-   "label": "New York Times, 2024; Associated Press, 2025; IDF statements",
-   "year": 2025,
+   "label": "Israel Supreme Court, HCJ 3799/02, Adalah v. Central Command, 2005",
+   "year": 2005,
    "at": "L12",
    "until": "L13"
   },
   {
-   "label": "Amnesty International, Feb",
+   "label": "New York Times, 2024; Associated Press, 2025; IDF statements",
+   "year": 2025,
+   "at": "L13",
+   "until": "L14"
+  },
+  {
+   "label": "Amnesty International, Feb 2024",
    "year": 2024,
-   "at": "L14",
-   "until": "L15"
+   "at": "L15",
+   "until": "L16"
   }
  ],
  "caption_en": "Case four is the one nobody wants to answer. 🛡️\n\n1️⃣ Shooter alone: police may fire only against an imminent threat to life (UN Basic Principles, principle 9, 1990). In war, enemy fighters are lawful targets (Geneva Protocol I, 1977).\n2️⃣ He holds his son, police at the door: contain, negotiate, buy time (College of Policing, UK, 2024).\n3️⃣ Fighters among civilians: civilians \"shall not be used to render certain points or areas immune from military operations\" (Protocol I, Art. 51(7)). A war crime (Rome Statute, Art. 8(2)(b)(xxiii)). But shields keep their protection: the attacker must still take precautions (Art. 51(8), 57).\n4️⃣ He holds YOUR child: same rules.\n\nHAMAS: a NATO (North Atlantic Treaty Organization) StratCom centre report (2019) found it fights from civilian areas as a strategy. A UN inquiry (2015) found weapons hidden in three UN schools in 2014. US intelligence (2023) said HAMAS used Al-Shifa hospital as a command node; HAMAS denied it.\nIsrael: its Supreme Court banned using Palestinians as shields in 2005 (HCJ 3799/02). In this war soldiers were accused of it (NYT 2024, AP 2025). The Israel Defense Forces (IDF) say it is forbidden and are investigating.\n\nMy take: Israel bans it. HAMAS builds on it.\nCritics like Amnesty (2024) say some Israeli strikes failed the precautions test.\n\nCase 3 or 4: what would you do?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: IDF CC BY-SA 2.0; Jakub Hałun CC BY 4.0; Fallaner CC BY-SA 4.0; Yann CC BY-SA 3.0. Made with AI tools.",
@@ -347,7 +363,7 @@
   "#InternationalLaw"
  ],
  "cover": {
-  "t": 20.0,
+  "t": 21.0,
   "text": "He's holding|*your* child.|Now what?"
  }
 }
