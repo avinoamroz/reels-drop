@@ -1,0 +1,162 @@
+{
+ "id": "hospitals_really",
+ "account": "noamroz__",
+ "template": "claim_split",
+ "hook": "Israel bombs *hospitals?*|*471* dead? Really?",
+ "duration": 67.2,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/hospitals_really.mp4",
+  "cover": "covers/hospitals_really_cover.jpg",
+  "preview": "previews/hospitals_really_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/hospitals_really_0.jpg",
+  "1": "out/frames/hospitals_really_1.jpg",
+  "3": "out/frames/hospitals_really_3.jpg",
+  "last": "out/frames/hospitals_really_last.jpg"
+ },
+ "caption_en": "The first story went round the world in an hour. The evidence took weeks. 🏥\n\n🏥 Al-Ahli, 17 Oct 2023: HAMAS's health ministry blamed Israel within the hour, then said 471 dead. US intelligence: Israel not responsible, probably 100 to 300 dead. France, UK: most likely a rocket fired from inside Gaza. Human Rights Watch (HRW) and AP: likely a misfired rocket, it hit the car park, not the building. HRW still asks for a full probe; Forensic Architecture disputes it.\n\n🕳️ Al-Shifa: Israel said HAMAS ran a command center under it; HAMAS denied it. The Israel Defense Forces (IDF) showed a 55 m tunnel (Nov 2023). White House (14 Nov 2023): HAMAS and Islamic Jihad used it to support military operations. March 2024 raid: over 200 fighters killed (IDF claim). WHO, Apr 2024: \"in ruins\".\n\n⚖️ So yes, Israel did strike hospitals in Gaza, saying HAMAS used them. Geneva Conventions (I Art. 19, 21; IV Art. 18, 19): protection ends only for \"acts harmful to the enemy\", after a warning with a time limit. WHO counts 1,056 attacks on health care in Gaza since Oct 2023. Critics say the warnings were not enough.\n\nMy take: the first story was wrong. Check before you share.\n\nWhen should a hospital lose its protection?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: IDF/D. Vazinovich, IDF Spokesperson's Unit, Y. Forget (CC BY-SA 3.0); J. J. Badwan (CC BY-SA 4.0). Made with AI tools.",
+ "caption_he": "\"ישראל מפציצה בתי חולים\"? בדקנו.\nאל-אהלי 2023: חמאס האשים את ישראל תוך שעה, 471 הרוגים לדבריו. ארה\"ב, צרפת ובריטניה: כנראה רקטה מתוך עזה, שפגעה בחניה.\nא-שיפא: ישראל חשפה מנהרה של 55 מטר, חמאס הכחיש, הבית הלבן גיבה את ישראל. ארגון הבריאות העולמי: בית החולים נותר הרוס.\nכן, ישראל תקפה בתי חולים, ולדבריה חמאס השתמש בהם. לפי אמנות ז'נבה ההגנה נפסקת רק אחרי אזהרה. המבקרים: זה לא הספיק.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#FactCheck"
+ ],
+ "sources": [
+  {
+   "label": "Gaza Health Ministry figure",
+   "year": 2023,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "US intelligence (ODNI); French military intelligence; UK PM",
+   "year": 2023,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Human Rights Watch, 26 Nov; AP video analysis",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Israel Defense Forces (IDF); NPR",
+   "year": 2023,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "IDF video, 19 Nov; White House, John Kirby",
+   "year": 2023,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "IDF spokesman via NPR; WHO mission report, 6 Apr",
+   "year": 2024,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Geneva Conventions I Art. 19, 21; IV Art. 18, 19 (ICRC)",
+   "year": 1949,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "WHO via UN OCHA, since Oct 2023",
+   "year": 2026,
+   "at": "L9",
+   "until": "L10"
+  }
+ ],
+ "transcript": {
+  "score": 0.97,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Israel bombs hospitals? Really? Let's check.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Al-Ahli hospital, Gaza, in October 2023. Within an hour, HAMAS's health ministry blamed Israel. 471 dead, it said.",
+    "score": 0.926,
+    "flag": "ok"
+   },
+   {
+    "line": "American intelligence: probably 100 to 300 dead, and most likely a rocket fired from inside Gaza. France and Britain agreed.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Human Rights Watch: likely a misfired rocket. And it hit the car park, not the building.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Then Al-Shifa, Gaza's biggest hospital. Israel said HAMAS ran a command center under it. HAMAS denied it.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel showed a tunnel, 55 meters long. The White House said HAMAS used the hospital for command and control.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In March 2024, a second raid. Israel's army says it killed over 200 fighters there. The World Health Organization: the hospital was left in ruins.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So yes, Israel did strike hospitals in Gaza. It says HAMAS used them.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The Geneva Conventions: a hospital used for acts harmful to the enemy can lose its protection, but only after a warning.",
+    "score": 0.952,
+    "flag": "ok"
+   },
+   {
+    "line": "The WHO counts over a thousand attacks on health care in Gaza. Critics say the warnings were not enough.",
+    "score": 0.842,
+    "flag": "ok"
+   },
+   {
+    "line": "My take: the first story the world heard was wrong. Check before you share.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Hospitals are one dot. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow to connect the next dot.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, does Israel bomb hospitals?",
+    "score": 0.8,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Israel bombs hospitals, really? Let's check. Al-Ahly Hospital, Gaza, in October 2023. Within an hour, Hamas Health Ministry blamed Israel. 471 dead, it said. American intelligence, probably 100 to 300 dead, and most likely a rocket fired from inside Gaza. France and Britain agreed. Human Rights Watch, likely a misfired rocket. And it hit the car park, not the building. Then al-Shifa, Gaza's biggest hospital. Israel said Hamas ran a command center under it. Hamas denied it. Israel showed a tunnel 55 meters long. The White House said Hamas used the hospital for command and control. In March 2024, a second raid, Israel's army says it killed over 200 fighters there. The World Health Organization, the hospital, was left in ruins. So yes, Israel did strike hospitals in Gaza. It says Hamas used them. The Geneva Conventions, a hospital used for acts harmful to the enemy, can lose its protection. But only after warning, the HUO counts over a thousand attacks on healthcare in Gaza. Critics say the warnings were not enough. My take. The first story the world heard was wrong. Check before you share. are one dot. Here we connect the dots so you can be Israel's best advocate. Follow to connect the next dot. If you love Israeli facts, follow Noam Raz for more. So this is Israel Bomb Hospitals.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "scenes": 16,
+ "lint_warnings": [],
+ "render_s": 191.1
+}
