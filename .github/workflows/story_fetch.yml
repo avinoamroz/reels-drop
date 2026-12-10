@@ -1,0 +1,27 @@
+name: story-fetch
+on:
+  push:
+    paths: ['stories/fetch.txt', '.github/workflows/story_fetch.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Download and make 1080x1920 story mp4s (audio kept, max 59.5 s)
+        run: |
+          mkdir -p /tmp/src stories
+          while read -r name fid; do
+            [ -z "$name" ] && continue
+            [ -f "stories/$name.mp4" ] && continue
+            curl -sSL --fail -o "/tmp/src/$name" "https://drive.usercontent.google.com/download?id=$fid&export=download&confirm=t" || { echo "download failed $name" > "stories/$name.err"; continue; }
+            ffprobe -v error -show_entries format=duration:stream=width,height -of csv=p=0 "/tmp/src/$name" > "stories/$name.info" || true
+            ffmpeg -nostdin -v error -y -i "/tmp/src/$name" -t 59.5 -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=0x163261,fps=30,format=yuv420p" -c:v libx264 -crf 21 -preset veryfast -c:a aac -b:a 160k -movflags +faststart "stories/$name.mp4" || echo "ffmpeg failed" > "stories/$name.err"
+          done < stories/fetch.txt
+      - run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add -A stories
+          git diff --cached --quiet || (git commit -m "Story fetch" && for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 10 + 5)); done)
