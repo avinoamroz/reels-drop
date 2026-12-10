@@ -1,6 +1,177 @@
 {
-  "id": "rescue_missions_per_capita",
-  "status": "FAILED",
-  "run": "48501023298",
-  "log": "voice ok: cached voice (script unchanged) voice/rescue_missions_per_capita_vo.wav\n[08:04:28] voice: cached voice (script unchanged)\nbad anchor L17-0.2+0.0 (use 12.5, L3, L3e, L3:word, L3:word#2, L3+0.4, END-2)\n"
+ "id": "rescue_missions_per_capita",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Tiny country.|*450* rescuers. Why?",
+ "duration": 64.67,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/rescue_missions_per_capita.mp4",
+  "cover": "covers/rescue_missions_per_capita_cover.jpg",
+  "preview": "previews/rescue_missions_per_capita_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/rescue_missions_per_capita_0.jpg",
+  "1": "out/frames/rescue_missions_per_capita_1.jpg",
+  "3": "out/frames/rescue_missions_per_capita_3.jpg",
+  "last": "out/frames/rescue_missions_per_capita_last.jpg"
+ },
+ "caption_en": "Why would a tiny country send 450 rescuers? 🚑\n\nTurkey, Feb 2023. Rescue and medical teams sent (highest figure each government or major media reported):\n🇦🇿 Azerbaijan 725\n🇮🇱 Israel 450\n🇺🇸 USA about 200\n🇫🇷 France 139\n🇦🇪 United Arab Emirates 134 (+ a field hospital, size not published)\n🇯🇴 Jordan 104\n🇩🇪 Germany 90\n🇬🇧 UK 77\n🇱🇧 Lebanon 40\n🇲🇹 Malta 32\nEgypt, Saudi Arabia, Iran: help sent, no team size published. Syria was hit by the same quake.\n\nPer million people: Azerbaijan 72, Malta 59, Israel 46, UAE 14, Jordan 9.1, Lebanon 7.5, France 2.0, UK 1.1, Germany 1.1, USA 0.6.\nSo Israel is 3rd per person, not 1st. Not counted: volunteer groups, airlift crews, Spain's navy group (size not published). Northern Cyprus, recognised only by Turkey, sent 59.\n\nIsrael's army lists 37 aid missions abroad since 1953: Haiti 2010, Japan 2011, the Philippines 2013, Nepal 2015, Mexico 2017. In 2016 the World Health Organization called its field hospital the first at its top level (Type 3).\n\nFair: critics called the Turkey mission PR. It also helped warm Israel and Turkey's ties.\n\nKindness, smart diplomacy, or both?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: Israel Foreign Ministry 2023, 2016; IDF 2025; Turkey's disaster agency (AFAD) via Türkiye Today; Daily Sabah 2023; Gulf Today 2023; USAID 2023; Middle East Monitor 2023; Israel Hayom 2023; World Bank 2023. Photos: UK Foreign Office, CC BY 2.0; IDF, CC BY 2.0 and CC BY-SA 2.0. Made with AI tools.",
+ "caption_he": "למה מדינה קטנה שולחת 450 מחלצים?\nטורקיה, פברואר 2023: אזרבייג'ן 725, ישראל 450, ארה\"ב כ־200, צרפת 139, איחוד האמירויות 134, ירדן 104. מצרים, סעודיה, איראן: לא פורסם גודל צוות.\nלכל מיליון תושבים: אזרבייג'ן 72, מלטה 59, ישראל 46, ארה\"ב 0.6. ישראל שלישית, לא ראשונה.\nצה\"ל מונה 37 משלחות סיוע מאז 1953: האיטי, יפן, נפאל, מקסיקו.\nהוגנות: מבקרים קראו לזה יחסי ציבור. זה גם עזר לחמם את היחסים עם טורקיה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Turkey",
+  "#SearchAndRescue"
+ ],
+ "sources": [
+  {
+   "label": "Turkish disaster agency (AFAD) via Türkiye Today",
+   "year": 2023,
+   "at": "L0",
+   "until": "L2-0.1"
+  },
+  {
+   "label": "Israel Foreign Ministry 2023; IDF",
+   "year": 2025,
+   "at": "L2",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "UAE WAM, Gulf Today; Jordan, Lebanon govts",
+   "year": 2023,
+   "at": "L4",
+   "until": "L5-0.1"
+  },
+  {
+   "label": "Daily Sabah; USAID; FR, DE, UK, MT govts",
+   "year": 2023,
+   "at": "L5",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "Our math; population: World Bank",
+   "year": 2023,
+   "at": "L6",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "IDF humanitarian missions list",
+   "year": 2025,
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "Israel Foreign Ministry on WHO rating",
+   "year": 2016,
+   "at": "L10",
+   "until": "L11-0.1"
+  },
+  {
+   "label": "Middle East Monitor 2023; E. Zisser, Israel Hayom",
+   "year": 2023,
+   "at": "L11",
+   "until": "L12"
+  }
+ ],
+ "transcript": {
+  "score": 0.985,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "February 2023. Huge earthquakes hit Turkey and Syria.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Over 11,000 foreign rescuers came, from 90 countries.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel sent 450: rescue teams and a full field hospital.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "They pulled 19 people from the rubble.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now the neighbours. Israel: 450. The Emirates: 134. Jordan: 104. Lebanon: 40.",
+    "score": 0.955,
+    "flag": "ok"
+   },
+   {
+    "line": "Worldwide, Azerbaijan, Turkey's closest ally, sent 725. The US, about 200.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now per million people. Israel: 46. The Emirates: 14.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The US: 0.6. Israel sent 77 times more, per person.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But Israel isn't number one. Azerbaijan: 72. Tiny Malta: 59.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And it's not a one off. Israel's army lists 37 aid missions: Haiti, Japan, Nepal, Mexico.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In 2016, the World Health Organization rated its field hospital top level.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Fair: critics call it PR. It also warmed ties with Turkey.",
+    "score": 0.818,
+    "flag": "ok"
+   },
+   {
+    "line": "Kindness, smart diplomacy, or both?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Turkey is one dot. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow to connect the next dot.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So why would a tiny country send 450 rescuers?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "February 2023, huge earthquakes hit Turkey and Syria. Over 11,000 foreign rescuers came from 90 countries. Israel sent 450 rescue teams and a full field hospital. They pulled 19 people from the rubble. Now the neighbors. Israel, 450. The Emirates, 134. Jordan, 104. Lebanon, 40. Worldwide, Azerbaijan, Turkey's closest ally, sent 725. The US, about 200. Now, per million people. Israel, 46. The Emirates, 14. U.S. 0.6. Israel sent 77 times more per person. But Israel isn't number one, Azerbaijan, 72. Tiny Malta, 59. And it's not a one-off. Israel's army lists 37 aid missions. Haiti, Japan, Nepal, Mexico. In 2016, the World Health Organization rated its field hospital top level fair. Critics call it PR, but also warm ties with Turkey. Kindness, smart diplomacy, or both. Turkey is one dot. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next dot. If you love Israeli facts, follow Noam Roz for more. So why would a tiny country send 450 rescuers?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "body_s": 64.66,
+ "opener": null,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 109.0
 }
