@@ -1,0 +1,1467 @@
+{
+ "id": "rescue_missions_per_capita",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Tiny country.|*450* rescuers. Why?",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.08,
+  "maxpause": 0.16
+ },
+ "lines": [
+  {
+   "say": "February 2023. Two huge earthquakes hit Turkey and Syria."
+  },
+  {
+   "say": "Over 11,000 foreign rescuers came, from 90 countries."
+  },
+  {
+   "say": "Israel sent 450: rescue teams and a full field hospital."
+  },
+  {
+   "say": "They pulled 19 people from the rubble."
+  },
+  {
+   "say": "Now the neighbours. Israel: 450. The Emirates: 134. Jordan: 104. Lebanon: 40."
+  },
+  {
+   "say": "Egypt, Saudi Arabia, Iran: no team numbers published."
+  },
+  {
+   "say": "Worldwide, Azerbaijan, Turkey's closest ally, sent 725. The US, about 200."
+  },
+  {
+   "say": "Now per million people. Israel: 46. The Emirates: 14. Jordan: 9."
+  },
+  {
+   "say": "The US: 0.6. Israel sent 77 times more, per person."
+  },
+  {
+   "say": "But Israel isn't number one. Azerbaijan: 72. Tiny Malta: 59."
+  },
+  {
+   "say": "And Turkey wasn't a one off. Israel's army lists 37 aid missions: Haiti, Japan, Nepal, Mexico."
+  },
+  {
+   "say": "In 2016, the World Health Organization rated its field hospital the first at the top level."
+  },
+  {
+   "say": "Fair: critics call it PR. And it also helped warm ties with Turkey."
+  },
+  {
+   "say": "Kindness, smart diplomacy, or both? Tell me below."
+  },
+  {
+   "say": "Turkey is one dot. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L14",
+   "until": "L16e"
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So why would a tiny country send 450 rescuers?"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.4,
+   32.25,
+   5.2
+  ],
+  "hook_y": 380,
+  "title_y": 330,
+  "cams": [
+   {
+    "at": "L0:earthquakes",
+    "view": [
+     36.0,
+     34.6,
+     9.5,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L10-0.3",
+    "view": [
+     21.0,
+     25.0,
+     280,
+     1000
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L12-0.3",
+    "view": [
+     36.0,
+     34.6,
+     9.5,
+     980
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L14-0.2",
+    "view": [
+     21.0,
+     25.0,
+     280,
+     1000
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L17-0.3",
+    "view": [
+     35.4,
+     32.25,
+     5.2,
+     960
+    ],
+    "dur": 1.0
+   }
+  ],
+  "names": [
+   {
+    "text": "Israel",
+    "lon": 34.82,
+    "lat": 31.05,
+    "size": 50,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.35,
+    "lat": 31.42,
+    "size": 44,
+    "dx": -70,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.3,
+    "lat": 32.05,
+    "size": 40,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.3,
+    "lat": 32.05,
+    "size": 40,
+    "dy": 46,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Egypt",
+    "lon": 33.4,
+    "lat": 30.3,
+    "size": 46,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Jordan",
+    "lon": 36.4,
+    "lat": 30.9,
+    "size": 46,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Lebanon",
+    "lon": 35.85,
+    "lat": 33.75,
+    "size": 46,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Syria",
+    "lon": 36.9,
+    "lat": 33.05,
+    "size": 46,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 33.7,
+    "lat": 32.75,
+    "size": 40,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Dead Sea",
+    "lon": 35.75,
+    "lat": 31.45,
+    "size": 40,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Red Sea",
+    "lon": 34.75,
+    "lat": 29.0,
+    "size": 40,
+    "at": -1,
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Israel",
+    "lon": 34.82,
+    "lat": 31.05,
+    "size": 50,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.35,
+    "lat": 31.42,
+    "size": 44,
+    "dx": -70,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.3,
+    "lat": 32.05,
+    "size": 40,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.3,
+    "lat": 32.05,
+    "size": 40,
+    "dy": 46,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Egypt",
+    "lon": 33.4,
+    "lat": 30.3,
+    "size": 46,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Jordan",
+    "lon": 36.4,
+    "lat": 30.9,
+    "size": 46,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Lebanon",
+    "lon": 35.85,
+    "lat": 33.75,
+    "size": 46,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Syria",
+    "lon": 36.9,
+    "lat": 33.05,
+    "size": 46,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 33.7,
+    "lat": 32.75,
+    "size": 40,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Dead Sea",
+    "lon": 35.75,
+    "lat": 31.45,
+    "size": 40,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Red Sea",
+    "lon": 34.75,
+    "lat": 29.0,
+    "size": 40,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Israel",
+    "lon": 34.82,
+    "lat": 31.05,
+    "size": 50,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.35,
+    "lat": 31.42,
+    "size": 44,
+    "dx": -70,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.3,
+    "lat": 32.05,
+    "size": 40,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.3,
+    "lat": 32.05,
+    "size": 40,
+    "dy": 46,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Egypt",
+    "lon": 33.4,
+    "lat": 30.3,
+    "size": 46,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Jordan",
+    "lon": 36.4,
+    "lat": 30.9,
+    "size": 46,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Lebanon",
+    "lon": 35.85,
+    "lat": 33.75,
+    "size": 46,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Syria",
+    "lon": 36.9,
+    "lat": 33.05,
+    "size": 46,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 33.7,
+    "lat": 32.75,
+    "size": 40,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Dead Sea",
+    "lon": 35.75,
+    "lat": 31.45,
+    "size": 40,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Red Sea",
+    "lon": 34.75,
+    "lat": 29.0,
+    "size": 40,
+    "at": "L17-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Turkey",
+    "lon": 35.0,
+    "lat": 38.6,
+    "size": 48,
+    "at": "L0:earthquakes",
+    "until": "L10-0.3"
+   },
+   {
+    "text": "Turkey",
+    "lon": 35.0,
+    "lat": 38.6,
+    "size": 48,
+    "at": "L12-0.3",
+    "until": "L14-0.2"
+   },
+   {
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.75,
+    "size": 40,
+    "dy": 55,
+    "at": "L10-0.3",
+    "until": "L11-0.1"
+   },
+   {
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.75,
+    "size": 40,
+    "dy": 55,
+    "at": "L14-0.2",
+    "until": "L16e"
+   },
+   {
+    "text": "Haiti 2010",
+    "lon": -72.3,
+    "lat": 18.5,
+    "size": 40,
+    "dx": 60,
+    "dy": 60,
+    "at": "L10:missions+0.0",
+    "until": "L11-0.1"
+   },
+   {
+    "text": "Mexico 2017",
+    "lon": -99.1,
+    "lat": 19.4,
+    "size": 40,
+    "dx": 110,
+    "dy": -60,
+    "at": "L10:missions+0.2",
+    "until": "L11-0.1"
+   },
+   {
+    "text": "Japan 2011",
+    "lon": 141.0,
+    "lat": 38.3,
+    "size": 40,
+    "dx": -110,
+    "dy": -60,
+    "at": "L10:missions+0.4",
+    "until": "L11-0.1"
+   },
+   {
+    "text": "Nepal 2015",
+    "lon": 85.3,
+    "lat": 27.7,
+    "size": 40,
+    "dx": 0,
+    "dy": 60,
+    "at": "L10:missions+0.6",
+    "until": "L11-0.1"
+   },
+   {
+    "text": "Turkey 2023",
+    "lon": 37.0,
+    "lat": 37.6,
+    "size": 40,
+    "dx": 0,
+    "dy": -60,
+    "at": "L10:missions+0.8",
+    "until": "L11-0.1"
+   },
+   {
+    "text": "Philippines 2013",
+    "lon": 124.0,
+    "lat": 11.0,
+    "size": 40,
+    "dx": -60,
+    "dy": 60,
+    "at": "L10:missions+1.0",
+    "until": "L11-0.1"
+   }
+  ],
+  "routes": [
+   {
+    "at": -1,
+    "until": "L0:earthquakes",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      37.0,
+      37.6
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Turkey 2023",
+    "label_at": [
+     36.0,
+     35.55
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": -1,
+    "until": "L0:earthquakes",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      -72.3,
+      18.5
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Haiti 2010",
+    "label_at": [
+     33.25,
+     30.85
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": -1,
+    "until": "L0:earthquakes",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      85.3,
+      27.7
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Nepal 2015",
+    "label_at": [
+     37.3,
+     31.4
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": -1,
+    "until": "L0:earthquakes",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      141.0,
+      38.3
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Japan 2011",
+    "label_at": [
+     37.3,
+     32.3
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": "L10:haiti",
+    "until": "L11-0.1",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 8,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      -72.3,
+      18.5
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L10:mexico",
+    "until": "L11-0.1",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 8,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      -99.1,
+      19.4
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L10:japan",
+    "until": "L11-0.1",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 8,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      141.0,
+      38.3
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L10:nepal",
+    "until": "L11-0.1",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 8,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      85.3,
+      27.7
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L10:missions",
+    "until": "L11-0.1",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 8,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      37.0,
+      37.6
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L10:missions+0.4",
+    "until": "L11-0.1",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 8,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      124.0,
+      11.0
+     ]
+    ],
+    "draw": 0.7
+   },
+   {
+    "at": "L14:connect",
+    "until": "L16e",
+    "kind": "line",
+    "color": "sky",
+    "width": 6,
+    "path": [
+     [
+      -72.3,
+      18.5
+     ],
+     [
+      -99.1,
+      19.4
+     ],
+     [
+      37.0,
+      37.6
+     ],
+     [
+      85.3,
+      27.7
+     ],
+     [
+      124.0,
+      11.0
+     ],
+     [
+      141.0,
+      38.3
+     ]
+    ],
+    "draw": 1.4
+   },
+   {
+    "at": "L17-0.2+0.0",
+    "until": "END",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      37.0,
+      37.6
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Turkey 2023",
+    "label_at": [
+     36.0,
+     35.55
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": "L17-0.2+0.15",
+    "until": "END",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      -72.3,
+      18.5
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Haiti 2010",
+    "label_at": [
+     33.25,
+     30.85
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": "L17-0.2+0.3",
+    "until": "END",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      85.3,
+      27.7
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Nepal 2015",
+    "label_at": [
+     37.3,
+     31.4
+    ],
+    "label_dy": 0,
+    "size": 44
+   },
+   {
+    "at": "L17-0.2+0.45",
+    "until": "END",
+    "kind": "flow",
+    "color": "yellow",
+    "width": 10,
+    "path": [
+     [
+      34.85,
+      31.75
+     ],
+     [
+      141.0,
+      38.3
+     ]
+    ],
+    "draw": 0.8,
+    "label": "Japan 2011",
+    "label_at": [
+     37.3,
+     32.3
+    ],
+    "label_dy": 0,
+    "size": 44
+   }
+  ],
+  "pins": [
+   {
+    "at": "L10:missions+0.0",
+    "until": "L11-0.1",
+    "lon": -72.3,
+    "lat": 18.5,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:missions+0.2",
+    "until": "L11-0.1",
+    "lon": -99.1,
+    "lat": 19.4,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:missions+0.4",
+    "until": "L11-0.1",
+    "lon": 141.0,
+    "lat": 38.3,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:missions+0.6",
+    "until": "L11-0.1",
+    "lon": 85.3,
+    "lat": 27.7,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:missions+0.8",
+    "until": "L11-0.1",
+    "lon": 37.0,
+    "lat": 37.6,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:missions+1.0",
+    "until": "L11-0.1",
+    "lon": 124.0,
+    "lat": 11.0,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L14:connect+0.00",
+    "until": "L16e",
+    "lon": -72.3,
+    "lat": 18.5,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L14:connect+0.22",
+    "until": "L16e",
+    "lon": -99.1,
+    "lat": 19.4,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L14:connect+0.44",
+    "until": "L16e",
+    "lon": 37.0,
+    "lat": 37.6,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L14:connect+0.66",
+    "until": "L16e",
+    "lon": 85.3,
+    "lat": 27.7,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L14:connect+0.88",
+    "until": "L16e",
+    "lon": 124.0,
+    "lat": 11.0,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L14:connect+1.10",
+    "until": "L16e",
+    "lon": 141.0,
+    "lat": 38.3,
+    "label": "",
+    "color": "yellow"
+   },
+   {
+    "at": "L0:hit",
+    "until": "L4-0.1",
+    "lon": 37.0,
+    "lat": 37.55,
+    "label": "Quake zone",
+    "color": "red"
+   }
+  ],
+  "bars": [
+   {
+    "at": "L4",
+    "until": "L6-0.1",
+    "title": "Rescuers sent to Turkey, 2023",
+    "y": 600,
+    "lab_w": 470,
+    "rows": [
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 450,
+      "txt": "450",
+      "hl": true,
+      "at": "L4:israel"
+     },
+     {
+      "label": "UAE",
+      "flag": "AE",
+      "value": 134,
+      "txt": "134+",
+      "color": "#45A4DD",
+      "at": "L4:emirates"
+     },
+     {
+      "label": "Jordan",
+      "flag": "JO",
+      "value": 104,
+      "txt": "104",
+      "color": "#45A4DD",
+      "at": "L4:jordan"
+     },
+     {
+      "label": "Lebanon",
+      "flag": "LB",
+      "value": 40,
+      "txt": "40",
+      "color": "#45A4DD",
+      "at": "L4:lebanon"
+     },
+     {
+      "label": "Egypt",
+      "flag": "EG",
+      "value": 0,
+      "txt": "no data",
+      "color": "#5B6478",
+      "at": "L5:egypt"
+     },
+     {
+      "label": "Saudi Arabia",
+      "flag": "SA",
+      "value": 0,
+      "txt": "no data",
+      "color": "#5B6478",
+      "at": "L5:saudi"
+     },
+     {
+      "label": "Iran",
+      "flag": "IR",
+      "value": 0,
+      "txt": "no data",
+      "color": "#5B6478",
+      "at": "L5:iran"
+     },
+     {
+      "label": "Syria",
+      "flag": "SY",
+      "value": 0,
+      "txt": "hit too",
+      "color": "#5B6478",
+      "at": "L5:published"
+     }
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.1",
+    "title": "Total sent, world",
+    "y": 600,
+    "lab_w": 470,
+    "rows": [
+     {
+      "label": "Azerbaijan",
+      "flag": "AZ",
+      "value": 725,
+      "txt": "725",
+      "color": "#45A4DD",
+      "at": "L6:azerbaijan"
+     },
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 450,
+      "txt": "450",
+      "hl": true,
+      "at": "L6:azerbaijan+0.3"
+     },
+     {
+      "label": "USA",
+      "flag": "US",
+      "value": 200,
+      "txt": "~200",
+      "color": "#45A4DD",
+      "at": "L6:us"
+     },
+     {
+      "label": "France",
+      "flag": "FR",
+      "value": 139,
+      "txt": "139",
+      "color": "#45A4DD",
+      "at": "L6:us+0.2"
+     },
+     {
+      "label": "Germany",
+      "flag": "DE",
+      "value": 90,
+      "txt": "90",
+      "color": "#45A4DD",
+      "at": "L6:us+0.35"
+     },
+     {
+      "label": "UK",
+      "flag": "GB",
+      "value": 77,
+      "txt": "77",
+      "color": "#45A4DD",
+      "at": "L6:us+0.5"
+     },
+     {
+      "label": "Malta",
+      "flag": "MT",
+      "value": 32,
+      "txt": "32",
+      "color": "#45A4DD",
+      "at": "L6:us+0.65"
+     }
+    ]
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.1",
+    "title": "Per million people",
+    "y": 600,
+    "lab_w": 470,
+    "rows": [
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 46,
+      "txt": "46",
+      "hl": true,
+      "at": "L7:israel"
+     },
+     {
+      "label": "UAE",
+      "flag": "AE",
+      "value": 14,
+      "txt": "14+",
+      "color": "#45A4DD",
+      "at": "L7:emirates"
+     },
+     {
+      "label": "Jordan",
+      "flag": "JO",
+      "value": 9.1,
+      "txt": "9.1",
+      "color": "#45A4DD",
+      "at": "L7:jordan"
+     },
+     {
+      "label": "Lebanon",
+      "flag": "LB",
+      "value": 7.5,
+      "txt": "7.5",
+      "color": "#45A4DD",
+      "at": "L7:jordan+0.3"
+     },
+     {
+      "label": "Egypt",
+      "flag": "EG",
+      "value": 0,
+      "txt": "no data",
+      "color": "#5B6478",
+      "at": "L7:jordan+0.45"
+     },
+     {
+      "label": "Saudi Arabia",
+      "flag": "SA",
+      "value": 0,
+      "txt": "no data",
+      "color": "#5B6478",
+      "at": "L7:jordan+0.6"
+     },
+     {
+      "label": "Iran",
+      "flag": "IR",
+      "value": 0,
+      "txt": "no data",
+      "color": "#5B6478",
+      "at": "L7:jordan+0.75"
+     },
+     {
+      "label": "Syria",
+      "flag": "SY",
+      "value": 0,
+      "txt": "hit too",
+      "color": "#5B6478",
+      "at": "L7:jordan+0.9"
+     }
+    ]
+   },
+   {
+    "at": "L8",
+    "until": "L10-0.1",
+    "title": "Per million people, world",
+    "y": 600,
+    "lab_w": 470,
+    "rows": [
+     {
+      "label": "Azerbaijan",
+      "flag": "AZ",
+      "value": 72,
+      "txt": "72",
+      "color": "#45A4DD",
+      "at": "L9:azerbaijan"
+     },
+     {
+      "label": "Malta",
+      "flag": "MT",
+      "value": 59,
+      "txt": "59",
+      "color": "#45A4DD",
+      "at": "L9:malta"
+     },
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 46,
+      "txt": "46",
+      "hl": true,
+      "at": "L8"
+     },
+     {
+      "label": "France",
+      "flag": "FR",
+      "value": 2.0,
+      "txt": "2.0",
+      "color": "#45A4DD",
+      "at": "L8+0.2"
+     },
+     {
+      "label": "UK",
+      "flag": "GB",
+      "value": 1.1,
+      "txt": "1.1",
+      "color": "#45A4DD",
+      "at": "L8+0.35"
+     },
+     {
+      "label": "Germany",
+      "flag": "DE",
+      "value": 1.1,
+      "txt": "1.1",
+      "color": "#45A4DD",
+      "at": "L8+0.5"
+     },
+     {
+      "label": "USA",
+      "flag": "US",
+      "value": 0.6,
+      "txt": "0.6",
+      "color": "#45A4DD",
+      "at": "L8:us"
+     }
+    ]
+   }
+  ],
+  "counter": [
+   {
+    "label": "Foreign rescuers in Turkey",
+    "at": "L1",
+    "until": "L2-0.1",
+    "y": 1290,
+    "steps": [
+     {
+      "at": "L1:over",
+      "value": 11488,
+      "src": "from 90 countries"
+     }
+    ]
+   },
+   {
+    "label": "Israel sent",
+    "at": "L2",
+    "until": "L4-0.1",
+    "y": 1330,
+    "steps": [
+     {
+      "at": "L2:israel",
+      "value": 450,
+      "src": "rescue teams + field hospital"
+     },
+     {
+      "at": "L3:pulled",
+      "text": "19 pulled out",
+      "src": "from the rubble"
+     }
+    ]
+   },
+   {
+    "label": "Israeli army aid missions abroad",
+    "at": "L10:lists",
+    "until": "L11-0.1",
+    "y": 1500,
+    "steps": [
+     {
+      "at": "L10:thirty",
+      "value": 37,
+      "src": "since 1953"
+     }
+    ]
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L8:seventy",
+    "until": "L9-0.1",
+    "text": "*77x* per person: Israel vs the US",
+    "y": 1440,
+    "size": 64,
+    "pill": "#163261"
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.1",
+    "text": "Israel is *not* number one",
+    "y": 1440,
+    "size": 64,
+    "pill": "#E5484D"
+   },
+   {
+    "at": "L11",
+    "until": "L12-0.1",
+    "text": "World Health Organization:|first *Type 3* field hospital",
+    "y": 470,
+    "size": 56
+   },
+   {
+    "at": "L13",
+    "until": "L14",
+    "text": "Kindness, diplomacy, or *both?*",
+    "y": 1330,
+    "size": 64
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L1"
+    ],
+    [
+     "L17",
+     "END"
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/rescue_missions_per_capita/rmp_hatay.jpg",
+    "at": "L1",
+    "until": "L2-0.1",
+    "credit": "Hatay, Turkey, 2023: UK FCDO, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.68,
+     1.0,
+     0.5,
+     0.64,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/rescue_missions_per_capita/rmp_hfc_drill.jpg",
+    "at": "L2:rescue",
+    "until": "L4-0.1",
+    "credit": "Israeli army rescue unit, drill 2011: IDF, CC BY-SA 2.0",
+    "kb": [
+     0.45,
+     0.45,
+     1.0,
+     0.45,
+     0.42,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/rescue_missions_per_capita/rmp_haiti_build.jpg",
+    "at": "L11",
+    "until": "L12-0.1",
+    "credit": "Israeli field hospital, Haiti 2010: IDF, CC BY 2.0",
+    "kb": [
+     0.55,
+     0.62,
+     1.0,
+     0.6,
+     0.62,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/rescue_missions_per_capita/rmp_haiti_brief.jpg",
+    "at": "L12",
+    "until": "L13-0.1",
+    "credit": "Israeli aid team, Haiti 2010: IDF, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/rescue_missions_per_capita/rmp_dogs.jpg",
+    "at": "L13",
+    "until": "L14-0.1",
+    "credit": "Rescue dogs leaving for Haiti, 2010: IDF, CC BY 2.0",
+    "kb": [
+     0.55,
+     0.6,
+     1.0,
+     0.58,
+     0.6,
+     1.12
+    ]
+   }
+  ],
+  "photo_box": [
+   60,
+   560,
+   960,
+   500,
+   28
+  ]
+ },
+ "sources": [
+  {
+   "label": "Turkish disaster agency (AFAD) via Türkiye Today",
+   "year": 2023,
+   "at": "L0",
+   "until": "L2-0.1"
+  },
+  {
+   "label": "Israel Foreign Ministry 2023; IDF",
+   "year": 2025,
+   "at": "L2",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "UAE WAM, Gulf Today; Jordan, Lebanon govts",
+   "year": 2023,
+   "at": "L4",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "Daily Sabah; USAID; FR, DE, UK, MT govts",
+   "year": 2023,
+   "at": "L6",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "Our math; population: World Bank",
+   "year": 2023,
+   "at": "L7",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "IDF humanitarian missions list",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11-0.1"
+  },
+  {
+   "label": "Israel Foreign Ministry on WHO rating",
+   "year": 2016,
+   "at": "L11",
+   "until": "L12-0.1"
+  },
+  {
+   "label": "Middle East Monitor 2023; E. Zisser, Israel Hayom",
+   "year": 2023,
+   "at": "L12",
+   "until": "L13"
+  }
+ ],
+ "end": {
+  "at": "L12",
+  "until": "L12e",
+  "balance": "Critics call it *PR.* It also warmed ties with Turkey.",
+  "y": 1330
+ },
+ "caption_en": "Why would a tiny country send 450 rescuers? 🚑\n\nTurkey, Feb 2023. Rescue and medical teams sent (highest figure each government or major media reported):\n🇦🇿 Azerbaijan 725\n🇮🇱 Israel 450\n🇺🇸 USA about 200\n🇫🇷 France 139\n🇦🇪 United Arab Emirates 134 (+ a field hospital, size not published)\n🇯🇴 Jordan 104\n🇩🇪 Germany 90\n🇬🇧 UK 77\n🇱🇧 Lebanon 40\n🇲🇹 Malta 32\nEgypt, Saudi Arabia, Iran: help sent, no team size published. Syria was hit by the same quake.\n\nPer million people: Azerbaijan 72, Malta 59, Israel 46, UAE 14, Jordan 9.1, Lebanon 7.5, France 2.0, UK 1.1, Germany 1.1, USA 0.6.\nSo Israel is 3rd per person, not 1st. Not counted: volunteer groups, airlift crews, Spain's navy group (size not published). Northern Cyprus, recognised only by Turkey, sent 59.\n\nIsrael's army lists 37 aid missions abroad since 1953: Haiti 2010, Japan 2011, the Philippines 2013, Nepal 2015, Mexico 2017. In 2016 the World Health Organization called its field hospital the first at its top level (Type 3).\n\nFair: critics called the Turkey mission PR. It also helped warm Israel and Turkey's ties.\n\nKindness, smart diplomacy, or both?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: Israel Foreign Ministry 2023, 2016; IDF 2025; Turkey's disaster agency (AFAD) via Türkiye Today; Daily Sabah 2023; Gulf Today 2023; USAID 2023; Middle East Monitor 2023; Israel Hayom 2023; World Bank 2023. Photos: UK Foreign Office, CC BY 2.0; IDF, CC BY 2.0 and CC BY-SA 2.0. Made with AI tools.",
+ "caption_he": "למה מדינה קטנה שולחת 450 מחלצים?\nטורקיה, פברואר 2023: אזרבייג'ן 725, ישראל 450, ארה\"ב כ־200, צרפת 139, איחוד האמירויות 134, ירדן 104. מצרים, סעודיה, איראן: לא פורסם גודל צוות.\nלכל מיליון תושבים: אזרבייג'ן 72, מלטה 59, ישראל 46, ארה\"ב 0.6. ישראל שלישית, לא ראשונה.\nצה\"ל מונה 37 משלחות סיוע מאז 1953: האיטי, יפן, נפאל, מקסיקו.\nהוגנות: מבקרים קראו לזה יחסי ציבור. זה גם עזר לחמם את היחסים עם טורקיה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Turkey",
+  "#SearchAndRescue"
+ ],
+ "cover": {
+  "t": 0.5,
+  "big": "450",
+  "text": "Tiny country.|Why *450* rescuers?"
+ }
+}
