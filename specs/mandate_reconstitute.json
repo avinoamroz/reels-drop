@@ -1,0 +1,341 @@
+{
+ "id": "mandate_reconstitute",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "*1922.* One word:|*Reconstitute.*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 15
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "subs_replace": {
+  "U.N.": "UN"
+ },
+ "lines": [
+  {
+   "say": "In 1922, the world wrote one word about the Jewish home: reconstitute.",
+   "gap": 0.15
+  },
+  {
+   "say": "You reconstitute orange juice. You don't invent it. You bring back what was there.",
+   "screen": "Reconstitute: bring back *what was there*"
+  },
+  {
+   "say": "So the League of Nations, the world body back then, did not create a Jewish home. It said the home was coming back.",
+   "screen": "Not created. *Coming back.*"
+  },
+  {
+   "say": "Then it handed Britain a to do list."
+  },
+  {
+   "say": "Secure the home. Recognise a Jewish agency. Help Jews immigrate, and settle the land."
+  },
+  {
+   "say": "So what did Britain do? In 1922, it split off Transjordan, about 77% of the land, and switched the Jewish home rules off there.",
+   "screen": "*1922:* Transjordan split off"
+  },
+  {
+   "say": "Jews came anyway. About 84,000 in 1922. 608,000 by 1946."
+  },
+  {
+   "say": "Then, in 1939, as Jews ran from the Nazis, Britain's White Paper capped them: 75,000 in five years.",
+   "screen": "*May 1939:* the White Paper"
+  },
+  {
+   "say": "In 1947, the United Nations voted 33 to 13 to split the land.",
+   "screen": "*1947:* UN vote, *33 to 13*"
+  },
+  {
+   "say": "And in 1948, Israel's Declaration of Independence cited the Mandate: the right to rebuild the Jewish National Home.",
+   "screen": "*14 May 1948:* Israel"
+  },
+  {
+   "say": "Arab leaders rejected the Jewish home from day one. To them, Britain broke a promise it made to them."
+  },
+  {
+   "say": "Rebuilt home, or broken promise? Tell me below.",
+   "screen": "Rebuilt home, or *broken promise?*"
+  },
+  {
+   "say": "The Mandate is one dot. 1948 is another. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*"
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So: reconstitute.",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "cut": 0.22,
+  "hook_y": 215,
+  "title_y": 250,
+  "photos": [
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_map0.jpg",
+    "at": 0.0,
+    "dim": 0.0,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "credit": "Map: today's borders; yellow line: Mandate area, 1922"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_league1.jpg",
+    "at": "L2",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "credit": "League of Nations, 1920: public domain"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_samuel.jpg",
+    "at": "L3",
+    "dim": 0.3,
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "credit": "British High Commissioner in Jaffa, 1920: American Colony, public domain"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_map1.jpg",
+    "at": "L5",
+    "dim": 0.0,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "credit": "Map: Jordan today; share of the Mandate area (Israel MFA)"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_imm.jpg",
+    "at": "L6",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "credit": "Tel Aviv Port, 1938: Zoltan Kluger, public domain"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_wp2.jpg",
+    "at": "L7",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "credit": "White Paper protest, Jerusalem, May 1939: American Colony, public domain"
+   },
+   {
+    "file": "templates/photos/europe_jews_map_v2c_r2/bI_ej_exodus47.jpg",
+    "at": "L8",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "credit": "Exodus 1947 in Haifa: Hans Pinn, public domain"
+   },
+   {
+    "file": "templates/photos/n8/n8_dec_bg.jpg",
+    "at": "L9",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "credit": "Tel Aviv, 14 May 1948: Rudi Weissenstein, public domain"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_wp1.jpg",
+    "at": "L10",
+    "dim": 0.35,
+    "gray": true,
+    "kb": [
+     0.5,
+     0.5,
+     1.05,
+     0.5,
+     0.5,
+     1.15
+    ],
+    "credit": "Jerusalem, 1939: Matson Collection, public domain"
+   },
+   {
+    "file": "templates/photos/mandate_reconstitute/mr_map0b.jpg",
+    "at": "L11",
+    "dim": 0.0,
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "credit": "Map: today's borders; yellow line: Mandate area, 1922"
+   }
+  ],
+  "quote": [
+   {
+    "at": "L2:league",
+    "until": "L3-0.1",
+    "text": "recognition has thereby been given to the *historical connection* of the Jewish people with Palestine and to the grounds for *reconstituting* their national home",
+    "who": "Mandate for Palestine, preamble, 24 July 1922",
+    "size": 58,
+    "y": 980
+   },
+   {
+    "at": "L9:cited",
+    "until": "L10-0.1",
+    "text": "the right of the Jewish people to *rebuild* its National Home",
+    "who": "Israel's Declaration of Independence, 1948",
+    "y": 980
+   }
+  ],
+  "math": [
+   {
+    "at": "L3",
+    "until": "L5-0.1",
+    "title": "The Mandate tells *Britain*:",
+    "rows": [
+     "Art. 2: secure the Jewish national home",
+     "Art. 4: recognise a Jewish agency",
+     "Art. 6: facilitate Jewish immigration",
+     "Art. 6: close settlement by Jews on the land"
+    ],
+    "y": 960
+   }
+  ],
+  "big": [
+   {
+    "at": "L6:about",
+    "until": "L7-0.1",
+    "value": 608000,
+    "from": 84000,
+    "sub": "Jews in the land, 1922 to 1946",
+    "y": 960
+   },
+   {
+    "at": "L7:capped",
+    "until": "L8-0.1",
+    "value": 75000,
+    "from": 0,
+    "sub": "Jewish immigrants allowed in 5 years",
+    "y": 960
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Mandate for Palestine, League of Nations",
+   "year": 1922,
+   "at": "L2",
+   "until": "L3-0.1"
+  },
+  {
+   "label": "Mandate for Palestine, Art. 2, 4, 6",
+   "year": 1922,
+   "at": "L3",
+   "until": "L5-0.1"
+  },
+  {
+   "label": "Art. 25; League Council, 16 Sep 1922; area: Israel MFA",
+   "at": "L5",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "Census of 1922; UN study, 1978",
+   "at": "L6",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "British White Paper, May 1939; UN study, 1978",
+   "at": "L7",
+   "until": "L8-0.1"
+  },
+  {
+   "label": "UN General Assembly Res. 181, 29 Nov",
+   "year": 1947,
+   "at": "L8",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "Declaration of Independence, 14 May",
+   "year": 1948,
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "UN study 1978; McMahon letters, 1915 to 1916",
+   "at": "L10",
+   "until": "L11-0.1"
+  }
+ ],
+ "end": {
+  "at": "L10",
+  "until": "L11-0.05",
+  "balance": "Arab leaders: a *broken British promise*",
+  "y": 1000
+ },
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#History"
+ ],
+ "cover": {
+  "t": 0.6,
+  "big": "1922",
+  "text": "*One word* the world|wrote about the Jews"
+ },
+ "caption_en": "One word from 1922 says more than any speech. 📜\n\n24 July 1922: the League of Nations approves the Mandate for Palestine, giving recognition \"to the historical connection of the Jewish people with Palestine and to the grounds for reconstituting their national home in that country.\" You can only bring back what was there.\n\nBritain must secure the national home (Art. 2), recognise a Jewish agency (Art. 4), facilitate Jewish immigration and close settlement on the land (Art. 6).\n🗺️ 1922: Transjordan, about 77% of the area, is split off; Art. 25 switches the Jewish home articles off there.\n👥 Jews: about 84,000 (1922 census), 608,000 by 1946.\n🚫 May 1939: the White Paper caps Jewish immigration at 75,000 over five years, as Jews flee the Nazis.\n🗳️ 1947: the UN, the United Nations, votes 33 to 13 for partition.\n🇮🇱 1948: Israel's Declaration cites the Mandate and \"the right of the Jewish people to rebuild its National Home\".\n\nFair: Arab leaders rejected the Jewish home from the start and saw a broken British promise (McMahon letters, 1915 to 1916).\n\nRebuilt home, or broken promise? Tell me below.\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: Mandate text (Avalon, Yale); League Council 1922; Israel MFA; 1922 census; UN study 1978; UNGA Res. 181; Declaration 1948. Photos, public domain: League of Nations; American Colony; Matson Collection; Zoltan Kluger; Hans Pinn; Rudi Weissenstein. Made with AI tools.",
+ "caption_he": "מילה אחת מ־1922.\nב־1922 אישר חבר הלאומים את כתב המנדט, שהכיר בקשר ההיסטורי של העם היהודי לארץ וביסוד להקים מחדש את ביתו הלאומי. מחדש: מחזירים רק משהו שכבר היה.\nב־1922 הופרד עבר הירדן, כ־77% מהשטח. יהודים בארץ: כ־84,000 ב־1922, 608,000 ב־1946. ב־1939 הספר הלבן הגביל את העלייה ל־75,000 בחמש שנים. ב־1947 האו\"ם הצביע 33 מול 13, וב־1948 מגילת העצמאות הזכירה את \"זכות העם היהודי להקים מחדש את ביתו הלאומי\".\nהוגנות: המנהיגים הערבים דחו את הבית הלאומי מההתחלה וראו בו הבטחה בריטית שהופרה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}
