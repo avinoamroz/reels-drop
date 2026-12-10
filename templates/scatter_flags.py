@@ -53,6 +53,13 @@ def round_flag(code, D=128):
     SY drawn by hand as the current Syrian flag (green, white, black, three red stars)."""
     code = code.upper()
     if code in _FL: return _FL[code]
+    if code == "GREY":
+        # territory, not a state (Noam 10 Dec 04:36): plain slate disc with a white ring, no flag
+        yy, xx = np.mgrid[0:D, 0:D]; r = np.sqrt((xx - D / 2 + .5) ** 2 + (yy - D / 2 + .5) ** 2)
+        a = np.zeros((D, D, 4), np.float32); a[..., 0:3] = (120, 132, 150)
+        ring = (r > D / 2 - 12) & (r <= D / 2 - 1); a[ring, 0:3] = 255
+        a[..., 3] = 255 * np.clip(D / 2 - 1 - r, 0, 1)
+        _FL[code] = a.astype(np.uint8); return _FL[code]
     if code == "SY":
         import cairo
         sf = cairo.ImageSurface(cairo.FORMAT_ARGB32, D, D); c = cairo.Context(sf)
