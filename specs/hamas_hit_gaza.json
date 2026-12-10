@@ -41,11 +41,7 @@
    "say": "Six. The war HAMAS started: 8 in 10 buildings in Gaza damaged, the UN says."
   },
   {
-   "say": "Yes, Israel's strikes killed far more Gazans. This is the part nobody counts.",
-   "screen": "Who should count the *misfires?*",
-   "screen_icon": "💬",
-   "at": "L9:this",
-   "until": "L10-0.05"
+   "say": "Yes, Israel's strikes killed far more Gazans. This is the part nobody counts."
   },
   {
    "say": "Misfires are one dot. Here we connect the dots, so you can be Israel's best advocate.",
@@ -75,20 +71,20 @@
    {
     "at": "L2-0.2",
     "view": [
-     34.4,
+     34.39,
      31.4,
-     0.75,
-     1000
+     0.62,
+     640
     ],
     "dur": 1.2
    },
    {
     "at": "L8-0.2",
     "view": [
-     34.45,
-     31.42,
-     1.1,
-     1000
+     34.4,
+     31.4,
+     0.75,
+     640
     ],
     "dur": 1.0
    },
@@ -276,8 +272,6 @@
      ]
     ],
     "draw": 1.0,
-    "emo": "🚀",
-    "label": "Tel Aviv",
     "label_at": [
      34.95,
      32.12
@@ -376,6 +370,36 @@
      33.95,
      31.4
     ]
+   },
+   {
+    "at": "L10:connect",
+    "until": "L13-0.3",
+    "kind": "line",
+    "color": "sky",
+    "width": 7,
+    "path": [
+     [
+      34.284,
+      31.224
+     ],
+     [
+      34.39,
+      31.35
+     ],
+     [
+      34.462,
+      31.505
+     ],
+     [
+      34.485,
+      31.532
+     ],
+     [
+      34.54,
+      31.56
+     ]
+    ],
+    "draw": 1.2
    }
   ],
   "pins": [
@@ -513,6 +537,14 @@
   ],
   "overlays": [
    {
+    "at": "L9",
+    "until": "L9:this",
+    "text": "Israel's strikes killed *far more* Gazans",
+    "y": 760,
+    "size": 64,
+    "pill": "#163261"
+   },
+   {
     "at": "L0+0.4",
     "until": "L1-0.1",
     "text": "Rockets fired from Gaza",
@@ -520,12 +552,12 @@
     "size": 56
    },
    {
-    "at": "L9",
-    "until": "L9:this",
-    "text": "Israel's strikes killed *far more* Gazans",
-    "y": 760,
+    "at": "L9:this",
+    "until": "L11",
+    "text": "Who should count the *misfires?*",
+    "y": 1180,
     "size": 64,
-    "pill": "#163261"
+    "pill": "#45A4DD"
    }
   ],
   "brand": {
@@ -549,11 +581,11 @@
     "credit": "Rocket launched from Gaza, 2012: IDF, Dima Vazinovich, CC BY-SA 3.0",
     "kb": [
      0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.45,
-     1.15
+     0.6,
+     1.25,
+     0.48,
+     0.62,
+     1.45
     ]
    },
    {
@@ -605,6 +637,12 @@
    960,
    500,
    28
+  ],
+  "dim": [
+   {
+    "at": "L1",
+    "until": "L2-0.1"
+   }
   ]
  },
  "sources": [
