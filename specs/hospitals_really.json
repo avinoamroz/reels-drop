@@ -1,0 +1,363 @@
+{
+ "id": "hospitals_really",
+ "account": "noamroz__",
+ "template": "claim_split",
+ "hook": "Israel bombs *hospitals?*|*471* dead? Really?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.14,
+  "gap": 0.1,
+  "maxpause": 0.18
+ },
+ "lines": [
+  {
+   "say": "Israel bombs hospitals? Really? Let's check.",
+   "gap": 0.25
+  },
+  {
+   "say": "Al-Ahli hospital, Gaza, in October 2023. Within an hour, HAMAS's health ministry blamed Israel. 471 dead, it said."
+  },
+  {
+   "say": "American intelligence: probably 100 to 300 dead, and most likely a rocket fired from inside Gaza. France and Britain agreed."
+  },
+  {
+   "say": "Human Rights Watch: likely a misfired rocket. And it hit the car park, not the building."
+  },
+  {
+   "say": "Then Al-Shifa, Gaza's biggest hospital. Israel said HAMAS ran a command center under it. HAMAS denied it."
+  },
+  {
+   "say": "Israel showed a tunnel, 55 meters long. The White House said HAMAS used the hospital for command and control."
+  },
+  {
+   "say": "In March 2024, a second raid. Israel's army says it killed over 200 fighters there. The World Health Organization: the hospital was left in ruins."
+  },
+  {
+   "say": "So yes, Israel did strike hospitals in Gaza. It says HAMAS used them."
+  },
+  {
+   "say": "The Geneva Conventions: a hospital used for acts harmful to the enemy can lose its protection, but only after a warning."
+  },
+  {
+   "say": "The WHO counts over a thousand attacks on health care in Gaza. Critics say the warnings were not enough."
+  },
+  {
+   "say": "My take: the first story the world heard was wrong. Check before you share."
+  },
+  {
+   "say": "Hospitals are one dot. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, does Israel bomb hospitals?"
+  }
+ ],
+ "data": {
+  "brand": "Israel Facts",
+  "scenes": [
+   {
+    "kind": "claim",
+    "at": 0.0,
+    "label": "THE CLAIM",
+    "label2": "THE EVIDENCE",
+    "teaser": {
+     "from": 0,
+     "value": 471,
+     "dec": 0,
+     "dur": 1.1,
+     "delay": 0.15,
+     "sub": "dead, HAMAS's ministry said (2023)"
+    },
+    "stamp": {
+     "text": "LET'S CHECK",
+     "at": "L0:let's"
+    }
+   },
+   {
+    "kind": "card",
+    "at": "L1",
+    "emo": "🏥",
+    "title": "Al-Ahli hospital: *471* dead?",
+    "sub": "Blamed on Israel within an hour"
+   },
+   {
+    "kind": "split",
+    "at": "L2",
+    "title": "Dead: *the claim* vs US estimate",
+    "unit": "Al-Ahli blast, 17 Oct 2023",
+    "vmax": 480,
+    "left": {
+     "label": "HAMAS's ministry",
+     "emo": "📢",
+     "value": 471,
+     "dec": 0,
+     "sub": "claimed",
+     "at": "L2"
+    },
+    "right": {
+     "label": "US intelligence",
+     "flag": "US",
+     "value": 300,
+     "txt": "100 to 300",
+     "sub": "low end likely",
+     "at": "L2:probably"
+    },
+    "punch": {
+     "txt": "Rocket from *inside Gaza*",
+     "sub": "US, France, UK: most likely",
+     "at": "L2:rocket"
+    }
+   },
+   {
+    "kind": "card",
+    "at": "L3",
+    "emo": "🔍",
+    "title": "Likely a *misfired rocket.* It hit the *car park.*",
+    "sub": "Not the hospital building",
+    "photo": {
+     "file": "photos/hh_rocket5.jpg",
+     "credit": "Rocket launched from Gaza, 2012: IDF, Dima Vazinovich, CC BY-SA 3.0",
+     "dim": 0.55,
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.5,
+      0.45,
+      1.12
+     ]
+    }
+   },
+   {
+    "kind": "photo",
+    "at": "L4",
+    "file": "photos/hr_shifa1.jpg",
+    "credit": "Al-Shifa, 2025: Jaber Jehad Badwan, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.48,
+     1.16
+    ],
+    "dim": 0.35,
+    "year": "Nov 2023",
+    "title": "Al-Shifa: HAMAS *command center?*",
+    "sub": "Israel: yes. HAMAS: no."
+   },
+   {
+    "kind": "card",
+    "at": "L5",
+    "emo": "🕳️",
+    "title": "A *55 m* tunnel under the hospital",
+    "sub": "Shown by Israel's army, Nov 2023"
+   },
+   {
+    "kind": "card",
+    "at": "L5:white",
+    "emo": "🇺🇸",
+    "title": "White House: HAMAS used it for *command and control*",
+    "sub": "John Kirby, 14 Nov 2023"
+   },
+   {
+    "kind": "photo",
+    "at": "L6",
+    "file": "photos/hr_shifa3.jpg",
+    "credit": "Al-Shifa raid, 1 Apr 2024: IDF Spokesperson's Unit, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.12,
+     0.5,
+     0.5,
+     1.25
+    ],
+    "dim": 0.4,
+    "year": "Mar 2024",
+    "title": "Raid two: *200+* fighters killed",
+    "sub": "Israel's army claim"
+   },
+   {
+    "kind": "card",
+    "at": "L6:world",
+    "emo": "🏥",
+    "title": "WHO: the hospital left *in ruins*",
+    "sub": "WHO mission, April 2024",
+    "photo": {
+     "file": "photos/hr_who.jpg",
+     "credit": "WHO headquarters, Geneva: Yann Forget, CC BY-SA 3.0",
+     "dim": 0.6,
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.5,
+      0.5,
+      1.1
+     ]
+    }
+   },
+   {
+    "kind": "card",
+    "at": "L7",
+    "emo": "✅",
+    "title": "Yes, Israel *did* strike hospitals",
+    "sub": "Its reason: HAMAS used them"
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "emo": "⚖️",
+    "title": "Protection ends for *\"acts harmful to the enemy\"*",
+    "sub": "only after a warning with a time limit"
+   },
+   {
+    "kind": "verdict",
+    "at": "L9",
+    "label": "THE CRITICS",
+    "claim": "The warnings were *not enough*",
+    "strike": false,
+    "big": {
+     "value": 1056,
+     "from": 0,
+     "dec": 0,
+     "sub": "attacks on health care in Gaza (WHO)"
+    },
+    "label2": "THE COUNT"
+   },
+   {
+    "kind": "card",
+    "at": "L10",
+    "emo": "💬",
+    "title": "*My take:* the first story was wrong",
+    "sub": "Check before you share"
+   },
+   {
+    "kind": "card",
+    "at": "L10:check",
+    "emo": "❓",
+    "title": "When should a hospital *lose* its protection?",
+    "sub": "Tell me in the comments"
+   },
+   {
+    "kind": "dots",
+    "at": "L11",
+    "text_at": "L11:here",
+    "dots": [
+     {
+      "label": "471?",
+      "at": "L11:hospitals"
+     },
+     {
+      "label": "Misfire",
+      "at": "L11:are"
+     },
+     {
+      "label": "Car park",
+      "at": "L11:one"
+     },
+     {
+      "label": "55 m",
+      "at": "L11:dot"
+     },
+     {
+      "label": "200+",
+      "at": "L11:here"
+     },
+     {
+      "label": "1,056",
+      "at": "L11:connect"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "follow": "Follow *@noamroz__*"
+   },
+   {
+    "kind": "claim",
+    "at": "L14",
+    "label": "THE CLAIM",
+    "label2": "THE EVIDENCE",
+    "teaser": {
+     "from": 471,
+     "value": 471,
+     "dec": 0,
+     "dur": 0.1,
+     "delay": 0.0,
+     "sub": ""
+    }
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Gaza Health Ministry figure",
+   "year": 2023,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "US intelligence (ODNI); French military intelligence; UK PM",
+   "year": 2023,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Human Rights Watch, 26 Nov; AP video analysis",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Israel Defense Forces (IDF); NPR",
+   "year": 2023,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "IDF video, 19 Nov; White House, John Kirby",
+   "year": 2023,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "IDF spokesman via NPR; WHO mission report, 6 Apr",
+   "year": 2024,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Geneva Conventions I Art. 19, 21; IV Art. 18, 19 (ICRC)",
+   "year": 1949,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "WHO via UN OCHA, since Oct 2023",
+   "year": 2026,
+   "at": "L9",
+   "until": "L10"
+  }
+ ],
+ "caption_en": "The first story went round the world in an hour. The evidence took weeks. 🏥\n\n🏥 Al-Ahli, 17 Oct 2023: HAMAS's health ministry blamed Israel within the hour, then said 471 dead. US intelligence: Israel not responsible, probably 100 to 300 dead. France, UK: most likely a rocket fired from inside Gaza. Human Rights Watch (HRW) and AP: likely a misfired rocket, it hit the car park, not the building. HRW still asks for a full probe; Forensic Architecture disputes it.\n\n🕳️ Al-Shifa: Israel said HAMAS ran a command center under it; HAMAS denied it. The Israel Defense Forces (IDF) showed a 55 m tunnel (Nov 2023). White House (14 Nov 2023): HAMAS and Islamic Jihad used it to support military operations. March 2024 raid: over 200 fighters killed (IDF claim). WHO, Apr 2024: \"in ruins\".\n\n⚖️ So yes, Israel did strike hospitals in Gaza, saying HAMAS used them. Geneva Conventions (I Art. 19, 21; IV Art. 18, 19): protection ends only for \"acts harmful to the enemy\", after a warning with a time limit. WHO counts 1,056 attacks on health care in Gaza since Oct 2023. Critics say the warnings were not enough.\n\nMy take: the first story was wrong. Check before you share.\n\nWhen should a hospital lose its protection?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: IDF/D. Vazinovich, IDF Spokesperson's Unit, Y. Forget (CC BY-SA 3.0); J. J. Badwan (CC BY-SA 4.0). Made with AI tools.",
+ "caption_he": "\"ישראל מפציצה בתי חולים\"? בדקנו.\nאל-אהלי 2023: חמאס האשים את ישראל תוך שעה, 471 הרוגים לדבריו. ארה\"ב, צרפת ובריטניה: כנראה רקטה מתוך עזה, שפגעה בחניה.\nא-שיפא: ישראל חשפה מנהרה של 55 מטר, חמאס הכחיש, הבית הלבן גיבה את ישראל. ארגון הבריאות העולמי: בית החולים נותר הרוס.\nכן, ישראל תקפה בתי חולים, ולדבריה חמאס השתמש בהם. לפי אמנות ז'נבה ההגנה נפסקת רק אחרי אזהרה. המבקרים: זה לא הספיק.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#FactCheck"
+ ],
+ "cover": {
+  "t": 9.0,
+  "text": "Israel bombs *hospitals?*|Let's check.",
+  "big": "471?"
+ }
+}

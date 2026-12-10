@@ -1,0 +1,675 @@
+{
+ "id": "hamas_hit_gaza",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*1 in 5* rockets|hit Gaza",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.16,
+  "gap": 0.08,
+  "maxpause": 0.16
+ },
+ "lines": [
+  {
+   "say": "One in five rockets fired from Gaza landed in Gaza."
+  },
+  {
+   "say": "May 2023: 291 of 1,469, Israel's army says. The UN saw about the same in 2022."
+  },
+  {
+   "say": "In 2021: 680 of 4,360. About one in six."
+  },
+  {
+   "say": "So what did that fire hit at home? Let's count."
+  },
+  {
+   "say": "One. Al-Ahli hospital, in 2023: most likely a rocket from inside Gaza, US intelligence says."
+  },
+  {
+   "say": "Two. Jabalia, in August 2022: seven civilians killed. Amnesty: a misfired Palestinian rocket."
+  },
+  {
+   "say": "Three. In 2018, a Gaza rocket cut three power lines into Gaza. Tens of thousands of homes went dark."
+  },
+  {
+   "say": "Four. The Erez crossing, on October 7: HAMAS-led gunmen wrecked it. 18,000 Gazans had worked in Israel."
+  },
+  {
+   "say": "Five. Kerem Shalom, the aid crossing, in May 2024: HAMAS rockets killed four soldiers. It closed to aid."
+  },
+  {
+   "say": "Six. The war HAMAS started. The UN says 8 in 10 buildings in Gaza are damaged or destroyed."
+  },
+  {
+   "say": "Yes, Israel's strikes killed far more Gazans. This is the part nobody counts.",
+   "screen": "Who should count the *misfires?*",
+   "screen_icon": "💬",
+   "at": "L10:this",
+   "until": "L11-0.05"
+  },
+  {
+   "say": "Misfires are one dot. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "at": "L11",
+   "until": "L13-0.05"
+  },
+  {
+   "say": "Follow to connect the next dot."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, how many rockets landed in Gaza?"
+  }
+ ],
+ "data": {
+  "cam0": [
+   34.95,
+   31.7,
+   3.2
+  ],
+  "hook_y": 420,
+  "title_y": 330,
+  "cams": [
+   {
+    "at": "L3-0.2",
+    "view": [
+     34.4,
+     31.4,
+     0.75,
+     1000
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     34.45,
+     31.42,
+     1.1,
+     1000
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L14-0.3",
+    "view": [
+     34.95,
+     31.7,
+     3.2,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "names": [
+   {
+    "text": "Israel",
+    "lon": 34.95,
+    "lat": 31.05,
+    "size": 48,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.3,
+    "lat": 31.5,
+    "size": 48,
+    "dx": -40,
+    "at": -1,
+    "until": "L3-0.3"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.3,
+    "lat": 31.52,
+    "size": 44,
+    "dx": -60,
+    "at": "L14-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Egypt",
+    "lon": 34.0,
+    "lat": 30.85,
+    "size": 48,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 34.2,
+    "lat": 31.95,
+    "size": 40,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.22,
+    "lat": 32.1,
+    "size": 40,
+    "at": -1,
+    "until": "L3-0.3"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.22,
+    "lat": 32.1,
+    "size": 40,
+    "dy": 46,
+    "at": -1,
+    "until": "L3-0.3"
+   },
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.22,
+    "lat": 32.1,
+    "size": 40,
+    "at": "L14-0.3",
+    "until": "END"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.22,
+    "lat": 32.1,
+    "size": 40,
+    "dy": 46,
+    "at": "L14-0.3",
+    "until": "END"
+   },
+   {
+    "text": "Jordan",
+    "lon": 35.95,
+    "lat": 31.0,
+    "size": 44,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Lebanon",
+    "lon": 35.6,
+    "lat": 33.45,
+    "size": 44,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Syria",
+    "lon": 36.2,
+    "lat": 32.75,
+    "size": 44,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Dead Sea",
+    "lon": 35.48,
+    "lat": 31.45,
+    "size": 40,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Red Sea",
+    "lon": 34.95,
+    "lat": 29.4,
+    "size": 40,
+    "at": -1,
+    "until": "END"
+   },
+   {
+    "text": "Gaza Strip",
+    "lon": 34.3,
+    "lat": 31.47,
+    "size": 44,
+    "dx": -90,
+    "at": "L3-0.3",
+    "until": "L14-0.3"
+   },
+   {
+    "text": "Israel",
+    "lon": 34.62,
+    "lat": 31.3,
+    "size": 44,
+    "at": "L3-0.3",
+    "until": "L14-0.3"
+   },
+   {
+    "text": "Egypt",
+    "lon": 34.2,
+    "lat": 31.12,
+    "size": 44,
+    "at": "L3-0.3",
+    "until": "L14-0.3"
+   },
+   {
+    "text": "Mediterranean Sea",
+    "lon": 34.15,
+    "lat": 31.6,
+    "size": 40,
+    "at": "L3-0.3",
+    "until": "L14-0.3"
+   }
+  ],
+  "routes": [
+   {
+    "at": -1,
+    "until": "L3-0.3",
+    "kind": "line",
+    "color": "sky",
+    "width": 8,
+    "path": [
+     [
+      34.42,
+      31.45
+     ],
+     [
+      34.62,
+      31.72
+     ],
+     [
+      34.75,
+      32.06
+     ]
+    ],
+    "draw": 1.0
+   },
+   {
+    "at": -1,
+    "until": "L3-0.3",
+    "kind": "line",
+    "color": "sky",
+    "width": 8,
+    "path": [
+     [
+      34.38,
+      31.4
+     ],
+     [
+      34.5,
+      31.55
+     ],
+     [
+      34.6,
+      31.67
+     ]
+    ],
+    "draw": 0.9
+   },
+   {
+    "at": -1,
+    "until": "L3-0.3",
+    "kind": "line",
+    "color": "sky",
+    "width": 8,
+    "path": [
+     [
+      34.36,
+      31.35
+     ],
+     [
+      34.5,
+      31.45
+     ],
+     [
+      34.6,
+      31.52
+     ]
+    ],
+    "draw": 0.8
+   },
+   {
+    "at": -1,
+    "until": "L3-0.3",
+    "kind": "line",
+    "color": "sky",
+    "width": 8,
+    "path": [
+     [
+      34.32,
+      31.3
+     ],
+     [
+      34.55,
+      31.3
+     ],
+     [
+      34.79,
+      31.25
+     ]
+    ],
+    "draw": 1.0
+   },
+   {
+    "at": 0.2,
+    "until": "L3-0.3",
+    "kind": "line",
+    "color": "red",
+    "width": 10,
+    "path": [
+     [
+      34.3,
+      31.33
+     ],
+     [
+      34.36,
+      31.42
+     ],
+     [
+      34.41,
+      31.47
+     ]
+    ],
+    "draw": 0.9,
+    "emo": "💥",
+    "label": "1 in 5",
+    "label_at": [
+     34.05,
+     31.42
+    ]
+   }
+  ],
+  "pins": [
+   {
+    "at": "L4:al",
+    "until": "L14-0.3",
+    "lon": 34.462,
+    "lat": 31.505,
+    "label": "1 Al-Ahli",
+    "color": "red"
+   },
+   {
+    "at": "L5:jabalia",
+    "until": "L14-0.3",
+    "lon": 34.485,
+    "lat": 31.532,
+    "label": "2 Jabalia",
+    "color": "red"
+   },
+   {
+    "at": "L6:cut",
+    "until": "L14-0.3",
+    "lon": 34.39,
+    "lat": 31.35,
+    "label": "3 Power lines",
+    "color": "red"
+   },
+   {
+    "at": "L7:erez",
+    "until": "L14-0.3",
+    "lon": 34.54,
+    "lat": 31.56,
+    "label": "4 Erez",
+    "color": "red"
+   },
+   {
+    "at": "L8:kerem",
+    "until": "L14-0.3",
+    "lon": 34.284,
+    "lat": 31.224,
+    "label": "5 Kerem Shalom",
+    "color": "red"
+   }
+  ],
+  "bars": [
+   {
+    "at": "L1",
+    "until": "L3-0.1",
+    "title": "Rockets that landed in Gaza",
+    "y": 700,
+    "lab_w": 300,
+    "vmax": 25,
+    "rows": [
+     {
+      "label": "May 2021",
+      "emo": "🚀",
+      "value": 15.6,
+      "txt": "680 of 4,360",
+      "color": "#E5484D",
+      "at": "L2:in"
+     },
+     {
+      "label": "Aug 2022",
+      "emo": "🚀",
+      "value": 18.2,
+      "txt": "about 1 in 5",
+      "color": "#E5484D",
+      "at": "L1:UN"
+     },
+     {
+      "label": "May 2023",
+      "emo": "🚀",
+      "value": 19.8,
+      "txt": "291 of 1,469",
+      "color": "#E5484D",
+      "at": "L1:291"
+     }
+    ]
+   }
+  ],
+  "counter": [
+   {
+    "label": "Hit by their own fire",
+    "at": "L3:count",
+    "until": "L10-0.1",
+    "y": 1240,
+    "steps": [
+     {
+      "at": "L3:count",
+      "value": 0
+     },
+     {
+      "at": "L4:one",
+      "value": 1,
+      "src": "Al-Ahli hospital car park, 2023"
+     },
+     {
+      "at": "L5:two",
+      "value": 2,
+      "src": "Jabalia, 7 civilians, Aug 2022"
+     },
+     {
+      "at": "L6:three",
+      "value": 3,
+      "src": "3 power lines into Gaza, 2018"
+     },
+     {
+      "at": "L7:four",
+      "value": 4,
+      "src": "Erez crossing, 7 Oct 2023"
+     },
+     {
+      "at": "L8:five",
+      "value": 5,
+      "src": "Kerem Shalom aid crossing, May 2024"
+     },
+     {
+      "at": "L9:six",
+      "value": 6,
+      "src": "The war HAMAS started, 2023"
+     }
+    ]
+   }
+  ],
+  "big": [
+   {
+    "at": "L9:8",
+    "until": "L10-0.1",
+    "value": 81,
+    "from": 0,
+    "suffix": "%",
+    "sub": "of Gaza's buildings damaged or destroyed",
+    "y": 760
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L0+0.4",
+    "until": "L1-0.1",
+    "text": "Rockets fired from Gaza",
+    "y": 1240,
+    "size": 56
+   },
+   {
+    "at": "L10",
+    "until": "L10:this",
+    "text": "Israel's strikes killed *far more* Gazans",
+    "y": 760,
+    "size": 64,
+    "pill": "#163261"
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L1"
+    ],
+    [
+     "L14",
+     "END"
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/hamas_hit_gaza/rocket_launch.jpg",
+    "at": "L3",
+    "until": "L3:count",
+    "credit": "Rocket launched from Gaza, 2012: IDF, Dima Vazinovich, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/hamas_hit_gaza/qassam.jpg",
+    "at": "L4:rocket",
+    "until": "L5",
+    "credit": "Qassam launchers in Gaza, 2007: IDF, CC BY-SA 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/hamas_hit_gaza/kerem.jpg",
+    "at": "L8:rockets",
+    "until": "L9",
+    "credit": "Kerem Shalom crossing, 2025: U.S. Army, public domain",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.5,
+     0.55,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/hamas_hit_gaza/gaza_aerial.jpg",
+    "at": "L9",
+    "until": "L9:8",
+    "credit": "Beach camp, Gaza: Abedallah Alhaj, CC BY-SA 3.0 IGO",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   }
+  ],
+  "photo_box": [
+   60,
+   560,
+   960,
+   500,
+   28
+  ]
+ },
+ "sources": [
+  {
+   "label": "IDF summary, Shield and Arrow, 14 May",
+   "year": 2023,
+   "at": "L1",
+   "until": "L1:UN"
+  },
+  {
+   "label": "UN envoy Wennesland to the Security Council, 8 Aug",
+   "year": 2022,
+   "at": "L1:UN",
+   "until": "L2"
+  },
+  {
+   "label": "IDF via Ynet, 21 May",
+   "year": 2021,
+   "at": "L2",
+   "until": "L3-0.1"
+  },
+  {
+   "label": "US intelligence (ODNI); Human Rights Watch",
+   "year": 2023,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Amnesty International, 25 Oct",
+   "year": 2022,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Israel Electric Corporation via Times of Israel",
+   "year": 2018,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "IDF Erez probe via Jerusalem Post",
+   "year": 2025,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "IDF; Al Jazeera; FDD, 5 to 6 May",
+   "year": 2024,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "UNOSAT damage assessment, 11 Oct",
+   "year": 2025,
+   "at": "L9",
+   "until": "L10"
+  }
+ ],
+ "caption_en": "Everyone counts Israel's strikes. Nobody counts these. 🚀\n\nRockets fired from Gaza that landed in Gaza:\n🚀 May 2023: 291 of 1,469 (Israel Defense Forces, IDF), about 1 in 5.\n🚀 Aug 2022: \"some 20 per cent\" of about 1,100 (UN envoy, 8 Aug 2022).\n🚀 May 2021: 680 of 4,360 (IDF), about 1 in 6.\n\nWhat that fire hit, in Gaza or for Gaza:\n1️⃣ Al-Ahli hospital, Oct 2023: most likely a rocket from inside Gaza (US intelligence, HRW). Disputed by Forensic Architecture.\n2️⃣ Jabalia, 6 Aug 2022: 7 civilians killed. Amnesty: a misfiring rocket launched by Palestinian armed groups.\n3️⃣ May 2018: a Gaza rocket damaged 3 power lines into Gaza, tens of thousands of homes cut off (Israel Electric Corporation).\n4️⃣ Erez crossing, 7 Oct 2023: wrecked in the HAMAS-led attack. About 18,000 Gazans had worked in Israel.\n5️⃣ Kerem Shalom aid crossing, 5 May 2024: HAMAS rockets killed 4 soldiers; it closed to aid for days.\n6️⃣ The war HAMAS started: about 81% of Gaza's buildings damaged or destroyed (UNOSAT, Oct 2025).\n\nFair: Israel's strikes killed far more Gazans than misfires did. This is the part nobody counts.\n\nWho should count the misfires?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nPhotos: IDF (CC BY-SA 3.0, 2.0); U.S. Army (public domain); A. Alhaj (CC BY-SA 3.0 IGO). Made with AI tools.",
+ "caption_he": "1 מכל 5 רקטות שנורו מעזה נפלה בעזה (צה\"ל 2023, האו\"ם 2022).\nמה האש הזאת פגעה בבית: בית החולים אל-אהלי (2023), ג'באליה עם 7 אזרחים הרוגים (2022, אמנסטי), 3 קווי חשמל לעזה (2018), מעבר ארז (7 באוקטובר), מעבר הסיוע כרם שלום (2024), ו-81% מהמבנים בעזה במלחמה שחמאס פתח.\nהוגנות: התקיפות של ישראל הרגו הרבה יותר עזתים. זה החלק שאף אחד לא סופר.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#HAMAS"
+ ],
+ "cover": {
+  "t": 3.0,
+  "big": "1 in 5",
+  "text": "Rockets fired from Gaza.|Where did they *land?*"
+ }
+}
