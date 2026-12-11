@@ -510,6 +510,12 @@ def build_mix(S, T, work, events=(), vo_path=None, dur=None, speech=None):
     for a0, a1 in (speech if speech is not None else [(l["t0"], l["t1"]) for l in T.L]):
         m[max(0, int((a0 - 0.08) * SR)):int((a1 + 0.12) * SR)] = 1
     k = int(0.12 * SR); m = np.convolve(m, np.ones(k) / k, "same"); b *= (10 ** (-M.get("duck_db", 9) * m / 20))[None]
+    if T is not None:   # music.mute [{at, until, fade, db}]: bed faded out for a window (e.g. a solemn beat), opt-in
+        tt = np.arange(n) / SR
+        for w_ in M.get("mute") or []:
+            a0, a1, f_ = T.at(w_["at"]), T.at(w_["until"]), float(w_.get("fade", 0.4)); fl = 10 ** (float(w_.get("db", -60)) / 20)
+            g_ = np.clip((tt - (a0 - f_)) / f_, 0, 1) * np.clip(((a1 + f_) - tt) / f_, 0, 1)
+            b *= (1 - (1 - fl) * g_)[None]
     sfx = np.zeros(n); K = _sfx_lib()
     for ev in events:
         t0, kind = ev[0], ev[1]; db = ev[2] if len(ev) > 2 else -24
