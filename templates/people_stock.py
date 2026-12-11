@@ -506,6 +506,7 @@ def run(S):
             pa_ = 1.0
             for p in PH: pa_ *= 1 - win(t, p["t0"] - 0.15, p["t1"] + 0.15, 0.3, 0.3)
             la = (1 - ma) * pa_ * (1 - seg(t, MAP_BACK - 0.3, MAP_BACK + 0.1))      # names step aside when the hook returns
+            la *= seg(t, T.E(0) + 0.15, T.E(0) + 0.55)                                # and come in once the opening hook has gone
             if la > 0.01:
                 cv.c.save(); cv.c.rectangle(bx0, by0, bw, bh); cv.c.clip()
                 for l_ in BLABS:
