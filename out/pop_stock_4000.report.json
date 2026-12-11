@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "people_stock",
  "hook": "*4,000* years.|Who *lived* here?",
- "duration": 69.83,
+ "duration": 64.5,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.8
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/pop_stock_4000.mp4",
@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.973,
+  "score": 0.957,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -105,7 +105,7 @@
    },
    {
     "line": "Peak: about seven hundred fifty thousand.",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    },
    {
@@ -135,8 +135,8 @@
    },
    {
     "line": "But never zero: Jerusalem, Safed, Hebron, Tiberias.",
-    "score": 0.857,
-    "flag": "ok"
+    "score": 0.714,
+    "flag": "MISS"
    },
    {
     "line": "Eighteen eighty-two: the comeback starts.",
@@ -145,7 +145,7 @@
    },
    {
     "line": "Nineteen forty-eight: Israel is born, and about seven hundred thousand Arabs flee or are expelled.",
-    "score": 0.875,
+    "score": 0.938,
     "flag": "ok"
    },
    {
@@ -160,12 +160,12 @@
    },
    {
     "line": "And Christians, Druze, even nine hundred Samaritans.",
-    "score": 0.857,
-    "flag": "ok"
+    "score": 0.714,
+    "flag": "MISS"
    },
    {
     "line": "Many peoples call this land home. The Jewish line never hit zero.",
-    "score": 1.0,
+    "score": 0.917,
     "flag": "ok"
    },
    {
@@ -174,14 +174,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "4,000 years. Who lived here? If peoples were stocks, here's the chart. From 2000 BCE, Canaanite city-states grow to about 140,000, then decline. Canaanites open on top. Philistines list on the coast. Then the Jewish stock rallies to 350,000. Crash. Assyria, then Babylon. The first temple falls. Exiles return. Greeks arrive. And the Hasmoneans spark a rally. Peak. About 750,000. When Rome burns the temple and crushes Bar Kokhba, Christians take the lead. After the Arab conquest, Muslims slowly become the majority, crusades, plague, empires. The whole market shrinks, the Jewish stock bottoms out at 7,000, but never zero. Jerusalem? Safed? Hebron? Tiberius? 1882. The comeback starts. 1948. Israel is born, and about 700,000 Arabs flee, or expelled. Then Jews from Arab lands and the former Soviet Union. Today, 7.6 million Jews, 6.9 million Muslims, and Christians, Jews, even 900 Samaritans. Many peoples call this land home. The Jewish line never hit zero. Four thousand years. Who lived here?",
+  "heard": "4,000 years. Who lived here? If peoples were stocks, here's the chart. From 2000 BCE, Canaanite city-states grow to about 140,000, then decline. Canaanites open on top. Philistines list on the coast. Then the Jewish stock rallies to 350,000. Crash. Assyria, then Babylon. The first temple falls. Exiles return, Greeks arrive, and the Hasmoneans spark a rally. Peek. About 750,000. Then Rome burns the temple and crushes Bar Kokhba. Christians take the lead. After the Arab conquest, Muslims slowly become the majority. Crusades, plague, empires. The whole market shrinks. The Jewish stock bottoms out at 7,000. But never zero. Jerusalem, safe. Hebron, Tiberius. 1882. The comeback starts. 1948. Israel is born, and about 700,000 Arabs flee or are expelled. Then Jews from Arab lands and the former Soviet Union, today. 7.6 million Jews, 6.9 million Muslims, and Christians, Jews, 900 Samaritans. Many peoples called this land home. The Jewish line never hit zero. 4,000 years. Who lived here?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.8
+  "true_peak": -2.1
  },
  "photos": [
   {
@@ -210,5 +210,5 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 157.9
+ "render_s": 119.9
 }
