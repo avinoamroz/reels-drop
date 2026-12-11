@@ -612,6 +612,15 @@ def cover(S, final, out_jpg):
     """1080x1920: one strong visual (a reel frame, blurred and darkened, or the brand gradient), the hook in huge text inside
     the centre 1080x1440 grid-safe area (y 240 to 1680), optional big number. No faces: pick a frame without people (cover.t)."""
     C = S.get("cover") or {}; d = dur_of(final)
+    if (C.get("theme") or S.get("theme")) == "light":       # light theme (people_stock pop_stock_4000): pale frame, ink hook
+        bg = grab(final, float(C.get("t", d * 0.6))).astype(np.float32)
+        bg = cv2.GaussianBlur(bg, (0, 0), C.get("blur", 18)) * 0.35 + np.array([248, 251, 251], np.float32) * 0.65
+        cv_out = bg.copy()
+        img = HK.make(wrap_hook(C.get("text") or S.get("hook", "")), size=int(C.get("size", 150)), maxw=960, col=(0x14, 0x21, 0x3D), gold=(0x8A, 0x61, 0x00))
+        cv_out = HK.paste(cv_out, img, 540, C.get("y") or 960, 1.0, 1.0, halo="light")
+        cv = Canvas(cv_out)
+        if C.get("label"): cv.text(C["label"], 540, 1560, 52, "#4A5B78", 1.0, bold=False, maxw=960, shadow=False)
+        cv2.imwrite(out_jpg, cv.out(), [cv2.IMWRITE_JPEG_QUALITY, 90]); return
     if S.get("_cover_bg"):                    # a clean frame a template wrote (pun_sequence: cover.bg "scene")
         bg = cv2.imread(S["_cover_bg"]).astype(np.float32) * C.get("dim", 0.75)
     elif C.get("bg", "frame") == "frame":
@@ -663,12 +672,12 @@ def snaps(frame, work):
     p = f"{work}/snaps.png"; cv2.imwrite(p, np.hstack(tiles)); print("snaps", p); return {"snaps": p}
 
 
-def paste_hook(out, hook_img, t, t_end, y=930, scale=1.0):
-    """hook card from frame 0 (pops 0.94 -> 1 in 0.2 s), fades out 0.15 to 0.55 s after t_end"""
+def paste_hook(out, hook_img, t, t_end, y=930, scale=1.0, halo="dark"):
+    """hook card from frame 0 (pops 0.94 -> 1 in 0.2 s), fades out 0.15 to 0.55 s after t_end; halo "light" on light themes"""
     a = 1 - seg(t, t_end + 0.15, t_end + 0.55)
     if a <= 0.01: return out
     pop = 0.94 + 0.06 * eout(t / 0.2)
-    return HK.paste(out, hook_img, 540, y, scale * pop, a)
+    return HK.paste(out, hook_img, 540, y, scale * pop, a, halo=halo)
 
 
 def bars_moving_bg(t, speed=18.0):

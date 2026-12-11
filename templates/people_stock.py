@@ -20,6 +20,11 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   year_y   year counter centre y (default 470);  title_y 300;  src_y 1488;  subs_y 1612;  credit_y 1712;  hook_y 330
   photos   [{file, at, until, credit, kb: [cx0, cy0, z0, cx1, cy1, z1], dim}]
   marks    [{at, until, text, year, ticker, dy, col}]  callout pinned to a line point (col: yellow | red | green)
+optional (pop_stock_4000, 11 Dec; specs without these keys render exactly as before):
+  spec "theme": "light"   white ground (#FBFBF8), ink text, dark gold highlights, light map, white pills (band layout)
+  pts value null          a gap: no reliable figure, no line drawn, no head label (e.g. Late Bronze Age Canaan)
+  marks: "v" (pin at a value instead of the line), "dot": false, col "grey"
+  band.labels             [{text, lon, lat, size, dx, dy, align}] names on the band map while it shows
 optional (world_faiths_stock; specs without these keys render exactly as before):
   map      {"none": true, "back": anchor}   no map: frame 0 is the moving chart with the hook over it; `back` = hook returns
   log      {"lo": 1000, "hi": 1e10, "note": "Log scale: each line is 10x", "note_y": 520}   log y axis, fixed range
@@ -36,6 +41,47 @@ from common import *
 UP, DOWN, FLAT = "#2BD67B", "#F0524F", "#9FB0C8"
 GRID = "#22324F"; AXIS = "#8FA3C0"
 SCREEN = np.array([34, 20, 10], np.float32)        # BGR near-black navy trading screen
+# spec "theme": "light" (Noam 11 Dec, pop_stock_4000: "make it a white background"). Default stays the dark screen.
+# Every text colour below is at least 4.5:1 on the ground (#FBFBF8): ink 15.4, navy 12.2, gold 5.3, axis 6.6, up 4.9, down 5.4.
+LT = dict(bg="#FBFBF8", bg2="#EEF2F6", ink="#14213D", navy="#163261", gold="#8A6100", axis="#4A5B78", grid="#DFE5EE",
+          up="#0A7F48", down="#C62828", flat="#5B6B85", pill="#FFFFFF", pill_line="#C9D3E0", band_line="#CFD8E3",
+          ocean="D3E4F1", land="ECEEE8", land_b="A9B6C6")
+
+
+def bgr(h): h = h.lstrip("#"); return np.array([int(h[4:6], 16), int(h[2:4], 16), int(h[0:2], 16)], np.float32)
+
+
+def halo_text(cv, txt, cx, cy, sz, fill, halo, a=1.0, lw=8, align="c"):
+    """text with an outline (map labels): fill colour over a `halo` stroke, readable on any map"""
+    if a <= 0.01 or not txt: return
+    c = cv.c; cv.face(True); c.set_font_size(sz); e = c.text_extents(txt)
+    x = cx - e.x_advance / 2 if align == "c" else (cx if align == "l" else cx - e.x_advance); y = cy + sz * 0.35
+    c.new_path(); c.move_to(x, y); c.text_path(txt); cv.col(halo, a); c.set_line_width(lw); c.set_line_join(cairo.LINE_JOIN_ROUND)
+    c.stroke_preserve(); cv.col(fill, a); c.fill(); c.new_path()
+    MINSZ[0] = min(MINSZ[0], sz); USED.append((txt, sz))
+
+
+def lt_title(cv, txt, y, a=1.0, sz=80, col=None, hl=None, maxw=980):
+    """light theme WG.title: *word* in dark gold, ink text, no drop shadow; wraps to 2 lines"""
+    if a <= 0.01: return
+    col = col or LT["ink"]; hl = hl or LT["gold"]
+    words = txt.split(); lines = [[]]
+    for w in words:
+        test = " ".join(x.replace("*", "") for x in lines[-1] + [w])
+        if lines[-1] and cv.tw(test, sz) > maxw: lines.append([w])
+        else: lines[-1].append(w)
+    if len(lines) > 2: sz = int(sz * 0.86); return lt_title(cv, txt, y, a, sz, col, hl, maxw) if sz > 60 else None
+    lh = sz * 1.18; y0 = y - lh * (len(lines) - 1) / 2
+    for li, ln in enumerate(lines):
+        parts = []; on_ = False
+        for w in ln:
+            on = w.startswith("*"); off = w.rstrip(".,!?:;").endswith("*")
+            parts.append((w.replace("*", "") + " ", hl if (on or on_) else col)); on_ = (on_ or on) and not off
+        parts[-1] = (parts[-1][0].rstrip(), parts[-1][1])
+        s_ = sz
+        while sum(cv.tw(p, s_) for p, _ in parts) > maxw and s_ > 36: s_ -= 2
+        x = 540 - sum(cv.tw(p, s_) for p, _ in parts) / 2
+        for p, c_ in parts: cv.text(p, x, y0 + li * lh, s_, c_, a, align="l", maxw=2000, shadow=False); x += cv.tw(p, s_)
 
 
 def fmt_v(v):
@@ -106,7 +152,8 @@ def run(S):
     DT = json.load(open(os.path.join(REPO, D["file"]), encoding="utf-8"))
     SER = []
     for s in DT["series"]:
-        P = np.array(s["pts"], float); SER.append(dict(s, X=P[:, 0], V=P[:, 1]))
+        P = np.array([[x, np.nan if v is None else v] for x, v in s["pts"]], float)
+        SER.append(dict(s, X=P[:, 0], V=P[:, 1], gap=bool(np.isnan(P[:, 1]).any())))
     C = dict(dict(x0=120, x1=790, y0=560, y1=1320), **D.get("chart", {}))
     YMIN = float(D.get("ymin", 50000))
     LOG = D.get("log")
@@ -116,9 +163,18 @@ def run(S):
         return C["y1"] - v / ym * (C["y1"] - C["y0"])
     NOMAP = bool(D.get("map", {}).get("none"))
 
+    LIGHT = S.get("theme") == "light"
+    UP_, DOWN_, FLAT_ = (LT["up"], LT["down"], LT["flat"]) if LIGHT else (UP, DOWN, FLAT)
+    GRID_, AXIS_ = (LT["grid"], LT["axis"]) if LIGHT else (GRID, AXIS)
+    INK = LT["ink"] if LIGHT else WHITE; YC = LT["gold"] if LIGHT else YEL
+
     def val(s, yr):
+        """value at a year; NaN inside a gap (a null point in the data: no reliable figure, no line drawn)"""
         X, V = s["X"], s["V"]
         if yr < X[0] or yr > X[-1] + 1e-6: return 0.0 if yr < X[0] else float(V[-1])
+        if s.get("gap"):
+            j = int(np.searchsorted(X, yr))
+            if j < len(X) and abs(X[j] - yr) < 1e-6: return float(V[j])
         return float(np.interp(yr, X, V))
 
     # ------------------------------------------------------------- head year over time
@@ -157,7 +213,8 @@ def run(S):
         xs = np.linspace(x0, hi, 60)
         for s in SER:
             ks = [x for x in s["X"] if x0 <= x <= hi]
-            m = max(m, max(val(s, x) for x in list(xs) + ks))
+            vs_ = [val(s, x) for x in list(xs) + ks]; vs_ = [v for v in vs_ if v == v]
+            if vs_: m = max(m, max(vs_))
         return max(YMIN, m)
     YT = np.array([vis_max(t, a, b) for t, (a, b) in zip(TG, WX)])
     lag = float(D.get("ylag", 0.35)); YS = YT.copy()
@@ -174,8 +231,13 @@ def run(S):
     yy = np.arange(H, dtype=np.float32)[:, None]
     if not NOMAP:
         MR = MapR(); cosf = math.cos(math.radians(lat))
+        if LIGHT:                        # light map: pale sea and land, Israel gold, territories darker gold, Green Line green
+            import map_tear as mt_
+            MR.OCEAN, MR.LAND, MR.LAND_B = mt_.hexc(LT["ocean"]), mt_.hexc(LT["land"]), mt_.hexc(LT["land_b"])
         mimg, MM = MR.render(MR.view(lon, lat, kk, cosf, sy), H); mimg = mimg.astype(np.float32)
-        mimg = mimg * (1 - np.clip(1 - yy / 620, 0, 1) ** 1.6 * 0.55)[..., None]
+        fade = np.clip(1 - yy / 620, 0, 1) ** 1.6 * 0.55
+        if LIGHT: mimg = mimg * (1 - fade[..., None]) + bgr(LT["bg"])[None, None] * fade[..., None]   # lighter behind the hook
+        else: mimg = mimg * (1 - fade)[..., None]
     else: MAP_T1 = -1.0
     ZM = float(MP.get("zoom", 1.06))
     LABS = [dict(l_, xy=geo2px(MM, l_["lon"], l_["lat"])) for l_ in MP.get("labels", [])] if not NOMAP else []
@@ -186,7 +248,8 @@ def run(S):
             cv = Canvas(img)
             for l_ in LABS:
                 x, y = l_["xy"]; x = 540 + (x - 540) * z; y = sy + (y - sy) * z
-                WG.tag(cv, l_["text"], x + l_.get("dx", 0), y + l_.get("dy", 0), l_.get("size", 44), l_.get("col", WHITE), 1.0)
+                if LIGHT: halo_text(cv, l_["text"], x + l_.get("dx", 0), y + l_.get("dy", 0), l_.get("size", 44), l_.get("col", LT["ink"]), "#FFFFFF", 1.0, 9)
+                else: WG.tag(cv, l_["text"], x + l_.get("dx", 0), y + l_.get("dy", 0), l_.get("size", 44), l_.get("col", WHITE), 1.0)
             img = cv.out()
         return img.astype(np.float32)
 
@@ -205,9 +268,59 @@ def run(S):
 
     MK = [dict(m, t0=A(m["at"]), t1=A(m.get("until"), T.END - 0.6)) for m in D.get("marks", [])]
     cards = screen_cards(S, T); CH = (sub_chunks_merged if D.get("subs_merge") else sub_chunks)(T, S.get("subs_replace"))
-    hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 330)
-    bg = SCREEN[None, None] + (NAVYC - SCREEN)[None, None] * 0.35 * np.clip(yy[..., None] / H, 0, 1)
+    if LIGHT:
+        hook_img = HK.make(S["_hook"], col=(0x14, 0x21, 0x3D), gold=(0x8A, 0x61, 0x00))
+        bg = bgr(LT["bg"])[None, None] + (bgr(LT["bg2"]) - bgr(LT["bg"]))[None, None] * np.clip(yy[..., None] / H, 0, 1)
+    else:
+        hook_img = HK.make(S["_hook"])
+        bg = SCREEN[None, None] + (NAVYC - SCREEN)[None, None] * 0.35 * np.clip(yy[..., None] / H, 0, 1)
+    HY = D.get("hook_y", 330); HALO = "light" if LIGHT else "dark"
     bg = np.broadcast_to(bg, (H, W, 3)).astype(np.float32)
+
+    # light theme overlays (titles, sources, end card, subtitles); the dark theme keeps the shared common.py ones
+    def l_screen(cv, cards_, t, y, sz):
+        for txt, t0, t1, yy_, ss in cards_:
+            a = win(t, t0 - 0.1, t1, 0.3, 0.3)
+            if a > 0.01: lt_title(cv, txt.replace("|", " "), yy_ or y, a, ss or sz)
+    def l_sources(cv, t, y):
+        for s in S["sources"]:
+            t0 = T.at(s.get("at"), T.S(min(1, len(T.L) - 1))); t1 = T.at(s.get("until"), T.END - 0.6)
+            a = win(t, t0, t1, 0.3, 0.3)
+            if a <= 0.01: continue
+            txt = f"{s['label']}, {s['year']}" if s.get("year") and str(s["year"]) not in s["label"] else s["label"]
+            yy_ = s.get("y", y)
+            if cv.tw(txt, 38, False) <= 960: cv.text(txt, 540, yy_, 38, AXIS_, a, bold=False, maxw=960, shadow=False, minsz=36); continue
+            w_ = txt.split(); best = None
+            for k_ in range(1, len(w_)):
+                l1, l2 = " ".join(w_[:k_]), " ".join(w_[k_:]); m_ = max(cv.tw(l1, 38, False), cv.tw(l2, 38, False))
+                if best is None or m_ < best[0]: best = (m_, l1, l2)
+            cv.text(best[1], 540, yy_ - 24, 38, AXIS_, a, bold=False, maxw=960, shadow=False, minsz=36)
+            cv.text(best[2], 540, yy_ + 24, 38, AXIS_, a, bold=False, maxw=960, shadow=False, minsz=36)
+    def l_end(cv, t):
+        E = S.get("end") or {}
+        if not E: return
+        t0 = T.at(E.get("at"), T.S(len(T.L) - 2) if len(T.L) > 1 else T.END - 3); t1 = T.at(E.get("until"), T.END - 0.5)
+        a = win(t, t0 - 0.1, t1, 0.35, 0.3)
+        if a <= 0.01: return
+        y = E.get("y", 1010)
+        cv.rrect(64, y - 222, 960, 460, 34, "#14213D", 0.10 * a)                     # soft shadow
+        cv.rrect(60, y - 230, 960, 460, 34, LT["pill"], 0.96 * a, stroke=LT["pill_line"], lw=2.5, sa=a)
+        if E.get("balance"): lt_title(cv, E["balance"], y - 90, a, 66)
+        if E.get("cta"):
+            ca = a * seg(t, t0 + 0.6, t0 + 1.0)
+            tw = min(cv.tw(E["cta"].replace("*", ""), 60) + 90, 940)
+            cv.rrect(540 - tw / 2, y + 60, tw, 120, 60, LT["navy"], ca)                # navy pill: white text, yellow word (8.7:1)
+            WG.title(cv, E["cta"], y + 120, ca, 60)
+    def l_subs(cv, t, y, sz=56):
+        for txt, a0, b0 in CH:
+            if a0 - 0.05 <= t <= b0:
+                if re.search(r"[֐-׿]", txt): return draw_subs(cv, [[txt, a0, b0]], t, y, sz)
+                al = min(1, (t - (a0 - 0.05)) / 0.1) * min(1, (b0 - t) / 0.1 + 1e-4)
+                w = min(1000, cv.tw(txt, sz) + 56)
+                cv.rrect(540 - w / 2 + 3, y - 44, w, 96, 28, "#14213D", 0.10 * al)
+                cv.rrect(540 - w / 2, y - 48, w, 96, 28, LT["pill"], 0.97 * al, stroke=LT["navy"], lw=2.5, sa=0.55 * al)
+                cv.text(txt, 540, y, sz, LT["ink"], al, maxw=960, shadow=False)
+                return
     END_AT = A((S.get("end") or {}).get("at"), T.END - 3) if S.get("end") else None
 
     def draw_chart(cv, t, ca):
@@ -218,18 +331,18 @@ def run(S):
         c = cv.c; c.save(); c.rectangle(0, C["y0"] - 60, W, C["y1"] - C["y0"] + 140); c.clip()
         if LOG:
             for e in range(int(math.ceil(LLO)), int(math.floor(LHI)) + 1):
-                y = Yp(10 ** e); cv.line([(C["x0"], y), (C["x1"] + 30, y)], GRID, 2, ca)
-                cv.text(fmt_axis(10 ** e), C["x0"] - 14, y, 36, AXIS, ca, bold=False, align="r", shadow=False)
+                y = Yp(10 ** e); cv.line([(C["x0"], y), (C["x1"] + 30, y)], GRID_, 2, ca)
+                cv.text(fmt_axis(10 ** e), C["x0"] - 14, y, 36, AXIS_, ca, bold=False, align="r", shadow=False)
         else:
             st = nice_step(ym / 1.16, 3.2); v = 0.0
             while v <= ym * 1.001:
-                y = Yp(v); cv.line([(C["x0"], y), (C["x1"] + 30, y)], GRID, 2, ca)
-                cv.text(fmt_axis(v), C["x0"] - 14, y, 36, AXIS, ca, bold=False, align="r", shadow=False)
+                y = Yp(v); cv.line([(C["x0"], y), (C["x1"] + 30, y)], GRID_, 2, ca)
+                cv.text(fmt_axis(v), C["x0"] - 14, y, 36, AXIS_, ca, bold=False, align="r", shadow=False)
                 v += st
         xs = nice_step(x1 - x0, 3.6); g = math.ceil(x0 / xs) * xs
         while g <= x1:
-            x = X(g); cv.line([(x, C["y0"] - 10), (x, C["y1"])], GRID, 1.5, 0.7 * ca)
-            if C["x0"] + 30 < x < C["x1"] + 20: cv.text(tick_label(g), x, C["y1"] + 40, 36, AXIS, ca, bold=False, shadow=False)
+            x = X(g); cv.line([(x, C["y0"] - 10), (x, C["y1"])], GRID_, 1.5, 0.7 * ca)
+            if C["x0"] + 30 < x < C["x1"] + 20: cv.text(tick_label(g), x, C["y1"] + 40, 36, AXIS_, ca, bold=False, shadow=False)
             g += xs
         c.restore()
         c.save(); c.rectangle(C["x0"] - 4, C["y0"] - 60, C["x1"] + 260 - C["x0"], C["y1"] - C["y0"] + 70); c.clip()
@@ -242,17 +355,18 @@ def run(S):
             xs_ = sorted(set([lo, hi] + ks + (list(np.linspace(lo, hi, 90)) if LOG else []))); pts = [(x, val(s, x)) for x in xs_]
             glow = []
             for (ya, va), (yb, vb) in zip(pts, pts[1:]):
+                if va != va or vb != vb: continue          # a gap (null point): no line
                 if va <= 0 and vb <= 0: continue
-                col = UP if vb > va + 1e-9 else (DOWN if vb < va - 1e-9 else FLAT)
+                col = UP_ if vb > va + 1e-9 else (DOWN_ if vb < va - 1e-9 else FLAT_)
                 seg_ = [(X(ya), Yp(va)), (X(yb), Yp(vb))]
                 cv.line(seg_, s["col"], 18, 0.36 * ca)
                 glow.append((seg_, col))
             for seg_, col in glow: cv.line(seg_, col, 7, ca)
             hv = val(s, hy)
-            if hy < float(s["X"][0]): continue
+            if hy < float(s["X"][0]) or hv != hv: continue
             # trend at the head: compare with a little earlier
             dv = hv - val(s, hy - max(1.0, (x1 - x0) * 0.01))
-            col = UP if dv > 1e-6 else (DOWN if dv < -1e-6 else FLAT)
+            col = UP_ if dv > 1e-6 else (DOWN_ if dv < -1e-6 else FLAT_)
             zero_since = None
             if hv <= 0:
                 nz = [x for x, v in zip(s["X"], s["V"]) if v > 0 and x <= hy]
@@ -261,7 +375,7 @@ def run(S):
             la = ca if zero_since is None else ca * max(0.0, 1 - (hy - zero_since) / max(1.0, (x1 - x0) * 0.08))
             if la <= 0.01: continue
             hx, hyp = X(hy), Yp(hv)
-            cv.circ(hx, hyp, 9, WHITE, la)
+            cv.circ(hx, hyp, 9, INK, la)
             heads.append(dict(s=s, x=hx, y=hyp, v=hv, col=col, a=la))
         c.restore()
         heads.sort(key=lambda h: h["y"]); gap = D.get("head_gap", 54); ys = [h["y"] for h in heads]
@@ -280,20 +394,21 @@ def run(S):
             h["a"] *= la_
             if h["a"] <= 0.01: continue
             sz = D.get("head_size", 46); tk = h["s"]["ticker"]; vt = fmt_v(h["v"])
-            arrow = "▲" if h["col"] == UP else ("▼" if h["col"] == DOWN else "")
+            arrow = "▲" if h["col"] == UP_ else ("▼" if h["col"] == DOWN_ else "")
             dot = sz * 0.62; gap_ = sz * 0.3
             wt = cv.tw(tk + " ", sz); wv = cv.tw(vt + (" " + arrow if arrow else ""), sz)
             lx = min(h["x"] + 34, 1066 - dot - gap_ - wt - wv)
             if abs(ly - h["y"]) > 8 or lx > h["x"] + 30: cv.line([(h["x"] + 12, h["y"]), (lx - 6, ly)], h["s"]["col"], 2, 0.5 * h["a"])
-            cv.rrect(lx - 8, ly - sz * 0.62, dot + gap_ + wt + wv + 18, sz * 1.24, 14, "#0B1322", 0.72 * h["a"])
+            if LIGHT: cv.rrect(lx - 8, ly - sz * 0.62, dot + gap_ + wt + wv + 18, sz * 1.24, 14, LT["pill"], 0.92 * h["a"], stroke=LT["pill_line"], lw=2, sa=h["a"])
+            else: cv.rrect(lx - 8, ly - sz * 0.62, dot + gap_ + wt + wv + 18, sz * 1.24, 14, "#0B1322", 0.72 * h["a"])
             cv.circ(lx + dot / 2, ly, dot / 2, h["s"]["col"], h["a"], stroke=WHITE, lw=2)          # group marker LEFT of the ticker
-            cv.text(tk + " ", lx + dot + gap_, ly, sz, WHITE, h["a"], align="l", shadow=False)
+            cv.text(tk + " ", lx + dot + gap_, ly, sz, INK, h["a"], align="l", shadow=False)
             cv.text(vt + (" " + arrow if arrow else ""), lx + dot + gap_ + wt, ly, sz, h["col"], h["a"], align="l", shadow=False)
         ya = ca if NOMAP else ca * seg(t, T.E(0) - 0.1, T.E(0) + 0.3)
-        if ya > 0.01: cv.text(fmt_year(hy), D.get("year_x", 1040), D.get("year_y", 470), D.get("year_size", 96), YEL, ya,
-                              align=D.get("year_align", "r"), shadow=True)
+        if ya > 0.01: cv.text(fmt_year(hy), D.get("year_x", 1040), D.get("year_y", 470), D.get("year_size", 96), YC, ya,
+                              align=D.get("year_align", "r"), shadow=not LIGHT)
         if LOG and LOG.get("note"):
-            cv.text(LOG["note"], C["x0"] - 120, LOG.get("note_y", C["y0"] - 40), 36, AXIS, ca, bold=False, align="l", shadow=False)
+            cv.text(LOG["note"], C["x0"] - 120, LOG.get("note_y", C["y0"] - 40), 36, AXIS_, ca, bold=False, align="l", shadow=False)
         if PIE: draw_pie(cv, t, ca * (1 if PIE.get("at") is None else seg(t, A(PIE["at"]), A(PIE["at"]) + 0.4)), hy)
 
     PIE = D.get("pie")
@@ -350,8 +465,10 @@ def run(S):
         bk = float(BAND.get("map_k", kk * 0.36))
         if NOMAP: BMAP = np.broadcast_to(NAVYC[None, None] * 0.6, (by1 - by0, bx1 - bx0, 3)).astype(np.float32).copy()
         else:
-            bmap, _ = MR.render(MR.view(lon, lat, bk, cosf, bcy + BAND.get("map_dy", 0)), H)
+            bmap, BMM = MR.render(MR.view(lon, lat, bk, cosf, bcy + BAND.get("map_dy", 0)), H)
             BMAP = bmap.astype(np.float32)[by0:by1, bx0:bx1].copy()
+        # band.labels [{text, lon, lat, size, dx, dy}]: names on the band map, shown whenever the map shows (no photo over it)
+        BLABS = [dict(l_, xy=geo2px(BMM, l_["lon"], l_["lat"])) for l_ in BAND.get("labels", [])] if not NOMAP else []
         msk = np.zeros((bh, bw), np.uint8); r = int(BAND.get("r", 30))
         cv2.rectangle(msk, (r, 0), (bw - r, bh), 255, -1); cv2.rectangle(msk, (0, r), (bw, bh - r), 255, -1)
         for cx_, cy_ in ((r, r), (bw - r, r), (r, bh - r), (bw - r, bh - r)): cv2.circle(msk, (cx_, cy_), r, 255, -1)
@@ -365,7 +482,8 @@ def run(S):
             M_ = np.array([[s_, 0, -x0_ * s_], [0, s_, -y0_ * s_]], np.float32)
             return cv2.warpAffine(im, M_, (bw, bh), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
         def band_img(t):
-            img = BMAP * 0.85
+            img = BMAP * (1.0 if LIGHT else 0.85)
+            if LIGHT: img = img / np.maximum(BVIG, 1e-3)      # light theme: no dark vignette on the map, only on photos
             for p in PH:
                 a_ = win(t, p["t0"] - 0.15, p["t1"] + 0.15, 0.3, 0.3)
                 if a_ <= 0.001: continue
@@ -383,20 +501,38 @@ def run(S):
             reg = base[by0:by1, bx0:bx1]; base[by0:by1, bx0:bx1] = reg * (1 - BM) + band_img(t) * BM
             if ma > 0.001: base = base * (1 - ma) + map_at(ZM) * ma
         cv = Canvas(base)
-        if ma < 0.999: cv.rrect(bx0, by0, bw, bh, int(BAND.get("r", 30)), None, 1 - ma, stroke="#2A3B5C", lw=3, sa=1 - ma)
+        if ma < 0.999: cv.rrect(bx0, by0, bw, bh, int(BAND.get("r", 30)), None, 1 - ma, stroke=LT["band_line"] if LIGHT else "#2A3B5C", lw=3, sa=1 - ma)
+        if BLABS and ma < 0.999:
+            pa_ = 1.0
+            for p in PH: pa_ *= 1 - win(t, p["t0"] - 0.15, p["t1"] + 0.15, 0.3, 0.3)
+            la = (1 - ma) * pa_ * (1 - seg(t, MAP_BACK - 0.3, MAP_BACK + 0.1))      # names step aside when the hook returns
+            if la > 0.01:
+                cv.c.save(); cv.c.rectangle(bx0, by0, bw, bh); cv.c.clip()
+                for l_ in BLABS:
+                    x, y = l_["xy"]; x += l_.get("dx", 0); y += l_.get("dy", 0); sz_ = l_.get("size", 40)
+                    if LIGHT: halo_text(cv, l_["text"], x, y, sz_, l_.get("col", LT["ink"]), "#FFFFFF", la, 8, l_.get("align", "c"))
+                    else: halo_text(cv, l_["text"], x, y, sz_, l_.get("col", WHITE), "#0B1322", la, 7, l_.get("align", "c"))
+                cv.c.restore()
         draw_chart(cv, t, 1 - ma)
         for mk in MK:
             a = win(t, mk["t0"], mk["t1"], 0.25, 0.25) * (1 - ma)
             if a <= 0.01: continue
             x0, x1, ym = at_grid(t)
             s = next(x for x in SER if x["ticker"] == mk["ticker"])
-            px = C["x0"] + (mk["year"] - x0) / (x1 - x0) * (C["x1"] - C["x0"]); py = ypix(val(s, mk["year"]), ym)
-            ly = py + mk.get("dy", -130); col = {"red": DOWN, "green": UP, "yellow": YEL}.get(mk.get("col", "yellow"), YEL)
+            px = C["x0"] + (mk["year"] - x0) / (x1 - x0) * (C["x1"] - C["x0"])
+            py = ypix(mk["v"] if "v" in mk else val(s, mk["year"]), ym)          # mark "v": pin at a value (e.g. inside a gap)
+            ly = py + mk.get("dy", -130)
+            col = {"red": DOWN_, "green": UP_, "yellow": YC, "grey": FLAT_}.get(mk.get("col", "yellow"), YC)
             tw = cv.tw(mk["text"], 46) + 40; lx = min(max(px + mk.get("dx", 0), tw / 2 + 16), W - 16 - tw / 2)
-            cv.line([(lx, ly + (34 if ly < py else -34)), (px, py + (-16 if ly < py else 16))], col, 4, a)
-            cv.circ(px, py, 15, None, a, stroke=col, lw=4)
-            cv.rrect(lx - tw / 2, ly - 34, tw, 68, 18, "#0B1730", 0.92 * a, stroke=col, lw=3, sa=a)
-            cv.text(mk["text"], lx, ly, 46, WHITE, a, maxw=1040)
+            if mk.get("dot", True):
+                cv.line([(lx, ly + (34 if ly < py else -34)), (px, py + (-16 if ly < py else 16))], col, 4, a)
+                cv.circ(px, py, 15, None, a, stroke=col, lw=4)
+            if LIGHT:
+                cv.rrect(lx - tw / 2, ly - 34, tw, 68, 18, LT["pill"], 0.96 * a, stroke=col, lw=3, sa=a)
+                cv.text(mk["text"], lx, ly, 46, LT["ink"], a, maxw=1040, shadow=False)
+            else:
+                cv.rrect(lx - tw / 2, ly - 34, tw, 68, 18, "#0B1730", 0.92 * a, stroke=col, lw=3, sa=a)
+                cv.text(mk["text"], lx, ly, 46, WHITE, a, maxw=1040)
         for k_, p in enumerate(PH):
             a_ = win(t, p["t0"] - 0.15, p["t1"] + 0.15, 0.3, 0.3)
             for q in PH[k_ + 1:]: a_ *= 1 - win(t, q["t0"] - 0.15, q["t1"] + 0.15, 0.3, 0.3)
@@ -404,13 +540,21 @@ def run(S):
                 txt = "Photo: " + p["credit"]; tw = min(bw - 30, cv.tw(txt, 36, bold=False) + 30)
                 cv.rrect(540 - tw / 2, by1 - 62, tw, 50, 14, "#0B1322", 0.7 * a_)
                 cv.text(txt, 540, by1 - 37, 36, "#E6EEF8", a_, bold=False, maxw=bw - 40, minsz=36, shadow=False)
-        draw_screen(cv, [c_ for c_ in cards if c_[1] > T.E(0) - 0.05], t, D.get("title_y", 300), 72)
-        draw_sources(cv, S, T, t, D.get("src_y", 1488))
-        if t < MAP_BACK: draw_end(cv, S, T, t)
+        if LIGHT:
+            l_screen(cv, [c_ for c_ in cards if c_[1] > T.E(0) - 0.05], t, D.get("title_y", 300), 72)
+            l_sources(cv, t, D.get("src_y", 1488))
+            if t < MAP_BACK: l_end(cv, t)
+        else:
+            draw_screen(cv, [c_ for c_ in cards if c_[1] > T.E(0) - 0.05], t, D.get("title_y", 300), 72)
+            draw_sources(cv, S, T, t, D.get("src_y", 1488))
+            if t < MAP_BACK: draw_end(cv, S, T, t)
         out = cv.out().astype(np.float32)
-        out = paste_hook(out, hook_img, t, T.E(0), HY, 1.0)
-        if t >= MAP_BACK: out = HK.paste(out, hook_img, 540, D.get("hook_end_y", bcy), 1.0, seg(t, MAP_BACK, MAP_BACK + 0.4))
-        c2 = Canvas(out); draw_subs(c2, CH, t, D.get("subs_y", 1612)); return np.clip(c2.out(), 0, 255).astype(np.uint8)
+        out = paste_hook(out, hook_img, t, T.E(0), HY, 1.0, halo=HALO)
+        if t >= MAP_BACK: out = HK.paste(out, hook_img, 540, D.get("hook_end_y", bcy), 1.0, seg(t, MAP_BACK, MAP_BACK + 0.4), halo=HALO)
+        c2 = Canvas(out)
+        if LIGHT: l_subs(c2, t, D.get("subs_y", 1612))
+        else: draw_subs(c2, CH, t, D.get("subs_y", 1612))
+        return np.clip(c2.out(), 0, 255).astype(np.uint8)
 
     def frame(t):
         if BAND: return frame_band(t)

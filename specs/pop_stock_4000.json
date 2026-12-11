@@ -1,0 +1,601 @@
+{
+ "id": "pop_stock_4000",
+ "account": "noamroz__",
+ "template": "people_stock",
+ "hook": "*4,000* years.|Who *lived* here?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.1,
+  "lead": 0.1,
+  "gap": 0.15
+ },
+ "subs_replace": {
+  "Four thousand": "4,000",
+  "three hundred fifty thousand": "350,000",
+  "seven hundred fifty thousand": "750,000",
+  "seven thousand": "7,000",
+  "Eighteen eighty-two": "1882",
+  "Nineteen forty-eight": "1948",
+  "seven hundred thousand": "700,000",
+  "seven point six million": "7.6 million",
+  "six point nine million": "6.9 million",
+  "nine hundred": "900"
+ },
+ "lines": [
+  {
+   "say": "Four thousand years. Who lived here?",
+   "gap": 0.2
+  },
+  {
+   "say": "If peoples were stocks, here's the chart.",
+   "screen": "If *peoples* were stocks",
+   "until": "L2"
+  },
+  {
+   "say": "From 2000 BCE, Canaanite city-states grow to about 140,000, then decline.",
+   "screen": "2000 BCE: Canaanite *city-states*",
+   "until": "L3"
+  },
+  {
+   "say": "Canaanites open on top. Philistines list on the coast.",
+   "screen": "1200 BCE: *Canaan*",
+   "until": "L4"
+  },
+  {
+   "say": "Then the Jewish stock rallies to three hundred fifty thousand.",
+   "screen": "Kingdoms of *Israel* and *Judah*",
+   "until": "L5"
+  },
+  {
+   "say": "Crash. Assyria, then Babylon. The First Temple falls.",
+   "screen": "722 BCE *Assyria.* 586 BCE *Babylon.*",
+   "until": "L6"
+  },
+  {
+   "say": "Exiles return, Greeks arrive, and the Hasmoneans spark a rally.",
+   "screen": "538 BCE: the *exiles* return",
+   "until": "L7"
+  },
+  {
+   "say": "Peak: about seven hundred fifty thousand.",
+   "screen": "All time *high*",
+   "until": "L8"
+  },
+  {
+   "say": "Then Rome burns the Temple and crushes Bar Kokhba.",
+   "screen": "70 CE and 135 CE: *Rome*",
+   "until": "L9"
+  },
+  {
+   "say": "Christians take the lead.",
+   "screen": "Byzantine era: *Christians* lead",
+   "until": "L10"
+  },
+  {
+   "say": "After the Arab conquest, Muslims slowly become the majority.",
+   "screen": "636 CE: the *Arab* conquest",
+   "until": "L11"
+  },
+  {
+   "say": "Crusades, plague, empires. The whole market shrinks.",
+   "screen": "Crusades, plague, *Mamluks,* Ottomans",
+   "until": "L12"
+  },
+  {
+   "say": "The Jewish stock bottoms out at seven thousand.",
+   "screen": "The Jewish *low*",
+   "until": "L13"
+  },
+  {
+   "say": "But never zero: Jerusalem, Safed, Hebron, Tiberias.",
+   "screen": "Never *zero*",
+   "until": "L14"
+  },
+  {
+   "say": "Eighteen eighty-two: the comeback starts.",
+   "screen": "1882: the *First Aliyah*",
+   "until": "L15"
+  },
+  {
+   "say": "Nineteen forty-eight: Israel is born, and about seven hundred thousand Arabs flee or are expelled.",
+   "screen": "*1948:* Israel. About 700,000 Arabs flee or are expelled",
+   "until": "L16"
+  },
+  {
+   "say": "Then Jews from Arab lands and the former Soviet Union.",
+   "screen": "Jews from *Arab lands,* then the *USSR*",
+   "until": "L17"
+  },
+  {
+   "say": "Today: seven point six million Jews, six point nine million Muslims.",
+   "screen": "*Today,* from the Jordan to the sea",
+   "until": "L19"
+  },
+  {
+   "say": "And Christians, Druze, even nine hundred Samaritans."
+  },
+  {
+   "say": "Many peoples call this land home. The Jewish line never hit zero.",
+   "gap": 0.3
+  },
+  {
+   "say": "Four thousand years. Who lived here?"
+  }
+ ],
+ "data": {
+  "file": "templates/data/pop_stock_4000.json",
+  "hook_y": 330,
+  "year_y": 770,
+  "chart": {
+   "x0": 130,
+   "x1": 790,
+   "y0": 860,
+   "y1": 1370
+  },
+  "map": {
+   "view": [
+    35.05,
+    31.55,
+    330,
+    1090
+   ],
+   "zoom": 1.06,
+   "until": 1.1,
+   "back": "L20",
+   "labels": [
+    {
+     "text": "Israel",
+     "lon": 34.85,
+     "lat": 30.75,
+     "size": 48
+    },
+    {
+     "text": "Gaza",
+     "lon": 34.1,
+     "lat": 31.4,
+     "size": 44
+    },
+    {
+     "text": "Judea and Samaria",
+     "lon": 35.25,
+     "lat": 32.05,
+     "size": 42
+    },
+    {
+     "text": "(West Bank)",
+     "lon": 35.25,
+     "lat": 32.05,
+     "size": 42,
+     "dy": 50
+    },
+    {
+     "text": "Jordan",
+     "lon": 36.0,
+     "lat": 30.9,
+     "size": 48
+    },
+    {
+     "text": "Egypt",
+     "lon": 33.9,
+     "lat": 30.2,
+     "size": 48
+    },
+    {
+     "text": "Mediterranean",
+     "lon": 34.0,
+     "lat": 32.55,
+     "size": 44
+    },
+    {
+     "text": "Sea",
+     "lon": 34.0,
+     "lat": 32.55,
+     "size": 44,
+     "dy": 52
+    },
+    {
+     "text": "Lebanon",
+     "lon": 35.55,
+     "lat": 33.2,
+     "size": 44
+    },
+    {
+     "text": "Syria",
+     "lon": 36.35,
+     "lat": 33.0,
+     "size": 44
+    }
+   ]
+  },
+  "keys": [
+   [
+    -2000,
+    1.15
+   ],
+   [
+    -1900,
+    "L1e"
+   ],
+   [
+    -1650,
+    "L2:then"
+   ],
+   [
+    -1200,
+    "L2e"
+   ],
+   [
+    -1000,
+    "L3e"
+   ],
+   [
+    -750,
+    "L4e"
+   ],
+   [
+    -720,
+    "L5:then"
+   ],
+   [
+    -586,
+    "L5e"
+   ],
+   [
+    -538,
+    "L6:exiles"
+   ],
+   [
+    -160,
+    "L6e"
+   ],
+   [
+    66,
+    "L7e"
+   ],
+   [
+    136,
+    "L8e"
+   ],
+   [
+    400,
+    "L9e"
+   ],
+   [
+    1200,
+    "L10e"
+   ],
+   [
+    1517,
+    "L11e"
+   ],
+   [
+    1800,
+    "L12e"
+   ],
+   [
+    1881,
+    "L13e"
+   ],
+   [
+    1947,
+    "L14e"
+   ],
+   [
+    1951,
+    "L15e"
+   ],
+   [
+    2000,
+    "L16e"
+   ],
+   [
+    2026,
+    "L17e"
+   ]
+  ],
+  "views": [
+   {
+    "at": 0,
+    "span": 650
+   },
+   {
+    "at": "L4",
+    "span": 900
+   },
+   {
+    "at": "L6",
+    "span": 1000
+   },
+   {
+    "at": "L8",
+    "span": 1100
+   },
+   {
+    "at": "L10",
+    "span": 1300
+   },
+   {
+    "at": "L12",
+    "span": 900
+   },
+   {
+    "at": "L14",
+    "span": 320,
+    "dur": 1.2
+   },
+   {
+    "at": "L15",
+    "span": 200
+   },
+   {
+    "at": "L17",
+    "span": 160
+   }
+  ],
+  "marks": [
+   {
+    "at": "L2:then-0.2",
+    "until": "L2e",
+    "ticker": "CAN",
+    "year": -1650,
+    "text": "140,000",
+    "col": "yellow",
+    "dy": -120
+   },
+   {
+    "at": "L2:then+0.1",
+    "until": "L3-0.1",
+    "ticker": "CAN",
+    "year": -1400,
+    "v": 60000,
+    "dot": false,
+    "text": "Late Bronze: no reliable count",
+    "col": "grey",
+    "dy": 0
+   },
+   {
+    "at": "L5:first",
+    "until": "L6-0.1",
+    "ticker": "JEW",
+    "year": -586,
+    "text": "586 BCE",
+    "col": "red",
+    "dy": -150
+   },
+   {
+    "at": "L13:never",
+    "until": "L14-0.1",
+    "ticker": "JEW",
+    "year": 1650,
+    "text": "7,000: never zero",
+    "col": "yellow",
+    "dy": -170
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/pop_stock_3000/pf_mern1.jpg",
+    "at": "L3:philistines",
+    "until": "L3e",
+    "credit": "Merneptah Stele: Webscribe, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.42,
+     1.0,
+     0.5,
+     0.36,
+     1.1
+    ],
+    "dim": 0.25
+   },
+   {
+    "file": "templates/photos/pop_stock_3000/am_lachish.jpg",
+    "at": "L5",
+    "until": "L5:then",
+    "credit": "Osama Shukir Muhammed Amin, CC BY-SA 4.0",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.1
+    ],
+    "dim": 0.2
+   },
+   {
+    "file": "templates/photos/pop_stock_3000/am_titus2.jpg",
+    "at": "L8",
+    "until": "L8:and",
+    "credit": "Arch of Titus relief, Rome: public domain",
+    "kb": [
+     0.42,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.08
+    ],
+    "dim": 0.2
+   },
+   {
+    "file": "templates/photos/pop_stock_3000/salzmann_birket.jpg",
+    "at": "L13:jerusalem",
+    "until": "L13e",
+    "credit": "Jerusalem, 1856: Auguste Salzmann, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.56,
+     0.5,
+     1.1
+    ],
+    "dim": 0.2
+   },
+   {
+    "file": "templates/photos/pop_stock_3000/ml_imm.jpg",
+    "at": "L16",
+    "until": "L16e",
+    "credit": "Haifa port, about 1949: public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.4,
+     1.1
+    ],
+    "dim": 0.2
+   },
+   {
+    "file": "templates/photos/pop_stock_3000/bm_jlm2.jpg",
+    "at": "L19",
+    "until": "L20-0.1",
+    "credit": "Jerusalem: Berthold Werner, public domain",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.35
+   }
+  ],
+  "band": {
+   "y0": 40,
+   "y1": 560,
+   "x0": 24,
+   "x1": 1056,
+   "r": 30,
+   "map_k": 95,
+   "labels": [
+    {
+     "text": "Israel",
+     "lon": 34.95,
+     "lat": 30.45,
+     "size": 40,
+     "align": "r",
+     "dx": -14
+    },
+    {
+     "text": "Gaza",
+     "lon": 34.25,
+     "lat": 31.4,
+     "size": 40,
+     "align": "r"
+    },
+    {
+     "text": "Judea and Samaria",
+     "lon": 35.62,
+     "lat": 31.95,
+     "size": 40,
+     "align": "l"
+    },
+    {
+     "text": "(West Bank)",
+     "lon": 35.62,
+     "lat": 31.95,
+     "size": 40,
+     "align": "l",
+     "dy": 44
+    },
+    {
+     "text": "Jordan",
+     "lon": 37.0,
+     "lat": 30.6,
+     "size": 40
+    },
+    {
+     "text": "Egypt",
+     "lon": 32.6,
+     "lat": 30.0,
+     "size": 40
+    },
+    {
+     "text": "Mediterranean Sea",
+     "lon": 33.1,
+     "lat": 32.6,
+     "size": 40
+    },
+    {
+     "text": "Lebanon",
+     "lon": 35.8,
+     "lat": 33.75,
+     "size": 40
+    },
+    {
+     "text": "Syria",
+     "lon": 37.3,
+     "lat": 33.1,
+     "size": 40
+    }
+   ]
+  },
+  "title_y": 615,
+  "hook_end_y": 300
+ },
+ "sources": [
+  {
+   "label": "Middle Bronze estimates: Broshi and Gophna, BASOR 261",
+   "year": 1986,
+   "at": "L1",
+   "until": "L3-0.1"
+  },
+  {
+   "label": "Ancient figures: scholarly estimates (Broshi 2001; DellaPergola 2001)",
+   "year": 2001,
+   "at": "L3",
+   "until": "L11-0.1"
+  },
+  {
+   "label": "Estimates: DellaPergola 2001; McCarthy 1990 (Ottoman era)",
+   "year": 1990,
+   "at": "L11",
+   "until": "L14-0.1"
+  },
+  {
+   "label": "British censuses 1922, 1931; Israel CBS; PCBS",
+   "year": 2025,
+   "at": "L14",
+   "until": "L15-0.1"
+  },
+  {
+   "label": "Refugees: UN Conciliation Commission estimate, 1951",
+   "year": 1951,
+   "at": "L15",
+   "until": "L16-0.1"
+  },
+  {
+   "label": "Israel CBS; PCBS. Incl. Judea and Samaria (West Bank) and Gaza",
+   "year": 2025,
+   "at": "L16",
+   "until": "L19-0.1"
+  }
+ ],
+ "end": {
+  "at": "L19",
+  "y": 280,
+  "balance": "Many peoples call this land *home.*",
+  "cta": "The Jewish line never hit *zero*"
+ },
+ "caption_en": "4,000 years. Who lived here? 📈\n\nIf peoples were stocks: who lived from the Jordan River to the sea, from 2000 BCE to today.\n\nCanaanite city-states grow to about 140,000 in the Middle Bronze Age, then decline (no reliable Late Bronze count, hence the gap). No reliable count exists for an Israelite people before about 1200 BCE; Israel is first named on the Merneptah Stele, about 1208 BCE.\nThe Jewish line rallies to about 350,000 by 750 BCE, crashes with Assyria and Babylon, climbs back to about 750,000, then crashes after Rome (70 and 135 CE).\nChristians lead under Byzantium. After the Arab conquest (636 CE), Muslims slowly become the majority.\nThe Jewish low: about 7,000 (1517 to 1800), still in Jerusalem, Safed, Hebron and Tiberias.\n1882: the First Aliyah. 1948: Israel is born, and about 700,000 Arabs flee or are expelled.\nToday: about 7.6 million Jews, 6.9 million Muslims, 230,000 Christians, 155,000 Druze and 900 Samaritans.\n\nMany peoples call this land home. The Jewish line never hit zero.\n\nScholarly estimates; includes Judea and Samaria (West Bank) and Gaza.\nSources: Broshi and Gophna, BASOR 261 (1986); Broshi (2001); DellaPergola (2001); McCarthy (1990); British censuses 1922, 1931; Israel CBS; PCBS; UN Conciliation Commission for Palestine (1951).\nPhotos (Wikimedia Commons): Webscribe (CC BY-SA 3.0); Osama Shukir Muhammed Amin (CC BY-SA 4.0); Arch of Titus relief (PD); Auguste Salzmann (PD); Haifa port, about 1949 (PD); Berthold Werner (PD). AI voice.\n\nWhich line surprised you?",
+ "caption_he": "4,000 שנה. מי חי כאן?\nאם עמים היו מניות: האוכלוסייה מהירדן ועד הים, מ־2000 לפני הספירה ועד היום.\nערי המדינה הכנעניות גדלות לכ־140,000 איש, ואז דועכות. אין הערכה אמינה לעם ישראלי לפני כ־1200 לפני הספירה: ישראל נזכרת לראשונה במצבת מרנפתח, בערך 1208 לפני הספירה.\nהקו היהודי עולה לכ־350,000, מתרסק עם אשור ובבל, חוזר לכ־750,000, ומתרסק שוב אחרי רומא.\nבשפל, כ־7,000 יהודים, אבל עדיין בירושלים, צפת, חברון וטבריה.\n1948: מדינת ישראל קמה, וכ־700,000 ערבים בורחים או מגורשים.\nהיום: כ־7.6 מיליון יהודים, 6.9 מיליון מוסלמים, נוצרים, דרוזים ו־900 שומרונים.\nעמים רבים קוראים לארץ הזאת בית. הקו היהודי אף פעם לא הגיע לאפס.",
+ "hashtags": [
+  "#Israel",
+  "#history",
+  "#facts"
+ ],
+ "cover": {
+  "t": 26.0,
+  "text": "4,000 years.|Who *lived* here?",
+  "label": "If peoples were stocks",
+  "dim": 0.75
+ },
+ "theme": "light"
+}

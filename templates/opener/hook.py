@@ -36,25 +36,28 @@ def make_he(text, size=124, maxw=1000):
     return np.asarray(im).astype(np.float32) / 255
 
 
-def make(text, size=124, maxw=1000):
+def make(text, size=124, maxw=1000, col=(255, 255, 255), gold=GOLD_RGB):
+    """col / gold: text and *word* colours (RGB); defaults white and gold (people_stock light theme: ink and dark gold)"""
+    gold_c = gold
     import re
     if re.search(r"[֐-׿]", text): return make_he(text, size, maxw)
     fnt = ImageFont.truetype(FONT, size); lines = [l.strip() for l in text.split("|")]
     lh = int(size * 1.1); pad = 40
     widths = [sum(fnt.getlength(w.strip("*") + " ") for w in ln.split()) - fnt.getlength(" ") for ln in lines]
     s = min(1.0, maxw / max(widths))
-    if s < 1: return make(text, int(size * s), maxw)
+    if s < 1: return make(text, int(size * s), maxw, col, gold)
     im = Image.new("RGBA", (maxw + 2 * pad, lh * len(lines) + 2 * pad), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for i, ln in enumerate(lines):
         x = (maxw + 2 * pad - widths[i]) / 2; y = pad + i * lh + lh / 2
         for w in ln.split():
-            gold = w.startswith("*") and w.rstrip(".,!?").endswith("*"); wt = w.replace("*", "")
-            d.text((x, y), wt, font=fnt, fill=GOLD_RGB + (255,) if gold else (255, 255, 255, 255), anchor="lm")
+            gold_w = w.startswith("*") and w.rstrip(".,!?").endswith("*"); wt = w.replace("*", "")
+            d.text((x, y), wt, font=fnt, fill=tuple(gold_c) + (255,) if gold_w else tuple(col) + (255,), anchor="lm")
             x += fnt.getlength(wt + " ")
     return np.asarray(im).astype(np.float32) / 255
 
 
-def paste(fr, rgba, cx, cy, scale, alpha):
+def paste(fr, rgba, cx, cy, scale, alpha, halo="dark"):
+    """halo "dark" (default): soft dark shadow under the text; "light": a soft white glow instead (light backgrounds)"""
     if alpha <= 0.01: return fr
     im = cv2.resize(rgba, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA if scale < 1 else cv2.INTER_LINEAR)
     h, w = im.shape[:2]; x0, y0 = int(round(cx - w / 2)), int(round(cy - h / 2))
@@ -62,7 +65,7 @@ def paste(fr, rgba, cx, cy, scale, alpha):
     if xb <= xa or yb <= ya: return fr
     sub = im[ya - y0:yb - y0, xa - x0:xb - x0]; a = sub[..., 3:4] * alpha
     sh = cv2.GaussianBlur(sub[..., 3], (0, 0), 12)[..., None] * alpha * 0.6
-    reg = fr[ya:yb, xa:xb] * (1 - sh); col = sub[..., 2::-1] * 255
+    reg = fr[ya:yb, xa:xb] * (1 - sh) + (255.0 * sh if halo == "light" else 0); col = sub[..., 2::-1] * 255
     fr[ya:yb, xa:xb] = reg * (1 - a) + col * a
     return fr
 
