@@ -34,7 +34,7 @@ data keys:
                   strike_at  anchor: a red line crosses the line out
   total         {label, x, y, w, steps: [{at, text}]} running total box on the board; earlier values get crossed out
   photos        [{file, at, until, credit, x, y, w, rot}] polaroid magneted onto the board (x, y = centre; w = photo width)
-  dots          {at, until, text, sub, n} connect-the-dots ending drawn on a clean board: n yellow dots joined by sky
+  dots          {at, until, text, sub, n, y, sub_y, w, sub_w} (y/sub_y: px below the board top, default 560/720; w/sub_w: max width) connect-the-dots ending drawn on a clean board: n yellow dots joined by sky
                 lines, then `text` (handwriting) and `sub` (red marker), e.g. "We connect the dots." / "Follow @noamroz__"
   loop_at       anchor: board wipes and page 0's pre lines are rewritten for the loop (default: start of the last line)
   subs_y        subtitle centre y (default 1600)
@@ -473,10 +473,10 @@ def run(S):
                 da = a * seg(t, DT["t0"] + k * span / n, DT["t0"] + k * span / n + 0.2)
                 if da > 0.01: cv.circ(x, y, 26, YEL, da, stroke="#163261", lw=5)
             p = seg(t, DT["t0"] + 1.0, DT["t0"] + 2.0, _lin)
-            cv.image(reveal(DT["img"], p), bx + bw / 2, by + 560, min(1.0, (bw - 100) / DT["img"].shape[1]), a)
+            cv.image(reveal(DT["img"], p), bx + bw / 2, by + float(DT.get("y", 560)), min(1.0, float(DT.get("w", bw - 100)) / DT["img"].shape[1]), a)
             if DT["sub_img"] is not None:
                 p2 = seg(t, DT["t0"] + 2.0, DT["t0"] + 2.9, _lin)
-                cv.image(reveal(DT["sub_img"], p2), bx + bw / 2, by + 720, min(1.0, (bw - 100) / DT["sub_img"].shape[1]), a)
+                cv.image(reveal(DT["sub_img"], p2), bx + bw / 2, by + float(DT.get("sub_y", 720)), min(1.0, float(DT.get("sub_w", bw - 100)) / DT["sub_img"].shape[1]), a)
         if G:
             g_er = A(GI["erase"]) if GI["erase"] is not None else ((DT["t0"] - 0.8) if DT else LOOP - 0.8)
             ga = wipe_alpha(t, g_er) if t >= g_er else 1.0
