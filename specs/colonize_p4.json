@@ -1,0 +1,684 @@
+{
+ "id": "colonize_p4",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Jews colonized the|*Caribbean?* Let's check.",
+ "opener": {
+  "style": "globe_spin_fast"
+ },
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "pron": {
+  "lex": {
+   "merneptah": "ˈ|m|ɛ|r|n|ɛ|p|t|ɑ",
+   "merneptah's": "ˈ|m|ɛ|r|n|ɛ|p|t|ɑ|z"
+  }
+ },
+ "subs_replace": {
+  "twelve oh eight": "1208"
+ },
+ "lines": [
+  {
+   "say": "Have you heard how the Jews colonized the Caribbean?",
+   "gap": 0.15
+  },
+  {
+   "say": "Oh, wait. That was Spain first, in 1494. Then Britain, France and the Dutch.",
+   "screen": "*Spain,* then Britain, France, the Dutch"
+  },
+  {
+   "say": "Fine. The Middle East, then. That was the Jews?",
+   "screen": "Middle East: *the Jews?*"
+  },
+  {
+   "say": "The Ottoman Empire, from 1516, for four hundred years. Then Britain and France.",
+   "screen": "*Ottomans* from 1516. Then *Britain and France*"
+  },
+  {
+   "say": "Central Asia? Silk Road. Great weather.",
+   "screen": "Central Asia: *the Jews?*"
+  },
+  {
+   "say": "Russia. Tashkent fell in 1865.",
+   "screen": "Central Asia: *Russia,* 1865"
+  },
+  {
+   "say": "New Zealand. Last try.",
+   "screen": "New Zealand: *the Jews?*"
+  },
+  {
+   "say": "Britain. The Treaty of Waitangi was signed in 1840.",
+   "screen": "New Zealand: *Britain,* 1840"
+  },
+  {
+   "say": "Wait. So the Jews haven't colonized anywhere? Oh my God.",
+   "screen": "So... the Jews colonized *nowhere?*",
+   "gap": 0.3
+  },
+  {
+   "say": "Oh, wait. There's one place they're accused of colonizing.",
+   "screen": "*One* place, they say"
+  },
+  {
+   "say": "The one place where the Jewish story starts.",
+   "screen": "Where the Jewish story *starts*"
+  },
+  {
+   "say": "Egypt's Merneptah Stele names Israel there, around twelve oh eight BCE.",
+   "screen": "*1208 BCE:* Merneptah Stele names *Israel*"
+  },
+  {
+   "say": "Hard to colonize your own home.",
+   "screen": "Hard to colonize your *own home*",
+   "gap": 0.2
+  },
+  {
+   "say": "Arabs have lived there for centuries too. Both stories are real.",
+   "gap": 0.15
+  },
+  {
+   "say": "Havana, Damascus, Tashkent, Waitangi: empires far from home. The Jews came back to theirs.",
+   "screen": "Empires left home. Jews *came back.*",
+   "gap": 0.1
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, let's check one more:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   -20.0,
+   20.0,
+   300.0
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L0:caribbean",
+    "view": [
+     -72.0,
+     18.0,
+     32.0,
+     980
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L2-0.2",
+    "view": [
+     38.0,
+     30.0,
+     36.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     66.0,
+     42.0,
+     40.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6-0.2",
+    "view": [
+     173.0,
+     -41.0,
+     22.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L8-0.2",
+    "view": [
+     70.0,
+     18.0,
+     330.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L10-0.2",
+    "view": [
+     35.4,
+     31.7,
+     8.5,
+     980
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L14-0.2",
+    "view": [
+     70.0,
+     18.0,
+     330.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L17",
+    "view": [
+     -20.0,
+     20.0,
+     300.0,
+     900
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L1",
+    "until": "L10",
+    "code": "CUB",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L1+0.10",
+    "until": "L10",
+    "code": "HTI",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L1+0.20",
+    "until": "L10",
+    "code": "DOM",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L1+0.30",
+    "until": "L10",
+    "code": "JAM",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L1+0.40",
+    "until": "L10",
+    "code": "PRI",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L1+0.50",
+    "until": "L10",
+    "code": "BHS",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L1+0.60",
+    "until": "L10",
+    "code": "TTO",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3",
+    "until": "L10",
+    "code": "SYR",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3+0.10",
+    "until": "L10",
+    "code": "LBN",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3+0.20",
+    "until": "L10",
+    "code": "JOR",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3+0.30",
+    "until": "L10",
+    "code": "IRQ",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3+0.40",
+    "until": "L10",
+    "code": "EGY",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3",
+    "until": "L4",
+    "code": "TUR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L5",
+    "until": "L10",
+    "code": "UZB",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5+0.10",
+    "until": "L10",
+    "code": "KAZ",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5+0.20",
+    "until": "L10",
+    "code": "TKM",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5+0.30",
+    "until": "L10",
+    "code": "KGZ",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5+0.40",
+    "until": "L10",
+    "code": "TJK",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7",
+    "until": "L10",
+    "code": "NZL",
+    "color": "#D63031",
+    "alpha": 0.88
+   }
+  ],
+  "pins": [
+   {
+    "at": "L1+0.3",
+    "until": "L2",
+    "lon": -71.08,
+    "lat": 19.88,
+    "label": "La Isabela 1494",
+    "color": "yellow"
+   },
+   {
+    "at": "L1+0.3",
+    "until": "L2",
+    "lon": -76.8,
+    "lat": 18.0,
+    "label": "Jamaica 1655",
+    "color": "yellow"
+   },
+   {
+    "at": "L3+0.3",
+    "until": "L4",
+    "lon": 28.98,
+    "lat": 41.01,
+    "label": "Istanbul",
+    "color": "yellow"
+   },
+   {
+    "at": "L3+0.3",
+    "until": "L4",
+    "lon": 36.29,
+    "lat": 33.51,
+    "label": "Damascus",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L6",
+    "lon": 69.24,
+    "lat": 41.3,
+    "label": "Tashkent 1865",
+    "color": "yellow"
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L8",
+    "lon": 174.08,
+    "lat": -35.27,
+    "label": "Waitangi 1840",
+    "color": "yellow"
+   }
+  ],
+  "counter": {
+   "label": "Places the Jews colonized",
+   "at": "L1",
+   "until": "L10",
+   "y": 1480,
+   "steps": [
+    {
+     "at": "L1+0.4",
+     "text": "0 of 1"
+    },
+    {
+     "at": "L3+0.4",
+     "text": "0 of 2"
+    },
+    {
+     "at": "L5+0.4",
+     "text": "0 of 3"
+    },
+    {
+     "at": "L7+0.4",
+     "text": "0 of 4"
+    }
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/colonize_p4/willemstad.jpg",
+    "at": "L1+0.9",
+    "until": "L1e",
+    "credit": "Handelskade, Willemstad: Martin Falbisoner, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p4/topkapi.jpg",
+    "at": "L3+0.9",
+    "until": "L3e",
+    "credit": "Topkapi Palace, Istanbul: A.Savin, FAL",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p4/samarkand.jpg",
+    "at": "L5+0.9",
+    "until": "L5e",
+    "credit": "Registan, Samarkand: Stomac, CC BY-SA 2.0 fr",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p4/waitangi.jpg",
+    "at": "L7+0.9",
+    "until": "L7e",
+    "credit": "Treaty of Waitangi, Marcus King: Archives New Zealand, CC BY-SA 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p4/stele.jpg",
+    "at": "L11:merneptah",
+    "until": "L11e",
+    "credit": "Merneptah Stele, Israel line: Darer101, CC BY-SA 4.0",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.15
+    ],
+    "dim": 0.3
+   }
+  ],
+  "names": [
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Gaza",
+    "lon": 34.1,
+    "lat": 31.45,
+    "size": 42
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 48
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 48
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 44
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 48
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Mediterranean Sea",
+    "lon": 33.2,
+    "lat": 32.9,
+    "size": 40
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.6,
+    "lat": 32.35,
+    "size": 36
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Turkey",
+    "lon": 34.5,
+    "lat": 39.2,
+    "size": 48
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Syria",
+    "lon": 38.6,
+    "lat": 35.2,
+    "size": 44
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Iraq",
+    "lon": 43.5,
+    "lat": 33.0,
+    "size": 48
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Egypt",
+    "lon": 29.8,
+    "lat": 26.5,
+    "size": 48
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 30.6,
+    "size": 40
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Lebanon",
+    "lon": 35.0,
+    "lat": 34.4,
+    "size": 36
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Israel",
+    "lon": 33.6,
+    "lat": 31.2,
+    "size": 36
+   },
+   {
+    "at": "L2",
+    "until": "L4",
+    "text": "Mediterranean Sea",
+    "lon": 26.0,
+    "lat": 34.0,
+    "size": 40
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L17",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Britannica, West Indies: history; Hispaniola",
+   "year": 2024,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Britannica, Ottoman Empire; mandates",
+   "year": 2024,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Britannica, Tashkent; Central Asia",
+   "year": 2024,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Britannica, Treaty of Waitangi",
+   "year": 2024,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "Merneptah Stele (Britannica; Biblical Archaeology Society)",
+   "year": 2024,
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "label": "Britannica, Palestine: history",
+   "year": 2024,
+   "at": "L13",
+   "until": "L13e"
+  }
+ ],
+ "end": {
+  "at": "L13",
+  "until": "L13e+0.1",
+  "balance": "Both stories are *real.*",
+  "y": 1000
+ },
+ "cover": {
+  "t": 2.6,
+  "big": "?",
+  "text": "Jews colonized the|*Caribbean?*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Colonialism",
+  "#JewishHistory"
+ ],
+ "caption_en": "Have you heard how the Jews colonized the Caribbean? Let's check. 🌍\n\n• The Caribbean: Spain first (La Isabela on Hispaniola, 1494), then Britain, France and the Dutch.\n• The Middle East: the Ottoman Empire from 1516 for about 400 years, then British and French mandates after World War I.\n• Central Asia: Russia. Tashkent fell in 1865.\n• New Zealand: Britain. The Treaty of Waitangi, 1840.\n\nJews: 0 out of 4.\n\nThe one land Jews are accused of colonizing is where the Jewish story starts. Around 1208 BCE, Pharaoh Merneptah's victory stone, the Merneptah Stele, names \"Israel\" there: the earliest known mention.\n\nArabs have lived there for centuries too. Both stories are real.\n\nSources: Britannica (West Indies, Ottoman Empire, Tashkent, Treaty of Waitangi, Merneptah Stele).\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "שמעתם איך היהודים כבשו את הקריביים? בואו נבדוק.\nהקריביים: ספרד, 1494, ואז בריטניה, צרפת והולנד. המזרח התיכון: האימפריה העות'מאנית מ-1516, ואז בריטניה וצרפת. מרכז אסיה: רוסיה, 1865. ניו זילנד: בריטניה, 1840.\nהיהודים: 0 מתוך 4.\nהארץ היחידה שמאשימים את היהודים ב\"קולוניזציה\" שלה היא המקום שבו הסיפור היהודי מתחיל: סביב 1208 לפנה\"ס, אסטלת מרנפתח המצרית מזכירה שם את \"ישראל\".\nגם ערבים חיים שם מאות שנים. שני הסיפורים אמיתיים.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל. עקבו לנקודה הבאה."
+}

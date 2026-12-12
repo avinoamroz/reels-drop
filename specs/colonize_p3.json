@@ -1,0 +1,558 @@
+{
+ "id": "colonize_p3",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Jews colonized *Indonesia?*|Let's check.",
+ "opener": {
+  "style": "globe_spin_fast"
+ },
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "pron": {
+  "lex": {
+   "merneptah": "ˈ|m|ɛ|r|n|ɛ|p|t|ɑ",
+   "merneptah's": "ˈ|m|ɛ|r|n|ɛ|p|t|ɑ|z"
+  }
+ },
+ "subs_replace": {
+  "twelve oh eight": "1208"
+ },
+ "lines": [
+  {
+   "say": "Have you heard how the Jews colonized Indonesia?",
+   "gap": 0.15
+  },
+  {
+   "say": "Oh, wait. That was the Dutch. Their trading company built Batavia in 1619.",
+   "screen": "Indonesia: *the Dutch,* 1619"
+  },
+  {
+   "say": "Okay. Vietnam, then. That was the Jews?",
+   "screen": "Vietnam: *the Jews?*"
+  },
+  {
+   "say": "France. French Indochina was set up in 1887.",
+   "screen": "Vietnam, Laos, Cambodia: *France,* 1887"
+  },
+  {
+   "say": "The Philippines? Must be the Jews.",
+   "screen": "Philippines: *the Jews?*"
+  },
+  {
+   "say": "Spain, from 1565. Then the United States, in 1898.",
+   "screen": "*Spain,* 1565. Then the *US,* 1898"
+  },
+  {
+   "say": "Korea, then. Final answer?",
+   "screen": "Korea: *the Jews?*"
+  },
+  {
+   "say": "Japan. It took Taiwan in 1895, and Korea in 1910.",
+   "screen": "*Japan:* Taiwan 1895, Korea 1910"
+  },
+  {
+   "say": "Wait. So the Jews haven't colonized anywhere? Oh my God.",
+   "screen": "So... the Jews colonized *nowhere?*",
+   "gap": 0.3
+  },
+  {
+   "say": "Oh, wait. There's one place they're accused of colonizing.",
+   "screen": "*One* place, they say"
+  },
+  {
+   "say": "The one place where the Jewish story starts.",
+   "screen": "Where the Jewish story *starts*"
+  },
+  {
+   "say": "Egypt's Merneptah Stele names Israel there, around twelve oh eight BCE.",
+   "screen": "*1208 BCE:* Merneptah Stele names *Israel*"
+  },
+  {
+   "say": "Hard to colonize your own home.",
+   "screen": "Hard to colonize your *own home*",
+   "gap": 0.2
+  },
+  {
+   "say": "Arabs have lived there for centuries too. Both stories are real.",
+   "gap": 0.15
+  },
+  {
+   "say": "Batavia, Hanoi, Manila, Seoul: empires far from home. The Jews came back to theirs.",
+   "screen": "Empires left home. Jews *came back.*",
+   "gap": 0.1
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, let's check one more:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   100.0,
+   15.0,
+   260.0
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L0:indonesia",
+    "view": [
+     115.0,
+     -3.0,
+     50.0,
+     980
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L2-0.2",
+    "view": [
+     105.0,
+     15.0,
+     26.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     122.5,
+     12.0,
+     22.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6-0.2",
+    "view": [
+     124.0,
+     31.0,
+     30.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L8-0.2",
+    "view": [
+     70.0,
+     18.0,
+     330.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L10-0.2",
+    "view": [
+     35.4,
+     31.7,
+     8.5,
+     980
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L14-0.2",
+    "view": [
+     70.0,
+     18.0,
+     330.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L17",
+    "view": [
+     100.0,
+     15.0,
+     260.0,
+     900
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L1",
+    "until": "L10",
+    "code": "IDN",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3",
+    "until": "L10",
+    "code": "VNM",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3+0.10",
+    "until": "L10",
+    "code": "LAO",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3+0.20",
+    "until": "L10",
+    "code": "KHM",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5",
+    "until": "L10",
+    "code": "PHL",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7",
+    "until": "L10",
+    "code": "KOR",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7+0.10",
+    "until": "L10",
+    "code": "PRK",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7+0.20",
+    "until": "L10",
+    "code": "TWN",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "code": "JPN",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   }
+  ],
+  "pins": [
+   {
+    "at": "L1+0.3",
+    "until": "L2",
+    "lon": 106.85,
+    "lat": -6.2,
+    "label": "Batavia 1619",
+    "color": "yellow"
+   },
+   {
+    "at": "L3+0.3",
+    "until": "L4",
+    "lon": 105.85,
+    "lat": 21.03,
+    "label": "Hanoi",
+    "color": "yellow"
+   },
+   {
+    "at": "L3+0.3",
+    "until": "L4",
+    "lon": 106.7,
+    "lat": 10.78,
+    "label": "Saigon",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L6",
+    "lon": 123.9,
+    "lat": 10.3,
+    "label": "Cebu 1565",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L6",
+    "lon": 120.98,
+    "lat": 14.6,
+    "label": "Manila",
+    "color": "yellow"
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L8",
+    "lon": 126.98,
+    "lat": 37.57,
+    "label": "Seoul 1910",
+    "color": "yellow"
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L8",
+    "lon": 121.56,
+    "lat": 25.04,
+    "label": "Taipei 1895",
+    "color": "yellow"
+   }
+  ],
+  "counter": {
+   "label": "Places the Jews colonized",
+   "at": "L1",
+   "until": "L10",
+   "y": 1480,
+   "steps": [
+    {
+     "at": "L1+0.4",
+     "text": "0 of 1"
+    },
+    {
+     "at": "L3+0.4",
+     "text": "0 of 2"
+    },
+    {
+     "at": "L5+0.4",
+     "text": "0 of 3"
+    },
+    {
+     "at": "L7+0.4",
+     "text": "0 of 4"
+    }
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/colonize_p3/batavia.jpg",
+    "at": "L1+0.9",
+    "until": "L1e",
+    "credit": "Batavia City Hall, Jakarta: Chainwit., CC BY 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p3/hanoi.jpg",
+    "at": "L3+0.9",
+    "until": "L3e",
+    "credit": "Hanoi Opera House: xiquinhosilva, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p3/manila.jpg",
+    "at": "L5+0.9",
+    "until": "L5e",
+    "credit": "Fort Santiago, Manila: Vyacheslav Argenberg, CC BY 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p3/seoul.jpg",
+    "at": "L7+0.9",
+    "until": "L7e",
+    "credit": "Japanese General Government Building, Seoul: Canadiana, CC BY-SA 3.0",
+    "kb": [
+     0.2,
+     0.45,
+     1.0,
+     0.22,
+     0.42,
+     1.06
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p3/stele.jpg",
+    "at": "L11:merneptah",
+    "until": "L11e",
+    "credit": "Merneptah Stele, Israel line: Darer101, CC BY-SA 4.0",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.15
+    ],
+    "dim": 0.3
+   }
+  ],
+  "names": [
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Gaza",
+    "lon": 34.1,
+    "lat": 31.45,
+    "size": 42
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 48
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 48
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 44
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 48
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Mediterranean Sea",
+    "lon": 33.2,
+    "lat": 32.9,
+    "size": 40
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.6,
+    "lat": 32.35,
+    "size": 36
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L17",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Britannica, Dutch East India Company; Jakarta",
+   "year": 2024,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Britannica, French Indochina",
+   "year": 2024,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Britannica, Philippines: history",
+   "year": 2024,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Britannica, Korea under Japanese rule; Taiwan",
+   "year": 2024,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "Merneptah Stele (Britannica; Biblical Archaeology Society)",
+   "year": 2024,
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "label": "Britannica, Palestine: history",
+   "year": 2024,
+   "at": "L13",
+   "until": "L13e"
+  }
+ ],
+ "end": {
+  "at": "L13",
+  "until": "L13e+0.1",
+  "balance": "Both stories are *real.*",
+  "y": 1000
+ },
+ "cover": {
+  "t": 2.6,
+  "big": "?",
+  "text": "Jews colonized|*Indonesia?*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Colonialism",
+  "#JewishHistory"
+ ],
+ "caption_en": "Have you heard how the Jews colonized Indonesia? Let's check. 🌏\n\n• Indonesia: the Dutch. The Dutch East India Company built Batavia (Jakarta) in 1619.\n• Vietnam, Laos, Cambodia: France. French Indochina was formed in 1887.\n• The Philippines: Spain from 1565, then the United States from 1898.\n• Korea and Taiwan: Japan. Taiwan in 1895, Korea in 1910.\n\nJews: 0 out of 4.\n\nThe one land Jews are accused of colonizing is where the Jewish story starts. Around 1208 BCE, Pharaoh Merneptah's victory stone, the Merneptah Stele, names \"Israel\" there: the earliest known mention.\n\nArabs have lived there for centuries too. Both stories are real.\n\nSources: Britannica (Dutch East India Company, French Indochina, Philippines, Korea, Taiwan, Merneptah Stele).\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.",
+ "caption_he": "שמעתם איך היהודים כבשו את אינדונזיה? בואו נבדוק.\nאינדונזיה: הולנד, 1619. וייטנאם, לאוס וקמבודיה: צרפת, 1887. הפיליפינים: ספרד, 1565, ואז ארה\"ב, 1898. קוריאה וטייוואן: יפן.\nהיהודים: 0 מתוך 4.\nהארץ היחידה שמאשימים את היהודים ב\"קולוניזציה\" שלה היא המקום שבו הסיפור היהודי מתחיל: סביב 1208 לפנה\"ס, אסטלת מרנפתח המצרית מזכירה שם את \"ישראל\".\nגם ערבים חיים שם מאות שנים. שני הסיפורים אמיתיים.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל. עקבו לנקודה הבאה."
+}
