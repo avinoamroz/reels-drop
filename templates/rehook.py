@@ -14,7 +14,13 @@ data keys:
   hook_y     default 760
   peek_blur, peek_dim, text_panels   background blur (default 16), brightness (default 0.36), dark panels behind the text
   peek_src   optional repo path of another clip for the card's background (e.g. a pre-rendered frame-0 map), default the source
-  peek_speed playback speed of the background clip (default 0.6); peek_zoom extra slow zoom over the card (default 0.08)
+  peek_speed playback speed of the background clip (default 0.6; "match" = (cut - peek) / card length, so the
+             background reaches the cut frame as the card ends); peek_zoom extra slow zoom over the card (default 0.08)
+  peek_zoom0 starting zoom of the background (default 1.0); with peek_zoom = 1 - peek_zoom0 the card ends at the
+             source's own framing, so the cross-fade into the body does not jump (12 Dec)
+  hook_size  hook text size in px (default 130)
+  mask       list of {y0, y1, blur, dim}: horizontal bands of the background (output coords) blurred and dimmed with
+             feathered edges, to hide the source's own old hook text and burned-in subtitles under the new card (12 Dec)
 """
 import os, sys, math, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core"))
@@ -35,15 +41,20 @@ def run(S):
     VO = None; CH = []
     if S.get("lines"):                       # spoken new hook (Cartesia via the normal voice path): the card lasts as long as the line
         J = build_voice(S, work); T = Timing(J, 0.35); VO = f"{work}/vo.wav"; hd = max(hd, T.END + 0.15); CH = sub_chunks(T, S.get("subs_replace"))
-    PS = float(D.get("peek_speed", 0.6)); psrc = os.path.join(REPO, D["peek_src"]) if D.get("peek_src") else src
+    PS = D.get("peek_speed", 0.6); PS = max(0.1, (cut - float(D.get("peek", 0.0))) / hd) if PS == "match" else float(PS); psrc = os.path.join(REPO, D["peek_src"]) if D.get("peek_src") else src
     peek = float(D.get("peek", 0.0 if D.get("peek_src") else L * 0.6)); PF = read_frames(psrc, peek, hd * PS + 0.2)
-    hook_img = HK.make(S["_hook"], 130); HY = D.get("hook_y", 760); CT = D.get("count")
+    hook_img = HK.make(S["_hook"], int(D.get("hook_size", 130))); HY = D.get("hook_y", 760); CT = D.get("count")
     BR = D.get("brand")
 
     def frame(t):
-        k = min(len(PF) - 1, int(t * PS * FPS)); z = 1.0 + float(D.get("peek_zoom", 0.08)) * (t / hd)
+        k = min(len(PF) - 1, int(t * PS * FPS)); z = float(D.get("peek_zoom0", 1.0)) + float(D.get("peek_zoom", 0.08)) * (t / hd)
         bl = float(D.get("peek_blur", 16)); bg = (cv2.GaussianBlur(PF[k], (0, 0), bl) if bl > 0 else PF[k]).astype(np.float32)
         M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z); bg = cv2.warpAffine(bg, M, (W, H), borderMode=cv2.BORDER_REFLECT) * float(D.get("peek_dim", 0.36))
+        for mk in D.get("mask") or []:   # hide old hook text / burned subtitles in the background (feathered band)
+            y0, y1 = max(0, int(mk["y0"])), min(H, int(mk["y1"])); fe = float(mk.get("feather", 28))
+            band = cv2.GaussianBlur(bg[y0:y1], (0, 0), float(mk.get("blur", 30))) * float(mk.get("dim", 0.4))
+            yy = np.arange(y1 - y0, dtype=np.float32); a = np.clip(np.minimum(yy, y1 - y0 - 1 - yy) / fe, 0, 1)[:, None, None]
+            bg[y0:y1] = bg[y0:y1] * (1 - a) + band * a
         cv = Canvas(bg)
         if D.get("text_panels"):     # readable panels over a sharp, moving background; the source's burned subtitles band is shaded out
             cv.rrect(0, 1480, 1080, 300, 0, "#0B1730", 0.92)
