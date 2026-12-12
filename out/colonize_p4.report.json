@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Jews colonized the|*Caribbean?* Let's check.",
- "duration": 58.87,
+ "duration": 54.0,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -0.4
+  "lufs": -16.3,
+  "true_peak": -1.0
  },
  "outputs": {
   "mp4": "out/colonize_p4.mp4",
@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.984,
+  "score": 0.966,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -90,7 +90,7 @@
    },
    {
     "line": "Central Asia? Silk Road. Great weather.",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    },
    {
@@ -115,8 +115,8 @@
    },
    {
     "line": "Oh, wait. There's one place they're accused of colonizing.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.778,
+    "flag": "MISS"
    },
    {
     "line": "The one place where the Jewish story starts.",
@@ -144,7 +144,7 @@
     "flag": "ok"
    },
    {
-    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "line": "We connect the dots, so you can be Israel's best advocate.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -154,23 +154,23 @@
     "flag": "ok"
    }
   ],
-  "heard": "Have you heard how the Jews colonized the Caribbean? Oh wait, that was Spain first, in 1494. Then Britain, France, and the Dutch. Fine. The Middle East, then. That was the Jews, the Ottoman Empire, from 1516 for 400 years. Then Britain and France, Central Asia, Silk Road, Great Weather, Russia. Tashkent fell in 1865, New Zealand, last try, Britain. The Treaty of Waitangi was signed in 1840, wait, so the Jews haven't colonized anywhere. Oh my god. Oh wait, there's one place they're accused of colonizing. The one place where the Jewish story starts. Egypt's Merneptah steel names Israel there, around 1208 BCE. Hard to colonize your own home. Arabs have lived there for centuries too. Both stories are real. Havana, Damascus, Tashkent, Waitangi, empires far from home. The Jews came back to theirs. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So let's Let's check one more.",
+  "heard": "Have you heard how the Jews colonized the Caribbean? Oh, wait, that was Spain first, in 1494. Then Britain, France, and the Dutch. Fine. The Middle East, then. That was the Jews? The Ottoman Empire from 1516 for 400 years. Then Britain, and France. Central Asia, Silk Road, grey weather, Russia. Tashkent fell in 1865. New Zealand, last try. Britain. The Treaty of Waitangi was signed in 1840. Wait, so the Jews haven't colonized anywhere. Oh my god. Oh wait. they're accused of colonizing. The one place where the Jewish story starts. It's Egypt's Merneptah, stealing names Israel there, around 1208 BCE. Hard to colonize your own home. Arabs have lived there for centuries too. Both stories are real. Havana, Damascus, Tashkent, Waitangi. Empires far from home, the Jews came back to theirs. We connect the dots, so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So let's check one more.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "body_s": 57.37,
+ "body_s": 52.51,
  "opener": {
   "style": "globe_spin_fast",
   "opener_s": 2.4,
   "narration_starts": 1.5
  },
  "mix": {
-  "lufs": -16.1,
+  "lufs": -16.2,
   "true_peak": -2.0
  },
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 231.3
+ "render_s": 283.3
 }
