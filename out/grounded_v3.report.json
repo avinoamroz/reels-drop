@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "grounded",
  "hook": "Answer hate in *6* words.",
- "duration": 31.1,
+ "duration": 32.9,
  "audio": {
-  "lufs": -15.9,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/grounded_v3.mp4",
@@ -28,7 +28,7 @@
  ],
  "sources": [],
  "transcript": {
-  "score": 0.935,
+  "score": 0.989,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -53,12 +53,12 @@
    },
    {
     "line": "Type six words: Love and peace. Am Yisrael Chai.",
-    "score": 0.667,
-    "flag": "MISS"
+    "score": 0.889,
+    "flag": "ok"
    },
    {
     "line": "It means: the people of Israel live.",
-    "score": 0.857,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -77,17 +77,17 @@
     "flag": "ok"
    },
    {
-    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "line": "We connect the dots, so you can be Israel's best advocate.",
     "score": 1.0,
     "flag": "ok"
    },
    {
     "line": "Next time your phone explodes, answer in six words.",
-    "score": 0.778,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    }
   ],
-  "heard": "Answer hate in six words. Your phone explodes. Curses insults all caps. Your heart races. Your thumbs want to fight. Stop. Slow it down. Type six words. Love and peace. And be Israel high. It means people of Israel live. And look who's standing behind you. My tip, three steps. Don't read it twice. Breathe. Answer short and kind or not at all. Calm is a strength. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. Next time your phone explodes, Answering six words.",
+  "heard": "Answer hate in six words. Your phone explodes. Curses, insults, all caps. Your heart races. Your thumbs want to fight. Stop. Slow it down. Type six words. Love and peace. Am Yisrael high. It means the people of Israel live. And look who's standing behind you. My tip? Three steps. Don't read it twice. Breathe. Answer short and kind or not at all. Calm is a strength. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Ross for more. Next time your phone explodes, answer in six words.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -95,10 +95,10 @@
  "scenes": 5,
  "mix": {
   "lufs": -16.0,
-  "true_peak": -1.9
+  "true_peak": -2.1
  },
  "lint_warnings": [
   "no sources"
  ],
- "render_s": 88.0
+ "render_s": 56.5
 }
