@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "grounded",
  "hook": "Toddler meltdown. *Aisle 5.*",
- "duration": 34.83,
+ "duration": 31.73,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -1.6
  },
  "outputs": {
   "mp4": "out/grounded_v7.mp4",
@@ -28,13 +28,13 @@
  ],
  "sources": [],
  "transcript": {
-  "score": 0.967,
+  "score": 0.94,
   "model": "faster-whisper small.en",
   "lines": [
    {
     "line": "Toddler meltdown. Aisle five.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.75,
+    "flag": "MISS"
    },
    {
     "line": "Here's how to deal with people who scream at you online.",
@@ -53,8 +53,8 @@
    },
    {
     "line": "You didn't take it personally. You stayed the adult.",
-    "score": 0.778,
-    "flag": "MISS"
+    "score": 0.889,
+    "flag": "ok"
    },
    {
     "line": "You kneel. You wait. You don't perform for the crowd.",
@@ -63,8 +63,8 @@
    },
    {
     "line": "Then you pick him up, and finish your shopping.",
-    "score": 0.889,
-    "flag": "ok"
+    "score": 0.778,
+    "flag": "MISS"
    },
    {
     "line": "Online, a pile on looks the same. Everyone's watching.",
@@ -83,32 +83,32 @@
    },
    {
     "line": "Calm is a strength.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.75,
+    "flag": "MISS"
    },
    {
-    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "line": "We connect the dots, so you can be Israel's best advocate.",
     "score": 1.0,
     "flag": "ok"
    },
    {
     "line": "Next time, think of aisle five.",
-    "score": 0.833,
-    "flag": "ok"
+    "score": 0.667,
+    "flag": "MISS"
    }
   ],
-  "heard": "Toddler meltdown, aisle five. Here's how to deal with people who scream at you online. Think of your own kids when they were young and went rogue in public. Floor, kicking, screaming. Everyone stares. You didn't take it personally or stay in the adult. You kneel, you wait. You don't perform for the crowd. Then you pick them up and finish your shopping. Online, a pile on looks the same. Everyone's watching. Their anger is noise, not a verdict on you. One calm line, then move on. My tip, don't let a tantrum set your pace. Calm is a strength. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. advocate. If you love Israeli facts, follow Noam Roz for more. Next time, think of IL-5.",
+  "heard": "Toddler meltdown, I-05. Here's how to deal with people who scream at you online. Think of your own kids when they were young and went rogue in public. Floor. Kicking. Screaming. Everyone stares. You didn't take it personally. You stay the adult. You kneel. You wait. You don't perform for the crowd. Then you pick them up. You finish your shopping. Online. A pile on looks the same. Everyone's watching. Their anger is noise, not a verdict on you. One calm line. Then move on. My tip. Don't let a tantrum set your pace. Calm is the strength. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. for more. Next time, think about a five.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "scenes": 6,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -1.6
  },
  "lint_warnings": [
   "no sources"
  ],
- "render_s": 48.9
+ "render_s": 82.8
 }
