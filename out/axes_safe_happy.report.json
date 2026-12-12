@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "scatter_flags",
  "hook": "Safer streets, but *half*|as happy?",
- "duration": 58.03,
+ "duration": 57.37,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.9
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/axes_safe_happy.mp4",
@@ -37,7 +37,7 @@
   }
  ],
  "transcript": {
-  "score": 0.989,
+  "score": 0.994,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -77,8 +77,8 @@
    },
    {
     "line": "But the eighth happiest country in the world.",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "So safe streets alone don't make people happy.",
@@ -92,11 +92,11 @@
    },
    {
     "line": "Syria, Iran, Qatar, Oman and Yemen are missing a score. So what do you think makes people happy?",
-    "score": 1.0,
+    "score": 0.944,
     "flag": "ok"
    },
    {
-    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "line": "We connect the dots, so you can be Israel's best advocate.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -106,14 +106,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "In Egypt, people rate law and order higher than Israelis do, yet they are about half as happy. Left to right, Gallup's law and order score, how safe people feel and what happens to them. Bottom to top, happiness. The Gulf, the safest streets here, and happy too. America and Germany, safe and happy. Now Egypt and Jordan, above the world average on law and order, but down here on happiness. Lebanon, less safe and unhappy. And Israel, just above the world average on law and order, but the 8th happiest country the world. So safe streets alone don't make people happy. Fair is fair. The Gulf beats Israel on law and order by 10 points or more. Judea and Samaria, also called the West Bank, and Gaza score lowest here, 73. Syria, Iran, Qatar, Oman, and Yemen are missing a score. So what do you think makes people happy? Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So safer streets. Happier people?",
+  "heard": "In Egypt, people rate law and order higher than Israelis do, yet they are about half as happy. Left to right, Gallup's law and order score, how safe people feel and what happens to them. Bottom to top, happiness. The Gulf, the safest streets here, and happy too. America and Germany, safe and happy. Now Egypt and Jordan, above the world average on law and order. But down here on happiness, Lebanon, less safe and unhappy. And Israel, Just above the world average on law and order, but the eighth happiest country in the world. So safe streets alone don't make people happy. Fair is fair. The Gulf beats Israel on law and order by 10 points or more. Judea and Samaria, also called the West Bank, and Gaza score lowest here, 73. Syria, Iran, Qatar, Oman, and Yemen are missing score. So what do you think makes people happy? We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, safer streets. Happier people.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.9
+  "true_peak": -1.7
  },
  "points": [
   {
@@ -266,5 +266,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 78.9
+ "render_s": 102.2
 }
