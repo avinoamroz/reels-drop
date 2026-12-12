@@ -1,0 +1,195 @@
+{
+ "id": "grounded_v1",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "They shout. You *grow.*",
+ "music": {
+  "bed": "soft_piano",
+  "lufs": -16,
+  "lift": "L3"
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "They shout. You grow."
+  },
+  {
+   "say": "Online, they look huge. Thousands of them, and one of you."
+  },
+  {
+   "say": "Like David and Goliath."
+  },
+  {
+   "say": "But look inside."
+  },
+  {
+   "say": "Every curse makes him smaller on the inside."
+  },
+  {
+   "say": "Every calm breath makes you bigger."
+  },
+  {
+   "say": "My tip: their volume is not your weight."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So next time they shout, remember."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "inside",
+    "at": 0.0,
+    "xray_at": "L3",
+    "hits": [
+     "L4:every",
+     "L4:curse",
+     "L4:smaller",
+     "L4:inside",
+     "L5:every",
+     "L5:calm"
+    ],
+    "grow_at": "L5:makes",
+    "grow_end": "L5e"
+   },
+   {
+    "kind": "card",
+    "at": "L6",
+    "tag": "MY TIP",
+    "emo": "🔊",
+    "title": "Their *volume* is not your *weight.*",
+    "size": 96
+   },
+   {
+    "kind": "card",
+    "at": "L7",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L8",
+    "dots": [
+     {
+      "label": "Loud",
+      "at": "L8+0.15"
+     },
+     {
+      "label": "Outnumbered",
+      "at": "L8+0.45"
+     },
+     {
+      "label": "Look inside",
+      "at": "L8+0.75"
+     },
+     {
+      "label": "Calm",
+      "at": "L8+1.05"
+     },
+     {
+      "label": "Bigger",
+      "at": "L8+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L8:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L9"
+   },
+   {
+    "kind": "loop",
+    "at": "L10"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L1",
+    "text": "*1* of you. *Thousands* of them."
+   },
+   {
+    "at": "L2",
+    "text": "David vs *Goliath*"
+   },
+   {
+    "at": "L3",
+    "text": "Now look *inside*"
+   },
+   {
+    "at": "L4",
+    "text": "Every curse: *smaller*"
+   },
+   {
+    "at": "L5",
+    "text": "Every calm breath: *bigger*",
+    "until": "L6"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ]
+ },
+ "sources": [],
+ "caption_en": "They shout. You grow. 🌱\n\nOnline, the haters look huge: thousands of comments, all caps, curses. Like David and Goliath.\n\nBut look inside. Screaming is not strength. Every curse shows how small it is on the inside. Every calm breath you take makes you bigger.\n\nMy tip: their volume is not your weight.\n\nCalm is a strength. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nהם צועקים, ואתם גדלים. ברשת השונאים נראים ענקיים: אלפי תגובות, קללות, אותיות גדולות. כמו דוד וגוליית. אבל תסתכלו פנימה: צעקה היא לא כוח. כל קללה מקטינה אותם מבפנים, וכל נשימה רגועה מגדילה אתכם. הטיפ שלי: הווליום שלהם הוא לא המשקל שלכם. רוגע הוא כוח.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#Resilience"
+ ],
+ "cover": {
+  "t": 9.5,
+  "text": "They shout.|You *grow.*"
+ }
+}

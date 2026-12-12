@@ -1,0 +1,309 @@
+{
+ "id": "grounded_v6",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "*4* steps when they scream",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "Four steps when they scream at you."
+  },
+  {
+   "say": "Here's how to deal with people who scream at you online."
+  },
+  {
+   "say": "Think of your own kids when they were young and acted up. You didn't take it personally. You stayed the adult."
+  },
+  {
+   "say": "Step one: smile. Their anger is noise, not a verdict on you."
+  },
+  {
+   "say": "Step two: stay calm. You decide how you react."
+  },
+  {
+   "say": "Step three: do your best. One fact, said kindly."
+  },
+  {
+   "say": "Like: Israel is the eighth happiest country in the world."
+  },
+  {
+   "say": "Step four: hold your ground. Don't curse back, don't give up."
+  },
+  {
+   "say": "Words can't hurt you. If anyone threatens you physically, walk away and get help."
+  },
+  {
+   "say": "And end with: Love and peace. Am Yisrael Chai."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Now, four steps when they scream at you."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "storm",
+    "at": 0.0,
+    "speed": 700
+   },
+   {
+    "kind": "room",
+    "at": "L2",
+    "set": "kindergarten",
+    "actors": [
+     {
+      "id": "t",
+      "role": "adult",
+      "x": 300,
+      "label": "YOU",
+      "ev": [
+       {
+        "at": "L2:you#2",
+        "pose": "kneel",
+        "arms": "open",
+        "x": 520,
+        "dur": 0.7
+       },
+       {
+        "at": "L2:adult",
+        "say": "I'm here.",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "id": "k",
+      "role": "child",
+      "x": 760,
+      "col": "#FF9F43",
+      "flip": -1,
+      "ev": [
+       {
+        "at": "L2",
+        "pose": "throw",
+        "toy": 420,
+        "shout": "NO!"
+       },
+       {
+        "at": "L2:you#2",
+        "pose": "tantrum",
+        "shout": "NO! NO!"
+       },
+       {
+        "at": "L2:adult",
+        "pose": "stand"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "card",
+    "at": "L3",
+    "badge": "STEP 1",
+    "emo": "🙂",
+    "title": "*Smile.*",
+    "sub": "Their anger is noise, not a verdict on you.",
+    "size": 130
+   },
+   {
+    "kind": "card",
+    "at": "L4",
+    "badge": "STEP 2",
+    "emo": "🫁",
+    "title": "Stay *calm.*",
+    "sub": "You decide how you react.",
+    "size": 130
+   },
+   {
+    "kind": "thread",
+    "at": "L5",
+    "badge": "STEP 3",
+    "header": "Do your best"
+   },
+   {
+    "kind": "card",
+    "at": "L7",
+    "badge": "STEP 4",
+    "emo": "🌳",
+    "title": "Hold your *ground.*",
+    "sub": "Don't curse back. Don't give up.",
+    "size": 120
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "emo": "🚶",
+    "title": "Words can't *hurt* you.",
+    "sub": "Threatened physically? Walk away and get help.",
+    "size": 96
+   },
+   {
+    "kind": "thread",
+    "at": "L9",
+    "header": "Then end it"
+   },
+   {
+    "kind": "card",
+    "at": "L10",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L11",
+    "dots": [
+     {
+      "label": "Smile",
+      "at": "L11+0.15"
+     },
+     {
+      "label": "Stay calm",
+      "at": "L11+0.45"
+     },
+     {
+      "label": "One fact",
+      "at": "L11+0.75"
+     },
+     {
+      "label": "Hold your ground",
+      "at": "L11+1.05"
+     },
+     {
+      "label": "Love and peace",
+      "at": "L11+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L11:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L12"
+   },
+   {
+    "kind": "loop",
+    "at": "L13"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L1",
+    "text": "*4* steps for *screamers* online",
+    "until": "L2"
+   },
+   {
+    "at": "L2:you#2",
+    "text": "You stayed the *adult.*",
+    "until": "L3"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ],
+  "thread": [
+   {
+    "at": "L5",
+    "who": "them",
+    "handle": "@user123",
+    "text": "F*** Israel!!!"
+   },
+   {
+    "at": "L6e",
+    "who": "me",
+    "handle": "@you",
+    "text": "Israel ranks 8th happiest in the world.",
+    "type_at": "L6"
+   },
+   {
+    "at": "L9e",
+    "who": "me",
+    "handle": "@you",
+    "text": "Love and peace. Am Yisrael Chai.",
+    "type_at": "L9:love"
+   }
+  ],
+  "toasts": [
+   {
+    "at": "L9e+0.2",
+    "text": "Muted. Moving on.",
+    "icon": "🔇",
+    "dur": 1.6
+   }
+  ],
+  "src_y": 300
+ },
+ "sources": [
+  {
+   "label": "World Happiness Report: Israel ranked 8th",
+   "year": 2025,
+   "at": "L6",
+   "until": "L7"
+  }
+ ],
+ "caption_en": "4 steps when they scream at you online. 🙂\n\nHere's how to deal with people who scream at you online. Think of your own kids when they were young and acted up. You didn't take it personally. You stayed the adult.\n\n1. Smile. Their anger is noise, not a verdict on you.\n2. Stay calm. You decide how you react.\n3. Do your best: one fact, said kindly. Like: Israel ranks 8th in the world for happiness (World Happiness Report, 2025).\n4. Hold your ground. Don't curse back, don't give up.\n\nWords can't hurt you. If anyone threatens you physically, walk away and get help.\n\nAnd end with: Love and peace. Am Yisrael Chai.\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\n4 צעדים כשצועקים עליכם ברשת. תחשבו על הילדים שלכם כשהיו קטנים והשתוללו: לא לקחתם אישית, נשארתם המבוגרים.\n1. לחייך. הכעס שלהם הוא רעש, לא פסק דין עליכם.\n2. להישאר רגועים. אתם מחליטים איך להגיב.\n3. לעשות את המיטב: עובדה אחת, בנעימות. למשל: ישראל במקום ה-8 בעולם באושר (דו\"ח האושר העולמי, 2025).\n4. לעמוד על שלכם. לא לקלל בחזרה, לא לוותר.\nמילים לא יכולות לפגוע בכם. אם מישהו מאיים פיזית, להתרחק ולבקש עזרה. ולסיים ב: Love and peace. Am Yisrael Chai.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#StayCalm"
+ ],
+ "cover": {
+  "t": 12.5,
+  "text": "*4* steps|when they|scream"
+ }
+}

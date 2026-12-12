@@ -1,0 +1,243 @@
+{
+ "id": "grounded_v2",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "Roots *3,000* years deep.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "Roots, 3,000 years deep."
+  },
+  {
+   "say": "When hate blows in online, picture a tree."
+  },
+  {
+   "say": "You stand. Your roots go down."
+  },
+  {
+   "say": "Family. Community. History. 3,000 years of it."
+  },
+  {
+   "say": "The shouting? No roots. Lots of noise, zero weight."
+  },
+  {
+   "say": "Like leaves. The wind takes them away."
+  },
+  {
+   "say": "And you're still here."
+  },
+  {
+   "say": "My tip: breathe, feel your feet, then answer."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So when the wind blows again, remember your roots."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "roots",
+    "at": 0.0,
+    "leaves_at": "L5:leaves",
+    "calm_at": "L6",
+    "roots": [
+     {
+      "label": "Family",
+      "at": "L3:family",
+      "end": [
+       300,
+       1290
+      ]
+     },
+     {
+      "label": "Community",
+      "at": "L3:community",
+      "end": [
+       520,
+       1400
+      ]
+     },
+     {
+      "label": "History",
+      "at": "L3:history",
+      "end": [
+       830,
+       1400
+      ]
+     },
+     {
+      "label": "3,000 years",
+      "at": "L3:3000",
+      "end": [
+       930,
+       1220
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "card",
+    "at": "L7",
+    "tag": "MY TIP",
+    "title": "When hate *blows in*",
+    "steps": [
+     {
+      "icon": "🫁",
+      "text": "Breathe",
+      "at": "L7:breathe"
+     },
+     {
+      "icon": "🦶",
+      "text": "Feel your *feet*",
+      "at": "L7:feel"
+     },
+     {
+      "icon": "💬",
+      "text": "Then *answer*",
+      "at": "L7:then"
+     }
+    ]
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L9",
+    "dots": [
+     {
+      "label": "Wind",
+      "at": "L9+0.15"
+     },
+     {
+      "label": "Roots",
+      "at": "L9+0.45"
+     },
+     {
+      "label": "3,000 years",
+      "at": "L9+0.75"
+     },
+     {
+      "label": "Breathe",
+      "at": "L9+1.05"
+     },
+     {
+      "label": "Still here",
+      "at": "L9+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L9:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L10"
+   },
+   {
+    "kind": "loop",
+    "at": "L11"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L1",
+    "text": "Picture a *tree*",
+    "until": "L3"
+   },
+   {
+    "at": "L4",
+    "text": "No roots. *Zero* weight."
+   },
+   {
+    "at": "L6",
+    "text": "Still *here.*",
+    "until": "L7"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "label": "Merneptah Stele, first known mention of Israel, about 1208 BCE",
+   "year": "1208 BCE",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Slow breathing calms the stress response: Zaccaro et al., Frontiers in Human Neuroscience",
+   "year": 2018,
+   "at": "L7",
+   "until": "L8"
+  }
+ ],
+ "caption_en": "Roots, 3,000 years deep. 🌳\n\nWhen hate blows in online, picture a tree. You stand, and your roots go down: family, community, history. Israel's name was carved in stone over 3,200 years ago (Merneptah Stele, about 1208 BCE).\n\nThe shouting has no roots. Lots of noise, zero weight. Like leaves, the wind takes it away. And you're still here.\n\nMy tip: breathe, feel your feet, then answer. Slow breathing calms the stress response (Zaccaro et al., Frontiers in Human Neuroscience, 2018).\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nשורשים בני 3,000 שנה. כשהשנאה נושבת ברשת, תדמיינו עץ: אתם עומדים והשורשים יורדים עמוק. משפחה, קהילה, היסטוריה. לצעקות אין שורשים: הרבה רעש, אפס משקל. כמו עלים, הרוח לוקחת אותם, ואתם עדיין כאן. הטיפ שלי: לנשום, להרגיש את הרגליים, ורק אז לענות.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#Resilience"
+ ],
+ "cover": {
+  "t": 12.0,
+  "text": "Roots *3,000*|years deep."
+ }
+}

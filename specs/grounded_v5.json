@@ -1,0 +1,338 @@
+{
+ "id": "grounded_v5",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "*1* rule: they yell, you whisper.",
+ "music": {
+  "bed": "soft_piano",
+  "lufs": -16,
+  "lift": "L6"
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "One rule: they yell, you whisper."
+  },
+  {
+   "say": "Here's how to deal with people who scream at you online."
+  },
+  {
+   "say": "Think of your own kids when they were young. In the kitchen, at full volume."
+  },
+  {
+   "say": "You didn't take it personally. You stayed the adult."
+  },
+  {
+   "say": "The louder he screams, the softer you speak."
+  },
+  {
+   "say": "In the living room, he has to go quiet just to hear you."
+  },
+  {
+   "say": "By bedtime, the volume is down."
+  },
+  {
+   "say": "Online, it works the same way."
+  },
+  {
+   "say": "The louder the comments, the shorter your reply."
+  },
+  {
+   "say": "Their anger is noise, not a verdict on you. Don't hand them the remote."
+  },
+  {
+   "say": "My tip: the louder they get, the quieter you answer."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Remember the rule: they yell, you whisper."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "room",
+    "at": 0.0,
+    "set": "kitchen",
+    "actors": [
+     {
+      "id": "p",
+      "role": "adult",
+      "x": 300,
+      "label": "YOU",
+      "meter": "YOU",
+      "vol": 0.4,
+      "ev": [
+       {
+        "at": "L4:softer",
+        "vol": 0.15,
+        "say": "Shh. I'm listening.",
+        "hold": 2.2
+       }
+      ]
+     },
+     {
+      "id": "k",
+      "role": "child",
+      "x": 740,
+      "col": "#FFD23F",
+      "flip": -1,
+      "meter": "HIM",
+      "vol": 1.0,
+      "ev": [
+       {
+        "at": 0.0,
+        "pose": "tantrum",
+        "shout": "I WANT IT NOW!"
+       },
+       {
+        "at": "L4:softer+0.6",
+        "vol": 0.8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "room",
+    "at": "L5",
+    "set": "living",
+    "actors": [
+     {
+      "id": "p",
+      "role": "adult",
+      "x": 330,
+      "meter": "YOU",
+      "vol": 0.15,
+      "ev": [
+       {
+        "at": "L5",
+        "pose": "kneel",
+        "arms": "open"
+       },
+       {
+        "at": "L5:quiet",
+        "say": "Tell me quietly.",
+        "hold": 2.0
+       }
+      ]
+     },
+     {
+      "id": "k",
+      "role": "child",
+      "x": 650,
+      "col": "#FFD23F",
+      "flip": -1,
+      "meter": "HIM",
+      "vol": 0.8,
+      "ev": [
+       {
+        "at": "L5",
+        "pose": "stand",
+        "arms": "down"
+       },
+       {
+        "at": "L5:quiet",
+        "pose": "listen",
+        "arms": "ear",
+        "vol": 0.3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "room",
+    "at": "L6",
+    "set": "bedroom",
+    "actors": [
+     {
+      "id": "p",
+      "role": "adult",
+      "x": 440,
+      "meter": "YOU",
+      "vol": 0.1,
+      "ev": [
+       {
+        "at": "L6:volume",
+        "say": "Goodnight.",
+        "hold": 1.8
+       }
+      ]
+     },
+     {
+      "id": "k",
+      "role": "child",
+      "x": 720,
+      "col": "#FFD23F",
+      "flip": -1,
+      "meter": "HIM",
+      "vol": 0.3,
+      "ev": [
+       {
+        "at": "L6:volume",
+        "vol": 0.05
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "storm",
+    "at": "L7",
+    "speed": 650,
+    "slow_at": "L9",
+    "shrink": true,
+    "type_at": "L8:shorter",
+    "type_end": "L9:noise",
+    "reply": "Love and peace.",
+    "send_at": "L9:remote"
+   },
+   {
+    "kind": "card",
+    "at": "L10",
+    "tag": "MY TIP",
+    "emo": "🔉",
+    "title": "The *louder* they get, the *quieter* you answer.",
+    "size": 84
+   },
+   {
+    "kind": "card",
+    "at": "L11",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L12",
+    "dots": [
+     {
+      "label": "Kitchen",
+      "at": "L12+0.15"
+     },
+     {
+      "label": "Softer",
+      "at": "L12+0.45"
+     },
+     {
+      "label": "Bedtime",
+      "at": "L12+0.75"
+     },
+     {
+      "label": "Shorter reply",
+      "at": "L12+1.05"
+     },
+     {
+      "label": "Remote control",
+      "at": "L12+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L12:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L13"
+   },
+   {
+    "kind": "loop",
+    "at": "L14"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L1",
+    "text": "*1* rule for *screamers* online",
+    "until": "L2"
+   },
+   {
+    "at": "L3",
+    "text": "You stayed the *adult.*",
+    "until": "L4"
+   },
+   {
+    "at": "L4",
+    "text": "Louder him, *softer* you",
+    "until": "L5"
+   },
+   {
+    "at": "L8",
+    "text": "Louder comments, *shorter* reply",
+    "y": 1130,
+    "size": 72,
+    "until": "L9"
+   },
+   {
+    "at": "L9",
+    "text": "Keep the *remote.*",
+    "y": 1130,
+    "size": 72,
+    "until": "L10"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ]
+ },
+ "sources": [],
+ "caption_en": "1 rule: they yell, you whisper. 🔉\n\nHere's how to deal with people who scream at you online. Think of your own kids when they were young: in the kitchen, at full volume. You didn't take it personally. You stayed the adult.\n\nThe louder he screams, the softer you speak. In the living room he has to go quiet just to hear you. By bedtime, the volume is down.\n\nOnline it works the same way: the louder the comments, the shorter your reply. Their anger is noise, not a verdict on you. Don't hand them the remote.\n\nMy tip: the louder they get, the quieter you answer.\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nכלל אחד: הם צועקים, אתם לוחשים. תחשבו על הילדים שלכם כשהיו קטנים, במטבח, בווליום מלא. לא לקחתם את זה אישית, נשארתם המבוגרים. ככל שהוא צעק יותר, דיברתם בשקט יותר, והוא היה חייב להשתתק כדי לשמוע. ברשת זה עובד אותו דבר: ככל שהתגובות רועשות יותר, התשובה שלכם קצרה ורגועה יותר. אל תתנו להם את השלט.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#StayCalm"
+ ],
+ "cover": {
+  "t": 8.0,
+  "text": "*1* rule:|they yell,|you whisper."
+ }
+}

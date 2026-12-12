@@ -1,0 +1,207 @@
+{
+ "id": "grounded_v3",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "Answer hate in *6* words.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "Answer hate in six words."
+  },
+  {
+   "say": "Your phone explodes. Curses, insults, all caps."
+  },
+  {
+   "say": "Your heart races. Your thumbs want to fight."
+  },
+  {
+   "say": "Stop. Slow it down."
+  },
+  {
+   "say": "Type six words: Love and peace. Am Yisrael Chai."
+  },
+  {
+   "say": "It means: the people of Israel live."
+  },
+  {
+   "say": "And look who's standing behind you."
+  },
+  {
+   "say": "My tip, three steps. Don't read it twice. Breathe. Answer short and kind, or not at all."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Next time your phone explodes, answer in six words."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "storm",
+    "at": 0.0,
+    "speed": 650,
+    "slow_at": "L3",
+    "fight_at": "L2:your#2",
+    "fight_end": "L2e",
+    "type_at": "L4:love",
+    "type_end": "L4e",
+    "reply": "Love and peace.|Am Yisrael Chai.",
+    "send_at": "L5",
+    "pull_at": "L6"
+   },
+   {
+    "kind": "card",
+    "at": "L7",
+    "tag": "MY TIP",
+    "title": "*3* steps",
+    "steps": [
+     {
+      "n": 1,
+      "text": "Don't read it *twice*",
+      "at": "L7:don't"
+     },
+     {
+      "n": 2,
+      "text": "*Breathe*",
+      "at": "L7:breathe"
+     },
+     {
+      "n": 3,
+      "text": "Short and *kind.* Or don't answer.",
+      "at": "L7:answer"
+     }
+    ]
+   },
+   {
+    "kind": "card",
+    "at": "L8",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L9",
+    "dots": [
+     {
+      "label": "Storm",
+      "at": "L9+0.15"
+     },
+     {
+      "label": "Slow down",
+      "at": "L9+0.45"
+     },
+     {
+      "label": "6 words",
+      "at": "L9+0.75"
+     },
+     {
+      "label": "Not alone",
+      "at": "L9+1.05"
+     },
+     {
+      "label": "Calm",
+      "at": "L9+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L9:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L10"
+   },
+   {
+    "kind": "loop",
+    "at": "L11"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L3",
+    "text": "Stop. Slow it *down.*",
+    "y": 860,
+    "until": "L4"
+   },
+   {
+    "at": "L5",
+    "text": "*Am Yisrael Chai:* the people of Israel live",
+    "y": 1170,
+    "until": "L6"
+   },
+   {
+    "at": "L6+1.2",
+    "text": "You're not *alone.*",
+    "y": 380,
+    "until": "L7"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ]
+ },
+ "sources": [],
+ "caption_en": "Answer hate in 6 words. ✌️\n\nYour phone explodes: curses, insults, all caps. Your heart races. Your thumbs want to fight.\n\nStop. Slow it down. Type six words: Love and peace. Am Yisrael Chai. (It means: the people of Israel live.) And look who's standing behind you.\n\nMy tip, 3 steps:\n1. Don't read it twice.\n2. Breathe.\n3. Answer short and kind, or not at all.\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nלענות לשנאה ב-6 מילים. הטלפון מתפוצץ: קללות, עלבונות, אותיות גדולות. הלב דופק והאגודלים רוצים לריב. עצרו. האטו. כתבו שש מילים: Love and peace. Am Yisrael Chai. ותסתכלו מי עומד מאחוריכם. 3 צעדים: לא לקרוא פעמיים, לנשום, לענות קצר ובחביבות, או לא לענות בכלל.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#Resilience"
+ ],
+ "cover": {
+  "t": 21.0,
+  "text": "Answer hate|in *6* words."
+ }
+}

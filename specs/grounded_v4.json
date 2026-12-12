@@ -1,0 +1,301 @@
+{
+ "id": "grounded_v4",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "Ever been screamed at online?",
+ "music": {
+  "bed": "warm",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "Ever been screamed at online?"
+  },
+  {
+   "say": "Here's how to deal with people who scream at you online."
+  },
+  {
+   "say": "Think of kids in a kindergarten. Or your own kids, when they were young and acted up."
+  },
+  {
+   "say": "One yells: I hate you! I hate you!"
+  },
+  {
+   "say": "You didn't take it personally. You stayed the adult."
+  },
+  {
+   "say": "A hug. Back to the quiet corner. And one calm rule."
+  },
+  {
+   "say": "He can shout until tomorrow. He's small and scared, and you know it."
+  },
+  {
+   "say": "Online, it's the same. Curses, all caps, F this, F that."
+  },
+  {
+   "say": "Their anger is noise, not a verdict on you. You decide how you react."
+  },
+  {
+   "say": "My tip: calm and firm beats loud."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, next time someone screams at you online."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "room",
+    "at": 0.0,
+    "set": "kindergarten",
+    "actors": [
+     {
+      "id": "t",
+      "role": "adult",
+      "x": 230,
+      "label": "YOU",
+      "ev": [
+       {
+        "at": "L5:hug",
+        "x": 560,
+        "dur": 0.6,
+        "pose": "kneel",
+        "arms": "hug"
+       },
+       {
+        "at": "L5:back",
+        "pose": "stand",
+        "arms": "carry",
+        "x": 800,
+        "dur": 1.0
+       },
+       {
+        "at": "L5:calm",
+        "say": "Angry is OK. Hitting isn't.",
+        "hold": 3.0
+       }
+      ]
+     },
+     {
+      "id": "k1",
+      "role": "child",
+      "x": 700,
+      "col": "#FF9F43",
+      "flip": -1,
+      "ev": [
+       {
+        "at": 0.0,
+        "pose": "tantrum",
+        "shout": "I HATE YOU!"
+       },
+       {
+        "at": "L5:hug",
+        "pose": "stand",
+        "arms": "down"
+       },
+       {
+        "at": "L5:back",
+        "carry": "t"
+       },
+       {
+        "at": "L6",
+        "carry": null,
+        "x": 600,
+        "pose": "tantrum",
+        "shout": "I HATE YOU!"
+       }
+      ]
+     },
+     {
+      "id": "k2",
+      "role": "child",
+      "x": 450,
+      "h": 240,
+      "bub_dy": -150,
+      "col": "#7FD1AE",
+      "ev": [
+       {
+        "at": 0.0,
+        "pose": "tantrum",
+        "shout": "NO!"
+       },
+       {
+        "at": "L4",
+        "pose": "stand"
+       }
+      ]
+     },
+     {
+      "id": "k3",
+      "role": "child",
+      "x": 990,
+      "h": 220,
+      "col": "#F28AB2",
+      "flip": -1,
+      "ev": [
+       {
+        "at": 0.0,
+        "pose": "stand"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "storm",
+    "at": "L7",
+    "speed": 650,
+    "slow_at": "L8",
+    "type_at": "L8:you",
+    "type_end": "L8e",
+    "reply": "I won't curse back.|Love and peace.",
+    "send_at": "L8e+0.1"
+   },
+   {
+    "kind": "card",
+    "at": "L9",
+    "tag": "MY TIP",
+    "emo": "🛡️",
+    "title": "Calm and *firm* beats *loud.*",
+    "size": 96
+   },
+   {
+    "kind": "card",
+    "at": "L10",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L11",
+    "dots": [
+     {
+      "label": "Tantrum",
+      "at": "L11+0.15"
+     },
+     {
+      "label": "Hug",
+      "at": "L11+0.45"
+     },
+     {
+      "label": "Boundary",
+      "at": "L11+0.75"
+     },
+     {
+      "label": "Not personal",
+      "at": "L11+1.05"
+     },
+     {
+      "label": "Calm and firm",
+      "at": "L11+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L11:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L12"
+   },
+   {
+    "kind": "loop",
+    "at": "L13"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L1",
+    "text": "How to deal with *screamers* online",
+    "until": "L2"
+   },
+   {
+    "at": "L2",
+    "text": "Think *kindergarten*",
+    "until": "L3"
+   },
+   {
+    "at": "L4",
+    "text": "You stayed the *adult.*",
+    "until": "L5"
+   },
+   {
+    "at": "L6",
+    "text": "*Small* and *scared*",
+    "until": "L7"
+   },
+   {
+    "at": "L8",
+    "text": "Noise, not a *verdict*",
+    "y": 720,
+    "until": "L8:you"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ],
+  "hook_until": "L1"
+ },
+ "sources": [],
+ "caption_en": "Ever been screamed at online? 🧸\n\nHere's how to deal with people who scream at you online. Think of kids in a kindergarten, or your own kids when they were young and acted up. One yells \"I hate you! I hate you!\" You didn't take it personally. You stayed the adult: a hug, back to the quiet corner, one calm rule.\n\nOnline it's the same: curses, all caps. Their anger is noise, not a verdict on you. You decide how you react. Stay calm, stay firm, keep your boundaries, and don't lose your temper.\n\nMy tip: calm and firm beats loud.\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nצעקו עליכם פעם ברשת? תחשבו על ילדים בגן, או על הילדים שלכם כשהיו קטנים והשתוללו. אחד צועק \"אני שונא אותך!\". לא לקחתם את זה אישית, נשארתם המבוגרים: חיבוק, חזרה לפינה השקטה, כלל אחד רגוע. ברשת זה אותו דבר: הכעס שלהם הוא רעש, לא פסק דין עליכם. אתם מחליטים איך להגיב. הטיפ שלי: רגוע ותקיף מנצח רועש.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#StayCalm"
+ ],
+ "cover": {
+  "t": 8.0,
+  "text": "Ever been|screamed at|*online?*"
+ }
+}

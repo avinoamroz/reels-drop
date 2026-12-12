@@ -1,0 +1,290 @@
+{
+ "id": "grounded_v7",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "Toddler meltdown. *Aisle 5.*",
+ "music": {
+  "bed": "skip",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "lead": 0.1,
+  "maxpause": 0.13
+ },
+ "pron": {
+  "lex": {
+   "chai": "ˈ|h|aɪ"
+  }
+ },
+ "lines": [
+  {
+   "say": "Toddler meltdown. Aisle five."
+  },
+  {
+   "say": "Here's how to deal with people who scream at you online."
+  },
+  {
+   "say": "Think of your own kids when they were young and went rogue in public."
+  },
+  {
+   "say": "Floor. Kicking. Screaming. Everyone stares."
+  },
+  {
+   "say": "You didn't take it personally. You stayed the adult."
+  },
+  {
+   "say": "You kneel. You wait. You don't perform for the crowd."
+  },
+  {
+   "say": "Then you pick him up, and finish your shopping."
+  },
+  {
+   "say": "Online, a pile on looks the same. Everyone's watching."
+  },
+  {
+   "say": "Their anger is noise, not a verdict on you. One calm line, then move on."
+  },
+  {
+   "say": "My tip: don't let a tantrum set your pace."
+  },
+  {
+   "say": "Calm is a strength."
+  },
+  {
+   "say": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Next time, think of aisle five."
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "kind": "room",
+    "at": 0.0,
+    "set": "supermarket",
+    "actors": [
+     {
+      "id": "p",
+      "role": "adult",
+      "x": 150,
+      "cart": true,
+      "label": "YOU",
+      "ev": [
+       {
+        "at": "L5:kneel",
+        "x": 460,
+        "dur": 0.7,
+        "pose": "kneel",
+        "arms": "open"
+       },
+       {
+        "at": "L5:wait",
+        "wait": true
+       },
+       {
+        "at": "L6:pick",
+        "pose": "stand",
+        "arms": "carry",
+        "wait": false
+       },
+       {
+        "at": "L6:finish",
+        "x": 640,
+        "dur": 1.4
+       }
+      ]
+     },
+     {
+      "id": "k",
+      "role": "child",
+      "x": 860,
+      "col": "#E5484D",
+      "flip": 1,
+      "ev": [
+       {
+        "at": 0.0,
+        "pose": "floor",
+        "shout": "NOOOO!"
+       },
+       {
+        "at": "L6:pick",
+        "carry": "p"
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "role": "stranger",
+      "x": 980,
+      "flip": -1,
+      "ev": [
+       {
+        "at": "L3:everyone",
+        "eyes": true
+       },
+       {
+        "at": "L6",
+        "eyes": false
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "role": "stranger",
+      "x": 1060,
+      "h": 360,
+      "flip": -1,
+      "ev": [
+       {
+        "at": "L3:everyone+0.2",
+        "eyes": true
+       },
+       {
+        "at": "L6",
+        "eyes": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "storm",
+    "at": "L7",
+    "speed": 650,
+    "watch": "2,431 watching",
+    "count": false,
+    "slow_at": "L8",
+    "type_at": "L8:one",
+    "type_end": "L8:then",
+    "reply": "Love and peace.|Am Yisrael Chai.",
+    "send_at": "L8:move"
+   },
+   {
+    "kind": "card",
+    "at": "L9",
+    "tag": "MY TIP",
+    "emo": "🛒",
+    "title": "Don't let a *tantrum* set your *pace.*",
+    "size": 92
+   },
+   {
+    "kind": "card",
+    "at": "L10",
+    "warm": true,
+    "emo": "🧘",
+    "title": "Calm is a *strength.*",
+    "size": 104
+   },
+   {
+    "kind": "dots",
+    "at": "L11",
+    "dots": [
+     {
+      "label": "Aisle 5",
+      "at": "L11+0.15"
+     },
+     {
+      "label": "Everyone stares",
+      "at": "L11+0.45"
+     },
+     {
+      "label": "Kneel and wait",
+      "at": "L11+0.75"
+     },
+     {
+      "label": "Pile on",
+      "at": "L11+1.05"
+     },
+     {
+      "label": "One calm line",
+      "at": "L11+1.35"
+     }
+    ],
+    "text": "We connect the *dots.*",
+    "text_at": "L11:connect",
+    "follow": "Follow *@noamroz__*",
+    "follow_at": "L12"
+   },
+   {
+    "kind": "loop",
+    "at": "L13"
+   }
+  ],
+  "titles": [
+   {
+    "at": "L1",
+    "text": "How to deal with *screamers* online",
+    "until": "L2"
+   },
+   {
+    "at": "L4",
+    "text": "You stayed the *adult.*",
+    "until": "L5"
+   },
+   {
+    "at": "L5",
+    "text": "Don't *perform* for the crowd",
+    "until": "L6"
+   },
+   {
+    "at": "L8",
+    "text": "One calm line. *Move on.*",
+    "y": 1130,
+    "size": 72,
+    "until": "L9"
+   }
+  ],
+  "comments": [
+   [
+    "@user123",
+    "F*** Israel!"
+   ],
+   [
+    "@anon_4471",
+    "Go back to Europe!"
+   ],
+   [
+    "@xx_rage_xx",
+    "You're NOTHING"
+   ],
+   [
+    "@troll_007",
+    "#@%&!! Israel"
+   ],
+   [
+    "@user_99",
+    "Shut up!!!"
+   ],
+   [
+    "@acct_5150",
+    "F*** your mom!"
+   ],
+   [
+    "@rage_bot",
+    "LOL losers"
+   ],
+   [
+    "@no_name_1",
+    "Nobody likes you"
+   ]
+  ]
+ },
+ "sources": [],
+ "caption_en": "Toddler meltdown. Aisle 5. 🛒\n\nHere's how to deal with people who scream at you online. Think of your own kids when they were young and went rogue in public. Floor, kicking, screaming. Everyone stares.\n\nYou didn't take it personally. You stayed the adult. You knelt, you waited, you didn't perform for the crowd. Then you picked them up and finished your shopping.\n\nOnline, a pile on looks the same, and everyone's watching. Their anger is noise, not a verdict on you. One calm line, then move on.\n\nMy tip: don't let a tantrum set your pace.\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nהתקף זעם בסופר, מעבר 5. הילד על הרצפה, בועט וצורח, וכולם מסתכלים. לא לקחתם את זה אישית, נשארתם המבוגרים: כרעתם, חיכיתם, לא הופעתם בשביל הקהל, ואז הרמתם אותו וסיימתם את הקניות. ברשת, הסתערות תגובות נראית אותו דבר. הכעס שלהם הוא רעש, לא פסק דין עליכם. שורה אחת רגועה, וממשיכים. הטיפ שלי: אל תתנו להתקף זעם לקבוע לכם את הקצב.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#StayCalm"
+ ],
+ "cover": {
+  "t": 6.0,
+  "text": "Toddler|meltdown.|*Aisle 5.*"
+ }
+}
