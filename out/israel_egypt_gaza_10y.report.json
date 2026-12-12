@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Who kept Gaza alive?|*10* years.",
- "duration": 64.03,
+ "duration": 59.8,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -0.5
+  "true_peak": -0.3
  },
  "outputs": {
   "mp4": "out/israel_egypt_gaza_10y.mp4",
@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.937,
+  "score": 0.929,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -80,7 +80,7 @@
    },
    {
     "line": "People out: four hundred twenty-four thousand via Israel, a hundred forty-five thousand via Egypt.",
-    "score": 0.938,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -95,8 +95,8 @@
    },
    {
     "line": "Water: eighteen and a half million cubic meters. Egypt: none.",
-    "score": 0.7,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Fuel is Egypt's win: ninety-one percent of Gaza's petrol and diesel.",
@@ -124,8 +124,8 @@
     "flag": "ok"
    },
    {
-    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
-    "score": 1.0,
+    "line": "We connect the dots, so you can be Israel's best advocate.",
+    "score": 0.818,
     "flag": "ok"
    },
    {
@@ -135,16 +135,16 @@
    },
    {
     "line": "So, who really kept Gaza alive?",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    }
   ],
-  "heard": "Who kept Gaza alive before October 7th? Israel or Egypt? Jobs. 18,000 Gazan work permits in Israel. Egypt? None found. People out. 424,000 via Israel. 145,000 via Egypt. Trucks in. 74,000 from Israel. 32,000 from Egypt. Power. 120 megawatts from Israel. Egypt. Zero since 2018. Water. 18.5 million cubic meters. Egypt? None. Fuel is Egypt's wind. 90,000 cubic meters. Egypt. None. Fuel is Egypt's win. 91% of Gaza's petrol and diesel. Patience, one month. 1400 via Israel. 162 via Egypt. Different counts. Egypt's side. In 2014, Sinai militants killed about 30 soldiers. Egypt said arms came through Gaza's tunnels. Hamas denied it. Egypt closed Rafah and raised over 3,000 buildings on the border. Israel restricts Gaza too, since Hamas took over in 2007. Both say security. Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate. Follow to connect the next stop. If you love Israeli facts, follow Noam Raz for more. So, who really kept Gaza alive?",
+  "heard": "who kept Gaza alive before October 7th Israel or Egypt jobs 18,000 Gazan work permits in Israel Egypt none found people out 424,000 by Israel 145,000 by Egypt trucks in 74,000 from Israel 32,000 from Egypt power 120 megawatts from Israel Egypt zero since 2018 water 18 and a half million cubic meters Egypt none. Fuel is Egypt's win, 91% of Gaza's petrol and diesel. Patience? One month. 1,400 via Israel, 162 via Egypt. Different counts. Egypt's side. In 2014, Sinai militants killed about 30 soldiers. Egypt said arms came through Gaza's tunnels. Hamas? Denied it. Egypt closed Rafah and raised over 3,000 buildings on the border. Israel restricts Gaza too, since Hamas took over in 2007. Both say, security. Reconnect the dots so you can be Israel's best advocate. Follow to connect the next stop. If you love Israeli facts, follow Noam Raz for more. So, who really kept Gaza live?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "body_s": 62.54,
+ "body_s": 58.29,
  "opener": {
   "style": "map_tear_v2",
   "opener_s": 2.4,
@@ -155,5 +155,5 @@
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 236.6
+ "render_s": 175.9
 }
