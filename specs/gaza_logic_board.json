@@ -131,7 +131,7 @@
    "until": "L2e+0.2"
   },
   {
-   "label": "Israel restricts crossings citing security, since HAMAS took over Gaza in 2007 (UN OCHA, the UN humanitarian office)",
+   "label": "Israel cites security, since HAMAS took Gaza in 2007 (UN humanitarian office, OCHA)",
    "year": 2022,
    "at": "L3",
    "until": "L6e+0.2"
@@ -192,45 +192,156 @@
    "draw_at": "L9",
    "erase_at": "L17-0.75",
    "cols": [
-    {"text": "ISRAEL", "x": 560, "at": "L9:israel"},
-    {"text": "EGYPT", "x": 870, "at": "L12:egypt"}
+    {
+     "text": "ISRAEL",
+     "x": 560,
+     "at": "L9:israel"
+    },
+    {
+     "text": "EGYPT",
+     "x": 870,
+     "at": "L12:egypt"
+    }
    ],
    "head_y": 625,
    "head_size": 72,
    "label_x": 70,
    "label_size": 68,
    "rows": [
-    {"text": "Power", "y": 725, "at": "L9:megawatts-0.3"},
-    {"text": "Water", "y": 820, "at": "L9:water-0.3"},
-    {"text": "Trucks", "y": 915, "at": "L9:trucks-0.3"}
+    {
+     "text": "Power",
+     "y": 725,
+     "at": "L9:megawatts-0.3"
+    },
+    {
+     "text": "Water",
+     "y": 820,
+     "at": "L9:water-0.3"
+    },
+    {
+     "text": "Trucks",
+     "y": 915,
+     "at": "L9:trucks-0.3"
+    }
    ],
-   "lines_y": [675],
-   "line_x": [60, 1020]
+   "lines_y": [
+    675
+   ],
+   "line_x": [
+    60,
+    1020
+   ]
   },
   "scrawls": [
-   {"text": "*120* MW", "x": 560, "y": 725, "at": "L9:megawatts", "size": 72, "color": "navy"},
-   {"text": "*18.5M* m³", "x": 560, "y": 820, "at": "L9:water", "size": 72, "color": "navy"},
-   {"text": "*74,096*", "x": 560, "y": 915, "at": "L9:trucks", "size": 72, "color": "navy"},
-   {"text": "*0* MW", "x": 870, "y": 725, "at": "L12:megawatts", "size": 72, "color": "navy"},
-   {"text": "none", "x": 870, "y": 820, "at": "L12:water", "size": 72, "color": "red"},
-   {"text": "*32,353*", "x": 870, "y": 915, "at": "L12:trucks", "size": 72, "color": "navy"},
-   {"text": "in 2022", "x": 185, "y": 625, "at": "L9:round", "size": 64, "color": "red"}
+   {
+    "text": "*120* MW",
+    "x": 560,
+    "y": 725,
+    "at": "L9:megawatts",
+    "size": 72,
+    "color": "navy"
+   },
+   {
+    "text": "*18.5M* m³",
+    "x": 560,
+    "y": 820,
+    "at": "L9:water",
+    "size": 72,
+    "color": "navy"
+   },
+   {
+    "text": "*74,096*",
+    "x": 560,
+    "y": 915,
+    "at": "L9:trucks",
+    "size": 72,
+    "color": "navy"
+   },
+   {
+    "text": "*0* MW",
+    "x": 870,
+    "y": 725,
+    "at": "L12:megawatts",
+    "size": 72,
+    "color": "navy"
+   },
+   {
+    "text": "none",
+    "x": 870,
+    "y": 820,
+    "at": "L12:water",
+    "size": 72,
+    "color": "red"
+   },
+   {
+    "text": "*32,353*",
+    "x": 870,
+    "y": 915,
+    "at": "L12:trucks",
+    "size": 72,
+    "color": "navy"
+   },
+   {
+    "text": "in 2022",
+    "x": 185,
+    "y": 625,
+    "at": "L9:round",
+    "size": 64,
+    "color": "red"
+   }
   ],
   "pages": [
    {
     "erase_at": "L9-0.75",
     "lines": [
-     {"text": "Israel border: *59 km*", "at": "L1:israel", "gap": 96, "dur": 0.8},
-     {"text": "Closed = *blockade*", "at": "L3", "dur": 0.6},
-     {"text": "Egypt border: *13 km*", "at": "L4:egypt", "dur": 0.8},
-     {"text": "Closed = fine", "at": "L6:why", "color": "red", "dur": 0.6, "mark": "box"}
+     {
+      "text": "Israel border: *59 km*",
+      "at": "L1:israel",
+      "gap": 96,
+      "dur": 0.8
+     },
+     {
+      "text": "Closed = *blockade*",
+      "at": "L3",
+      "dur": 0.6
+     },
+     {
+      "text": "Egypt border: *13 km*",
+      "at": "L4:egypt",
+      "dur": 0.8
+     },
+     {
+      "text": "Closed = fine",
+      "at": "L6:why",
+      "color": "red",
+      "dur": 0.6,
+      "mark": "box"
+     }
     ]
    },
    {
     "lines": [
-     {"text": "*50,000* in 90 days.", "at": "L17:goal", "gap": 96, "align": "c", "dur": 0.8},
-     {"text": "*100,000* in 180.", "at": "L17:and", "align": "c", "dur": 0.8},
-     {"text": "Join us.", "at": "L17:join", "color": "red", "align": "c", "dur": 0.5, "mark": "underline"}
+     {
+      "text": "*50,000* in 90 days.",
+      "at": "L17:goal",
+      "gap": 96,
+      "align": "c",
+      "dur": 0.8
+     },
+     {
+      "text": "*100,000* in 180.",
+      "at": "L17:and",
+      "align": "c",
+      "dur": 0.8
+     },
+     {
+      "text": "Join us.",
+      "at": "L17:join",
+      "color": "red",
+      "align": "c",
+      "dur": 0.5,
+      "mark": "underline"
+     }
     ]
    }
   ],
@@ -275,8 +386,13 @@
     "w": 440,
     "rot": -3,
     "lines": [
-     {"text": "Rafah, 2015:"},
-     {"text": "open *32 days*", "size": 72}
+     {
+      "text": "Rafah, 2015:"
+     },
+     {
+      "text": "open *32 days*",
+      "size": 72
+     }
     ]
    },
    {
@@ -284,11 +400,16 @@
     "until": "L14e+0.4",
     "x": 540,
     "y": 1170,
-    "w": 460,
+    "w": 540,
     "rot": 3,
     "lines": [
-     {"text": "Israel: *guilty x2*"},
-     {"text": "Egypt: *0*", "size": 72}
+     {
+      "text": "Israel: *guilty x2*"
+     },
+     {
+      "text": "Egypt: *0*",
+      "size": 72
+     }
     ]
    },
    {
@@ -296,12 +417,18 @@
     "until": "L15e+0.2",
     "x": 540,
     "y": 1170,
-    "w": 500,
+    "w": 580,
     "rot": -2,
     "lines": [
-     {"text": "More crossings,"},
-     {"text": "more responsibility."},
-     {"text": "*One rule for both.*"}
+     {
+      "text": "More crossings,"
+     },
+     {
+      "text": "more responsibility."
+     },
+     {
+      "text": "*One rule for both.*"
+     }
     ]
    },
    {
@@ -312,8 +439,13 @@
     "w": 460,
     "rot": 2,
     "lines": [
-     {"text": "Same rule"},
-     {"text": "*for Egypt?*", "size": 72}
+     {
+      "text": "Same rule"
+     },
+     {
+      "text": "*for Egypt?*",
+      "size": 72
+     }
     ]
    }
   ],
@@ -340,29 +472,130 @@
    }
   ],
   "poses": [
-   {"fig": 0, "at": "L0", "until": "L0e+0.2", "pose": "list"},
-   {"fig": 0, "at": "L1", "until": "L1e", "pose": "point"},
-   {"fig": 1, "at": "L2", "until": "L2e+0.1", "pose": "hands_up"},
-   {"fig": 0, "at": "L3", "until": "L3e+0.2", "pose": "hands_up"},
-   {"fig": 0, "at": "L4", "until": "L4e", "pose": "point"},
-   {"fig": 1, "at": "L5", "until": "L5e", "pose": "shrug"},
-   {"fig": 0, "at": "L6", "until": "L6e+0.2", "pose": "shrug"},
-   {"fig": 1, "at": "L7", "until": "L7e", "pose": "list"},
-   {"fig": 0, "at": "L8", "until": "L8e+0.3", "pose": "shrug"},
-   {"fig": 0, "at": "L9", "until": "L9e", "pose": "list"},
-   {"fig": 0, "at": "L10:not", "until": "L10e", "pose": "point"},
-   {"fig": 1, "at": "L11", "until": "L11e+0.1", "pose": "hands_up"},
-   {"fig": 0, "at": "L12", "until": "L12e", "pose": "list"},
-   {"fig": 1, "at": "L13", "until": "L13e", "pose": "shrug"},
-   {"fig": 0, "at": "L14", "until": "L14e+0.2", "pose": "shrug"},
-   {"fig": 1, "at": "L14", "until": "L14e+0.3", "pose": "facepalm"},
-   {"fig": 1, "at": "L19", "until": "END", "pose": "point"}
+   {
+    "fig": 0,
+    "at": "L0",
+    "until": "L0e+0.2",
+    "pose": "list"
+   },
+   {
+    "fig": 0,
+    "at": "L1",
+    "until": "L1e",
+    "pose": "point"
+   },
+   {
+    "fig": 1,
+    "at": "L2",
+    "until": "L2e+0.1",
+    "pose": "hands_up"
+   },
+   {
+    "fig": 0,
+    "at": "L3",
+    "until": "L3e+0.2",
+    "pose": "hands_up"
+   },
+   {
+    "fig": 0,
+    "at": "L4",
+    "until": "L4e",
+    "pose": "point"
+   },
+   {
+    "fig": 1,
+    "at": "L5",
+    "until": "L5e",
+    "pose": "shrug"
+   },
+   {
+    "fig": 0,
+    "at": "L6",
+    "until": "L6e+0.2",
+    "pose": "shrug"
+   },
+   {
+    "fig": 1,
+    "at": "L7",
+    "until": "L7e",
+    "pose": "list"
+   },
+   {
+    "fig": 0,
+    "at": "L8",
+    "until": "L8e+0.3",
+    "pose": "shrug"
+   },
+   {
+    "fig": 0,
+    "at": "L9",
+    "until": "L9e",
+    "pose": "list"
+   },
+   {
+    "fig": 0,
+    "at": "L10:not",
+    "until": "L10e",
+    "pose": "point"
+   },
+   {
+    "fig": 1,
+    "at": "L11",
+    "until": "L11e+0.1",
+    "pose": "hands_up"
+   },
+   {
+    "fig": 0,
+    "at": "L12",
+    "until": "L12e",
+    "pose": "list"
+   },
+   {
+    "fig": 1,
+    "at": "L13",
+    "until": "L13e",
+    "pose": "shrug"
+   },
+   {
+    "fig": 0,
+    "at": "L14",
+    "until": "L14e+0.2",
+    "pose": "shrug"
+   },
+   {
+    "fig": 1,
+    "at": "L14",
+    "until": "L14e+0.3",
+    "pose": "facepalm"
+   },
+   {
+    "fig": 1,
+    "at": "L19",
+    "until": "END",
+    "pose": "point"
+   }
   ],
   "sfx": [
-   {"at": "L3", "kind": "ding", "db": -30},
-   {"at": "L6", "kind": "buzz", "db": -30},
-   {"at": "L11", "kind": "ding", "db": -30},
-   {"at": "L14", "kind": "buzz", "db": -30}
+   {
+    "at": "L3",
+    "kind": "ding",
+    "db": -30
+   },
+   {
+    "at": "L6",
+    "kind": "buzz",
+    "db": -30
+   },
+   {
+    "at": "L11",
+    "kind": "ding",
+    "db": -30
+   },
+   {
+    "at": "L14",
+    "kind": "buzz",
+    "db": -30
+   }
   ]
  }
 }
