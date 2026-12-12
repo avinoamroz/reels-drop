@@ -1,0 +1,180 @@
+{
+ "id": "gaza_logic_board",
+ "account": "noamroz__",
+ "template": "elders_board",
+ "hook": "*2* closed borders.|*1* villain?",
+ "duration": 61.9,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/gaza_logic_board.mp4",
+  "cover": "covers/gaza_logic_board_cover.jpg",
+  "preview": "previews/gaza_logic_board_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/gaza_logic_board_0.jpg",
+  "1": "out/frames/gaza_logic_board_1.jpg",
+  "3": "out/frames/gaza_logic_board_3.jpg",
+  "last": "out/frames/gaza_logic_board_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#DoubleStandard"
+ ],
+ "sources": [
+  {
+   "label": "CIA World Factbook: Gaza land borders, Israel 59 km, Egypt 13 km",
+   "year": 2021,
+   "at": "L1",
+   "until": "L2e+0.2"
+  },
+  {
+   "label": "Israel restricts crossings citing security, since HAMAS took over Gaza in 2007 (UN OCHA, the UN humanitarian office)",
+   "year": 2022,
+   "at": "L3",
+   "until": "L6e+0.2"
+  },
+  {
+   "label": "UN OCHA: Rafah opened 32 days in 2015, 44 days in 2016",
+   "year": 2017,
+   "at": "L7",
+   "until": "L8e+0.2"
+  },
+  {
+   "label": "Power: Office of the Quartet. Water: Palestinian Central Bureau of Statistics (PCBS). Trucks: UN OCHA",
+   "year": 2022,
+   "at": "L9",
+   "until": "L11e+0.2"
+  },
+  {
+   "label": "Egypt's power lines cut since February 2018 (Quartet). Most fuel, 91%, came via Egypt (UN OCHA)",
+   "year": 2022,
+   "at": "L12",
+   "until": "L14e+0.3"
+  }
+ ],
+ "transcript": {
+  "score": 0.96,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Gaza logic, one oh one.",
+    "score": 0.6,
+    "flag": "MISS"
+   },
+   {
+    "line": "Israel closes its border with Gaza. So Israel is...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Correct!",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt closes its border with Gaza. So Egypt is...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Also blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "No! Why would you think that?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But Rafah opened just 32 days in 2015!",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Details.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Round two. Israel sends 120 megawatts, 18.5 million cubic metres of water, and 74,000 trucks a year.",
+    "score": 0.958,
+    "flag": "ok"
+   },
+   {
+    "line": "To a territory run by <<h|ɑ|ˈ|m|ɑ|s>>, that fires rockets at it. Not enough? Israel is causing a humanitarian crisis.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Correct.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt sends zero megawatts, no water, and 32,000 trucks. Not enough. So Egypt is...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Also causing...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "No! Why would you think that?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel controls more crossings, so it carries more responsibility. But one standard means both are judged by the same rule.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Should Egypt be judged by the same rule?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Our goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share, and help spread the facts.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So... who's blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "GazaLogic 101. Israel closes its border with Gaza, so Israel is- Blockading Gaza? Correct. Egypt closes its border with Gaza, so Egypt is- Also, blockading Gaza. No. Why would you think that? But Rafa opened just 32 days in 2015. Details. Round 2. Israel sends 120 megawatts, 18.5 million cubic meters of water, and 74,000 trucks a year, to a territory run by Hamas that fires rockets at it. Not enough? Israel is causing a humanitarian crisis. Correct. Egypt sends zero megawatts, no water, and 32,000 trucks. Not enough. So Egypt is... Also causing. Why would you think that? Israel controls more crossings, so it carries more responsibility. But one standard means both are judged by the same rule. Should Egypt be judged by the same rule? Our goal. 50,000 followers in 90 days and 100,000 in 180. Join us. Follow and share and help spread the facts. If you love Israeli facts, follow Noam Roz for more. So who's blockading Gaza?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "avatar_slot": {
+  "x": 20,
+  "y": 1290,
+  "w": 440,
+  "h": 630
+ },
+ "pages": 2,
+ "photos": 3,
+ "lint_warnings": [],
+ "render_s": 86.2
+}
