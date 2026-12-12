@@ -1,0 +1,368 @@
+{
+ "id": "gaza_logic_board",
+ "account": "noamroz__",
+ "template": "elders_board",
+ "parent": "antisemitism_doesnt_exist_v2",
+ "hook": "*2* closed borders.|*1* villain?",
+ "music": {
+  "bed": "skip",
+  "lufs": -16,
+  "bed_lufs": -22,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "maxpause": 0.14,
+  "lead": 0.15
+ },
+ "pron": {
+  "lex": {
+   "rafah": "ˈ|ɹ|ɑː|f|ə"
+  }
+ },
+ "subs_replace": {
+  "<<h|ɑ|ˈ|m|ɑ|s>>": "HAMAS",
+  "one oh one": "101"
+ },
+ "lines": [
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Gaza logic, one oh one.",
+   "gap": 0.12
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Israel closes its border with Gaza. So Israel is...?",
+   "gap": 0.08
+  },
+  {
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "Blockading Gaza?",
+   "gap": 0.06
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Correct!",
+   "gap": 0.15
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Egypt closes its border with Gaza. So Egypt is...?",
+   "gap": 0.08
+  },
+  {
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "Also blockading Gaza?",
+   "gap": 0.06
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "No! Why would you think that?",
+   "gap": 0.12
+  },
+  {
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "But Rafah opened just 32 days in 2015!",
+   "gap": 0.06
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Details.",
+   "gap": 0.2
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Round two. Israel sends 120 megawatts, 18.5 million cubic metres of water, and 74,000 trucks a year.",
+   "gap": 0.1
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "To a territory run by <<h|ɑ|ˈ|m|ɑ|s>>, that fires rockets at it. Not enough? Israel is causing a humanitarian crisis.",
+   "gap": 0.08
+  },
+  {
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "Correct.",
+   "gap": 0.12
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "Egypt sends zero megawatts, no water, and 32,000 trucks. Not enough. So Egypt is...?",
+   "gap": 0.08
+  },
+  {
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "Also causing...?",
+   "gap": 0.06
+  },
+  {
+   "voice_id": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "say": "No! Why would you think that?",
+   "gap": 0.3
+  },
+  {
+   "say": "Israel controls more crossings, so it carries more responsibility. But one standard means both are judged by the same rule.",
+   "gap": 0.2
+  },
+  {
+   "say": "Should Egypt be judged by the same rule?",
+   "gap": 0.3
+  },
+  {
+   "say": "Our goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share, and help spread the facts.",
+   "gap": 0.2
+  },
+  {
+   "follow": true,
+   "gap": 0.2
+  },
+  {
+   "voice_id": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+   "say": "So... who's blockading Gaza?",
+   "gap": 0.05
+  }
+ ],
+ "sources": [
+  {
+   "label": "CIA World Factbook: Gaza land borders, Israel 59 km, Egypt 13 km",
+   "year": 2021,
+   "at": "L1",
+   "until": "L2e+0.2"
+  },
+  {
+   "label": "Israel restricts crossings citing security, since HAMAS took over Gaza in 2007 (UN OCHA, the UN humanitarian office)",
+   "year": 2022,
+   "at": "L3",
+   "until": "L6e+0.2"
+  },
+  {
+   "label": "UN OCHA: Rafah opened 32 days in 2015, 44 days in 2016",
+   "year": 2017,
+   "at": "L7",
+   "until": "L8e+0.2"
+  },
+  {
+   "label": "Power: Office of the Quartet. Water: Palestinian Central Bureau of Statistics (PCBS). Trucks: UN OCHA",
+   "year": 2022,
+   "at": "L9",
+   "until": "L11e+0.2"
+  },
+  {
+   "label": "Egypt's power lines cut since February 2018 (Quartet). Most fuel, 91%, came via Egypt (UN OCHA)",
+   "year": 2022,
+   "at": "L12",
+   "until": "L14e+0.3"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#DoubleStandard"
+ ],
+ "cover": {
+  "t": 30.0,
+  "text": "2 closed borders.|*1 villain?*",
+  "label": "Gaza logic 101"
+ },
+ "is_ai_generated": true,
+ "data": {
+  "caption": "*2* closed borders. *1* villain?",
+  "caption_size": 80,
+  "size": 72,
+  "row_h": 96,
+  "src_y": 1505,
+  "subs_y": 1690,
+  "speakers": {
+   "cd06f613-0c92-4347-9b94-b34cb4a0239f": "PROFESSOR",
+   "f786b574-daa5-4673-aa0c-cbe3e8534c02": "STUDENT",
+   "default": "NOAM"
+  },
+  "speaker_colors": {
+   "cd06f613-0c92-4347-9b94-b34cb4a0239f": "#D63031",
+   "f786b574-daa5-4673-aa0c-cbe3e8534c02": "#45A4DD",
+   "default": "#FFD84D"
+  },
+  "grid": {
+   "title": {
+    "text": "GAZA LOGIC 101",
+    "size": 80,
+    "underline": "red"
+   },
+   "draw_at": "L9",
+   "erase_at": "L17-0.75",
+   "cols": [
+    {"text": "ISRAEL", "x": 560, "at": "L9:israel"},
+    {"text": "EGYPT", "x": 870, "at": "L12:egypt"}
+   ],
+   "head_y": 625,
+   "head_size": 72,
+   "label_x": 70,
+   "label_size": 68,
+   "rows": [
+    {"text": "Power", "y": 725, "at": "L9:megawatts-0.3"},
+    {"text": "Water", "y": 820, "at": "L9:water-0.3"},
+    {"text": "Trucks", "y": 915, "at": "L9:trucks-0.3"}
+   ],
+   "lines_y": [675],
+   "line_x": [60, 1020]
+  },
+  "scrawls": [
+   {"text": "*120* MW", "x": 560, "y": 725, "at": "L9:megawatts", "size": 72, "color": "navy"},
+   {"text": "*18.5M* m³", "x": 560, "y": 820, "at": "L9:water", "size": 72, "color": "navy"},
+   {"text": "*74,096*", "x": 560, "y": 915, "at": "L9:trucks", "size": 72, "color": "navy"},
+   {"text": "*0* MW", "x": 870, "y": 725, "at": "L12:megawatts", "size": 72, "color": "navy"},
+   {"text": "none", "x": 870, "y": 820, "at": "L12:water", "size": 72, "color": "red"},
+   {"text": "*32,353*", "x": 870, "y": 915, "at": "L12:trucks", "size": 72, "color": "navy"},
+   {"text": "in 2022", "x": 185, "y": 625, "at": "L9:round", "size": 64, "color": "red"}
+  ],
+  "pages": [
+   {
+    "erase_at": "L9-0.75",
+    "lines": [
+     {"text": "Israel border: *59 km*", "at": "L1:israel", "gap": 96, "dur": 0.8},
+     {"text": "Closed = *blockade*", "at": "L3", "dur": 0.6},
+     {"text": "Egypt border: *13 km*", "at": "L4:egypt", "dur": 0.8},
+     {"text": "Closed = fine", "at": "L6:why", "color": "red", "dur": 0.6, "mark": "box"}
+    ]
+   },
+   {
+    "lines": [
+     {"text": "*50,000* in 90 days.", "at": "L17:goal", "gap": 96, "align": "c", "dur": 0.8},
+     {"text": "*100,000* in 180.", "at": "L17:and", "align": "c", "dur": 0.8},
+     {"text": "Join us.", "at": "L17:join", "color": "red", "align": "c", "dur": 0.5, "mark": "underline"}
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/gaza_logic_board/kerem_sign.jpg",
+    "at": "L1:israel",
+    "until": "L3e+0.2",
+    "credit": "Kerem Shalom: U.S. Army, public domain",
+    "x": 540,
+    "y": 1170,
+    "w": 340,
+    "rot": -3
+   },
+   {
+    "file": "templates/photos/gaza_logic_board/rafah.jpg",
+    "at": "L4:egypt",
+    "until": "L6e+0.1",
+    "credit": "Rafah: Jaber Jehad Badwan, CC BY-SA 4.0",
+    "x": 540,
+    "y": 1170,
+    "w": 340,
+    "rot": 3
+   },
+   {
+    "file": "templates/photos/gaza_logic_board/kerem_aid.jpg",
+    "at": "L9:trucks",
+    "until": "L11e+0.2",
+    "credit": "Kerem Shalom: U.S. Army, public domain",
+    "x": 540,
+    "y": 1170,
+    "w": 340,
+    "rot": -2
+   }
+  ],
+  "stickies": [
+   {
+    "at": "L7:days",
+    "until": "L8e+0.3",
+    "x": 540,
+    "y": 1170,
+    "w": 440,
+    "rot": -3,
+    "lines": [
+     {"text": "Rafah, 2015:"},
+     {"text": "open *32 days*", "size": 72}
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "L14e+0.4",
+    "x": 540,
+    "y": 1170,
+    "w": 460,
+    "rot": 3,
+    "lines": [
+     {"text": "Israel: *guilty x2*"},
+     {"text": "Egypt: *0*", "size": 72}
+    ]
+   },
+   {
+    "at": "L15:israel",
+    "until": "L15e+0.2",
+    "x": 540,
+    "y": 1170,
+    "w": 500,
+    "rot": -2,
+    "lines": [
+     {"text": "More crossings,"},
+     {"text": "more responsibility."},
+     {"text": "*One rule for both.*"}
+    ]
+   },
+   {
+    "at": "L16",
+    "until": "L16e+0.3",
+    "x": 540,
+    "y": 1170,
+    "w": 460,
+    "rot": 2,
+    "lines": [
+     {"text": "Same rule"},
+     {"text": "*for Egypt?*", "size": 72}
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+    "x": 170,
+    "tag": "PROFESSOR",
+    "body": "#2F5FA8",
+    "accent": "#D63031",
+    "glasses": true,
+    "face": 1,
+    "s": 1.1
+   },
+   {
+    "voice": "f786b574-daa5-4673-aa0c-cbe3e8534c02",
+    "x": 910,
+    "tag": "STUDENT",
+    "body": "#45A4DD",
+    "accent": "#FFD23F",
+    "hair": "#5A4632",
+    "face": -1,
+    "s": 1.0
+   }
+  ],
+  "poses": [
+   {"fig": 0, "at": "L0", "until": "L0e+0.2", "pose": "list"},
+   {"fig": 0, "at": "L1", "until": "L1e", "pose": "point"},
+   {"fig": 1, "at": "L2", "until": "L2e+0.1", "pose": "hands_up"},
+   {"fig": 0, "at": "L3", "until": "L3e+0.2", "pose": "hands_up"},
+   {"fig": 0, "at": "L4", "until": "L4e", "pose": "point"},
+   {"fig": 1, "at": "L5", "until": "L5e", "pose": "shrug"},
+   {"fig": 0, "at": "L6", "until": "L6e+0.2", "pose": "shrug"},
+   {"fig": 1, "at": "L7", "until": "L7e", "pose": "list"},
+   {"fig": 0, "at": "L8", "until": "L8e+0.3", "pose": "shrug"},
+   {"fig": 0, "at": "L9", "until": "L9e", "pose": "list"},
+   {"fig": 0, "at": "L10:not", "until": "L10e", "pose": "point"},
+   {"fig": 1, "at": "L11", "until": "L11e+0.1", "pose": "hands_up"},
+   {"fig": 0, "at": "L12", "until": "L12e", "pose": "list"},
+   {"fig": 1, "at": "L13", "until": "L13e", "pose": "shrug"},
+   {"fig": 0, "at": "L14", "until": "L14e+0.2", "pose": "shrug"},
+   {"fig": 1, "at": "L14", "until": "L14e+0.3", "pose": "facepalm"},
+   {"fig": 1, "at": "L19", "until": "END", "pose": "point"}
+  ],
+  "sfx": [
+   {"at": "L3", "kind": "ding", "db": -30},
+   {"at": "L6", "kind": "buzz", "db": -30},
+   {"at": "L11", "kind": "ding", "db": -30},
+   {"at": "L14", "kind": "buzz", "db": -30}
+  ]
+ }
+}
