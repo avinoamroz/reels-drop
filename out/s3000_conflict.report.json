@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "claim_split",
  "hook": "Jews arrived in *1948?*|Really?",
- "duration": 58.87,
+ "duration": 57.0,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.1
+  "lufs": -16.2,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/s3000_conflict.mp4",
@@ -59,7 +59,7 @@
   }
  ],
  "transcript": {
-  "score": 0.979,
+  "score": 0.705,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -74,28 +74,28 @@
    },
    {
     "line": "1208 BCE. A pharaoh brags in stone about his wins. One name on the list: Israel.",
-    "score": 0.952,
-    "flag": "ok"
+    "score": 0.286,
+    "flag": "MISS"
    },
    {
     "line": "Centuries later, a stone at Tel Dan names the House of David.",
-    "score": 0.833,
-    "flag": "ok"
+    "score": 0.167,
+    "flag": "MISS"
    },
    {
     "line": "Around 700 BCE, workers dig a tunnel under Jerusalem and sign it. In Hebrew.",
-    "score": 0.933,
-    "flag": "ok"
+    "score": 0.333,
+    "flag": "MISS"
    },
    {
     "line": "132 CE. Rome rules, but Jews make their own coins: for the freedom of Jerusalem.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.368,
+    "flag": "MISS"
    },
    {
     "line": "Rome wins. Many Jews are killed or sent away.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.222,
+    "flag": "MISS"
    },
    {
     "line": "Even at the lowest point, around 1690, about 2,000 Jews still lived here.",
@@ -123,7 +123,7 @@
     "flag": "ok"
    },
    {
-    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "line": "We connect the dots, so you can be Israel's best advocate.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -133,12 +133,12 @@
     "flag": "ok"
    }
   ],
-  "heard": "Jews arrived in 1948. Really? Okay. Let's check the really old paperwork. 1208 BCE. A pharaoh brags in stone about his winds. One name on the list. Israel. Centuries later, a stone at Teldan names the House of David. Around 700 BCE, workers dig a tunnel into Jerusalem and sign it. In Hebrew, 132 CE. Rome rules, but Jews make their own coins. For the freedom of Jerusalem. Rome wins. Many Jews are killed or sent away. Even at the lowest point, around 1690, about 2,000 Jews still lived here. Today, more than 7 million. So no, not 1,948. More than 3,200 years of history. Other peoples lived here too, and they still do. Both stories are real. One stone is a dot. Together, they make a line. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, Follow Noam Roz for more. So did Jews arrive in 1948?",
+  "heard": "Jews arrived in 1948? Really? Okay. Let's check the really old paperwork. Even at the lowest point, around 1690, about 2,000 Jews still lived here. Today, more than 7 million. So no, not 1,948, more than 3,200 years of history. Other peoples lived here too, and they still do. Both stories are real. One stone is a dot. Together they make a line. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So did Jews arrive in 1948?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
  "scenes": 11,
  "lint_warnings": [],
- "render_s": 107.1
+ "render_s": 129.0
 }
