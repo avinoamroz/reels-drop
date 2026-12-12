@@ -1,0 +1,104 @@
+{
+ "id": "grounded_v3",
+ "account": "noamroz__",
+ "template": "grounded",
+ "hook": "Answer hate in *6* words.",
+ "duration": 31.1,
+ "audio": {
+  "lufs": -15.9,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/grounded_v3.mp4",
+  "cover": "covers/grounded_v3_cover.jpg",
+  "preview": "previews/grounded_v3_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/grounded_v3_0.jpg",
+  "1": "out/frames/grounded_v3_1.jpg",
+  "3": "out/frames/grounded_v3_3.jpg",
+  "last": "out/frames/grounded_v3_last.jpg"
+ },
+ "caption_en": "Answer hate in 6 words. ✌️\n\nYour phone explodes: curses, insults, all caps. Your heart races. Your thumbs want to fight.\n\nStop. Slow it down. Type six words: Love and peace. Am Yisrael Chai. (It means: the people of Israel live.) And look who's standing behind you.\n\nMy tip, 3 steps:\n1. Don't read it twice.\n2. Breathe.\n3. Answer short and kind, or not at all.\n\nCalm is a strength. Here we connect the dots, so you can be Israel's best advocate.\n\nOur goal: 50,000 followers in 90 days, and 100,000 in 180. Join us: follow and share.\n\nלענות לשנאה ב-6 מילים. הטלפון מתפוצץ: קללות, עלבונות, אותיות גדולות. הלב דופק והאגודלים רוצים לריב. עצרו. האטו. כתבו שש מילים: Love and peace. Am Yisrael Chai. ותסתכלו מי עומד מאחוריכם. 3 צעדים: לא לקרוא פעמיים, לנשום, לענות קצר ובחביבות, או לא לענות בכלל.\nהיעד שלנו: 50,000 עוקבים ב-90 יום, ו-100,000 ב-180. הצטרפו, עקבו ושתפו.\n\nMade with AI tools.",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#AmYisraelChai",
+  "#Resilience"
+ ],
+ "sources": [],
+ "transcript": {
+  "score": 0.935,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Answer hate in six words.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Your phone explodes. Curses, insults, all caps.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Your heart races. Your thumbs want to fight.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Stop. Slow it down.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Type six words: Love and peace. Am Yisrael Chai.",
+    "score": 0.667,
+    "flag": "MISS"
+   },
+   {
+    "line": "It means: the people of Israel live.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "And look who's standing behind you.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "My tip, three steps. Don't read it twice. Breathe. Answer short and kind, or not at all.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Calm is a strength.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Elsewhere you get scattered facts. Here we connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Next time your phone explodes, answer in six words.",
+    "score": 0.778,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "Answer hate in six words. Your phone explodes. Curses insults all caps. Your heart races. Your thumbs want to fight. Stop. Slow it down. Type six words. Love and peace. And be Israel high. It means people of Israel live. And look who's standing behind you. My tip, three steps. Don't read it twice. Breathe. Answer short and kind or not at all. Calm is a strength. Elsewhere you get scattered facts. Here we connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. Next time your phone explodes, Answering six words.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "scenes": 5,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "lint_warnings": [
+  "no sources"
+ ],
+ "render_s": 88.0
+}
