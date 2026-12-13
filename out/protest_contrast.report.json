@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Protest here: *0 shot.*|There?",
- "duration": 74.5,
+ "duration": 71.43,
  "audio": {
-  "lufs": -16.3,
-  "true_peak": -1.9
+  "lufs": -16.1,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/protest_contrast.mp4",
@@ -95,47 +95,47 @@
   }
  ],
  "transcript": {
-  "score": 0.967,
+  "score": 0.972,
   "model": "faster-whisper small.en",
   "lines": [
    {
     "line": "Protest here, nobody gets shot. Protest there? Watch.",
-    "score": 0.75,
-    "flag": "MISS"
-   },
-   {
-    "line": "Tel Aviv, Kaplan Street, 2023. Week after week, over two hundred thousand Israelis protest across the country.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "In 2024 and 2025, they come back, for the hostages.",
+    "line": "Kaplan Street, Tel Aviv, 2023. Over two hundred thousand protest, week after week.",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "2024 and 2025: again, for the hostages.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "And this week, the right fills the same street, against the new government.",
+    "line": "This week: the right, same street, against the new government.",
     "score": 1.0,
     "flag": "ok"
    },
    {
     "line": "Police used water cannon. Thirty two arrests. Nobody was shot.",
-    "score": 0.9,
-    "flag": "ok"
-   },
-   {
-    "line": "Now Iran. January 2026. People fill the streets.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Iran's own state media counts three thousand one hundred seventeen dead. Activists count over six thousand.",
+    "line": "Iran, January 2026.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Gaza, 2007. HAMAS takes over. Human Rights Watch reports a Fatah man thrown from a fifteen storey building.",
-    "score": 0.905,
+    "line": "State media: three thousand one hundred seventeen dead. Activists: over six thousand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Gaza, 2007. HAMAS takes over. A Fatah man is thrown from fifteen floors, Human Rights Watch reports.",
+    "score": 0.95,
     "flag": "ok"
    },
    {
@@ -144,32 +144,32 @@
     "flag": "ok"
    },
    {
-    "line": "2025. Oday Rabie joins a protest against HAMAS. His family says HAMAS tortured him to death.",
-    "score": 0.9,
+    "line": "2025. Oday Rabie protests HAMAS. His family says HAMAS tortured him to death.",
+    "score": 0.882,
     "flag": "ok"
    },
    {
-    "line": "Syria, 2011. Over five thousand killed in nine months.",
+    "line": "Syria, 2011: over five thousand killed in nine months.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Egypt, 2013. At least eight hundred seventeen killed at Rabaa, in one day.",
+    "line": "Egypt, 2013: at least eight hundred seventeen killed at Rabaa, in one day.",
     "score": 0.938,
     "flag": "ok"
    },
    {
     "line": "China, 1989. Tiananmen. Hundreds, maybe thousands.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel? Left and right. Everyone went home.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Israel? Left and right, on the same street. Everyone went home.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "In my view, a country where both sides can block a highway and go home is a democracy. Not perfect.",
+    "line": "In my view, if both sides can block a highway and go home, that's a democracy. Not perfect.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -184,21 +184,21 @@
     "flag": "ok"
    }
   ],
-  "heard": "Protests here? Nobody gets shot. Protests there? Watch. Tel Aviv. Kaplan Street, 2023. Week after week, over 200,000 Israelis protest across the country. In 2024 and 2025, they come back for the hostages. And this week, the right fills the same street against the new government. Police use water cannon. 32 arrests. Nobody was shot. Now, Iran. January 2026. People fill the streets. Iran's own state media counts 3,117 dead. Activists count over 6,000. Gaza, 2007. Hamas takes over. Human Rights Watch reports a fate to man thrown from a 15-story building. 2016. Hamas kills its own commander. Accused of theft and gay sex. 2025. Ode Rabir joins a protest against Hamas. His family says Hamas tortured him to death. Syria, 2011. Over 5,000 killed in 9 months. Egypt, 2013. At least 817 killed at Rebar in 1 day. China, 1989. Tiananmen. Hundreds, maybe thousands. Israel, left and right. on the same street. Everyone went home. In my view, a country where both sides can block a highway and go home is a democracy. Not perfect. We connect the dots, so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So protest here, or protest there.",
+  "heard": "Protest here. Nobody gets shot. Protest there. Watch. Kaplan Street, Tel Aviv. 2023. Over 200,000 protests. Week after week. 2024 and 2025. Again, for the hostages. This week, the right, same street, against the new government. Police used water cannon. 32 arrests. Nobody was shot. Iran, January 2026. State media. 3,117 dead. Activists, over 6,000. Gaza, 2007, Hamas takes over. A fatal man is thrown from 15 floors. Human Rights Watch reports. 2016, Hamas kills its own commander, accused of theft and gay sex. 2025, Bode Rabeir protests Hamas. His family says Hamas tortured him to death. Syria, 2011, over 5,000 killed in nine months. Egypt, 2013, at least 817 killed at Rabah in one day. China, 1,989, ten on men. Hundreds, maybe thousands. Israel, left and right. Everyone went home. In my view, if both sides can block a highway and go home, that's a democracy, not perfect. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So protest here or protest there.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "body_s": 73.01,
+ "body_s": 69.92,
  "opener": {
   "style": "globe_spin_fast",
   "opener_s": 2.4,
   "narration_starts": 1.5
  },
  "mix": {
-  "lufs": -16.3,
+  "lufs": -16.1,
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 224.9
+ "render_s": 290.3
 }
