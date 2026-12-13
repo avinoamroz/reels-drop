@@ -1,0 +1,499 @@
+{
+ "id": "protest_contrast",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Protest here: *0 shot.*|There?",
+ "opener": {
+  "style": "globe_spin_fast"
+ },
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "pron": {
+  "lex": {
+   "oday": "ˈ|o|d|a|j",
+   "rabie": "r|a|ˈ|b|i|ʕ",
+   "rabaa": "ˈ|r|a|b|ʕ|a",
+   "tiananmen": "t|j|ɛ|ˈ|n|ɑ|n|m|ɛ|n"
+  }
+ },
+ "subs_replace": {
+  "three thousand one hundred seventeen": "3,117",
+  "eight hundred seventeen": "817",
+  "fifteen storey": "15 storey",
+  "thirty two": "32",
+  "two hundred thousand": "200,000",
+  "five thousand": "5,000",
+  "six thousand": "6,000"
+ },
+ "lines": [
+  {
+   "say": "Protest here, nobody gets shot. Protest there? Watch.",
+   "gap": 0.15
+  },
+  {
+   "say": "Tel Aviv, Kaplan Street, 2023. Week after week, over two hundred thousand Israelis protest across the country.",
+   "screen": "2023: *200,000+* on some weeks"
+  },
+  {
+   "say": "In 2024 and 2025, they come back, for the hostages.",
+   "screen": "2024 and 2025: *hostage* protests"
+  },
+  {
+   "say": "And this week, the right fills the same street, against the new government.",
+   "screen": "12 Dec 2026: the *right* at Kaplan"
+  },
+  {
+   "say": "Police used water cannon. Thirty two arrests. Nobody was shot.",
+   "screen": "Water cannon, 32 arrests. *Nobody shot.*",
+   "gap": 0.2
+  },
+  {
+   "say": "Now Iran. January 2026. People fill the streets.",
+   "screen": "Iran, January *2026*"
+  },
+  {
+   "say": "Iran's own state media counts three thousand one hundred seventeen dead. Activists count over six thousand.",
+   "screen": "Killed: *3,117* (state) to *6,000+* (activists)"
+  },
+  {
+   "say": "Gaza, 2007. HAMAS takes over. Human Rights Watch reports a Fatah man thrown from a fifteen storey building.",
+   "screen": "2007: Fatah man thrown from *15 floors*"
+  },
+  {
+   "say": "2016. HAMAS kills its own commander, accused of theft and gay sex.",
+   "screen": "2016: commander killed, accused of *gay sex*"
+  },
+  {
+   "say": "2025. Oday Rabie joins a protest against HAMAS. His family says HAMAS tortured him to death.",
+   "screen": "2025: protester *killed,* his family says"
+  },
+  {
+   "say": "Syria, 2011. Over five thousand killed in nine months.",
+   "screen": "Syria 2011: *5,000+* killed"
+  },
+  {
+   "say": "Egypt, 2013. At least eight hundred seventeen killed at Rabaa, in one day.",
+   "screen": "Egypt 2013: *817+* in one day"
+  },
+  {
+   "say": "China, 1989. Tiananmen. Hundreds, maybe thousands.",
+   "screen": "China 1989: *hundreds to thousands*"
+  },
+  {
+   "say": "Israel? Left and right, on the same street. Everyone went home.",
+   "screen": "Israel: left *and* right. Everyone *went home.*",
+   "gap": 0.2
+  },
+  {
+   "say": "In my view, a country where both sides can block a highway and go home is a democracy. Not perfect.",
+   "gap": 0.15
+  },
+  {
+   "say": "We connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, protest here, or protest there?",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   34.85,
+   32.0,
+   3.2
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L1-0.2",
+    "view": [
+     34.85,
+     32.0,
+     3.2,
+     980
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L5-0.2",
+    "view": [
+     53.0,
+     32.5,
+     22.0,
+     980
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L7-0.2",
+    "view": [
+     34.4,
+     31.45,
+     1.4,
+     980
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L10-0.2",
+    "view": [
+     38.5,
+     35.0,
+     9.0,
+     980
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L11-0.2",
+    "view": [
+     30.8,
+     27.5,
+     14.0,
+     980
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L12-0.2",
+    "view": [
+     104.0,
+     35.0,
+     50.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L13-0.2",
+    "view": [
+     45.0,
+     30.0,
+     40.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L17",
+    "view": [
+     34.85,
+     32.0,
+     3.2,
+     980
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L5",
+    "until": "L7",
+    "code": "IRN",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L10",
+    "until": "L13",
+    "code": "SYR",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L11",
+    "until": "L13",
+    "code": "EGY",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "code": "CHN",
+    "color": "#D63031",
+    "alpha": 0.88
+   }
+  ],
+  "pins": [
+   {
+    "at": "L1+0.3",
+    "until": "L5",
+    "lon": 34.79,
+    "lat": 32.07,
+    "label": "Kaplan St, Tel Aviv",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L7",
+    "lon": 51.39,
+    "lat": 35.69,
+    "label": "Tehran",
+    "color": "red"
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L10",
+    "lon": 34.46,
+    "lat": 31.5,
+    "label": "Gaza City",
+    "color": "red"
+   },
+   {
+    "at": "L10+0.3",
+    "until": "L11",
+    "lon": 36.29,
+    "lat": 33.51,
+    "label": "Damascus",
+    "color": "red"
+   },
+   {
+    "at": "L11+0.3",
+    "until": "L12",
+    "lon": 31.32,
+    "lat": 30.06,
+    "label": "Rabaa, Cairo",
+    "color": "red"
+   },
+   {
+    "at": "L12+0.3",
+    "until": "L13",
+    "lon": 116.39,
+    "lat": 39.9,
+    "label": "Tiananmen, Beijing",
+    "color": "red"
+   }
+  ],
+  "counter": {
+   "label": "Protesters killed by the state",
+   "at": "L1",
+   "until": "L13",
+   "y": 560,
+   "steps": [
+    {
+     "at": "L1+0.4",
+     "text": "Israel: 0 shot",
+     "src": "JNS, JPost 2026"
+    },
+    {
+     "at": "L6:three",
+     "text": "Iran: 3,117 to 6,000+",
+     "src": "Al Jazeera; HRANA via AP, Jan 2026"
+    },
+    {
+     "at": "L10:five",
+     "text": "Syria: 5,000+",
+     "src": "UN OHCHR, Dec 2011"
+    },
+    {
+     "at": "L11:eight",
+     "text": "Egypt: 817+",
+     "src": "Human Rights Watch, 2014"
+    },
+    {
+     "at": "L12:hundreds",
+     "text": "China: hundreds to thousands",
+     "src": "Britannica"
+    }
+   ]
+  },
+  "bars": [
+   {
+    "at": "L13",
+    "until": "L14e",
+    "title": "Protesters killed by the *state*",
+    "y": 620,
+    "vmax": 6000,
+    "lab_w": 380,
+    "rows": [
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 0,
+      "txt": "Nobody shot",
+      "hl": true
+     },
+     {
+      "label": "China 1989",
+      "flag": "CN",
+      "value": 300,
+      "txt": "Hundreds to thousands"
+     },
+     {
+      "label": "Egypt 2013",
+      "flag": "EG",
+      "value": 817,
+      "txt": "817+"
+     },
+     {
+      "label": "Syria 2011",
+      "flag": "SY",
+      "value": 5000,
+      "txt": "5,000+"
+     },
+     {
+      "label": "Iran 2026",
+      "flag": "IR",
+      "value": 6000,
+      "txt": "3,117 to 6,000+"
+     }
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/protest_contrast/kaplan2023.jpg",
+    "at": "L1+1.2",
+    "until": "L2e",
+    "credit": "Kaplan St, 25 Mar 2023: Oren Rozen, CC BY-SA 4.0 (faces blurred)",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    "dim": 0.25
+   },
+   {
+    "file": "templates/photos/protest_contrast/iran2026.jpg",
+    "at": "L5+1.0",
+    "until": "L5e",
+    "credit": "\"Death to the dictator\", Iran, Jan 2026: Hosseinronaghi, CC BY 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.2
+   }
+  ],
+  "dim": [
+   {
+    "at": "L13",
+    "until": "L14e"
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L17",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Wikipedia, 2023 judicial reform protests; JPost",
+   "year": 2023,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Wikipedia, Israeli hostage deal protests",
+   "year": 2025,
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "label": "JPost; Times of Israel, 12 Dec",
+   "year": 2026,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "JNS: 32 arrested; JPost",
+   "year": 2026,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Al Jazeera (state media); HRANA via AP",
+   "year": 2026,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Human Rights Watch, 12 Jun",
+   "year": 2007,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "New York Times; Irish Times",
+   "year": 2016,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "Times of Israel; FDD, 30 Mar",
+   "year": 2025,
+   "at": "L9",
+   "until": "L9e"
+  },
+  {
+   "label": "UN OHCHR, Navi Pillay, Dec",
+   "year": 2011,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "Human Rights Watch, All According to Plan",
+   "year": 2014,
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "label": "Britannica, Tiananmen Square incident",
+   "year": 2024,
+   "at": "L12",
+   "until": "L12e"
+  }
+ ],
+ "end": {
+  "at": "L14",
+  "until": "L14e+0.1",
+  "balance": "Not perfect. *Still a democracy.*",
+  "y": 1000
+ },
+ "cover": {
+  "t": 2.6,
+  "big": "0",
+  "text": "Protest here.|*Protest there.*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Iran",
+  "#HAMAS"
+ ],
+ "caption_en": "Protest here: 0 shot. There? Watch what happens to protesters in 6 places. ✊\n\n1. Israel, 2023: over 200,000 protest the judicial overhaul on some weeks, Kaplan Street at the heart (Wikipedia; JPost). 2024 to 2025: hostage protests.\n2. 12 Dec 2026: the right fills the same street against the new government. Water cannon, 32 arrests, nobody shot (JNS; JPost; Times of Israel).\n\nBtw, I take one Israel story at a time and put the numbers next to its neighbours. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Iran, Jan 2026: state media counts 3,117 dead; HRANA counts over 6,000 (Al Jazeera; AP).\n4. Gaza under HAMAS: 2007, Human Rights Watch reports a Fatah man thrown from a 15 storey building (HRW said both factions committed grave crimes). 2016, HAMAS kills its own commander, accused of theft and gay sex (NYT). 2025, protester Oday Rabie tortured to death, his family says (Times of Israel).\n5. Syria 2011: over 5,000 killed in 9 months (UN OHCHR).\n6. Egypt 2013: at least 817 killed at Rabaa in one day (HRW). China 1989: hundreds to thousands (Britannica).\n\nIn my view, a country where both sides can block a highway and go home is a democracy. Not perfect.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍",
+ "caption_he": "מפגינים כאן: אף אחד לא נורה. ושם?\nקפלן, 2023 עד 2026: שמאל וימין, אותו רחוב. מכת\"זית ומעצרים, אבל כולם חזרו הביתה.\nאיראן 2026: 3,117 עד יותר מ-6,000 הרוגים. עזה תחת חמאס, סוריה 2011, מצרים 2013, סין 1989.\nלדעתי, מדינה שבה שני הצדדים יכולים לחסום כביש ולחזור הביתה היא דמוקרטיה. לא מושלמת.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.\n\nPhotos (Wikimedia Commons): Oren Rozen, CC BY-SA 4.0 (faces blurred); Hosseinronaghi, CC BY 4.0.\nMade with AI tools."
+}
