@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Protest here: *0 shot.*|There?",
- "duration": 71.43,
+ "duration": 69.2,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.2,
+  "true_peak": -1.6
  },
  "outputs": {
   "mp4": "out/protest_contrast.mp4",
@@ -95,31 +95,31 @@
   }
  ],
  "transcript": {
-  "score": 0.972,
+  "score": 0.98,
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "Protest here, nobody gets shot. Protest there? Watch.",
+    "line": "Protest here: nobody shot. There? Watch.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Kaplan Street, Tel Aviv, 2023. Over two hundred thousand protest, week after week.",
-    "score": 0.941,
-    "flag": "ok"
-   },
-   {
-    "line": "2024 and 2025: again, for the hostages.",
+    "line": "Kaplan Street, Tel Aviv, 2023. Two hundred thousand, week after week.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "This week: the right, same street, against the new government.",
+    "line": "2024, 2025: again, for the hostages.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Police used water cannon. Thirty two arrests. Nobody was shot.",
+    "line": "This week: the right. Same street. Against the new government.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Water cannon. Thirty two arrests. Nobody shot.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -129,13 +129,13 @@
     "flag": "ok"
    },
    {
-    "line": "State media: three thousand one hundred seventeen dead. Activists: over six thousand.",
+    "line": "State media: three thousand one hundred seventeen dead. Activists: six thousand plus.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Gaza, 2007. HAMAS takes over. A Fatah man is thrown from fifteen floors, Human Rights Watch reports.",
-    "score": 0.95,
+    "line": "Gaza, 2007. HAMAS takes over. Human Rights Watch: a Fatah man thrown from fifteen floors.",
+    "score": 0.944,
     "flag": "ok"
    },
    {
@@ -144,12 +144,12 @@
     "flag": "ok"
    },
    {
-    "line": "2025. Oday Rabie protests HAMAS. His family says HAMAS tortured him to death.",
+    "line": "2025: Oday Rabie protests HAMAS. His family says they tortured him to death.",
     "score": 0.882,
     "flag": "ok"
    },
    {
-    "line": "Syria, 2011: over five thousand killed in nine months.",
+    "line": "Syria, 2011: five thousand plus, killed in nine months.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -160,16 +160,16 @@
    },
    {
     "line": "China, 1989. Tiananmen. Hundreds, maybe thousands.",
-    "score": 0.917,
-    "flag": "ok"
-   },
-   {
-    "line": "Israel? Left and right. Everyone went home.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "In my view, if both sides can block a highway and go home, that's a democracy. Not perfect.",
+    "line": "Israel? Left and right. They went home.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In my view: both sides protest, then go home. That's democracy. Not perfect.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -179,26 +179,26 @@
     "flag": "ok"
    },
    {
-    "line": "So, protest here, or protest there?",
+    "line": "So: protest here, or there?",
     "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "Protest here. Nobody gets shot. Protest there. Watch. Kaplan Street, Tel Aviv. 2023. Over 200,000 protests. Week after week. 2024 and 2025. Again, for the hostages. This week, the right, same street, against the new government. Police used water cannon. 32 arrests. Nobody was shot. Iran, January 2026. State media. 3,117 dead. Activists, over 6,000. Gaza, 2007, Hamas takes over. A fatal man is thrown from 15 floors. Human Rights Watch reports. 2016, Hamas kills its own commander, accused of theft and gay sex. 2025, Bode Rabeir protests Hamas. His family says Hamas tortured him to death. Syria, 2011, over 5,000 killed in nine months. Egypt, 2013, at least 817 killed at Rabah in one day. China, 1,989, ten on men. Hundreds, maybe thousands. Israel, left and right. Everyone went home. In my view, if both sides can block a highway and go home, that's a democracy, not perfect. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So protest here or protest there.",
+  "heard": "Protest here. Nobody shot. There. Watch. Kaplan Street, Tel Aviv. 2023. 200,000 week after week. 2024. 2025. Again for the hostages. This week, the right. Same street. Against the new government. Water cannon. 32 arrests. Nobody shot. Iran. January 2026. State media. 3,117 dead. Activists. 6,000 plus. Gaza. 2007. Hamas takes over. Human rights watch. a fatal man thrown from 15 floors. 2016. Hamas kills its own commander, accused of theft and gay sex. 2025. Bode Rabeir protests Hamas. His family says they tortured him to death. Syria, 2011. 5000 plus killed in 9 months. Egypt, 2013. At least 817 killed at Rabbar in 1 day. China, 1989. Tiananmen, hundreds, maybe thousands. Israel, left and right. They went home. In my view both sides protest, then go home. That's democracy, not perfect. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, protest here or there.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "voice": "cached voice (script unchanged)",
- "body_s": 69.92,
+ "body_s": 67.7,
  "opener": {
   "style": "globe_spin_fast",
   "opener_s": 2.4,
   "narration_starts": 1.5
  },
  "mix": {
-  "lufs": -16.1,
+  "lufs": -16.2,
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 290.3
+ "render_s": 171.1
 }
