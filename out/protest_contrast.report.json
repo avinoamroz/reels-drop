@@ -1,0 +1,204 @@
+{
+ "id": "protest_contrast",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Protest here: *0 shot.*|There?",
+ "duration": 74.5,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/protest_contrast.mp4",
+  "cover": "covers/protest_contrast_cover.jpg",
+  "preview": "previews/protest_contrast_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/protest_contrast_0.jpg",
+  "1": "out/frames/protest_contrast_1.jpg",
+  "3": "out/frames/protest_contrast_3.jpg",
+  "last": "out/frames/protest_contrast_last.jpg"
+ },
+ "caption_en": "Protest here: 0 shot. There? Watch what happens to protesters in 6 places. ✊\n\n1. Israel, 2023: over 200,000 protest the judicial overhaul on some weeks, Kaplan Street at the heart (Wikipedia; JPost). 2024 to 2025: hostage protests.\n2. 12 Dec 2026: the right fills the same street against the new government. Water cannon, 32 arrests, nobody shot (JNS; JPost; Times of Israel).\n\nBtw, I take one Israel story at a time and put the numbers next to its neighbours. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Iran, Jan 2026: state media counts 3,117 dead; HRANA counts over 6,000 (Al Jazeera; AP).\n4. Gaza under HAMAS: 2007, Human Rights Watch reports a Fatah man thrown from a 15 storey building (HRW said both factions committed grave crimes). 2016, HAMAS kills its own commander, accused of theft and gay sex (NYT). 2025, protester Oday Rabie tortured to death, his family says (Times of Israel).\n5. Syria 2011: over 5,000 killed in 9 months (UN OHCHR).\n6. Egypt 2013: at least 817 killed at Rabaa in one day (HRW). China 1989: hundreds to thousands (Britannica).\n\nIn my view, a country where both sides can block a highway and go home is a democracy. Not perfect.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍",
+ "caption_he": "מפגינים כאן: אף אחד לא נורה. ושם?\nקפלן, 2023 עד 2026: שמאל וימין, אותו רחוב. מכת\"זית ומעצרים, אבל כולם חזרו הביתה.\nאיראן 2026: 3,117 עד יותר מ-6,000 הרוגים. עזה תחת חמאס, סוריה 2011, מצרים 2013, סין 1989.\nלדעתי, מדינה שבה שני הצדדים יכולים לחסום כביש ולחזור הביתה היא דמוקרטיה. לא מושלמת.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.\n\nPhotos (Wikimedia Commons): Oren Rozen, CC BY-SA 4.0 (faces blurred); Hosseinronaghi, CC BY 4.0.\nMade with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Iran",
+  "#HAMAS"
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia, 2023 judicial reform protests; JPost",
+   "year": 2023,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Wikipedia, Israeli hostage deal protests",
+   "year": 2025,
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "label": "JPost; Times of Israel, 12 Dec",
+   "year": 2026,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "JNS: 32 arrested; JPost",
+   "year": 2026,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Al Jazeera (state media); HRANA via AP",
+   "year": 2026,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Human Rights Watch, 12 Jun",
+   "year": 2007,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "New York Times; Irish Times",
+   "year": 2016,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "Times of Israel; FDD, 30 Mar",
+   "year": 2025,
+   "at": "L9",
+   "until": "L9e"
+  },
+  {
+   "label": "UN OHCHR, Navi Pillay, Dec",
+   "year": 2011,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "Human Rights Watch, All According to Plan",
+   "year": 2014,
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "label": "Britannica, Tiananmen Square incident",
+   "year": 2024,
+   "at": "L12",
+   "until": "L12e"
+  }
+ ],
+ "transcript": {
+  "score": 0.967,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Protest here, nobody gets shot. Protest there? Watch.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Tel Aviv, Kaplan Street, 2023. Week after week, over two hundred thousand Israelis protest across the country.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In 2024 and 2025, they come back, for the hostages.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And this week, the right fills the same street, against the new government.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Police used water cannon. Thirty two arrests. Nobody was shot.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Now Iran. January 2026. People fill the streets.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iran's own state media counts three thousand one hundred seventeen dead. Activists count over six thousand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Gaza, 2007. HAMAS takes over. Human Rights Watch reports a Fatah man thrown from a fifteen storey building.",
+    "score": 0.905,
+    "flag": "ok"
+   },
+   {
+    "line": "2016. HAMAS kills its own commander, accused of theft and gay sex.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "2025. Oday Rabie joins a protest against HAMAS. His family says HAMAS tortured him to death.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Syria, 2011. Over five thousand killed in nine months.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt, 2013. At least eight hundred seventeen killed at Rabaa, in one day.",
+    "score": 0.938,
+    "flag": "ok"
+   },
+   {
+    "line": "China, 1989. Tiananmen. Hundreds, maybe thousands.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel? Left and right, on the same street. Everyone went home.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In my view, a country where both sides can block a highway and go home is a democracy. Not perfect.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "We connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, protest here, or protest there?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Protests here? Nobody gets shot. Protests there? Watch. Tel Aviv. Kaplan Street, 2023. Week after week, over 200,000 Israelis protest across the country. In 2024 and 2025, they come back for the hostages. And this week, the right fills the same street against the new government. Police use water cannon. 32 arrests. Nobody was shot. Now, Iran. January 2026. People fill the streets. Iran's own state media counts 3,117 dead. Activists count over 6,000. Gaza, 2007. Hamas takes over. Human Rights Watch reports a fate to man thrown from a 15-story building. 2016. Hamas kills its own commander. Accused of theft and gay sex. 2025. Ode Rabir joins a protest against Hamas. His family says Hamas tortured him to death. Syria, 2011. Over 5,000 killed in 9 months. Egypt, 2013. At least 817 killed at Rebar in 1 day. China, 1989. Tiananmen. Hundreds, maybe thousands. Israel, left and right. on the same street. Everyone went home. In my view, a country where both sides can block a highway and go home is a democracy. Not perfect. We connect the dots, so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So protest here, or protest there.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "body_s": 73.01,
+ "opener": {
+  "style": "globe_spin_fast",
+  "opener_s": 2.4,
+  "narration_starts": 1.5
+ },
+ "mix": {
+  "lufs": -16.3,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 224.9
+}
