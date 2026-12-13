@@ -1,0 +1,493 @@
+{
+ "id": "colonizer_oops_uk",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Jews are *colonizers?*|Ask Britain.",
+ "opener": {
+  "style": "globe_spin_fast"
+ },
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "subs_replace": {
+  "three thousand": "3,000",
+  "A hundred and thirty-two": "132",
+  "a hundred and thirty-two": "132"
+ },
+ "lines": [
+  {
+   "say": "Jews are colonizers? If you hear that in London, remember this.",
+   "gap": 0.15
+  },
+  {
+   "say": "It's the pot calling the kettle black.",
+   "screen": "The pot calling the kettle *black*",
+   "screen_icon": "🫖",
+   "gap": 0.15
+  },
+  {
+   "say": "Have you heard the Jews colonized Australia?",
+   "screen": "Australia: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Britain. The First Fleet landed in 1788.",
+   "screen": "Australia: *Britain,* from 1788"
+  },
+  {
+   "say": "Have you heard the Jews colonized India?",
+   "screen": "India: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Britain. The British Raj, 1858 to 1947.",
+   "screen": "India: *Britain,* 1858 to 1947"
+  },
+  {
+   "say": "Have you heard the Jews colonized Kenya?",
+   "screen": "Kenya: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Britain. A colony from 1920 until 1963.",
+   "screen": "Kenya: *Britain,* until 1963"
+  },
+  {
+   "say": "Have you heard the Jews colonized Hong Kong?",
+   "screen": "Hong Kong: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Britain. From 1842 all the way to 1997.",
+   "screen": "Hong Kong: *Britain,* 1842 to 1997"
+  },
+  {
+   "say": "At its peak, Britain ruled about a quarter of the world's land. Today? Gibraltar and the Falklands.",
+   "screen": "Peak: *a quarter* of the world's land"
+  },
+  {
+   "say": "So the Jews colonized nowhere? There's one place they're accused of.",
+   "screen": "So... the Jews colonized *nowhere?*",
+   "gap": 0.2
+  },
+  {
+   "say": "Judea and Samaria, the West Bank. Named after the Kingdom of Judah, about three thousand years ago.",
+   "screen": "*Judea* and Samaria (West Bank)"
+  },
+  {
+   "say": "Centuries before Islam began, in the seventh century.",
+   "screen": "Judah: *3,000 years* ago. Islam: 7th century"
+  },
+  {
+   "say": "In my view, it's hard to colonize your own home.",
+   "screen": "Hard to colonize your *own home*",
+   "gap": 0.2
+  },
+  {
+   "say": "Many countries call the settlements illegal. Israel disputes it. Argue that, not history.",
+   "gap": 0.15
+  },
+  {
+   "say": "We connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So next time someone says:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   80.0,
+   10.0,
+   300.0
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L2-0.2",
+    "view": [
+     134.0,
+     -27.0,
+     52.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     78.0,
+     22.0,
+     38.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6-0.2",
+    "view": [
+     38.0,
+     0.5,
+     20.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L8-0.2",
+    "view": [
+     114.2,
+     22.3,
+     6.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L10-0.2",
+    "view": [
+     60.0,
+     0.0,
+     330.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L11-0.2",
+    "view": [
+     35.3,
+     31.7,
+     7.5,
+     980
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L16-0.2",
+    "view": [
+     80.0,
+     10.0,
+     300.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L18",
+    "view": [
+     80.0,
+     10.0,
+     300.0,
+     900
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L3+0.00",
+    "until": "L11",
+    "code": "AUS",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3",
+    "until": "L3e",
+    "code": "GBR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L5+0.00",
+    "until": "L11",
+    "code": "IND",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5+0.10",
+    "until": "L11",
+    "code": "PAK",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5+0.20",
+    "until": "L11",
+    "code": "BGD",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5",
+    "until": "L5e",
+    "code": "GBR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L7+0.00",
+    "until": "L11",
+    "code": "KEN",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7",
+    "until": "L7e",
+    "code": "GBR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L9+0.00",
+    "until": "L11",
+    "code": "HKG",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L9",
+    "until": "L9e",
+    "code": "GBR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L10+0.2",
+    "until": "L10e",
+    "code": "FLK",
+    "color": "#D63031",
+    "alpha": 0.88
+   }
+  ],
+  "pins": [
+   {
+    "at": "L3+0.3",
+    "until": "L4",
+    "lon": 151.2,
+    "lat": -33.87,
+    "label": "Sydney 1788",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L6",
+    "lon": 77.21,
+    "lat": 28.61,
+    "label": "Delhi",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L6",
+    "lon": 88.36,
+    "lat": 22.57,
+    "label": "Calcutta",
+    "color": "yellow"
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L8",
+    "lon": 36.82,
+    "lat": -1.29,
+    "label": "Nairobi",
+    "color": "yellow"
+   },
+   {
+    "at": "L9+0.3",
+    "until": "L10",
+    "lon": 114.17,
+    "lat": 22.3,
+    "label": "Hong Kong",
+    "color": "yellow"
+   },
+   {
+    "at": "L10+0.3",
+    "until": "L10e",
+    "lon": -5.35,
+    "lat": 36.14,
+    "label": "Gibraltar",
+    "color": "yellow"
+   },
+   {
+    "at": "L10+0.3",
+    "until": "L10e",
+    "lon": -59.0,
+    "lat": -51.8,
+    "label": "Falklands",
+    "color": "yellow"
+   }
+  ],
+  "counter": {
+   "label": "Places the Jews colonized",
+   "at": "L3",
+   "until": "L11",
+   "y": 560,
+   "steps": [
+    {
+     "at": "L3+0.4",
+     "text": "0 of 1"
+    },
+    {
+     "at": "L5+0.4",
+     "text": "0 of 2"
+    },
+    {
+     "at": "L7+0.4",
+     "text": "0 of 3"
+    },
+    {
+     "at": "L9+0.4",
+     "text": "0 of 4"
+    }
+   ]
+  },
+  "names": [
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 44
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Mediterranean",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L16",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Britannica, First Fleet; Australia: history",
+   "year": 2024,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Britannica, British Raj (1858 to 1947)",
+   "year": 2024,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Britannica, Kenya: history (colony 1920, independence 1963)",
+   "year": 2024,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "Britannica, Hong Kong: history (1842 to 1997)",
+   "year": 2024,
+   "at": "L9",
+   "until": "L9e"
+  },
+  {
+   "label": "Britannica, British Empire; Gibraltar; Falkland Islands",
+   "year": 2024,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
+   "year": 2024,
+   "at": "L12",
+   "until": "L12e"
+  },
+  {
+   "label": "Britannica, Islam (from 610 CE)",
+   "year": 2024,
+   "at": "L13",
+   "until": "L13e"
+  },
+  {
+   "label": "ICJ advisory opinion 2024; Israel MFA",
+   "year": 2024,
+   "at": "L15",
+   "until": "L15e"
+  }
+ ],
+ "end": {
+  "at": "L15",
+  "until": "L15e+0.1",
+  "balance": "Argue the *settlements,* not history.",
+  "y": 1000
+ },
+ "cover": {
+  "t": 2.6,
+  "big": "?",
+  "text": "Jews are colonizers?|Ask *Britain.*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Britain",
+  "#Colonialism",
+  "#JewishHistory"
+ ],
+ "caption_en": "Jews are colonizers? If you hear that in London, remember this. It's the pot calling the kettle black. 🫖\n\n• Australia: Britain, from 1788 (the First Fleet)\n• India: the British Raj, 1858 to 1947\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• Kenya: British colony from 1920, independent in 1963\n• Hong Kong: Britain, 1842 to 1997\n• At its peak, Britain ruled about a quarter of the world's land\n• Today: Gibraltar and the Falklands are still British\n• And the land itself? Britain ruled it under the Mandate, 1920 to 1948\n\nJews: 0 out of 4.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (the West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE), centuries before Islam began in the 7th century.\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about Britain as a state and its empire, never about a people.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nSources: Britannica (First Fleet, British Raj, Kenya, Hong Kong, British Empire, Gibraltar, Falkland Islands, Mandate for Palestine, Judah, Islam); ICJ (2024).\nMade with AI tools.",
+ "caption_he": "היהודים קולוניאליסטים? אם שומעים את זה בלונדון, תזכרו את זה. זה הפוסל במומו פוסל.\nאוסטרליה: בריטניה, מ-1788. הודו: הראג' הבריטי, 1858 עד 1947. קניה: מושבה בריטית עד 1963. הונג קונג: 1842 עד 1997. בשיאה בריטניה שלטה בכרבע מיבשות העולם, והיום? גיברלטר ואיי פוקלנד.\nהיהודים: 0 מתוך 4.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון, שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה, מאות שנים לפני שהאסלאם התחיל.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}

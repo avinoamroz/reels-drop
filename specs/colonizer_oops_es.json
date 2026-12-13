@@ -1,0 +1,464 @@
+{
+ "id": "colonizer_oops_es",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Jews are *colonizers?*|Ask Spain.",
+ "opener": {
+  "style": "globe_spin_fast"
+ },
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "subs_replace": {
+  "three thousand": "3,000",
+  "A hundred and thirty-two": "132",
+  "a hundred and thirty-two": "132"
+ },
+ "lines": [
+  {
+   "say": "Jews are colonizers? If you hear that in Madrid, remember this.",
+   "gap": 0.15
+  },
+  {
+   "say": "It's the pot calling the kettle black.",
+   "screen": "The pot calling the kettle *black*",
+   "screen_icon": "🫖",
+   "gap": 0.15
+  },
+  {
+   "say": "Have you heard the Jews colonized Mexico?",
+   "screen": "Mexico: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Spain. The Aztec capital fell in 1521.",
+   "screen": "Mexico: *Spain,* from 1521"
+  },
+  {
+   "say": "Have you heard the Jews colonized Peru?",
+   "screen": "Peru: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Spain. The conquest of the Inca began in 1532.",
+   "screen": "Peru: *Spain,* from 1532"
+  },
+  {
+   "say": "Have you heard the Jews colonized the Philippines?",
+   "screen": "Philippines: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Spain. From 1565 to 1898.",
+   "screen": "Philippines: *Spain,* 1565 to 1898"
+  },
+  {
+   "say": "Have you heard the Jews colonized Equatorial Guinea?",
+   "screen": "Equatorial Guinea: *the Jews?*"
+  },
+  {
+   "say": "Oh, wait. That was Spain. Until 1968.",
+   "screen": "Equatorial Guinea: *Spain,* until 1968"
+  },
+  {
+   "say": "And today? Ceuta and Melilla, in North Africa, are still Spanish.",
+   "screen": "Still Spanish today: *Ceuta* and *Melilla*"
+  },
+  {
+   "say": "So the Jews colonized nowhere? There's one place they're accused of.",
+   "screen": "So... the Jews colonized *nowhere?*",
+   "gap": 0.2
+  },
+  {
+   "say": "Judea and Samaria, the West Bank. Named after the Kingdom of Judah, about three thousand years ago.",
+   "screen": "*Judea* and Samaria (West Bank)"
+  },
+  {
+   "say": "Centuries before Islam began, in the seventh century.",
+   "screen": "Judah: *3,000 years* ago. Islam: 7th century"
+  },
+  {
+   "say": "In my view, it's hard to colonize your own home.",
+   "screen": "Hard to colonize your *own home*",
+   "gap": 0.2
+  },
+  {
+   "say": "Many countries call the settlements illegal. Israel disputes it. Argue that, not history.",
+   "gap": 0.15
+  },
+  {
+   "say": "We connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So next time someone says:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   80.0,
+   10.0,
+   300.0
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L2-0.2",
+    "view": [
+     -100.0,
+     22.0,
+     36.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     -75.0,
+     -9.5,
+     26.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6-0.2",
+    "view": [
+     122.0,
+     12.0,
+     22.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L8-0.2",
+    "view": [
+     10.0,
+     2.0,
+     10.0,
+     980
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L10-0.2",
+    "view": [
+     -4.0,
+     35.5,
+     10.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L11-0.2",
+    "view": [
+     35.3,
+     31.7,
+     7.5,
+     980
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L16-0.2",
+    "view": [
+     80.0,
+     10.0,
+     300.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L18",
+    "view": [
+     80.0,
+     10.0,
+     300.0,
+     900
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L3+0.00",
+    "until": "L11",
+    "code": "MEX",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L3",
+    "until": "L3e",
+    "code": "ESP",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L5+0.00",
+    "until": "L11",
+    "code": "PER",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L5",
+    "until": "L5e",
+    "code": "ESP",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L7+0.00",
+    "until": "L11",
+    "code": "PHL",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7",
+    "until": "L7e",
+    "code": "ESP",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L9+0.00",
+    "until": "L11",
+    "code": "GNQ",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L9",
+    "until": "L9e",
+    "code": "ESP",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   }
+  ],
+  "pins": [
+   {
+    "at": "L3+0.3",
+    "until": "L4",
+    "lon": -99.13,
+    "lat": 19.43,
+    "label": "Tenochtitlan 1521",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L6",
+    "lon": -71.97,
+    "lat": -13.53,
+    "label": "Cusco",
+    "color": "yellow"
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L8",
+    "lon": 120.98,
+    "lat": 14.6,
+    "label": "Manila",
+    "color": "yellow"
+   },
+   {
+    "at": "L9+0.3",
+    "until": "L10",
+    "lon": 8.78,
+    "lat": 3.75,
+    "label": "Malabo",
+    "color": "yellow"
+   },
+   {
+    "at": "L10+0.3",
+    "until": "L10e",
+    "lon": -5.32,
+    "lat": 35.89,
+    "label": "Ceuta",
+    "color": "yellow"
+   },
+   {
+    "at": "L10+0.3",
+    "until": "L10e",
+    "lon": -2.94,
+    "lat": 35.29,
+    "label": "Melilla",
+    "color": "yellow"
+   }
+  ],
+  "counter": {
+   "label": "Places the Jews colonized",
+   "at": "L3",
+   "until": "L11",
+   "y": 560,
+   "steps": [
+    {
+     "at": "L3+0.4",
+     "text": "0 of 1"
+    },
+    {
+     "at": "L5+0.4",
+     "text": "0 of 2"
+    },
+    {
+     "at": "L7+0.4",
+     "text": "0 of 3"
+    },
+    {
+     "at": "L9+0.4",
+     "text": "0 of 4"
+    }
+   ]
+  },
+  "names": [
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 44
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Mediterranean",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L16",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Britannica, Aztec: Spanish conquest (1521)",
+   "year": 2024,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Britannica, Inca: Spanish conquest (1532)",
+   "year": 2024,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Britannica, Philippines: Spanish period (1565 to 1898)",
+   "year": 2024,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "Britannica, Equatorial Guinea (independence 1968)",
+   "year": 2024,
+   "at": "L9",
+   "until": "L9e"
+  },
+  {
+   "label": "Britannica, Ceuta; Melilla; Western Sahara (Spain left 1975)",
+   "year": 2024,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
+   "year": 2024,
+   "at": "L12",
+   "until": "L12e"
+  },
+  {
+   "label": "Britannica, Islam (from 610 CE)",
+   "year": 2024,
+   "at": "L13",
+   "until": "L13e"
+  },
+  {
+   "label": "ICJ advisory opinion 2024; Israel MFA",
+   "year": 2024,
+   "at": "L15",
+   "until": "L15e"
+  }
+ ],
+ "end": {
+  "at": "L15",
+  "until": "L15e+0.1",
+  "balance": "Argue the *settlements,* not history.",
+  "y": 1000
+ },
+ "cover": {
+  "t": 2.6,
+  "big": "?",
+  "text": "Jews are colonizers?|Ask *Spain.*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Spain",
+  "#Colonialism",
+  "#JewishHistory"
+ ],
+ "caption_en": "Jews are colonizers? If you hear that in Madrid, remember this. It's the pot calling the kettle black. 🫖\n\n• Mexico: Spain, the Aztec capital fell in 1521\n• Peru: the conquest of the Inca from 1532\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• The Philippines: Spain, 1565 to 1898\n• Western Sahara: Spain, until 1975\n• Equatorial Guinea: Spain, until 1968\n• Today: Ceuta and Melilla in North Africa are still Spanish\n\nJews: 0 out of 4.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (the West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE), centuries before Islam began in the 7th century.\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about Spain as a state and its empire, never about a people.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nSources: Britannica (Aztec, Inca, Philippines, Western Sahara, Equatorial Guinea, Ceuta, Melilla, Judah, Islam); ICJ (2024).\nMade with AI tools.",
+ "caption_he": "היהודים קולוניאליסטים? אם שומעים את זה במדריד, תזכרו את זה. זה הפוסל במומו פוסל.\nמקסיקו: ספרד, בירת האצטקים נפלה ב-1521. פרו: כיבוש האינקה מ-1532. הפיליפינים: ספרד, 1565 עד 1898. גינאה המשוונית: עד 1968. והיום? סאוטה ומלייה בצפון אפריקה עדיין ספרדיות.\nהיהודים: 0 מתוך 4.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון, שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה, מאות שנים לפני שהאסלאם התחיל.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}
