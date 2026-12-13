@@ -1,0 +1,63 @@
+{
+ "id": "unit8200_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "*$32* *billion* from|one army unit?",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.1
+ },
+ "lines": [
+  {
+   "say": "Thirty-two billion dollars, from one army unit?"
+  }
+ ],
+ "data": {
+  "source": "unit8200.mp4",
+  "cut": 2.75,
+  "hook_dur": 2.4,
+  "count": {
+   "from": 0,
+   "to": 32,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "Google's price for Wiz, 2025"
+  },
+  "brand": true,
+  "hook_y": 700,
+  "hook_size": 140,
+  "peek_blur": 18,
+  "peek_dim": 0.34,
+  "peek_zoom": 0.1,
+  "subs_y": 1612
+ },
+ "sources": [
+  {
+   "label": "Reuters, Google to buy Wiz",
+   "year": "Mar 2025"
+  },
+  {
+   "label": "Wikipedia, Unit 8200",
+   "year": 2026
+  }
+ ],
+ "hashtags": [
+  "#Unit8200",
+  "#StartupNation",
+  "#Israel"
+ ],
+ "cover": {
+  "t": 1.4,
+  "text": "*$32* *billion* from|one army unit?",
+  "label": "Count the companies."
+ },
+ "is_ai_generated": true,
+ "parent": "unit8200",
+ "note": "Rehook of failed trial (12 Dec, 1 view). New spoken hook + count-up card over a blurred peek, body of unit8200.mp4 from 2.75 s ('8200...') unchanged."
+}

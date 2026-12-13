@@ -1,0 +1,65 @@
+{
+ "id": "babysit_spectrum_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "Is Gaza a *colony?*|*6* cases.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.1
+ },
+ "lines": [
+  {
+   "say": "Is Gaza a colony? Six cases. One test."
+  }
+ ],
+ "data": {
+  "source": "babysit_spectrum.mp4",
+  "cut": 4.4,
+  "hook_dur": 2.4,
+  "count": {
+   "from": 0,
+   "to": 6,
+   "label": "cases, one test: who rules you?"
+  },
+  "brand": true,
+  "hook_y": 700,
+  "hook_size": 140,
+  "peek_blur": 18,
+  "peek_dim": 0.34,
+  "peek_zoom": 0.1,
+  "subs_y": 1612
+ },
+ "sources": [
+  {
+   "label": "Britannica",
+   "year": 2024
+  },
+  {
+   "label": "UN OCHA",
+   "year": 2022
+  },
+  {
+   "label": "US CRS",
+   "year": 2005
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#HAMAS"
+ ],
+ "cover": {
+  "t": 1.4,
+  "text": "Is Gaza a *colony?*|*6* cases.",
+  "label": "One test: who rules you?"
+ },
+ "is_ai_generated": true,
+ "parent": "babysit_spectrum",
+ "note": "Rehook of failed trial (12 Dec, 3 views). New spoken hook + count-up card, body of babysit_spectrum.mp4 from 4.4 s ('A colonizer rules you') unchanged."
+}
