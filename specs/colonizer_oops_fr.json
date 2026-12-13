@@ -20,7 +20,13 @@
  "subs_replace": {
   "three thousand": "3,000",
   "A hundred and thirty-two": "132",
-  "a hundred and thirty-two": "132"
+  "a hundred and thirty-two": "132",
+  "eighteen thirty": "1830",
+  "nineteen sixty-two": "1962",
+  "eighteen eighty-seven": "1887",
+  "nineteen fifty-four": "1954",
+  "nineteen twenty": "1920",
+  "nineteen forty-six": "1946"
  },
  "lines": [
   {
@@ -38,7 +44,7 @@
    "screen": "Algeria: *the Jews?*"
   },
   {
-   "say": "Oh, wait. That was France. A hundred and thirty-two years, from 1830 to 1962.",
+   "say": "Oh, wait. That was France. A hundred and thirty-two years, from eighteen thirty to nineteen sixty-two.",
    "screen": "Algeria: *France,* 1830 to 1962"
   },
   {
@@ -46,23 +52,15 @@
    "screen": "Vietnam, Laos and Cambodia: *the Jews?*"
   },
   {
-   "say": "Oh, wait. That was France. French Indochina, 1887 to 1954.",
+   "say": "Oh, wait. That was France. French Indochina, eighteen eighty-seven to nineteen fifty-four.",
    "screen": "Indochina: *France,* 1887 to 1954"
-  },
-  {
-   "say": "Have you heard the Jews colonized Madagascar?",
-   "screen": "Madagascar: *the Jews?*"
-  },
-  {
-   "say": "Oh, wait. That was France. A colony from 1897 to 1960.",
-   "screen": "Madagascar: *France,* 1897 to 1960"
   },
   {
    "say": "Have you heard the Jews colonized Syria and Lebanon?",
    "screen": "Syria and Lebanon: *the Jews?*"
   },
   {
-   "say": "Oh, wait. That was France. The French Mandate, 1920 to 1946.",
+   "say": "Oh, wait. That was France. The French Mandate, nineteen twenty to nineteen forty-six.",
    "screen": "Syria, Lebanon: *France,* 1920 to 1946"
   },
   {
@@ -137,16 +135,6 @@
    {
     "at": "L6-0.2",
     "view": [
-     47.0,
-     -19.0,
-     26.0,
-     980
-    ],
-    "dur": 1.2
-   },
-   {
-    "at": "L8-0.2",
-    "view": [
      37.5,
      34.0,
      14.0,
@@ -155,7 +143,7 @@
     "dur": 1.2
    },
    {
-    "at": "L10-0.2",
+    "at": "L8-0.2",
     "view": [
      60.0,
      0.0,
@@ -165,7 +153,7 @@
     "dur": 1.2
    },
    {
-    "at": "L11-0.2",
+    "at": "L9-0.2",
     "view": [
      35.3,
      31.7,
@@ -175,7 +163,7 @@
     "dur": 1.5
    },
    {
-    "at": "L16-0.2",
+    "at": "L14-0.2",
     "view": [
      80.0,
      10.0,
@@ -185,7 +173,7 @@
     "dur": 1.2
    },
    {
-    "at": "L18",
+    "at": "L16",
     "view": [
      80.0,
      10.0,
@@ -198,7 +186,7 @@
   "highlight": [
    {
     "at": "L3+0.00",
-    "until": "L11",
+    "until": "L9",
     "code": "DZA",
     "color": "#D63031",
     "alpha": 0.88
@@ -212,21 +200,21 @@
    },
    {
     "at": "L5+0.00",
-    "until": "L11",
+    "until": "L9",
     "code": "VNM",
     "color": "#D63031",
     "alpha": 0.88
    },
    {
     "at": "L5+0.10",
-    "until": "L11",
+    "until": "L9",
     "code": "LAO",
     "color": "#D63031",
     "alpha": 0.88
    },
    {
     "at": "L5+0.20",
-    "until": "L11",
+    "until": "L9",
     "code": "KHM",
     "color": "#D63031",
     "alpha": 0.88
@@ -240,8 +228,15 @@
    },
    {
     "at": "L7+0.00",
-    "until": "L11",
-    "code": "MDG",
+    "until": "L9",
+    "code": "SYR",
+    "color": "#D63031",
+    "alpha": 0.88
+   },
+   {
+    "at": "L7+0.10",
+    "until": "L9",
+    "code": "LBN",
     "color": "#D63031",
     "alpha": 0.88
    },
@@ -253,29 +248,8 @@
     "alpha": 0.85
    },
    {
-    "at": "L9+0.00",
-    "until": "L11",
-    "code": "SYR",
-    "color": "#D63031",
-    "alpha": 0.88
-   },
-   {
-    "at": "L9+0.10",
-    "until": "L11",
-    "code": "LBN",
-    "color": "#D63031",
-    "alpha": 0.88
-   },
-   {
-    "at": "L9",
-    "until": "L9e",
-    "code": "FRA",
-    "color": "#45A4DD",
-    "alpha": 0.85
-   },
-   {
-    "at": "L10+0.2",
-    "until": "L10e",
+    "at": "L8+0.2",
+    "until": "L8e",
     "code": "NCL",
     "color": "#D63031",
     "alpha": 0.88
@@ -309,38 +283,30 @@
    {
     "at": "L7+0.3",
     "until": "L8",
-    "lon": 47.52,
-    "lat": -18.91,
-    "label": "Antananarivo",
-    "color": "yellow"
-   },
-   {
-    "at": "L9+0.3",
-    "until": "L10",
     "lon": 36.29,
     "lat": 33.51,
     "label": "Damascus",
     "color": "yellow"
    },
    {
-    "at": "L9+0.3",
-    "until": "L10",
+    "at": "L7+0.3",
+    "until": "L8",
     "lon": 35.5,
     "lat": 33.89,
     "label": "Beirut",
     "color": "yellow"
    },
    {
-    "at": "L10+0.3",
-    "until": "L10e",
+    "at": "L8+0.3",
+    "until": "L8e",
     "lon": 165.6,
     "lat": -21.3,
     "label": "New Caledonia",
     "color": "yellow"
    },
    {
-    "at": "L10+0.3",
-    "until": "L10e",
+    "at": "L8+0.3",
+    "until": "L8e",
     "lon": -53.1,
     "lat": 3.9,
     "label": "French Guiana",
@@ -350,7 +316,7 @@
   "counter": {
    "label": "Places the Jews colonized",
    "at": "L3",
-   "until": "L11",
+   "until": "L9",
    "y": 560,
    "steps": [
     {
@@ -364,57 +330,53 @@
     {
      "at": "L7+0.4",
      "text": "0 of 3"
-    },
-    {
-     "at": "L9+0.4",
-     "text": "0 of 4"
     }
    ]
   },
   "names": [
    {
-    "at": "L11+1.0",
-    "until": "L15",
+    "at": "L9+1.0",
+    "until": "L13",
     "text": "Israel",
     "lon": 34.85,
     "lat": 31.0,
     "size": 46
    },
    {
-    "at": "L11+1.0",
-    "until": "L15",
+    "at": "L9+1.0",
+    "until": "L13",
     "text": "Jordan",
     "lon": 36.9,
     "lat": 31.0,
     "size": 48
    },
    {
-    "at": "L11+1.0",
-    "until": "L15",
+    "at": "L9+1.0",
+    "until": "L13",
     "text": "Egypt",
     "lon": 32.6,
     "lat": 30.0,
     "size": 48
    },
    {
-    "at": "L11+1.0",
-    "until": "L15",
+    "at": "L9+1.0",
+    "until": "L13",
     "text": "Lebanon",
     "lon": 35.9,
     "lat": 33.95,
     "size": 44
    },
    {
-    "at": "L11+1.0",
-    "until": "L15",
+    "at": "L9+1.0",
+    "until": "L13",
     "text": "Syria",
     "lon": 37.6,
     "lat": 33.6,
     "size": 48
    },
    {
-    "at": "L11+1.0",
-    "until": "L15",
+    "at": "L9+1.0",
+    "until": "L13",
     "text": "Mediterranean",
     "lon": 32.6,
     "lat": 32.6,
@@ -429,7 +391,7 @@
      "L0e"
     ],
     [
-     "L16",
+     "L14",
      "END"
     ]
    ]
@@ -449,45 +411,39 @@
    "until": "L5e"
   },
   {
-   "label": "Britannica, Madagascar: history (1897 to 1960)",
+   "label": "Britannica, French Mandate for Syria and Lebanon",
    "year": 2024,
    "at": "L7",
    "until": "L7e"
   },
   {
-   "label": "Britannica, French Mandate for Syria and Lebanon",
+   "label": "Britannica, New Caledonia; French Guiana",
    "year": 2024,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L8",
+   "until": "L8e"
   },
   {
-   "label": "Britannica, New Caledonia; French Guiana",
+   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
    "year": 2024,
    "at": "L10",
    "until": "L10e"
   },
   {
-   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
-   "year": 2024,
-   "at": "L12",
-   "until": "L12e"
-  },
-  {
    "label": "Britannica, Islam (from 610 CE)",
    "year": 2024,
-   "at": "L13",
-   "until": "L13e"
+   "at": "L11",
+   "until": "L11e"
   },
   {
    "label": "ICJ advisory opinion 2024; Israel MFA",
    "year": 2024,
-   "at": "L15",
-   "until": "L15e"
+   "at": "L13",
+   "until": "L13e"
   }
  ],
  "end": {
-  "at": "L15",
-  "until": "L15e+0.1",
+  "at": "L13",
+  "until": "L13e+0.1",
   "balance": "Argue the *settlements,* not history.",
   "y": 1000
  },
@@ -503,6 +459,6 @@
   "#Colonialism",
   "#JewishHistory"
  ],
- "caption_en": "Jews are colonizers? If you hear that in Paris, remember this. It's the pot calling the kettle black. 🫖\n\n• Algeria: France, 132 years (1830 to 1962)\n• Vietnam, Laos, Cambodia: French Indochina, 1887 to 1954\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• Madagascar: French colony, 1897 to 1960\n• Haiti: French Saint-Domingue, slavery until independence in 1804\n• Syria and Lebanon: French Mandate, 1920 to 1946\n• Today: New Caledonia and French Guiana are still French\n\nJews: 0 out of 4.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (the West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE), centuries before Islam began in the 7th century.\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about France as a state and its empire, never about a people.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nSources: Britannica (French Algeria, French Indochina, Madagascar, Haiti, French Mandate, New Caledonia, French Guiana, Judah, Islam); ICJ (2024).\nMade with AI tools.",
- "caption_he": "היהודים קולוניאליסטים? אם שומעים את זה בפריז, תזכרו את זה. זה הפוסל במומו פוסל.\nאלג'יריה: צרפת, 132 שנה (1830 עד 1962). וייטנאם, לאוס וקמבודיה: הודו-סין הצרפתית, 1887 עד 1954. מדגסקר: 1897 עד 1960. סוריה ולבנון: המנדט הצרפתי, 1920 עד 1946. והיום? קלדוניה החדשה וגיאנה הצרפתית עדיין בשליטת פריז.\nהיהודים: 0 מתוך 4.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון, שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה, מאות שנים לפני שהאסלאם התחיל.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+ "caption_en": "Jews are colonizers? If you hear that in Paris, remember this. It's the pot calling the kettle black. 🫖\n\n• Algeria: France, 132 years (1830 to 1962)\n• Vietnam, Laos, Cambodia: French Indochina, 1887 to 1954\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• Madagascar: French colony, 1897 to 1960\n• Haiti: French Saint-Domingue, slavery until independence in 1804\n• Syria and Lebanon: French Mandate, 1920 to 1946\n• Today: New Caledonia and French Guiana are still French\n\nJews: 0.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (the West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE), centuries before Islam began in the 7th century.\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about France as a state and its empire, never about a people.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nSources: Britannica (French Algeria, French Indochina, Madagascar, Haiti, French Mandate, New Caledonia, French Guiana, Judah, Islam); ICJ (2024).\nMade with AI tools.",
+ "caption_he": "היהודים קולוניאליסטים? אם שומעים את זה בפריז, תזכרו את זה. זה הפוסל במומו פוסל.\nאלג'יריה: צרפת, 132 שנה (1830 עד 1962). וייטנאם, לאוס וקמבודיה: הודו-סין הצרפתית, 1887 עד 1954. מדגסקר: 1897 עד 1960. סוריה ולבנון: המנדט הצרפתי, 1920 עד 1946. והיום? קלדוניה החדשה וגיאנה הצרפתית עדיין בשליטת פריז.\nהיהודים: 0.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון, שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה, מאות שנים לפני שהאסלאם התחיל.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
 }
