@@ -1,0 +1,64 @@
+{
+ "id": "unit8200_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "*$32* *billion* from|one army unit?",
+ "duration": 58.53,
+ "audio": {
+  "lufs": -15.9,
+  "true_peak": -3.0
+ },
+ "outputs": {
+  "mp4": "out/unit8200_rh2.mp4",
+  "cover": "covers/unit8200_rh2_cover.jpg",
+  "preview": "previews/unit8200_rh2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/unit8200_rh2_0.jpg",
+  "1": "out/frames/unit8200_rh2_1.jpg",
+  "3": "out/frames/unit8200_rh2_3.jpg",
+  "last": "out/frames/unit8200_rh2_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Unit8200",
+  "#StartupNation",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Reuters, Google to buy Wiz",
+   "year": "Mar 2025"
+  },
+  {
+   "label": "Wikipedia, Unit 8200",
+   "year": 2026
+  }
+ ],
+ "transcript": {
+  "score": 0.966,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "8200. Israel signals intelligence unit. 1993. Gil Shwed from the unit founds checkpoint. 99. Urimokari, also 8200, starts cyberarch. 2005. Near Zuk founds Palo ",
+    "score": 0.966,
+    "flag": "ok"
+   }
+  ],
+  "heard": "$32 billion from one army unit, $8,200. Israel signals intelligence unit, 1993. Gil Shwed from the unit founds checkpoint, 99. Udi Mokari, also $8,200, starts cyber arc. 2005, near Zuk founds Palo Alto Networks, 2012. Four friends from the unit start at Alum. Microsoft pays $320 million, so they start again. Wizz, Google pays $32 billion. Armis, co-founded by an 8,200 veteran, $7.75 billion. Then one unit company buys another. Palo Alto buys Cyberarc for $25 billion. Today, Palo Alto is worth over $250 billion. That's six. Wikipedia lists at least 36. Last year, Israeli tech acquisitions hit $74 billion, over $7,000 per Israeli. A unit does not build companies. People do. So next time someone asks you.",
+  "expected": "source reel transcript after the cut"
+ },
+ "status": "rendered, not posted",
+ "voice": "new spoken hook + source reel audio kept after the cut",
+ "source": "unit8200.mp4",
+ "cut": 2.75,
+ "hook_dur": 3.1599999999999997,
+ "mix": {
+  "lufs": -15.9,
+  "true_peak": -3.0
+ },
+ "body_kept_s": 55.65,
+ "lint_warnings": [],
+ "render_s": 91.9
+}
