@@ -1,6 +1,120 @@
 {
-  "id": "ori_tour_en",
-  "status": "FAILED",
-  "run": "49248805907",
-  "log": "spec lint failed:\n  hook has 8 words (max 6)\n  line 2 screen text has 13 words (max 12)\n"
+ "id": "ori_tour_en",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "Israeli comedian.|*Miami, NYC. 2027*",
+ "duration": 31.93,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -1.5
+ },
+ "outputs": {
+  "mp4": "out/ori_tour_en.mp4",
+  "cover": "covers/ori_tour_en_cover.jpg",
+  "preview": "previews/ori_tour_en_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/ori_tour_en_0.jpg",
+  "1": "out/frames/ori_tour_en_1.jpg",
+  "3": "out/frames/ori_tour_en_3.jpg",
+  "last": "out/frames/ori_tour_en_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#OriBroyer",
+  "#StandUpComedy",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "expressenglish.co.il/broyer",
+   "year": 2026,
+   "at": "L1",
+   "until": "L6e"
+  }
+ ],
+ "transcript": {
+  "score": 0.966,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "An Israeli comedian is taking Miami and New York. March, twenty twenty-seven.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "This is Ori Broyer.",
+    "score": 0.5,
+    "flag": "MISS"
+   },
+   {
+    "line": "Comedy Star. Battle of the Sexes. Beauty and the Geek. His own sketch show.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now he does stand-up in English.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel is more than the news. It's people. And people who make you laugh.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A tour for Jewish communities and campuses. Miami and New York.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Want him in your city? Send us a message.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "We connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, who's laughing in Miami?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "An Israeli comedian is taking Miami and New York. March, 2027. This is Orie Breuer. Comedy star. Battle of the Sexes. Beauty and the Geek. His own sketch show. Now he does stand up in English. Israel is more than the news, it's people. And people who make you laugh. A tour for Jewish communities and campuses. Miami and New York. Want him in your city? Send us a message. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So, who's laughing in Miami?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -1.5
+ },
+ "photos": [
+  {
+   "file": "templates/photos/ori_tour_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/ob_miami.jpg",
+   "credit": "Dori, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/bz_nyc.jpg",
+   "credit": "Superbass, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 67.7
 }
