@@ -19,6 +19,9 @@ data keys:
   peek_zoom0 starting zoom of the background (default 1.0); with peek_zoom = 1 - peek_zoom0 the card ends at the
              source's own framing, so the cross-fade into the body does not jump (12 Dec)
   hook_size  hook text size in px (default 130)
+  hook_font  repo path of a font for the new hook card (refresh test, e.g. "templates/fonts/Poppins-Bold.ttf")
+  body_zoom  zoom of the kept body, e.g. 1.06 (centre crop; refresh test 14 Dec)
+  body_hue, body_sat  hue shift in degrees and saturation factor on the kept body (refresh test)
   mask       list of {y0, y1, blur, dim}: horizontal bands of the background (output coords) blurred and dimmed with
              feathered edges, to hide the source's own old hook text and burned-in subtitles under the new card (12 Dec)
 """
@@ -43,7 +46,7 @@ def run(S):
         J = build_voice(S, work); T = Timing(J, 0.35); VO = f"{work}/vo.wav"; hd = max(hd, T.END + 0.15); CH = sub_chunks(T, S.get("subs_replace"))
     PS = D.get("peek_speed", 0.6); PS = max(0.1, (cut - float(D.get("peek", 0.0))) / hd) if PS == "match" else float(PS); psrc = os.path.join(REPO, D["peek_src"]) if D.get("peek_src") else src
     peek = float(D.get("peek", 0.0 if D.get("peek_src") else L * 0.6)); PF = read_frames(psrc, peek, hd * PS + 0.2)
-    hook_img = HK.make(S["_hook"], int(D.get("hook_size", 130))); HY = D.get("hook_y", 760); CT = D.get("count")
+    hook_img = HK.make(S["_hook"], int(D.get("hook_size", 130)), font=(os.path.join(REPO, D["hook_font"]) if D.get("hook_font") else None)); HY = D.get("hook_y", 760); CT = D.get("count")
     BR = D.get("brand")
 
     def frame(t):
@@ -89,7 +92,9 @@ def run(S):
     sf.write(f"{work}/card.wav", a.T.astype(np.float32), SR)
     # 2. body: source from cut, last 0.5 s dissolving into the new frame 0
     f0 = f"{work}/f0.png"; cv2.imwrite(f0, frame(0.0)); BL = L - cut
-    fc = (f"[0:v]scale={W}:{H},fps={FPS},setsar=1,format=yuv420p[b];[1:v]format=rgba,fade=in:st={BL - 1.0:.3f}:d=0.9:alpha=1[o];"
+    BZ = float(D.get("body_zoom", 1.0)); BH = float(D.get("body_hue", 0)); BS = float(D.get("body_sat", 1.0))
+    pre = (f"scale={int(round(W * BZ / 2) * 2)}:{int(round(H * BZ / 2) * 2)},crop={W}:{H}," if BZ != 1.0 else f"scale={W}:{H},") + (f"hue=h={BH}:s={BS}," if (BH or BS != 1.0) else "")
+    fc = (f"[0:v]{pre}fps={FPS},setsar=1,format=yuv420p[b];[1:v]format=rgba,fade=in:st={BL - 1.0:.3f}:d=0.9:alpha=1[o];"
           f"[b][o]overlay=shortest=1:format=auto,format=yuv420p[v]")
     body = f"{work}/body.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{cut:.3f}", "-i", src, "-loop", "1", "-framerate", str(FPS), "-t", f"{BL:.3f}", "-i", f0,

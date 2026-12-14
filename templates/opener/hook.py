@@ -36,16 +36,16 @@ def make_he(text, size=124, maxw=1000):
     return np.asarray(im).astype(np.float32) / 255
 
 
-def make(text, size=124, maxw=1000, col=(255, 255, 255), gold=GOLD_RGB):
+def make(text, size=124, maxw=1000, col=(255, 255, 255), gold=GOLD_RGB, font=None):
     """col / gold: text and *word* colours (RGB); defaults white and gold (people_stock light theme: ink and dark gold)"""
     gold_c = gold
     import re
     if re.search(r"[֐-׿]", text): return make_he(text, size, maxw)
-    fnt = ImageFont.truetype(FONT, size); lines = [l.strip() for l in text.split("|")]
+    fnt = ImageFont.truetype(font or FONT, size); lines = [l.strip() for l in text.split("|")]
     lh = int(size * 1.1); pad = 40
     widths = [sum(fnt.getlength(w.strip("*") + " ") for w in ln.split()) - fnt.getlength(" ") for ln in lines]
     s = min(1.0, maxw / max(widths))
-    if s < 1: return make(text, int(size * s), maxw, col, gold)
+    if s < 1: return make(text, int(size * s), maxw, col, gold, font)
     im = Image.new("RGBA", (maxw + 2 * pad, lh * len(lines) + 2 * pad), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for i, ln in enumerate(lines):
         x = (maxw + 2 * pad - widths[i]) / 2; y = pad + i * lh + lh / 2
