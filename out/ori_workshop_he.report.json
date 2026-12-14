@@ -1,6 +1,194 @@
 {
-  "id": "ori_workshop_he",
-  "status": "FAILED",
-  "run": "49248805907",
-  "log": "spec lint failed:\n  hook has 8 words (max 6)\n"
+ "id": "ori_workshop_he",
+ "account": "expressenglishcom",
+ "template": "photo_story",
+ "hook": "קומיקאי מלמד את הצוות|*להצחיק באנגלית*",
+ "duration": 30.93,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/ori_workshop_he.mp4",
+  "cover": "covers/ori_workshop_he_cover.jpg",
+  "preview": "previews/ori_workshop_he_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/ori_workshop_he_0.jpg",
+  "1": "out/frames/ori_workshop_he_1.jpg",
+  "3": "out/frames/ori_workshop_he_3.jpg",
+  "last": "out/frames/ori_workshop_he_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#אורי_ברויר",
+  "#אנגלית_לעבודה",
+  "#EnglishExpress"
+ ],
+ "sources": [
+  {
+   "label": "expressenglish.co.il/broyer",
+   "year": 2026,
+   "at": "L1",
+   "until": "L7e"
+  }
+ ],
+ "transcript": {
+  "score": 0.95,
+  "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
+  "lines": [
+   {
+    "line": "קומיקאי ישראלי מלמד את הצוות שלכם להצחיק באנגלית.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "קומיקאי ישראלי מלמד את הצוות שלכם להצחיק באנגלית.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "תכירו את אורי ברויר. סטנדאפיסט, קומדי סטאר, קרב המינים, היפה והחנון.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "תכירו את אורי ברויר, סטנדאפיסט, קומדיסטר, קרב המינים, היפה והחנון.",
+    "score": 0.818,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "קומדי סטאר",
+      "heard": "קומדיסטר"
+     }
+    ]
+   },
+   {
+    "line": "הוא מופיע גם באנגלית, והופיע באינטל, אלביט, בזק, קלטורה, בנקים ואוניברסיטאות.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "הוא מופיע גם באנגלית והופיע באינטל, אלביט, בזק, קלטורה, בנקים ואוניברסיטאות.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "עכשיו הוא מעביר סדנה של שעה, באנגלית, לחברות בישראל.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "עכשיו הוא מעביר סדנה של שעה באנגלית לחברות בישראל.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "איך מספרים בדיחה באנגלית.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "איך מספרים בדיחה באנגלית?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "איך כותבים בדיחה, צעד אחרי צעד.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "איך כותבים בדיחה, צעד אחרי צעד, ואיך מ...",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "ואיך מנהלים פגישה באנגלית, בביטחון ועם קצת הומור.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "איך מנהלים פגישה באנגלית בביטחון ועם קצת הומור?",
+    "score": 0.875,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "ואיך",
+      "heard": "איך"
+     }
+    ]
+   },
+   {
+    "line": "לצוותים, לאופסייטים ולכנסים. שלחו לנו הודעה.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "לצוותים, לאופסייטים ולכנסים. שלחו לנו הודעה. בעמודים אחרים...",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "בעמודים אחרים מדברים על אנגלית. כאן מחברים את כל הנקודות.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "אחרים מדברים על אנגלית, כאן מחברים את כל הנקודות.",
+    "score": 0.9,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "בעמודים",
+      "heard": ""
+     }
+    ]
+   },
+   {
+    "line": "אז מי בצוות שלכם הכי מצחיק באנגלית?",
+    "lang": "he",
+    "nikud": true,
+    "heard": "אז מי בצוות שלכם הכי מצחיק באנגלית?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   }
+  ],
+  "misread": [
+   {
+    "said": "קומדי סטאר",
+    "heard": "קומדיסטר",
+    "line": 1
+   },
+   {
+    "said": "ואיך",
+    "heard": "איך",
+    "line": 6
+   },
+   {
+    "said": "בעמודים",
+    "heard": "",
+    "line": 8
+   }
+  ],
+  "expected": "spec lines, each heard in its own language"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 69.9
 }
