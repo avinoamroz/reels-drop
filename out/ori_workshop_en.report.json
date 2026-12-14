@@ -1,6 +1,121 @@
 {
-  "id": "ori_workshop_en",
-  "status": "FAILED",
-  "run": "49249132562",
-  "log": "spec lint failed:\n  hook has 7 words (max 6)\n"
+ "id": "ori_workshop_en",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "1 hour.|*Funny in English.*",
+ "duration": 38.47,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -1.8
+ },
+ "outputs": {
+  "mp4": "out/ori_workshop_en.mp4",
+  "cover": "covers/ori_workshop_en_cover.jpg",
+  "preview": "previews/ori_workshop_en_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/ori_workshop_en_0.jpg",
+  "1": "out/frames/ori_workshop_en_1.jpg",
+  "3": "out/frames/ori_workshop_en_3.jpg",
+  "last": "out/frames/ori_workshop_en_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#OriBroyer",
+  "#BusinessEnglish",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "expressenglish.co.il/broyer",
+   "year": 2026,
+   "at": "L1",
+   "until": "L7e"
+  }
+ ],
+ "transcript": {
+  "score": 0.957,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "One hour, and your team is funny in English.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Meet Ori Broyer. Israeli stand-up comedian. Comedy Star, Battle of the Sexes, Beauty and the Geek.",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "He performs in English, and has performed for Intel, Elbit, Bezeq, Kaltura, banks and universities.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Now he runs a one-hour workshop for Israeli companies.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "One. How to tell a joke in English.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Two. How to write a joke, step by step.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Three. How to run a meeting in English, with confidence and a little humour.",
+    "score": 0.929,
+    "flag": "ok"
+   },
+   {
+    "line": "For your team, offsite or all-hands. Send us a message.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "We connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, how long does it take to be funny in English?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "one hour and your team is funny in English. Meet Ori Breuer, Israeli stand-up comedian, comedy star, battle of the sexes, beauty and the geek. He performs in English and has performed for Intel, Elbit, Bizek, Kultura, banks and universities. Now he runs a one-hour workshop for Israeli companies. One, how to tell a joke in English. Two, how to write a joke step by step. Three, how to run a meeting in English with confidence and a little humor. For your team, off-site, or all hands. Send us a message. We connect the dots so you can be Israel's best advocate. If you love Israeli facts, follow Noam Roz for more. So, how long does it take to be funny in English?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -1.8
+ },
+ "photos": [
+  {
+   "file": "templates/photos/ori_workshop_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_workshop_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_workshop_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/photos/ori_workshop_en/ob_ori.jpg",
+   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 104.7
 }
