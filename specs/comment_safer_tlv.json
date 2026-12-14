@@ -2,7 +2,7 @@
  "id": "comment_safer_tlv",
  "account": "noamroz__",
  "template": "map_counter",
- "hook": "Tal is *right.*|Here's *proof.*",
+ "hook": "Tal is *right.*|*4 out of 4.*",
  "music": {
   "bed": "bounce",
   "lufs": -16,
@@ -10,7 +10,7 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.12,
+  "tempo": 1.18,
   "gap": 0.1,
   "maxpause": 0.16,
   "lead": 0.0
@@ -21,32 +21,35 @@
    "gap": 0.15
   },
   {
-   "say": "Let's prove it. Four cities: Tel Aviv, New York, London and Paris.",
+   "say": "Four cities. Tel Aviv, New York, London and Paris.",
    "screen": "Live scorecard: *4* rounds"
   },
   {
    "say": "Round one. The safety index. Higher is safer."
   },
   {
-   "say": "Tel Aviv, 74. New York, 49. London, 45. Paris, 42. Tel Aviv, one out of one."
+   "say": "Tel Aviv, 74. New York, 49. London, 45. Paris, 42.",
+   "screen": "Tel Aviv *1 / 4*"
   },
   {
    "say": "Round two. The crime index. Lower is better."
   },
   {
-   "say": "Tel Aviv, 26. New York, 51. London, 55. Paris, 58. Two out of two."
+   "say": "Tel Aviv, 26. Paris, 58.",
+   "screen": "Tel Aviv *2 / 4*"
   },
   {
    "say": "Round three. Do you feel safe walking alone at night?"
   },
   {
-   "say": "Tel Aviv, 75. New York, 46. London, 38. Paris, 36. Three out of three."
+   "say": "Tel Aviv, 75. Paris, 36.",
+   "screen": "Tel Aviv *3 / 4*"
   },
   {
-   "say": "Round four. Is violent crime a problem? Lower is better."
+   "say": "Round four. Is violent crime a problem?"
   },
   {
-   "say": "Tel Aviv, 18. New York, 54. Paris, 57. London, 58. Four out of four.",
+   "say": "Tel Aviv, 18. London, 58. Four out of four.",
    "screen": "Tel Aviv: *4 out of 4*",
    "gap": 0.3
   },
@@ -104,7 +107,7 @@
   "pins": [
    {
     "at": "L1:aviv",
-    "until": "L10",
+    "until": "L2",
     "lon": 34.78,
     "lat": 32.08,
     "label": "Tel Aviv",
@@ -112,7 +115,7 @@
    },
    {
     "at": "L1:york",
-    "until": "L10",
+    "until": "L2",
     "lon": -74.0,
     "lat": 40.71,
     "label": "New York",
@@ -120,7 +123,7 @@
    },
    {
     "at": "L1:london",
-    "until": "L10",
+    "until": "L2",
     "lon": -0.13,
     "lat": 51.5,
     "label": "London",
@@ -128,7 +131,7 @@
    },
    {
     "at": "L1:paris",
-    "until": "L10",
+    "until": "L2",
     "lon": 2.35,
     "lat": 48.86,
     "label": "Paris",
@@ -200,14 +203,14 @@
       "flag": "US",
       "value": 50.9,
       "txt": "50.9",
-      "at": "L5:york"
+      "at": "L5+0.4"
      },
      {
       "label": "London",
       "flag": "GB",
       "value": 54.9,
       "txt": "54.9",
-      "at": "L5:london"
+      "at": "L5+0.4"
      },
      {
       "label": "Paris",
@@ -238,14 +241,14 @@
       "flag": "US",
       "value": 46.2,
       "txt": "46.2",
-      "at": "L7:york"
+      "at": "L7+0.4"
      },
      {
       "label": "London",
       "flag": "GB",
       "value": 37.6,
       "txt": "37.6",
-      "at": "L7:london"
+      "at": "L7+0.4"
      },
      {
       "label": "Paris",
@@ -276,14 +279,14 @@
       "flag": "US",
       "value": 54.0,
       "txt": "54.0",
-      "at": "L9:york"
+      "at": "L9+0.4"
      },
      {
       "label": "Paris",
       "flag": "FR",
       "value": 56.9,
       "txt": "56.9",
-      "at": "L9:paris"
+      "at": "L9+0.4"
      },
      {
       "label": "London",
@@ -295,53 +298,27 @@
     ]
    }
   ],
-  "overlays": [
-   {
-    "at": "L3:one+0.1",
-    "until": "L4",
-    "text": "Tel Aviv *1 / 4*",
-    "y": 1000,
-    "size": 72,
-    "pill": "#163261"
-   },
-   {
-    "at": "L5:two+0.1",
-    "until": "L6",
-    "text": "Tel Aviv *2 / 4*",
-    "y": 1000,
-    "size": 72,
-    "pill": "#163261"
-   },
-   {
-    "at": "L7:three+0.1",
-    "until": "L8",
-    "text": "Tel Aviv *3 / 4*",
-    "y": 1000,
-    "size": 72,
-    "pill": "#163261"
-   },
-   {
-    "at": "L9:four+0.1",
-    "until": "L10",
-    "text": "Tel Aviv *4 / 4*",
-    "y": 1000,
-    "size": 72,
-    "pill": "#163261"
-   }
-  ],
   "brand": {
    "text": "Israel Facts",
    "show": [
     [
      0,
      "L0e"
-    ],
-    [
-     "L12",
-     "END"
     ]
    ]
-  }
+  },
+  "cams": [
+   {
+    "at": "L1-0.1",
+    "view": [
+     -20.0,
+     46.0,
+     95.0,
+     1000
+    ],
+    "dur": 1.0
+   }
+  ]
  },
  "sources": [
   {
@@ -351,10 +328,6 @@
    "until": "L10"
   }
  ],
- "end": {
-  "at": "L10",
-  "balance": "How people *feel*, not police data."
- },
  "cover": {
   "t": 1.0,
   "big": "4/4",
