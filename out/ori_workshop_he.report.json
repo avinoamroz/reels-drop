@@ -35,7 +35,7 @@
   }
  ],
  "transcript": {
-  "score": 0.95,
+  "score": 0.938,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
@@ -51,10 +51,14 @@
     "line": "תכירו את אורי ברויר. סטנדאפיסט, קומדי סטאר, קרב המינים, היפה והחנון.",
     "lang": "he",
     "nikud": true,
-    "heard": "תכירו את אורי ברויר, סטנדאפיסט, קומדיסטר, קרב המינים, היפה והחנון.",
-    "score": 0.818,
-    "flag": "ok",
+    "heard": "תכירו את אורי ברויאר, סטנדאפיסט, קומדיסטר, קרב המינים, היפה והחנון.",
+    "score": 0.727,
+    "flag": "MISS",
     "misread": [
+     {
+      "said": "ברויר",
+      "heard": "ברויאר"
+     },
      {
       "said": "קומדי סטאר",
       "heard": "קומדיסטר"
@@ -115,7 +119,7 @@
     "line": "לצוותים, לאופסייטים ולכנסים. שלחו לנו הודעה.",
     "lang": "he",
     "nikud": true,
-    "heard": "לצוותים, לאופסייטים ולכנסים. שלחו לנו הודעה. בעמודים אחרים...",
+    "heard": "לצוותים, לאופסייטים ולכנסים. שלחו לנו הודעה, בעמודים אחרים.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -146,6 +150,11 @@
   ],
   "misread": [
    {
+    "said": "ברויר",
+    "heard": "ברויאר",
+    "line": 1
+   },
+   {
     "said": "קומדי סטאר",
     "heard": "קומדיסטר",
     "line": 1
@@ -172,23 +181,23 @@
  "photos": [
   {
    "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
-   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+   "credit": "Ori Broyer, expressenglish.co.il"
   },
   {
    "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
-   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+   "credit": "Ori Broyer, expressenglish.co.il"
   },
   {
    "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
-   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+   "credit": "Ori Broyer, expressenglish.co.il"
   },
   {
    "file": "templates/photos/ori_workshop_he/ob_ori.jpg",
-   "credit": "Photo: Ori Broyer, expressenglish.co.il"
+   "credit": "Ori Broyer, expressenglish.co.il"
   }
  ],
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 69.9
+ "render_s": 51.1
 }
