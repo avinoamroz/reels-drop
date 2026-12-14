@@ -1,0 +1,606 @@
+{
+ "id": "dna_same_people",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Ethiopian Jews have|different DNA. *True.*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.18,
+  "gap": 0.1,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "twenty ten": "2010",
+  "nineteen ninety one": "1991"
+ },
+ "lines": [
+  {
+   "say": "Ethiopian Jews have different DNA. True.",
+   "gap": 0.15
+  },
+  {
+   "say": "Someone told me I refuse to accept the genetic studies. Fine. Let's open one."
+  },
+  {
+   "say": "The journal Nature, twenty ten. 14 Jewish communities.",
+   "screen": "*Nature,* 2010: *14* Jewish communities"
+  },
+  {
+   "say": "Ashkenazi, Sephardi, Mizrahi, even Yemeni Jews: most point back to the Middle East.",
+   "screen": "Most point back to the *Middle East*"
+  },
+  {
+   "say": "But Ethiopian and Indian Jews mostly match their local neighbours. So yes: different DNA.",
+   "screen": "Different DNA: *true*"
+  },
+  {
+   "say": "So which is it? Jews are white European colonizers?",
+   "screen": "So which *is it?*"
+  },
+  {
+   "say": "Or Black Africans with African DNA? You can't have both.",
+   "screen": "You can't have *both.*",
+   "at": "L6:you"
+  },
+  {
+   "say": "No people is defined by a blood test. Not the French. Not Americans. Not Jews.",
+   "screen": "No people is a *blood test*"
+  },
+  {
+   "say": "A people is shared history, faith and memory.",
+   "screen": "History. Faith. *Memory.*"
+  },
+  {
+   "say": "For centuries, Ethiopia's Beta Israel kept the Torah, and prayed to return to Jerusalem.",
+   "screen": "Beta Israel: *centuries* of Torah"
+  },
+  {
+   "say": "Then, May nineteen ninety one. Operation Solomon.",
+   "screen": "Operation Solomon, *May 1991*"
+  },
+  {
+   "say": "14,325 people, flown to Israel in about 36 hours.",
+   "screen": "In about *36* hours"
+  },
+  {
+   "say": "Nobody checked their DNA at the door.",
+   "screen": "Nobody checked their *DNA* at the door"
+  },
+  {
+   "say": "Genetics is messy, and studies differ. But DNA isn't what makes a people.",
+   "screen": "DNA isn't what makes *a people*"
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "until": "L15e"
+  },
+  {
+   "say": "So let's start with the science.",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   40.0,
+   22.0,
+   40.0
+  ],
+  "hook_y": 1060,
+  "title_y": 262,
+  "credit_y": 1712,
+  "comment": {
+   "text": "The Ethiopian Jews and the Yemeni Jews do Not show the same DNA as the other Diaspora Jewish communities.",
+   "blur": true,
+   "blur_w": 300,
+   "y": 330,
+   "size": 54,
+   "show": [
+    [
+     0,
+     "L1e"
+    ],
+    [
+     "L16",
+     "END"
+    ]
+   ]
+  },
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L16",
+     "END"
+    ]
+   ]
+  },
+  "cams": [
+   {
+    "at": "L2-0.1",
+    "view": [
+     21.0,
+     37.0,
+     72.0,
+     1000
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.1",
+    "view": [
+     54.0,
+     22.0,
+     60.0,
+     1000
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     37.0,
+     21.0,
+     30.0,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L15",
+    "view": [
+     40.0,
+     22.0,
+     40.0,
+     960
+    ],
+    "dur": 1.0
+   }
+  ],
+  "routes": [
+   {
+    "at": "L3:ashkenazi",
+    "until": "L4",
+    "kind": "flow",
+    "color": "yellow",
+    "path": [
+     [
+      21.0,
+      52.0
+     ],
+     [
+      29.0,
+      42.0
+     ],
+     [
+      35.2,
+      32.2
+     ]
+    ],
+    "label": "Ashkenazi",
+    "label_at": [
+     21.0,
+     55.5
+    ],
+    "label_dy": 0,
+    "draw": 0.8
+   },
+   {
+    "at": "L3:sephardi",
+    "until": "L4",
+    "kind": "flow",
+    "color": "yellow",
+    "path": [
+     [
+      -4.0,
+      37.5
+     ],
+     [
+      12.0,
+      35.5
+     ],
+     [
+      26.0,
+      33.6
+     ],
+     [
+      34.6,
+      32.1
+     ]
+    ],
+    "label": "Sephardi",
+    "label_at": [
+     1.0,
+     41.0
+    ],
+    "label_dy": 0,
+    "draw": 0.8
+   },
+   {
+    "at": "L3:mizrahi",
+    "until": "L4",
+    "kind": "flow",
+    "color": "yellow",
+    "path": [
+     [
+      44.4,
+      33.3
+     ],
+     [
+      40.0,
+      32.8
+     ],
+     [
+      36.0,
+      32.0
+     ]
+    ],
+    "label": "Mizrahi",
+    "label_at": [
+     44.0,
+     37.0
+    ],
+    "label_dy": 0,
+    "draw": 0.6
+   },
+   {
+    "at": "L3:yemeni",
+    "until": "L4",
+    "kind": "flow",
+    "color": "yellow",
+    "path": [
+     [
+      44.2,
+      15.4
+     ],
+     [
+      40.0,
+      21.5
+     ],
+     [
+      35.6,
+      31.3
+     ]
+    ],
+    "label": "Yemeni",
+    "label_at": [
+     45.5,
+     12.5
+    ],
+    "label_dy": 0,
+    "draw": 0.7
+   },
+   {
+    "at": "L10:operation",
+    "until": "L11",
+    "kind": "flow",
+    "color": "sky",
+    "path": [
+     [
+      38.74,
+      9.03
+     ],
+     [
+      37.5,
+      16.0
+     ],
+     [
+      35.5,
+      24.0
+     ],
+     [
+      34.88,
+      31.99
+     ]
+    ],
+    "label": "Operation Solomon",
+    "label_at": [
+     42.5,
+     18.5
+    ],
+    "label_dy": 0,
+    "draw": 1.2
+   }
+  ],
+  "dots": [
+   {
+    "at": "L3:middle",
+    "until": "L5",
+    "lon": 35.3,
+    "lat": 31.8,
+    "n": 40,
+    "color": "yellow",
+    "r": 5.0,
+    "step": 9.0,
+    "fill": 0.8
+   },
+   {
+    "at": "L4:ethiopian",
+    "until": "L5",
+    "lon": 37.5,
+    "lat": 12.6,
+    "n": 26,
+    "color": "sky",
+    "r": 5.0,
+    "step": 9.0,
+    "fill": 0.8
+   },
+   {
+    "at": "L4:indian",
+    "until": "L5",
+    "lon": 73.5,
+    "lat": 17.0,
+    "n": 26,
+    "color": "sky",
+    "r": 5.0,
+    "step": 9.0,
+    "fill": 0.8
+   }
+  ],
+  "names": [
+   {
+    "at": "L4",
+    "until": "L5",
+    "text": "Most Jewish communities",
+    "lon": 35.3,
+    "lat": 31.8,
+    "dx": 250,
+    "dy": -80,
+    "size": 44,
+    "color": "#FFD60A"
+   },
+   {
+    "at": "L4:ethiopian",
+    "until": "L5",
+    "text": "Ethiopian Jews: like Ethiopians",
+    "lon": 37.5,
+    "lat": 12.6,
+    "dx": 270,
+    "dy": 95,
+    "size": 44
+   },
+   {
+    "at": "L4:indian",
+    "until": "L5",
+    "text": "Indian Jews: like Indians",
+    "lon": 73.5,
+    "lat": 17.0,
+    "dx": -170,
+    "dy": -95,
+    "size": 44
+   },
+   {
+    "at": "L9",
+    "until": "L11",
+    "text": "Ethiopia",
+    "lon": 40.5,
+    "lat": 8.0,
+    "size": 44
+   },
+   {
+    "at": "L9",
+    "until": "L11",
+    "text": "Egypt",
+    "lon": 29.5,
+    "lat": 26.5,
+    "size": 44
+   },
+   {
+    "at": "L9",
+    "until": "L11",
+    "text": "Saudi Arabia",
+    "lon": 45.0,
+    "lat": 24.5,
+    "size": 44
+   },
+   {
+    "at": "L9",
+    "until": "L11",
+    "text": "Red Sea",
+    "lon": 38.2,
+    "lat": 20.0,
+    "size": 40,
+    "color": "#BFD4EE"
+   },
+   {
+    "at": "L9",
+    "until": "L11",
+    "text": "Israel",
+    "lon": 34.9,
+    "lat": 31.2,
+    "dx": -110,
+    "size": 44
+   }
+  ],
+  "pins": [
+   {
+    "at": "L9:beta",
+    "until": "L11",
+    "lon": 37.47,
+    "lat": 12.6,
+    "label": "Beta Israel",
+    "color": "yellow"
+   },
+   {
+    "at": "L9:jerusalem",
+    "until": "L11",
+    "lon": 35.21,
+    "lat": 31.77,
+    "label": "Jerusalem",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:operation",
+    "until": "L11",
+    "lon": 38.74,
+    "lat": 9.03,
+    "label": "Addis Ababa",
+    "color": "grey"
+   }
+  ],
+  "dim": [
+   {
+    "at": "L5",
+    "until": "L8e"
+   },
+   {
+    "at": "L14",
+    "until": "L15e"
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L5:white",
+    "until": "L6e",
+    "text": "White European *colonizers?*",
+    "y": 820,
+    "size": 72
+   },
+   {
+    "at": "L6:or",
+    "until": "L6e",
+    "text": "Or *Black Africans?*",
+    "y": 1040,
+    "size": 72
+   },
+   {
+    "at": "L7:french",
+    "until": "L7e",
+    "text": "Not the *French*",
+    "y": 760,
+    "size": 72
+   },
+   {
+    "at": "L7:americans",
+    "until": "L7e",
+    "text": "Not *Americans*",
+    "y": 920,
+    "size": 72
+   },
+   {
+    "at": "L7:jews",
+    "until": "L7e",
+    "text": "Not *Jews*",
+    "y": 1080,
+    "size": 72
+   },
+   {
+    "at": "L14:debunk",
+    "until": "L14e",
+    "text": "*DEBUNK*",
+    "y": 800,
+    "size": 120
+   },
+   {
+    "at": "L14:idea",
+    "until": "L14e",
+    "text": "*IDEA*",
+    "y": 1080,
+    "size": 120
+   }
+  ],
+  "counter": {
+   "label": "Ethiopian Jews flown to Israel",
+   "at": "L11",
+   "until": "L11e",
+   "y": 1240,
+   "steps": [
+    {
+     "at": "L11",
+     "value": 14325
+    }
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/dna_same_people/sol_op.jpg",
+    "at": "L11",
+    "until": "L12",
+    "credit": "Tsvika Israeli, GPO, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.3,
+     1.15,
+     0.5,
+     0.36,
+     1.28
+    ]
+   },
+   {
+    "file": "templates/photos/dna_same_people/ethold.jpg",
+    "at": "L12",
+    "until": "L13",
+    "credit": "Tsvika Israeli, GPO, CC BY-SA 3.0",
+    "kb": [
+     0.55,
+     0.45,
+     1.0,
+     0.58,
+     0.42,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/dna_same_people/sol_line.jpg",
+    "at": "L13",
+    "until": "L13e",
+    "credit": "Tsvika Israeli, GPO, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.25,
+     1.2,
+     0.5,
+     0.3,
+     1.32
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Illustration, based on Behar et al., Nature",
+   "year": 2010,
+   "at": "L2",
+   "until": "L4e"
+  },
+  {
+   "label": "My Jewish Learning; IMPJ, read Dec 2026",
+   "year": 2026,
+   "at": "L9",
+   "until": "L9e"
+  },
+  {
+   "label": "NYT, 26 May 1991; JDC",
+   "year": 1991,
+   "at": "L10",
+   "until": "L12e"
+  }
+ ],
+ "cover": {
+  "t": 1.0,
+  "big": "DNA",
+  "text": "Different DNA.|*Same* people?"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#EthiopianJews",
+  "#OperationSolomon"
+ ],
+ "caption_en": "Ethiopian Jews have different DNA. That part is true. 🧬\n\nSomeone told me I refuse to accept the genetic studies. So I opened one:\n\n1. Behar et al., Nature (2010), compared 14 Jewish communities with 69 non-Jewish populations. Most Jewish communities, Ashkenazi, Sephardi, Mizrahi and Yemeni, trace back to the Middle East.\n2. Ethiopian Jews (Beta Israel) and Indian Jews (Bene Israel, Cochini) cluster mostly with their local neighbours.\n\nBtw, I take one claim about Israel at a time and check it against the sources. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. So which is it? White European colonizers, or Black Africans with African DNA? You can't have both.\n4. No people is defined by a blood test. For centuries, Ethiopia's Beta Israel kept the Torah (the Orit) and Shabbat, and prayed to return to Jerusalem.\n5. Operation Solomon, 24 to 25 May 1991: Israel flew 14,325 Ethiopian Jews home in about 36 hours. Nobody checked their DNA at the door.\n\nGenetics is messy, and studies differ. But DNA isn't what makes a people.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nFollow @noamroz__ for the next one 🙌\n\nליהודי אתיופיה יש DNA שונה. זה נכון.\nמחקר גנטי (Behar ושות', Nature, 2010) בדק 14 קהילות יהודיות: רובן, אשכנזים, ספרדים, מזרחים ותימנים, מצביעות על שורשים במזרח התיכון. יהודי אתיופיה והודו דומים בעיקר לשכנים המקומיים שלהם.\nאז מה זה? מתיישבים לבנים מאירופה, או אפריקאים שחורים? אי אפשר גם וגם.\nעם לא נקבע בבדיקת דם. עם הוא היסטוריה, אמונה וזיכרון משותפים. במשך מאות שנים ביתא ישראל שמרו על התורה והתפללו לשוב לירושלים.\nמבצע שלמה, מאי 1991: ישראל הטיסה הביתה 14,325 יהודי אתיופיה בתוך כ-36 שעות. אף אחד לא בדק להם DNA בכניסה.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSources: Behar et al., \"The genome-wide structure of the Jewish people\", Nature 466 (2010); My Jewish Learning, \"The History of Ethiopian Jewry\"; IMPJ (Sigd); The New York Times, 26 May 1991; JDC, Operation Solomon.\nPhotos: Tsvika Israeli, Government Press Office (GPO), CC BY-SA 3.0, Wikimedia Commons. Map is an illustration of Behar et al.\nMade with AI tools.",
+ "caption_he": "ליהודי אתיופיה יש DNA שונה. זה נכון.\nמחקר גנטי (Behar ושות', Nature, 2010) בדק 14 קהילות יהודיות: רובן, אשכנזים, ספרדים, מזרחים ותימנים, מצביעות על שורשים במזרח התיכון. יהודי אתיופיה והודו דומים בעיקר לשכנים המקומיים שלהם.\nאז מה זה? מתיישבים לבנים מאירופה, או אפריקאים שחורים? אי אפשר גם וגם.\nעם לא נקבע בבדיקת דם. עם הוא היסטוריה, אמונה וזיכרון משותפים. במשך מאות שנים ביתא ישראל שמרו על התורה והתפללו לשוב לירושלים.\nמבצע שלמה, מאי 1991: ישראל הטיסה הביתה 14,325 יהודי אתיופיה בתוך כ-36 שעות. אף אחד לא בדק להם DNA בכניסה.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון"
+}

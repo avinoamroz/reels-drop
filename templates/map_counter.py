@@ -28,7 +28,7 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
   dots        [{at, until, lon, lat, n, color, r, step, fill, dx, dy, label, size}]  a cluster of n dots (e.g. 1 dot = 10,000 people) around a
               point, sunflower packed (dot radius r px, default 2.6; spacing step, default 4.4), filling in over `fill` s (default 1.5)
   lines[i].screen_icon   emoji drawn above that line's screen card (title_y - 125)
-  comment     {text, show: [[at, until], ...], y, name, size}   a show window may carry its own text: [at, until, "text"]   a generic, anonymous social comment bubble (grey avatar,
+  comment     {text, show: [[at, until], ...], y, name, size, blur, blur_w}   blur: true draws avatar + name as blurred smudges (a real private commenter). A show window may carry its own text: [at, until, "text"]   a generic, anonymous social comment bubble (grey avatar,
               placeholder name, never a real user or screenshot); pops in at each window start, e.g. [[0, "L0e"], ["END-2", "END"]]
               so the loop lands on it again; text wraps to 2 lines (default size 60, name 40)
   photos      [{file, at, until, credit, kb: [cx0, cy0, z0, cx1, cy1, z1], dim, gray}]   optional real photos, full bleed
@@ -138,10 +138,17 @@ def draw_comment(cv, C, a, sc=1.0):
     h = 112 + int(sz * 1.18) * len(lines) + 34; c = cv.c
     c.save(); c.translate(540, y + h / 2); c.scale(sc, sc); c.translate(-540, -(y + h / 2))
     cv.rrect(x0, y, w, h, 42, "#FFFFFF", 0.97 * a)
-    cv.circ(x0 + 84, y + 84, 50, "#D5DBE5", a)
-    cv.circ(x0 + 84, y + 70, 18, "#8C97AA", a)
-    c.new_path(); c.arc(x0 + 84, y + 122, 32, math.pi, 2 * math.pi); c.close_path(); cv.col("#8C97AA", a); c.fill(); c.new_path()
-    cv.text(C.get("name", "anonymous comment"), tx, y + 56, 40, "#6B7588", a, bold=False, align="l", shadow=False, maxw=maxw)
+    if C.get("blur"):      # real commenter, private person (dna_same_people, 14 Dec): avatar and user name drawn as blurred smudges
+        for k in range(9):
+            cv.circ(x0 + 84, y + 84, 62 - k * 5, "#3A3F4B" if k > 4 else "#B9A89E", 0.13 * a)
+        bw_ = int(C.get("blur_w", 300))
+        for k in range(8):
+            cv.rrect(tx - 16 + k * 2, y + 26 - 12 + k * 1.5, bw_ + 32 - k * 4, 60 - k * 3, (60 - k * 3) / 2, "#6B7588", 0.11 * a)
+    else:
+        cv.circ(x0 + 84, y + 84, 50, "#D5DBE5", a)
+        cv.circ(x0 + 84, y + 70, 18, "#8C97AA", a)
+        c.new_path(); c.arc(x0 + 84, y + 122, 32, math.pi, 2 * math.pi); c.close_path(); cv.col("#8C97AA", a); c.fill(); c.new_path()
+        cv.text(C.get("name", "anonymous comment"), tx, y + 56, 40, "#6B7588", a, bold=False, align="l", shadow=False, maxw=maxw)
     for i, ln in enumerate(lines):
         cv.text(" ".join(ln), tx, y + 120 + i * int(sz * 1.18), sz, "#111827", a, align="l", shadow=False, maxw=maxw, minsz=44)
     c.restore()
