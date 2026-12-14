@@ -1,0 +1,332 @@
+{
+ "id": "chicago_safer",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Scared of *Israel?*|From *Chicago?*",
+ "opener": {
+  "style": "globe_spin_fast"
+ },
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16
+ },
+ "subs_replace": {
+  "twenty twenty-five": "2025"
+ },
+ "lines": [
+  {
+   "say": "Too scared to fly to Israel? From Chicago?",
+   "gap": 0.15
+  },
+  {
+   "say": "A family wouldn't fly to a wedding in Israel. Too dangerous, they said. There's a war.",
+   "screen": "Wedding in Israel? *Too dangerous.*",
+   "screen_icon": "💒"
+  },
+  {
+   "say": "So we asked one question. Where do you live?",
+   "screen": "Where do you *live?*",
+   "gap": 0.2
+  },
+  {
+   "say": "Chicago.",
+   "screen": "*Chicago.*",
+   "screen_icon": "😐",
+   "gap": 0.6
+  },
+  {
+   "say": "Okay. Let's check.",
+   "screen": "Okay. Let's *check.*",
+   "screen_icon": "🤔"
+  },
+  {
+   "say": "Killings per 100,000 people, in twenty twenty-five."
+  },
+  {
+   "say": "Chicago, 14.6. Baltimore, 23. New Orleans, 25. Memphis, 29. Saint Louis, 47."
+  },
+  {
+   "say": "And Israel, in the middle of a war? Crime, terror, Iranian missiles and fallen soldiers, all added together."
+  },
+  {
+   "say": "5.1.",
+   "gap": 0.3
+  },
+  {
+   "say": "Almost three times safer than Chicago. With the war.",
+   "screen": "*3x* safer than Chicago. War included."
+  },
+  {
+   "say": "So please, come to the wedding. The only real danger is the dancing.",
+   "screen": "Only real danger: *the dancing*",
+   "screen_icon": "💃",
+   "gap": 0.2
+  },
+  {
+   "say": "We connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Too scared to fly to Israel?",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   -90.0,
+   38.0,
+   40.0
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L5-0.2",
+    "view": [
+     -89.0,
+     37.0,
+     22.0,
+     1150
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L7-0.2",
+    "view": [
+     35.3,
+     31.6,
+     7.5,
+     1150
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L11-0.2",
+    "view": [
+     -30.0,
+     35.0,
+     140.0,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "pins": [
+   {
+    "at": "L2",
+    "until": "L7",
+    "lon": -87.63,
+    "lat": 41.88,
+    "label": "Chicago",
+    "color": "yellow"
+   },
+   {
+    "at": "L6:baltimore",
+    "until": "L7",
+    "lon": -76.61,
+    "lat": 39.29,
+    "label": "Baltimore",
+    "color": "red"
+   },
+   {
+    "at": "L6:orleans",
+    "until": "L7",
+    "lon": -90.07,
+    "lat": 29.95,
+    "label": "New Orleans",
+    "color": "red"
+   },
+   {
+    "at": "L6:memphis",
+    "until": "L7",
+    "lon": -90.05,
+    "lat": 35.15,
+    "label": "Memphis",
+    "color": "red"
+   },
+   {
+    "at": "L6:louis",
+    "until": "L7",
+    "lon": -90.2,
+    "lat": 38.63,
+    "label": "St. Louis",
+    "color": "red"
+   }
+  ],
+  "names": [
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Gaza",
+    "lon": 34.2,
+    "lat": 31.35,
+    "size": 40,
+    "dx": -60
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.25,
+    "lat": 32.0,
+    "size": 40,
+    "dx": 120
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 46
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 42
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 46
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L11",
+    "text": "Mediterranean Sea",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "bars": [
+   {
+    "at": "L5",
+    "until": "L10",
+    "title": "Killings per 100,000 people, 2025",
+    "y": 1180,
+    "vmax": 50,
+    "rows": [
+     {
+      "label": "Chicago",
+      "flag": "US",
+      "value": 14.6,
+      "txt": "14.6",
+      "at": "L6:chicago",
+      "hl": true
+     },
+     {
+      "label": "Baltimore",
+      "flag": "US",
+      "value": 23.1,
+      "txt": "23.1",
+      "at": "L6:baltimore"
+     },
+     {
+      "label": "New Orleans",
+      "flag": "US",
+      "value": 25.4,
+      "txt": "25.4",
+      "at": "L6:orleans"
+     },
+     {
+      "label": "Memphis",
+      "flag": "US",
+      "value": 29.3,
+      "txt": "29.3",
+      "at": "L6:memphis"
+     },
+     {
+      "label": "St. Louis",
+      "flag": "US",
+      "value": 46.8,
+      "txt": "46.8",
+      "at": "L6:louis"
+     },
+     {
+      "label": "Israel, war included",
+      "flag": "IL",
+      "value": 5.1,
+      "txt": "5.1",
+      "at": "L8",
+      "hl": true
+     }
+    ]
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L13",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "UChicago Crime Lab, city homicide rates",
+   "year": 2025,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "Abraham Initiatives via Times of Israel; IDF via Ynet; NII via NewsRU; Israel CBS",
+   "year": 2025,
+   "at": "L7",
+   "until": "L10"
+  }
+ ],
+ "cover": {
+  "t": 2.6,
+  "big": "3x",
+  "text": "Scared of Israel?|From *Chicago?*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Chicago",
+  "#Safety"
+ ],
+ "caption_en": "Too scared to fly to Israel. From Chicago. 😐\n\nA family wouldn't fly to a wedding in Israel: \"too dangerous, there's a war\". We asked where they live. Chicago.\n\n1. Chicago, 2025: 14.6 killings per 100,000 people (UChicago Crime Lab).\n2. Baltimore 23.1, New Orleans 25.4, Memphis 29.3, St. Louis 46.8.\n\nBtw, I take the scary headlines about Israel and check the real numbers behind them. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Israel, 2025, everything added together: fewer than 315 criminal killings (252 in Arab society, over 80% of the total), 151 fallen soldiers, 29 killed by Iranian missiles, 24 killed in terror attacks. About 519 of 10.1 million people: 5.1 per 100,000.\n4. War included, Israel is almost 3 times safer than Chicago.\n\nSo come to the wedding. The only real danger is the dancing. 💃\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nמפחדים לטוס לישראל? מגיעים משיקגו.\nמשפחה לא רצתה להגיע לחתונה בישראל כי \"מסוכן, יש מלחמה\". שאלנו איפה הם גרים. שיקגו.\nהרג לכל 100,000 תושבים ב-2025: שיקגו 14.6, בולטימור 23.1, ניו אורלינס 25.4, ממפיס 29.3, סנט לואיס 46.8.\nישראל, כולל המלחמה (פשיעה, טרור, טילים מאיראן וחללי צה\"ל): 5.1. כמעט פי 3 בטוחה יותר משיקגו.\nאז בואו לחתונה. הסכנה היחידה היא הריקודים.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.\n\nSources: UChicago Crime Lab, 2025 city homicide rates (Dec 2025); Abraham Initiatives via Times of Israel (2025); IDF 2025 summary via Ynet; Times of Israel, Iran strikes (Jun 2025); National Insurance terror victims via NewsRU (2025); Israel CBS population (2025). Israel total is an upper bound.\nMade with AI tools.\n\n#Israel #Chicago #Safety",
+ "caption_he": "מפחדים לטוס לישראל? מגיעים משיקגו.\nמשפחה לא רצתה להגיע לחתונה בישראל כי \"מסוכן, יש מלחמה\". שאלנו איפה הם גרים. שיקגו.\nהרג לכל 100,000 תושבים ב-2025: שיקגו 14.6, בולטימור 23.1, ניו אורלינס 25.4, ממפיס 29.3, סנט לואיס 46.8.\nישראל, כולל המלחמה (פשיעה, טרור, טילים מאיראן וחללי צה\"ל): 5.1. כמעט פי 3 בטוחה יותר משיקגו.\nאז בואו לחתונה. הסכנה היחידה היא הריקודים.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה."
+}
