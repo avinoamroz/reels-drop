@@ -17,6 +17,69 @@ def seg(t, a, b, f=ease): return f((t - a) / (b - a)) if b > a else float(t >= a
 def win(t, a, b, fi=0.25, fo=0.25): return min(seg(t, a, a + fi), 1 - seg(t, b - fo, b))
 MINSZ = [999]; USED = []
 
+# ------------------------------------------------------------------ safe layout + layout recorder (14 Dec 2026)
+# Noam 14 Dec: text overlapped and sat under Instagram's UI. SAFE is the usable box (x 60 to 920, y 250 to 1500: top 250 px
+# header, right 160 px buttons, bottom 420 px caption). Templates that call common.use_safe(S) (map_counter, data_race,
+# scorecard, photo_story) centre their text on SAFE["cx"] with SAFE["w"] max width and use the fixed zones below.
+# Every drawn text element (Canvas.text, hook/Hebrew images via lay_img) is recorded into LAY while LAY.on, with a role
+# (title, subtitle, source, map label ...), so templates/core/layout_check.py can fail a render on overlaps or text
+# outside the usable box. Recording is off unless the layout pass in common.encode turns it on (no cost otherwise).
+SAFE = dict(on=False, x0=60, x1=920, y0=250, y1=1500, cx=490, w=860,
+            title=(250, 520), visual=(540, 1260), source=(1270, 1310), subs=(1330, 1480))
+def CXS(): return SAFE["cx"] if SAFE["on"] else 540
+def MAXW(w=1000): return min(w, SAFE["w"]) if SAFE["on"] else w
+
+class _Lay:
+    def __init__(s): s.on = False; s.items = []; s.roles = ["text"]; s.grp = None
+    def add(s, box, a, txt, sz=None):
+        if not s.on or a < 0.05: return
+        x0, y0, x1, y1 = box
+        if s.grp is not None:
+            g = s.grp; g["text"].append(txt); g["a"] = max(g["a"], a)
+            g["box"] = [x0, y0, x1, y1] if g["box"] is None else [min(g["box"][0], x0), min(g["box"][1], y0), max(g["box"][2], x1), max(g["box"][3], y1)]
+            return
+        s.items.append(dict(role=s.roles[-1], text=str(txt)[:70], box=[round(x0, 1), round(y0, 1), round(x1, 1), round(y1, 1)], a=round(float(a), 2),
+                            **({"sz": int(sz)} if sz else {})))
+    def role(s, name): return _LayRole(s, name)
+    def group(s, name=None): return _LayGroup(s, name)
+LAY = _Lay()
+
+class _LayRole:
+    def __init__(s, L, name): s.L, s.name = L, name
+    def __enter__(s): s.L.roles.append(s.name); return s
+    def __exit__(s, *a): s.L.roles.pop()
+
+class _LayGroup:
+    """everything drawn inside is one text element (a wrapped title, a rich line of coloured words)"""
+    def __init__(s, L, name): s.L, s.name = L, name
+    def __enter__(s):
+        s.prev = s.L.grp; s.L.grp = dict(box=None, a=0.0, text=[]) if s.L.on else None
+        if s.name: s.L.roles.append(s.name)
+        return s
+    def __exit__(s, *exc):
+        g = s.L.grp; s.L.grp = s.prev
+        if g is not None and g["box"] is not None:
+            s.L.add(g["box"], g["a"], re.sub(r"\s+", " ", " ".join(x.strip() for x in g["text"])).strip())
+        if s.name: s.L.roles.pop()
+
+_IMG_BB = {}
+def lay_img(rgba, cx, cy, scale, a, txt, role=None):
+    """record a text image (hook card, Hebrew line) pasted centred at (cx, cy) with scale: box of its visible pixels"""
+    if not LAY.on or a < 0.05: return
+    k = (id(rgba), rgba.shape)
+    if k not in _IMG_BB:
+        al = rgba[..., 3].astype(np.float32); al = al / 255 if al.max() > 1.5 else al
+        ys, xs = np.where(al > 0.25)
+        _IMG_BB[k] = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1) if len(xs) else None
+    bb = _IMG_BB[k]
+    if bb is None: return
+    h, w = rgba.shape[:2]
+    box = (cx + (bb[0] - w / 2) * scale, cy + (bb[1] - h / 2) * scale, cx + (bb[2] - w / 2) * scale, cy + (bb[3] - h / 2) * scale)
+    if role: LAY.roles.append(role)
+    try: LAY.add(box, a, txt)
+    finally:
+        if role: LAY.roles.pop()
+
 # ------------------------------------------------------------------ background
 _yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32); _g = (_yy / H)[:, :, None]
 _c0 = np.array(rgb(NAVY0)[::-1]) * 255; _c1 = np.array(rgb(NAVY1)[::-1]) * 255
@@ -96,11 +159,16 @@ class Canvas:
         if shadow:
             s.col("#000000", 0.45 * a); s.c.move_to(x + 2, y + 3); s.c.show_text(txt)
         s.col(col, a); s.c.move_to(x, y); s.c.show_text(txt)
+        if LAY.on and txt.strip():      # ink box in device pixels (cairo transforms such as pop scales included)
+            xb, yb = x + e.x_bearing, y + e.y_bearing
+            pts = [s.c.user_to_device(px, py) for px, py in ((xb, yb), (xb + e.width, yb), (xb, yb + e.height), (xb + e.width, yb + e.height))]
+            LAY.add((min(p[0] for p in pts), min(p[1] for p in pts), max(p[0] for p in pts), max(p[1] for p in pts)), a, txt, sz)
     def rich(s, parts, cx, cy, sz, a=1.0, maxw=1000):
         tot = lambda z: sum(s.tw(p, z) for p, _ in parts)
         while tot(sz) > maxw and sz > 36: sz -= 2
         x = cx - tot(sz) / 2
-        for p, c in parts: s.text(p, x, cy, sz, c, a, align="l", maxw=2000); x += s.tw(p, sz)
+        with LAY.group():
+            for p, c in parts: s.text(p, x, cy, sz, c, a, align="l", maxw=2000); x += s.tw(p, sz)
     def rrect(s, x, y, w, h, r, col, a=1.0, stroke=None, lw=3, sa=1.0):
         c = s.c; c.new_sub_path(); c.arc(x + w - r, y + r, r, -math.pi / 2, 0); c.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
         c.arc(x + r, y + h - r, r, math.pi / 2, math.pi); c.arc(x + r, y + r, r, math.pi, 1.5 * math.pi); c.close_path()

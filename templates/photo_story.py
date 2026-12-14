@@ -61,11 +61,12 @@ def _wrapped(cv, txt, cy, a, sz, maxw):
     lh = sz * 1.2; y0 = cy - lh * (len(lines) - 1) / 2
     for i, ln in enumerate(lines):
         parts = [(w + (" " if k < len(ln) - 1 else ""), YEL if h else WHITE) for k, (w, h) in enumerate(ln)]
-        cv.rich(parts, 540, y0 + i * lh, sz, a, maxw + 60)
+        cv.rich(parts, CXS(), y0 + i * lh, sz, a, maxw + (0 if SAFE["on"] else 60))
 
 
 def run(S):
     D = S["data"]; work = workdir(S)
+    SF = use_safe(S); CX = CXS()           # safe layout (14 Dec 2026): text inside x 60 to 920, y 250 to 1500 (core/base.py SAFE)
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     P = []
     for k, p in enumerate(D["photos"]):
@@ -82,7 +83,7 @@ def run(S):
         BD["t0"] = A(BD.get("at"), 0.0); BD["t1"] = A(BD.get("until"), T.END + 1)
         BD["chips"] = [dict(c, t0=A(c["at"])) for c in BD.get("chips", [])]
     END_AT = A((S.get("end") or {}).get("at"), T.S(len(T.L) - 2)) if S.get("end") else None
-    cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace")); hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 900)
+    cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace")); hook_img = hook_make(S); HY = zy(D, "hook_y", 900, 880)
     y_ = np.arange(H, dtype=np.float32)[:, None]
     VIG = (1 - np.maximum(np.clip(1 - y_ / 560, 0, 1) ** 1.5 * 0.62, np.clip((y_ - 1150) / 770, 0, 1) ** 1.1 * 0.7))[..., None]
     NAVY = np.array([97, 50, 22], np.float32)
@@ -113,10 +114,10 @@ def run(S):
     def draw_board(cv, t):
         a = (1.0 if BD["t0"] <= 0.01 else seg(t, BD["t0"], BD["t0"] + 0.3)) * (1 - seg(t, BD["t1"] - 0.3, BD["t1"]))
         if a <= 0.01: return
-        y0 = BD.get("y", 1050); P_ = BD.get("pitch", 72); nr = BD.get("rows", 4); cw = 476; xs = (52, 552)
+        y0 = BD.get("y", 820 if SF else 1050); P_ = BD.get("pitch", 72); nr = BD.get("rows", 4); cw, xs = (418, (72, 490)) if SF else (476, (52, 552))
         hh = 108 + P_ * nr + 8
-        cv.rrect(40, y0, 1000, hh, 30, "#0B1730", 0.9 * a, stroke=SKY, lw=2, sa=0.35 * a)
-        cv.rrect(539, y0 + 18, 2, hh - 36, 1, "#C9D6EA", 0.25 * a)
+        cv.rrect(*((60, y0, 860) if SF else (40, y0, 1000)), hh, 30, "#0B1730", (0.98 if SF else 0.9) * a, stroke=SKY, lw=2, sa=0.35 * a)
+        cv.rrect(CX - 1, y0 + 18, 2, hh - 36, 1, "#C9D6EA", 0.25 * a); LAY.roles.append("board")
         for k, c in enumerate(BD["cols"][:2]):
             col = BCOL.get(c.get("color", "sky"), c.get("color", SKY)); ls = c["label"].split("|")
             for j, l in enumerate(ls): cv.text(l, xs[k] + cw / 2, y0 + 54 - 21 * (len(ls) - 1) + 42 * j, 40, col, a, maxw=cw - 30, shadow=False)
@@ -138,6 +139,7 @@ def run(S):
                 if r_ > 0.5:
                     cv.circ(mx, cy_, r_, YEL, a)
                     cv.line([(mx - r_ * 0.45, cy_ + r_ * 0.02), (mx - r_ * 0.12, cy_ + r_ * 0.36), (mx + r_ * 0.5, cy_ - r_ * 0.34)], "#0B1730", r_ * 0.24, a)
+        LAY.roles.pop()
 
     def frame(t):
         base = base_at(t)
@@ -149,19 +151,21 @@ def run(S):
         for p in P:                                            # credit line of the photo on screen
             ca = win(t, p["t0"], p["t1"], 0.25, 0.25)
             if ca > 0.01 and p.get("credit"):
-                cv.text("Photo: " + p["credit"], 540, D.get("credit_y", 1712), 36, "#C9D6EA", 0.85 * ca, bold=False, maxw=1000, minsz=36)
+                with LAY.role("photo credit"): WG.small(cv, "Photo: " + p["credit"], CX, zy(D, "credit_y", 1712, 1236), 0.85 * ca)
         for g in BIG:
             ga = win(t, g["t0"] - 0.1, g["t1"], 0.35, 0.35)
             if ga > 0.01:
-                y = g.get("y", 960); cv.rrect(110, y - 175, 860, 350, 40, "#0B1730", 0.9 * ga, stroke=YEL, lw=3, sa=ga)
+                y = g.get("y", 900 if SF else 960); cv.rrect(*((100, y - 175, 780) if SF else (110, y - 175, 860)), 350, 40, "#0B1730", (0.98 if SF else 0.9) * ga, stroke=YEL, lw=3, sa=ga)
+                LAY.roles.append("big number")
                 v = WG.roll(t, g["t0"], float(g.get("from", 0)), float(g["value"]), g.get("roll", 1.1))
-                cv.text(WG.fmtn(v, g.get("dec", 0), g.get("prefix", ""), g.get("suffix", "")), 540, y - 35, g.get("size", 170), YEL, ga, maxw=800)
-                if g.get("sub"): cv.text(g["sub"], 540, y + 105, 56, WHITE, ga, maxw=800)
+                cv.text(WG.fmtn(v, g.get("dec", 0), g.get("prefix", ""), g.get("suffix", "")), CX, y - 35, g.get("size", 170), YEL, ga, maxw=700 if SF else 800)
+                if g.get("sub"): cv.text(g["sub"], CX, y + 105, 56, WHITE, ga, maxw=700 if SF else 800)
+                LAY.roles.pop()
         for m in MT:
             ma = win(t, m["t0"] - 0.1, m["t1"], 0.35, 0.35)
             if ma > 0.01:
                 rows = m.get("rows", []); y = m.get("y", 930); hh = 150 + 78 * len(rows) + (150 if m.get("result") else 0)
-                top = y - hh / 2; WG.panel(cv, 60, top, 960, hh, ma, stroke=YEL)
+                top = y - hh / 2; WG.panel(cv, 60, top, 860 if SF else 960, hh, ma, stroke=YEL); LAY.roles.append("math card")
                 yy = top + 80
                 if m.get("title"): WG.title(cv, m["title"], yy, ma, 60, col="#C9D6EA"); yy += 90
                 for k, r in enumerate(rows):
@@ -169,15 +173,17 @@ def run(S):
                     WG.title(cv, r, yy, ra, 56); yy += 78
                 if m.get("result"):
                     ra = ma * seg(t, m["t0"] + 0.25 * len(rows) + 0.2, m["t0"] + 0.25 * len(rows) + 0.6)
-                    cv.rrect(120, yy - 10, 840, 2, 1, "#C9D6EA", 0.5 * ra)
+                    cv.rrect(*((140, yy - 10, 700) if SF else (120, yy - 10, 840)), 2, 1, "#C9D6EA", 0.5 * ra)
                     WG.title(cv, m["result"], yy + 70, ra, 84, col=YEL)
+                LAY.roles.pop()
         for q in QT:
             qa = win(t, q["t0"] - 0.1, q["t1"], 0.35, 0.35)
             if qa > 0.01:
-                y = q.get("y", 920); WG.panel(cv, 60, y - 260, 960, 520, qa, stroke=YEL)
+                y = q.get("y", 900 if SF else 920); WG.panel(cv, 60, y - 260, 860 if SF else 960, 520, qa, stroke=YEL); LAY.roles.append("quote")
                 cv.text("“", 140, y - 190, 150, YEL, qa, align="l", shadow=False)
-                _wrapped(cv, q["text"], y - 30, qa, q.get("size", 66), 860)
-                if q.get("who"): cv.text(q["who"], 540, y + 175, 44, "#C9D6EA", qa, bold=False, maxw=900, minsz=36)
+                with LAY.group(): _wrapped(cv, q["text"], y - 30, qa, q.get("size", 66), 760 if SF else 860)
+                if q.get("who"): cv.text(q["who"], CX, y + 175, 44, "#C9D6EA", qa, bold=False, maxw=760 if SF else 900, minsz=36)
+                LAY.roles.pop()
         for s_ in STM:
             sa = win(t, s_["t0"] - 0.05, s_["t1"], 0.08, 0.3)
             if sa > 0.01:
@@ -186,13 +192,13 @@ def run(S):
                 y = s_.get("y", 1180); ang = math.radians(s_.get("angle", -9)); txt = s_["text"]
                 c = cv.c; c.save(); c.translate(540, y); c.rotate(ang); c.translate(-540, -y)
                 mk = s_.get("mark"); mr = sz * 0.38 if mk else 0
-                tw = min(cv.tw(txt, sz), 940 - 2.6 * mr) + 80 + 2.6 * mr
-                cv.rrect(540 - tw / 2, y - sz * 0.72, tw, sz * 1.44, 18, "#0B1730", 0.35 * sa, stroke=col, lw=10 * k, sa=sa)
-                cv.text(txt, 540 - 1.3 * mr, y, sz, col, sa, maxw=900 - 2.6 * mr, shadow=False, minsz=36)
-                if mk: WG.mark(cv, mk, 540 + tw / 2 - 40 - mr, y, mr, sa)
+                tw = min(cv.tw(txt, sz), (760 if SF else 940) - 2.6 * mr) + 80 + 2.6 * mr
+                cv.rrect(CX - tw / 2, y - sz * 0.72, tw, sz * 1.44, 18, "#0B1730", 0.35 * sa, stroke=col, lw=10 * k, sa=sa)
+                with LAY.role("stamp"): cv.text(txt, CX - 1.3 * mr, y, sz, col, sa, maxw=(760 if SF else 900) - 2.6 * mr, shadow=False, minsz=36)
+                if mk: WG.mark(cv, mk, CX + tw / 2 - 40 - mr, y, mr, sa)
                 c.restore()
-        draw_screen(cv, [c_ for c_ in cards if c_[1] > T.E(0) - 0.05], t, D.get("title_y", 300), 76)
-        draw_sources(cv, S, T, t, D.get("src_y", 1488)); draw_end(cv, S, T, t)
+        draw_screen(cv, [c_ for c_ in cards if c_[1] > T.E(0) - 0.05], t, zy(D, "title_y", 300, 400), 76)
+        draw_sources(cv, S, T, t, zy(D, "src_y", 1488, 1290)); draw_end(cv, S, T, t)
         out = paste_hook(cv.out().astype(np.float32), hook_img, t, T.E(0), HY, 1.0)
         c2 = Canvas(out); draw_subs(c2, CH, t, D.get("subs_y", 1612)); return np.clip(c2.out(), 0, 255).astype(np.uint8)
 

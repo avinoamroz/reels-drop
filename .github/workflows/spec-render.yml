@@ -1,7 +1,9 @@
 name: spec-render
 # One JSON spec -> one reel. A push that adds or changes specs/<id>.json starts one machine per spec (matrix, up to 20
 # in parallel): voice -> render -> transcript check -> commit
-#   out/<id>.mp4, covers/<id>_cover.jpg, previews/<id>_540.mp4, out/frames/<id>_{0,1,3,last}.jpg, out/<id>.report.json
+#   out/<id>.mp4, covers/<id>_cover.jpg, previews/<id>_540.mp4, out/frames/<id>_{0,1,3,last}.jpg, out/<id>.report.json,
+#   out/<id>.layout.json + previews/<id>_igmask.jpg (layout check, 14 Dec 2026: the job goes red when text overlaps or sits
+#   under Instagram's UI on a safe-layout template; outputs are still committed so the problem can be seen)
 # Voice: Cartesia (secret CARTESIA_API_KEY, same body as Make TTS1 4998936). Without the secret the job uses
 # voice/<id>_*.wav (+ _words.json) from the repo, or fails with a clear message. Nothing here posts anything.
 # Templates and the spec format: templates/README.md
@@ -13,6 +15,10 @@ on:
       ids:
         description: 'space separated spec ids to (re)render'
         required: true
+      mode:
+        description: 'full (render) or layout (layout check only: out/<id>.layout.json + previews/<id>_igmask.jpg, no video)'
+        required: false
+        default: 'full'
 permissions:
   contents: write
 jobs:
@@ -105,24 +111,35 @@ jobs:
         id: r
         run: |
           set -o pipefail; START=$(date +%s)
+          if [ "${{ github.event.inputs.mode }}" = "layout" ]; then
+            python templates/render.py "$SPEC" --layout-only 2>&1 | tee -a /tmp/log.txt || true
+            test -s "out/$ID.layout.json"; exit $?
+          fi
           python templates/render.py "$SPEC" 2>&1 | tee -a /tmp/log.txt
           echo "secs=$(( $(date +%s) - START ))" >> "$GITHUB_OUTPUT"
           test -s "out/$ID.mp4" && test -s "out/$ID.report.json"
       - name: Transcript check
-        if: steps.r.outcome == 'success'
+        if: steps.r.outcome == 'success' && github.event.inputs.mode != 'layout'
         continue-on-error: true
         timeout-minutes: 15
         run: python templates/check.py "$SPEC" 2>&1 | tee -a /tmp/log.txt
+      - name: Layout check
+        if: steps.r.outcome == 'success'
+        run: |
+          # fails (red) on text overlaps or text outside x 60 to 920, y 250 to 1500 for safe-layout templates
+          # (map_counter, data_race, scorecard, photo_story); other templates only report it (out/<id>.report.json "layout")
+          set -o pipefail
+          python templates/core/layout_check.py "$ID" 2>&1 | tee -a /tmp/log.txt
       - name: Commit outputs
         if: always()
         run: |
           mkdir -p out
-          if [ ! -s "out/$ID.report.json" ]; then
+          if [ ! -s "out/$ID.report.json" ] && [ "${{ github.event.inputs.mode }}" != "layout" ]; then
             tail -c 3000 /tmp/log.txt 2>/dev/null | jq -Rs --arg id "$ID" --arg run "${{ github.run_id }}" \
               '{id:$id, status:"FAILED", run:$run, log:.}' > "out/$ID.report.json"
           fi
           git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
-          for f in "out/$ID.mp4" "out/$ID.report.json" out/frames/${ID}_*.jpg "covers/${ID}_cover.jpg" "previews/${ID}_540.mp4" voice/${ID}_vo.wav voice/${ID}_vo_words.json voice/${ID}_vo.hash voice/${ID}_vo_pron.json; do
+          for f in "out/$ID.mp4" "out/$ID.report.json" "out/$ID.layout.json" "previews/${ID}_igmask.jpg" out/frames/${ID}_*.jpg "covers/${ID}_cover.jpg" "previews/${ID}_540.mp4" voice/${ID}_vo.wav voice/${ID}_vo_words.json voice/${ID}_vo.hash voice/${ID}_vo_pron.json; do
             if [ -f "$f" ]; then git add --sparse -f "$f"; fi
           done
           git -c gc.auto=0 commit -q -m "spec-render: $ID" || { echo "nothing to commit"; exit 0; }

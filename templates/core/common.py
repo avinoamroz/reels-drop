@@ -51,7 +51,26 @@ def load_spec(path):
     S["_path"] = os.path.abspath(path)
     S["_hook"] = wrap_hook(S.get("hook", ""))
     follow_defaults(S)
+    CUR["S"] = S
     return S
+
+
+CUR = {}            # the spec being rendered (one per process): the layout pass in encode() names its outputs after it
+
+
+def use_safe(S):
+    """safe layout (14 Dec 2026, Noam: text overlapped and sat under Instagram's UI). Called by map_counter, data_race,
+    scorecard and photo_story. On unless the spec says "layout": {"legacy": true}. Text centres on SAFE cx (490) with max
+    width 860 inside the usable box x 60 to 920, y 250 to 1500; zones: title 250 to 520, main visual 540 to 1260, source
+    label 1270 to 1310, subtitles 1330 to 1480. The layout check is enforced (CI red) for these renders."""
+    L = S.get("layout") or {}
+    SAFE["on"] = not L.get("legacy") and os.environ.get("LAYOUT_LEGACY", "") != "1"
+    return SAFE["on"]
+
+
+def zy(D, key, legacy, safe):
+    """a y position from the spec, else the safe-layout zone default, else the old default"""
+    return D[key] if D.get(key) is not None else (safe if SAFE["on"] else legacy)
 
 
 def follow_defaults(S):
@@ -377,7 +396,9 @@ def hebrew_img(txt, sz, col=(255, 255, 255)):
 
 
 def hebrew(cv, txt, cx, cy, sz=56, col=(255, 255, 255), a=1.0):
-    if a > 0.01 and txt: cv.image(hebrew_img(txt, sz, col), cx, cy, 1.0, a)
+    if a > 0.01 and txt:
+        im = hebrew_img(txt, sz, col); cv.image(im, cx, cy, 1.0, a)
+        lay_img(im, *cv.c.user_to_device(cx, cy), 1.0, a, txt)
 
 
 def screen_cards(S, T):
@@ -394,12 +415,19 @@ def screen_cards(S, T):
 
 
 def draw_screen(cv, cards, t, y=270, sz=80):
-    for txt, t0, t1, yy, ss in cards:
-        a = win(t, t0 - 0.1, t1, 0.3, 0.3)
-        if a > 0.01: WG.title(cv, txt.replace("|", " "), yy or y, a, ss or sz)
+    with LAY.role("title"):
+        for txt, t0, t1, yy, ss in cards:
+            a = win(t, t0 - 0.1, t1, 0.3, 0.3)
+            if a > 0.01: WG.title(cv, txt.replace("|", " "), yy or y, a, ss or sz)
 
 
 def draw_sources(cv, S, T, t, y=1488):
+    if SAFE["on"]: y = 1290                          # safe layout: the source label always sits in its zone (1270 to 1310)
+    with LAY.role("source"):
+        _draw_sources(cv, S, T, t, y)
+
+
+def _draw_sources(cv, S, T, t, y):
     for s in S["sources"]:
         t0 = T.at(s.get("at"), T.S(min(1, len(T.L) - 1))); t1 = T.at(s.get("until"), T.END - 0.6)
         a = win(t, t0, t1, 0.3, 0.3)
@@ -413,14 +441,15 @@ def draw_end(cv, S, T, t):
     t0 = T.at(E.get("at"), T.S(len(T.L) - 2) if len(T.L) > 1 else T.END - 3); t1 = T.at(E.get("until"), T.END - 0.5)   # until: opt-in early exit (chart visible at the reveal)
     a = win(t, t0 - 0.1, t1, 0.35, 0.3)
     if a <= 0.01: return
-    y = E.get("y", 1010)
-    WG.panel(cv, 60, y - 230, 960, 460, a)
-    if E.get("balance"): WG.title(cv, E["balance"], y - 90, a, 66)
-    if E.get("cta"):
-        ca = a * seg(t, t0 + 0.6, t0 + 1.0)
-        tw = cv.tw(E["cta"].replace("*", ""), 60) + 90; tw = min(tw, 940)
-        cv.rrect(540 - tw / 2, y + 60, tw, 120, 60, SKY, ca)
-        WG.title(cv, E["cta"], y + 120, ca, 60)
+    y = E.get("y", 900 if SAFE["on"] else 1010); px, pw, cx = (60, 860, SAFE["cx"]) if SAFE["on"] else (60, 960, 540)
+    WG.panel(cv, px, y - 230, pw, 460, a)
+    with LAY.role("end card"):
+        if E.get("balance"): WG.title(cv, E["balance"], y - 90, a, 66)
+        if E.get("cta"):
+            ca = a * seg(t, t0 + 0.6, t0 + 1.0)
+            tw = cv.tw(E["cta"].replace("*", ""), 60) + 90; tw = min(tw, pw - 20)
+            cv.rrect(cx - tw / 2, y + 60, tw, 120, 60, SKY, ca)
+            WG.title(cv, E["cta"], y + 120, ca, 60)
 
 
 def sub_chunks(T, repl=None):
@@ -442,18 +471,25 @@ def sub_chunks(T, repl=None):
 
 
 def draw_subs(cv, CH, t, y=1612, sz=56):
+    if SAFE["on"]: y = 1405                          # safe layout: subtitle band 1330 to 1480 (pill 1357 to 1453)
+    with LAY.role("subtitle"):
+        _draw_subs(cv, CH, t, y, sz)
+
+
+def _draw_subs(cv, CH, t, y, sz):
+    cx, mw = (SAFE["cx"], SAFE["w"]) if SAFE["on"] else (540, 1000)
     for txt, a, b in CH:
         if a - 0.05 <= t <= b:
             al = min(1, (t - (a - 0.05)) / 0.1) * min(1, (b - t) / 0.1 + 1e-4)
             if re.search(r"[֐-׿]", txt):      # Hebrew (or mixed) subtitle: Heebo + bidi, right to left
                 s2 = sz; im = hebrew_img(txt, s2)
-                while im.shape[1] > 940 and s2 > 40: s2 -= 4; im = hebrew_img(txt, s2)
-                w = min(1000, im.shape[1] + 56)
-                cv.rrect(540 - w / 2, y - 48, w, 96, 28, "#0B1730", 0.82 * al, stroke=YEL, lw=2, sa=0.5 * al)
-                cv.image(im, 540, y, 1.0, al); return
-            w = min(1000, cv.tw(txt, sz) + 56)
-            cv.rrect(540 - w / 2, y - 48, w, 96, 28, "#0B1730", 0.82 * al, stroke=YEL, lw=2, sa=0.5 * al)
-            cv.text(txt, 540, y, sz, WHITE, al, maxw=960, shadow=False)
+                while im.shape[1] > mw - 60 and s2 > 40: s2 -= 4; im = hebrew_img(txt, s2)
+                w = min(mw, im.shape[1] + 56)
+                cv.rrect(cx - w / 2, y - 48, w, 96, 28, "#0B1730", 0.82 * al, stroke=YEL, lw=2, sa=0.5 * al)
+                cv.image(im, cx, y, 1.0, al); lay_img(im, cx, y, 1.0, al, txt); return
+            w = min(mw, cv.tw(txt, sz) + 56)
+            cv.rrect(cx - w / 2, y - 48, w, 96, 28, "#0B1730", 0.82 * al, stroke=YEL, lw=2, sa=0.5 * al)
+            cv.text(txt, cx, y, sz, WHITE, al, maxw=mw - 40, shadow=False)
             return
 
 
@@ -555,9 +591,54 @@ _FR = [None]
 def _one(i): return _FR[0](i / FPS).tobytes()
 
 
+class LayoutOnly(Exception):
+    """raised by encode() when LAYOUT_ONLY=1: the layout pass ran, no video was made"""
+
+
+def _lay_one(t):
+    LAY.on = True; LAY.items = []; LAY.grp = None; LAY.roles = ["text"]
+    try: _LF[0](t)
+    finally: LAY.on = False
+    return LAY.items
+
+
+_LF = [None]
+
+
+def layout_pass(frame, dur, step=0.25):
+    """samples every `step` s: every text element's box (role, text, alpha) -> out/<id>.layout.json, the check
+    (templates/core/layout_check.py) and previews/<id>_igmask.jpg (8 busiest frames with Instagram's UI drawn on top)"""
+    import multiprocessing as mp, layout_check as LC
+    S = CUR.get("S")
+    if not S or os.environ.get("LAYOUT", "1") == "0": return None
+    sid = S["id"]; ts = [round(x, 2) for x in np.arange(0.0, max(0.25, dur - 0.05), step)]
+    _LF[0] = frame
+    try:
+        with mp.get_context("fork").Pool(os.cpu_count()) as P: items = P.map(_lay_one, ts, chunksize=4)
+    except Exception as e:                 # no fork (or a worker died): sequential
+        log("layout pass: pool failed, sequential:", str(e)[:120]); items = [_lay_one(t) for t in ts]
+    enforce = bool(SAFE["on"] or (S.get("layout") or {}).get("enforce"))
+    J = dict(id=sid, template=S.get("template"), dur=round(dur, 3), step=step, time_base="body (video time minus opener)" if S.get("opener") else "video",
+             usable=dict(x0=SAFE["x0"], x1=SAFE["x1"], y0=SAFE["y0"], y1=SAFE["y1"]), safe_layout=SAFE["on"], enforce=enforce,
+             samples=[dict(t=t, items=it) for t, it in zip(ts, items)])
+    R = LC.check(J); J["result"] = R
+    os.makedirs(os.path.join(REPO, "out"), exist_ok=True); os.makedirs(os.path.join(REPO, "previews"), exist_ok=True)
+    json.dump(J, open(os.path.join(REPO, "out", f"{sid}.layout.json"), "w"), separators=(",", ":"), ensure_ascii=False)
+    pick = LC.pick_times(J, 8)
+    LC.igmask_sheet([(t, frame(t)) for t in pick], J, os.path.join(REPO, "previews", f"{sid}_igmask.jpg"))
+    log(f"layout: {R['result'].upper()} ({len(R['violations'])} violation spans, enforced={enforce})")
+    for v in R["violations"][:40]: log("  layout:", v["msg"])
+    for w_ in R.get("warnings", []): log("  layout warning:", w_)
+    CUR["layout"] = dict(result=R["result"], enforced=enforce, violations=[v["msg"] for v in R["violations"]], warnings=R.get("warnings", []),
+                         file=f"out/{sid}.layout.json", igmask=f"previews/{sid}_igmask.jpg")
+    if os.environ.get("LAYOUT_ONLY") == "1": raise LayoutOnly(sid)
+    return CUR["layout"]
+
+
 def encode(frame, dur, audio, out, loop=True, crf=18):
     """frame(t) -> BGR uint8 (H, W, 3). Rendered in parallel (fork), muxed with audio. loop: last 0.5 s dissolves into frame 0."""
     import multiprocessing as mp
+    layout_pass(frame, dur)
     f0 = frame(0.0).astype(np.float32)
     def fr(t):
         img = frame(t)
@@ -662,6 +743,7 @@ def finish(S, final, extra):
                audio=measure(final), outputs=dict(mp4=f"out/{sid}.mp4", cover=f"covers/{sid}_cover.jpg", preview=f"previews/{sid}_540.mp4"),
                frames=frames, caption_en=S.get("caption_en"), caption_he=S.get("caption_he"), hashtags=S.get("hashtags"),
                sources=S.get("sources"), transcript=None, status="rendered, not posted")
+    if CUR.get("layout"): rep["layout"] = CUR["layout"]
     rep.update(extra)
     json.dump(rep, open(os.path.join(REPO, "out", f"{sid}.report.json"), "w"), indent=1, ensure_ascii=False)
     return rep
@@ -683,7 +765,14 @@ def paste_hook(out, hook_img, t, t_end, y=930, scale=1.0, halo="dark"):
     a = 1 - seg(t, t_end + 0.15, t_end + 0.55)
     if a <= 0.01: return out
     pop = 0.94 + 0.06 * eout(t / 0.2)
-    return HK.paste(out, hook_img, 540, y, scale * pop, a, halo=halo)
+    lay_img(hook_img, CXS(), y, scale * pop, a, "hook", role="hook")
+    return HK.paste(out, hook_img, CXS(), y, scale * pop, a, halo=halo)
+
+
+def hook_make(S, **kw):
+    """the hook card image; in the safe layout it fits the usable width (860 px)"""
+    if SAFE["on"]: kw.setdefault("maxw", SAFE["w"])
+    return HK.make(S["_hook"], **kw)
 
 
 def bars_moving_bg(t, speed=18.0):

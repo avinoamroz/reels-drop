@@ -85,7 +85,7 @@ def draw_flag(cv, code, cx, cy, sz, a):
 
 
 def run(S):
-    D = S["data"]; work = workdir(S)
+    D = S["data"]; work = workdir(S); SF = use_safe(S); CX = CXS()     # safe layout (14 Dec 2026): see core/base.py SAFE
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     SCORE = D.get("score", True); ROWS = D.get("fill", "columns") == "rows"
     MAXC = 4 if SCORE else 6
@@ -101,7 +101,12 @@ def run(S):
     if nc <= 4: cx = [430 + k * 130 for k in range(nc)]
     else: cx = [400 + k * (600 / (nc - 1)) for k in range(nc)]
     sx = cx[-1] + 95; colw = 128 if nc <= 4 else 112
-    cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace")); hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 300)
+    PX, PW, LMAX = 30, 1020, cx[0] - 185
+    if SF:            # inside x 60 to 920, rows in the main visual zone
+        rowh = min(110, 540 // max(1, n)); y0 = 700 + (8 - min(8, n)) * rowh * 0.25
+        cx = [380 + k * 115 for k in range(nc)] if nc <= 4 else [350 + k * (490 / (nc - 1)) for k in range(nc)]
+        sx = cx[-1] + 45 if nc <= 4 else cx[-1] + 95; colw = 110 if nc <= 4 else 96; PX, PW, LMAX = 60, 860, cx[0] - 150
+    cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace")); hook_img = hook_make(S); HY = zy(D, "hook_y", 300, 390)
     VD = [(A(v["at"]), A(v.get("until"), T.END - 0.6), v["text"]) for v in D.get("verdict", [])]
     END_AT = A((S.get("end") or {}).get("at"), T.S(len(T.L) - 2)) if S.get("end") else None
     cell_at = (lambda k, ri: rat[ri] + 0.16 * k) if ROWS else (lambda k, ri: cat[k] + 0.12 * ri)
@@ -120,9 +125,9 @@ def run(S):
                 img = _kb(ph["im"], kb[0] + (kb[3] - kb[0]) * u, kb[1] + (kb[4] - kb[1]) * u, kb[2] + (kb[5] - kb[2]) * u) * PH_SHADE
                 bg = bg.astype(np.float32) * (1 - a_) + img * a_; pa = max(pa, a_); pcred = (ph["credit"], a_) if ph["credit"] else pcred
         cv = Canvas(bg); ta = seg(t, t_tab, t_tab + 0.5)
-        vd = max([win(t, a0, a1, 0.3, 0.3) for a0, a1, _ in VD] + ([seg(t, END_AT - 0.1, END_AT + 0.3)] if END_AT else []) + [0]); ta *= (1 - 0.8 * vd); ta *= (1 - pa)
+        vd = max([win(t, a0, a1, 0.3, 0.3) for a0, a1, _ in VD] + ([seg(t, END_AT - 0.1, END_AT + 0.3)] if END_AT else []) + [0]); ta *= max(0.0, 1 - 1.6 * vd) if SF else (1 - 0.8 * vd); ta *= (1 - pa)
         if ta > 0.01:
-            WG.panel(cv, 30, y0 - 210, 1020, rowh * n + 250, ta)
+            WG.panel(cv, PX, y0 - 210, PW, rowh * n + 250, ta); LAY.roles.append("table")
             for k, c in enumerate(cols):
                 ha = ta * (1.0 if ROWS else (0.45 + 0.55 * seg(t, cat[k] - 0.3, cat[k])))
                 if c.get("icon"): WG.emo(cv, c["icon"], cx[k], y0 - 150, 64, ha)
@@ -131,13 +136,13 @@ def run(S):
             if SCORE: cv.text("Score", sx + 50, y0 - 72, 36, "#C9D6EA", ta, maxw=130)
             for ri, r in enumerate(rows):
                 y = y0 + ri * rowh + rowh / 2 - 10
-                if r.get("hl"): cv.rrect(40, y - rowh / 2 + 6, 1000, rowh - 12, 20, "#FFD23F", 0.14 * ta)
+                if r.get("hl"): cv.rrect(PX + 10, y - rowh / 2 + 6, PW - 20, rowh - 12, 20, "#FFD23F", 0.14 * ta)
                 if ROWS:
                     nxt = rat[ri + 1] if ri + 1 < n else FOC_END
                     fa = win(t, rat[ri] - 0.15, min(nxt, FOC_END), 0.2, 0.25)
-                    if fa > 0.01: cv.rrect(40, y - rowh / 2 + 6, 1000, rowh - 12, 20, "#45A4DD", 0.20 * ta * fa, stroke="#45A4DD", lw=4, sa=0.9 * ta * fa)
+                    if fa > 0.01: cv.rrect(PX + 10, y - rowh / 2 + 6, PW - 20, rowh - 12, 20, "#45A4DD", 0.20 * ta * fa, stroke="#45A4DD", lw=4, sa=0.9 * ta * fa)
                 if r.get("flag"): draw_flag(cv, r["flag"], 85, y, 56, ta)
-                cv.text(r["label"], 125, y, 54, YEL if r.get("hl") else WHITE, ta, align="l", maxw=cx[0] - 185, minsz=38)
+                cv.text(r["label"], 125, y, 54, YEL if r.get("hl") else WHITE, ta, align="l", maxw=LMAX, minsz=38)
                 sc = 0.0
                 for k, cell in enumerate(r["cells"]):
                     t_ = cell_at(k, ri)
@@ -152,12 +157,16 @@ def run(S):
                 sc = math.floor(sc * 2 + 1e-6) / 2
                 txt = (f"{sc:.1f}" if sc % 1 else f"{int(sc)}") + f"/{nc}"
                 if SCORE: cv.text(txt, sx + 50, y, 54, YEL if (r.get("hl") or done) else WHITE, ta * (0.5 + 0.5 * seg(t, cat[0], cat[0] + 0.3)), maxw=125, minsz=36)
+            LAY.roles.pop()
         for a0, a1, txt in VD:
             a = win(t, a0, a1, 0.3, 0.3)
-            if a > 0.01: WG.panel(cv, 70, 830, 940, 300, a, stroke=YEL); WG.title(cv, txt, 980, a, 72)
-        if pcred: cv.text("Photo: " + pcred[0], 540, D.get("credit_y", 1430), 36, "#D5DCE8", 0.85 * pcred[1], bold=False, maxw=1000, minsz=36)
-        draw_screen(cv, [c for c in cards if c[1] > T.E(0)], t, D.get("title_y", 290), 72)
-        draw_sources(cv, S, T, t, D.get("src_y", 1500)); draw_end(cv, S, T, t)
+            if a > 0.01:
+                WG.panel(cv, *((60, 830, 860) if SF else (70, 830, 940)), 300, a, stroke=YEL)
+                with LAY.role("verdict"): WG.title(cv, txt, 980, a, 72)
+        if pcred:
+            with LAY.role("photo credit"): WG.small(cv, "Photo: " + pcred[0], CX, zy(D, "credit_y", 1430, 1236), 0.85 * pcred[1], "#D5DCE8")
+        draw_screen(cv, [c for c in cards if c[1] > T.E(0)], t, zy(D, "title_y", 290, 400), 72)
+        draw_sources(cv, S, T, t, zy(D, "src_y", 1500, 1290)); draw_end(cv, S, T, t)
         out = paste_hook(cv.out().astype(np.float32), hook_img, t, T.E(0), HY, 0.9)
         c2 = Canvas(out); draw_subs(c2, CH, t, D.get("subs_y", 1612)); return np.clip(c2.out(), 0, 255).astype(np.uint8)
 

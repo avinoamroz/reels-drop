@@ -13,6 +13,29 @@ One short JSON spec in `specs/<id>.json` becomes one finished reel. Push the spe
 
 Nothing is posted and nothing is approved by this pipeline. Specs named `test_*` are tests and never go to the Launch Map.
 
+## Safe layout and the layout check (14 Dec 2026)
+
+Noam: text overlapped and sat under Instagram's UI. Every render now runs a layout pass (`core/common.py` `layout_pass`,
+inside `encode`): every 0.25 s it records each drawn TEXT element (titles, subtitles, source labels, map labels, pin tags,
+bar labels and values, counters, overlays, hook card, comment text) with its box -> `out/<id>.layout.json`, and
+`core/layout_check.py` fails the render when two text boxes overlap or a text box leaves the usable box
+x 60 to 920, y 250 to 1500 (Instagram covers the top 250 px header, the right 160 px buttons and the bottom 420 px caption).
+Maps, photos, panels, flags and emoji are backgrounds and exempt. `previews/<id>_igmask.jpg` is a contact sheet of the
+8 busiest frames with the IG mask drawn on top and every text box outlined (green ok, red violation). The report gets
+`"layout": {result, enforced, violations, warnings}`; the spec-render job goes red on a fail (outputs are still committed).
+
+`map_counter`, `data_race`, `scorecard` and `photo_story` use the safe layout by default (spec `"layout": {"legacy": true}`
+keeps the old positions and only reports): text centred on x 490, max width 860; zones: title 250 to 520 (title_y 400 to
+430, never under the header), main visual 540 to 1260 (bars panel, counter, big number, overlays, map labels), source
+label 1270 to 1310 (y 1290, one line, two only if it must), photo credit y 1236, subtitles 1330 to 1480 (y 1405).
+Max 2 text layers: when a card or chart comes in the map dims to 25% and map labels fade out; panels behind tables are
+solid. Map labels are clamped inside the box (x) and kept off screen outside the main visual zone (y); a label kept off
+is a report warning ("move the camera"). Other templates are unchanged: their layout is reported, not enforced.
+
+  python3 templates/render.py specs/<id>.json --layout-only   voice + layout pass only (no video), exit 1 on fail
+  python3 templates/core/layout_check.py <id> [--strict]      re-check out/<id>.layout.json
+  Actions: spec-render, Run workflow, ids, mode "layout"      the same on GitHub (commits layout.json + igmask)
+
 ## Templates
 
 | template | the format | what it needs |

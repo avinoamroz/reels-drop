@@ -6,6 +6,9 @@
   python3 templates/render.py specs/<id>.json --lint     spec checks only (no voice, no render)
   python3 templates/render.py specs/<id>.json --voice-only   Cartesia TTS (secret) or check voice/<id>_*.wav, nothing else
   TPL_SNAPS=0,3,10 python3 templates/render.py spec.json  a few frames to /tmp/tpl_<id>/snaps.png (local look, no video)
+  python3 templates/render.py specs/<id>.json --layout-only  voice + layout pass only (no video): out/<id>.layout.json,
+                                                          previews/<id>_igmask.jpg, exit 1 if the layout check fails
+  Every full render runs the layout pass too (core/layout_check.py, 14 Dec 2026); LAYOUT_LEGACY=1 forces the old layout.
 
 Templates: map_counter, data_race, scorecard, slang_scene, rehook, pun_sequence, pun_ladder, classroom (see templates/README.md).
 """
@@ -26,7 +29,15 @@ def main():
         if (S["template"] in ("rehook", "trend_text", "column_recut", "face_hook", "talk_cut") or S.get("data", {}).get("take")) and not S.get("lines"): print(f"{S['template']}: no new voice needed"); return
         raw, wj, how = CM.get_voice(S); print("voice ok:", how, os.path.relpath(raw, CM.REPO)); return
     t0 = time.time(); mod = importlib.import_module(S["template"])
-    extra = mod.run(S) or {}
+    if "--layout-only" in sys.argv: os.environ["LAYOUT_ONLY"] = "1"
+    try:
+        extra = mod.run(S) or {}
+    except CM.LayoutOnly:
+        L = CM.CUR.get("layout") or {}
+        print(json.dumps(dict(id=S["id"], layout=L.get("result"), enforced=L.get("enforced"), violations=L.get("violations"), warnings=L.get("warnings")), indent=1))
+        sys.exit(1 if L.get("result") == "fail" and L.get("enforced") else 0)
+    if os.environ.get("LAYOUT_ONLY") == "1":
+        print(f"{S['template']}: this template makes no layout pass (it does not render through common.encode)"); return
     if os.environ.get("TPL_SNAPS"): return
     final = os.path.join(CM.REPO, "out", f"{S['id']}.mp4")
     extra.update(lint_warnings=warn, render_s=round(time.time() - t0, 1))

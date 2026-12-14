@@ -25,6 +25,11 @@ data keys:
   callout_y  callout card centre y (default 1330)
   tail_nan   true = after a row's last value it shows "no data" (instead of holding the last value)
   asc        true = lower is better (infant deaths, unemployment): the smallest value ranks first, no data last
+  layout     {"legacy": true} keeps the pre 14 Dec positions
+Safe layout (default since 14 Dec 2026): everything inside x 60 to 920, y 250 to 1500; hook and titles in the title zone
+(250 to 520), the race in the main visual zone (rows from y 600, key label bottom right), callout card at y 1150 on a solid
+panel (the race dims under it), source y 1290, photo credit y 1236, subtitles y 1405. Layout check fails the render on any
+text overlap or text under Instagram's UI.
 """
 import os, sys, csv, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core"))
@@ -46,7 +51,7 @@ def load_table(D):
 
 
 def run(S):
-    D = S["data"]; work = workdir(S)
+    D = S["data"]; work = workdir(S); SF = use_safe(S); CX = CXS()
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     keys, series = load_table(D); nk = len(keys)
     for s in series:   # fill gaps by interpolation, keep None before the first value (bar hidden = no data yet)
@@ -69,9 +74,10 @@ def run(S):
         v = np.nan_to_num(V[:, i] * SG, nan=-1e18); order = np.argsort(-v, kind="stable"); r = np.empty(len(v)); r[order] = np.arange(len(v)); return r
     R = np.array([ranks(i) for i in range(nk)]).T
     top = min(12 if D.get("orient") == "vertical" else 10, D.get("top", 8)); cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace"))
-    hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 300)
+    hook_img = hook_make(S); HY = zy(D, "hook_y", 300, 390)
     CO = [(A(c["at"]), A(c.get("until"), T.END - 0.6), c["text"]) for c in D.get("callouts", [])]
     y0, rowh = 560, min(100, 820 // top); x0, lab_w = 60, 330; bw_max = 1000 - x0 - lab_w - 180
+    if SF: y0, rowh, x0 = 600, min(90, 540 // top), 70; bw_max = 920 - x0 - lab_w - 170
     PH = []
     if D.get("photos"):
         from photo_story import _load, _kb
@@ -97,7 +103,7 @@ def run(S):
         dim = p.get("dim", 0.25)
         return img * (1 - dim) * VIG + NAVYC * dim * 0.35
 
-    VA = D.get("area", dict(x0=40, x1=1040, base=1150, top=620)); BR = D.get("brand") or {}; BRW = [(A(w_[0]), A(w_[1])) for w_ in BR.get("show", [])]
+    VA = D.get("area", dict(x0=70, x1=910, base=1060, top=600, key_y=1205, key_size=110) if SF else dict(x0=40, x1=1040, base=1150, top=620)); BR = D.get("brand") or {}; BRW = [(A(w_[0]), A(w_[1])) for w_ in BR.get("show", [])]
     vpos = {}; vmax_v = [None]
 
     def draw_vertical(cv, series, vals, rk, ca):
@@ -134,6 +140,8 @@ def run(S):
         rk = np.mean([rk_at(t - d_) for d_ in (0.0, 0.08, 0.16, 0.24, 0.32, 0.40)], axis=0)
         vmax = np.nanmax(np.where(rk < top, vals, np.nan)) if np.any(rk < top) else 1.0
         ca = 1.0 - pa
+        if SF: ca *= 1 - 0.8 * max([win(t, a0, a1, 0.3, 0.3) for a0, a1, _ in CO] + [0])    # safe: the race dims under a callout card
+        LAY.roles.append("chart")
         if D.get("orient") == "vertical" and ca > 0.01:
             draw_vertical(cv, series, vals, rk, ca)
         for n_, s in enumerate(series if D.get("orient") != "vertical" else []):
@@ -152,36 +160,45 @@ def run(S):
             ix = x0 + 34
             if s.get("flag"): WG.flag(cv, s["flag"], ix, y, 56, a)
             elif s.get("emo"): WG.emo(cv, s["emo"], ix, y, 56, a)
+            a_bar = a
+            if SF: a *= max(0.25, 1 - 3.5 * abs(rk[n_] - round(rk[n_])))      # safe: a row's text fades while it passes another row
             cv.text(s["label"], ix + 42, y, 52, YEL if s.get("hl") else WHITE, a, align="l", maxw=lab_w - 70, minsz=38)
             bw = bw_max * max(0.004, vals[n_] / vmax)
-            cv.rrect(x0 + lab_w, y - rowh * 0.34, max(10, bw), rowh * 0.68, 14, col, a)
+            cv.rrect(x0 + lab_w, y - rowh * 0.34, max(10, bw), rowh * 0.68, 14, col, a_bar)
             cv.text(WG.fmtn(vals[n_], D.get("dec", 0), D.get("prefix", ""), D.get("suffix", "")), x0 + lab_w + max(10, bw) + 14, y, 50,
-                    YEL if s.get("hl") else WHITE, a, align="l", maxw=200, minsz=38)
+                    YEL if s.get("hl") else WHITE, a, align="l", maxw=150 if SF else 200, minsz=38)
         kl = keys[min(nk - 1, int(math.floor(kp + 1e-6)))]
-        if ca > 0.01 and D.get("orient") == "vertical": cv.text(str(kl), 540, VA.get("key_y", VA["base"] + 200), 150, YEL, 0.95 * ca, maxw=600)
+        LAY.roles.pop(); LAY.roles.append("key label")
+        if ca > 0.01 and D.get("orient") == "vertical": cv.text(str(kl), CX, VA.get("key_y", VA["base"] + 200), VA.get("key_size", 150), YEL, 0.95 * ca, maxw=600)
+        elif ca > 0.01 and SF: cv.text(str(kl), 910 - cv.tw(str(kl), 120) / 2, y0 + top * rowh + 10, 120, YEL, 0.9 * ca, maxw=400)
         elif ca > 0.01: cv.text(str(kl), 1010 - cv.tw(str(kl), 150) / 2, y0 + top * rowh + 40, 150, YEL, 0.9 * ca, maxw=500)
+        LAY.roles.pop()
         for k_, p in enumerate(PH):
             a_ = ph_alpha(p, t)
             for q in PH[k_ + 1:]: a_ *= 1 - ph_alpha(q, t)
             if a_ > 0.01 and p.get("credit"):
-                cv.text("Photo: " + p["credit"], 540, D.get("credit_y", 1712), 36, "#C9D6EA", 0.85 * a_, bold=False, maxw=1000, minsz=36)
+                with LAY.role("photo credit"): WG.small(cv, "Photo: " + p["credit"], CX, zy(D, "credit_y", 1712, 1236), 0.85 * a_)
         for g in BIG:
             ga = win(t, g["t0"] - 0.1, g["t1"], 0.35, 0.35)
             if ga > 0.01:
-                y = g.get("y", 960); cv.rrect(110, y - 175, 860, 350, 40, "#0B1730", 0.9 * ga, stroke=YEL, lw=3, sa=ga)
+                y = g.get("y", 900 if SF else 960); cv.rrect(*((100, y - 175, 780) if SF else (110, y - 175, 860)), 350, 40, "#0B1730", (0.98 if SF else 0.9) * ga, stroke=YEL, lw=3, sa=ga)
                 v = WG.roll(t, g["t0"], float(g.get("from", 0)), float(g["value"]), g.get("roll", 1.1))
-                cv.text(WG.fmtn(v, g.get("dec", 0), g.get("prefix", ""), g.get("suffix", "")), 540, y - 35, g.get("size", 170), YEL, ga, maxw=800)
-                if g.get("sub"): cv.text(g["sub"], 540, y + 105, 56, WHITE, ga, maxw=800)
-        if D.get("unit") and ca > 0.01: cv.text(D["unit"], 540, y0 - 70, 44, "#C9D6EA", ca, bold=False, maxw=960)
+                with LAY.role("big number"):
+                    cv.text(WG.fmtn(v, g.get("dec", 0), g.get("prefix", ""), g.get("suffix", "")), CX, y - 35, g.get("size", 170), YEL, ga, maxw=700 if SF else 800)
+                    if g.get("sub"): cv.text(g["sub"], CX, y + 105, 56, WHITE, ga, maxw=700 if SF else 800)
+        if D.get("unit") and ca > 0.01:
+            with LAY.role("unit"): cv.text(D["unit"], CX, y0 - (50 if SF else 70), 44, "#C9D6EA", ca, bold=False, maxw=MAXW(960))
         for a0, a1, txt in CO:
             a = win(t, a0, a1, 0.3, 0.3)
-            cy_ = D.get("callout_y", 1330)
-            if a > 0.01: WG.panel(cv, 80, cy_ - 100, 920, 200, a, stroke=YEL); WG.title(cv, txt, cy_, a, 64)
+            cy_ = zy(D, "callout_y", 1330, 1150)
+            if a > 0.01:
+                WG.panel(cv, *((60, cy_ - 100, 860) if SF else (80, cy_ - 100, 920)), 200, a, stroke=YEL)
+                with LAY.role("callout"): WG.title(cv, txt, cy_, a, 64)
         for b0, b1 in BRW:
             bra = 1.0 if b0 <= 0.01 and t < b1 - 0.3 else win(t, b0, b1, 0.3, 0.3)
             if bra > 0.01: MC.draw_brand(cv, BR.get("text", "Israel Facts"), bra)
-        draw_screen(cv, [c for c in cards if c[1] > T.E(0)], t, D.get("title_y", 290), 72)
-        draw_sources(cv, S, T, t, D.get("src_y", 1488)); draw_end(cv, S, T, t)
+        draw_screen(cv, [c for c in cards if c[1] > T.E(0)], t, zy(D, "title_y", 290, 400), 72)
+        draw_sources(cv, S, T, t, zy(D, "src_y", 1488, 1290)); draw_end(cv, S, T, t)
         out = paste_hook(cv.out().astype(np.float32), hook_img, t, T.E(0), HY, 0.9)
         c2 = Canvas(out); draw_subs(c2, CH, t, D.get("subs_y", 1612)); return np.clip(c2.out(), 0, 255).astype(np.uint8)
 
