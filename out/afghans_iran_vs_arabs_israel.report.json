@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*1.2M* Afghans deported.|*Arab Israelis?*",
- "duration": 64.3,
+ "duration": 56.9,
  "audio": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -2.0
  },
  "outputs": {
@@ -70,7 +70,7 @@
   }
  ],
  "transcript": {
-  "score": 0.984,
+  "score": 0.966,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -79,7 +79,7 @@
     "flag": "ok"
    },
    {
-    "line": "A follower asked me: and how does Israel treat its Arab citizens?",
+    "line": "A follower asked: what about Israel's Arab citizens?",
     "score": 1.0,
     "flag": "ok"
    },
@@ -94,8 +94,8 @@
     "flag": "ok"
    },
    {
-    "line": "In October, Arab-led parties won nineteen of the hundred and twenty Knesset seats. Afghans in Iran can't vote at all.",
-    "score": 1.0,
+    "line": "Arab-led parties just won nineteen of a hundred and twenty Knesset seats. Afghans in Iran can't vote.",
+    "score": 0.944,
     "flag": "ok"
    },
    {
@@ -134,13 +134,13 @@
     "flag": "ok"
    },
    {
-    "line": "But Israel isn't perfect. Arabs are one in five Israelis, and over 80% of murder victims in twenty twenty-five.",
-    "score": 0.952,
+    "line": "Not perfect, though: in twenty twenty-five, over 80% of murder victims in Israel were Arab.",
+    "score": 0.941,
     "flag": "ok"
    },
    {
     "line": "Heard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it.",
-    "score": 1.0,
+    "score": 0.909,
     "flag": "ok"
    },
    {
@@ -149,7 +149,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Iran deported over 1.2 million Afghans in 2025. A follower asked me, and how does Israel treat its Arab citizens? Not the same people. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens. One in five Israelis. Four rounds. Round one, parliament. In October, Arab-led parties won 19 of the 120 Knesset seats. Afghans in Iran can't vote at all. Round two, the Supreme Court. 2022, Justice Khaled Khabib takes his seat. Afghan judges in Iran, none. Round 3. Work. One in four doctors in Israel is Arab. In some Iranian provinces, Afghans may only do manual labor. Round 4. Where you can make a home. Iran bans Afghans from 16 provinces. Israel bans its Arab citizens from none. Final score. Israel 4. Iran 0. But Israel isn't perfect. Arabs are 1 in 5 Israelis, and over 80% of murder victims in 2025. Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So what did Iran do with its Afghans?",
+  "heard": "Iran deported over 1.2 million Afghans in 2025. A follower asked, what about Israel's Arab citizens? Not the same people. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens, one in five Israelis. Four rounds. Round one, parliament. Arab-led parties just won 19 of 120 Knesset seats. Afghans in Iran can't vote. Round two, the Supreme Court. 2022, Justice Khaled Khaboub takes his seat. Afghan judges in Iran, none. Round three, work. One in four doctors in Israel is Arab. In some Iranian provinces, Afghans may only do manual labor. Round 4. Where you can make a home. Iran bans Afghans from 16 provinces. Israel bans its Arab citizens from none. Final score. Israel 4. Iran 0. Not perfect though. In 2025, over 80% of murder victims in Israel were Arab. Heard a claim about Israel? Comment id biong with it. Got an idea? Comment id yeah. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So what did Iran do with its Afghans?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -162,14 +162,14 @@
   "igmask": "previews/afghans_iran_vs_arabs_israel_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 64.3,
+ "body_s": 56.91,
  "opener": null,
  "mix": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -2.0
  },
  "lint_warnings": [
   "source without year: RFE/RL, Iranian official, Dec 2023; Ka'adan ruling 2000"
  ],
- "render_s": 196.6
+ "render_s": 149.0
 }
