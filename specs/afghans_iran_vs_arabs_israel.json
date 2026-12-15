@@ -1,0 +1,556 @@
+{
+ "id": "afghans_iran_vs_arabs_israel",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*1.2M* Afghans deported.|*Arab Israelis?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "twenty twenty-five": "2025",
+  "twenty twenty-two": "2022",
+  "Twenty twenty-two": "2022"
+ },
+ "lines": [
+  {
+   "say": "Iran deported over 1.2 million Afghans in twenty twenty-five.",
+   "gap": 0.15
+  },
+  {
+   "say": "A follower, Kamran, asked me: so how does Israel treat its Arab citizens?"
+  },
+  {
+   "say": "Not the same people. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens, one in five Israelis.",
+   "screen": "Refugees and migrants vs *citizens.*"
+  },
+  {
+   "say": "Still, four rounds. Round one: parliament.",
+   "screen": "Round 1: *Parliament*"
+  },
+  {
+   "say": "In October, Arab-led parties won nineteen of the hundred and twenty Knesset seats. Afghans in Iran can't vote at all."
+  },
+  {
+   "say": "Round two: the Supreme Court.",
+   "screen": "Round 2: *Supreme Court*"
+  },
+  {
+   "say": "Twenty twenty-two: Justice Khaled Kabub takes his seat. Afghan judges in Iran? None."
+  },
+  {
+   "say": "Round three: work.",
+   "screen": "Round 3: *Work*"
+  },
+  {
+   "say": "One in four doctors in Israel is Arab. In some Iranian provinces, Afghans may only do manual labor."
+  },
+  {
+   "say": "Round four: where you can make a home.",
+   "screen": "Round 4: *Home*"
+  },
+  {
+   "say": "Iran bans Afghans from sixteen provinces. Israel bans its Arab citizens from none."
+  },
+  {
+   "say": "Final score: Israel four, Iran zero.",
+   "gap": 0.2
+  },
+  {
+   "say": "But Israel isn't perfect. Arabs are one in five Israelis, and over 80% of murder victims in twenty twenty-five.",
+   "screen": "Not perfect: *80%* of murder victims were Arab"
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "until": "L14e"
+  },
+  {
+   "say": "So, what did Iran do with its Afghans?",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   61.0,
+   33.0,
+   30.0
+  ],
+  "hook_y": 880,
+  "highlight": [
+   {
+    "at": 0,
+    "until": "L1",
+    "code": "IRN",
+    "color": "#C0392B",
+    "alpha": 0.6
+   },
+   {
+    "at": 0,
+    "until": "L1",
+    "code": "AFG",
+    "color": "#45A4DD",
+    "alpha": 0.6
+   }
+  ],
+  "routes": [
+   {
+    "at": 0.2,
+    "until": "L1",
+    "path": [
+     [
+      53.0,
+      33.0
+     ],
+     [
+      58.0,
+      33.6
+     ],
+     [
+      62.5,
+      34.2
+     ],
+     [
+      66.0,
+      34.6
+     ]
+    ],
+    "kind": "flow",
+    "color": "#F2C94C",
+    "width": 12,
+    "draw": 1.0,
+    "speed": 1.4
+   }
+  ],
+  "names": [
+   {
+    "at": "L0e",
+    "until": "L1",
+    "text": "Iran",
+    "lon": 54.0,
+    "lat": 31.5,
+    "size": 56
+   },
+   {
+    "at": "L0e",
+    "until": "L1",
+    "text": "Afghanistan",
+    "lon": 66.5,
+    "lat": 33.0,
+    "size": 56
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Gaza",
+    "lon": 34.2,
+    "lat": 31.35,
+    "size": 40,
+    "dx": -60
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.25,
+    "lat": 32.0,
+    "size": 40,
+    "dx": 120
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 46
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 42
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 46
+   },
+   {
+    "at": "L1+0.9",
+    "until": "L3",
+    "text": "Mediterranean Sea",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "cams": [
+   {
+    "at": "L1-0.1",
+    "view": [
+     35.0,
+     31.6,
+     9.0,
+     900
+    ],
+    "dur": 1.3
+   }
+  ],
+  "counter": [
+   {
+    "at": "L0e",
+    "until": "L1-0.1",
+    "label": "Afghans deported from Iran, 2025",
+    "y": 1000,
+    "steps": [
+     {
+      "at": "L0e",
+      "value": 1.26
+     }
+    ],
+    "dec": 2,
+    "suffix": "M"
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/jl_il_knesset.jpg",
+    "at": "L3",
+    "until": "L5",
+    "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "photos/npz_court.jpg",
+    "at": "L5",
+    "until": "L7",
+    "credit": "Fallaner, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "photos/bI_ad_soroka.jpg",
+    "at": "L7",
+    "until": "L9",
+    "credit": "Omer berner, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "photos/bc_ps_tehran.jpg",
+    "at": "L9",
+    "until": "L11",
+    "credit": "Babak Farrokhi, CC BY 2.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   }
+  ],
+  "versus": [
+   {
+    "at": "L4",
+    "until": "L5-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L4",
+      "emo": "🗳️",
+      "label": "Seats in parliament",
+      "sub": "Arab-led parties vs Afghans",
+      "cells": [
+       {
+        "at": "L4:nineteen",
+        "value": 19,
+        "txt": "19 / 120"
+       },
+       {
+        "at": "L4:vote",
+        "value": 0,
+        "txt": "0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L6",
+      "emo": "⚖️",
+      "label": "Top court judge",
+      "sub": "Khaled Kabub, since 2022",
+      "cells": [
+       {
+        "at": "L6:kabub",
+        "value": 1,
+        "txt": "Yes"
+       },
+       {
+        "at": "L6:none",
+        "value": 0,
+        "txt": "None"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L8",
+    "until": "L9-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L8",
+      "emo": "🩺",
+      "label": "Work",
+      "sub": "Arab share of doctors vs Afghan job rules",
+      "cells": [
+       {
+        "at": "L8:arab",
+        "value": 1,
+        "txt": "25%"
+       },
+       {
+        "at": "L8:manual",
+        "value": 0,
+        "txt": "Manual"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L10",
+    "until": "L11-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L10",
+      "emo": "🏠",
+      "label": "Provinces banned",
+      "sub": "for Arab citizens vs Afghans",
+      "cells": [
+       {
+        "at": "L10:none",
+        "value": 0,
+        "txt": "0"
+       },
+       {
+        "at": "L10:sixteen",
+        "value": 16,
+        "txt": "16"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "big": [
+   {
+    "at": "L11",
+    "until": "L12-0.1",
+    "value": 4,
+    "from": 0,
+    "suffix": " : 0",
+    "sub": "Israel vs Iran",
+    "y": 900
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L15",
+     "END"
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "at": "L13:debunk",
+    "until": "L13e",
+    "text": "*DEBUNK*",
+    "y": 720,
+    "size": 120
+   },
+   {
+    "at": "L13:idea",
+    "until": "L13e",
+    "text": "*IDEA*",
+    "y": 960,
+    "size": 120
+   },
+   {
+    "at": "L13",
+    "until": "L15",
+    "text": "Idea by *@17.bsrr*",
+    "y": 1180,
+    "size": 56
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "UNHCR, Iran-Afghanistan returns report",
+   "year": 2026,
+   "at": 0,
+   "until": "L2"
+  },
+  {
+   "label": "UNHCR Iran; Israel CBS",
+   "year": 2025,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Central Elections Committee via Times of Israel",
+   "year": 2026,
+   "at": "L3",
+   "until": "L5"
+  },
+  {
+   "label": "Supreme Court of Israel; AFP via Dawn",
+   "year": 2022,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "Rosen and Miaari, IJHPR (2023 data); RFE/RL",
+   "year": 2025,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "RFE/RL, Iranian official, Dec 2023; Ka'adan ruling 2000",
+   "at": "L9",
+   "until": "L11"
+  },
+  {
+   "label": "Abraham Initiatives via Times of Israel; Israel CBS",
+   "year": 2025,
+   "at": "L12",
+   "until": "L13"
+  }
+ ],
+ "cover": {
+  "t": 1.2,
+  "big": "4 : 0",
+  "text": "Afghans in Iran|vs *Arabs in Israel*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Iran",
+  "#Afghanistan"
+ ],
+ "caption_en": "Iran vs Israel: how each state treats the people who are not the majority.\n\nIran deported over 1.2 million Afghans in 2025. A follower asked: and Israel's Arab citizens? Fair point first: they are not the same. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens, 21% of Israelis.\n\n1. Parliament: Arab-led parties won 19 of 120 Knesset seats (Joint List 11, Ra'am 8, October 2026). Afghans in Iran can't vote.\n2. Supreme Court: Justice Khaled Kabub took his seat in 2022, the first Muslim permanent justice. Afghan judges in Iran: none.\n\nBtw, I take one claim about Israel at a time and check it against real data. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Work: 25% of Israel's doctors are Arab (2023). In some Iranian provinces, Afghans may only take manual jobs like construction and farming (Fars, 2023).\n4. Home: Iran bans Afghans from living in 16 provinces (2023). Israel has no region that bans its Arab citizens.\n\nIsrael 4, Iran 0.\n\nNot perfect: Arabs are 21% of Israelis, and 252 Arab citizens were murdered in 2025, over 80% of all murder victims.\n\nIdea by @17.bsrr. Thank you!\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nאיראן גירשה יותר מ-1.2 מיליון אפגנים ב-2025. ומה עם האזרחים הערבים בישראל?\nהוגן לומר: אלה לא אותן קבוצות. אפגנים באיראן הם בעיקר פליטים ומהגרים, ערביי ישראל הם אזרחים.\nכנסת: 19 מתוך 120 מושבים למפלגות בהובלה ערבית. בית המשפט העליון: השופט חאלד כבוב. עבודה: 25% מהרופאים בישראל ערבים. מגורים: באיראן אסור לאפגנים לגור ב-16 מחוזות.\nישראל 4, איראן 0. אבל לא מושלם: ב-2025 יותר מ-80% מקורבנות הרצח היו ערבים.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSources: UNHCR Iran-Afghanistan Returns Emergency Response #33 (Sep 2026, 2025 totals); UNHCR Help Iran (No Go Areas); Israel CBS via Times of Israel (2025); Central Elections Committee final results via Times of Israel (30 Oct 2026); Supreme Court of Israel (2022); Rosen and Miaari, Israel Journal of Health Policy Research (2025, 2023 data); RFE/RL (Jun and Dec 2023); Ka'adan v. Israel Land Administration (2000); Abraham Initiatives via Times of Israel (31 Dec 2025).\nPhotos: Clema12, Fallaner, Omer berner (CC BY-SA 4.0); Babak Farrokhi (CC BY 2.0); Wikimedia Commons.\nMade with AI tools.\n\n#Israel #Iran #Afghanistan"
+}
