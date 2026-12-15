@@ -1,0 +1,48 @@
+name: ori2-clips
+# ori_israel_tour_v2 (15 Dec 2026): real clips of Ori Broyer from Express's own ExpressX 50 footage.
+# ori2/jobs.json: {"src": {"name": drive_file_id}, "probe": ["name"], "cuts": [{"out","src","ss","dur","xoff"|"auto","audio"}]}
+# probe -> ori2/probe/<name>_*.{txt,json,jpg} (info, whisper words, loudness envelope, contact sheets)
+# cuts  -> templates/clips/ori2/<out>.mp4 (1080x1920 vertical crop, 30 fps, AAC 48 kHz stereo) + <out>.jpg (middle frame)
+on:
+  push:
+    paths: ['ori2/jobs.json', 'tools/ori2_clips.py', '.github/workflows/ori2.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ori2-clips
+  cancel-in-progress: false
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            ori2
+            tools/ori2_clips.py
+            templates/clips/ori2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q faster-whisper==1.0.3 opencv-python-headless numpy
+      - name: Free disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h / /mnt
+      - name: Probe and cut
+        run: python tools/ori2_clips.py
+      - name: Commit
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add --sparse ori2 templates/clips/ori2
+          git diff --cached --quiet && exit 0
+          git commit -q -m "ori2 probe/cuts [skip ci]"
+          for i in 1 2 3 4 5 6; do
+            git -c gc.auto=0 pull -q --rebase -X theirs && git push -q && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $(( (RANDOM % 10) + 5 ))
+          done
+          exit 1
