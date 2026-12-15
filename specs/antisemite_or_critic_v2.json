@@ -10,7 +10,7 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.12,
+  "tempo": 1.15,
   "gap": 0.1,
   "maxpause": 0.16,
   "lead": 0.0
@@ -30,16 +30,24 @@
    "gap": 0.2
   },
   {
-   "say": "Number one. Israel's government is making a mistake in this war.",
-   "gap": 1.7
+   "say": "One. Israel's government is making a mistake in this war.",
+   "gap": 1.4,
+   "screen": "Israel's government is making a *mistake* in this war.",
+   "screen_y": 660,
+   "screen_size": 70,
+   "until": "L2e"
   },
   {
-   "say": "Criticism. Normal politics. Israelis say it every day.",
+   "say": "Criticism. Normal politics.",
    "gap": 0.3
   },
   {
    "say": "Two. Israelis are the new Nazis.",
-   "gap": 1.7
+   "gap": 1.4,
+   "screen": "Israelis are the *new Nazis.*",
+   "screen_y": 660,
+   "screen_size": 70,
+   "until": "L4e"
   },
   {
    "say": "Anti-Semitism. That's demonization.",
@@ -47,7 +55,11 @@
   },
   {
    "say": "Three. I oppose Israel's settlement policy.",
-   "gap": 1.7
+   "gap": 1.4,
+   "screen": "I oppose Israel's *settlement policy.*",
+   "screen_y": 660,
+   "screen_size": 70,
+   "until": "L6e"
   },
   {
    "say": "Criticism. A policy debate.",
@@ -55,7 +67,11 @@
   },
   {
    "say": "Four. Of all 193 countries, only Israel shouldn't exist.",
-   "gap": 1.7
+   "gap": 1.4,
+   "screen": "Of all 193 countries, only Israel *shouldn't exist.*",
+   "screen_y": 660,
+   "screen_size": 70,
+   "until": "L8e"
   },
   {
    "say": "Anti-Semitism. That's delegitimization.",
@@ -63,7 +79,11 @@
   },
   {
    "say": "Five. Boycott only Israel, ignore every other conflict.",
-   "gap": 1.7
+   "gap": 1.4,
+   "screen": "Boycott *only Israel,* ignore every other conflict.",
+   "screen_y": 660,
+   "screen_size": 70,
+   "until": "L10e"
   },
   {
    "say": "Anti-Semitism. Double standards.",
@@ -71,15 +91,24 @@
   },
   {
    "say": "How many did you get? Comment your score.",
-   "gap": 0.2
+   "gap": 0.2,
+   "screen": "*?* / 5. Comment your *score.*",
+   "screen_y": 800,
+   "screen_size": 90
   },
   {
    "say": "Criticize Israel's government all you like. Fail these three tests, and it's something else.",
-   "gap": 0.2
+   "gap": 0.2,
+   "screen": "Criticise the government? *All you like.* Fail the 3 tests? *Something else.*",
+   "screen_y": 760,
+   "screen_size": 68
   },
   {
    "say": "Criticizing Israeli policy is not anti-Semitic. Israelis do it every day.",
-   "gap": 0.2
+   "gap": 0.2,
+   "screen": "Criticising Israeli policy is *not* antisemitic. Israelis do it *every day.*",
+   "screen_y": 760,
+   "screen_size": 66
   },
   {
    "say": "Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it.",
@@ -218,13 +247,13 @@
    },
    {
     "at": "L1e",
-    "until": "L1e+0.75",
+    "until": "L1e+0.6",
     "text": "You decide: *2*",
     "y": 420,
     "size": 60
    },
    {
-    "at": "L1e+0.95",
+    "at": "L1e+0.8",
     "until": "L2-0.15",
     "text": "You decide: *1*",
     "y": 420,
@@ -236,13 +265,6 @@
     "text": "Normal politics. *Israelis say it daily.*",
     "y": 420,
     "size": 60
-   },
-   {
-    "at": "L1",
-    "until": "L2e",
-    "text": "Israel's government is making|a *mistake* in this war.",
-    "y": 660,
-    "size": 68
    },
    {
     "at": "L1",
@@ -277,13 +299,13 @@
    },
    {
     "at": "L3e",
-    "until": "L3e+0.75",
+    "until": "L3e+0.6",
     "text": "You decide: *2*",
     "y": 420,
     "size": 60
    },
    {
-    "at": "L3e+0.95",
+    "at": "L3e+0.8",
     "until": "L4-0.15",
     "text": "You decide: *1*",
     "y": 420,
@@ -295,13 +317,6 @@
     "text": "Test failed: *Demonization*",
     "y": 420,
     "size": 60
-   },
-   {
-    "at": "L3",
-    "until": "L4e",
-    "text": "Israelis are the *new Nazis.*",
-    "y": 660,
-    "size": 68
    },
    {
     "at": "L3",
@@ -336,13 +351,13 @@
    },
    {
     "at": "L5e",
-    "until": "L5e+0.75",
+    "until": "L5e+0.6",
     "text": "You decide: *2*",
     "y": 420,
     "size": 60
    },
    {
-    "at": "L5e+0.95",
+    "at": "L5e+0.8",
     "until": "L6-0.15",
     "text": "You decide: *1*",
     "y": 420,
@@ -354,13 +369,6 @@
     "text": "A policy debate. *Fair game.*",
     "y": 420,
     "size": 60
-   },
-   {
-    "at": "L5",
-    "until": "L6e",
-    "text": "I oppose Israel's|*settlement policy.*",
-    "y": 660,
-    "size": 68
    },
    {
     "at": "L5",
@@ -395,13 +403,13 @@
    },
    {
     "at": "L7e",
-    "until": "L7e+0.75",
+    "until": "L7e+0.6",
     "text": "You decide: *2*",
     "y": 420,
     "size": 60
    },
    {
-    "at": "L7e+0.95",
+    "at": "L7e+0.8",
     "until": "L8-0.15",
     "text": "You decide: *1*",
     "y": 420,
@@ -413,13 +421,6 @@
     "text": "Test failed: *Delegitimization*",
     "y": 420,
     "size": 60
-   },
-   {
-    "at": "L7",
-    "until": "L8e",
-    "text": "Of all 193 countries,|only Israel *shouldn't exist.*",
-    "y": 660,
-    "size": 68
    },
    {
     "at": "L7",
@@ -454,13 +455,13 @@
    },
    {
     "at": "L9e",
-    "until": "L9e+0.75",
+    "until": "L9e+0.6",
     "text": "You decide: *2*",
     "y": 420,
     "size": 60
    },
    {
-    "at": "L9e+0.95",
+    "at": "L9e+0.8",
     "until": "L10-0.15",
     "text": "You decide: *1*",
     "y": 420,
@@ -472,13 +473,6 @@
     "text": "Test failed: *Double standards*",
     "y": 420,
     "size": 60
-   },
-   {
-    "at": "L9",
-    "until": "L10e",
-    "text": "Boycott *only Israel,*|ignore every other conflict.",
-    "y": 660,
-    "size": 68
    },
    {
     "at": "L9",
@@ -510,41 +504,6 @@
     "text": "How many did you get?",
     "y": 420,
     "size": 64
-   },
-   {
-    "at": "L11",
-    "until": "L11e",
-    "text": "*?* / 5|Comment your *score*",
-    "y": 820,
-    "size": 96
-   },
-   {
-    "at": "L12",
-    "until": "L12e",
-    "text": "Criticise the government?|*All you like.*",
-    "y": 620,
-    "size": 70
-   },
-   {
-    "at": "L12:fail",
-    "until": "L12e",
-    "text": "Fail the 3 tests?|*Something else.*",
-    "y": 980,
-    "size": 70
-   },
-   {
-    "at": "L13",
-    "until": "L13e",
-    "text": "Criticising Israeli policy|is *not* antisemitic.",
-    "y": 620,
-    "size": 66
-   },
-   {
-    "at": "L13:israelis",
-    "until": "L13e",
-    "text": "Israelis do it|*every day.*",
-    "y": 980,
-    "size": 66
    },
    {
     "at": "L14:debunk",
