@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Hannah?*",
- "duration": 33.47,
+ "duration": 30.87,
  "audio": {
-  "lufs": -16.1,
+  "lufs": -16.2,
   "true_peak": -2.0
  },
  "outputs": {
@@ -31,36 +31,36 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L6e"
   },
   {
    "label": "1 Samuel 1:2, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L7",
+   "until": "L7e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L8",
+   "until": "L9e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L10",
+   "until": "L10e"
   }
  ],
  "transcript": {
-  "score": 0.96,
+  "score": 0.95,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
     "line": "Is your name Hannah?",
     "lang": "en",
     "nikud": null,
-    "heard": "is your name Hannah.",
+    "heard": "Is your name Hannah?",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -75,16 +75,16 @@
     "misread": []
    },
    {
-    "line": "חַנָּה.",
+    "line": "חַנָּא.",
     "lang": "he",
     "nikud": true,
-    "heard": "חמאה.",
+    "heard": "מבחנה.",
     "score": 0.0,
     "flag": "MISS",
     "misread": [
      {
-      "said": "חנה",
-      "heard": "חמאה"
+      "said": "חנא",
+      "heard": "מבחנה"
      }
     ]
    },
@@ -98,24 +98,38 @@
     "misread": []
    },
    {
-    "line": "חֵן.",
+    "line": "חן.",
     "lang": "he",
     "nikud": true,
-    "heard": "כאן.",
+    "heard": "וכן.",
     "score": 0.0,
     "flag": "MISS",
     "misread": [
      {
       "said": "חן",
-      "heard": "כאן"
+      "heard": "וכן"
      }
     ]
    },
    {
-    "line": "Grace.",
+    "line": "Favour, grace.",
     "lang": "en",
     "nikud": null,
-    "heard": "Grace.",
+    "heard": "Favor. Grace.",
+    "score": 0.5,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "favour",
+      "heard": "favor"
+     }
+    ]
+   },
+   {
+    "line": "Your name means grace.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name means grace.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -124,7 +138,7 @@
     "line": "First seen in the Hebrew Bible. First Samuel chapter one verse two.",
     "lang": "en",
     "nikud": null,
-    "heard": "First seen in the Hebrew Bible. First Samuel chapter 1 verse 2",
+    "heard": "First seen in the Hebrew Bible. First Samuel chapter 1 verse 2.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -147,7 +161,7 @@
     "line": "Italy. Spain. France. England. Russia. Poland. Denmark. Sweden. Hungary. Ukraine. Lithuania.",
     "lang": "en",
     "nikud": null,
-    "heard": "Italy, Spain, France, England, Russia, Poland, Denmark, Sweden, Hungary, Ukraine, Lithuania.",
+    "heard": "Italy. Spain. France. England. Russia. Poland. Denmark. Sweden. Hungary. Ukraine. Lithuania.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -156,7 +170,7 @@
     "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
     "lang": "en",
     "nikud": null,
-    "heard": "Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "heard": "Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -165,7 +179,7 @@
     "line": "Not a Hannah? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not a Hannah. Tag 1.",
+    "heard": "Not a Hannah, tag one.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -183,7 +197,7 @@
     "line": "So, tell me:",
     "lang": "en",
     "nikud": null,
-    "heard": "So, tell me.",
+    "heard": "So tell me.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -191,19 +205,24 @@
   ],
   "misread": [
    {
-    "said": "חנה",
-    "heard": "חמאה",
+    "said": "חנא",
+    "heard": "מבחנה",
     "line": 2
    },
    {
     "said": "חן",
-    "heard": "כאן",
+    "heard": "וכן",
     "line": 4
+   },
+   {
+    "said": "favour",
+    "heard": "favor",
+    "line": 5
    },
    {
     "said": "travelled",
     "heard": "traveled",
-    "line": 7
+    "line": 8
    }
   ],
   "expected": "spec lines, each heard in its own language"
@@ -219,7 +238,7 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.1,
+  "lufs": -16.2,
   "true_peak": -2.0
  },
  "photos": [
@@ -239,5 +258,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 83.1
+ "render_s": 76.1
 }
