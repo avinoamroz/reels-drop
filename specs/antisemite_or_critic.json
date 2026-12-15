@@ -3,63 +3,339 @@
  "account": "noamroz__",
  "template": "photo_story",
  "hook": "Criticism or *antisemitism?*|*3* tests.",
- "music": {"bed": "doc_piano", "lufs": -16, "bed_lufs": -27, "duck_db": 14},
- "voice": {"tempo": 1.12, "gap": 0.1, "maxpause": 0.16, "lead": 0.0},
- "subs_replace": {"two thousand four": "2004"},
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "two thousand four": "2004",
+  "anti-Semitism": "antisemitism",
+  "anti-Semitic": "antisemitic",
+  "anti-Semite": "antisemite",
+  "Criticizing": "Criticising",
+  "criticize": "criticise"
+ },
  "lines": [
-  {"say": "Criticism or antisemitism? Three tests.", "gap": 0.15},
-  {"say": "In two thousand four, Natan Sharansky, once a Soviet political prisoner, wrote a simple test. Three Ds.", "screen": "Sharansky's *3D* test, 2004"},
-  {"say": "Test one: demonization.", "screen": "Test 1: *Demonization*", "until": "L5-0.1"},
-  {"say": "A critic says: Israel's government went too far in this war."},
-  {"say": "An antisemite says: Israel is the new Nazi Germany.", "gap": 0.2},
-  {"say": "Test two: double standards.", "screen": "Test 2: *Double standards*", "until": "L8-0.1"},
-  {"say": "A critic says: investigate every army at war, Israel's too."},
-  {"say": "An antisemite says: condemn Israel, and ignore every other country at war.", "gap": 0.2},
-  {"say": "Test three: delegitimization.", "screen": "Test 3: *Delegitimization*", "until": "L11-0.1"},
-  {"say": "A critic says: vote this government out."},
-  {"say": "An antisemite says: Israel has no right to exist.", "gap": 0.2},
-  {"say": "Criticising Israeli policy is not antisemitic. Israelis do it every day.", "screen": "Israelis criticise their government *every day.*"},
-  {"say": "So criticise Israel's government all you like. Fail these three tests, and it's something else.", "screen": "Fail the *3D* test? *Something else.*"},
-  {"say": "Heard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it.", "screen": "Comment *DEBUNK* or *IDEA*", "gap": 0.1},
-  {"follow": true, "until": "L14e"},
-  {"say": "So, criticism or antisemitism?", "gap": 0.05}
+  {
+   "say": "Criticism or anti-Semitism? Three tests.",
+   "gap": 0.15
+  },
+  {
+   "say": "In two thousand four, Natan Sharansky, once a Soviet political prisoner, wrote a simple test. Three Ds.",
+   "screen": "Sharansky's *3D* test, 2004"
+  },
+  {
+   "say": "Test one: demonization.",
+   "screen": "Test 1: *Demonization*",
+   "until": "L5-0.1"
+  },
+  {
+   "say": "A critic says: Israel's government went too far in this war."
+  },
+  {
+   "say": "An anti-Semite says: Israel is the new Nazi Germany.",
+   "gap": 0.2
+  },
+  {
+   "say": "Test two: double standards.",
+   "screen": "Test 2: *Double standards*",
+   "until": "L8-0.1"
+  },
+  {
+   "say": "A critic says: investigate every army at war, Israel's too."
+  },
+  {
+   "say": "An anti-Semite says: condemn Israel, and ignore every other country at war.",
+   "gap": 0.2
+  },
+  {
+   "say": "Test three: delegitimization.",
+   "screen": "Test 3: *Delegitimization*",
+   "until": "L11-0.1"
+  },
+  {
+   "say": "A critic says: vote this government out."
+  },
+  {
+   "say": "An anti-Semite says: Israel has no right to exist.",
+   "gap": 0.2
+  },
+  {
+   "say": "Criticizing Israeli policy is not anti-Semitic. Israelis do it every day.",
+   "screen": "Israelis criticise their government *every day.*"
+  },
+  {
+   "say": "So criticize Israel's government all you like. Fail these three tests, and it's something else.",
+   "screen": "Fail the *3D* test? *Something else.*"
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "until": "L14e"
+  },
+  {
+   "say": "So, criticism or anti-Semitism?",
+   "gap": 0.05
+  }
  ],
  "data": {
   "cut": 0.25,
   "hook_y": 880,
   "photos": [
-   {"file": "templates/photos/antisemite_or_critic/jl_il_knesset.jpg", "at": 0.0, "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons", "kb": [0.5, 0.5, 1.0, 0.5, 0.45, 1.12], "dim": 0.35},
-   {"file": "templates/photos/antisemite_or_critic/wyr_knesset.jpg", "at": "L2", "credit": "Tsvika Israeli, GPO, CC BY-SA 3.0, Wikimedia Commons", "kb": [0.5, 0.5, 1.0, 0.55, 0.5, 1.12], "dim": 0.4},
-   {"file": "templates/photos/antisemite_or_critic/wbun_ga1.jpg", "at": "L5", "credit": "Basil D Soufi, CC BY-SA 3.0, Wikimedia Commons", "kb": [0.5, 0.5, 1.0, 0.5, 0.5, 1.12], "dim": 0.4},
-   {"file": "templates/photos/antisemite_or_critic/npz_court.jpg", "at": "L8", "credit": "Fallaner, CC BY-SA 4.0, Wikimedia Commons", "kb": [0.5, 0.5, 1.0, 0.45, 0.5, 1.12], "dim": 0.4},
-   {"file": "templates/photos/antisemite_or_critic/tsi_kap1.jpg", "at": "L11", "credit": "Oren Rozen, CC BY-SA 4.0, Wikimedia Commons", "kb": [0.5, 0.45, 1.0, 0.5, 0.45, 1.1], "dim": 0.3},
-   {"file": "templates/photos/antisemite_or_critic/bc_fd_tlvair.jpg", "at": "L12", "credit": "Yong Woo Park, CC BY 4.0, Wikimedia Commons", "kb": [0.5, 0.5, 1.0, 0.55, 0.5, 1.12], "dim": 0.4},
-   {"file": "templates/photos/antisemite_or_critic/jl_il_knesset.jpg", "at": "L15", "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons", "kb": [0.5, 0.5, 1.0, 0.5, 0.5, 1.0], "dim": 0.35}
+   {
+    "file": "templates/photos/antisemite_or_critic/jl_il_knesset.jpg",
+    "at": 0.0,
+    "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic/wyr_knesset.jpg",
+    "at": "L2",
+    "credit": "Tsvika Israeli, GPO, CC BY-SA 3.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ],
+    "dim": 0.4
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic/wbun_ga1.jpg",
+    "at": "L5",
+    "credit": "Basil D Soufi, CC BY-SA 3.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.4
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic/npz_court.jpg",
+    "at": "L8",
+    "credit": "Fallaner, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.12
+    ],
+    "dim": 0.4
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic/tsi_kap1.jpg",
+    "at": "L11",
+    "credit": "Oren Rozen, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic/bc_fd_tlvair.jpg",
+    "at": "L12",
+    "credit": "Yong Woo Park, CC BY 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ],
+    "dim": 0.4
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic/jl_il_knesset.jpg",
+    "at": "L15",
+    "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.35
+   }
   ],
   "quote": [
-   {"at": "L3", "until": "L4-0.05", "text": "Israel's government went *too far* in this war.", "who": "Critic (generic example)", "y": 840},
-   {"at": "L4", "until": "L5-0.1", "text": "Israel is the new *Nazi Germany.*", "who": "Antisemite (generic example)", "y": 840},
-   {"at": "L6", "until": "L7-0.05", "text": "Investigate *every* army at war, Israel's too.", "who": "Critic (generic example)", "y": 840},
-   {"at": "L7", "until": "L8-0.1", "text": "Condemn Israel. Ignore *every other* country at war.", "who": "Antisemite (generic example)", "y": 840},
-   {"at": "L9", "until": "L10-0.05", "text": "Vote this *government* out.", "who": "Critic (generic example)", "y": 840},
-   {"at": "L10", "until": "L11-0.1", "text": "Israel has *no right* to exist.", "who": "Antisemite (generic example)", "y": 840}
+   {
+    "at": "L3",
+    "until": "L4-0.05",
+    "text": "Israel's government went *too far* in this war.",
+    "who": "Critic (generic example)",
+    "y": 780
+   },
+   {
+    "at": "L4",
+    "until": "L5-0.1",
+    "text": "Israel is the new *Nazi Germany.*",
+    "who": "Antisemite (generic example)",
+    "y": 780
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.05",
+    "text": "Investigate *every* army at war, Israel's too.",
+    "who": "Critic (generic example)",
+    "y": 780
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.1",
+    "text": "Condemn Israel. Ignore *every other* country at war.",
+    "who": "Antisemite (generic example)",
+    "y": 780
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.05",
+    "text": "Vote this *government* out.",
+    "who": "Critic (generic example)",
+    "y": 780
+   },
+   {
+    "at": "L10",
+    "until": "L11-0.1",
+    "text": "Israel has *no right* to exist.",
+    "who": "Antisemite (generic example)",
+    "y": 780
+   }
   ],
   "stamp": [
-   {"at": "L3e-0.3", "until": "L4-0.05", "text": "CRITICISM", "color": "green", "mark": "Y", "y": 1130, "angle": -3, "size": 90},
-   {"at": "L4e-0.3", "until": "L5-0.1", "text": "ANTISEMITISM", "color": "red", "mark": "N", "y": 1130, "angle": -3, "size": 90},
-   {"at": "L6e-0.3", "until": "L7-0.05", "text": "CRITICISM", "color": "green", "mark": "Y", "y": 1130, "angle": -3, "size": 90},
-   {"at": "L7e-0.3", "until": "L8-0.1", "text": "ANTISEMITISM", "color": "red", "mark": "N", "y": 1130, "angle": -3, "size": 90},
-   {"at": "L9e-0.3", "until": "L10-0.05", "text": "CRITICISM", "color": "green", "mark": "Y", "y": 1130, "angle": -3, "size": 90},
-   {"at": "L10e-0.3", "until": "L11-0.1", "text": "ANTISEMITISM", "color": "red", "mark": "N", "y": 1130, "angle": -3, "size": 90},
-   {"at": "L13:debunk", "until": "L13e", "text": "DEBUNK", "color": "yellow", "y": 740, "angle": 0, "size": 120},
-   {"at": "L13:idea", "until": "L13e", "text": "IDEA", "color": "yellow", "y": 1000, "angle": 0, "size": 120}
+   {
+    "at": "L3e-0.3",
+    "until": "L4-0.05",
+    "text": "CRITICISM",
+    "color": "green",
+    "mark": "Y",
+    "y": 1080,
+    "angle": -3,
+    "size": 84
+   },
+   {
+    "at": "L4e-0.3",
+    "until": "L5-0.1",
+    "text": "ANTISEMITISM",
+    "color": "red",
+    "mark": "N",
+    "y": 1080,
+    "angle": -3,
+    "size": 84
+   },
+   {
+    "at": "L6e-0.3",
+    "until": "L7-0.05",
+    "text": "CRITICISM",
+    "color": "green",
+    "mark": "Y",
+    "y": 1080,
+    "angle": -3,
+    "size": 84
+   },
+   {
+    "at": "L7e-0.3",
+    "until": "L8-0.1",
+    "text": "ANTISEMITISM",
+    "color": "red",
+    "mark": "N",
+    "y": 1080,
+    "angle": -3,
+    "size": 84
+   },
+   {
+    "at": "L9e-0.3",
+    "until": "L10-0.05",
+    "text": "CRITICISM",
+    "color": "green",
+    "mark": "Y",
+    "y": 1080,
+    "angle": -3,
+    "size": 84
+   },
+   {
+    "at": "L10e-0.3",
+    "until": "L11-0.1",
+    "text": "ANTISEMITISM",
+    "color": "red",
+    "mark": "N",
+    "y": 1080,
+    "angle": -3,
+    "size": 84
+   },
+   {
+    "at": "L13:debunk",
+    "until": "L13e",
+    "text": "DEBUNK",
+    "color": "yellow",
+    "y": 740,
+    "angle": 0,
+    "size": 120
+   },
+   {
+    "at": "L13:idea",
+    "until": "L13e",
+    "text": "IDEA",
+    "color": "yellow",
+    "y": 1000,
+    "angle": 0,
+    "size": 120
+   }
   ]
  },
  "sources": [
-  {"label": "Natan Sharansky, Jewish Political Studies Review 16:3-4", "year": 2004, "at": "L1", "until": "L11"}
+  {
+   "label": "Natan Sharansky, Jewish Political Studies Review 16:3-4",
+   "year": 2004,
+   "at": "L1",
+   "until": "L11"
+  }
  ],
- "cover": {"t": 1.0, "big": "3D", "text": "Critic or|*antisemite?*"},
+ "cover": {
+  "t": 1.0,
+  "big": "3D",
+  "text": "Critic or|*antisemite?*"
+ },
  "is_ai_generated": true,
- "hashtags": ["#Israel", "#Antisemitism", "#FreeSpeech"],
+ "hashtags": [
+  "#Israel",
+  "#Antisemitism",
+  "#FreeSpeech"
+ ],
  "caption_en": "There is a simple line between criticism and antisemitism. Most people have never heard of it.\n\nIn 2004, Natan Sharansky (once a Soviet political prisoner, later an Israeli minister) published the 3D test of antisemitism:\n\n1. Demonization: Israel's actions blown out of all proportion, like comparing Israelis to Nazis.\n2. Double standards: criticism applied to Israel only, while others doing the same are ignored.\n\nBtw, I take one claim about Israel at a time and check it against the sources. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Delegitimization: denying Israel's right to exist, alone among all peoples.\n\nThe statements in the video are generic examples, not quotes from real people.\n\nCriticising Israeli policy is not antisemitic. Israelis do it every day. Criticise Israel's government all you like. Fail these 3 tests, and it's something else.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nביקורת או אנטישמיות? 3 מבחנים.\nב-2004 פרסם נתן שרנסקי את מבחן ה-3D: דמוניזציה, סטנדרט כפול ודה-לגיטימציה.\nלבקר את מדיניות ישראל זה לא אנטישמיות. ישראלים עושים את זה כל יום. נכשלים ב-3 המבחנים? זה כבר משהו אחר.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSource: Natan Sharansky, \"3D Test of Anti-Semitism: Demonization, Double Standards, Delegitimization\", Jewish Political Studies Review 16:3-4 (Fall 2004).\nPhotos: Clema12, Fallaner, Oren Rozen (CC BY-SA 4.0); Tsvika Israeli, GPO and Basil D Soufi (CC BY-SA 3.0); Yong Woo Park (CC BY 4.0); Wikimedia Commons.\nMade with AI tools.\n\n#Israel #Antisemitism #FreeSpeech"
 }
