@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Gabriel?*",
- "duration": 36.13,
+ "duration": 34.3,
  "audio": {
-  "lufs": -16.3,
-  "true_peak": -2.0
+  "lufs": -16.2,
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/name_gabriel_v2.mp4",
@@ -31,36 +31,36 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L8e"
   },
   {
    "label": "Daniel 8:16, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L9",
+   "until": "L9e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L10",
+   "until": "L11e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L12",
+   "until": "L12e"
   }
  ],
  "transcript": {
-  "score": 0.976,
+  "score": 0.977,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
     "line": "Is your name Gabriel?",
     "lang": "en",
     "nikud": null,
-    "heard": "is your name Gabriel.",
+    "heard": "Is your name Gabriel?",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -75,10 +75,10 @@
     "misread": []
    },
    {
-    "line": "גַּבְרִיאֵל.",
+    "line": "גַבְרִיאֵל.",
     "lang": "he",
     "nikud": true,
-    "heard": "גבריאל?",
+    "heard": "גבריאל",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -93,18 +93,45 @@
     "misread": []
    },
    {
-    "line": "גֶּבֶר, אֵל.",
+    "line": "גבר.",
     "lang": "he",
     "nikud": true,
-    "heard": "גבר אלה",
-    "score": 0.5,
+    "heard": "גבר",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "A strong man.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "A strong man.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "אֵל!",
+    "lang": "he",
+    "nikud": true,
+    "heard": "אין.",
+    "score": 0.0,
     "flag": "MISS",
     "misread": [
      {
       "said": "אל",
-      "heard": "אלה"
+      "heard": "אין"
      }
     ]
+   },
+   {
+    "line": "God.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "God.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "So, a strong man of God.",
@@ -151,7 +178,7 @@
     "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
     "lang": "en",
     "nikud": null,
-    "heard": "Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "heard": "Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -160,7 +187,7 @@
     "line": "Not a Gabriel? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not a Gabriel. Tag 1.",
+    "heard": "Not a Gabriel, tag one.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -187,13 +214,13 @@
   "misread": [
    {
     "said": "אל",
-    "heard": "אלה",
-    "line": 4
+    "heard": "אין",
+    "line": 6
    },
    {
     "said": "travelled",
     "heard": "traveled",
-    "line": 7
+    "line": 10
    }
   ],
   "expected": "spec lines, each heard in its own language"
@@ -209,8 +236,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.3,
-  "true_peak": -2.0
+  "lufs": -16.2,
+  "true_peak": -2.2
  },
  "photos": [
   {
@@ -229,5 +256,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 111.8
+ "render_s": 96.1
 }
