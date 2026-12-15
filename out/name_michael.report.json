@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Michael?*",
- "duration": 24.27,
+ "duration": 24.23,
  "audio": {
-  "lufs": -16.4,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/name_michael.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.948,
+  "score": 0.961,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -67,9 +67,9 @@
     "flag": "ok"
    },
    {
-    "line": "Mi means who. Kha means like. El means God.",
-    "score": 0.778,
-    "flag": "MISS"
+    "line": "Mi means who. Ka means like. El means God.",
+    "score": 0.889,
+    "flag": "ok"
    },
    {
     "line": "Who is like God?",
@@ -107,7 +107,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Is your name Michael? Your name is Hebrew, and it's a question. Me means who, Ka means like, El means God. Who is like God? It first appears in the Hebrew Bible, Numbers chapter 13 verse 13. Then it traveled the world. Miguel, Mikhail, Mikhail. Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel. Not a Michael, tag one. Follow for your name next. So, tell me.",
+  "heard": "Is your name Michael? Your name is Hebrew, and it's a question. My means who, Ka means like, El means God. Who is like God? It first appears in the Hebrew Bible, Numbers chapter 13 verse 13. Then it traveled the world, Miguel, Mikhail, Mikhail. Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel, not a Michael, tag one. Follow for your name next. So tell me.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -121,8 +121,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.4,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -2.2
  },
  "photos": [
   {
@@ -141,5 +141,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 52.0
+ "render_s": 61.9
 }
