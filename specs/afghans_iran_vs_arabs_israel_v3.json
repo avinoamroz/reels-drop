@@ -1,0 +1,1137 @@
+{
+ "id": "afghans_iran_vs_arabs_israel_v3",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Kamran asked. *Let's compare.*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.15,
+  "gap": 0.1,
+  "maxpause": 0.13,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "twenty twenty-five": "2025",
+  "twenty twenty-two": "2022",
+  "Twenty twenty-two": "2022",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Kamran asked me: compare Arab citizens of Israel to Afghans in Iran.",
+   "gap": 0.15
+  },
+  {
+   "say": "Israel gets condemned at the UN year after year. So let's compare it with how Iran treats Afghans.",
+   "screen": "Condemned at the *UN?* Compare with *Iran.*"
+  },
+  {
+   "say": "Iran deported over 1.2 million Afghans in twenty twenty-five.",
+   "gap": 0.15,
+   "screen": "*1.2M* Afghans deported. *Arab Israelis?*"
+  },
+  {
+   "say": "Not the same: Afghans in Iran are mostly refugees, not citizens.",
+   "screen": "Refugees vs *citizens.* Not the same."
+  },
+  {
+   "say": "Round one: parliament.",
+   "screen": "Round 1: *Parliament*"
+  },
+  {
+   "say": "Arab-led parties just won nineteen of a hundred and twenty Knesset seats. Afghans in Iran can't vote."
+  },
+  {
+   "say": "Round two: the Supreme Court.",
+   "screen": "Round 2: *Supreme Court*"
+  },
+  {
+   "say": "Twenty twenty-two: Justice Khaled Kabub takes his seat. Afghan judges in Iran? None."
+  },
+  {
+   "say": "Round three: work.",
+   "screen": "Round 3: *Work*"
+  },
+  {
+   "say": "One in four doctors in Israel is Arab. In some Iranian provinces, Afghans may only do manual labor."
+  },
+  {
+   "say": "Round four: where you can make a home.",
+   "screen": "Round 4: *Home*"
+  },
+  {
+   "say": "Iran bans Afghans from sixteen provinces. Israel bans its Arab citizens from none."
+  },
+  {
+   "say": "Final score: Israel four, Iran zero.",
+   "gap": 0.2
+  },
+  {
+   "say": "Now the UN. In twenty twenty-five, the General Assembly passed fifteen resolutions on Israel. On Iran, after forcing out over a million Afghans? One. Ask why.",
+   "gap": 0.2
+  },
+  {
+   "say": "Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "until": "L15e"
+  },
+  {
+   "say": "Thank you, Kamran.",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   61.0,
+   33.0,
+   30.0
+  ],
+  "hook_y": 400,
+  "highlight": [
+   {
+    "at": "L2-0.3",
+    "until": "L3",
+    "code": "AFG",
+    "color": "#45A4DD",
+    "alpha": 0.6
+   }
+  ],
+  "routes": [
+   {
+    "at": "L2",
+    "until": "L3",
+    "path": [
+     [
+      53.0,
+      33.0
+     ],
+     [
+      58.0,
+      33.6
+     ],
+     [
+      62.5,
+      34.2
+     ],
+     [
+      66.0,
+      34.6
+     ]
+    ],
+    "kind": "flow",
+    "color": "#F2C94C",
+    "width": 12,
+    "draw": 1.0,
+    "speed": 1.4
+   }
+  ],
+  "names": [
+   {
+    "at": "L2",
+    "until": "L2e",
+    "text": "Iran",
+    "lon": 54.0,
+    "lat": 31.5,
+    "size": 56
+   },
+   {
+    "at": "L2",
+    "until": "L2e",
+    "text": "Afghanistan",
+    "lon": 66.5,
+    "lat": 33.0,
+    "size": 56
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Gaza",
+    "lon": 34.2,
+    "lat": 31.35,
+    "size": 40,
+    "dx": -60
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.25,
+    "lat": 32.0,
+    "size": 40,
+    "dx": 120
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 46
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.6,
+    "size": 42
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 46
+   },
+   {
+    "at": "L3+0.9",
+    "until": "L4",
+    "text": "Mediterranean Sea",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "cams": [
+   {
+    "at": "L3-0.1",
+    "view": [
+     35.0,
+     31.6,
+     9.0,
+     900
+    ],
+    "dur": 1.3
+   }
+  ],
+  "counter": [
+   {
+    "at": "L2e",
+    "until": "L3-0.1",
+    "label": "Afghans deported from Iran, 2025",
+    "y": 1000,
+    "steps": [
+     {
+      "at": "L2e",
+      "value": 1.26
+     }
+    ],
+    "dec": 2,
+    "suffix": "M"
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/dm_kamran.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.0,
+    "at": 0,
+    "until": "L2-0.2"
+   },
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/jl_il_knesset.jpg",
+    "at": "L4",
+    "until": "L6",
+    "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/npz_court.jpg",
+    "at": "L6",
+    "until": "L8",
+    "credit": "Fallaner, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/bI_ad_soroka.jpg",
+    "at": "L8",
+    "until": "L10",
+    "credit": "Omer berner, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/bc_ps_tehran.jpg",
+    "at": "L10",
+    "until": "L12",
+    "credit": "Babak Farrokhi, CC BY 2.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/dm_kamran.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.0,
+    "at": "L16",
+    "until": "END"
+   }
+  ],
+  "versus": [
+   {
+    "at": "L5",
+    "until": "L6-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L5",
+      "emo": "🗳️",
+      "label": "Seats in parliament",
+      "sub": "Arab-led parties vs Afghans",
+      "cells": [
+       {
+        "at": "L5:nineteen",
+        "value": 19,
+        "txt": "19 / 120"
+       },
+       {
+        "at": "L5:vote",
+        "value": 0,
+        "txt": "0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L7",
+      "emo": "⚖️",
+      "label": "Top court judge",
+      "sub": "Khaled Kabub, since 2022",
+      "cells": [
+       {
+        "at": "L7:kabub",
+        "value": 1,
+        "txt": "Yes"
+       },
+       {
+        "at": "L7:none",
+        "value": 0,
+        "txt": "None"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L9",
+      "emo": "🩺",
+      "label": "Work",
+      "sub": "Arab share of doctors vs Afghan job rules",
+      "cells": [
+       {
+        "at": "L9:arab",
+        "value": 1,
+        "txt": "25%"
+       },
+       {
+        "at": "L9:manual",
+        "value": 0,
+        "txt": "Manual"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L11",
+    "until": "L12-0.1",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L11",
+      "emo": "🏠",
+      "label": "Provinces banned",
+      "sub": "for Arab citizens vs Afghans",
+      "cells": [
+       {
+        "at": "L11:none",
+        "value": 0,
+        "txt": "0"
+       },
+       {
+        "at": "L11:sixteen",
+        "value": 16,
+        "txt": "16"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "L13:why-0.15",
+    "y": 560,
+    "cols": [
+     {
+      "flag": "IL",
+      "label": "Israel"
+     },
+     {
+      "flag": "IR",
+      "label": "Iran"
+     }
+    ],
+    "rows": [
+     {
+      "at": "L13",
+      "emo": "🇺🇳",
+      "label": "UNGA resolutions, 2025",
+      "sub": "Iran's one notes the Afghan forced returns",
+      "cells": [
+       {
+        "at": "L13:fifteen",
+        "value": 15,
+        "txt": "15"
+       },
+       {
+        "at": "L13:one",
+        "value": 1,
+        "txt": "1"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "big": [
+   {
+    "at": "L12",
+    "until": "L13-0.1",
+    "value": 4,
+    "from": 0,
+    "suffix": " : 0",
+    "sub": "Israel vs Iran",
+    "y": 900
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     "L1",
+     "L2"
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "at": "L14:debunk",
+    "until": "L14e",
+    "text": "*DEBUNK*",
+    "y": 720,
+    "size": 120
+   },
+   {
+    "at": "L14:idea",
+    "until": "L14e",
+    "text": "*IDEA*",
+    "y": 960,
+    "size": 120
+   },
+   {
+    "at": "L14",
+    "until": "L16",
+    "text": "Idea by *Kamran, @17.bsrr*",
+    "y": 1180,
+    "size": 56
+   },
+   {
+    "at": "L13:why",
+    "until": "L13e",
+    "text": "*Ask why.*",
+    "y": 1180,
+    "size": 72
+   }
+  ],
+  "zones": [
+   {
+    "at": "L2-0.3",
+    "until": "L3",
+    "poly": [
+     [
+      44.023,
+      39.377
+     ],
+     [
+      44.389,
+      39.422
+     ],
+     [
+      44.587,
+      39.768
+     ],
+     [
+      45.479,
+      39.006
+     ],
+     [
+      46.17,
+      38.869
+     ],
+     [
+      46.554,
+      38.904
+     ],
+     [
+      47.338,
+      39.423
+     ],
+     [
+      47.995,
+      39.683
+     ],
+     [
+      48.322,
+      39.399
+     ],
+     [
+      48.104,
+      39.241
+     ],
+     [
+      48.292,
+      39.018
+     ],
+     [
+      47.996,
+      38.853
+     ],
+     [
+      48.592,
+      38.411
+     ],
+     [
+      48.868,
+      38.435
+     ],
+     [
+      49.08,
+      37.667
+     ],
+     [
+      50.13,
+      37.407
+     ],
+     [
+      50.533,
+      37.013
+     ],
+     [
+      51.118,
+      36.742
+     ],
+     [
+      52.19,
+      36.621
+     ],
+     [
+      53.767,
+      36.93
+     ],
+     [
+      53.915,
+      36.93
+     ],
+     [
+      53.679,
+      36.853
+     ],
+     [
+      53.97,
+      36.818
+     ],
+     [
+      53.914,
+      37.343
+     ],
+     [
+      54.699,
+      37.47
+     ],
+     [
+      54.9,
+      37.777
+     ],
+     [
+      55.38,
+      38.051
+     ],
+     [
+      56.272,
+      38.08
+     ],
+     [
+      56.44,
+      38.249
+     ],
+     [
+      57.193,
+      38.216
+     ],
+     [
+      57.353,
+      37.973
+     ],
+     [
+      58.261,
+      37.665
+     ],
+     [
+      58.815,
+      37.683
+     ],
+     [
+      59.301,
+      37.51
+     ],
+     [
+      59.454,
+      37.252
+     ],
+     [
+      60.062,
+      36.962
+     ],
+     [
+      60.341,
+      36.637
+     ],
+     [
+      61.169,
+      36.572
+     ],
+     [
+      61.278,
+      35.513
+     ],
+     [
+      61.1,
+      35.272
+     ],
+     [
+      61.08,
+      34.855
+     ],
+     [
+      60.726,
+      34.518
+     ],
+     [
+      60.889,
+      34.319
+     ],
+     [
+      60.642,
+      34.307
+     ],
+     [
+      60.485,
+      34.094
+     ],
+     [
+      60.485,
+      33.711
+     ],
+     [
+      60.916,
+      33.505
+     ],
+     [
+      60.56,
+      33.137
+     ],
+     [
+      60.829,
+      32.249
+     ],
+     [
+      60.82,
+      31.495
+     ],
+     [
+      61.66,
+      31.382
+     ],
+     [
+      61.81,
+      30.913
+     ],
+     [
+      60.843,
+      29.858
+     ],
+     [
+      61.889,
+      28.546
+     ],
+     [
+      62.758,
+      28.243
+     ],
+     [
+      62.752,
+      27.265
+     ],
+     [
+      63.166,
+      27.252
+     ],
+     [
+      63.305,
+      27.124
+     ],
+     [
+      63.157,
+      26.649
+     ],
+     [
+      62.439,
+      26.561
+     ],
+     [
+      62.239,
+      26.357
+     ],
+     [
+      61.842,
+      26.225
+     ],
+     [
+      61.587,
+      25.202
+     ],
+     [
+      61.412,
+      25.102
+     ],
+     [
+      60.663,
+      25.282
+     ],
+     [
+      60.51,
+      25.437
+     ],
+     [
+      60.4,
+      25.311
+     ],
+     [
+      59.456,
+      25.481
+     ],
+     [
+      59.046,
+      25.417
+     ],
+     [
+      58.797,
+      25.554
+     ],
+     [
+      57.334,
+      25.791
+     ],
+     [
+      56.982,
+      26.905
+     ],
+     [
+      56.812,
+      27.089
+     ],
+     [
+      56.356,
+      27.2
+     ],
+     [
+      55.65,
+      26.977
+     ],
+     [
+      54.759,
+      26.505
+     ],
+     [
+      54.247,
+      26.696
+     ],
+     [
+      53.705,
+      26.725
+     ],
+     [
+      52.691,
+      27.323
+     ],
+     [
+      52.475,
+      27.616
+     ],
+     [
+      52.03,
+      27.824
+     ],
+     [
+      51.589,
+      27.864
+     ],
+     [
+      51.278,
+      28.131
+     ],
+     [
+      51.062,
+      28.726
+     ],
+     [
+      50.866,
+      28.87
+     ],
+     [
+      50.875,
+      29.062
+     ],
+     [
+      50.675,
+      29.146
+     ],
+     [
+      50.649,
+      29.42
+     ],
+     [
+      50.168,
+      29.921
+     ],
+     [
+      50.071,
+      30.198
+     ],
+     [
+      49.554,
+      30.028
+     ],
+     [
+      49.001,
+      30.373
+     ],
+     [
+      49.224,
+      30.472
+     ],
+     [
+      49.001,
+      30.506
+     ],
+     [
+      48.87,
+      30.062
+     ],
+     [
+      48.546,
+      29.962
+     ],
+     [
+      48.434,
+      30.037
+     ],
+     [
+      48.331,
+      30.285
+     ],
+     [
+      48.014,
+      30.465
+     ],
+     [
+      48.01,
+      30.989
+     ],
+     [
+      47.679,
+      31.002
+     ],
+     [
+      47.829,
+      31.794
+     ],
+     [
+      47.371,
+      32.423
+     ],
+     [
+      46.112,
+      32.957
+     ],
+     [
+      46.145,
+      33.229
+     ],
+     [
+      46.019,
+      33.415
+     ],
+     [
+      45.397,
+      33.97
+     ],
+     [
+      45.542,
+      34.215
+     ],
+     [
+      45.437,
+      34.415
+     ],
+     [
+      45.5,
+      34.581
+     ],
+     [
+      45.637,
+      34.573
+     ],
+     [
+      45.678,
+      34.798
+     ],
+     [
+      46.133,
+      35.127
+     ],
+     [
+      45.995,
+      35.608
+     ],
+     [
+      46.273,
+      35.773
+     ],
+     [
+      45.776,
+      35.821
+     ],
+     [
+      45.361,
+      36.015
+     ],
+     [
+      45.241,
+      36.355
+     ],
+     [
+      45.053,
+      36.471
+     ],
+     [
+      44.794,
+      37.29
+     ],
+     [
+      44.574,
+      37.435
+     ],
+     [
+      44.589,
+      37.71
+     ],
+     [
+      44.211,
+      37.908
+     ],
+     [
+      44.449,
+      38.334
+     ],
+     [
+      44.298,
+      38.386
+     ],
+     [
+      44.271,
+      38.836
+     ]
+    ],
+    "color": "#8E2F3A",
+    "alpha": 1.0
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "UNHCR, Iran-Afghanistan returns report",
+   "year": 2026,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "UNHCR Iran; Israel CBS",
+   "year": 2025,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Central Elections Committee via Times of Israel",
+   "year": 2026,
+   "at": "L4",
+   "until": "L6"
+  },
+  {
+   "label": "Supreme Court of Israel; AFP via Dawn",
+   "year": 2022,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "Rosen and Miaari, IJHPR (2023 data); RFE/RL",
+   "year": 2025,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "RFE/RL, Iranian official, Dec 2023; Ka'adan ruling 2000",
+   "at": "L10",
+   "until": "L12"
+  },
+  {
+   "label": "UN Watch tally; UNGA A/RES/80/222",
+   "year": 2025,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "cover": {
+  "t": 5.5,
+  "big": "4 : 0",
+  "text": "Afghans in Iran|vs *Arabs in Israel*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Iran",
+  "#Afghanistan"
+ ],
+ "caption_en": "Kamran asked me to compare Arab citizens of Israel with Afghans in Iran. Here's the score. 👇\n\nIsrael gets condemned at the UN year after year. Compare it with Iran.\n\nIran deported over 1.2 million Afghans in 2025. Not the same group: Afghans in Iran are mostly refugees, Arab Israelis are citizens.\n\n1. Parliament: Arab-led parties won 19 of 120 Knesset seats (Oct 2026). Afghans in Iran can't vote.\n2. Supreme Court: Justice Khaled Kabub took his seat in 2022. Afghan judges in Iran: none.\n\nBtw, I take one claim about Israel at a time and check it against real data. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Work: 25% of Israel's doctors are Arab (2023). In parts of Iran, Afghans may only do manual labour (2023).\n4. Home: Iran bans Afghans from living in 16 provinces (2023). Israel has no region that bans its Arab citizens.\n\nIsrael 4, Iran 0. Arab Israelis vote, judge and heal. Afghans in Iran get deported.\n\nNow the UN. In 2025 the General Assembly passed 15 resolutions on Israel (UN Watch count). On Iran: 1, a general human rights resolution that does note the forced return of over 1.65 million Afghans. Ask why.\n\nIdea by Kamran, @17.bsrr. Thank you!\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nאיראן גירשה יותר מ-1.2 מיליון אפגנים ב-2025. ומה עם האזרחים הערבים בישראל?\nהוגן לומר: אלה לא אותן קבוצות. אפגנים באיראן הם בעיקר פליטים ומהגרים, ערביי ישראל הם אזרחים.\nכנסת: 19 מתוך 120 מושבים למפלגות ערביות. שופט עליון: חאלד כבוב. 25% מהרופאים ערבים. באיראן אסור לאפגנים לגור ב-16 מחוזות.\nישראל 4, איראן 0. ובאו\"ם ב-2025: 15 החלטות על ישראל, החלטה אחת על איראן. תשאלו למה.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSources: UN Watch, 2025 UNGA resolutions (Jan 2026); UNGA A/RES/80/222 (18 Dec 2025); UNHCR (2026); Israel CBS (2025); Central Elections Committee (Oct 2026); Supreme Court of Israel (2022); IJHPR (2025); RFE/RL (2023); Ka'adan ruling (2000).\nPhotos (Wikimedia Commons): Clema12, Fallaner, Omer berner (CC BY-SA 4.0); Babak Farrokhi (CC BY 2.0).\nMade with AI tools.\n\n#Israel #Iran #Afghanistan"
+}
