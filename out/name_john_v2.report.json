@@ -1,0 +1,243 @@
+{
+ "id": "name_john_v2",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*John?*",
+ "duration": 34.47,
+ "audio": {
+  "lufs": -16.7,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/name_john_v2.mp4",
+  "cover": "covers/name_john_v2_cover.jpg",
+  "preview": "previews/name_john_v2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/name_john_v2_0.jpg",
+  "1": "out/frames/name_john_v2_1.jpg",
+  "3": "out/frames/name_john_v2_3.jpg",
+  "last": "out/frames/name_john_v2_last.jpg"
+ },
+ "caption_en": "Is your name John? Tag one 👇\n\nYour name is Hebrew: יוחנן (Yochanan).\nYo (short for God's name) + chanan (was gracious) = \"God is gracious\".\n\nIt first appears in the Hebrew Bible in 2 Kings 25:23: Johanan, son of Kareah, in Judah. In English it became John through Greek (Ioannes) and Latin (Iohannes).\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Juan (Spanish), Jean (French), Ivan / Иван (Russian), Giovanni (Italian), Seán (Irish), Hans (German), João (Portuguese), Jan (Dutch), Ioannis / Ιωάννης (Greek), János (Hungarian), Yahya (Arabic).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a John? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a John.\n\nהשם יוחנן (ג'ון) הוא שם עברי. יו + חנן = \"אלוהים חנן\".\nמופיע לראשונה בתנ\"ך בספר מלכים ב', פרק כ\"ה פסוק כ\"ג: יוחנן בן קרח.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (2 Kings 25:23); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Leonardo da Vinci, Saint John the Baptist (c. 1513), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L5e"
+  },
+  {
+   "label": "2 Kings 25:23, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Behind the Name, related names",
+   "year": 2025,
+   "at": "L7",
+   "until": "L8e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L9",
+   "until": "L9e"
+  }
+ ],
+ "transcript": {
+  "score": 0.964,
+  "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
+  "lines": [
+   {
+    "line": "Is your name John?",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Is your name John?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Your name is Hebrew.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name is Hebrew.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "יוֹחָנָן.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "יוחנן",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "And it hides God's name.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "and it hides God's name.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "יוֹ, חָנַן.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "יואו! חנן!",
+    "score": 0.5,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "יו",
+      "heard": "יואו"
+     }
+    ]
+   },
+   {
+    "line": "God is gracious.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "God is gracious.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "First seen in the Hebrew Bible. Second Kings chapter twenty-five verse twenty-three.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "First seen in the Hebrew Bible, 2 Kings chapter 25 verse 23.",
+    "score": 0.929,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "second",
+      "heard": "two"
+     }
+    ]
+   },
+   {
+    "line": "Then it travelled the world.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Then it traveled the world.",
+    "score": 0.8,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "travelled",
+      "heard": "traveled"
+     }
+    ]
+   },
+   {
+    "line": "Spain. France. Russia. Italy. Ireland. Germany. Portugal. The Netherlands. Greece. Hungary. The Arab world.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Spain France Russia Italy Ireland Germany Portugal The Netherlands Greece Hungary The Arab world",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Not a John? Tag one.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Not a John, tag one.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Follow for your name next.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Follow for your name next.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "So, tell me:",
+    "lang": "en",
+    "nikud": null,
+    "heard": "So tell me.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   }
+  ],
+  "misread": [
+   {
+    "said": "יו",
+    "heard": "יואו",
+    "line": 4
+   },
+   {
+    "said": "second",
+    "heard": "two",
+    "line": 6
+   },
+   {
+    "said": "travelled",
+    "heard": "traveled",
+    "line": 7
+   }
+  ],
+  "expected": "spec lines, each heard in its own language"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/name_john_v2.layout.json",
+  "igmask": "previews/name_john_v2_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.7,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "photos/fD_aleppo.jpg",
+   "credit": "Aleppo Codex, c. 930, public domain"
+  },
+  {
+   "file": "photos/nm_john4.jpg",
+   "credit": "Leonardo, St John the Baptist, public domain"
+  },
+  {
+   "file": "photos/nm_qumran.jpg",
+   "credit": "Qumran caves: James Emery, CC BY 2.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 130.0
+}
