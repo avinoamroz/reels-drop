@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*1.2M* Afghans deported.|*Arab Israelis?*",
- "duration": 60.37,
+ "duration": 64.3,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/afghans_iran_vs_arabs_israel.mp4",
@@ -70,7 +70,7 @@
   }
  ],
  "transcript": {
-  "score": 0.979,
+  "score": 0.984,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -79,8 +79,8 @@
     "flag": "ok"
    },
    {
-    "line": "A follower, Kamran, asked me: so how does Israel treat its Arab citizens?",
-    "score": 0.923,
+    "line": "A follower asked me: and how does Israel treat its Arab citizens?",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -89,7 +89,7 @@
     "flag": "ok"
    },
    {
-    "line": "Still, four rounds. Round one: parliament.",
+    "line": "Four rounds. Round one: parliament.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -149,7 +149,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Iran deported over 1.2 million Afghans in 2025. A follower, Cameron, asked me, so how does Israel treat its Arab citizens? Not the same people. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens. One in five Israelis. Still four rounds. Round one, parliament. In October, Arab-led parties won 19 of the 120 Knesset seats. Afghans in Iran can't vote at all. Round two, the Supreme Court. 2022, Justice Khaled Khabib takes his seat. Afghan judges in Iran, none. Round three, work. One in four doctors in Israel is Arab. In some Iranian provinces, Afghans may only do manual labor. Round four, where you can make a home. Iran bans Afghans from 16 provinces. Israel bans its Arab citizens from none. Final score, Israel four, Iran zero. But Israel isn't perfect. Arabs are one in five Israelis and over 80% of murder victims in 2025. Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Raz for more. So, what did Iran do with its Afghans?",
+  "heard": "Iran deported over 1.2 million Afghans in 2025. A follower asked me, and how does Israel treat its Arab citizens? Not the same people. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens. One in five Israelis. Four rounds. Round one, parliament. In October, Arab-led parties won 19 of the 120 Knesset seats. Afghans in Iran can't vote at all. Round two, the Supreme Court. 2022, Justice Khaled Khabib takes his seat. Afghan judges in Iran, none. Round 3. Work. One in four doctors in Israel is Arab. In some Iranian provinces, Afghans may only do manual labor. Round 4. Where you can make a home. Iran bans Afghans from 16 provinces. Israel bans its Arab citizens from none. Final score. Israel 4. Iran 0. But Israel isn't perfect. Arabs are 1 in 5 Israelis, and over 80% of murder victims in 2025. Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So what did Iran do with its Afghans?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -157,21 +157,19 @@
   "result": "pass",
   "enforced": true,
   "violations": [],
-  "warnings": [
-   "map label \"Lebanon\" kept off screen at t 5.00 to 13.75 s (its y 569 to 569 is outside the main visual zone 540 to 1260): move the camera or the label"
-  ],
+  "warnings": [],
   "file": "out/afghans_iran_vs_arabs_israel.layout.json",
   "igmask": "previews/afghans_iran_vs_arabs_israel_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 60.37,
+ "body_s": 64.3,
  "opener": null,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -2.0
  },
  "lint_warnings": [
   "source without year: RFE/RL, Iranian official, Dec 2023; Ka'adan ruling 2000"
  ],
- "render_s": 120.6
+ "render_s": 196.6
 }
