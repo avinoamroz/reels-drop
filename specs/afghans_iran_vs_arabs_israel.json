@@ -2,7 +2,7 @@
  "id": "afghans_iran_vs_arabs_israel",
  "account": "noamroz__",
  "template": "map_counter",
- "hook": "*1.2M* Afghans deported.|*Arab Israelis?*",
+ "hook": "Kamran asked. *Let's compare.*",
  "music": {
   "bed": "bounce",
   "lufs": -16,
@@ -24,11 +24,13 @@
  },
  "lines": [
   {
-   "say": "Iran deported over 1.2 million Afghans in twenty twenty-five.",
+   "say": "Kamran asked me: compare Arab citizens of Israel to Afghans in Iran.",
    "gap": 0.15
   },
   {
-   "say": "A follower asked: what about Israel's Arab citizens?"
+   "say": "Iran deported over 1.2 million Afghans in twenty twenty-five.",
+   "gap": 0.15,
+   "screen": "*1.2M* Afghans deported. *Arab Israelis?*"
   },
   {
    "say": "Not the same people. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens, one in five Israelis.",
@@ -80,7 +82,7 @@
    "until": "L14e"
   },
   {
-   "say": "So, what did Iran do with its Afghans?",
+   "say": "Thank you, Kamran.",
    "gap": 0.05
   }
  ],
@@ -90,11 +92,11 @@
    33.0,
    30.0
   ],
-  "hook_y": 880,
+  "hook_y": 400,
   "highlight": [
    {
-    "at": -0.6,
-    "until": "L1",
+    "at": "L1-0.3",
+    "until": "L2",
     "code": "AFG",
     "color": "#45A4DD",
     "alpha": 0.6
@@ -102,8 +104,8 @@
   ],
   "routes": [
    {
-    "at": 0.2,
-    "until": "L1",
+    "at": "L1",
+    "until": "L2",
     "path": [
      [
       53.0,
@@ -131,23 +133,23 @@
   ],
   "names": [
    {
-    "at": "L0e",
-    "until": "L1",
+    "at": "L1",
+    "until": "L1e",
     "text": "Iran",
     "lon": 54.0,
     "lat": 31.5,
     "size": 56
    },
    {
-    "at": "L0e",
-    "until": "L1",
+    "at": "L1",
+    "until": "L1e",
     "text": "Afghanistan",
     "lon": 66.5,
     "lat": 33.0,
     "size": 56
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Israel",
     "lon": 34.85,
@@ -155,7 +157,7 @@
     "size": 46
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Gaza",
     "lon": 34.2,
@@ -164,7 +166,7 @@
     "dx": -60
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Judea and Samaria (West Bank)",
     "lon": 35.25,
@@ -173,7 +175,7 @@
     "dx": 120
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Jordan",
     "lon": 36.9,
@@ -181,7 +183,7 @@
     "size": 46
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Egypt",
     "lon": 32.6,
@@ -189,7 +191,7 @@
     "size": 46
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Lebanon",
     "lon": 35.9,
@@ -197,7 +199,7 @@
     "size": 42
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Syria",
     "lon": 37.6,
@@ -205,7 +207,7 @@
     "size": 46
    },
    {
-    "at": "L1+0.9",
+    "at": "L2+0.9",
     "until": "L3",
     "text": "Mediterranean Sea",
     "lon": 32.6,
@@ -215,7 +217,7 @@
   ],
   "cams": [
    {
-    "at": "L1-0.1",
+    "at": "L2-0.1",
     "view": [
      35.0,
      31.6,
@@ -227,13 +229,13 @@
   ],
   "counter": [
    {
-    "at": "L0e",
-    "until": "L1-0.1",
+    "at": "L1e",
+    "until": "L2-0.1",
     "label": "Afghans deported from Iran, 2025",
     "y": 1000,
     "steps": [
      {
-      "at": "L0e",
+      "at": "L1e",
       "value": 1.26
      }
     ],
@@ -242,6 +244,20 @@
    }
   ],
   "photos": [
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/dm_kamran.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.0,
+    "at": 0,
+    "until": "L1-0.2"
+   },
    {
     "file": "templates/photos/afghans_iran_vs_arabs_israel/jl_il_knesset.jpg",
     "at": "L3",
@@ -301,6 +317,20 @@
      1.12
     ],
     "dim": 0.35
+   },
+   {
+    "file": "templates/photos/afghans_iran_vs_arabs_israel/dm_kamran.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.0,
+    "at": "L15",
+    "until": "END"
    }
   ],
   "versus": [
@@ -460,12 +490,8 @@
    "text": "Israel Facts",
    "show": [
     [
-     0,
-     "L0e"
-    ],
-    [
-     "L15",
-     "END"
+     "L1",
+     "L2"
     ]
    ]
   },
@@ -487,15 +513,15 @@
    {
     "at": "L13",
     "until": "L15",
-    "text": "Idea by *@17.bsrr*",
+    "text": "Idea by *Kamran, @17.bsrr*",
     "y": 1180,
     "size": 56
    }
   ],
   "zones": [
    {
-    "at": -0.6,
-    "until": "L1",
+    "at": "L1-0.3",
+    "until": "L2",
     "poly": [
      [
       44.023,
@@ -1011,7 +1037,7 @@
   {
    "label": "UNHCR, Iran-Afghanistan returns report",
    "year": 2026,
-   "at": 0,
+   "at": "L1",
    "until": "L2"
   },
   {
@@ -1051,7 +1077,7 @@
   }
  ],
  "cover": {
-  "t": 1.2,
+  "t": 5.5,
   "big": "4 : 0",
   "text": "Afghans in Iran|vs *Arabs in Israel*"
  },
@@ -1061,5 +1087,5 @@
   "#Iran",
   "#Afghanistan"
  ],
- "caption_en": "Iran vs Israel: how each state treats the people who are not the majority.\n\nIran deported over 1.2 million Afghans in 2025. A follower asked: and Israel's Arab citizens? Fair point: not the same. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens, 21% of Israelis.\n\n1. Parliament: Arab-led parties won 19 of 120 Knesset seats (Joint List 11, Ra'am 8, October 2026). Afghans in Iran can't vote.\n2. Supreme Court: Justice Khaled Kabub took his seat in 2022, the first Muslim permanent justice. Afghan judges in Iran: none.\n\nBtw, I take one claim about Israel at a time and check it against real data. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Work: 25% of Israel's doctors are Arab (2023). In some Iranian provinces, Afghans may only take manual jobs like construction and farming (Fars, 2023).\n4. Home: Iran bans Afghans from living in 16 provinces (2023). Israel has no region that bans its Arab citizens.\n\nIsrael 4, Iran 0.\n\nNot perfect: Arabs are 21% of Israelis, and 252 Arab citizens were murdered in 2025, over 80% of all murder victims.\n\nIdea by @17.bsrr. Thank you!\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nאיראן גירשה יותר מ-1.2 מיליון אפגנים ב-2025. ומה עם האזרחים הערבים בישראל?\nהוגן לומר: אלה לא אותן קבוצות. אפגנים באיראן הם בעיקר פליטים ומהגרים, ערביי ישראל הם אזרחים.\nכנסת: 19 מתוך 120 מושבים למפלגות בהובלה ערבית. בית המשפט העליון: השופט חאלד כבוב. עבודה: 25% מהרופאים בישראל ערבים. מגורים: באיראן אסור לאפגנים לגור ב-16 מחוזות.\nישראל 4, איראן 0. אבל לא מושלם: ב-2025 יותר מ-80% מקורבנות הרצח היו ערבים.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSources: UNHCR returns report #33 (2026); UNHCR Help Iran; Israel CBS (2025); Central Elections Committee (Oct 2026); Supreme Court of Israel (2022); Rosen and Miaari, IJHPR (2025); RFE/RL (2023); Ka'adan ruling (2000); Abraham Initiatives (2025).\nPhotos (Wikimedia Commons): Clema12, Fallaner, Omer berner (CC BY-SA 4.0); Babak Farrokhi (CC BY 2.0).\nMade with AI tools.\n\n#Israel #Iran #Afghanistan"
+ "caption_en": "Kamran asked me to compare Arab citizens of Israel with Afghans in Iran. Here's the score. 👇\n\nIran deported over 1.2 million Afghans in 2025. Fair point: not the same. Afghans in Iran are mostly refugees and migrants. Arab Israelis are citizens, 21% of Israelis.\n\n1. Parliament: Arab-led parties won 19 of 120 Knesset seats (Joint List 11, Ra'am 8, October 2026). Afghans in Iran can't vote.\n2. Supreme Court: Justice Khaled Kabub took his seat in 2022, the first Muslim permanent justice. Afghan judges in Iran: none.\n\nBtw, I take one claim about Israel at a time and check it against real data. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Work: 25% of Israel's doctors are Arab (2023). In some Iranian provinces, Afghans may only take manual jobs like construction and farming (Fars, 2023).\n4. Home: Iran bans Afghans from living in 16 provinces (2023). Israel has no region that bans its Arab citizens.\n\nIsrael 4, Iran 0.\n\nNot perfect: Arabs are 21% of Israelis, and 252 Arab citizens were murdered in 2025, over 80% of all murder victims.\n\nIdea by @17.bsrr. Thank you, Kamran!\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nאיראן גירשה יותר מ-1.2 מיליון אפגנים ב-2025. ומה עם האזרחים הערבים בישראל?\nהוגן לומר: אלה לא אותן קבוצות. אפגנים באיראן הם בעיקר פליטים ומהגרים, ערביי ישראל הם אזרחים.\nכנסת: 19 מתוך 120 מושבים למפלגות בהובלה ערבית. בית המשפט העליון: השופט חאלד כבוב. עבודה: 25% מהרופאים בישראל ערבים. מגורים: באיראן אסור לאפגנים לגור ב-16 מחוזות.\nישראל 4, איראן 0. אבל לא מושלם: ב-2025 יותר מ-80% מקורבנות הרצח היו ערבים.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSources: UNHCR returns report #33 (2026); UNHCR Help Iran; Israel CBS (2025); Central Elections Committee (Oct 2026); Supreme Court of Israel (2022); Rosen and Miaari, IJHPR (2025); RFE/RL (2023); Ka'adan ruling (2000); Abraham Initiatives (2025).\nPhotos (Wikimedia Commons): Clema12, Fallaner, Omer berner (CC BY-SA 4.0); Babak Farrokhi (CC BY 2.0).\nMade with AI tools.\n\n#Israel #Iran #Afghanistan"
 }
