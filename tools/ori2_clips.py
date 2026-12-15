@@ -81,7 +81,7 @@ def probe(name):
         for a, b, d in sorted(L, key=lambda z: -z[2] * (z[1] - z[0]))[:60]: f.write(f"{a:8.2f} {b:8.2f} +{d:4.1f} dB {b - a:4.1f}s\n")
 
 
-def face_x(p, ss, d):
+def face_x(p, ss, d, z=1.0):
     import cv2
     cc = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
     xs = []; W = None
@@ -95,7 +95,7 @@ def face_x(p, ss, d):
         if len(f): x, y, w, h = max(f, key=lambda z: z[2] * z[3]); xs.append((x + w / 2) / W)
     if not xs: return 0.5
     c = float(np.median(xs))                         # face centre as fraction of width -> crop offset fraction
-    vis = 9 / 16 / (16 / 9)                          # crop width fraction of a 16:9 frame scaled to 1920 high
+    vis = 9 / 16 / (16 / 9) / z                      # crop width fraction of a 16:9 frame scaled to 1920*z high
     return float(min(1, max(0, (c - vis / 2) / (1 - vis))))
 
 
@@ -104,7 +104,7 @@ def cut(c):
     if os.path.exists(o): return
     p = local(c["src"])
     x = c.get("xoff", 0.5)
-    if x == "auto": x = face_x(p, float(c["ss"]), float(c["dur"])); print(c["out"], "auto xoff", round(x, 3))
+    if x == "auto": x = face_x(p, float(c["ss"]), float(c["dur"]), float(c.get("zoom", 1.0))); print(c["out"], "auto xoff", round(x, 3))
     vf = f"scale=-2:1920,crop=1080:1920:(iw-1080)*{x}:0,fps=30,format=yuv420p"
     if c.get("zoom"): z = float(c["zoom"]); vf = f"scale=-2:{int(1920 * z)},crop=1080:1920:(iw-1080)*{x}:(ih-1920)*{c.get('yoff', 0.3)},fps=30,format=yuv420p"
     sh("ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", c["ss"], "-i", p, "-t", c["dur"], "-vf", vf, "-c:v", "libx264", "-crf", "19", "-preset", "medium",
