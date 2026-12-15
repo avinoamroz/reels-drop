@@ -1,6 +1,171 @@
 {
-  "id": "antisemite_or_critic",
-  "status": "FAILED",
-  "run": "49454982742",
-  "log": "[03:27:21] pron [en]: Criticism or antisemitism? Three tests. In two thousand four, Natan Sharansky, once a Soviet political prisoner, wrote a simple test. Three Ds. Test one: demonization. A critic says: Israel's government went too far in this war. An antisemite says: Israel is the new Nazi Germany. Test two: double standards. A critic says: investigate every army at war, Israel's too. An antisemite says: condemn Isr\nvoice ok: Cartesia sonic-3 (68.5 s, 142 words, 1 run(s), pronunciation pass) voice/antisemite_or_critic_vo.wav\n[03:27:22] voice: cached voice (script unchanged)\n[ WARN:0@2.112] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/reels-drop/reels-drop/photos/jl_il_knesset.jpg'): can't open/read file: check file path/integrity\nphoto_story: cannot read photo photos/jl_il_knesset.jpg\n"
+ "id": "antisemite_or_critic",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "Criticism or *antisemitism?*|*3* tests.",
+ "duration": 53.27,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/antisemite_or_critic.mp4",
+  "cover": "covers/antisemite_or_critic_cover.jpg",
+  "preview": "previews/antisemite_or_critic_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/antisemite_or_critic_0.jpg",
+  "1": "out/frames/antisemite_or_critic_1.jpg",
+  "3": "out/frames/antisemite_or_critic_3.jpg",
+  "last": "out/frames/antisemite_or_critic_last.jpg"
+ },
+ "caption_en": "There is a simple line between criticism and antisemitism. Most people have never heard of it.\n\nIn 2004, Natan Sharansky (once a Soviet political prisoner, later an Israeli minister) published the 3D test of antisemitism:\n\n1. Demonization: Israel's actions blown out of all proportion, like comparing Israelis to Nazis.\n2. Double standards: criticism applied to Israel only, while others doing the same are ignored.\n\nBtw, I take one claim about Israel at a time and check it against the sources. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Delegitimization: denying Israel's right to exist, alone among all peoples.\n\nThe statements in the video are generic examples, not quotes from real people.\n\nCriticising Israeli policy is not antisemitic. Israelis do it every day. Criticise Israel's government all you like. Fail these 3 tests, and it's something else.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nביקורת או אנטישמיות? 3 מבחנים.\nב-2004 פרסם נתן שרנסקי את מבחן ה-3D: דמוניזציה, סטנדרט כפול ודה-לגיטימציה.\nלבקר את מדיניות ישראל זה לא אנטישמיות. ישראלים עושים את זה כל יום. נכשלים ב-3 המבחנים? זה כבר משהו אחר.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSource: Natan Sharansky, \"3D Test of Anti-Semitism: Demonization, Double Standards, Delegitimization\", Jewish Political Studies Review 16:3-4 (Fall 2004).\nPhotos: Clema12, Fallaner, Oren Rozen (CC BY-SA 4.0); Tsvika Israeli, GPO and Basil D Soufi (CC BY-SA 3.0); Yong Woo Park (CC BY 4.0); Wikimedia Commons.\nMade with AI tools.\n\n#Israel #Antisemitism #FreeSpeech",
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Antisemitism",
+  "#FreeSpeech"
+ ],
+ "sources": [
+  {
+   "label": "Natan Sharansky, Jewish Political Studies Review 16:3-4",
+   "year": 2004,
+   "at": "L1",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.944,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Criticism or antisemitism? Three tests.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "In two thousand four, Natan Sharansky, once a Soviet political prisoner, wrote a simple test. Three Ds.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Test one: demonization.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A critic says: Israel's government went too far in this war.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "An antisemite says: Israel is the new Nazi Germany.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Test two: double standards.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A critic says: investigate every army at war, Israel's too.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "An antisemite says: condemn Israel, and ignore every other country at war.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Test three: delegitimization.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A critic says: vote this government out.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "An antisemite says: Israel has no right to exist.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Criticising Israeli policy is not antisemitic. Israelis do it every day.",
+    "score": 0.818,
+    "flag": "ok"
+   },
+   {
+    "line": "So criticise Israel's government all you like. Fail these three tests, and it's something else.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, criticism or antisemitism?",
+    "score": 0.75,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "Criticism or anti-Semitism? Three tests. In 2004, Natan Sharansky, once a Soviet political prisoner, wrote a simple test. Three Ds. Test 1, demonization. A critic says, Israel's government went too far in this war. An anti-Semite says, Israel is the new Nazi Germany. Test 2, double standards. A critic says, investigate every army at war, Israel's too. An anti-Semite says, condemn Israel and ignore every other country at war. Test 3. Delegitimization. A critic says, vote this government out. An anti-Semite says, Israel has no right to exist. Criticizing Israeli policy is not anti-Semitic. Israelis do it every day. So criticize Israel's government all you like. Fail these three tests, and it's something else. Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So criticism or anti-Semitism.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OVERLAP t 16.00 s: photo credit \"Photo: Tsvika Israeli, GPO, CC BY-SA 3.0, Wikimedia Commons\" overlaps stamp \"ANTISEMITISM\"",
+   "OVERLAP t 21.25 s: photo credit \"Photo: Basil D Soufi, CC BY-SA 3.0, Wikimedia Commons\" overlaps stamp \"CRITICISM\"",
+   "OVERLAP t 25.50 s: photo credit \"Photo: Basil D Soufi, CC BY-SA 3.0, Wikimedia Commons\" overlaps stamp \"ANTISEMITISM\"",
+   "OVERLAP t 29.50 s: photo credit \"Photo: Fallaner, CC BY-SA 4.0, Wikimedia Commons\" overlaps stamp \"CRITICISM\""
+  ],
+  "warnings": [],
+  "file": "out/antisemite_or_critic.layout.json",
+  "igmask": "previews/antisemite_or_critic_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "photos": [
+  {
+   "file": "templates/photos/antisemite_or_critic/jl_il_knesset.jpg",
+   "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/antisemite_or_critic/wyr_knesset.jpg",
+   "credit": "Tsvika Israeli, GPO, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/antisemite_or_critic/wbun_ga1.jpg",
+   "credit": "Basil D Soufi, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/antisemite_or_critic/npz_court.jpg",
+   "credit": "Fallaner, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/antisemite_or_critic/tsi_kap1.jpg",
+   "credit": "Oren Rozen, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/antisemite_or_critic/bc_fd_tlvair.jpg",
+   "credit": "Yong Woo Park, CC BY 4.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/antisemite_or_critic/jl_il_knesset.jpg",
+   "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 170.9
 }
