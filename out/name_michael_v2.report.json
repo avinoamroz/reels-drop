@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Michael?*",
- "duration": 31.97,
+ "duration": 33.33,
  "audio": {
-  "lufs": -16.4,
-  "true_peak": -2.2
+  "lufs": -16.5,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/name_michael_v2.mp4",
@@ -31,29 +31,29 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L10e"
   },
   {
    "label": "Numbers 13:13, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L11",
+   "until": "L11e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L12",
+   "until": "L13e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L14",
+   "until": "L14e"
   }
  ],
  "transcript": {
-  "score": 0.952,
+  "score": 0.977,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
@@ -78,7 +78,7 @@
     "line": "מִיכָאֵל.",
     "lang": "he",
     "nikud": true,
-    "heard": "מיכאל",
+    "heard": "מיכאל.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -93,18 +93,63 @@
     "misread": []
    },
    {
-    "line": "מִי, כָ, אֵל.",
+    "line": "מִי!",
     "lang": "he",
     "nikud": true,
-    "heard": "ומי? קונן?",
+    "heard": "מי?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Who.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Who?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "חָא.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "חא",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Like.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Like.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "אֵל!",
+    "lang": "he",
+    "nikud": true,
+    "heard": "אין.",
     "score": 0.0,
     "flag": "MISS",
     "misread": [
      {
-      "said": "מי כ אל",
-      "heard": "ומי קונן"
+      "said": "אל",
+      "heard": "אין"
      }
     ]
+   },
+   {
+    "line": "God.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "God.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "Who is like God?",
@@ -151,7 +196,7 @@
     "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
     "lang": "en",
     "nikud": null,
-    "heard": "Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "heard": "Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -160,7 +205,7 @@
     "line": "Not a Michael? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not a Michael? Tag 1.",
+    "heard": "Not a Michael, tag one.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -178,7 +223,7 @@
     "line": "So, tell me:",
     "lang": "en",
     "nikud": null,
-    "heard": "So tell me",
+    "heard": "So tell me.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -186,14 +231,14 @@
   ],
   "misread": [
    {
-    "said": "מי כ אל",
-    "heard": "ומי קונן",
-    "line": 4
+    "said": "אל",
+    "heard": "אין",
+    "line": 8
    },
    {
     "said": "travelled",
     "heard": "traveled",
-    "line": 7
+    "line": 12
    }
   ],
   "expected": "spec lines, each heard in its own language"
@@ -209,8 +254,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.4,
-  "true_peak": -2.2
+  "lufs": -16.5,
+  "true_peak": -2.1
  },
  "photos": [
   {
@@ -229,5 +274,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 106.6
+ "render_s": 103.2
 }
