@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Criticism or *antisemitism?*|Let's test you.",
- "duration": 73.57,
+ "duration": 58.5,
  "audio": {
-  "lufs": -16.6,
-  "true_peak": -1.9
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/antisemite_or_critic_v2.mp4",
@@ -35,7 +35,7 @@
   }
  ],
  "transcript": {
-  "score": 0.977,
+  "score": 1.0,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -44,7 +44,7 @@
     "flag": "ok"
    },
    {
-    "line": "One. Israel's government is making a mistake in this war.",
+    "line": "Number one. Israel's government is making a mistake in this war.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -80,12 +80,12 @@
    },
    {
     "line": "Anti-Semitism. That's delegitimization.",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Five. Boycott only Israel, ignore every other conflict.",
-    "score": 0.875,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -95,7 +95,7 @@
    },
    {
     "line": "How many did you get? Comment your score.",
-    "score": 0.875,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -119,27 +119,29 @@
     "flag": "ok"
    }
   ],
-  "heard": "Criticism or anti-Semitism? Let's test you. 1. Israel's government is making a mistake in this war. 2. Criticism. Normal politics. Politics. 2. Israelis are the new Nazis. New Nazis. Anti-Semitism. That's demonization. It's demonization. 3. I oppose Israel's settlement policy. policy, criticism, a policy debate, de-debate, four. Of all 193 countries, only Israel shouldn't exist. Don't exist. Anti-Semitism. That's de-legitimization. De-legitimization. Boycott only Israel. Ignore every other conflict. Anti-Semitism. Anti-Semitism. Double standards. What many did you get? Comment your score. Criticize Israel's government all you like. Fail these three tests, and it's something else. Criticizing Israeli policy is not anti-Semitic. Israelis do it every day. Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So criticism or anti-Semitism?",
+  "heard": "Criticism or anti-Semitism? Let's test you! Number one, Israel's government is making a mistake in this war. Criticism, normal politics. Two, Israelis are the new Nazis. Anti-Semitism, that's demonization. Three, I oppose Israel's settlement policy. Criticism, a policy debate. Four, of all 193 countries, only Israel shouldn't exist. Anti-Semitism, that's delegitimization. Five. Boycott only Israel. Ignore every other conflict. Anti-Semitism. Double standards. How many did you get? Comment your score. Criticize Israel's government all you like. Fail these three tests and it's something else. Criticizing Israeli policy is not anti-Semitic. Israelis do it every day. Heard a claim about Israel. Comment, debunk with it. Got an idea? Comment, idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So, criticism or anti-Semitism?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "pass",
+  "result": "fail",
   "enforced": true,
-  "violations": [],
+  "violations": [
+   "OUTSIDE t 7.25 s: overlay \"Normal politics. Israelis say it daily.\" (box x 56 to 926, y 356 to 496) crosses the left edge 60, right edge 920, IG buttons"
+  ],
   "warnings": [],
   "file": "out/antisemite_or_critic_v2.layout.json",
   "igmask": "previews/antisemite_or_critic_v2_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 73.57,
+ "body_s": 58.51,
  "opener": null,
  "mix": {
-  "lufs": -16.6,
-  "true_peak": -1.9
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 158.9
+ "render_s": 170.7
 }
