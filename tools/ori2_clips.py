@@ -24,6 +24,7 @@ def local(name):
     if not os.path.exists(p):
         r = sh("curl", "-sSL", "--fail", "--retry", "3", "-o", p + ".part", url(SRC[name]))
         if r.returncode: raise SystemExit(f"download failed {name}")
+        if os.path.getsize(p + ".part") < 10_000_000: raise SystemExit(f"download of {name} is only {os.path.getsize(p + '.part')} bytes (Drive quota page?)")
         os.rename(p + ".part", p)
         print("downloaded", name, os.path.getsize(p), flush=True)
     return p
