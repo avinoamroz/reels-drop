@@ -14,14 +14,13 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.08,
+  "tempo": 1.04,
   "gap": 0.12,
   "maxpause": 0.18,
   "lead": 0.0
  },
  "pron": {
   "lex": {
-   "shutafim": "ʃ|u|t|ɑ|ˈ|f|iː|m",
    "bezeq": "ˈ|b|ɛ|z|ɛ|k"
   }
  },
@@ -33,16 +32,22 @@
   {
    "say": "This is Ori Broyer.",
    "screen": "*Ori Broyer*",
+   "screen_y": 1110,
+   "screen_size": 96,
    "gap": 0.15
+  },
+  {
+   "say": "An army tech geek who became one of Israel's sharpest comedians.",
+   "screen": "Army tech geek. *Comedian.*"
   },
   {
    "say": "In Israel, you know him from TV."
   },
   {
-   "say": "Beauty and the Geek. Comedy Star. Battle of the Sexes. Shutafim."
+   "say": "Beauty and the Geek. Comedy Star. Battle of the Sexes."
   },
   {
-   "say": "And his own sketch show, Ha Broyer.",
+   "say": "And his own sketch show, named after him.",
    "gap": 0.2
   },
   {
@@ -58,12 +63,20 @@
    "screen": "Made for *Israeli tech teams*"
   },
   {
+   "say": "Written around your company, your product and your people.",
+   "screen": "Written around *your company*"
+  },
+  {
    "say": "He has played for Intel, Elbit, Bezeq and Kaltura.",
    "gap": 0.2
   },
   {
    "say": "Next, we're taking him abroad. Miami and New York.",
    "screen": "Next: *Miami + New York*"
+  },
+  {
+   "say": "For Jewish communities and campuses.",
+   "screen": "Jewish communities *+ campuses*"
   },
   {
    "say": "March to April, twenty twenty-seven. We're planning it now.",
@@ -85,52 +98,44 @@
  ],
  "data": {
   "cut": 0.2,
-  "hook_y": 900,
+  "hook_y": 430,
   "photos": [
    {
-    "clip": "templates/clips/ori2/h0.mp4",
+    "clip": "templates/clips/ori2/tech.mp4",
     "at": 0.0,
-    "kb": [
-     0.385,
-     0.5,
-     1.3,
-     0.375,
-     0.5,
-     1.36
-    ],
     "credit": "ExpressX 50, English Express"
    },
    {
     "file": "templates/photos/ori_tour_en/ob_ori.jpg",
     "at": "L1",
-    "dim": 0.3,
+    "dim": 0.25,
     "kb": [
      0.5,
      0.3,
      1.0,
      0.5,
      0.28,
-     1.1
+     1.08
     ],
     "credit": "Ori Broyer, expressenglish.co.il"
    },
    {
-    "clip": "templates/clips/ori2/tv.mp4",
+    "clip": "templates/clips/ori2/comp.mp4",
     "at": "L2",
     "credit": "ExpressX 50, English Express"
    },
    {
+    "clip": "templates/clips/ori2/tv.mp4",
+    "at": "L3",
+    "credit": "ExpressX 50, English Express"
+   },
+   {
     "clip": "templates/clips/ori2/off.mp4",
-    "at": "L4:sketch",
+    "at": "L5",
     "credit": "ExpressX 50, English Express"
    },
    {
-    "clip": "templates/clips/ori2/tech.mp4",
-    "at": "L6",
-    "credit": "ExpressX 50, English Express"
-   },
-   {
-    "clip": "templates/clips/ori2/comp.mp4",
+    "clip": "templates/clips/ori2/cta.mp4",
     "at": "L7",
     "credit": "ExpressX 50, English Express"
    },
@@ -148,8 +153,20 @@
     "credit": "ExpressX 50, English Express"
    },
    {
+    "clip": "templates/clips/ori2/tech.mp4",
+    "at": "L9",
+    "ss": 2.0,
+    "credit": "ExpressX 50, English Express"
+   },
+   {
+    "clip": "templates/clips/ori2/tv.mp4",
+    "at": "L10",
+    "ss": 3.0,
+    "credit": "ExpressX 50, English Express"
+   },
+   {
     "file": "templates/photos/ori_tour_en/ob_miami.jpg",
-    "at": "L9:Miami",
+    "at": "L11:Miami",
     "dim": 0.3,
     "kb": [
      0.4,
@@ -163,7 +180,7 @@
    },
    {
     "file": "templates/photos/ori_tour_en/bz_nyc.jpg",
-    "at": "L9:York",
+    "at": "L11:York",
     "dim": 0.3,
     "kb": [
      0.5,
@@ -176,115 +193,108 @@
     "credit": "Superbass, CC BY-SA 4.0, Wikimedia Commons"
    },
    {
-    "clip": "templates/clips/ori2/cta.mp4",
-    "at": "L11",
+    "clip": "templates/clips/ori2/comp.mp4",
+    "at": "L14",
+    "ss": 1.0,
     "credit": "ExpressX 50, English Express"
    },
    {
-    "clip": "templates/clips/ori2/tv.mp4",
-    "at": "L12",
-    "ss": 2.0,
+    "clip": "templates/clips/ori2/off.mp4",
+    "at": "L15",
+    "ss": 1.5,
     "credit": "ExpressX 50, English Express"
    },
    {
-    "clip": "templates/clips/ori2/h0.mp4",
-    "at": "L13",
-    "kb": [
-     0.385,
-     0.5,
-     1.3,
-     0.385,
-     0.5,
-     1.3
-    ],
+    "clip": "templates/clips/ori2/tech.mp4",
+    "at": "L16",
     "credit": "ExpressX 50, English Express"
    }
   ],
   "lists": [
    {
-    "at": "L2",
-    "until": "L4e",
+    "at": "L3",
+    "until": "L5e",
     "title": "On Israeli TV",
     "y": 880,
     "rows": [
      {
       "text": "The Beauty and the Geek",
-      "at": "L3:Beauty"
+      "at": "L4:Beauty"
      },
      {
       "text": "Comedy Star",
-      "at": "L3:Comedy"
+      "at": "L4:Comedy"
      },
      {
       "text": "Battle of the Sexes",
-      "at": "L3:Battle"
+      "at": "L4:Battle"
      },
      {
       "text": "Shutafim",
-      "at": "L3:Shutafim."
+      "at": "L4e"
      },
      {
       "text": "His own show: *HaBroyer*",
-      "at": "L4:sketch"
+      "at": "L5:sketch"
      }
     ]
    },
    {
-    "at": "L6",
-    "until": "L6e+0.3",
+    "at": "L7",
+    "until": "L7e+0.3",
     "y": 880,
     "size": 76,
     "rows": [
      {
       "text": "Your team.",
-      "at": "L6:Your"
+      "at": "L7:Your"
      },
      {
       "text": "One hour.",
-      "at": "L6:One"
+      "at": "L7:One"
      },
      {
       "text": "*Stand-up in English.*",
-      "at": "L6:Stand"
+      "at": "L7:Stand"
      }
     ]
    },
    {
-    "at": "L8",
-    "until": "L8e+0.2",
+    "at": "L10",
+    "until": "L10e+0.2",
     "title": "He has played for",
     "y": 880,
     "rows": [
      {
       "text": "Intel",
-      "at": "L8:Intel,"
+      "at": "L10:Intel,"
      },
      {
       "text": "Elbit",
-      "at": "L8:Elbit,"
+      "at": "L10:Elbit,"
      },
      {
       "text": "Bezeq",
-      "at": "L8:Bezeq"
+      "at": "L10:Bezeq"
      },
      {
       "text": "Kaltura",
-      "at": "L8:Kaltura."
+      "at": "L10:Kaltura."
      }
     ]
    }
   ],
   "pills": [
    {
-    "at": "L10:planning",
-    "until": "L10e+0.3",
+    "at": "L13:planning",
+    "until": "L13e+0.3",
     "text": "Being planned now",
     "y": 1100,
     "size": 52
    },
    {
-    "at": "L11:Message",
-    "until": "L12e",
+    "at": "L14:Message",
+    "until": "L15e",
     "text": "expressenglish.co.il/broyer",
     "y": 1100,
     "size": 50
@@ -296,7 +306,7 @@
    "label": "expressenglish.co.il/broyer",
    "year": 2026,
    "at": "L2",
-   "until": "L11e"
+   "until": "L14e"
   }
  ],
  "cover": {
@@ -313,7 +323,6 @@
   "#Israel"
  ],
  "subs_replace": {
-  "twenty twenty-seven": "2027",
-  "Ha Broyer": "HaBroyer"
+  "twenty twenty-seven": "2027"
  }
 }
