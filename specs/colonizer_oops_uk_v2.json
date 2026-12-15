@@ -1,0 +1,843 @@
+{
+ "id": "colonizer_oops_uk_v2",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "How the Jews colonized *Australia?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "seventeen eighty-eight": "1788",
+  "Seventeen eighty-eight": "1788",
+  "eighteen fifty-eight": "1858",
+  "Eighteen fifty-eight": "1858",
+  "nineteen forty-seven": "1947",
+  "Nineteen forty-seven": "1947",
+  "nineteen twenty": "1920",
+  "Nineteen twenty": "1920",
+  "nineteen sixty-three": "1963",
+  "Nineteen sixty-three": "1963",
+  "eighteen forty-two": "1842",
+  "Eighteen forty-two": "1842",
+  "nineteen ninety-seven": "1997",
+  "Nineteen ninety-seven": "1997",
+  "three thousand": "3,000",
+  "Three thousand": "3,000",
+  "seventeen thirteen": "1713",
+  "Seventeen thirteen": "1713",
+  "eighteen thirty-three": "1833",
+  "Eighteen thirty-three": "1833",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Have you heard how the Jews colonized Australia?",
+   "gap": 0.15
+  },
+  {
+   "say": "Oh, wait. That was Britain. The First Fleet, seventeen eighty-eight.",
+   "screen": "Australia: *Britain,* 1788"
+  },
+  {
+   "say": "And what about the Jews colonizing India?",
+   "screen": "India: *the Jews?*"
+  },
+  {
+   "say": "Britain again. The British Raj, eighteen fifty-eight to nineteen forty-seven.",
+   "screen": "India: *Britain,* 1858 to 1947"
+  },
+  {
+   "say": "And Kenya? Britain, nineteen twenty to nineteen sixty-three.",
+   "screen": "Kenya: *Britain,* 1920 to 1963"
+  },
+  {
+   "say": "And Hong Kong? Britain, eighteen forty-two to nineteen ninety-seven.",
+   "screen": "Hong Kong: *Britain,* 1842 to 1997"
+  },
+  {
+   "say": "At its peak, Britain ruled about a quarter of the world's land.",
+   "screen": "About *1/4* of the world's land"
+  },
+  {
+   "say": "And today? Britain still holds Gibraltar and the Falklands.",
+   "screen": "Today: *Gibraltar* and the *Falklands*"
+  },
+  {
+   "say": "And the Jews? Zero.",
+   "gap": 0.2
+  },
+  {
+   "say": "The one place they're accused of: Judea and Samaria, the West Bank.",
+   "screen": "*Judea* and Samaria (West Bank)"
+  },
+  {
+   "say": "Named after the Kingdom of Judah, about three thousand years ago.",
+   "screen": "Judah: about *3,000 years* ago"
+  },
+  {
+   "say": "Many countries call the settlements illegal. Israel disputes it. Argue that, not history.",
+   "gap": 0.15
+  },
+  {
+   "say": "Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "until": "L13e"
+  },
+  {
+   "say": "So, one more question:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   134,
+   -27,
+   52
+  ],
+  "hook_y": 400,
+  "cams": [
+   {
+    "at": "L2-0.2",
+    "view": [
+     78,
+     22,
+     38,
+     900
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     38,
+     0.5,
+     24,
+     900
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L5-0.2",
+    "view": [
+     114.2,
+     22.3,
+     8,
+     900
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L6-0.3",
+    "view": [
+     30,
+     10,
+     330,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L7-0.2",
+    "view": [
+     -30,
+     -8,
+     140,
+     900
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     35.3,
+     31.7,
+     7.5,
+     900
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L14-0.4",
+    "view": [
+     134,
+     -27,
+     52,
+     900
+    ],
+    "dur": 0.8
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L1:wait",
+    "until": "L8",
+    "code": "AUS",
+    "color": "#E8798A",
+    "alpha": 0.9
+   },
+   {
+    "at": "L1:britain",
+    "until": "L2",
+    "code": "GBR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   },
+   {
+    "at": "L3:britain+0.00",
+    "until": "L8",
+    "code": "IND",
+    "color": "#E8798A",
+    "alpha": 0.9
+   },
+   {
+    "at": "L3:britain+0.10",
+    "until": "L8",
+    "code": "PAK",
+    "color": "#E8798A",
+    "alpha": 0.9
+   },
+   {
+    "at": "L3:britain+0.20",
+    "until": "L8",
+    "code": "BGD",
+    "color": "#E8798A",
+    "alpha": 0.9
+   },
+   {
+    "at": "L4:britain",
+    "until": "L8",
+    "code": "KEN",
+    "color": "#E8798A",
+    "alpha": 0.9
+   },
+   {
+    "at": "L5:britain",
+    "until": "L8",
+    "code": "HKG",
+    "color": "#E8798A",
+    "alpha": 0.9
+   },
+   {
+    "at": "L6:peak+0.000",
+    "until": "L8",
+    "code": "CAN",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.070",
+    "until": "L8",
+    "code": "NZL",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.105",
+    "until": "L8",
+    "code": "ZAF",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.245",
+    "until": "L8",
+    "code": "MMR",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.280",
+    "until": "L8",
+    "code": "LKA",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.315",
+    "until": "L8",
+    "code": "MYS",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.350",
+    "until": "L8",
+    "code": "SGP",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.385",
+    "until": "L8",
+    "code": "BRN",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.420",
+    "until": "L8",
+    "code": "PNG",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.455",
+    "until": "L8",
+    "code": "FJI",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.490",
+    "until": "L8",
+    "code": "EGY",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.525",
+    "until": "L8",
+    "code": "SDN",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.595",
+    "until": "L8",
+    "code": "UGA",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.630",
+    "until": "L8",
+    "code": "TZA",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.665",
+    "until": "L8",
+    "code": "ZMB",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.700",
+    "until": "L8",
+    "code": "ZWE",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.735",
+    "until": "L8",
+    "code": "MWI",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.770",
+    "until": "L8",
+    "code": "BWA",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.805",
+    "until": "L8",
+    "code": "LSO",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.840",
+    "until": "L8",
+    "code": "SWZ",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.875",
+    "until": "L8",
+    "code": "NAM",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.910",
+    "until": "L8",
+    "code": "NGA",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.945",
+    "until": "L8",
+    "code": "GHA",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+0.980",
+    "until": "L8",
+    "code": "SLE",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.015",
+    "until": "L8",
+    "code": "GMB",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.050",
+    "until": "L8",
+    "code": "IRQ",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.085",
+    "until": "L8",
+    "code": "JOR",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.120",
+    "until": "L8",
+    "code": "KWT",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.155",
+    "until": "L8",
+    "code": "ARE",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.190",
+    "until": "L8",
+    "code": "QAT",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.225",
+    "until": "L8",
+    "code": "BHR",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.260",
+    "until": "L8",
+    "code": "CYP",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.295",
+    "until": "L8",
+    "code": "MLT",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.330",
+    "until": "L8",
+    "code": "GUY",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.365",
+    "until": "L8",
+    "code": "BLZ",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.400",
+    "until": "L8",
+    "code": "JAM",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.435",
+    "until": "L8",
+    "code": "TTO",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.470",
+    "until": "L8",
+    "code": "BHS",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.505",
+    "until": "L8",
+    "code": "IRL",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak+1.540",
+    "until": "L8",
+    "code": "FLK",
+    "color": "#E8798A",
+    "alpha": 0.9,
+    "flash_s": 0
+   },
+   {
+    "at": "L6:peak",
+    "until": "L8",
+    "code": "GBR",
+    "color": "#45A4DD",
+    "alpha": 0.85
+   }
+  ],
+  "pins": [
+   {
+    "at": "L1+0.2",
+    "until": "L2",
+    "lon": 151.2,
+    "lat": -33.87,
+    "label": "Sydney 1788",
+    "color": "yellow"
+   },
+   {
+    "at": "L3+0.2",
+    "until": "L4",
+    "lon": 77.21,
+    "lat": 28.61,
+    "label": "Delhi",
+    "color": "yellow"
+   },
+   {
+    "at": "L4+0.2",
+    "until": "L5",
+    "lon": 36.82,
+    "lat": -1.29,
+    "label": "Nairobi",
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.2",
+    "until": "L6",
+    "lon": 114.17,
+    "lat": 22.3,
+    "label": "Hong Kong",
+    "color": "yellow"
+   },
+   {
+    "at": "L7:gibraltar",
+    "until": "L8",
+    "lon": -5.35,
+    "lat": 36.14,
+    "label": "Gibraltar 1713",
+    "color": "yellow"
+   },
+   {
+    "at": "L7:falklands",
+    "until": "L8",
+    "lon": -57.85,
+    "lat": -51.7,
+    "label": "Falklands 1833",
+    "color": "yellow"
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/colonize_p2/firstfleet.jpg",
+    "at": "L1:fleet",
+    "until": "L1e",
+    "credit": "First Fleet, Port Jackson (1888), public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonize_p2/kolkata.jpg",
+    "at": "L3:raj",
+    "until": "L3e",
+    "credit": "Kolkata: DeepanjanGhosh, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/colonizer_oops_uk_v2/stanley.jpg",
+    "at": "L7:falklands+0.5",
+    "until": "L7e+0.1",
+    "credit": "Stanley, Falklands: HaSt, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/s3000_talk15_r2/s3t_teldan.jpg",
+    "at": "L10:kingdom",
+    "until": "L10e",
+    "credit": "Tel Dan Stele: Liadmalone, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.3
+   }
+  ],
+  "names": [
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Gaza",
+    "lon": 34.2,
+    "lat": 31.35,
+    "size": 40,
+    "dx": -60
+   },
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Judea and Samaria (West Bank)",
+    "lon": 35.25,
+    "lat": 32.0,
+    "size": 40,
+    "dx": 120
+   },
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 46
+   },
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.6,
+    "size": 42
+   },
+   {
+    "at": "L9+1.0",
+    "until": "L11",
+    "text": "Mediterranean Sea",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "big": [
+   {
+    "at": "L8:zero",
+    "until": "L9-0.1",
+    "value": 0,
+    "from": 0,
+    "prefix": "Jews: ",
+    "sub": "places the Jews colonized",
+    "y": 900
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L12:debunk",
+    "until": "L12e",
+    "text": "*DEBUNK*",
+    "y": 720,
+    "size": 120
+   },
+   {
+    "at": "L12:idea",
+    "until": "L12e",
+    "text": "*IDEA*",
+    "y": 960,
+    "size": 120
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L14",
+     "END"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Britannica, First Fleet (1788)",
+   "year": 2024,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Britannica, British Raj (1858 to 1947)",
+   "year": 2024,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Britannica, Kenya Colony (1920 to 1963)",
+   "year": 2024,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Britannica, Hong Kong (1842 to 1997)",
+   "year": 2024,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Britannica; Royal Museums Greenwich (peak 1919 to 1920)",
+   "year": 2024,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Treaty of Utrecht 1713; Falklands Govt (1833)",
+   "year": 2025,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
+   "year": 2024,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "ICJ advisory opinion 2024; Israel MFA",
+   "year": 2024,
+   "at": "L11",
+   "until": "L11e"
+  }
+ ],
+ "end": {
+  "at": "L11",
+  "until": "L11e+0.1",
+  "balance": "Argue the *settlements,* not history.",
+  "y": 900
+ },
+ "cover": {
+  "t": 4.0,
+  "big": "1/4",
+  "text": "Jews colonized|*a quarter* of the world?"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Britain",
+  "#Colonialism"
+ ],
+ "caption_en": "Have you heard how the Jews colonized Australia? 🌏\n\n• Australia: Britain. The First Fleet landed in 1788.\n• India: Britain. The British Raj, 1858 to 1947.\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• Kenya: British colony, 1920 to 1963.\n• Hong Kong: Britain, 1842 to 1997.\n• At its peak (1919 to 1920), Britain's empire covered about a quarter of the world's land.\n• And today? Britain still holds Gibraltar (since the Treaty of Utrecht, 1713) and the Falklands (since 1833). Fair to say: in both, residents voted to stay British.\n• And the land itself? Britain ruled it under the Mandate, 1920 to 1948.\n\nJews: 0.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE).\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about Britain as a state and its empire, never about a people.\n\nHeard a claim about Israel? Comment DEBUNK with it. Got an idea? Comment IDEA. I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nשמעתם איך היהודים כבשו את אוסטרליה? אוסטרליה: בריטניה, 1788. הודו: 1858 עד 1947. קניה: 1920 עד 1963. הונג קונג: 1842 עד 1997. בשיאה, האימפריה הבריטית שלטה בכרבע מהיבשה בעולם, ועד היום בריטניה מחזיקה בגיברלטר ובאיי פוקלנד.\nהיהודים: 0.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון (הגדה המערבית), שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSources: Britannica (First Fleet, British Raj, Kenya, Hong Kong, British Empire, Mandate for Palestine, Judah); Royal Museums Greenwich (size of the British Empire); Treaty of Utrecht (1713); Falkland Islands Government; ICJ (2024).\nPhotos: E. Le Bihan (public domain); DeepanjanGhosh, HaSt, Liadmalone (CC BY-SA 4.0), Wikimedia Commons.\nMade with AI tools.\n\n#Israel #Britain #Colonialism"
+}

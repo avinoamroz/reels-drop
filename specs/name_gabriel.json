@@ -1,0 +1,264 @@
+{
+ "id": "name_gabriel",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Gabriel?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.12,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Daniel chapter eight verse sixteen": "Daniel 8:16",
+  "two thousand": "2,000"
+ },
+ "lines": [
+  {
+   "say": "Is your name Gabriel?",
+   "gap": 0.2
+  },
+  {
+   "say": "Your name is Hebrew. And it's about strength.",
+   "screen": "Your name is *Hebrew*",
+   "at": "L1:hebrew",
+   "until": "L2"
+  },
+  {
+   "say": "Gever means a strong man. El means God.",
+   "screen": "What *Gabriel* means",
+   "until": "L4"
+  },
+  {
+   "say": "Strong man of God.",
+   "gap": 0.25
+  },
+  {
+   "say": "It first appears in the Hebrew Bible. Daniel chapter eight verse sixteen.",
+   "screen": "In the *Hebrew Bible*",
+   "until": "L5"
+  },
+  {
+   "say": "Then it travelled the world. Gabriele. Gabrielle. Gavriil.",
+   "screen": "Then it *travelled*",
+   "until": "L6"
+  },
+  {
+   "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+   "screen": "Born in *Hebrew,* ancient Israel's language",
+   "until": "L7"
+  },
+  {
+   "say": "Not a Gabriel? Tag one.",
+   "gap": 0.2
+  },
+  {
+   "say": "Follow for your name next.",
+   "gap": 0.15
+  },
+  {
+   "say": "So, tell me:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "name": "Gabriel",
+  "he": "גבריאל",
+  "tr": "Gavri'el",
+  "word_parts": [
+   [
+    "גבר",
+    0
+   ],
+   [
+    "י",
+    0
+   ],
+   [
+    "אל",
+    1
+   ]
+  ],
+  "parts": {
+   "at": "L2-0.1",
+   "until": "L4",
+   "rows": [
+    {
+     "he": "גבר",
+     "tr": "Gever",
+     "en": "strong man",
+     "at": "L2:gever"
+    },
+    {
+     "he": "אל",
+     "tr": "El",
+     "en": "God",
+     "at": "L2:el"
+    }
+   ]
+  },
+  "meaning": {
+   "at": "L3",
+   "until": "L4-0.05",
+   "text": "Strong man of God"
+  },
+  "verse": {
+   "at": "L4:bible",
+   "until": "L5-0.05",
+   "ref": "Daniel 8:16",
+   "sub": "Gabriel explains a vision"
+  },
+  "versions": {
+   "at": "L5",
+   "until": "L6-0.05",
+   "items": [
+    {
+     "flag": "IT",
+     "name": "Gabriele",
+     "lang": "Italian",
+     "at": "L5:gabriele"
+    },
+    {
+     "flag": "FR",
+     "name": "Gabrielle",
+     "lang": "French, female",
+     "at": "L5:gabrielle"
+    },
+    {
+     "flag": "RU",
+     "name": "Gavriil",
+     "lang": "Russian",
+     "at": "L5:gavriil"
+    },
+    {
+     "flag": "HU",
+     "name": "Gábor",
+     "lang": "Hungarian"
+    },
+    {
+     "flag": "NL",
+     "name": "Gabriël",
+     "lang": "Dutch"
+    },
+    {
+     "flag": "IL",
+     "name": "Gavriel",
+     "lang": "Hebrew"
+    }
+   ]
+  },
+  "age": {
+   "at": "L6:over",
+   "until": "L7-0.05",
+   "value": 2000,
+   "from": 0,
+   "suffix": "+",
+   "sub": "years old"
+  },
+  "tag": {
+   "at": "L7",
+   "until": "L8-0.05",
+   "top": "Not a Gabriel?",
+   "big": "Tag a Gabriel",
+   "emoji": "👇"
+  },
+  "follow": {
+   "at": "L8",
+   "until": "L9-0.05",
+   "text": "Follow *@noamroz__*",
+   "sub": "for your name next"
+  },
+  "photos": [
+   {
+    "file": "photos/hn_isaiah.jpg",
+    "at": "L4",
+    "until": "L5",
+    "credit": "Great Isaiah Scroll, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "templates/photos/hebrew_names_no1/hn_gabriel.jpg",
+    "at": "L5",
+    "until": "L6",
+    "credit": "Fra Angelico, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_qumran.jpg",
+    "at": "L6",
+    "until": "L7",
+    "credit": "Qumran caves: James Emery, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   }
+  ],
+  "hook_back": "L9"
+ },
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "Daniel 8:16, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L6",
+   "until": "L6e"
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "text": "Is your name|*Gabriel?*",
+  "label": "Your name might be Hebrew"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "caption_en": "Is your name Gabriel? Tag one 👇\n\nYour name is Hebrew: גבריאל (Gavri'el).\nGever (a strong man) + El (God) = \"strong man of God\" (Brown-Driver-Briggs: \"man of God\"; Behind the Name: \"God is my strong man\").\n\nIt first appears in the Hebrew Bible in Daniel 8:16, where Gabriel explains Daniel's vision (and again in Daniel 9:21).\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Gabriele (Italian), Gabrielle (French, female), Gavriil (Russian), Gábor (Hungarian), Gabriël (Dutch), Gavriel (Hebrew).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Gabriel? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Gabriel.\n\nהשם גבריאל הוא שם עברי. גבר + אל = \"גבר של אלוהים\" (או: \"אלוהים הוא הגיבור שלי\").\nמופיע לראשונה בתנ\"ך בספר דניאל, פרק ח' פסוק ט\"ז.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (Daniel 8:16); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Great Isaiah Scroll (Dead Sea Scrolls), public domain; Fra Angelico, The Annunciation (c. 1426), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel"
+}

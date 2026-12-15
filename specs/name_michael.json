@@ -1,0 +1,272 @@
+{
+ "id": "name_michael",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Michael?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.12,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Numbers chapter thirteen verse thirteen": "Numbers 13:13",
+  "two thousand": "2,000",
+  "Mi means": "Mi means",
+  "Kha means": "Kha means"
+ },
+ "lines": [
+  {
+   "say": "Is your name Michael?",
+   "gap": 0.2
+  },
+  {
+   "say": "Your name is Hebrew. And it's a question.",
+   "screen": "Your name is *Hebrew*",
+   "at": "L1:hebrew",
+   "until": "L2"
+  },
+  {
+   "say": "Mi means who. Kha means like. El means God.",
+   "screen": "What *Michael* means",
+   "until": "L4"
+  },
+  {
+   "say": "Who is like God?",
+   "gap": 0.25
+  },
+  {
+   "say": "It first appears in the Hebrew Bible. Numbers chapter thirteen verse thirteen.",
+   "screen": "In the *Hebrew Bible*",
+   "until": "L5"
+  },
+  {
+   "say": "Then it travelled the world. Miguel. Michel. Mikhail.",
+   "screen": "Then it *travelled*",
+   "until": "L6"
+  },
+  {
+   "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+   "screen": "Born in *Hebrew,* ancient Israel's language",
+   "until": "L7"
+  },
+  {
+   "say": "Not a Michael? Tag one.",
+   "gap": 0.2
+  },
+  {
+   "say": "Follow for your name next.",
+   "gap": 0.15
+  },
+  {
+   "say": "So, tell me:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "name": "Michael",
+  "he": "מיכאל",
+  "tr": "Mikha'el",
+  "word_parts": [
+   [
+    "מי",
+    0
+   ],
+   [
+    "כ",
+    1
+   ],
+   [
+    "אל",
+    2
+   ]
+  ],
+  "parts": {
+   "at": "L2-0.1",
+   "until": "L4",
+   "rows": [
+    {
+     "he": "מי",
+     "tr": "Mi",
+     "en": "who",
+     "at": "L2:mi"
+    },
+    {
+     "he": "כ",
+     "tr": "kha",
+     "en": "like",
+     "at": "L2:kha"
+    },
+    {
+     "he": "אל",
+     "tr": "El",
+     "en": "God",
+     "at": "L2:el"
+    }
+   ]
+  },
+  "meaning": {
+   "at": "L3",
+   "until": "L4-0.05",
+   "text": "Who is like God?"
+  },
+  "verse": {
+   "at": "L4:bible",
+   "until": "L5-0.05",
+   "ref": "Numbers 13:13",
+   "sub": "Sethur, son of Michael"
+  },
+  "versions": {
+   "at": "L5",
+   "until": "L6-0.05",
+   "items": [
+    {
+     "flag": "ES",
+     "name": "Miguel",
+     "lang": "Spanish",
+     "at": "L5:miguel"
+    },
+    {
+     "flag": "FR",
+     "name": "Michel",
+     "lang": "French",
+     "at": "L5:michel"
+    },
+    {
+     "flag": "RU",
+     "name": "Mikhail",
+     "lang": "Russian",
+     "at": "L5:mikhail"
+    },
+    {
+     "flag": "SE",
+     "name": "Mikael",
+     "lang": "Swedish"
+    },
+    {
+     "flag": "IT",
+     "name": "Michele",
+     "lang": "Italian"
+    },
+    {
+     "flag": "PL",
+     "name": "Michał",
+     "lang": "Polish"
+    }
+   ]
+  },
+  "age": {
+   "at": "L6:over",
+   "until": "L7-0.05",
+   "value": 2000,
+   "from": 0,
+   "suffix": "+",
+   "sub": "years old"
+  },
+  "tag": {
+   "at": "L7",
+   "until": "L8-0.05",
+   "top": "Not a Michael?",
+   "big": "Tag a Michael",
+   "emoji": "👇"
+  },
+  "follow": {
+   "at": "L8",
+   "until": "L9-0.05",
+   "text": "Follow *@noamroz__*",
+   "sub": "for your name next"
+  },
+  "photos": [
+   {
+    "file": "photos/fD_aleppo.jpg",
+    "at": "L4",
+    "until": "L5",
+    "credit": "Aleppo Codex, c. 930, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_michael.jpg",
+    "at": "L5",
+    "until": "L6",
+    "credit": "Guido Reni, St Michael, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_qumran.jpg",
+    "at": "L6",
+    "until": "L7",
+    "credit": "Qumran caves: James Emery, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   }
+  ],
+  "hook_back": "L9"
+ },
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "Numbers 13:13, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L6",
+   "until": "L6e"
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "text": "Is your name|*Michael?*",
+  "label": "Your name might be Hebrew"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "caption_en": "Is your name Michael? Tag one 👇\n\nYour name is Hebrew: מיכאל (Mikha'el).\nMi (who) + kha (like) + El (God) = \"Who is like God?\".\n\nIt first appears in the Hebrew Bible in Numbers 13:13: Sethur, son of Michael, from the tribe of Asher.\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Miguel (Spanish), Michel (French), Mikhail (Russian), Mikael (Swedish), Michele (Italian), Michał (Polish).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Michael? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Michael.\n\nהשם מיכאל הוא שם עברי. מי + כ + אל = \"מי כמו אלוהים?\".\nמופיע לראשונה בתנ\"ך בספר במדבר, פרק י\"ג פסוק י\"ג: סְתוּר בֶּן מִיכָאֵל.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (Numbers 13:13); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Guido Reni, Archangel Michael (c. 1635), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel"
+}
