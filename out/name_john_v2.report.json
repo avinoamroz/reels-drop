@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*John?*",
- "duration": 34.47,
+ "duration": 34.13,
  "audio": {
-  "lufs": -16.7,
-  "true_peak": -2.1
+  "lufs": -16.4,
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/name_john_v2.mp4",
@@ -31,29 +31,29 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L8e"
   },
   {
    "label": "2 Kings 25:23, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L9",
+   "until": "L9e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L10",
+   "until": "L11e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L12",
+   "until": "L12e"
   }
  ],
  "transcript": {
-  "score": 0.964,
+  "score": 0.977,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
@@ -78,7 +78,7 @@
     "line": "יוֹחָנָן.",
     "lang": "he",
     "nikud": true,
-    "heard": "יוחנן",
+    "heard": "יוחנן.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -93,18 +93,45 @@
     "misread": []
    },
    {
-    "line": "יוֹ, חָנַן.",
+    "line": "יוֹ.",
     "lang": "he",
     "nikud": true,
-    "heard": "יואו! חנן!",
-    "score": 0.5,
+    "heard": "לא.",
+    "score": 0.0,
     "flag": "MISS",
     "misread": [
      {
       "said": "יו",
-      "heard": "יואו"
+      "heard": "לא"
      }
     ]
+   },
+   {
+    "line": "God.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "God.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "חָנַן.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "חנן",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Was gracious.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "was gracious.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "God is gracious.",
@@ -133,21 +160,16 @@
     "line": "Then it travelled the world.",
     "lang": "en",
     "nikud": null,
-    "heard": "Then it traveled the world.",
-    "score": 0.8,
+    "heard": "Then it travelled the world.",
+    "score": 1.0,
     "flag": "ok",
-    "misread": [
-     {
-      "said": "travelled",
-      "heard": "traveled"
-     }
-    ]
+    "misread": []
    },
    {
     "line": "Spain. France. Russia. Italy. Ireland. Germany. Portugal. The Netherlands. Greece. Hungary. The Arab world.",
     "lang": "en",
     "nikud": null,
-    "heard": "Spain France Russia Italy Ireland Germany Portugal The Netherlands Greece Hungary The Arab world",
+    "heard": "Spain. France. Russia. Italy. Ireland. Germany. Portugal. The Netherlands. Greece. Hungary. The Arab World.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -156,7 +178,7 @@
     "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
     "lang": "en",
     "nikud": null,
-    "heard": "Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "heard": "Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -165,7 +187,7 @@
     "line": "Not a John? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not a John, tag one.",
+    "heard": "Not a John. Tag 1.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -183,7 +205,7 @@
     "line": "So, tell me:",
     "lang": "en",
     "nikud": null,
-    "heard": "So tell me.",
+    "heard": "So, tell me.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -192,18 +214,13 @@
   "misread": [
    {
     "said": "יו",
-    "heard": "יואו",
+    "heard": "לא",
     "line": 4
    },
    {
     "said": "second",
     "heard": "two",
-    "line": 6
-   },
-   {
-    "said": "travelled",
-    "heard": "traveled",
-    "line": 7
+    "line": 9
    }
   ],
   "expected": "spec lines, each heard in its own language"
@@ -219,8 +236,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.7,
-  "true_peak": -2.1
+  "lufs": -16.4,
+  "true_peak": -1.7
  },
  "photos": [
   {
@@ -239,5 +256,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 130.0
+ "render_s": 107.5
 }
