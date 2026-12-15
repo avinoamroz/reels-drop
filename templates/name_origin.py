@@ -126,7 +126,7 @@ def run(S):
     def en_name(cv, t, a, out_u):
         """the English name, letter by letter; out_u 0..1 drops the letters away left to right"""
         sz = NSZ
-        while cv.tw(EN, sz) > SAFE["w"] - 20 and sz > 80: sz -= 4
+        while cv.tw(EN, sz) > SAFE["w"] - 120 and sz > 80: sz -= 4      # room for the letters to tilt as they fall
         x = CX - cv.tw(EN, sz) / 2; n = len(EN)
         with LAY.group("name"):
             for k, ch in enumerate(EN):
