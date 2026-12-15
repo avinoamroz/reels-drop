@@ -1,0 +1,178 @@
+{
+ "id": "ori_israel_tour_v2",
+ "account": "noamroz__",
+ "template": "clip_story",
+ "hook": "An Israeli comedian.|*In English.*",
+ "duration": 37.67,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/ori_israel_tour_v2.mp4",
+  "cover": "covers/ori_israel_tour_v2_cover.jpg",
+  "preview": "previews/ori_israel_tour_v2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/ori_israel_tour_v2_0.jpg",
+  "1": "out/frames/ori_israel_tour_v2_1.jpg",
+  "3": "out/frames/ori_israel_tour_v2_3.jpg",
+  "last": "out/frames/ori_israel_tour_v2_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#OriBroyer",
+  "#StandUpComedy",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "expressenglish.co.il/broyer",
+   "year": 2026,
+   "at": "L2",
+   "until": "L11e"
+  }
+ ],
+ "transcript": {
+  "score": 0.925,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "An Israeli comedian. In English.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This is Ori Broyer.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "In Israel, you know him from TV.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Beauty and the Geek. Comedy Star. Battle of the Sexes. Shutafim.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "And his own sketch show, Ha Broyer.",
+    "score": 0.714,
+    "flag": "MISS"
+   },
+   {
+    "line": "Now he brings his show to your company.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Your team. One hour. Stand-up in English.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Made for Israeli tech teams, all-hands, offsites, and guests from abroad.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "He has played for Intel, Elbit, Bezeq and Kaltura.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Next, we're taking him abroad. Miami and New York.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "March to April, twenty twenty-seven. We're planning it now.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Want Ori at your company, or in your community abroad? Message us.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Here's how it sounds.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "an Israeli comedian, in English. This is Ori Breuer. In Israel, you know him for TV. Beauty and the Geek, Comedy Star, Battle of the Sexes, shoot a theme, and his own sketch show, Habreuer. Now he brings his show to your company, Your Team, One Hour, Stand Up in English. Made for Israeli tech teams, all hands, off-sites, and guests from abroad. He has played for Intel, Elbit, Bezek, and Kaltura. Next, we're taking him abroad, Miami and New York. March to April, 2027, we're planning it now. Want Ori at your company or in your community abroad? Message us. If you love Israeli facts, follow Noam Raz for more. Here's how it sounds.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/ori_israel_tour_v2.layout.json",
+  "igmask": "previews/ori_israel_tour_v2_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "templates/clips/ori2/h0.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/ob_ori.jpg",
+   "credit": "Ori Broyer, expressenglish.co.il"
+  },
+  {
+   "file": "templates/clips/ori2/tv.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/clips/ori2/off.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/clips/ori2/tech.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/clips/ori2/comp.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/clips/ori2/w2.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/ob_miami.jpg",
+   "credit": "Dori, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/ori_tour_en/bz_nyc.jpg",
+   "credit": "Superbass, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/clips/ori2/cta.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/clips/ori2/tv.mp4",
+   "credit": "ExpressX 50, English Express"
+  },
+  {
+   "file": "templates/clips/ori2/h0.mp4",
+   "credit": "ExpressX 50, English Express"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 107.8
+}
