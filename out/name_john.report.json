@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*John?*",
- "duration": 24.73,
+ "duration": 25.37,
  "audio": {
-  "lufs": -16.3,
-  "true_peak": -1.9
+  "lufs": -16.1,
+  "true_peak": -1.5
  },
  "outputs": {
   "mp4": "out/name_john.mp4",
@@ -53,13 +53,13 @@
   }
  ],
  "transcript": {
-  "score": 0.951,
+  "score": 0.988,
   "model": "faster-whisper small.en",
   "lines": [
    {
     "line": "Is your name John?",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Your name is Hebrew. And it hides God's name.",
@@ -77,8 +77,8 @@
     "flag": "ok"
    },
    {
-    "line": "It first appears in the Hebrew Bible. Second Kings chapter twenty-five verse twenty-three.",
-    "score": 0.867,
+    "line": "First seen in the Hebrew Bible. Second Kings chapter twenty-five verse twenty-three.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -107,7 +107,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Your name is John, your name is Hebrew, and it hides God's name. Yo is short for God's name. Hanan means gracious, God is gracious. It first appears in the Hebrew Bible, 2 Kings 25, verse 23. Then it traveled the world. Juan, Jean, Giovanni, Ivan, Hans. Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel. Not a John? Tag 1? Follow for your name next. So, tell me.",
+  "heard": "is your name John. Your name is Hebrew, and it hides God's name. Yo is short for God's name. Hanan means gracious. God is gracious. First seen in the Hebrew Bible, second Kings chapter 25 verse 23. Then it traveled the world. Juan, Jean, Giovanni, Ivan, Hans. Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel. Not a John, tag one. Follow for your name next. So tell me.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -121,8 +121,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.4,
-  "true_peak": -1.9
+  "lufs": -16.1,
+  "true_peak": -1.5
  },
  "photos": [
   {
@@ -141,5 +141,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 77.3
+ "render_s": 81.1
 }
