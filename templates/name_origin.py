@@ -95,7 +95,8 @@ def run(S):
     VS = D.get("verse") or {}; VS_T0 = A(VS.get("at"), T.END); VS_T1 = A(VS.get("until"), T.END)
     VR = D.get("versions") or {}; VR_T0 = A(VR.get("at"), T.END); VR_T1 = A(VR.get("until"), T.END)
     ITEMS = []
-    for k, it in enumerate(VR.get("items", [])[:6]):
+    VMAP = bool(VR.get("map"))                      # v2 (Noam 15 Dec): world map, countries light up one by one, one big card at a time
+    for k, it in enumerate(VR.get("items", [])[:12 if VMAP else 6]):
         t_ = A(it["at"]) if it.get("at") is not None else (ITEMS[-1]["t0"] + 0.18 if ITEMS else VR_T0 + 0.3)
         ITEMS.append(dict(it, t0=t_))
     AG = D.get("age") or {}; AG_T0 = A(AG.get("at"), T.END); AG_T1 = A(AG.get("until"), T.END)
@@ -111,8 +112,31 @@ def run(S):
     NAVY = np.array([97, 50, 22], np.float32)
     EN = D["name"].upper()
 
+    MR = MapR() if VMAP else None; MV = VR.get("view", [25.0, 30.0, 3.3, 720.0]); _mc = {}
+    def map_bg(lit):
+        k = tuple(lit)
+        if k not in _mc:
+            if len(_mc) > 14: _mc.clear()
+            lon, lat, kk, sy = MV
+            img, M = MR.render(MR.view(lon, lat, kk, 1.0, sy), H, hi=[c for c in lit], hi_a={c: 0.92 for c in lit}, hi_c={c: SKY for c in lit})
+            _mc[k] = (img.astype(np.float32), M)
+        return _mc[k]
+
     def base_at(t):
         out = bars_moving_bg(t, 14.0)
+        if VMAP:
+            ma_ = win(t, VR_T0 - 0.3, VR_T1 + 0.3, 0.3, 0.3)
+            if ma_ > 0.001:
+                lit = [it["code"] for it in ITEMS if it.get("code") and t >= it["t0"]]
+                img, M = map_bg(lit)
+                lay = img * VIG
+                for it in ITEMS:                                   # yellow pin pulse where each version lives
+                    if it.get("lon") is None or t < it["t0"]: continue
+                    x, y = geo2px(M, it["lon"], it["lat"]); u = min(1.0, (t - it["t0"]) / 0.4)
+                    r = 9 + 10 * (1 - u) * (t - it["t0"] < 0.4)
+                    cv2.circle(lay, (int(x), int(y)), int(r + 4), (20, 23, 11), -1, cv2.LINE_AA)
+                    cv2.circle(lay, (int(x), int(y)), int(r), (63, 210, 255), -1, cv2.LINE_AA)
+                out = out * (1 - ma_) + lay * ma_
         for p in P:
             a = win(t, p["t0"] - XF, p["t1"] + XF, XF, XF)
             if a <= 0.001: continue
@@ -204,7 +228,22 @@ def run(S):
                 if VS.get("sub"): cv.text(VS["sub"], CX, y + 85, 56, WHITE, va, maxw=780)
         # ---- versions chips
         ca_all = win2(t, VR_T0, VR_T1)
-        if ca_all > 0.01:
+        if ca_all > 0.01 and VMAP:                                  # one big card at a time, low in the visual zone
+            cur = [k for k, it in enumerate(ITEMS) if t >= it["t0"] - 0.05]
+            if cur:
+                k = cur[-1]; it = ITEMS[k]; u = seg(t, it["t0"] - 0.05, it["t0"] + 0.25, lambda x: x)
+                ca = ca_all; s_ = 0.9 + 0.1 * back_(u); cy = 1075; cx_ = CX
+                c = cv.c; c.save(); c.translate(cx_, cy); c.scale(s_, s_); c.translate(-cx_, -cy)
+                cv.rrect(60, cy - 150, 860, 300, 34, INK, 0.95 * ca, stroke=YEL, lw=3, sa=0.9 * ca)
+                if it.get("flag"): WG.flag(cv, it["flag"], 170, cy - 20, 120, ca)
+                elif it.get("emo"): WG.emo(cv, it["emo"], 170, cy - 20, 110, ca)
+                with LAY.role("version"):
+                    cv.text(it["name"], 590, cy - 62, 92, WHITE, ca, maxw=600, shadow=False)
+                    if it.get("native"): cv.text(it["native"], 590, cy + 30, 60, SKY, ca, bold=False, maxw=600, shadow=False)
+                    if it.get("lang"): cv.text(it["lang"], 590, cy + 100, 40, SOFT, ca, bold=False, maxw=600, shadow=False)
+                    cv.text(f"{k + 1} / {len(ITEMS)}", 170, cy + 100, 40, YEL, ca, maxw=200, shadow=False)
+                c.restore()
+        elif ca_all > 0.01:
             for k, it in enumerate(ITEMS):
                 u = seg(t, it["t0"], it["t0"] + 0.35, lambda x: x)
                 if u <= 0: continue

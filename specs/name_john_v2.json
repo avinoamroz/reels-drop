@@ -1,0 +1,352 @@
+{
+ "id": "name_john_v2",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*John?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.0,
+  "gap": 0.2,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Second Kings chapter twenty-five verse twenty-three": "2 Kings 25:23",
+  "two thousand": "2,000"
+ },
+ "lines": [
+  {
+   "say": "Is your name John?",
+   "gap": 0.25
+  },
+  {
+   "say": "Your name is Hebrew.",
+   "screen": "Your name is *Hebrew*",
+   "at": "L1:hebrew",
+   "until": "L4",
+   "gap": 0.2
+  },
+  {
+   "say": "יוֹחָנָן.",
+   "lang": "he",
+   "gap": 0.25
+  },
+  {
+   "say": "And it hides God's name.",
+   "gap": 0.25
+  },
+  {
+   "say": "יוֹ, חָנַן.",
+   "lang": "he",
+   "screen": "What *John* means",
+   "until": "L6",
+   "gap": 0.3
+  },
+  {
+   "say": "God is gracious.",
+   "gap": 0.3
+  },
+  {
+   "say": "First seen in the Hebrew Bible. Second Kings chapter twenty-five verse twenty-three.",
+   "screen": "In the *Hebrew Bible*",
+   "until": "L7",
+   "gap": 0.25
+  },
+  {
+   "say": "Then it travelled the world.",
+   "screen": "Then it *travelled*",
+   "until": "L9",
+   "gap": 0.2
+  },
+  {
+   "say": "Spain. France. Russia. Italy. Ireland. Germany. Portugal. The Netherlands. Greece. Hungary. The Arab world.",
+   "gap": 0.3
+  },
+  {
+   "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+   "screen": "Born in *Hebrew,* ancient Israel's language",
+   "until": "L10",
+   "gap": 0.3
+  },
+  {
+   "say": "Not a John? Tag one.",
+   "gap": 0.25
+  },
+  {
+   "say": "Follow for your name next.",
+   "gap": 0.2
+  },
+  {
+   "say": "So, tell me:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "name": "John",
+  "he": "יוחנן",
+  "tr": "Yochanan",
+  "word_parts": [
+   [
+    "יו",
+    0
+   ],
+   [
+    "חנן",
+    1
+   ]
+  ],
+  "parts": {
+   "at": "L4-0.15",
+   "until": "L6",
+   "rows": [
+    {
+     "he": "יו",
+     "tr": "Yo",
+     "en": "God",
+     "at": "L4:יו"
+    },
+    {
+     "he": "חנן",
+     "tr": "khanan",
+     "en": "gracious",
+     "at": "L4:חנן"
+    }
+   ]
+  },
+  "meaning": {
+   "at": "L5",
+   "until": "L6-0.05",
+   "text": "God is gracious"
+  },
+  "verse": {
+   "at": "L6:bible",
+   "until": "L7-0.05",
+   "ref": "2 Kings 25:23",
+   "sub": "Johanan, son of Kareah"
+  },
+  "versions": {
+   "map": true,
+   "at": "L8-0.1",
+   "until": "L9-0.05",
+   "items": [
+    {
+     "name": "Juan",
+     "lang": "Spanish",
+     "code": "ESP",
+     "lon": -3.7,
+     "lat": 40.4,
+     "at": "L8:spain",
+     "flag": "ES"
+    },
+    {
+     "name": "Jean",
+     "lang": "French",
+     "code": "FRA",
+     "lon": 2.3,
+     "lat": 46.6,
+     "at": "L8:france",
+     "flag": "FR"
+    },
+    {
+     "name": "Ivan",
+     "lang": "Russian",
+     "code": "RUS",
+     "lon": 37.6,
+     "lat": 55.7,
+     "at": "L8:russia",
+     "native": "Иван",
+     "flag": "RU"
+    },
+    {
+     "name": "Giovanni",
+     "lang": "Italian",
+     "code": "ITA",
+     "lon": 12.5,
+     "lat": 41.9,
+     "at": "L8:italy",
+     "flag": "IT"
+    },
+    {
+     "name": "Seán",
+     "lang": "Irish",
+     "code": "IRL",
+     "lon": -6.3,
+     "lat": 53.3,
+     "at": "L8:ireland",
+     "flag": "IE"
+    },
+    {
+     "name": "Hans",
+     "lang": "German",
+     "code": "DEU",
+     "lon": 10.4,
+     "lat": 51.2,
+     "at": "L8:germany",
+     "flag": "DE"
+    },
+    {
+     "name": "João",
+     "lang": "Portuguese",
+     "code": "PRT",
+     "lon": -9.1,
+     "lat": 38.7,
+     "at": "L8:portugal",
+     "flag": "PT"
+    },
+    {
+     "name": "Jan",
+     "lang": "Dutch",
+     "code": "NLD",
+     "lon": 5.3,
+     "lat": 52.1,
+     "at": "L8:netherlands",
+     "flag": "NL"
+    },
+    {
+     "name": "Ioannis",
+     "lang": "Greek",
+     "code": "GRC",
+     "lon": 23.7,
+     "lat": 38.0,
+     "at": "L8:greece",
+     "native": "Ιωάννης",
+     "flag": "GR"
+    },
+    {
+     "name": "János",
+     "lang": "Hungarian",
+     "code": "HUN",
+     "lon": 19.0,
+     "lat": 47.5,
+     "at": "L8:hungary",
+     "flag": "HU"
+    },
+    {
+     "name": "Yahya",
+     "lang": "Arabic",
+     "code": "SAU",
+     "lon": 45.0,
+     "lat": 24.0,
+     "at": "L8:arab",
+     "emo": "🌍"
+    }
+   ]
+  },
+  "age": {
+   "at": "L9:over",
+   "until": "L10-0.05",
+   "value": 2000,
+   "from": 0,
+   "suffix": "+",
+   "sub": "years old"
+  },
+  "tag": {
+   "at": "L10",
+   "until": "L11-0.05",
+   "top": "Not a John?",
+   "big": "Tag a John",
+   "emoji": "👇"
+  },
+  "follow": {
+   "at": "L11",
+   "until": "L12-0.05",
+   "text": "Follow *@noamroz__*",
+   "sub": "for your name next"
+  },
+  "photos": [
+   {
+    "file": "photos/fD_aleppo.jpg",
+    "at": "L6",
+    "until": "L7",
+    "credit": "Aleppo Codex, c. 930, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_john4.jpg",
+    "at": "L7",
+    "until": "L8",
+    "credit": "Leonardo, St John the Baptist, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_qumran.jpg",
+    "at": "L9",
+    "until": "L10",
+    "credit": "Qumran caves: James Emery, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   }
+  ],
+  "hook_back": "L12",
+  "morph": {
+   "at": "L0:name",
+   "dur": 0.9
+  }
+ },
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L5e"
+  },
+  {
+   "label": "2 Kings 25:23, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Behind the Name, related names",
+   "year": 2025,
+   "at": "L7",
+   "until": "L8e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L9",
+   "until": "L9e"
+  }
+ ],
+ "cover": {
+  "t": 1.8,
+  "text": "Is your name|*John?*",
+  "label": "Your name might be Hebrew"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "caption_en": "Is your name John? Tag one 👇\n\nYour name is Hebrew: יוחנן (Yochanan).\nYo (short for God's name) + chanan (was gracious) = \"God is gracious\".\n\nIt first appears in the Hebrew Bible in 2 Kings 25:23: Johanan, son of Kareah, in Judah. In English it became John through Greek (Ioannes) and Latin (Iohannes).\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Juan (Spanish), Jean (French), Ivan / Иван (Russian), Giovanni (Italian), Seán (Irish), Hans (German), João (Portuguese), Jan (Dutch), Ioannis / Ιωάννης (Greek), János (Hungarian), Yahya (Arabic).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a John? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a John.\n\nהשם יוחנן (ג'ון) הוא שם עברי. יו + חנן = \"אלוהים חנן\".\nמופיע לראשונה בתנ\"ך בספר מלכים ב', פרק כ\"ה פסוק כ\"ג: יוחנן בן קרח.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (2 Kings 25:23); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Leonardo da Vinci, Saint John the Baptist (c. 1513), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel"
+}

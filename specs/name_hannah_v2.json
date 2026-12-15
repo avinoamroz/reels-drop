@@ -1,0 +1,348 @@
+{
+ "id": "name_hannah_v2",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Hannah?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.0,
+  "gap": 0.2,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "First Samuel chapter one verse two": "1 Samuel 1:2",
+  "two thousand": "2,000"
+ },
+ "lines": [
+  {
+   "say": "Is your name Hannah?",
+   "gap": 0.25
+  },
+  {
+   "say": "Your name is Hebrew.",
+   "screen": "Your name is *Hebrew*",
+   "at": "L1:hebrew",
+   "until": "L4",
+   "gap": 0.2
+  },
+  {
+   "say": "חַנָּה.",
+   "lang": "he",
+   "gap": 0.25
+  },
+  {
+   "say": "And it's a compliment.",
+   "gap": 0.25
+  },
+  {
+   "say": "חֵן.",
+   "lang": "he",
+   "screen": "What *Hannah* means",
+   "until": "L6",
+   "gap": 0.3
+  },
+  {
+   "say": "Grace.",
+   "gap": 0.3
+  },
+  {
+   "say": "First seen in the Hebrew Bible. First Samuel chapter one verse two.",
+   "screen": "In the *Hebrew Bible*",
+   "until": "L7",
+   "gap": 0.25
+  },
+  {
+   "say": "Then it travelled the world.",
+   "screen": "Then it *travelled*",
+   "until": "L9",
+   "gap": 0.2
+  },
+  {
+   "say": "Italy. Spain. France. England. Russia. Poland. Denmark. Sweden. Hungary. Ukraine. Lithuania.",
+   "gap": 0.3
+  },
+  {
+   "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+   "screen": "Born in *Hebrew,* ancient Israel's language",
+   "until": "L10",
+   "gap": 0.3
+  },
+  {
+   "say": "Not a Hannah? Tag one.",
+   "gap": 0.25
+  },
+  {
+   "say": "Follow for your name next.",
+   "gap": 0.2
+  },
+  {
+   "say": "So, tell me:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "name": "Hannah",
+  "he": "חנה",
+  "tr": "Chana",
+  "word_parts": [
+   [
+    "חנה",
+    0
+   ]
+  ],
+  "parts": {
+   "at": "L4-0.15",
+   "until": "L6",
+   "rows": [
+    {
+     "he": "חנה",
+     "tr": "Chana",
+     "en": "Hannah",
+     "at": "L4-0.1"
+    },
+    {
+     "he": "חן",
+     "tr": "khen",
+     "en": "grace",
+     "at": "L4:חן"
+    }
+   ]
+  },
+  "meaning": {
+   "at": "L5",
+   "until": "L6-0.05",
+   "text": "Grace"
+  },
+  "verse": {
+   "at": "L6:bible",
+   "until": "L7-0.05",
+   "ref": "1 Samuel 1:2",
+   "sub": "Hannah, mother of Samuel"
+  },
+  "versions": {
+   "map": true,
+   "at": "L8-0.1",
+   "until": "L9-0.05",
+   "items": [
+    {
+     "name": "Anna",
+     "lang": "Italian",
+     "code": "ITA",
+     "lon": 12.5,
+     "lat": 41.9,
+     "at": "L8:italy",
+     "flag": "IT"
+    },
+    {
+     "name": "Ana",
+     "lang": "Spanish",
+     "code": "ESP",
+     "lon": -3.7,
+     "lat": 40.4,
+     "at": "L8:spain",
+     "flag": "ES"
+    },
+    {
+     "name": "Anne",
+     "lang": "French",
+     "code": "FRA",
+     "lon": 2.3,
+     "lat": 46.6,
+     "at": "L8:france",
+     "flag": "FR"
+    },
+    {
+     "name": "Ann",
+     "lang": "English",
+     "code": "GBR",
+     "lon": -1.5,
+     "lat": 52.5,
+     "at": "L8:england",
+     "flag": "GB"
+    },
+    {
+     "name": "Anya",
+     "lang": "Russian",
+     "code": "RUS",
+     "lon": 37.6,
+     "lat": 55.7,
+     "at": "L8:russia",
+     "native": "Аня",
+     "flag": "RU"
+    },
+    {
+     "name": "Hanna",
+     "lang": "Polish",
+     "code": "POL",
+     "lon": 21.0,
+     "lat": 52.2,
+     "at": "L8:poland",
+     "flag": "PL"
+    },
+    {
+     "name": "Hanne",
+     "lang": "Danish",
+     "code": "DNK",
+     "lon": 10.0,
+     "lat": 56.0,
+     "at": "L8:denmark",
+     "flag": "DK"
+    },
+    {
+     "name": "Annika",
+     "lang": "Swedish",
+     "code": "SWE",
+     "lon": 18.1,
+     "lat": 59.3,
+     "at": "L8:sweden",
+     "flag": "SE"
+    },
+    {
+     "name": "Anita",
+     "lang": "Hungarian",
+     "code": "HUN",
+     "lon": 19.0,
+     "lat": 47.5,
+     "at": "L8:hungary",
+     "flag": "HU"
+    },
+    {
+     "name": "Ganna",
+     "lang": "Ukrainian",
+     "code": "UKR",
+     "lon": 30.5,
+     "lat": 50.4,
+     "at": "L8:ukraine",
+     "native": "Ганна",
+     "flag": "UA"
+    },
+    {
+     "name": "Ona",
+     "lang": "Lithuanian",
+     "code": "LTU",
+     "lon": 23.9,
+     "lat": 55.2,
+     "at": "L8:lithuania",
+     "flag": "LT"
+    }
+   ]
+  },
+  "age": {
+   "at": "L9:over",
+   "until": "L10-0.05",
+   "value": 2000,
+   "from": 0,
+   "suffix": "+",
+   "sub": "years old"
+  },
+  "tag": {
+   "at": "L10",
+   "until": "L11-0.05",
+   "top": "Not a Hannah?",
+   "big": "Tag a Hannah",
+   "emoji": "👇"
+  },
+  "follow": {
+   "at": "L11",
+   "until": "L12-0.05",
+   "text": "Follow *@noamroz__*",
+   "sub": "for your name next"
+  },
+  "photos": [
+   {
+    "file": "photos/hn_isaiah.jpg",
+    "at": "L6",
+    "until": "L7",
+    "credit": "Great Isaiah Scroll, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_hannah.jpg",
+    "at": "L7",
+    "until": "L8",
+    "credit": "G. van den Eeckhout, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "templates/photos/hebrew_names_no1/hn_isaiah.jpg",
+    "at": "L9",
+    "until": "L10",
+    "credit": "Shrine of the Book: deror_avi, CC BY-SA",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   }
+  ],
+  "hook_back": "L12",
+  "morph": {
+   "at": "L0:name",
+   "dur": 0.9
+  }
+ },
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L5e"
+  },
+  {
+   "label": "1 Samuel 1:2, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Behind the Name, related names",
+   "year": 2025,
+   "at": "L7",
+   "until": "L8e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L9",
+   "until": "L9e"
+  }
+ ],
+ "cover": {
+  "t": 1.8,
+  "text": "Is your name|*Hannah?*",
+  "label": "Your name might be Hebrew"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "caption_en": "Is your name Hannah? Tag one 👇\n\nYour name is Hebrew: חנה (Chana).\nFrom the Hebrew root ch-n-n, \"to be gracious\": Hannah means \"grace, favour\" (chen, חֵן = grace).\n\nIt first appears in the Hebrew Bible in 1 Samuel 1:2: Hannah, the mother of the prophet Samuel.\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Anna (Italian), Ana (Spanish), Anne (French), Ann (English), Anya / Аня (Russian), Hanna (Polish), Hanne (Danish), Annika (Swedish), Anita (Hungarian), Ganna (Ukrainian), Ona (Lithuanian).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Hannah? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Hannah.\n\nהשם חנה הוא שם עברי. חנה, מהשורש ח-נ-ן: \"חן\".\nמופיעה לראשונה בתנ\"ך בספר שמואל א', פרק א' פסוק ב': חנה, אמו של שמואל.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (1 Samuel 1:2); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Great Isaiah Scroll (Dead Sea Scrolls), public domain; Gerbrand van den Eeckhout, Hannah brings Samuel to Eli, public domain; Shrine of the Book, Jerusalem: deror_avi, CC BY-SA 3.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel"
+}
