@@ -1,0 +1,145 @@
+{
+ "id": "name_daniel",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Daniel?*",
+ "duration": 24.67,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/name_daniel.mp4",
+  "cover": "covers/name_daniel_cover.jpg",
+  "preview": "previews/name_daniel_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/name_daniel_0.jpg",
+  "1": "out/frames/name_daniel_1.jpg",
+  "3": "out/frames/name_daniel_3.jpg",
+  "last": "out/frames/name_daniel_last.jpg"
+ },
+ "caption_en": "Is your name Daniel? Tag one 👇\n\nYour name is Hebrew: דניאל (Dani'el).\nDani (my judge) + El (God) = \"God is my judge\".\n\nYou'll find it in the Hebrew Bible, in the Book of Daniel (1:6: \"Daniel, Hananiah, Mishael and Azariah\", of the tribe of Judah). The name also appears in Ezekiel 14:14 and 1 Chronicles 3:1.\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Daniele (Italian), Daniil (Russian), Danny (English), Dániel (Hungarian), Danyal (Turkish), Daan (Dutch).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Daniel? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Daniel.\n\nהשם דניאל הוא שם עברי. דני + אל = \"אלוהים הוא השופט שלי\".\nבתנ\"ך: ספר דניאל, פרק א' פסוק ו'.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (Daniel 1:6); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Peter Paul Rubens, Daniel in the Lions' Den, public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "Daniel 1:6, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L6",
+   "until": "L6e"
+  }
+ ],
+ "transcript": {
+  "score": 0.947,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Is your name Daniel?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Your name is Hebrew. And it's a full sentence.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Dani means my judge. El means God.",
+    "score": 0.714,
+    "flag": "MISS"
+   },
+   {
+    "line": "God is my judge.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "You'll find it in the Hebrew Bible. Daniel chapter one verse six.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Then it travelled the world. Daniele. Daniil. Danny.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Not a Daniel? Tag one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow for your name next.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, tell me:",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Is your name Daniel? Your name is Hebrew, and it's a full sentence. Danny means my judge. L means God. God is my judge. You'll find it in the Hebrew Bible. Daniel chapter one, verse six. Then it traveled the world. Daniele, Daniel, Danny. Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel. Not a Daniel, tag one. Follow for your name next. So, tell me.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/name_daniel.layout.json",
+  "igmask": "previews/name_daniel_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "photos": [
+  {
+   "file": "photos/fD_aleppo.jpg",
+   "credit": "Aleppo Codex, c. 930, public domain"
+  },
+  {
+   "file": "photos/nm_daniel.jpg",
+   "credit": "Rubens, Daniel, public domain"
+  },
+  {
+   "file": "photos/nm_qumran.jpg",
+   "credit": "Qumran caves: James Emery, CC BY 2.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 60.5
+}
