@@ -11,75 +11,100 @@
  },
  "voice": {
   "tempo": 1.0,
-  "gap": 0.2,
-  "maxpause": 0.2,
+  "gap": 0.15,
+  "maxpause": 0.14,
   "lead": 0.0
  },
  "subs_replace": {
   "Numbers chapter thirteen verse thirteen": "Numbers 13:13",
-  "two thousand": "2,000"
+  "two thousand": "2,000",
+  "מי!": "מי",
+  "אל!": "אל",
+  "חא.": "כ."
  },
  "lines": [
   {
    "say": "Is your name Michael?",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "Your name is Hebrew.",
    "screen": "Your name is *Hebrew*",
    "at": "L1:hebrew",
    "until": "L4",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
    "say": "מִיכָאֵל.",
    "lang": "he",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "And it's a question.",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
-   "say": "מִי, כָ, אֵל.",
+   "say": "מִי!",
    "lang": "he",
+   "gap": 0.1,
    "screen": "What *Michael* means",
-   "until": "L6",
-   "gap": 0.3
+   "until": "L11"
+  },
+  {
+   "say": "Who.",
+   "gap": 0.15
+  },
+  {
+   "say": "חָא.",
+   "lang": "he",
+   "gap": 0.1
+  },
+  {
+   "say": "Like.",
+   "gap": 0.15
+  },
+  {
+   "say": "אֵל!",
+   "lang": "he",
+   "gap": 0.1
+  },
+  {
+   "say": "God.",
+   "gap": 0.15
   },
   {
    "say": "Who is like God?",
-   "gap": 0.3
+   "gap": 0.2
   },
   {
    "say": "It first appears in the Hebrew Bible. Numbers chapter thirteen verse thirteen.",
    "screen": "In the *Hebrew Bible*",
-   "until": "L7",
-   "gap": 0.25
+   "gap": 0.15,
+   "until": "L12"
   },
   {
    "say": "Then it travelled the world.",
    "screen": "Then it *travelled*",
-   "until": "L9",
-   "gap": 0.2
+   "gap": 0.12,
+   "until": "L14"
   },
   {
    "say": "Spain. France. Russia. Sweden. Italy. Romania. Poland. Georgia. New Zealand. Greece. The Arab world.",
-   "gap": 0.3
+   "gap": 0.2
   },
   {
    "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
    "screen": "Born in *Hebrew,* ancient Israel's language",
-   "until": "L10",
-   "gap": 0.3
+   "gap": 0.2,
+   "until": "L15"
   },
   {
    "say": "Not a Michael? Tag one.",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "Follow for your name next.",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
    "say": "So, tell me:",
@@ -106,43 +131,43 @@
   ],
   "parts": {
    "at": "L4-0.15",
-   "until": "L6",
+   "until": "L11",
    "rows": [
     {
      "he": "מי",
      "tr": "Mi",
      "en": "who",
-     "at": "L4:מי"
+     "at": "L4"
     },
     {
      "he": "כ",
      "tr": "kha",
      "en": "like",
-     "at": "L4:כ"
+     "at": "L6"
     },
     {
      "he": "אל",
      "tr": "El",
      "en": "God",
-     "at": "L4:אל"
+     "at": "L8"
     }
    ]
   },
   "meaning": {
-   "at": "L5",
-   "until": "L6-0.05",
+   "at": "L10",
+   "until": "L11-0.05",
    "text": "Who is like God?"
   },
   "verse": {
-   "at": "L6:bible",
-   "until": "L7-0.05",
+   "at": "L11:bible",
+   "until": "L12-0.05",
    "ref": "Numbers 13:13",
    "sub": "Sethur, son of Michael"
   },
   "versions": {
    "map": true,
-   "at": "L8-0.1",
-   "until": "L9-0.05",
+   "at": "L13-0.1",
+   "until": "L14-0.05",
    "items": [
     {
      "name": "Miguel",
@@ -150,7 +175,7 @@
      "code": "ESP",
      "lon": -3.7,
      "lat": 40.4,
-     "at": "L8:spain",
+     "at": "L13:spain",
      "flag": "ES"
     },
     {
@@ -159,7 +184,7 @@
      "code": "FRA",
      "lon": 2.3,
      "lat": 46.6,
-     "at": "L8:france",
+     "at": "L13:france",
      "flag": "FR"
     },
     {
@@ -168,7 +193,7 @@
      "code": "RUS",
      "lon": 37.6,
      "lat": 55.7,
-     "at": "L8:russia",
+     "at": "L13:russia",
      "native": "Михаил",
      "flag": "RU"
     },
@@ -178,7 +203,7 @@
      "code": "SWE",
      "lon": 18.1,
      "lat": 59.3,
-     "at": "L8:sweden",
+     "at": "L13:sweden",
      "flag": "SE"
     },
     {
@@ -187,7 +212,7 @@
      "code": "ITA",
      "lon": 12.5,
      "lat": 41.9,
-     "at": "L8:italy",
+     "at": "L13:italy",
      "flag": "IT"
     },
     {
@@ -196,7 +221,7 @@
      "code": "ROU",
      "lon": 26.1,
      "lat": 44.4,
-     "at": "L8:romania",
+     "at": "L13:romania",
      "flag": "RO"
     },
     {
@@ -205,7 +230,7 @@
      "code": "POL",
      "lon": 21.0,
      "lat": 52.2,
-     "at": "L8:poland",
+     "at": "L13:poland",
      "flag": "PL"
     },
     {
@@ -214,7 +239,7 @@
      "code": "GEO",
      "lon": 44.8,
      "lat": 41.7,
-     "at": "L8:georgia",
+     "at": "L13:georgia",
      "flag": "GE"
     },
     {
@@ -223,7 +248,7 @@
      "code": "NZL",
      "lon": 174.8,
      "lat": -41.3,
-     "at": "L8:zealand",
+     "at": "L13:zealand",
      "flag": "NZ"
     },
     {
@@ -232,7 +257,7 @@
      "code": "GRC",
      "lon": 23.7,
      "lat": 38.0,
-     "at": "L8:greece",
+     "at": "L13:greece",
      "native": "Μιχαήλ",
      "flag": "GR"
     },
@@ -242,37 +267,37 @@
      "code": "SAU",
      "lon": 45.0,
      "lat": 24.0,
-     "at": "L8:arab",
+     "at": "L13:arab",
      "emo": "🌍"
     }
    ]
   },
   "age": {
-   "at": "L9:over",
-   "until": "L10-0.05",
+   "at": "L14:over",
+   "until": "L15-0.05",
    "value": 2000,
    "from": 0,
    "suffix": "+",
    "sub": "years old"
   },
   "tag": {
-   "at": "L10",
-   "until": "L11-0.05",
+   "at": "L15",
+   "until": "L16-0.05",
    "top": "Not a Michael?",
    "big": "Tag a Michael",
    "emoji": "👇"
   },
   "follow": {
-   "at": "L11",
-   "until": "L12-0.05",
+   "at": "L16",
+   "until": "L17-0.05",
    "text": "Follow *@noamroz__*",
    "sub": "for your name next"
   },
   "photos": [
    {
     "file": "photos/fD_aleppo.jpg",
-    "at": "L6",
-    "until": "L7",
+    "at": "L11",
+    "until": "L12",
     "credit": "Aleppo Codex, c. 930, public domain",
     "kb": [
      0.5,
@@ -286,8 +311,8 @@
    },
    {
     "file": "photos/nm_michael.jpg",
-    "at": "L7",
-    "until": "L8",
+    "at": "L12",
+    "until": "L13",
     "credit": "Guido Reni, St Michael, public domain",
     "kb": [
      0.5,
@@ -301,8 +326,8 @@
    },
    {
     "file": "photos/nm_qumran.jpg",
-    "at": "L9",
-    "until": "L10",
+    "at": "L14",
+    "until": "L15",
     "credit": "Qumran caves: James Emery, CC BY 2.0",
     "kb": [
      0.5,
@@ -315,7 +340,7 @@
     "dim": 0.5
    }
   ],
-  "hook_back": "L12",
+  "hook_back": "L17",
   "morph": {
    "at": "L0:name",
    "dur": 0.9
@@ -326,25 +351,25 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L10e"
   },
   {
    "label": "Numbers 13:13, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L11",
+   "until": "L11e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L12",
+   "until": "L13e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L14",
+   "until": "L14e"
   }
  ],
  "cover": {

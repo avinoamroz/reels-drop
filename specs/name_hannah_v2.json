@@ -11,75 +11,80 @@
  },
  "voice": {
   "tempo": 1.0,
-  "gap": 0.2,
-  "maxpause": 0.2,
+  "gap": 0.15,
+  "maxpause": 0.14,
   "lead": 0.0
  },
  "subs_replace": {
   "First Samuel chapter one verse two": "1 Samuel 1:2",
-  "two thousand": "2,000"
+  "two thousand": "2,000",
+  "חנא.": "חנה."
  },
  "lines": [
   {
    "say": "Is your name Hannah?",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "Your name is Hebrew.",
    "screen": "Your name is *Hebrew*",
    "at": "L1:hebrew",
    "until": "L4",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
-   "say": "חַנָּה.",
+   "say": "חַנָּא.",
    "lang": "he",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "And it's a compliment.",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
-   "say": "חֵן.",
+   "say": "חן.",
    "lang": "he",
+   "gap": 0.1,
    "screen": "What *Hannah* means",
-   "until": "L6",
-   "gap": 0.3
+   "until": "L7"
   },
   {
-   "say": "Grace.",
-   "gap": 0.3
+   "say": "Favour, grace.",
+   "gap": 0.15
+  },
+  {
+   "say": "Your name means grace.",
+   "gap": 0.2
   },
   {
    "say": "First seen in the Hebrew Bible. First Samuel chapter one verse two.",
    "screen": "In the *Hebrew Bible*",
-   "until": "L7",
-   "gap": 0.25
+   "gap": 0.15,
+   "until": "L8"
   },
   {
    "say": "Then it travelled the world.",
    "screen": "Then it *travelled*",
-   "until": "L9",
-   "gap": 0.2
+   "gap": 0.12,
+   "until": "L10"
   },
   {
    "say": "Italy. Spain. France. England. Russia. Poland. Denmark. Sweden. Hungary. Ukraine. Lithuania.",
-   "gap": 0.3
+   "gap": 0.2
   },
   {
    "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
    "screen": "Born in *Hebrew,* ancient Israel's language",
-   "until": "L10",
-   "gap": 0.3
+   "gap": 0.2,
+   "until": "L11"
   },
   {
    "say": "Not a Hannah? Tag one.",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "Follow for your name next.",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
    "say": "So, tell me:",
@@ -98,7 +103,7 @@
   ],
   "parts": {
    "at": "L4-0.15",
-   "until": "L6",
+   "until": "L7",
    "rows": [
     {
      "he": "חנה",
@@ -110,25 +115,25 @@
      "he": "חן",
      "tr": "khen",
      "en": "grace",
-     "at": "L4:חן"
+     "at": "L4"
     }
    ]
   },
   "meaning": {
-   "at": "L5",
-   "until": "L6-0.05",
+   "at": "L6",
+   "until": "L7-0.05",
    "text": "Grace"
   },
   "verse": {
-   "at": "L6:bible",
-   "until": "L7-0.05",
+   "at": "L7:bible",
+   "until": "L8-0.05",
    "ref": "1 Samuel 1:2",
    "sub": "Hannah, mother of Samuel"
   },
   "versions": {
    "map": true,
-   "at": "L8-0.1",
-   "until": "L9-0.05",
+   "at": "L9-0.1",
+   "until": "L10-0.05",
    "items": [
     {
      "name": "Anna",
@@ -136,7 +141,7 @@
      "code": "ITA",
      "lon": 12.5,
      "lat": 41.9,
-     "at": "L8:italy",
+     "at": "L9:italy",
      "flag": "IT"
     },
     {
@@ -145,7 +150,7 @@
      "code": "ESP",
      "lon": -3.7,
      "lat": 40.4,
-     "at": "L8:spain",
+     "at": "L9:spain",
      "flag": "ES"
     },
     {
@@ -154,7 +159,7 @@
      "code": "FRA",
      "lon": 2.3,
      "lat": 46.6,
-     "at": "L8:france",
+     "at": "L9:france",
      "flag": "FR"
     },
     {
@@ -163,7 +168,7 @@
      "code": "GBR",
      "lon": -1.5,
      "lat": 52.5,
-     "at": "L8:england",
+     "at": "L9:england",
      "flag": "GB"
     },
     {
@@ -172,7 +177,7 @@
      "code": "RUS",
      "lon": 37.6,
      "lat": 55.7,
-     "at": "L8:russia",
+     "at": "L9:russia",
      "native": "Аня",
      "flag": "RU"
     },
@@ -182,7 +187,7 @@
      "code": "POL",
      "lon": 21.0,
      "lat": 52.2,
-     "at": "L8:poland",
+     "at": "L9:poland",
      "flag": "PL"
     },
     {
@@ -191,7 +196,7 @@
      "code": "DNK",
      "lon": 10.0,
      "lat": 56.0,
-     "at": "L8:denmark",
+     "at": "L9:denmark",
      "flag": "DK"
     },
     {
@@ -200,7 +205,7 @@
      "code": "SWE",
      "lon": 18.1,
      "lat": 59.3,
-     "at": "L8:sweden",
+     "at": "L9:sweden",
      "flag": "SE"
     },
     {
@@ -209,7 +214,7 @@
      "code": "HUN",
      "lon": 19.0,
      "lat": 47.5,
-     "at": "L8:hungary",
+     "at": "L9:hungary",
      "flag": "HU"
     },
     {
@@ -218,7 +223,7 @@
      "code": "UKR",
      "lon": 30.5,
      "lat": 50.4,
-     "at": "L8:ukraine",
+     "at": "L9:ukraine",
      "native": "Ганна",
      "flag": "UA"
     },
@@ -228,37 +233,37 @@
      "code": "LTU",
      "lon": 23.9,
      "lat": 55.2,
-     "at": "L8:lithuania",
+     "at": "L9:lithuania",
      "flag": "LT"
     }
    ]
   },
   "age": {
-   "at": "L9:over",
-   "until": "L10-0.05",
+   "at": "L10:over",
+   "until": "L11-0.05",
    "value": 2000,
    "from": 0,
    "suffix": "+",
    "sub": "years old"
   },
   "tag": {
-   "at": "L10",
-   "until": "L11-0.05",
+   "at": "L11",
+   "until": "L12-0.05",
    "top": "Not a Hannah?",
    "big": "Tag a Hannah",
    "emoji": "👇"
   },
   "follow": {
-   "at": "L11",
-   "until": "L12-0.05",
+   "at": "L12",
+   "until": "L13-0.05",
    "text": "Follow *@noamroz__*",
    "sub": "for your name next"
   },
   "photos": [
    {
     "file": "photos/hn_isaiah.jpg",
-    "at": "L6",
-    "until": "L7",
+    "at": "L7",
+    "until": "L8",
     "credit": "Great Isaiah Scroll, public domain",
     "kb": [
      0.5,
@@ -272,8 +277,8 @@
    },
    {
     "file": "photos/nm_hannah.jpg",
-    "at": "L7",
-    "until": "L8",
+    "at": "L8",
+    "until": "L9",
     "credit": "G. van den Eeckhout, public domain",
     "kb": [
      0.5,
@@ -287,8 +292,8 @@
    },
    {
     "file": "templates/photos/hebrew_names_no1/hn_isaiah.jpg",
-    "at": "L9",
-    "until": "L10",
+    "at": "L10",
+    "until": "L11",
     "credit": "Shrine of the Book: deror_avi, CC BY-SA",
     "kb": [
      0.5,
@@ -301,7 +306,7 @@
     "dim": 0.5
    }
   ],
-  "hook_back": "L12",
+  "hook_back": "L13",
   "morph": {
    "at": "L0:name",
    "dur": 0.9
@@ -312,25 +317,25 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L6e"
   },
   {
    "label": "1 Samuel 1:2, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L7",
+   "until": "L7e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L8",
+   "until": "L9e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L10",
+   "until": "L10e"
   }
  ],
  "cover": {

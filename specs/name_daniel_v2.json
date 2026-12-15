@@ -11,75 +11,90 @@
  },
  "voice": {
   "tempo": 1.0,
-  "gap": 0.2,
-  "maxpause": 0.2,
+  "gap": 0.15,
+  "maxpause": 0.14,
   "lead": 0.0
  },
  "subs_replace": {
   "Daniel chapter one verse six": "Daniel 1:6",
-  "two thousand": "2,000"
+  "two thousand": "2,000",
+  "אל!": "אל",
+  "דני אל.": "דניאל."
  },
  "lines": [
   {
    "say": "Is your name Daniel?",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "Your name is Hebrew.",
    "screen": "Your name is *Hebrew*",
    "at": "L1:hebrew",
    "until": "L4",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
-   "say": "דָּנִיֵּאל.",
+   "say": "דָּנִי אֵל.",
    "lang": "he",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "And it's a full sentence.",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
-   "say": "דָּנִי, אֵל.",
+   "say": "דָּנִי.",
    "lang": "he",
+   "gap": 0.1,
    "screen": "What *Daniel* means",
-   "until": "L6",
-   "gap": 0.3
+   "until": "L9"
+  },
+  {
+   "say": "My judge.",
+   "gap": 0.15
+  },
+  {
+   "say": "אֵל!",
+   "lang": "he",
+   "gap": 0.1
+  },
+  {
+   "say": "God.",
+   "gap": 0.15
   },
   {
    "say": "God is my judge.",
-   "gap": 0.3
+   "gap": 0.2
   },
   {
    "say": "You'll find it in the Hebrew Bible. Daniel chapter one verse six.",
    "screen": "In the *Hebrew Bible*",
-   "until": "L7",
-   "gap": 0.25
+   "gap": 0.15,
+   "until": "L10"
   },
   {
    "say": "Then it travelled the world.",
    "screen": "Then it *travelled*",
-   "until": "L9",
-   "gap": 0.2
+   "gap": 0.12,
+   "until": "L12"
   },
   {
    "say": "Italy. Russia. Hungary. Turkey. The Netherlands. Serbia. Finland. Ukraine. Wales. The Basque Country. The Arab world.",
-   "gap": 0.3
+   "gap": 0.2
   },
   {
    "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
    "screen": "Born in *Hebrew,* ancient Israel's language",
-   "until": "L10",
-   "gap": 0.3
+   "gap": 0.2,
+   "until": "L13"
   },
   {
    "say": "Not a Daniel? Tag one.",
-   "gap": 0.25
+   "gap": 0.15
   },
   {
    "say": "Follow for your name next.",
-   "gap": 0.2
+   "gap": 0.12
   },
   {
    "say": "So, tell me:",
@@ -102,37 +117,37 @@
   ],
   "parts": {
    "at": "L4-0.15",
-   "until": "L6",
+   "until": "L9",
    "rows": [
     {
      "he": "דני",
      "tr": "Dani",
      "en": "my judge",
-     "at": "L4:דני"
+     "at": "L4"
     },
     {
      "he": "אל",
      "tr": "El",
      "en": "God",
-     "at": "L4:אל"
+     "at": "L6"
     }
    ]
   },
   "meaning": {
-   "at": "L5",
-   "until": "L6-0.05",
+   "at": "L8",
+   "until": "L9-0.05",
    "text": "God is my judge"
   },
   "verse": {
-   "at": "L6:bible",
-   "until": "L7-0.05",
+   "at": "L9:bible",
+   "until": "L10-0.05",
    "ref": "Daniel 1:6",
    "sub": "Daniel, of the tribe of Judah"
   },
   "versions": {
    "map": true,
-   "at": "L8-0.1",
-   "until": "L9-0.05",
+   "at": "L11-0.1",
+   "until": "L12-0.05",
    "items": [
     {
      "name": "Daniele",
@@ -140,7 +155,7 @@
      "code": "ITA",
      "lon": 12.5,
      "lat": 41.9,
-     "at": "L8:italy",
+     "at": "L11:italy",
      "flag": "IT"
     },
     {
@@ -149,7 +164,7 @@
      "code": "RUS",
      "lon": 37.6,
      "lat": 55.7,
-     "at": "L8:russia",
+     "at": "L11:russia",
      "native": "Даниил",
      "flag": "RU"
     },
@@ -159,7 +174,7 @@
      "code": "HUN",
      "lon": 19.0,
      "lat": 47.5,
-     "at": "L8:hungary",
+     "at": "L11:hungary",
      "flag": "HU"
     },
     {
@@ -168,7 +183,7 @@
      "code": "TUR",
      "lon": 32.9,
      "lat": 39.9,
-     "at": "L8:turkey",
+     "at": "L11:turkey",
      "flag": "TR"
     },
     {
@@ -177,7 +192,7 @@
      "code": "NLD",
      "lon": 5.3,
      "lat": 52.1,
-     "at": "L8:netherlands",
+     "at": "L11:netherlands",
      "flag": "NL"
     },
     {
@@ -186,7 +201,7 @@
      "code": "SRB",
      "lon": 20.5,
      "lat": 44.8,
-     "at": "L8:serbia",
+     "at": "L11:serbia",
      "native": "Данило",
      "flag": "RS"
     },
@@ -196,7 +211,7 @@
      "code": "FIN",
      "lon": 25.0,
      "lat": 61.0,
-     "at": "L8:finland",
+     "at": "L11:finland",
      "flag": "FI"
     },
     {
@@ -205,7 +220,7 @@
      "code": "UKR",
      "lon": 30.5,
      "lat": 50.4,
-     "at": "L8:ukraine",
+     "at": "L11:ukraine",
      "native": "Данило",
      "flag": "UA"
     },
@@ -215,7 +230,7 @@
      "code": "GBR",
      "lon": -3.8,
      "lat": 52.4,
-     "at": "L8:wales",
+     "at": "L11:wales",
      "flag": "GB"
     },
     {
@@ -224,7 +239,7 @@
      "code": "ESP",
      "lon": -2.6,
      "lat": 43.0,
-     "at": "L8:basque",
+     "at": "L11:basque",
      "flag": "ES"
     },
     {
@@ -233,37 +248,37 @@
      "code": "SAU",
      "lon": 45.0,
      "lat": 24.0,
-     "at": "L8:arab",
+     "at": "L11:arab",
      "emo": "🌍"
     }
    ]
   },
   "age": {
-   "at": "L9:over",
-   "until": "L10-0.05",
+   "at": "L12:over",
+   "until": "L13-0.05",
    "value": 2000,
    "from": 0,
    "suffix": "+",
    "sub": "years old"
   },
   "tag": {
-   "at": "L10",
-   "until": "L11-0.05",
+   "at": "L13",
+   "until": "L14-0.05",
    "top": "Not a Daniel?",
    "big": "Tag a Daniel",
    "emoji": "👇"
   },
   "follow": {
-   "at": "L11",
-   "until": "L12-0.05",
+   "at": "L14",
+   "until": "L15-0.05",
    "text": "Follow *@noamroz__*",
    "sub": "for your name next"
   },
   "photos": [
    {
     "file": "photos/fD_aleppo.jpg",
-    "at": "L6",
-    "until": "L7",
+    "at": "L9",
+    "until": "L10",
     "credit": "Aleppo Codex, c. 930, public domain",
     "kb": [
      0.5,
@@ -277,8 +292,8 @@
    },
    {
     "file": "photos/nm_daniel.jpg",
-    "at": "L7",
-    "until": "L8",
+    "at": "L10",
+    "until": "L11",
     "credit": "Rubens, Daniel, public domain",
     "kb": [
      0.5,
@@ -292,8 +307,8 @@
    },
    {
     "file": "photos/nm_qumran.jpg",
-    "at": "L9",
-    "until": "L10",
+    "at": "L12",
+    "until": "L13",
     "credit": "Qumran caves: James Emery, CC BY 2.0",
     "kb": [
      0.5,
@@ -306,7 +321,7 @@
     "dim": 0.5
    }
   ],
-  "hook_back": "L12",
+  "hook_back": "L15",
   "morph": {
    "at": "L0:name",
    "dur": 0.9
@@ -317,25 +332,25 @@
    "label": "Behind the Name; BDB lexicon",
    "year": 2025,
    "at": "L1",
-   "until": "L5e"
+   "until": "L8e"
   },
   {
    "label": "Daniel 1:6, Leningrad Codex (1008)",
    "year": 1008,
-   "at": "L6",
-   "until": "L6e"
+   "at": "L9",
+   "until": "L9e"
   },
   {
    "label": "Behind the Name, related names",
    "year": 2025,
-   "at": "L7",
-   "until": "L8e"
+   "at": "L10",
+   "until": "L11e"
   },
   {
    "label": "Dead Sea Scrolls, from c. 250 BCE",
    "year": 2025,
-   "at": "L9",
-   "until": "L9e"
+   "at": "L12",
+   "until": "L12e"
   }
  ],
  "cover": {
