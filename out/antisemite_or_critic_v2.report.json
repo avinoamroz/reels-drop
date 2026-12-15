@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Criticism or *antisemitism?*|Let's test you.",
- "duration": 58.4,
+ "duration": 73.57,
  "audio": {
-  "lufs": -16.3,
+  "lufs": -16.6,
   "true_peak": -1.9
  },
  "outputs": {
@@ -35,7 +35,7 @@
   }
  ],
  "transcript": {
-  "score": 1.0,
+  "score": 0.977,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -44,12 +44,12 @@
     "flag": "ok"
    },
    {
-    "line": "Number one. Israel's government is making a mistake in this war.",
+    "line": "One. Israel's government is making a mistake in this war.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Criticism. Normal politics. Israelis say it every day.",
+    "line": "Criticism. Normal politics.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -80,12 +80,12 @@
    },
    {
     "line": "Anti-Semitism. That's delegitimization.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.75,
+    "flag": "MISS"
    },
    {
     "line": "Five. Boycott only Israel, ignore every other conflict.",
-    "score": 1.0,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -95,7 +95,7 @@
    },
    {
     "line": "How many did you get? Comment your score.",
-    "score": 1.0,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -119,33 +119,27 @@
     "flag": "ok"
    }
   ],
-  "heard": "Criticism or anti-Semitism? Let's test you. Number one, Israel's government is making a mistake in this war. Criticism. Normal politics. Israelis say it every day. Two, Israelis are the new Nazis. Anti-Semitism. That's demonization. Three, I oppose Israel's settlement policy. Criticism. A policy debate. Four, of all 193 countries, only Israel shouldn't exist. Antisemitism. That's delegitimization. Five. Boycott only Israel. Ignore every other conflict. Antisemitism. Double standards. How many did you get? Comment your score. Criticize Israel's government all you like. Fail these three tests and it's something else. Criticizing Israeli policy is not anti-Semitic. Israelis do it every day. Heard a claim about Israel. Comment debunk with it. Got an idea. Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So, criticism or anti-semitism?",
+  "heard": "Criticism or anti-Semitism? Let's test you. 1. Israel's government is making a mistake in this war. 2. Criticism. Normal politics. Politics. 2. Israelis are the new Nazis. New Nazis. Anti-Semitism. That's demonization. It's demonization. 3. I oppose Israel's settlement policy. policy, criticism, a policy debate, de-debate, four. Of all 193 countries, only Israel shouldn't exist. Don't exist. Anti-Semitism. That's de-legitimization. De-legitimization. Boycott only Israel. Ignore every other conflict. Anti-Semitism. Anti-Semitism. Double standards. What many did you get? Comment your score. Criticize Israel's government all you like. Fail these three tests, and it's something else. Criticizing Israeli policy is not anti-Semitic. Israelis do it every day. Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it. If you love Israeli facts, follow Noam Roz for more. So criticism or anti-Semitism?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 3.00 to 10.00 s: overlay \"Israel's government is making\" overlaps overlay \"a mistake in this war.\"",
-   "OVERLAP t 23.00 to 30.25 s: overlay \"Of all 193 countries,\" overlaps overlay \"only Israel shouldn't exist.\"",
-   "OVERLAP t 31.25 to 37.00 s: overlay \"Boycott only Israel,\" overlaps overlay \"ignore every other conflict.\"",
-   "OVERLAP t 37.75 to 39.00 s: overlay \"? / 5\" overlaps overlay \"Comment your score\"",
-   "OVERLAP t 39.75 to 43.00 s: overlay \"Criticise the government?\" overlaps overlay \"All you like.\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/antisemite_or_critic_v2.layout.json",
   "igmask": "previews/antisemite_or_critic_v2_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 58.41,
+ "body_s": 73.57,
  "opener": null,
  "mix": {
-  "lufs": -16.3,
+  "lufs": -16.6,
   "true_peak": -1.9
  },
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 132.3
+ "render_s": 158.9
 }
