@@ -1,0 +1,145 @@
+{
+ "id": "name_john",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*John?*",
+ "duration": 24.73,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/name_john.mp4",
+  "cover": "covers/name_john_cover.jpg",
+  "preview": "previews/name_john_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/name_john_0.jpg",
+  "1": "out/frames/name_john_1.jpg",
+  "3": "out/frames/name_john_3.jpg",
+  "last": "out/frames/name_john_last.jpg"
+ },
+ "caption_en": "Is your name John? Tag one 👇\n\nYour name is Hebrew: יוחנן (Yochanan).\nYo (short for God's name) + chanan (was gracious) = \"God is gracious\".\n\nIt first appears in the Hebrew Bible in 2 Kings 25:23: Johanan, son of Kareah, in Judah. In English it became John through Greek (Ioannes) and Latin (Iohannes).\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Juan (Spanish), Jean (French), Giovanni (Italian), Ivan (Russian), Hans (German), Seán (Irish).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a John? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a John.\n\nהשם יוחנן (ג'ון) הוא שם עברי. יו + חנן = \"אלוהים חנן\".\nמופיע לראשונה בתנ\"ך בספר מלכים ב', פרק כ\"ה פסוק כ\"ג: יוחנן בן קרח.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (2 Kings 25:23); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Leonardo da Vinci, Saint John the Baptist (c. 1513), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "2 Kings 25:23, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L6",
+   "until": "L6e"
+  }
+ ],
+ "transcript": {
+  "score": 0.951,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Is your name John?",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Your name is Hebrew. And it hides God's name.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Yo is short for God's name. Hanan means gracious.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "God is gracious.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It first appears in the Hebrew Bible. Second Kings chapter twenty-five verse twenty-three.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Then it travelled the world. Juan. Jean. Giovanni. Ivan. Hans.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Not a John? Tag one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow for your name next.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, tell me:",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Your name is John, your name is Hebrew, and it hides God's name. Yo is short for God's name. Hanan means gracious, God is gracious. It first appears in the Hebrew Bible, 2 Kings 25, verse 23. Then it traveled the world, Juan, Jean, Giovanni, Ivan, Hans. Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel. Not a John? Tag 1? Follow for your name next. So, tell me.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/name_john.layout.json",
+  "igmask": "previews/name_john_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.4,
+  "true_peak": -1.9
+ },
+ "photos": [
+  {
+   "file": "photos/fD_aleppo.jpg",
+   "credit": "Aleppo Codex, c. 930, public domain"
+  },
+  {
+   "file": "photos/nm_john4.jpg",
+   "credit": "Leonardo, St John the Baptist, public domain"
+  },
+  {
+   "file": "photos/nm_qumran.jpg",
+   "credit": "Qumran caves: James Emery, CC BY 2.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 80.6
+}
