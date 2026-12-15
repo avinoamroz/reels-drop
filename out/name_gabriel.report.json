@@ -1,0 +1,145 @@
+{
+ "id": "name_gabriel",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Gabriel?*",
+ "duration": 24.47,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -1.8
+ },
+ "outputs": {
+  "mp4": "out/name_gabriel.mp4",
+  "cover": "covers/name_gabriel_cover.jpg",
+  "preview": "previews/name_gabriel_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/name_gabriel_0.jpg",
+  "1": "out/frames/name_gabriel_1.jpg",
+  "3": "out/frames/name_gabriel_3.jpg",
+  "last": "out/frames/name_gabriel_last.jpg"
+ },
+ "caption_en": "Is your name Gabriel? Tag one 👇\n\nYour name is Hebrew: גבריאל (Gavri'el).\nGever (a strong man) + El (God) = \"strong man of God\" (Brown-Driver-Briggs: \"man of God\"; Behind the Name: \"God is my strong man\").\n\nIt first appears in the Hebrew Bible in Daniel 8:16, where Gabriel explains Daniel's vision (and again in Daniel 9:21).\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Gabriele (Italian), Gabrielle (French, female), Gavriil (Russian), Gábor (Hungarian), Gabriël (Dutch), Gavriel (Hebrew).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Gabriel? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Gabriel.\n\nהשם גבריאל הוא שם עברי. גבר + אל = \"גבר של אלוהים\" (או: \"אלוהים הוא הגיבור שלי\").\nמופיע לראשונה בתנ\"ך בספר דניאל, פרק ח' פסוק ט\"ז.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (Daniel 8:16); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Great Isaiah Scroll (Dead Sea Scrolls), public domain; Fra Angelico, The Annunciation (c. 1426), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "Daniel 8:16, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L6",
+   "until": "L6e"
+  }
+ ],
+ "transcript": {
+  "score": 0.921,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Is your name Gabriel?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Your name is Hebrew. And it's about strength.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Gever means a strong man. El means God.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Strong man of God.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "It first appears in the Hebrew Bible. Daniel chapter eight verse sixteen.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Then it travelled the world. Gabriele. Gabrielle. Gavriil.",
+    "score": 0.5,
+    "flag": "MISS"
+   },
+   {
+    "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Not a Gabriel? Tag one.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow for your name next.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, tell me:",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "is your name Gabriel. Your name is Hebrew, and it's about strength. Gever means a strong man, El means God. It first appears in the Hebrew Bible, Daniel chapter 8 verse 16. Then it traveled the world, Gabriel, Gabriel, Gabriel. Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel. Not in Gabriel, tag 1. Follow for your name next. So, tell me.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/name_gabriel.layout.json",
+  "igmask": "previews/name_gabriel_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -1.8
+ },
+ "photos": [
+  {
+   "file": "photos/hn_isaiah.jpg",
+   "credit": "Great Isaiah Scroll, public domain"
+  },
+  {
+   "file": "templates/photos/hebrew_names_no1/hn_gabriel.jpg",
+   "credit": "Fra Angelico, public domain"
+  },
+  {
+   "file": "photos/nm_qumran.jpg",
+   "credit": "Qumran caves: James Emery, CC BY 2.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 60.1
+}
