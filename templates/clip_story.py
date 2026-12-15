@@ -260,7 +260,7 @@ def run(S):
         for l_ in LS:
             la = win(t, l_["t0"] - 0.1, l_["t1"], 0.35, 0.35)
             if la <= 0.01: continue
-            sz = l_.get("size", 64); n = len(l_["rows"]); hh = (110 if l_.get("title") else 40) + (sz + 26) * n + 40
+            sz = l_.get("size", 64); n = len(l_["rows"]); hh = (110 if l_.get("title") else 40) + (sz + 26) * n + 70
             y = l_.get("y", 900); top = y - hh / 2; WG.panel(cv, 60, top, 860 if SF else 960, hh, la, stroke=SKY); LAY.roles.append("list card")
             yy = top + 70
             if l_.get("title"): WG.title(cv, l_["title"], yy, la, 52, col="#C9D6EA"); yy += 100
