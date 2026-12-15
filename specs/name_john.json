@@ -1,0 +1,262 @@
+{
+ "id": "name_john",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*John?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.12,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Second Kings chapter twenty-five verse twenty-three": "2 Kings 25:23",
+  "two thousand": "2,000"
+ },
+ "lines": [
+  {
+   "say": "Is your name John?",
+   "gap": 0.2
+  },
+  {
+   "say": "Your name is Hebrew. And it hides God's name.",
+   "screen": "Your name is *Hebrew*",
+   "at": "L1:hebrew",
+   "until": "L2"
+  },
+  {
+   "say": "Yo is short for God's name. Hanan means gracious.",
+   "screen": "What *John* means",
+   "until": "L4"
+  },
+  {
+   "say": "God is gracious.",
+   "gap": 0.25
+  },
+  {
+   "say": "It first appears in the Hebrew Bible. Second Kings chapter twenty-five verse twenty-three.",
+   "screen": "In the *Hebrew Bible*",
+   "until": "L5"
+  },
+  {
+   "say": "Then it travelled the world. Juan. Jean. Giovanni. Ivan. Hans.",
+   "screen": "Then it *travelled*",
+   "until": "L6"
+  },
+  {
+   "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+   "screen": "Born in *Hebrew,* ancient Israel's language",
+   "until": "L7"
+  },
+  {
+   "say": "Not a John? Tag one.",
+   "gap": 0.2
+  },
+  {
+   "say": "Follow for your name next.",
+   "gap": 0.15
+  },
+  {
+   "say": "So, tell me:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "name": "John",
+  "he": "יוחנן",
+  "tr": "Yochanan",
+  "word_parts": [
+   [
+    "יו",
+    0
+   ],
+   [
+    "חנן",
+    1
+   ]
+  ],
+  "parts": {
+   "at": "L2-0.1",
+   "until": "L4",
+   "rows": [
+    {
+     "he": "יו",
+     "tr": "Yo",
+     "en": "God",
+     "at": "L2:yo"
+    },
+    {
+     "he": "חנן",
+     "tr": "chanan",
+     "en": "gracious",
+     "at": "L2:hanan"
+    }
+   ]
+  },
+  "meaning": {
+   "at": "L3",
+   "until": "L4-0.05",
+   "text": "God is gracious"
+  },
+  "verse": {
+   "at": "L4:bible",
+   "until": "L5-0.05",
+   "ref": "2 Kings 25:23",
+   "sub": "Johanan, son of Kareah"
+  },
+  "versions": {
+   "at": "L5",
+   "until": "L6-0.05",
+   "items": [
+    {
+     "flag": "ES",
+     "name": "Juan",
+     "lang": "Spanish",
+     "at": "L5:juan"
+    },
+    {
+     "flag": "FR",
+     "name": "Jean",
+     "lang": "French",
+     "at": "L5:jean"
+    },
+    {
+     "flag": "IT",
+     "name": "Giovanni",
+     "lang": "Italian",
+     "at": "L5:giovanni"
+    },
+    {
+     "flag": "RU",
+     "name": "Ivan",
+     "lang": "Russian",
+     "at": "L5:ivan"
+    },
+    {
+     "flag": "DE",
+     "name": "Hans",
+     "lang": "German",
+     "at": "L5:hans"
+    },
+    {
+     "flag": "IE",
+     "name": "Seán",
+     "lang": "Irish"
+    }
+   ]
+  },
+  "age": {
+   "at": "L6:over",
+   "until": "L7-0.05",
+   "value": 2000,
+   "from": 0,
+   "suffix": "+",
+   "sub": "years old"
+  },
+  "tag": {
+   "at": "L7",
+   "until": "L8-0.05",
+   "top": "Not a John?",
+   "big": "Tag a John",
+   "emoji": "👇"
+  },
+  "follow": {
+   "at": "L8",
+   "until": "L9-0.05",
+   "text": "Follow *@noamroz__*",
+   "sub": "for your name next"
+  },
+  "photos": [
+   {
+    "file": "photos/fD_aleppo.jpg",
+    "at": "L4",
+    "until": "L5",
+    "credit": "Aleppo Codex, c. 930, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_john4.jpg",
+    "at": "L5",
+    "until": "L6",
+    "credit": "Leonardo, St John the Baptist, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_qumran.jpg",
+    "at": "L6",
+    "until": "L7",
+    "credit": "Qumran caves: James Emery, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   }
+  ],
+  "hook_back": "L9"
+ },
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L3e"
+  },
+  {
+   "label": "2 Kings 25:23, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L5",
+   "until": "L5e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L6",
+   "until": "L6e"
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "text": "Is your name|*John?*",
+  "label": "Your name might be Hebrew"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "caption_en": "Is your name John? Tag one 👇\n\nYour name is Hebrew: יוחנן (Yochanan).\nYo (short for God's name) + chanan (was gracious) = \"God is gracious\".\n\nIt first appears in the Hebrew Bible in 2 Kings 25:23: Johanan, son of Kareah, in Judah. In English it became John through Greek (Ioannes) and Latin (Iohannes).\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Juan (Spanish), Jean (French), Giovanni (Italian), Ivan (Russian), Hans (German), Seán (Irish).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a John? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a John.\n\nהשם יוחנן (ג'ון) הוא שם עברי. יו + חנן = \"אלוהים חנן\".\nמופיע לראשונה בתנ\"ך בספר מלכים ב', פרק כ\"ה פסוק כ\"ג: יוחנן בן קרח.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (2 Kings 25:23); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Leonardo da Vinci, Saint John the Baptist (c. 1513), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel"
+}
