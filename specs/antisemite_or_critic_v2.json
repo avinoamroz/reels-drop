@@ -1,0 +1,617 @@
+{
+ "id": "antisemite_or_critic_v2",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Criticism or *antisemitism?*|Let's test you.",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "anti-Semitism": "antisemitism",
+  "Anti-Semitism": "Antisemitism",
+  "anti-Semitic": "antisemitic",
+  "Criticizing": "Criticising",
+  "Criticize": "Criticise",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Criticism or anti-Semitism? Let's test you.",
+   "gap": 0.2
+  },
+  {
+   "say": "Number one. Israel's government is making a mistake in this war.",
+   "gap": 1.7
+  },
+  {
+   "say": "Criticism. Normal politics. Israelis say it every day.",
+   "gap": 0.3
+  },
+  {
+   "say": "Two. Israelis are the new Nazis.",
+   "gap": 1.7
+  },
+  {
+   "say": "Anti-Semitism. That's demonization.",
+   "gap": 0.3
+  },
+  {
+   "say": "Three. I oppose Israel's settlement policy.",
+   "gap": 1.7
+  },
+  {
+   "say": "Criticism. A policy debate.",
+   "gap": 0.3
+  },
+  {
+   "say": "Four. Of all 193 countries, only Israel shouldn't exist.",
+   "gap": 1.7
+  },
+  {
+   "say": "Anti-Semitism. That's delegitimization.",
+   "gap": 0.3
+  },
+  {
+   "say": "Five. Boycott only Israel, ignore every other conflict.",
+   "gap": 1.7
+  },
+  {
+   "say": "Anti-Semitism. Double standards.",
+   "gap": 0.3
+  },
+  {
+   "say": "How many did you get? Comment your score.",
+   "gap": 0.2
+  },
+  {
+   "say": "Criticize Israel's government all you like. Fail these three tests, and it's something else.",
+   "gap": 0.2
+  },
+  {
+   "say": "Criticizing Israeli policy is not anti-Semitic. Israelis do it every day.",
+   "gap": 0.2
+  },
+  {
+   "say": "Heard a claim about Israel? Comment debunk with it. Got an idea? Comment idea. I'll try to make a video about it.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "until": "L15e"
+  },
+  {
+   "say": "So: criticism, or anti-Semitism?",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   31.6,
+   9.0
+  ],
+  "hook_y": 420,
+  "photos": [
+   {
+    "file": "templates/photos/antisemite_or_critic_v2/jl_il_knesset.jpg",
+    "at": 0,
+    "until": "L1",
+    "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    "dim": 0.65
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic_v2/navy.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.0,
+    "at": "L1",
+    "until": "L11"
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic_v2/bc_fd_tlvair.jpg",
+    "at": "L11",
+    "until": "L13",
+    "credit": "Yong Woo Park, CC BY 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ],
+    "dim": 0.6
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic_v2/tsi_kap1.jpg",
+    "at": "L13",
+    "until": "L14",
+    "credit": "Oren Rozen, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    "dim": 0.45
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic_v2/navy.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.0,
+    "at": "L14",
+    "until": "L16"
+   },
+   {
+    "file": "templates/photos/antisemite_or_critic_v2/jl_il_knesset.jpg",
+    "at": "L16",
+    "until": "END",
+    "credit": "Clema12, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "dim": 0.65
+   }
+  ],
+  "overlays": [
+   {
+    "at": -0.5,
+    "until": "L1-0.15",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#1E9E57"
+   },
+   {
+    "at": -0.5,
+    "until": "L1-0.15",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#C0392B"
+   },
+   {
+    "at": "L1",
+    "until": "L1e-0.2",
+    "text": "Example *1* of 5",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L1e",
+    "until": "L1e+0.75",
+    "text": "You decide: *2*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L1e+0.95",
+    "until": "L2-0.15",
+    "text": "You decide: *1*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L2",
+    "until": "L2e",
+    "text": "Normal politics. *Israelis say it daily.*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L1",
+    "until": "L2e",
+    "text": "Israel's government is making|a *mistake* in this war.",
+    "y": 660,
+    "size": 68
+   },
+   {
+    "at": "L1",
+    "until": "L2-0.15",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L1",
+    "until": "L2e",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L2",
+    "until": "L2e",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#1E9E57"
+   },
+   {
+    "at": "L3",
+    "until": "L3e-0.2",
+    "text": "Example *2* of 5",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L3e",
+    "until": "L3e+0.75",
+    "text": "You decide: *2*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L3e+0.95",
+    "until": "L4-0.15",
+    "text": "You decide: *1*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L4",
+    "until": "L4e",
+    "text": "Test failed: *Demonization*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L3",
+    "until": "L4e",
+    "text": "Israelis are the *new Nazis.*",
+    "y": 660,
+    "size": 68
+   },
+   {
+    "at": "L3",
+    "until": "L4e",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L3",
+    "until": "L4-0.15",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L4",
+    "until": "L4e",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#C0392B"
+   },
+   {
+    "at": "L5",
+    "until": "L5e-0.2",
+    "text": "Example *3* of 5",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L5e",
+    "until": "L5e+0.75",
+    "text": "You decide: *2*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L5e+0.95",
+    "until": "L6-0.15",
+    "text": "You decide: *1*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L6",
+    "until": "L6e",
+    "text": "A policy debate. *Fair game.*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L5",
+    "until": "L6e",
+    "text": "I oppose Israel's|*settlement policy.*",
+    "y": 660,
+    "size": 68
+   },
+   {
+    "at": "L5",
+    "until": "L6-0.15",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L5",
+    "until": "L6e",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L6",
+    "until": "L6e",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#1E9E57"
+   },
+   {
+    "at": "L7",
+    "until": "L7e-0.2",
+    "text": "Example *4* of 5",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L7e",
+    "until": "L7e+0.75",
+    "text": "You decide: *2*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L7e+0.95",
+    "until": "L8-0.15",
+    "text": "You decide: *1*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L8",
+    "until": "L8e",
+    "text": "Test failed: *Delegitimization*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L7",
+    "until": "L8e",
+    "text": "Of all 193 countries,|only Israel *shouldn't exist.*",
+    "y": 660,
+    "size": 68
+   },
+   {
+    "at": "L7",
+    "until": "L8e",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.15",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L8",
+    "until": "L8e",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#C0392B"
+   },
+   {
+    "at": "L9",
+    "until": "L9e-0.2",
+    "text": "Example *5* of 5",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L9e",
+    "until": "L9e+0.75",
+    "text": "You decide: *2*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L9e+0.95",
+    "until": "L10-0.15",
+    "text": "You decide: *1*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L10",
+    "until": "L10e",
+    "text": "Test failed: *Double standards*",
+    "y": 420,
+    "size": 60
+   },
+   {
+    "at": "L9",
+    "until": "L10e",
+    "text": "Boycott *only Israel,*|ignore every other conflict.",
+    "y": 660,
+    "size": 68
+   },
+   {
+    "at": "L9",
+    "until": "L10e",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.15",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#3A4660"
+   },
+   {
+    "at": "L10",
+    "until": "L10e",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#C0392B"
+   },
+   {
+    "at": "L11",
+    "until": "L11e",
+    "text": "How many did you get?",
+    "y": 420,
+    "size": 64
+   },
+   {
+    "at": "L11",
+    "until": "L11e",
+    "text": "*?* / 5|Comment your *score*",
+    "y": 820,
+    "size": 96
+   },
+   {
+    "at": "L12",
+    "until": "L12e",
+    "text": "Criticise the government?|*All you like.*",
+    "y": 620,
+    "size": 70
+   },
+   {
+    "at": "L12:fail",
+    "until": "L12e",
+    "text": "Fail the 3 tests?|*Something else.*",
+    "y": 980,
+    "size": 70
+   },
+   {
+    "at": "L13",
+    "until": "L13e",
+    "text": "Criticising Israeli policy|is *not* antisemitic.",
+    "y": 620,
+    "size": 66
+   },
+   {
+    "at": "L13:israelis",
+    "until": "L13e",
+    "text": "Israelis do it|*every day.*",
+    "y": 980,
+    "size": 66
+   },
+   {
+    "at": "L14:debunk",
+    "until": "L14e",
+    "text": "*DEBUNK*",
+    "y": 720,
+    "size": 120
+   },
+   {
+    "at": "L14:idea",
+    "until": "L14e",
+    "text": "*IDEA*",
+    "y": 960,
+    "size": 120
+   },
+   {
+    "at": "L16",
+    "until": "END",
+    "text": "Criticism or *antisemitism?*",
+    "y": 420,
+    "size": 64
+   },
+   {
+    "at": "L16",
+    "until": "END",
+    "text": "CRITICISM",
+    "y": 940,
+    "size": 76,
+    "pill": "#1E9E57"
+   },
+   {
+    "at": "L16",
+    "until": "END",
+    "text": "ANTISEMITISM",
+    "y": 1130,
+    "size": 76,
+    "pill": "#C0392B"
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     "L11",
+     "L11e"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  {
+   "label": "Generic examples. Tests: Sharansky, JPSR",
+   "year": 2004,
+   "at": "L1",
+   "until": "L11"
+  }
+ ],
+ "cover": {
+  "t": 0.6,
+  "big": "?/5",
+  "text": "Criticism or|*antisemitism?*"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Antisemitism",
+  "#FreeSpeech"
+ ],
+ "caption_en": "Criticism or antisemitism? Test yourself, 5 rounds 👇\n\n1. \"Israel's government is making a mistake in this war.\" Criticism: normal politics.\n2. \"Israelis are the new Nazis.\" Antisemitism: demonization.\n\nBtw, I take one claim about Israel at a time and check it against the sources. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. \"I oppose Israel's settlement policy.\" Criticism: a policy debate.\n4. \"Of all 193 countries, only Israel shouldn't exist.\" Antisemitism: delegitimization.\n5. \"Boycott only Israel, ignore every other conflict.\" Antisemitism: double standards.\n\nThe tests come from Natan Sharansky's 3D test (2004): Demonization, Delegitimization, Double standards. The statements are generic examples, not quotes from real people.\n\nHow many did you get? Comment your score 👇\n\nCriticising Israeli policy is not antisemitic. Israelis do it every day. Criticise Israel's government all you like. Fail these 3 tests, and it's something else.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\n\nJoin us: follow @noamroz__ and share.\n\nביקורת או אנטישמיות? בחנו את עצמכם, 5 סיבובים.\nהמבחנים מתוך מבחן ה-3D של נתן שרנסקי (2004): דמוניזציה, דה-לגיטימציה וסטנדרט כפול.\nלבקר את מדיניות ישראל זה לא אנטישמיות. ישראלים עושים את זה כל יום. נכשלים ב-3 המבחנים? זה כבר משהו אחר.\nכמה צדקתם? כתבו את התוצאה בתגובות.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון\n\nSource: Natan Sharansky, \"3D Test of Anti-Semitism: Demonization, Double Standards, Delegitimization\", Jewish Political Studies Review 16:3-4 (Fall 2004).\nPhotos (Wikimedia Commons): Clema12, Oren Rozen (CC BY-SA 4.0); Yong Woo Park (CC BY 4.0).\nMade with AI tools.\n\n#Israel #Antisemitism #FreeSpeech"
+}
