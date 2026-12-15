@@ -211,7 +211,7 @@ def run(S):
         for p in P:                                            # credit line of the photo on screen
             ca = win(t, p["t0"], p["t1"], 0.25, 0.25)
             if ca > 0.01 and p.get("credit"):
-                with LAY.role("photo credit"): WG.small(cv, "Photo: " + p["credit"], CX, zy(D, "credit_y", 1712, 1236), 0.85 * ca)
+                with LAY.role("photo credit"): WG.small(cv, ("Video: " if p.get("clip") else "Photo: ") + p["credit"], CX, zy(D, "credit_y", 1712, 1236), 0.85 * ca)
         for g in BIG:
             ga = win(t, g["t0"] - 0.1, g["t1"], 0.35, 0.35)
             if ga > 0.01:
