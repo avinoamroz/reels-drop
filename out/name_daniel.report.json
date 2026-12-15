@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Daniel?*",
- "duration": 24.67,
+ "duration": 24.57,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/name_daniel.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.947,
+  "score": 0.974,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -67,9 +67,9 @@
     "flag": "ok"
    },
    {
-    "line": "Dani means my judge. El means God.",
-    "score": 0.714,
-    "flag": "MISS"
+    "line": "Danny means my judge. El means God.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "God is my judge.",
@@ -107,7 +107,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Is your name Daniel? Your name is Hebrew, and it's a full sentence. Danny means my judge. L means God. God is my judge. You'll find it in the Hebrew Bible. Daniel chapter one, verse six. Then it traveled the world. Daniele, Daniel, Danny. Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel. Not a Daniel, tag one. Follow for your name next. So, tell me.",
+  "heard": "Is your name Daniel? Your name is Hebrew, and it's a full sentence. Danny means my judge. El means God. God is my judge. You'll find it in the Hebrew Bible. Daniel chapter 1 verse 6. Then it traveled the world. Daniele. Daniele. Danny. Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel. Not a Daniel. Tag 1. Follow for your name next. So tell me.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -122,7 +122,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -2.2
  },
  "photos": [
   {
@@ -141,5 +141,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 60.5
+ "render_s": 79.0
 }
