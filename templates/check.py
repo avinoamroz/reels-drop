@@ -10,6 +10,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 def norm(s):
     from num2words import num2words
     s = s.lower().replace("u.n.", "un").replace("%", " percent")
+    # years (1000 to 2099, no thousands comma) are compared as spoken years: "1948" = "nineteen forty eight" (Noam 14 Dec:
+    # years are written as words in the say text, while whisper writes them as digits)
+    s = re.sub(r"(?<![\d,.])(1\d{3}|20\d{2})(?![\d]|[,.]\d)", lambda m: " " + num2words(int(m.group()), to="year") + " ", s)
     s = re.sub(r"(\d),(\d)", r"\1\2", s)
     s = re.sub(r"\d+(\.\d+)?", lambda m: " " + num2words(float(m.group()) if "." in m.group() else int(m.group())) + " ", s)
     s = re.sub(r"[^a-z0-9' ]+", " ", s.replace("-", " "))

@@ -1,0 +1,632 @@
+{
+ "id": "jewish_journey_exile",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*2,000* years away.|One way home.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.05,
+  "gap": 0.16,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Two thousand": "2,000",
+  "Twenty six centuries": "26 centuries",
+  "Forty eight years": "48 years",
+  "Sixty five years": "65 years",
+  "Fourteen ninety two": "1492",
+  "eighteen eighty one": "1881",
+  "Eighteen eighty two": "1882",
+  "Nineteen forty eight": "1948",
+  "eight hundred and six thousand": "806,000"
+ },
+ "lines": [
+  {
+   "say": "Two thousand years away. One way home.",
+   "gap": 0.22
+  },
+  {
+   "say": "Twenty six centuries ago, Babylon burns the Temple in Jerusalem, and exiles the Jews."
+  },
+  {
+   "say": "Forty eight years later, Persia's King Cyrus lets them go home."
+  },
+  {
+   "say": "In the year seventy, Rome destroys the Second Temple."
+  },
+  {
+   "say": "Sixty five years later, Rome crushes the Bar Kokhba revolt, and renames the land Syria Palaestina."
+  },
+  {
+   "say": "The Jews scatter: the Talmud in Babylonia, a golden age in Spain."
+  },
+  {
+   "say": "Fourteen ninety two: Spain expels its Jews."
+  },
+  {
+   "say": "In Eastern Europe, eighteen eighty one brings a wave of pogroms."
+  },
+  {
+   "say": "Eighteen eighty two: the first pioneers land in Jaffa, and build new villages."
+  },
+  {
+   "say": "Then, the Holocaust. Nearly six million Jews murdered.",
+   "gap": 0.35
+  },
+  {
+   "say": "Nineteen forty eight: Israel is born, with eight hundred and six thousand people. Home."
+  },
+  {
+   "follow": true,
+   "screen_he": "אוהבים עובדות על ישראל? עקבו"
+  },
+  {
+   "say": "Heard a claim about this history? Comment DEBUNK. Got an idea? Comment IDEA.",
+   "screen": "Comment *DEBUNK* or *IDEA*",
+   "screen_he": "כתבו DEBUNK או IDEA"
+  },
+  {
+   "say": "That's what home means, after",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "cam0": [
+   27.0,
+   38.5,
+   27
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1:babylon",
+    "year": -586,
+    "he": "שנת ג'קע\"ה"
+   },
+   {
+    "at": "L2:cyrus",
+    "year": -538,
+    "he": "שנת ג'רכ\"ג"
+   },
+   {
+    "at": "L3:seventy",
+    "year": 70,
+    "he": "שנת ג'תת\"ל"
+   },
+   {
+    "at": "L4:bar",
+    "year": 135,
+    "he": "שנת ג'תתצ\"ה"
+   },
+   {
+    "at": "L5:talmud",
+    "year": 500,
+    "he": "שנת ד'ר\"ס",
+    "label": "c. 500 CE"
+   },
+   {
+    "at": "L5:golden",
+    "year": 1000,
+    "he": "שנת ד'תש\"ס",
+    "label": "c. 1000 CE"
+   },
+   {
+    "at": "L6:spain",
+    "year": 1492,
+    "he": "שנת ה'רנ\"ב"
+   },
+   {
+    "at": "L7:eighteen",
+    "year": 1881,
+    "he": "שנת ה'תרמ\"א"
+   },
+   {
+    "at": "L8:eighteen",
+    "year": 1882,
+    "he": "שנת ה'תרמ\"ב"
+   },
+   {
+    "at": "L10:nineteen",
+    "year": 1948,
+    "he": "שנת ה'תש\"ח"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L9",
+    "until": "L9e+0.35",
+    "title": "THE HOLOCAUST",
+    "he": "השואה",
+    "lines": [
+     {
+      "text": "*1933* to *1945*",
+      "size": 76,
+      "delay": 0.2
+     },
+     {
+      "text": "Nearly *6,000,000* Jews murdered",
+      "size": 60,
+      "he": "כמעט שישה מיליון יהודים נרצחו",
+      "delay": 0.6
+     }
+    ],
+    "src": "Source: Yad Vashem",
+    "src_he": "יד ושם"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:babylon",
+    "fly": "L1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.3,
+     32.0,
+     110
+    ],
+    "title": "JERUSALEM",
+    "he": "ירושלים",
+    "icon": "🔥",
+    "cap": "Babylon burns the First Temple",
+    "cap_he": "חורבן בית ראשון",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "586 לפנה\"ס"
+   },
+   {
+    "at": "L1:jews",
+    "fly": "L1:exiles-0.4",
+    "lon": 44.42,
+    "lat": 32.54,
+    "via": [
+     [
+      36.3,
+      33.5
+     ],
+     [
+      38.6,
+      35.6
+     ],
+     [
+      40.9,
+      34.4
+     ],
+     [
+      43.3,
+      33.4
+     ]
+    ],
+    "cam": [
+     41.5,
+     33.6,
+     62
+    ],
+    "title": "BABYLON",
+    "he": "בבל",
+    "icon": "⛓",
+    "cap": "Into exile in Babylon",
+    "cap_he": "גלות בבל",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "גלות בבל"
+   },
+   {
+    "at": "L2:home",
+    "fly": "L2:cyrus-0.3",
+    "lon": 35.23,
+    "lat": 31.78,
+    "via": [
+     [
+      43.3,
+      33.9
+     ],
+     [
+      40.6,
+      35.1
+     ],
+     [
+      38.0,
+      35.4
+     ],
+     [
+      36.3,
+      33.6
+     ]
+    ],
+    "cam": [
+     35.3,
+     32.0,
+     110
+    ],
+    "title": "THE RETURN",
+    "he": "שיבת ציון",
+    "icon": "📜",
+    "cap": "Cyrus: go home and rebuild",
+    "cap_he": "כורש: שובו לציון ובנו",
+    "ref": "Source: Ezra 1, Jewish Virtual Library",
+    "ref_he": "עזרא א"
+   },
+   {
+    "at": "L3:rome",
+    "fly": "L3:rome-0.8",
+    "nopath": true,
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.2,
+     31.85,
+     140
+    ],
+    "title": "THE SECOND TEMPLE",
+    "he": "בית שני",
+    "icon": "🔥",
+    "cap": "Rome destroys the Second Temple",
+    "cap_he": "רומא מחריבה את בית שני",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "70 לספירה"
+   },
+   {
+    "at": "L4:renames",
+    "fly": "L4:crushes-0.4",
+    "nopath": true,
+    "lon": 35.13,
+    "lat": 31.73,
+    "cam": [
+     35.1,
+     31.9,
+     125
+    ],
+    "title": "JUDAEA",
+    "he": "יהודה",
+    "icon": "📜",
+    "cap": "Roman province renamed: Syria Palaestina",
+    "cap_he": "המחוז הרומי נקרא סוריה פלשתינה",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "135 לספירה"
+   },
+   {
+    "at": "L5:scatter",
+    "fly": "L5",
+    "lon": 35.23,
+    "lat": 31.78,
+    "nopath": true,
+    "cam": [
+     24.0,
+     36.5,
+     25
+    ],
+    "branches": [
+     [
+      [
+       35.0,
+       32.0
+      ],
+      [
+       31.5,
+       33.4
+      ],
+      [
+       24.0,
+       36.2
+      ],
+      [
+       16.0,
+       38.6
+      ],
+      [
+       12.49,
+       41.89
+      ]
+     ],
+     [
+      [
+       35.0,
+       31.6
+      ],
+      [
+       32.5,
+       31.6
+      ],
+      [
+       29.92,
+       31.2
+      ]
+     ],
+     [
+      [
+       35.4,
+       32.2
+      ],
+      [
+       36.6,
+       33.6
+      ],
+      [
+       39.5,
+       35.0
+      ],
+      [
+       42.5,
+       33.9
+      ],
+      [
+       44.4,
+       32.0
+      ]
+     ],
+     [
+      [
+       34.9,
+       31.9
+      ],
+      [
+       30.0,
+       33.4
+      ],
+      [
+       20.0,
+       35.2
+      ],
+      [
+       10.0,
+       37.6
+      ],
+      [
+       2.0,
+       37.4
+      ],
+      [
+       -4.78,
+       37.88
+      ]
+     ]
+    ],
+    "title": "THE DIASPORA",
+    "he": "התפוצות",
+    "icon": "📖",
+    "cap": "Babylonia: the Talmud. Spain: a golden age.",
+    "cap_he": "בבל: התלמוד. ספרד: תור הזהב",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "הגולה"
+   },
+   {
+    "at": "L6:spain",
+    "fly": "L6",
+    "lon": -4.02,
+    "lat": 39.86,
+    "nopath": true,
+    "cam": [
+     8.0,
+     38.5,
+     32
+    ],
+    "branches": [
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -5.6,
+       36.2
+      ],
+      [
+       -5.0,
+       34.03
+      ]
+     ],
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -0.5,
+       38.6
+      ],
+      [
+       6.0,
+       38.2
+      ],
+      [
+       15.0,
+       37.6
+      ],
+      [
+       20.0,
+       37.8
+      ],
+      [
+       22.94,
+       40.64
+      ]
+     ],
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -0.5,
+       38.4
+      ],
+      [
+       8.0,
+       37.6
+      ],
+      [
+       17.0,
+       36.4
+      ],
+      [
+       25.0,
+       37.6
+      ],
+      [
+       26.5,
+       40.2
+      ],
+      [
+       28.97,
+       41.01
+      ]
+     ]
+    ],
+    "title": "SPAIN",
+    "he": "ספרד",
+    "icon": "⛵",
+    "cap": "Expelled from Spain",
+    "cap_he": "גירוש ספרד",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "1492",
+    "skip_labels": [
+     "SPAIN"
+    ]
+   },
+   {
+    "at": "L7:eastern",
+    "fly": "L7",
+    "lon": 32.26,
+    "lat": 48.51,
+    "from": [
+     12.49,
+     41.89
+    ],
+    "via": [
+     [
+      11.0,
+      46.5
+     ],
+     [
+      8.27,
+      50.0
+     ],
+     [
+      14.0,
+      51.2
+     ],
+     [
+      19.94,
+      50.06
+     ],
+     [
+      26.0,
+      49.6
+     ]
+    ],
+    "cam": [
+     24.0,
+     48.0,
+     34
+    ],
+    "title": "EASTERN EUROPE",
+    "he": "מזרח אירופה",
+    "icon": "🏚",
+    "cap": "1881: a wave of pogroms",
+    "cap_he": "1881: גל של פוגרומים",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "פרעות"
+   },
+   {
+    "at": "L8:jaffa",
+    "fly": "L8:eighteen",
+    "lon": 34.75,
+    "lat": 32.05,
+    "via": [
+     [
+      30.73,
+      46.48
+     ],
+     [
+      29.0,
+      41.2
+     ],
+     [
+      26.4,
+      38.6
+     ],
+     [
+      27.5,
+      35.8
+     ],
+     [
+      31.5,
+      33.6
+     ]
+    ],
+    "cam": [
+     34.9,
+     32.2,
+     95
+    ],
+    "title": "THE FIRST ALIYAH",
+    "he": "העלייה הראשונה",
+    "icon": "🌱",
+    "cap": "Pioneers land in Jaffa",
+    "cap_he": "החלוצים נוחתים ביפו",
+    "ref": "Source: Jewish Virtual Library",
+    "ref_he": "1882"
+   },
+   {
+    "at": "L10:israel",
+    "fly": "L10:nineteen-0.3",
+    "nopath": true,
+    "lon": 34.77,
+    "lat": 32.07,
+    "cam": [
+     35.0,
+     31.95,
+     100
+    ],
+    "icon_dx": -150,
+    "icon_dy": -20,
+    "title": "ISRAEL",
+    "he": "ישראל",
+    "flag": "IL",
+    "cap": "Independence: 806,000 people",
+    "cap_he": "עצמאות: 806,000 תושבים",
+    "ref": "Source: Israel CBS",
+    "ref_he": "הלמ\"ס"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L13-0.2",
+    "cam": [
+     27.0,
+     38.5,
+     27
+    ],
+    "dur": 2.0
+   }
+  ],
+  "path_fade": [
+   "L13-0.2",
+   "L13e+0.4"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Jewish Virtual Library; Ezra 1; Yad Vashem; Israel CBS",
+   "year": 2026
+  }
+ ],
+ "cover": {
+  "t": 30.0,
+  "text": "*2,000* years away.|One way home.",
+  "label": "From exile to return"
+ },
+ "caption_en": "2,000 years away. One way home. The Jewish journey from exile to return 👇\n\n1. 586 BCE: Babylon destroys Jerusalem and the First Temple, and exiles the Jews.\n2. 538 BCE: after Persia's King Cyrus takes Babylon, the exiles may go home and rebuild (Ezra 1).\n\nBtw, I tell the story of Israel and the Jewish people one chapter at a time, with sources. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. 70 CE: Rome destroys the Second Temple.\n4. 135 CE: Rome crushes the Bar Kokhba revolt and renames the province of Judaea \"Syria Palaestina\".\n5. In exile: the Talmud in Babylonia, a golden age in Spain.\n6. 1492: Spain expels its Jews.\n7. 1881: a wave of pogroms in the Russian Empire.\n8. 1882: the first Biluim land in Jaffa. The First Aliyah begins.\n9. 1933 to 1945: the Holocaust. By 1945, nearly six million Jews had been murdered.\n10. 1948: Israel is born, with about 806,000 people.\n\nMany peoples have lived in this land over these centuries, and today Jews and Arabs both call it home.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "2,000 שנה בגלות. דרך אחת הביתה. 586 לפנה\"ס: חורבן בית ראשון וגלות בבל. 538 לפנה\"ס: הצהרת כורש ושיבת ציון. 70 לספירה: חורבן בית שני. 135: מרד בר כוכבא, והמחוז הרומי נקרא \"סוריה פלשתינה\". בבל: התלמוד. ספרד: תור הזהב. 1492: גירוש ספרד. 1881: פוגרומים במזרח אירופה. 1882: העלייה הראשונה. 1933 עד 1945: השואה, כמעט שישה מיליון יהודים נרצחו. 1948: מדינת ישראל, כ-806,000 תושבים.\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון. עקבו אחרי @noamroz__",
+ "caption_sources": "Sources: Jewish Virtual Library (Babylonian Exile; Bar Kokhba Revolt; The First Aliyah); Ezra 1; Met Museum (Cyrus, 539 BCE); Yad Vashem; Israel Central Bureau of Statistics. Hebrew years by calendar conversion.\nMade with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#Aliyah"
+ ]
+}
