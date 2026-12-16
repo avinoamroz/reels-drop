@@ -118,7 +118,7 @@ def heteronym(w, p1, p2, n1, n2, ctx=frozenset()):
         return None
     if w == "read":
         if p1 in S("have", "has", "had", "was", "were", "been", "being", "i've", "you've", "we've", "they've", "already",
-                   "is", "are", "be", "well", "widely", "never") or n1 in S("yesterday", "last") \
+                   "is", "are", "be", "well", "widely", "never", "who's", "he's", "she's", "it's") or n1 in S("yesterday", "last") \
                 or (p1 not in MODAL and ctx & PAST_CUES):
             return "read_past"
         if p1 in MODAL or p1 in S("you", "and", "they", "we", "i") and n1 in S("it", "this", "the", "a", "books", "english", "more", "aloud", "out"):

@@ -211,6 +211,66 @@ class Geo:
         return out, M
 
 
+class HoloGeo(Geo):
+    """map_style "holo" (16 Dec 2026, bible_map_p1): the core/holo.py look (dark blue ocean, lon/lat grid, navy land, cyan glow,
+    scanlines) for ancient journeys: the COAST glows full, modern borders only faintly (D["borders"], default 0.3), ancient
+    rivers and the Dead Sea / Sea of Galilee in dim cyan, the whole land of Israel in the holo sky shade with Judea and
+    Samaria (West Bank) and Gaza a slightly different shade and the Green Line in green."""
+    def __init__(s, borders=0.3):
+        super().__init__()
+        import holo as HO
+        s.HO = HO; s.borders = float(borders); s.t = 0.0
+    def render(s, cam):
+        HO = s.HO
+        lon, lat, k = cam
+        v = mt.View((lon, lat), FOCUS, k, 0.0, math.cos(math.radians(lat))); M = v.M(); inv = np.linalg.inv(M)
+        c = mt.apply(inv, np.array([[-60, -60], [W + 60, -60], [-60, H + 60], [W + 60, H + 60]], float))
+        vb = (c[:, 0].min(), c[:, 1].min(), c[:, 0].max(), c[:, 1].max())
+        g = (np.arange(H, dtype=np.float32) / H)[:, None, None]
+        cv = (HO.OCEAN0 * (1 - g) + HO.OCEAN1 * g).repeat(W, 1).astype(np.uint8)
+        grid = np.zeros_like(cv)
+        for gl in range(-180, 181, 5):
+            x = int(round(mt.apply(M, np.array([[gl, 0.0]]))[0, 0] * mt.SC))
+            cv2.line(grid, (x, -10), (x, (H + 10) * mt.SC), HO.CYAN.tolist(), 1, cv2.LINE_AA, mt.SS)
+        for gl in range(-80, 81, 5):
+            y = int(round(mt.apply(M, np.array([[0.0, gl]]))[0, 1] * mt.SC))
+            cv2.line(grid, (-10, y), ((W + 10) * mt.SC, y), HO.CYAN.tolist(), 1, cv2.LINE_AA, mt.SS)
+        cv = cv2.add(cv, (grid * 0.07).astype(np.uint8))
+        lw = max(1.0, min(k / 45, 2.2))
+        mask = np.zeros((H, W), np.uint8); one = np.array([255.0]); bord = np.zeros_like(cv)
+        for code, rings in s.m.world.items():
+            if code in ("ISR", "PSE"): continue
+            mt.fill(cv, M, s.shape[code], HO.LANDC, 1.0, vb)
+            mt.fill(mask, M, s.shape[code], one, 1.0, vb)
+            mt.fill(bord, M, s.shape[code], np.zeros(3, np.float32), 1.0, vb, outline=HO.CYAN, lw=lw)
+        for r in (s.m.sinai, s.m.golan): mt.fill(cv, M, r, HO.LANDC, 1.0, vb)
+        for r in (s.m.sinai, s.m.golan, s.m.isr, s.m.terr): mt.fill(mask, M, r, one, 1.0, vb)
+        lakes = [(np.array(p, float), (min(x for x, _ in p), min(y for _, y in p), max(x for x, _ in p), max(y for _, y in p))) for p in LAKES]
+        mt.fill(mask, M, lakes, np.array([0.0]), 1.0, vb)
+        # coast = edge of the land mask (full glow); borders = country outlines (faint)
+        er = max(1, int(round(lw)))
+        coast = cv2.morphologyEx(mask, cv2.MORPH_GRADIENT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * er + 1, 2 * er + 1)))
+        glow = (coast.astype(np.float32)[..., None] / 255.0) * HO.CYAN[None, None, :] * 0.9
+        # the land of Israel: holo sky shade, territories a slightly different shade
+        mt.fill(cv, M, s.m.isr, HO.ISR_FILL, 0.62, vb)
+        mt.fill(cv, M, s.m.terr, HO.TERR_FILL, 0.62, vb)
+        isr_o = np.zeros_like(cv); mt.fill(isr_o, M, s.m.isr, np.zeros(3, np.float32), 1.0, vb, outline=HO.CYAN, lw=lw)
+        mt.fill(cv, M, lakes, HO.OCEAN1 * 1.5, 1.0, vb)
+        glow = np.maximum(glow, bord.astype(np.float32) * s.borders * 0.75)
+        glow = np.maximum(glow, isr_o.astype(np.float32) * max(s.borders, 0.45) * 0.75)
+        gb = cv2.GaussianBlur(glow, (0, 0), 5)
+        out = cv.astype(np.float32) + gb * 0.9 + glow * 0.55
+        out = np.clip(out, 0, 255).astype(np.uint8)
+        # rivers (ancient routes follow them): dim cyan
+        for name, pts in RIVERS.items():
+            p = np.round(mt.apply(M, np.array(pts, float)) * mt.SC).astype(np.int32)
+            lay = out.copy(); cv2.polylines(lay, [p], False, (200, 170, 90), max(1, int(round(min(3.0, k / 50)))), cv2.LINE_AA, mt.SS)
+            cv2.addWeighted(lay, 0.55, out, 0.45, 0, out)
+        mt.fill(out, M, s.m.terr, np.zeros(3, np.float32), 0.0, vb, outline=HO.GREEN_LINE, lw=max(2, min(k / 40, 4)), oalpha=0.95)
+        out = HO.scanlines(out, s.t)
+        return out.astype(np.float32) * SHADE, M
+
+
 def smooth(pts, n=14):
     """Catmull-Rom through geo waypoints -> dense polyline"""
     P = [np.array(p, float) for p in pts]
@@ -252,7 +312,8 @@ def run(S):
     global FOCUS
     if D.get("focus"): FOCUS = tuple(float(x) for x in D["focus"])
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
-    G = Geo()
+    HOLO = D.get("map_style") == "holo"
+    G = HoloGeo(D.get("borders", 0.3)) if HOLO else Geo()
     # ---------------------------------------------------------------- stops, camera keys, paths
     cam0 = list(D.get("cam0", [38.0, 33.0, 55.0]))
     ST = []
@@ -354,16 +415,31 @@ def run(S):
             if (cur.get("icon") or cur.get("flag")) and cur.get("icon_hold") is None:
                 ix, iy = px + cur.get("icon_dx", 0), py + cur.get("icon_dy", -100); boxes.append((ix - 76, iy - 76, ix + 76, iy + 76))
         out = []
-        for L in sorted(LBL, key=lambda l: l.get("prio", 50)):
+        lbl = list(LBL)
+        if cur is not None and cur.get("place"):
+            lbl.append(dict(text=cur["place"], lon=cur["lon"], lat=cur["lat"], prio=-1, place=True, size=46, sizes=[46, 40],
+                            cols=[GOLD, "#BFE9FF"], dirs=cur.get("place_dirs")))
+        for L in sorted(lbl, key=lambda l: l.get("prio", 50)):
             if k < L.get("kmin", 0) or k >= L.get("kmax", 1e9): continue
             if L["text"].replace("|", " ").upper() in skip: continue
             ax, ay = geo2px(M, L["lon"], L["lat"])
             if not (BAND[0] - 140 < ay < BAND[1] + 140 and 0 < ax < 1000): continue
             lines = L["text"].split("|"); sz = L.get("size", 40)
-            bw, bh = max(MEAS.tw(x, sz) for x in lines), sz * 1.12 * len(lines)
+            szs = L.get("sizes") or [sz] * len(lines); szs = (szs + [szs[-1]] * len(lines))[:len(lines)]
+            bw, bh = max(MEAS.tw(x, z) for x, z in zip(lines, szs)), sum(z * 1.12 for z in szs)
             dirs = [math.radians(d) for d in L["dirs"]] if L.get("dirs") else \
                 [math.pi, 0, -math.pi / 2, math.pi / 2] + [j * math.pi / 6 for j in range(12) if j % 3]
             rad = L.get("radii", (60, 100, 140, 180))
+            if L.get("place"):            # the stop's own name: beside the pin (edge anchored), nearest side first
+                cands = [(math.cos(math.radians(d)) * (r + bw / 2), math.sin(math.radians(d)) * (r + bh / 2))
+                         for r in (66, 92, 125) for d in (L.get("dirs") or [0, 180, 30, -30, 150, -150, 90, -90])]
+                for dx, dy in cands:
+                    cx, cy = ax + dx, ay + dy
+                    b = (cx - bw / 2 - 8, cy - bh / 2 - 8, cx + bw / 2 + 8, cy + bh / 2 + 8)
+                    if b[0] < SAFE["x0"] + 8 or b[2] > SAFE["x1"] - 8 or b[1] < BAND[0] - 60 or b[3] > BAND[1] + 40: continue
+                    if any(b[0] < q[2] and q[0] < b[2] and b[1] < q[3] and q[1] < b[3] for q in boxes): continue
+                    boxes.append(b); out.append(dict(L=L, lines=lines, sz=sz, szs=szs, cx0=dx, cy0=dy, place=True)); break
+                continue
             cands = [(0, 0)] + ([(r * math.cos(a), r * math.sin(a)) for a in dirs for r in rad] if L.get("dirs") else
                                 [(r * math.cos(a), r * math.sin(a)) for r in rad for a in dirs])
             for dx, dy in cands:
@@ -371,13 +447,26 @@ def run(S):
                 b = (cx - bw / 2 - 8, cy - bh / 2 - 8, cx + bw / 2 + 8, cy + bh / 2 + 8)
                 if b[0] < SAFE["x0"] + 8 or b[2] > SAFE["x1"] - 8 or b[1] < BAND[0] or b[3] > BAND[1]: continue
                 if any(b[0] < q[2] and q[0] < b[2] and b[1] < q[3] and q[1] < b[3] for q in boxes): continue
-                boxes.append(b); out.append(dict(L=L, lines=lines, sz=sz, cx0=dx, cy0=dy)); break
+                boxes.append(b); out.append(dict(L=L, lines=lines, sz=sz, szs=szs, cx0=dx, cy0=dy, place=bool(L.get("place")))); break
         PLACE[hk] = out
         return out
 
     # ---------------------------------------------------------------- subtitles
     CH = sub_chunks(T, S.get("subs_replace"))
     CH = [c for c in CH if c[1] >= HOOK_END - 0.05]          # the hook card shows the first line
+    # Hebrew subtitle line under the English one (line "sub_he", "|" splits it over the line's English chunks)
+    SAYL = [L for L in S["lines"] if L.get("say", "").strip()]
+    HE = []
+    for i, L in enumerate(SAYL):
+        if not L.get("sub_he") or i >= len(T.L) or T.S(i) < HOOK_END - 0.05: continue
+        parts = [p_.strip() for p_ in L["sub_he"].split("|") if p_.strip()]
+        ch = [c for c in CH if T.S(i) - 0.08 <= c[1] <= T.E(i) + 0.08] or [[None, T.S(i), T.E(i)]]
+        n, m = len(ch), len(parts)
+        for j, ptxt in enumerate(parts):
+            k0 = min(n - 1, (j * n) // m); k1 = min(n - 1, max(k0, ((j + 1) * n) // m - 1))
+            HE.append([ptxt, ch[k0][1], ch[k1][2]])
+    for j in range(len(HE) - 1): HE[j][2] = min(HE[j][2], HE[j + 1][1] - 0.02)
+    BOOKS = [dict(b_, t0=A(b_["at"]), t1=A(b_["until"]) if b_.get("until") else None) for b_ in D.get("books", [])]
 
     def stop_at(t):
         cur = None
@@ -398,6 +487,7 @@ def run(S):
 
     def frame(t):
         cam = cam_at(t)
+        G.t = t
         base, M = G.render(cam)
         dimk = 0.0
         for c in BIG: dimk = max(dimk, win(t, c["t0"] - 0.2, c["t1"], 0.45, 0.45))
@@ -455,13 +545,15 @@ def run(S):
                 for p in PL:
                     ax, ay = geo2px(M, p["L"]["lon"], p["L"]["lat"])
                     cx, cy = ax + p["cx0"], ay + p["cy0"]
-                    if abs(p["cx0"]) > 1 or abs(p["cy0"]) > 1:
+                    if (abs(p["cx0"]) > 1 or abs(p["cy0"]) > 1) and not p.get("place"):
                         cv.line([(ax, ay), (cx - p["cx0"] * 0.35, cy - p["cy0"] * 0.35)], LABC, 2, 0.55 * la)
                         cv.circ(ax, ay, 4, LABC, 0.8 * la)
-                    n = len(p["lines"])
+                    szs = p.get("szs") or [p["sz"]] * len(p["lines"]); cols = p["L"].get("cols") or [LABC] * len(p["lines"])
+                    hh = sum(z * 1.12 for z in szs); yy = cy - hh / 2
                     with LAY.group():
                         for j, ln in enumerate(p["lines"]):
-                            cv.text(ln, cx, cy + (j - (n - 1) / 2) * p["sz"] * 1.12, p["sz"], LABC, 0.92 * la, maxw=900, minsz=36)
+                            z = szs[j]; yy += z * 0.56
+                            cv.text(ln, cx, yy, z, cols[min(j, len(cols) - 1)], 0.95 * la, maxw=900, minsz=36); yy += z * 0.56
         # ---------------- progress bar (series)
         if PROG:
             pa = 0.0
@@ -511,10 +603,21 @@ def run(S):
                     cv.text(lab, 905, 300, 60, "#FFFFFF", ya, align="r", shadow=True, maxw=420)
                     if y.get("he") and u >= 1:
                         hea = ya * seg(t, y["t0"] + 0.7, y["t0"] + 1.0) if i else ya
-                        w_ = he_w(y["he"], 40); x_ = 905 - cv.tw(lab, 60) - 26 - w_ / 2
-                        hebrew(cv, y["he"], x_, 302, 40, (242, 193, 78), hea)
+                        w_ = he_w(y["he"], 40)
+                        if D.get("year_he_below"): hebrew(cv, y["he"], 905 - w_ / 2, 360, 40, (242, 193, 78), hea)
+                        else: hebrew(cv, y["he"], 905 - cv.tw(lab, 60) - 26 - w_ / 2, 302, 40, (242, 193, 78), hea)
         # ---------------- stop info: title + Hebrew (top), caption + Hebrew + pill (bottom)
         info_mult = ((1 - endk) * (1 - dimk) * (1 - ban_a)) ** 2
+        for k_, bk in enumerate(BOOKS):
+            b1 = bk["t1"] if bk["t1"] is not None else (BOOKS[k_ + 1]["t0"] if k_ + 1 < len(BOOKS) else END0 + 0.05)
+            a = win(t, bk["t0"] - 0.1, b1, 0.3, 0.3) * (1 - endk) ** 2 * (1 - dimk) ** 2
+            if a <= 0.01: continue
+            pop = 0.88 + 0.12 * back(seg(t, bk["t0"] - 0.1, bk["t0"] + 0.35, lambda q: q))
+            with LAY.role("title"):
+                cv.c.save(); cv.c.translate(CXS(), 470); cv.c.scale(pop, pop); cv.c.translate(-CXS(), -470)
+                cv.text(bk["en"], CXS(), 470, bk.get("size", 110), GOLD, a, maxw=840, shadow=True, minsz=60)
+                cv.c.restore()
+                if bk.get("he"): hebrew(cv, bk["he"], CXS(), 560, 60, (255, 255, 255), a * seg(t, bk["t0"] + 0.05, bk["t0"] + 0.35))
         for s in INFO:
             a = win(t, s["i0"] - 0.1, s["i1"], 0.3, 0.3) * info_mult
             if a <= 0.01: continue
@@ -576,7 +679,20 @@ def run(S):
                 if c.get("he"): hebrew(cv, c["he"], CXS(), ty + (118 if two else 82), 46, (242, 193, 78), a)
         out = cv.out().astype(np.float32)
         out = paste_hook(out, hook_img, t, HOOK_END, HY)
-        c2 = Canvas(out); draw_subs(c2, CH, t)
+        c2 = Canvas(out)
+        if HE:
+            with LAY.role("subtitle"):
+                CM._draw_subs(c2, CH, t, 1374, 56)
+                for txt, h0, h1 in HE:
+                    if h0 - 0.05 <= t <= h1:
+                        al = min(1, (t - (h0 - 0.05)) / 0.1) * min(1, (h1 - t) / 0.1 + 1e-4)
+                        s2 = 40; im = hebrew_img(txt, s2, (242, 193, 78))
+                        while im.shape[1] > 800 and s2 > 36: s2 -= 2; im = hebrew_img(txt, s2, (242, 193, 78))
+                        sc_ = min(1.0, 800 / im.shape[1]); w_ = im.shape[1] * sc_ + 40
+                        c2.rrect(CXS() - w_ / 2, 1424, w_, 56, 24, "#0B1730", 0.78 * al)
+                        c2.image(im, CXS(), 1452, sc_, al); lay_img(im, CXS(), 1452, sc_, al, txt)
+                        break
+        else: draw_subs(c2, CH, t)
         return c2.out()
 
     if os.environ.get("TPL_SNAPS"): return snaps(frame, work)
