@@ -72,16 +72,16 @@ LAKES = [[(35.48, 31.77), (35.58, 31.76), (35.61, 31.50), (35.55, 31.30), (35.47
          [(35.52, 32.89), (35.62, 32.88), (35.65, 32.76), (35.60, 32.70), (35.55, 32.72), (35.50, 32.81)]]                         # Sea of Galilee
 
 DEF_LABELS = [
-    dict(text="ISRAEL", lon=34.85, lat=31.05, kmin=60, prio=1),
+    dict(text="ISRAEL", lon=34.85, lat=30.95, kmin=60, prio=1),
     dict(text="GAZA", lon=34.40, lat=31.45, kmin=70, prio=2),
-    dict(text="JUDEA AND|SAMARIA|(WEST BANK)", lon=35.27, lat=32.05, kmin=70, prio=0),
+    dict(text="JUDEA AND|SAMARIA|(WEST BANK)", lon=35.27, lat=32.05, kmin=70, prio=0, dirs=[0, -30, 30, -60, 60, 180, -150, 150, -90, 90], radii=(85, 135, 190, 250)),
     dict(text="JORDAN", lon=36.55, lat=31.00, kmin=45, prio=4),
     dict(text="EGYPT", lon=33.60, lat=30.20, kmin=85, prio=5),
     dict(text="EGYPT", lon=30.40, lat=27.00, kmin=20, kmax=85, prio=5),
     dict(text="LEBANON", lon=35.90, lat=33.85, kmin=60, prio=6),
     dict(text="SYRIA", lon=36.90, lat=33.20, kmin=95, prio=7),
     dict(text="SYRIA", lon=38.30, lat=35.00, kmin=30, kmax=95, prio=7),
-    dict(text="MEDITERRANEAN|SEA", lon=33.10, lat=32.90, kmin=85, prio=8),
+    dict(text="MEDITERRANEAN|SEA", lon=32.65, lat=32.90, kmin=85, prio=3),
     dict(text="MEDITERRANEAN SEA", lon=18.00, lat=35.00, kmin=15, kmax=85, prio=8),
     dict(text="IRAQ", lon=43.60, lat=33.00, kmin=30, kmax=140, prio=9),
     dict(text="TURKEY", lon=35.00, lat=39.00, kmin=25, kmax=110, prio=10),
@@ -346,7 +346,7 @@ def run(S):
         cur = stop_at(tc); boxes = []; skip = set(x.upper() for x in ((cur or {}).get("skip_labels") or []))
         if cur is not None:
             px, py = geo2px(M, cur["lon"], cur["lat"]); boxes.append((px - 60, py - 72, px + 60, py + 60))
-            if cur.get("icon") or cur.get("flag"):
+            if (cur.get("icon") or cur.get("flag")) and cur.get("icon_hold") is None:
                 ix, iy = px + cur.get("icon_dx", 0), py + cur.get("icon_dy", -100); boxes.append((ix - 76, iy - 76, ix + 76, iy + 76))
         out = []
         for L in sorted(LBL, key=lambda l: l.get("prio", 50)):
@@ -356,8 +356,11 @@ def run(S):
             if not (BAND[0] - 140 < ay < BAND[1] + 140 and 0 < ax < 1000): continue
             lines = L["text"].split("|"); sz = L.get("size", 40)
             bw, bh = max(MEAS.tw(x, sz) for x in lines), sz * 1.12 * len(lines)
-            cands = [(0, 0)] + [(r * math.cos(a), r * math.sin(a)) for r in (85, 135, 190, 250, 320) for a in
-                                [math.pi, 0, -math.pi / 2, math.pi / 2] + [j * math.pi / 6 for j in range(12) if j % 3]]
+            dirs = [math.radians(d) for d in L["dirs"]] if L.get("dirs") else \
+                [math.pi, 0, -math.pi / 2, math.pi / 2] + [j * math.pi / 6 for j in range(12) if j % 3]
+            rad = L.get("radii", (60, 100, 140, 180))
+            cands = [(0, 0)] + ([(r * math.cos(a), r * math.sin(a)) for a in dirs for r in rad] if L.get("dirs") else
+                                [(r * math.cos(a), r * math.sin(a)) for r in rad for a in dirs])
             for dx, dy in cands:
                 cx, cy = ax + dx, ay + dy
                 b = (cx - bw / 2 - 8, cy - bh / 2 - 8, cx + bw / 2 + 8, cy + bh / 2 + 8)
@@ -427,6 +430,7 @@ def run(S):
             cv.circ(x, y, 11 if act else 7, GOLD, pa, stroke="#FFFFFF", lw=2.5)
             if act and (s.get("icon") or s.get("flag")):
                 ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
+                if s.get("icon_hold") is not None: ia *= 1 - seg(t, s["t"] + s["icon_hold"], s["t"] + s["icon_hold"] + 0.4)
                 pop = back(seg(t, s["t"] - 0.05, s["t"] + 0.4, lambda q: q)) if t < s["t"] + 0.4 else 1.0
                 bob = 6 * math.sin((t - s["t"]) * 2.2)
                 ix, iy = x + s.get("icon_dx", 0), y + s.get("icon_dy", -100) + bob
@@ -439,6 +443,7 @@ def run(S):
         ban_a = max([win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3) for b in BAN] or [0.0])
         la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
         if cur is not None and cur.get("labels") is False: la = 0.0
+        if cur is not None and cur.get("icon_hold") is not None: la *= seg(t, cur["t"] + cur["icon_hold"] + 0.2, cur["t"] + cur["icon_hold"] + 0.6)
         if la > 0.01:
             PL = place_labels(t)
             with LAY.role("map label"):
