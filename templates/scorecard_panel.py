@@ -34,6 +34,16 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   loop_at      anchor: the hook card and the empty panel come back (circular ending)
   legend       "Amber = partly, no point"                      small line in the panel header (default)
   lines[i].he  small Hebrew line under the subtitles while line i is spoken
+Tale-of-the-tape mode (16 Dec 2026, david_goliath_since): numbers instead of ticks.
+  cells may be {"txt": "2,800", "col": "G" | "R" | "W" | "S" | "Y", "at": anchor, "sz": 64} (text cell; "at" = its own pop time,
+               also allowed on {"v": "N", "at": ...} marks)
+  steps[].rows ["Tanks", {"label": "Troops", "at": anchor}]   per-step row labels (the panel relabels for each step)
+  steps[].lit  [code ...]   countries lit and lifted on the map (default: chips); a pseudo column lights its members
+  steps[].chip_text {code: "5 STATES"}                        chip text instead of "NAME score/rows"
+  countries[X] pseudo column (a coalition): {name, flags: ["EG", "JO"], map: ["EGY", "JOR"], mapflags: {"EGY": "EG"},
+               anchor: [lon, lat]}  header shows all flags; chips point at anchor
+  titles       [{at, until, text}]                             title lines that replace `title` while they show
+  score: false (no SCORE line, no x/n), legend: "" (none), row0 / rowh / label_sz / cell_sz: panel row geometry
 Map style: holo (always). Map rules: whole land of Israel, Judea and Samaria (West Bank) and Gaza a slightly different
 shade, Green Line green, labels >= 40 px. Never "Palestine" as a country.
 """
@@ -84,6 +94,8 @@ def _place(cv, txt, x, y, sz, a):
 def run(S):
     import cairo as _c; globals()["cairo"] = _c
     D = S["data"]; work = workdir(S); use_safe(S); CX = SAFE["cx"]
+    ROW0, ROWH = D.get("row0", 837), D.get("rowh", 56); LSZ, CSZ = D.get("label_sz", 42), D.get("cell_sz", 50)
+    SCORE_ON = D.get("score", True)
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.6)); A = T.at
     R = HO.Holo()
     END = T.END
@@ -101,13 +113,15 @@ def run(S):
     keys = [(0.0, 1.6, K0b)]
 
     # ---------------------------------------------------------------- steps
-    CO = D["countries"]; ROWS = [dict(r, t=A(r["at"])) for r in D["rows"]]; NR = len(ROWS)
+    CO = D["countries"]; ROWS = [dict(r, t=A(r["at"])) for r in D.get("rows", [])]; NR = len(ROWS)
     STEPS = []
     raw = D.get("steps", [])
     for k, st in enumerate(raw):
         t0 = A(st["at"]); t1 = A(st["until"]) if st.get("until") else (A(raw[k + 1]["at"]) if k + 1 < len(raw) else A(D.get("loop_at"), END))
         fill = {c: A(st.get("fill", {}).get(c, st["at"])) for c in st["cols"]}
-        STEPS.append(dict(st, t0=t0, t1=t1, fillt=fill))
+        srows = [r if isinstance(r, dict) else dict(label=r) for r in st.get("rows", [])]
+        for j, r in enumerate(srows): r["t"] = A(r["at"]) if r.get("at") else t0 + 0.08 * j
+        STEPS.append(dict(st, t0=t0, t1=t1, fillt=fill, _rows=srows))
         keys.append((t0 - 0.25, 1.1, camv(*st["cam"]) if st.get("cam") else fit(st.get("cam_codes") or st["cols"])))
     for c_ in D.get("cams", []): keys.append((A(c_["at"]), float(c_.get("dur", 1.2)), camv(*c_["view"])))
     LOOP = A(D["loop_at"]) if D.get("loop_at") is not None else None
@@ -122,15 +136,30 @@ def run(S):
             if u < 1: return cur
         return cur
 
-    def cell(code, j):
-        v = CO[code]["cells"][j]
+    def nrows(st): return len(st["_rows"]) if st.get("_rows") else NR
+
+    def cellv(st, code, j):
+        cs = st.get("cells", {}).get(code) or CO[code]["cells"]
+        return cs[j] if j < len(cs) else None
+
+    def cell(code, j, st=None):
+        v = cellv(st, code, j) if st is not None else CO[code]["cells"][j]
         if isinstance(v, dict): return v.get("v"), v.get("badge")
         return v, None
 
-    def pop_t(st, code, j): return st["fillt"][code] + 0.07 * j
+    def pop_t(st, code, j):
+        v = cellv(st, code, j)
+        if isinstance(v, dict) and v.get("at") is not None: return A(v["at"])
+        return st["fillt"][code] + 0.07 * j
 
     def score(st, code, t):
-        return sum(1 for j in range(NR) if cell(code, j)[0] == "Y" and t >= pop_t(st, code, j) + 0.1)
+        return sum(1 for j in range(nrows(st)) if cell(code, j, st)[0] == "Y" and t >= pop_t(st, code, j) + 0.1)
+
+    def members(c): return CO[c]["map"] if c in CO and CO[c].get("map") else [c]
+
+    def mflag(c, m): return (CO.get(c, {}).get("mapflags") or {}).get(m) or CO.get(m, {}).get("flag")
+
+    def cen(c): return tuple(CO[c]["anchor"]) if c in CO and CO[c].get("anchor") else R.centroid(c)
 
     FACTS = []
     for f in D.get("facts", []):
@@ -145,6 +174,8 @@ def run(S):
     HIDE = _anchor_list(T, D.get("panel_hide", []))
     CARDS = [dict(c, t0=A(c["at"]), t1=A(c.get("until"), END - 0.6)) for c in D.get("cards", [])]
     TI = D.get("title") or {}; TT0 = A(TI.get("at"), T.E(0) + 0.2); TT1 = A(TI.get("until"), LOOP if LOOP else END)
+    TITLES = [dict(x, t0=A(x["at"]), t1=A(x.get("until"), LOOP if LOOP else END)) for x in D.get("titles", [])]
+    ANY_SROWS = any(st["_rows"] for st in STEPS)
     BRAND = "ISRAEL FACTS · NOAM ROZ · {} {}".format(D.get("brand", {}).get("topic", "FACTS").upper(), D.get("brand", {}).get("year", 2026))
     BRAND_COLS = {i: YEL for i, ch in enumerate(BRAND) if ch == "·"}
     HOOK_LIT = D.get("hook_lit", [])
@@ -155,6 +186,7 @@ def run(S):
         if L.get("he"): HE.append((L["he"], T.S(i) - 0.05, T.E(i) + 0.25))
     for k in range(len(HE) - 1): HE[k] = (HE[k][0], HE[k][1], min(HE[k][2], HE[k + 1][1] - 0.02))
     LEG = D.get("legend", "Amber = no point"); HEIMG = {}
+    RCOL = {"G": GOLD, "R": "#FF6B5E", "W": WHITE, "S": SKY, "Y": YEL}
 
     # glass mask (rounded rect)
     gw, gh = PX1 - PX0, PY1 - PY0; rr = 34
@@ -177,11 +209,13 @@ def run(S):
         for st in STEPS:
             on = win(t, st["t0"] - 0.2, st["t1"], 0.3, 0.3)
             if on <= 0.01: continue
-            for c in st.get("chips", st["cols"]):          # only the countries this step is about are lit and lifted
-                lit[c] = max(lit.get(c, 0), on)
-                u = seg(t, st["fillt"][c], st["fillt"][c] + 0.6) * on
-                if c == "ISR": isr = max(isr, u)
-                else: lift[c] = max(lift.get(c, 0), u); flags[c] = CO[c]["flag"]
+            for c in st.get("lit", st.get("chips", st["cols"])):          # only the countries this step is about are lit and lifted
+                ft = st["fillt"].get(c, st["t0"])
+                for m in members(c):
+                    lit[m] = max(lit.get(m, 0), on)
+                    u = seg(t, ft, ft + 0.6) * on
+                    if m == "ISR": isr = max(isr, u)
+                    elif mflag(c, m): lift[m] = max(lift.get(m, 0), u); flags[m] = mflag(c, m)
         img, M = R.render(R.MR.view(*(lambda v: (v[0], v[1], math.exp(v[2]), v[3], v[4]))(cam_at(t))), H, t, lit, lift, flags, isr)
         base = img.astype(np.float32) * VIG * 0.92
         hide = max([win(t, a, b, 0.35, 0.35) for a, b in HIDE] or [0.0])
@@ -212,17 +246,19 @@ def run(S):
             if on <= 0.01: continue
             codes = st.get("chips", st["cols"]); n = len(codes)
             for k, c in enumerate(codes):
-                ca = on * seg(t, st["fillt"][c] + 0.2, st["fillt"][c] + 0.5)
-                if c == st.get("mystery"): ca = on * seg(t, st["fillt"][c] + 0.5, st["fillt"][c] + 0.8)
+                ft = st["fillt"].get(c, st["t0"])
+                ca = on * seg(t, ft + 0.2, ft + 0.5)
+                if c == st.get("mystery"): ca = on * seg(t, ft + 0.5, ft + 0.8)
                 if ca <= 0.01: continue
                 x = PX0 + (PX1 - PX0) * (k + 0.5) / n
-                gx, gy = geo(*R.centroid(c))
+                gx, gy = geo(*cen(c))
                 gold = c == st.get("hl")
                 if gy < CHIP_Y - 40:
                     cv.line([(x, CHIP_Y - 32), (gx, gy)], GOLD if gold else HO.CYAN_HEX, 2.5, 0.75 * ca); cv.circ(gx, gy, 6, GOLD if gold else HO.CYAN_HEX, ca)
-                sc = score(st, c, t)
+                ctxt = (st.get("chip_text") or {}).get(c)
+                if ctxt is None: ctxt = f"{CO[c]['name'].upper()} {score(st, c, t)}/{nrows(st)}" if SCORE_ON else CO[c]["name"].upper()
                 with LAY.role("map chip"):
-                    HO.chip(cv, f"{CO[c]['name'].upper()} {sc}/{NR}", x, CHIP_Y, 38, ca, col=GOLD if gold else WHITE, border=GOLD if gold else HO.CYAN_HEX, maxw=(PX1 - PX0) / n - 52)
+                    HO.chip(cv, ctxt, x, CHIP_Y, 38, ca, col=GOLD if gold else WHITE, border=GOLD if gold else HO.CYAN_HEX, maxw=(PX1 - PX0) / n - 52)
         # ------------------------------------------------ the panel
         if pa > 0.01:
             cv.rrect(PX0, PY0, PX1 - PX0, PY1 - PY0, 34, GLASS, 0.62 * pa, stroke=EDGE, lw=2, sa=0.38 * pa)
@@ -230,17 +266,29 @@ def run(S):
             ra0 = min([r["t"] for r in ROWS] or [0])
             if t >= ra0 - 0.2:
                 la_ = pa * seg(t, ra0 - 0.2, ra0 + 0.2) * (1 - (seg(t, LOOP - 0.4, LOOP) if LOOP is not None else 0.0))
-                cv.circ(PX0 + 40, HEAD_NAME_Y, 11, AMBER, la_)
-                with LAY.role("legend"): cv.text(LEG, PX0 + 60, HEAD_NAME_Y, 36, "#C9D6EA", la_, bold=False, align="l", shadow=False, maxw=LABW - 70, minsz=36)
-            for j, r in enumerate(ROWS):
+                if LEG: cv.circ(PX0 + 40, HEAD_NAME_Y, 11, AMBER, la_)
+                if LEG:
+                  with LAY.role("legend"): cv.text(LEG, PX0 + 60, HEAD_NAME_Y, 36, "#C9D6EA", la_, bold=False, align="l", shadow=False, maxw=LABW - 70, minsz=36)
+            for j, r in enumerate([] if ANY_SROWS else ROWS):
                 y = ROW0 + j * ROWH; a_ = pa * seg(t, r["t"] - 0.1, r["t"] + 0.25) * (1 - (seg(t, LOOP - 0.4, LOOP) if LOOP is not None else 0.0))
                 if a_ <= 0.01: continue
                 if j % 2 == 0: cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, "#FFFFFF", 0.035 * a_)
                 act = win(t, r["t"] - 0.1, r["t"] + 1.1, 0.15, 0.4) if t < (STEPS[0]["t0"] if STEPS else END) else 0.0
                 if act > 0.01: cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, SKY, 0.22 * act * pa)
                 cv.rrect(PX0 + 22, y - 18, 5, 36, 2.5, SKY, a_)
-                with LAY.role("row label"): cv.text(r["label"], PX0 + 40, y, 42, WHITE, a_, align="l", maxw=LABW - 60, minsz=36)
-            if t >= ra0:
+                with LAY.role("row label"): cv.text(r["label"], PX0 + 40, y, LSZ, WHITE, a_, align="l", maxw=LABW - 60, minsz=36)
+            for st in (STEPS if ANY_SROWS else []):
+                on = win(t, st["t0"], st["t1"], 0.3, 0.25) * pa
+                if on <= 0.01: continue
+                for j, r in enumerate(st["_rows"]):
+                    y = ROW0 + j * ROWH; a_ = on * seg(t, r["t"] - 0.1, r["t"] + 0.25)
+                    if a_ <= 0.01: continue
+                    if j % 2 == 0: cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, "#FFFFFF", 0.035 * a_)
+                    act = win(t, r["t"] - 0.1, r["t"] + 1.3, 0.15, 0.4)
+                    if act > 0.01: cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, SKY, 0.2 * act * a_)
+                    cv.rrect(PX0 + 22, y - 18, 5, 36, 2.5, SKY, a_)
+                    with LAY.role("row label"): cv.text(r["label"], PX0 + 40, y, LSZ, WHITE, a_, align="l", maxw=LABW - 60, minsz=36)
+            if t >= ra0 and SCORE_ON:
                 ya = ROW0 + NR * ROWH - ROWH / 2 + 4
                 sa_ = pa * seg(t, (STEPS[0]["t0"] if STEPS else END) - 0.3, (STEPS[0]["t0"] if STEPS else END)) * (1 - (seg(t, LOOP - 0.4, LOOP) if LOOP is not None else 0.0))
                 cv.line([(PX0 + 22, ya), (PX1 - 22, ya)], GOLD, 1.5, 0.6 * sa_)
@@ -254,18 +302,25 @@ def run(S):
                     act = gold or (n <= 3 and t >= st["fillt"][c] - 0.15)
                     if gold: cv.rrect(x - cw / 2 + 6, PY0 + 12, cw - 12, PY1 - PY0 - 24, 22, GOLD, 0.12 * on, stroke=GOLD, lw=3, sa=0.9 * on)
                     elif act: cv.rrect(x - cw / 2 + 8, PY0 + 12, cw - 16, PY1 - PY0 - 24, 22, None, 0, stroke=SKY, lw=2.5, sa=0.7 * on)
-                    WG.flag(cv, CO[c]["flag"], x, HEAD_FLAG_Y, 54, on)
+                    fl = CO[c].get("flags") or [CO[c]["flag"]]
+                    fs = min(54, (cw - 18) / (len(fl) * 1.32))
+                    for q, fcode in enumerate(fl): WG.flag(cv, fcode, x + (q - (len(fl) - 1) / 2) * fs * 1.32, HEAD_FLAG_Y, fs, on)
                     with LAY.role("column head"):
                         if n <= 3: cv.text(CO[c]["name"], x, HEAD_NAME_Y, 38, GOLD if gold else WHITE, on, maxw=cw - 16, minsz=36)
                         else: HO.mono(cv, CO[c].get("short", c), x, HEAD_NAME_Y, 36, GOLD if gold else WHITE, on, 2, maxw=cw - 12)
+                    NRs = nrows(st)
                     if myst:
-                        with LAY.role("mystery"): cv.text("?", x, ROW0 + (NR - 1) * ROWH / 2, 150, GOLD, on * (0.75 + 0.25 * math.sin(t * 6)), maxw=cw)
-                    for j in range(NR):
+                        with LAY.role("mystery"): cv.text("?", x, ROW0 + (NRs - 1) * ROWH / 2, 150, GOLD, on * (0.75 + 0.25 * math.sin(t * 6)), maxw=cw)
+                    for j in range(NRs):
                         tp = pop_t(st, c, j)
                         if t < tp: continue
                         y = ROW0 + j * ROWH; ca = on * seg(t, tp, tp + 0.12); s_ = WG.pop_s(t, tp)
-                        v, badge = cell(c, j)
-                        if badge:
+                        raw_ = cellv(st, c, j); v, badge = cell(c, j, st)
+                        if isinstance(raw_, dict) and raw_.get("txt"):
+                            with LAY.role("cell"):
+                                sz_ = raw_.get("sz", CSZ) * (0.85 + 0.15 * min(1.0, s_))
+                                cv.text(raw_["txt"], x, y, sz_, RCOL.get(raw_.get("col", "W"), WHITE), ca, maxw=cw - 18, minsz=36)
+                        elif badge:
                             with LAY.role("badge"):
                                 bw = cv.tw(badge, 36) + 26
                                 cv.rrect(x - bw / 2, y - 22, bw, 44, 10, "#B3261E", ca, stroke="#FF8A80", lw=2, sa=ca)
@@ -276,9 +331,9 @@ def run(S):
                                 cv.rrect(x - bw / 2, y - 22, bw, 44, 10, "#3A4A66", ca)
                                 cv.text("NO DATA", x, y, 36, "#D5DEEC", ca, bold=False, shadow=False, maxw=cw - 16, minsz=36)
                         else: WG.mark(cv, v, x, y, 21, ca, s_)
-                    if t >= st["fillt"][c]:
+                    if t >= st["fillt"][c] and SCORE_ON:
                         sc = score(st, c, t); ya = ROW0 + NR * ROWH - ROWH / 2 + 34
-                        with LAY.role("score"): cv.text(f"{sc}/{NR}", x, ya, 50, GOLD if gold else WHITE, on, maxw=cw - 10)
+                        with LAY.role("score"): cv.text(f"{sc}/{NRs}", x, ya, 50, GOLD if gold else WHITE, on, maxw=cw - 10)
         # ------------------------------------------------ fact chips
         for f in FACTS:
             fa = win(t, f["t0"] - 0.1, f["t1"], 0.3, 0.3)
@@ -333,9 +388,14 @@ def run(S):
         # ------------------------------------------------ brand strip + title
         with LAY.role("brand"): HO.mono(cv, BRAND, CX, 276, 36, "#9FD8F0", 1.0, 2.0, cols=BRAND_COLS, maxw=SAFE["w"])
         lab_a = max([win(t, l["t0"] - 0.1, l["t1"], 0.35, 0.3) for l in LABS] or [0.0])
-        ta = win(t, TT0, TT1, 0.35, 0.3) * (1 - lab_a)
+        tov = max([win(t, x["t0"], x["t1"], 0.3, 0.3) for x in TITLES] or [0.0])
+        ta = win(t, TT0, TT1, 0.35, 0.3) * (1 - lab_a) * (1 - tov)
         if ta > 0.01:
             with LAY.role("title"): _rich(cv, TI.get("text", ""), CX, 350, 62, ta)
+        for x in TITLES:
+            xa = win(t, x["t0"], x["t1"], 0.3, 0.3) * (1 - lab_a)
+            if xa > 0.01:
+                with LAY.role("title"): _rich(cv, x["text"], CX, 350, 62, xa)
         draw_sources(cv, S, T, t)
         out = cv.out().astype(np.float32)
         ha = max(1 - seg(t, T.E(0) + 0.1, T.E(0) + 0.45), seg(t, LOOP, LOOP + 0.3) if LOOP is not None else 0.0)
@@ -377,8 +437,8 @@ def run(S):
         ev.append((st["t0"] - 0.2, "whoosh", -30))
         for c in st["cols"]:
             if st["fillt"][c] > st["t0"] + 0.05 or c == st.get("mystery") or STEPS.index(st) == 0:
-                ev += [(pop_t(st, c, j), "tick", -30) for j in range(NR)]
-        if st.get("hl"): ev.append((st["fillt"][st["hl"]] + 0.07 * NR + 0.1, "ding", -24))
+                ev += [(pop_t(st, c, j), "tick", -30) for j in range(nrows(st))]
+        if st.get("hl"): ev.append((max(pop_t(st, st["hl"], j) for j in range(nrows(st))) + 0.1 if nrows(st) else st["fillt"][st["hl"]], "ding", -24))
     ev += [(f["t0"], "pop", -26) for f in FACTS] + [(c["t0"], "pop", -26) for c in CARDS] + [(r["t"], "tick", -32) for r in ROWS]
     if os.environ.get("TPL_SNAPS"): return snaps(frame, work)
     aud = build_mix(S, T, work, ev)
