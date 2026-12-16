@@ -72,3 +72,4 @@ Note: the FB1 publish branch uses connection 4787335, not 653317.
 15 Dec 2026, 09:47 Israel: same. FB1 list execution f964a3c6 SUCCESS, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
 15 Dec 2026, 12:37 Israel: same. FB1 list execution dcc3a915 SUCCESS, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
 16 Dec 2026, 09:49 Israel: same. FB1 list execution e2ec0c0b started, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
+16 Dec 2026, 12:49 Israel: FB1 list execution 0ecc072d SUCCESS (4 ops). Make webhook-queue tools (hook-incomings) not available in this session, so the result on 2850117 could not be read; spacing guard and verification cannot run. Posted nothing, no message sent.
