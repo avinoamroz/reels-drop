@@ -3,122 +3,870 @@
  "account": "noamroz__",
  "template": "journey",
  "hook": "The whole *Torah*|on one map.",
- "music": {"bed": "journey", "lufs": -16, "bed_lufs": -26, "duck_db": 14},
- "voice": {"tempo": 1.09, "gap": 0.15, "maxpause": 0.25, "lead": 0.0},
- "subs_replace": {"Part two": "Part 2", "twelve spies": "12 spies", "Forty years": "40 years", "Ten of them": "10 of them"},
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.15,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Part two": "Part 2",
+  "twelve spies": "12 spies",
+  "Forty years": "40 years",
+  "Ten of them": "10 of them"
+ },
  "lines": [
-  {"say": "The whole Torah on one map.", "gap": 0.2},
-  {"say": "Genesis. You start in Ur, today Iraq.", "sub_he": "בראשית. מתחילים באור כשדים, היום עיראק."},
-  {"say": "Abraham's family sets out north, to Haran.", "sub_he": "המשפחה של אברהם יוצאת צפונה, לחרן."},
-  {"say": "God says go. He walks to Shechem.", "sub_he": "אלוהים אומר לו: לך לך.|והוא הולך לשכם."},
-  {"say": "A famine sends him to Egypt, and back.", "sub_he": "רעב שולח אותו למצרים, ובחזרה."},
-  {"say": "He settles in Hebron, buys the Cave of Machpelah.", "sub_he": "הוא מתיישב בחברון,|וקונה את מערת המכפלה."},
-  {"say": "Beersheba. Then Mount Moriah, traditionally Jerusalem.", "sub_he": "באר שבע. ואז הר המוריה,|לפי המסורת: ירושלים."},
-  {"say": "His grandson Jacob dreams at Bethel,", "sub_he": "הנכד שלו, יעקב, חולם בבית אל,"},
-  {"say": "flees to Haran, and comes home across the Jabbok.", "sub_he": "בורח לחרן,|וחוזר הביתה דרך היבוק."},
-  {"say": "His son Joseph is sold into Egypt.", "sub_he": "הבן שלו, יוסף, נמכר למצרים."},
-  {"say": "The whole family follows, to Goshen.", "sub_he": "כל המשפחה יורדת אחריו, לגושן."},
-  {"say": "Exodus. After generations of slavery, they walk out.", "sub_he": "שמות. אחרי דורות של עבדות,|הם יוצאים לחופשי."},
-  {"say": "Across the sea. Where exactly? Still debated.", "sub_he": "חוצים את הים.|איפה בדיוק? עדיין שנוי במחלוקת."},
-  {"say": "To Mount Sinai, traditionally Jebel Musa.", "sub_he": "להר סיני. לפי המסורת: ג'בל מוסא."},
-  {"say": "Leviticus. Look: nothing moves. The whole book happens at Sinai.", "sub_he": "ויקרא. תסתכלו: שום דבר לא זז.|כל הספר קורה בסיני."},
-  {"say": "Numbers. From Kadesh Barnea, twelve spies scout the land.", "sub_he": "במדבר. מקדש ברנע,|12 מרגלים יוצאים לתור את הארץ."},
-  {"say": "Ten of them scare the people. Forty years in the wilderness.", "sub_he": "עשרה מהם מפחידים את העם.|40 שנה במדבר."},
-  {"say": "Then, the plains of Moab.", "sub_he": "ואז, ערבות מואב."},
-  {"say": "Deuteronomy. Moses climbs Mount Nebo, in today's Jordan,", "sub_he": "דברים. משה עולה להר נבו,|בירדן של היום,"},
-  {"say": "and looks across at the land Abraham set out for.", "sub_he": "ומביט אל הארץ|שאליה אברהם יצא לדרך."},
-  {"say": "He sees it. He dies there, never entering it.", "sub_he": "הוא רואה אותה.|ומת שם, בלי להיכנס אליה."},
-  {"say": "Send this to someone who's read it, but never seen it on a map.", "screen": "Read it, never *seen it*? *Send this*", "screen_he": "שלחו למי שקרא, אבל לא ראה על מפה"},
-  {"say": "Part two tomorrow. Follow so you don't miss it.", "screen": "*Part 2* tomorrow. Follow *@noamroz__*", "screen_he": "חלק 2 מחר. עקבו כדי לא לפספס"},
-  {"say": "Five books. One journey. That's", "gap": 0.1, "sub_he": "חמישה ספרים. מסע אחד."}
+  {
+   "say": "The whole Torah on one map.",
+   "gap": 0.2
+  },
+  {
+   "say": "Genesis. You start in Ur, today Iraq.",
+   "sub_he": "בראשית. מתחילים באור כשדים, היום עיראק."
+  },
+  {
+   "say": "Abraham's family sets out north, to Haran.",
+   "sub_he": "המשפחה של אברהם יוצאת צפונה, לחרן."
+  },
+  {
+   "say": "God says go. He walks to Shechem.",
+   "sub_he": "אלוהים אומר לו: לך לך.|והוא הולך לשכם."
+  },
+  {
+   "say": "A famine sends him to Egypt, and back.",
+   "sub_he": "רעב שולח אותו למצרים, ובחזרה."
+  },
+  {
+   "say": "He settles in Hebron, buys the Cave of Machpelah.",
+   "sub_he": "הוא מתיישב בחברון,|וקונה את מערת המכפלה."
+  },
+  {
+   "say": "Beersheba. Then Mount Moriah, traditionally Jerusalem.",
+   "sub_he": "באר שבע. ואז הר המוריה,|לפי המסורת: ירושלים."
+  },
+  {
+   "say": "His grandson Jacob dreams at Bethel,",
+   "sub_he": "הנכד שלו, יעקב, חולם בבית אל,"
+  },
+  {
+   "say": "flees to Haran, and comes home across the Jabbok.",
+   "sub_he": "בורח לחרן,|וחוזר הביתה דרך היבוק."
+  },
+  {
+   "say": "His son Joseph is sold into Egypt.",
+   "sub_he": "הבן שלו, יוסף, נמכר למצרים."
+  },
+  {
+   "say": "The whole family follows, to Goshen.",
+   "sub_he": "כל המשפחה יורדת אחריו, לגושן."
+  },
+  {
+   "say": "Exodus. After generations of slavery, they walk out.",
+   "sub_he": "שמות. אחרי דורות של עבדות,|הם יוצאים לחופשי."
+  },
+  {
+   "say": "Across the sea. Where exactly? Still debated.",
+   "sub_he": "חוצים את הים.|איפה בדיוק? עדיין שנוי במחלוקת."
+  },
+  {
+   "say": "To Mount Sinai, traditionally Jebel Musa.",
+   "sub_he": "להר סיני. לפי המסורת: ג'בל מוסא."
+  },
+  {
+   "say": "Leviticus. Look: nothing moves. The whole book happens at Sinai.",
+   "sub_he": "ויקרא. תסתכלו: שום דבר לא זז.|כל הספר קורה בסיני."
+  },
+  {
+   "say": "Numbers. From Kadesh Barnea, twelve spies scout the land.",
+   "sub_he": "במדבר. מקדש ברנע,|12 מרגלים יוצאים לתור את הארץ."
+  },
+  {
+   "say": "Ten of them scare the people. Forty years in the wilderness.",
+   "sub_he": "עשרה מהם מפחידים את העם.|40 שנה במדבר."
+  },
+  {
+   "say": "Then, the plains of Moab.",
+   "sub_he": "ואז, ערבות מואב."
+  },
+  {
+   "say": "Deuteronomy. Moses climbs Mount Nebo, in today's Jordan,",
+   "sub_he": "דברים. משה עולה להר נבו,|בירדן של היום,"
+  },
+  {
+   "say": "and looks across at the land Abraham set out for.",
+   "sub_he": "ומביט אל הארץ|שאליה אברהם יצא לדרך."
+  },
+  {
+   "say": "He sees it. He dies there, never entering it.",
+   "sub_he": "הוא רואה אותה.|ומת שם, בלי להיכנס אליה."
+  },
+  {
+   "say": "Send this to someone who's read it, but never seen it on a map.",
+   "screen": "Read it, never *seen it*? *Send this*",
+   "screen_he": "שלחו למי שקרא, אבל לא ראה על מפה"
+  },
+  {
+   "say": "Part two tomorrow. Follow so you don't miss it.",
+   "screen": "*Part 2* tomorrow. Follow *@noamroz__*",
+   "screen_he": "חלק 2 מחר. עקבו כדי לא לפספס"
+  },
+  {
+   "say": "Five books. One journey. That's",
+   "gap": 0.1,
+   "sub_he": "חמישה ספרים. מסע אחד."
+  }
  ],
  "data": {
   "map_style": "holo",
   "borders": 0.28,
   "year_he_below": true,
-  "cam0": [40.4, 32.6, 46],
+  "cam0": [
+   40.4,
+   32.6,
+   46
+  ],
   "hook_y": 800,
   "progress": {
-   "steps": [["TORAH", "תורה"], ["PROPHETS", "נביאים"], ["WRITINGS", "כתובים"]],
-   "xs": [120, 490, 880],
-   "lit": 0, "part": 1, "of": 3, "he": "חלק 1 מתוך 3",
-   "show": [[0, "L1:ur"], ["L22", "L22e+0.3"]],
+   "steps": [
+    [
+     "TORAH",
+     "תורה"
+    ],
+    [
+     "PROPHETS",
+     "נביאים"
+    ],
+    [
+     "WRITINGS",
+     "כתובים"
+    ]
+   ],
+   "xs": [
+    120,
+    490,
+    880
+   ],
+   "lit": 0,
+   "part": 1,
+   "of": 3,
+   "he": "חלק 1 מתוך 3",
+   "show": [
+    [
+     0,
+     "L1:ur"
+    ],
+    [
+     "L22",
+     "L22e+0.3"
+    ]
+   ],
    "next_at": "L22"
   },
-  "note": {"text": "Traditional dating", "he": "לפי המסורת", "at": "L1:ur", "until": "L21"},
+  "note": {
+   "text": "Traditional dating",
+   "he": "לפי המסורת",
+   "at": "L1:ur",
+   "until": "L21"
+  },
   "books": [
-   {"at": "L1:ur+0.1", "en": "GENESIS", "he": "בראשית"},
-   {"at": "L11", "en": "EXODUS", "he": "שמות"},
-   {"at": "L14", "en": "LEVITICUS", "he": "ויקרא"},
-   {"at": "L15", "en": "NUMBERS", "he": "במדבר"},
-   {"at": "L18", "en": "DEUTERONOMY", "he": "דברים"}
+   {
+    "at": "L1:ur+0.1",
+    "en": "GENESIS",
+    "he": "בראשית"
+   },
+   {
+    "at": "L11",
+    "en": "EXODUS",
+    "he": "שמות"
+   },
+   {
+    "at": "L14",
+    "en": "LEVITICUS",
+    "he": "ויקרא"
+   },
+   {
+    "at": "L15",
+    "en": "NUMBERS",
+    "he": "במדבר"
+   },
+   {
+    "at": "L18",
+    "en": "DEUTERONOMY",
+    "he": "דברים"
+   }
   ],
   "years": [
-   {"at": "L1:ur", "year": -1812, "he": "שנת א'תתקמ\"ח", "label": "c. 1812 BCE"},
-   {"at": "L3:walks", "year": -1737, "he": "שנת ב'כ\"ג", "label": "c. 1737 BCE"},
-   {"at": "L10:goshen", "year": -1522, "he": "שנת ב'רל\"ח", "label": "c. 1522 BCE"},
-   {"at": "L11:walk", "year": -1312, "he": "שנת ב'תמ\"ח", "label": "c. 1312 BCE"},
-   {"at": "L15:kadesh", "year": -1311, "he": "שנת ב'תמ\"ט", "label": "c. 1311 BCE"},
-   {"at": "L16:forty", "year": -1272, "he": "שנת ב'תפ\"ח", "label": "c. 1272 BCE"}
+   {
+    "at": "L1:ur",
+    "year": -1812,
+    "he": "שנת א'תתקמ\"ח",
+    "label": "c. 1812 BCE"
+   },
+   {
+    "at": "L3:walks",
+    "year": -1737,
+    "he": "שנת ב'כ\"ג",
+    "label": "c. 1737 BCE"
+   },
+   {
+    "at": "L10:goshen",
+    "year": -1522,
+    "he": "שנת ב'רל\"ח",
+    "label": "c. 1522 BCE"
+   },
+   {
+    "at": "L11:walk",
+    "year": -1312,
+    "he": "שנת ב'תמ\"ח",
+    "label": "c. 1312 BCE"
+   },
+   {
+    "at": "L15:kadesh",
+    "year": -1311,
+    "he": "שנת ב'תמ\"ט",
+    "label": "c. 1311 BCE"
+   },
+   {
+    "at": "L16:forty",
+    "year": -1272,
+    "he": "שנת ב'תפ\"ח",
+    "label": "c. 1272 BCE"
+   }
   ],
   "stops": [
-   {"at": "L1:ur", "lon": 46.10, "lat": 30.96, "cam": [45.3, 31.4, 78], "place": "UR|today Iraq", "icon": "⭐",
-    "ref": "Genesis 11:28, 31", "ref_he": "בראשית יא, כח"},
-   {"at": "L2:haran", "fly": "L2:family", "lon": 39.03, "lat": 36.86, "via": [[45.0, 32.0], [44.3, 33.0], [42.2, 34.3], [40.9, 34.6], [39.9, 35.9]],
-    "cam": [40.6, 35.4, 64], "place": "HARAN|today Turkey", "icon": "🐪", "ref": "Genesis 11:31", "ref_he": "בראשית יא, לא"},
-   {"at": "L3:shechem", "fly": "L3:he", "lon": 35.28, "lat": 32.21, "via": [[38.4, 35.2], [37.2, 34.4], [36.3, 33.5], [35.6, 32.7]],
-    "cam": [35.5, 32.3, 100], "place": "SHECHEM|today Nablus", "icon": "🌳", "ref": "Genesis 12:4 to 6", "ref_he": "בראשית יב, ו"},
-   {"at": "L4:egypt", "fly": "L4:famine", "lon": 31.55, "lat": 30.75, "via": [[34.9, 31.4], [33.6, 31.05]], "cam": [33.0, 30.9, 92],
-    "place": "EGYPT", "skip_labels": ["EGYPT"], "icon": "🌾", "ref": "Genesis 12:10", "ref_he": "בראשית יב, י"},
-   {"at": "L5:hebron", "fly": "L4:back-0.2", "lon": 35.11, "lat": 31.53, "via": [[33.5, 31.05], [34.5, 31.3]], "cam": [35.0, 31.55, 118],
-    "place": "HEBRON|Cave of Machpelah", "icon": "⛺", "ref": "Genesis 13:18, 23:19", "ref_he": "בראשית כג, יט"},
-   {"at": "L6:beersheba", "lon": 34.84, "lat": 31.245, "cam": [34.95, 31.4, 118], "place": "BEERSHEBA", "icon": "💧",
-    "ref": "Genesis 21:31", "ref_he": "בראשית כא, לא"},
-   {"at": "L6:moriah", "fly": "L6:then", "lon": 35.235, "lat": 31.778, "cam": [35.1, 31.62, 118], "place": "MOUNT MORIAH|traditionally Jerusalem",
-    "icon": "🐏", "ref": "Genesis 22:2", "ref_he": "בראשית כב, ב"},
-   {"at": "L7:bethel", "fly": "L7:his", "from": [34.84, 31.245], "via": [[35.1, 31.6]], "lon": 35.24, "lat": 31.93, "cam": [35.2, 31.95, 118],
-    "place": "BETHEL", "icon": "🪜", "ref": "Genesis 28:19", "ref_he": "בראשית כח, יט"},
-   {"at": "L8:haran", "fly": "L8:flees", "lon": 39.03, "lat": 36.86, "via": [[35.6, 32.7], [36.3, 33.5], [37.2, 34.4], [38.4, 35.4]],
-    "cam": [37.4, 34.8, 60], "place": "HARAN|today Turkey", "icon": "🐑", "ref": "Genesis 29:4", "ref_he": "בראשית כט, ד"},
-   {"at": "L8:jabbok", "fly": "L8:comes", "lon": 35.68, "lat": 32.19, "via": [[38.4, 35.5], [37.2, 34.3], [36.3, 33.2], [35.9, 32.6]],
-    "cam": [35.9, 32.2, 110], "place": "JABBOK RIVER|today Jordan", "icon": "🤼", "ref": "Genesis 32:22", "ref_he": "בראשית לב, כג"},
-   {"at": "L9:egypt", "fly": "L9:his", "from": [35.11, 31.53], "via": [[35.28, 32.21], [35.24, 32.41], [34.95, 31.8], [34.3, 31.25], [33.3, 31.0]],
-    "lon": 31.25, "lat": 30.05, "cam": [32.7, 30.8, 80], "place": "EGYPT", "skip_labels": ["EGYPT"], "icon": "🐪",
-    "ref": "Genesis 37:28", "ref_he": "בראשית לז, כח"},
-   {"at": "L10:goshen", "fly": "L10:whole", "from": [35.11, 31.53], "via": [[34.84, 31.245], [33.8, 30.95]], "lon": 31.85, "lat": 30.75,
-    "cam": [32.6, 30.6, 95], "place": "GOSHEN|today Egypt", "icon": "🏕", "ref": "Genesis 46:28", "ref_he": "בראשית מו, כח"},
-   {"at": "L11:slavery", "fly": "L11:after", "nopath": true, "lon": 31.83, "lat": 30.80, "cam": [32.4, 30.4, 92],
-    "place": "RAMESES|today Egypt", "icon": "⛓", "ref": "Exodus 12:37", "ref_he": "שמות יב, לז"},
-   {"at": "L12:sea", "fly": "L12:across", "lon": 32.56, "lat": 29.93, "via": [[32.3, 30.45]], "cam": [32.9, 29.7, 88],
-    "place": "THE SEA|location debated", "icon": "🌊", "ref": "Exodus 14:21", "ref_he": "שמות יד, כא"},
-   {"at": "L13:sinai", "fly": "L13:to", "lon": 33.975, "lat": 28.539, "via": [[32.75, 29.5], [33.15, 29.0], [33.6, 28.7]], "cam": [33.8, 28.85, 88],
-    "place": "MOUNT SINAI|traditional site", "icon": "📜", "ref": "Exodus 19:20", "ref_he": "שמות יט, כ"},
-   {"at": "L14:look", "fly": "L14:leviticus", "nopath": true, "lon": 33.975, "lat": 28.539, "cam": [33.9, 28.75, 135],
-    "place": "MOUNT SINAI|traditional site", "icon": "⛺", "ref": "Leviticus 27:34", "ref_he": "ויקרא כז, לד"},
-   {"at": "L15:kadesh", "fly": "L15:numbers", "lon": 34.42, "lat": 30.65, "via": [[34.2, 29.2], [34.45, 29.9]], "cam": [34.6, 30.95, 96],
-    "place": "KADESH BARNEA|today Egypt", "icon": "🍇", "ref": "Numbers 13:26", "ref_he": "במדבר יג, כו"},
-   {"at": "L15:land", "fly": "L15:twelve", "silent": true, "nopath": true, "cam": null, "lon": 34.42, "lat": 30.65,
-    "branches": [[[34.42, 30.65], [34.84, 31.245], [35.11, 31.53], [35.25, 32.2], [35.5, 33.0]]]},
-   {"at": "L16:wilderness+0.3", "fly": "L16:forty", "silent": true, "cam": null, "lon": 34.98, "lat": 29.55,
-    "via": [[34.1, 30.1], [34.3, 29.6], [34.7, 29.75]]},
-   {"at": "L17:moab", "fly": "L17:then", "lon": 35.62, "lat": 31.83, "via": [[35.35, 30.3], [35.9, 30.6], [36.0, 31.3], [35.8, 31.6]],
-    "cam": [36.1, 31.65, 105], "place": "PLAINS OF MOAB|today Jordan", "icon": "⛺", "ref": "Numbers 22:1", "ref_he": "במדבר כב, א"},
-   {"at": "L18:nebo", "fly": "L18:moses", "lon": 35.725, "lat": 31.768, "cam": [36.2, 31.75, 125], "place": "MOUNT NEBO|today Jordan",
-    "icon": "⛰", "ref": "Deuteronomy 34:1", "ref_he": "דברים לד, א"},
-   {"at": "L19:across", "fly": "L19:and", "nopath": true, "lon": 35.725, "lat": 31.768, "cam": [40.0, 32.4, 48], "place": "MOUNT NEBO|today Jordan",
-    "icon": "👀", "ref": "Deuteronomy 34:4", "ref_he": "דברים לד, ד",
-    "branches": [[[35.725, 31.768], [35.45, 31.8], [35.1, 31.85], [34.8, 31.9]]]},
-   {"at": "L20:dies", "nopath": true, "cam": null, "lon": 35.725, "lat": 31.768, "place": "MOUNT NEBO|today Jordan",
-    "ref": "Deuteronomy 34:5", "ref_he": "דברים לד, ה"}
+   {
+    "at": "L1:ur",
+    "lon": 46.1,
+    "lat": 30.96,
+    "cam": [
+     45.3,
+     31.4,
+     78
+    ],
+    "place": "UR|today Iraq",
+    "icon": "⭐",
+    "ref": "Genesis 11:28, 31",
+    "ref_he": "בראשית יא, כח"
+   },
+   {
+    "at": "L2:haran",
+    "fly": "L2:family",
+    "lon": 39.03,
+    "lat": 36.86,
+    "via": [
+     [
+      45.0,
+      32.0
+     ],
+     [
+      44.3,
+      33.0
+     ],
+     [
+      42.2,
+      34.3
+     ],
+     [
+      40.9,
+      34.6
+     ],
+     [
+      39.9,
+      35.9
+     ]
+    ],
+    "cam": [
+     40.6,
+     35.4,
+     64
+    ],
+    "place": "HARAN|today Turkey",
+    "icon": "🐪",
+    "ref": "Genesis 11:31",
+    "ref_he": "בראשית יא, לא"
+   },
+   {
+    "at": "L3:shechem",
+    "fly": "L3:he",
+    "lon": 35.28,
+    "lat": 32.21,
+    "via": [
+     [
+      38.4,
+      35.2
+     ],
+     [
+      37.2,
+      34.4
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      35.6,
+      32.7
+     ]
+    ],
+    "cam": [
+     35.5,
+     32.3,
+     100
+    ],
+    "place": "SHECHEM|today Nablus",
+    "icon": "🌳",
+    "ref": "Genesis 12:4 to 6",
+    "ref_he": "בראשית יב, ו"
+   },
+   {
+    "at": "L4:egypt",
+    "fly": "L4:famine",
+    "lon": 31.55,
+    "lat": 30.75,
+    "via": [
+     [
+      34.9,
+      31.4
+     ],
+     [
+      33.6,
+      31.05
+     ]
+    ],
+    "cam": [
+     33.0,
+     30.9,
+     92
+    ],
+    "place": "EGYPT",
+    "skip_labels": [
+     "EGYPT"
+    ],
+    "icon": "🌾",
+    "ref": "Genesis 12:10",
+    "ref_he": "בראשית יב, י"
+   },
+   {
+    "at": "L5:hebron",
+    "fly": "L4:back-0.2",
+    "lon": 35.11,
+    "lat": 31.53,
+    "via": [
+     [
+      33.5,
+      31.05
+     ],
+     [
+      34.5,
+      31.3
+     ]
+    ],
+    "cam": [
+     35.0,
+     31.55,
+     118
+    ],
+    "place": "HEBRON|Cave of Machpelah",
+    "icon": "⛺",
+    "ref": "Genesis 13:18, 23:19",
+    "ref_he": "בראשית כג, יט"
+   },
+   {
+    "at": "L6:beersheba",
+    "lon": 34.84,
+    "lat": 31.245,
+    "cam": [
+     34.95,
+     31.4,
+     118
+    ],
+    "place": "BEERSHEBA",
+    "icon": "💧",
+    "ref": "Genesis 21:31",
+    "ref_he": "בראשית כא, לא"
+   },
+   {
+    "at": "L6:moriah",
+    "fly": "L6:then",
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.1,
+     31.62,
+     118
+    ],
+    "place": "MOUNT MORIAH|traditionally Jerusalem",
+    "icon": "🐏",
+    "ref": "Genesis 22:2",
+    "ref_he": "בראשית כב, ב"
+   },
+   {
+    "at": "L7:bethel",
+    "fly": "L7:his",
+    "from": [
+     34.84,
+     31.245
+    ],
+    "via": [
+     [
+      35.1,
+      31.6
+     ]
+    ],
+    "lon": 35.24,
+    "lat": 31.93,
+    "cam": [
+     35.2,
+     31.95,
+     118
+    ],
+    "place": "BETHEL",
+    "icon": "🪜",
+    "ref": "Genesis 28:19",
+    "ref_he": "בראשית כח, יט"
+   },
+   {
+    "at": "L8:haran",
+    "fly": "L8:flees",
+    "lon": 39.03,
+    "lat": 36.86,
+    "via": [
+     [
+      35.6,
+      32.7
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      37.2,
+      34.4
+     ],
+     [
+      38.4,
+      35.4
+     ]
+    ],
+    "cam": [
+     37.4,
+     34.8,
+     60
+    ],
+    "place": "HARAN|today Turkey",
+    "icon": "🐑",
+    "ref": "Genesis 29:4",
+    "ref_he": "בראשית כט, ד"
+   },
+   {
+    "at": "L8:jabbok",
+    "fly": "L8:comes",
+    "lon": 35.68,
+    "lat": 32.19,
+    "via": [
+     [
+      38.4,
+      35.5
+     ],
+     [
+      37.2,
+      34.3
+     ],
+     [
+      36.3,
+      33.2
+     ],
+     [
+      35.9,
+      32.6
+     ]
+    ],
+    "cam": [
+     35.9,
+     32.2,
+     110
+    ],
+    "place": "JABBOK RIVER|today Jordan",
+    "icon": "🤼",
+    "ref": "Genesis 32:22",
+    "ref_he": "בראשית לב, כג"
+   },
+   {
+    "at": "L9:egypt",
+    "fly": "L9:his",
+    "from": [
+     35.11,
+     31.53
+    ],
+    "via": [
+     [
+      35.28,
+      32.21
+     ],
+     [
+      35.24,
+      32.41
+     ],
+     [
+      34.95,
+      31.8
+     ],
+     [
+      34.3,
+      31.25
+     ],
+     [
+      33.3,
+      31.0
+     ]
+    ],
+    "lon": 31.25,
+    "lat": 30.05,
+    "cam": [
+     32.7,
+     30.8,
+     80
+    ],
+    "place": "EGYPT",
+    "skip_labels": [
+     "EGYPT"
+    ],
+    "icon": "🐪",
+    "ref": "Genesis 37:28",
+    "ref_he": "בראשית לז, כח"
+   },
+   {
+    "at": "L10:goshen",
+    "fly": "L10:whole",
+    "from": [
+     35.11,
+     31.53
+    ],
+    "via": [
+     [
+      34.84,
+      31.245
+     ],
+     [
+      33.8,
+      30.95
+     ]
+    ],
+    "lon": 31.85,
+    "lat": 30.75,
+    "cam": [
+     32.6,
+     30.6,
+     95
+    ],
+    "place": "GOSHEN|today Egypt",
+    "icon": "🏕",
+    "ref": "Genesis 46:28",
+    "ref_he": "בראשית מו, כח"
+   },
+   {
+    "at": "L11:slavery",
+    "fly": "L11:after",
+    "nopath": true,
+    "lon": 31.83,
+    "lat": 30.8,
+    "cam": [
+     32.4,
+     30.4,
+     92
+    ],
+    "place": "RAMESES|today Egypt",
+    "icon": "⛓",
+    "ref": "Exodus 12:37",
+    "ref_he": "שמות יב, לז"
+   },
+   {
+    "at": "L12:sea",
+    "fly": "L12:across",
+    "lon": 32.56,
+    "lat": 29.93,
+    "via": [
+     [
+      32.3,
+      30.45
+     ]
+    ],
+    "cam": [
+     32.9,
+     29.7,
+     88
+    ],
+    "place": "THE SEA|location debated",
+    "icon": "🌊",
+    "ref": "Exodus 14:21",
+    "ref_he": "שמות יד, כא"
+   },
+   {
+    "at": "L13:sinai",
+    "fly": "L13:to",
+    "lon": 33.975,
+    "lat": 28.539,
+    "via": [
+     [
+      32.75,
+      29.5
+     ],
+     [
+      33.15,
+      29.0
+     ],
+     [
+      33.6,
+      28.7
+     ]
+    ],
+    "cam": [
+     33.8,
+     28.85,
+     88
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "📜",
+    "ref": "Exodus 19:20",
+    "ref_he": "שמות יט, כ"
+   },
+   {
+    "at": "L14:look",
+    "fly": "L14:leviticus",
+    "nopath": true,
+    "lon": 33.975,
+    "lat": 28.539,
+    "cam": [
+     33.9,
+     28.75,
+     135
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "⛺",
+    "ref": "Leviticus 27:34",
+    "ref_he": "ויקרא כז, לד"
+   },
+   {
+    "at": "L15:kadesh",
+    "fly": "L15:numbers",
+    "lon": 34.42,
+    "lat": 30.65,
+    "via": [
+     [
+      34.2,
+      29.2
+     ],
+     [
+      34.45,
+      29.9
+     ]
+    ],
+    "cam": [
+     34.6,
+     30.95,
+     96
+    ],
+    "place": "KADESH BARNEA|today Egypt",
+    "icon": "🍇",
+    "ref": "Numbers 13:26",
+    "ref_he": "במדבר יג, כו"
+   },
+   {
+    "at": "L15:land",
+    "fly": "L15:twelve",
+    "silent": true,
+    "nopath": true,
+    "cam": null,
+    "lon": 34.42,
+    "lat": 30.65,
+    "branches": [
+     [
+      [
+       34.42,
+       30.65
+      ],
+      [
+       34.84,
+       31.245
+      ],
+      [
+       35.11,
+       31.53
+      ],
+      [
+       35.25,
+       32.2
+      ],
+      [
+       35.5,
+       33.0
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L16:wilderness+0.3",
+    "fly": "L16:forty",
+    "silent": true,
+    "cam": null,
+    "lon": 34.98,
+    "lat": 29.55,
+    "via": [
+     [
+      34.1,
+      30.1
+     ],
+     [
+      34.3,
+      29.6
+     ],
+     [
+      34.7,
+      29.75
+     ]
+    ]
+   },
+   {
+    "at": "L17:moab",
+    "fly": "L17:then",
+    "lon": 35.62,
+    "lat": 31.83,
+    "via": [
+     [
+      35.35,
+      30.3
+     ],
+     [
+      35.9,
+      30.6
+     ],
+     [
+      36.0,
+      31.3
+     ],
+     [
+      35.8,
+      31.6
+     ]
+    ],
+    "cam": [
+     36.1,
+     31.65,
+     105
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "⛺",
+    "ref": "Numbers 22:1",
+    "ref_he": "במדבר כב, א"
+   },
+   {
+    "at": "L18:nebo",
+    "fly": "L18:moses",
+    "lon": 35.725,
+    "lat": 31.768,
+    "cam": [
+     36.2,
+     31.75,
+     125
+    ],
+    "place": "MOUNT NEBO|today Jordan",
+    "icon": "⛰",
+    "ref": "Deuteronomy 34:1",
+    "ref_he": "דברים לד, א"
+   },
+   {
+    "at": "L19:across",
+    "fly": "L19:and",
+    "nopath": true,
+    "lon": 35.725,
+    "lat": 31.768,
+    "cam": [
+     40.0,
+     32.4,
+     48
+    ],
+    "place": "MOUNT NEBO|today Jordan",
+    "icon": "👀",
+    "ref": "Deuteronomy 34:4",
+    "ref_he": "דברים לד, ד",
+    "branches": [
+     [
+      [
+       35.725,
+       31.768
+      ],
+      [
+       35.45,
+       31.8
+      ],
+      [
+       35.1,
+       31.85
+      ],
+      [
+       34.8,
+       31.9
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L20:dies",
+    "nopath": true,
+    "cam": null,
+    "lon": 35.725,
+    "lat": 31.768,
+    "place": "MOUNT NEBO|today Jordan",
+    "ref": "Deuteronomy 34:5",
+    "ref_he": "דברים לד, ה"
+   }
   ],
-  "end_cams": [{"at": "L23-0.3", "cam": [40.4, 32.6, 46], "dur": 1.6}],
-  "path_fade": ["L22", "L23e"]
+  "end_cams": [
+   {
+    "at": "L23-0.3",
+    "cam": [
+     40.4,
+     32.6,
+     46
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L22",
+   "L23e"
+  ]
  },
- "sources": [{"label": "Hebrew Bible; dates: traditional Jewish chronology (Seder Olam)", "year": "c. 160 CE"}],
- "cover": {"style": "v2", "photo": "photos/fD_sinai.jpg", "focus": [0.5, 0.42], "line1": "The whole Torah", "line2": "ON ONE MAP",
-           "sub": "PART 1 OF 3 · GENESIS TO DEUTERONOMY", "credit": "Mount Sinai (Jebel Musa). Grand Parc Bordeaux, CC BY 2.0"},
+ "sources": [
+  {
+   "label": "Hebrew Bible; dates: traditional Jewish chronology (Seder Olam)",
+   "year": "c. 160 CE"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/fD_sinai.jpg",
+  "focus": [
+   0.5,
+   0.42
+  ],
+  "line1": "The whole Torah",
+  "line2": "ON ONE MAP",
+  "sub": "PART 1 OF 3 · GENESIS TO DEUTERONOMY",
+  "credit": "Mount Sinai (Jebel Musa). Grand Parc Bordeaux, CC BY 2.0"
+ },
  "caption_en": "Send this to someone who's read it but never seen it on a map.\n\nThe whole Torah on one map, Part 1 of 3. Five books, one journey, by the traditional Jewish dating:\n\n1. Genesis: Abraham is born in Ur, today Iraq (c. 1812 BCE). His family sets out for Canaan and stops in Haran, today Turkey (Genesis 11:28, 11:31).\n2. At 75 he leaves Haran (c. 1737 BCE) and walks to Shechem (Genesis 12:4 to 6). A famine sends him to Egypt and back (Genesis 12:10).\n\nBtw, I'm walking the whole Tanakh on a map: Torah today, then the Prophets, then the Writings. Follow @noamroz__ so you see Part 2 tomorrow 🤍\n\n3. Hebron and the Cave of Machpelah (Genesis 13:18, 23), Beersheba (Genesis 21), Mount Moriah, traditionally Jerusalem (Genesis 22).\n4. Jacob: Bethel (Genesis 28), back to Haran (Genesis 29), home across the Jabbok (Genesis 32).\n5. Joseph is sold into Egypt (Genesis 37); the family settles in Goshen, c. 1522 BCE (Genesis 46).\n6. Exodus: out of Egypt, c. 1312 BCE (Exodus 12). The sea crossing (Exodus 14), its location is debated. Mount Sinai, traditional site Jebel Musa (Exodus 19).\n7. Leviticus: nobody moves. The whole book happens at Sinai (Leviticus 27:34).\n8. Numbers: the spies leave from Kadesh Barnea (Numbers 13), 40 years in the wilderness (Numbers 14:33), the plains of Moab (Numbers 22:1).\n9. Deuteronomy: Moses speaks on the plains of Moab (Deuteronomy 1:5), sees the land from Mount Nebo, today Jordan, and dies there, c. 1272 BCE (Deuteronomy 34).\n\nJoin us: follow @noamroz__ and share.",
- "caption_he": "שלחו את זה למי שקרא, אבל אף פעם לא ראה את זה על מפה.\n\nכל התורה על מפה אחת, חלק 1 מתוך 3, לפי התיארוך המסורתי: אברהם נולד באור כשדים, המשפחה עוצרת בחרן, לך לך לשכם, רעב וירידה למצרים, חברון ומערת המכפלה, באר שבע, הר המוריה. יעקב בבית אל, בחרן ובמעבר יבוק. יוסף נמכר למצרים והמשפחה יורדת לגושן. יציאת מצרים, קריעת הים והר סיני. ספר ויקרא כולו בסיני. המרגלים יוצאים מקדש ברנע, 40 שנה במדבר, ערבות מואב. משה רואה את הארץ מהר נבו ומת שם. חלק 2 מחר.",
- "caption_sources": "Sources: Hebrew Bible: Genesis 11:28, 11:31, 12:1 to 10, 13:18, 21:31, 22:2, 23:19, 28:19, 29:4, 32:22, 37:28, 46:28; Exodus 12:37, 14:21, 19:20; Leviticus 27:34; Numbers 13:26, 14:33, 22:1; Deuteronomy 1:5, 34:1 to 5.\nDates: traditional Jewish chronology (Seder Olam); historians date these events differently.\nCover photo: Mount Sinai, Grand Parc Bordeaux, CC BY 2.0, Wikimedia Commons. Made with AI tools.",
- "hashtags": ["#Torah", "#Bible", "#Israel"]
+ "caption_he": "שלחו את זה למי שקרא, אבל אף פעם לא ראה את זה על מפה.\n\nכל התורה על מפה אחת, חלק 1 מתוך 3, לפי התיארוך המסורתי: מאור כשדים לחרן, לשכם, למצרים ובחזרה, חברון, באר שבע והר המוריה. יעקב בבית אל ובחרן, יוסף במצרים, המשפחה בגושן. יציאת מצרים והר סיני, ספר ויקרא כולו בסיני, 40 שנה במדבר, ומשה רואה את הארץ מהר נבו. חלק 2 מחר.",
+ "caption_sources": "Sources: Hebrew Bible, verses as listed above, plus Genesis 12:1. Dates: traditional Jewish chronology (Seder Olam); historians date these events differently.\nCover: Mount Sinai, Grand Parc Bordeaux, CC BY 2.0, Wikimedia Commons. Made with AI tools.",
+ "hashtags": [
+  "#Torah",
+  "#Bible",
+  "#Israel"
+ ]
 }
