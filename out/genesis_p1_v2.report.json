@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "journey",
  "hook": "*4,000* years.|One family. One land.",
- "duration": 47.03,
+ "duration": 55.03,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -1.8
+  "true_peak": -0.7
  },
  "outputs": {
   "mp4": "out/genesis_p1_v2.mp4",
@@ -19,7 +19,7 @@
   "3": "out/frames/genesis_p1_v2_3.jpg",
   "last": "out/frames/genesis_p1_v2_last.jpg"
  },
- "caption_en": "History of Israel since Genesis, Part 1 (of 3). Follow the journey 👇\n\nAccording to the Bible, with the dates of the traditional Jewish count:\n1. Noah's Ark comes to rest on the mountains of Ararat (Genesis 8:4). Hebrew year 1656, 2105 BCE.\n2. Ten generations later, Abraham is born in Ur, in the Hebrew year 1948 (1813 BCE) (Genesis 11:26 to 31).\n\nBtw, I tell Israel's story one chapter at a time, from Genesis to today. Follow @noamroz__ so you don't miss Part 2 🤍\n\n3. The Tower of Babel, and the languages split (Genesis 11:9).\n4. In Canaan God tells Abraham: \"To your offspring I will give this land\" (Genesis 12:7).\n5. A famine sends him to Egypt, and back (Genesis 12:10, 13:1).\n6. His grandson Jacob wrestles all night and is renamed Israel (Genesis 32:29; 32:28 in most English Bibles).\n7. Jacob's family goes down to Egypt and is later enslaved (Genesis 46, Exodus 1).\n8. The Exodus: the sea splits (Exodus 14:21).\n9. Forty years in the desert, then they cross the Jordan into the Promised Land (Joshua 3:17), 1273 BCE.\n\nThese are the Bible's own dates, not archaeology: historians date and debate these events differently.\n\nPart 2 is on my profile. Join us: follow @noamroz__ and share.",
+ "caption_en": "History of Israel since Genesis, Part 1 (of 3). Follow the journey 👇\n\nAccording to the Bible, with the dates of the traditional Jewish count:\n1. Noah's Ark comes to rest on the mountains of Ararat (Genesis 8:4). Hebrew year 1656, 2105 BCE.\n2. Ten generations later, Abraham is born in Ur, in the Hebrew year 1948 (1813 BCE) (Genesis 11:26 to 31).\n\nBtw, I tell Israel's story one chapter at a time, from Genesis to today. Follow @noamroz__ so you don't miss Part 2 🤍\n\n3. The Tower of Babel, and the languages split (Genesis 11:9).\n4. In Canaan God tells Abraham: \"To your offspring I will give this land\" (Genesis 12:7).\n5. A famine sends him to Egypt, and back (Genesis 12:10, 13:1).\n6. His grandson Jacob wrestles all night and is renamed Israel: he who struggles with God (Genesis 32:29; 32:28 in most English Bibles).\n7. Famine again: Joseph already runs Egypt's grain, so Jacob's family moves there, and is later enslaved (Genesis 41 to 46, Exodus 1).\n8. Moses, ten plagues, and the Exodus: the sea splits (Exodus 7 to 12, 14:21).\n9. Forty years in the wilderness, then Joshua leads them across the Jordan into the Promised Land (Joshua 3:17), 1273 BCE.\n\nThese are the Bible's own dates, not archaeology: historians date and debate these events differently.\n\nPart 2 is on my profile. Join us: follow @noamroz__ and share.",
  "caption_he": "היסטוריה של ישראל מבראשית ועד היום, חלק 1 מתוך 3. לפי התנ\"ך ולפי המניין המסורתי: התיבה נחה על הרי אררט, אברם נולד באור כשדים בשנת 1948 לבריאה, מגדל בבל, \"לזרעך אתן את הארץ הזאת\", רעב וירידה למצרים ובחזרה, יעקב נקרא ישראל, שעבוד מצרים, קריעת ים סוף, והכניסה לארץ המובטחת. חלק 2 מחכה בפרופיל שלי. עקבו אחרי @noamroz__ כדי לא לפספס",
  "hashtags": [
   "#Israel",
@@ -33,7 +33,7 @@
   }
  ],
  "transcript": {
-  "score": 0.985,
+  "score": 0.987,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -48,7 +48,7 @@
    },
    {
     "line": "Ten generations later, in Ur, Abraham is born. The Hebrew year: nineteen forty eight.",
-    "score": 0.929,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -67,23 +67,23 @@
     "flag": "ok"
    },
    {
-    "line": "Two generations later, his grandson Jacob wrestles all night, and wins a new name: Israel.",
+    "line": "Two generations later, his grandson Jacob wrestles all night, and wins a new name: Israel. It means: he who struggles with God.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "Famine again. His son Joseph already runs Egypt's grain, so the family moves there. Later, they become slaves.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Famine again. His family goes down to Egypt, and becomes slaves.",
+    "line": "Then Moses. Ten plagues. The sea splits, and they walk out free.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Then Moses. The sea splits, and they walk out free.",
+    "line": "Forty years in the wilderness. Then Joshua leads them across the Jordan, into the Promised Land.",
     "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "Forty years in the desert, and they cross into the Promised Land.",
-    "score": 0.917,
     "flag": "ok"
    },
    {
@@ -97,7 +97,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "4,000 years, one family, one land. According to the Bible, after the flood, Noah's ark rests on the mountains of Ararat. Ten generations later, an Ur-Abraham is born, the Hebrew year, 1948, then Babel, a tower to the sky, and the languages split. God sends Abraham to Canaan, to your offspring I will give this land. A famine sends him down to Egypt and back. Two generations later, his grandson Jacob wrestles all night and wins a new name, Israel. famine again. His family goes down to Egypt and becomes slaves. Then Moses. The sea splits, and they walk out free. 40 years in the dust, and they cross into the promised land. Part 2 is on my profile. If you love Israeli facts, follow Noam Raz for more. From Genesis to today, the whole journey takes.",
+  "heard": "4,000 years, one family, one land. According to the Bible, after the flood, Noah's ark rests on the mountains of Ararat. Ten generations later, in Ur, Abraham is born, the Hebrew year, 1948. Then Babel, a tower to the sky, and the languages split. God sends Abraham to Canaan, to your offspring I will give this land. A famine sends him down to Egypt and back. Two generations later, his grandson Jacob wrestles all night and wins a new name, Israel. It means, Hugh struggles with God, famine again. His son Joseph already runs Egypt's grain, so the family moves there. Later, they become slaves. Then Moses. 10 plagues. The sea splits. And they walk out free. 40 years in the wilderness. Then Joshua leads them across the Jordan, into the Promised Land. Part 2 is on my profile. If you love Israeli facts, follow Noam Roz for more. From Genesis to today, the whole journey takes.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -112,7 +112,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.2,
-  "true_peak": -1.8
+  "true_peak": -0.7
  },
  "stops": [
   "NOAH",
@@ -126,5 +126,5 @@
   "PROMISED LAND"
  ],
  "lint_warnings": [],
- "render_s": 251.9
+ "render_s": 166.2
 }
