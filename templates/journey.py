@@ -152,6 +152,11 @@ del _yy, _xx
 class Geo:
     def __init__(s):
         s.m = MapR()
+        def bb(rs): return (min(b[0] for _, b in rs), min(b[1] for _, b in rs), max(b[2] for _, b in rs), max(b[3] for _, b in rs))
+        s.shape = {}
+        for code, w_ in s.m.world.items():          # the "local" detail shapes are clipped at a box (Italy, Libya ...): use them only when whole
+            l_ = s.m.local.get(code)
+            s.shape[code] = l_ if l_ and max(abs(a - b) for a, b in zip(bb(l_), bb(w_))) < 0.3 else w_
     def view(s, cam):
         lon, lat, k = cam
         return mt.View((lon, lat), FOCUS, k, 0.0, math.cos(math.radians(lat))).M()
@@ -172,7 +177,7 @@ class Geo:
         mask = np.zeros((H, W), np.uint8); one = np.array([255.0])
         for code, rings in s.m.world.items():
             if code in ("ISR", "PSE"): continue
-            mt.fill(mask, M, s.m.country(code), one, 1.0, vb)
+            mt.fill(mask, M, s.shape[code], one, 1.0, vb)
         for r in (s.m.sinai, s.m.golan, s.m.isr, s.m.terr): mt.fill(mask, M, r, one, 1.0, vb)
         lakes = [(np.array(p, float), (min(x for x, _ in p), min(y for _, y in p), max(x for x, _ in p), max(y for _, y in p))) for p in LAKES]
         mt.fill(mask, M, lakes, np.array([0.0]), 1.0, vb)
@@ -187,7 +192,7 @@ class Geo:
         polys = []
         for code in s.m.world:
             if code in ("ISR", "PSE"): continue
-            for r, (x0, y0, x1, y1) in s.m.country(code):
+            for r, (x0, y0, x1, y1) in s.shape[code]:
                 if x1 < vb[0] or x0 > vb[2] or y1 < vb[1] or y0 > vb[3]: continue
                 p = mt.apply(M, r)
                 if np.ptp(p[:, 0]) < 2 and np.ptp(p[:, 1]) < 2: continue
