@@ -1,0 +1,804 @@
+{
+ "id": "david_goliath_since",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*3,000* years.|Goliath keeps *coming back.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.07,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "nineteen forty-eight": "1948",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "twenty twenty-three": "2023",
+  "twenty twenty-five": "2025"
+ },
+ "lines": [
+  {
+   "say": "3,000 years. Goliath keeps coming back.",
+   "gap": 0.15,
+   "he": "3,000 שנה. גוליית תמיד חוזר."
+  },
+  {
+   "say": "The Valley of Elah. A giant in armour, and a shepherd with a sling.",
+   "he": "עמק האלה. ענק בשריון, ורועה צאן עם קלע."
+  },
+  {
+   "say": "Since nineteen forty-eight, Israel has been the shepherd in every major war.",
+   "he": "מאז 1948, ישראל היא הרועה בכל מלחמה גדולה."
+  },
+  {
+   "say": "Nineteen forty-eight. About 650,000 Jews. Five armies invaded.",
+   "he": "1948. כ-650 אלף יהודים. חמישה צבאות פלשו."
+  },
+  {
+   "say": "On day one, Israel had no tanks and no warplanes. It survived.",
+   "he": "ביום הראשון: בלי טנקים ובלי מטוסי קרב. ישראל שרדה."
+  },
+  {
+   "say": "Nineteen sixty-seven. Israel had 800 tanks. The armies around it had 2,800.",
+   "he": "1967. לישראל 800 טנקים. לצבאות סביבה 2,800."
+  },
+  {
+   "say": "It was over in six days.",
+   "he": "זה נגמר בשישה ימים."
+  },
+  {
+   "say": "Nineteen seventy-three, on Yom Kippur. On the Golan, 180 Israeli tanks faced 1,400.",
+   "he": "1973, ביום כיפור. ברמת הגולן: 180 טנקים מול 1,400."
+  },
+  {
+   "say": "Israel held. Six years later, Egypt signed peace.",
+   "he": "ישראל עמדה. שש שנים אחר כך, מצרים חתמה על שלום."
+  },
+  {
+   "say": "Then twenty twenty-three. HAMAS, Hezbollah, the Houthis, then Iran itself.",
+   "he": "ואז 2023. חמאס, חיזבאללה, החות'ים, ואז איראן עצמה."
+  },
+  {
+   "say": "Iran has 90 million people. In June twenty twenty-five, it fired about 550 ballistic missiles.",
+   "he": "באיראן 90 מיליון איש. ביוני 2025 שוגרו כ-550 טילים בליסטיים."
+  },
+  {
+   "say": "Israel has 10 million. And it is still standing.",
+   "he": "בישראל 10 מיליון. והיא עדיין עומדת."
+  },
+  {
+   "say": "The giant keeps changing names. Israel is always the small side.",
+   "he": "הענק מחליף שמות. ישראל תמיד הצד הקטן."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
+   "he": "טענה על ישראל? כתבו DEBUNK. רעיון? כתבו IDEA."
+  },
+  {
+   "follow": true,
+   "he": "אוהבים עובדות על ישראל? עקבו אחרי נועם רז"
+  },
+  {
+   "say": "Back in the Valley of Elah, a shepherd picks up a stone.",
+   "he": "ובעמק האלה, רועה צאן מרים אבן."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "HISTORY",
+   "year": 2026
+  },
+  "title": {
+   "text": "Israel vs *Goliath*"
+  },
+  "titles": [
+   {
+    "at": "L3",
+    "until": "L5",
+    "text": "*1948*: War of Independence"
+   },
+   {
+    "at": "L5",
+    "until": "L7",
+    "text": "*1967*: Six-Day War"
+   },
+   {
+    "at": "L7",
+    "until": "L9",
+    "text": "*1973*: Yom Kippur War"
+   },
+   {
+    "at": "L9",
+    "until": "L12",
+    "text": "*2023*: the October 7 war"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "text": "The giant changes *names*"
+   }
+  ],
+  "score": false,
+  "legend": "",
+  "row0": 868,
+  "rowh": 116,
+  "label_sz": 46,
+  "cell_sz": 64,
+  "cam0": [
+   43.5,
+   28.5,
+   40,
+   640
+  ],
+  "hook_lit": [
+   "EGY",
+   "JOR",
+   "SYR",
+   "IRQ",
+   "LBN",
+   "IRN",
+   "YEM"
+  ],
+  "hook_y": 980,
+  "rows": [],
+  "countries": {
+   "ISR": {
+    "name": "Israel",
+    "flag": "IL",
+    "short": "ISR",
+    "cells": []
+   },
+   "C48": {
+    "name": "5 states",
+    "flags": [
+     "EG",
+     "JO",
+     "SY",
+     "IQ",
+     "LB"
+    ],
+    "map": [
+     "EGY",
+     "JOR",
+     "SYR",
+     "IRQ",
+     "LBN"
+    ],
+    "mapflags": {
+     "EGY": "EG",
+     "JOR": "JO",
+     "SYR": "SY",
+     "IRQ": "IQ",
+     "LBN": "LB"
+    },
+    "anchor": [
+     38.5,
+     31.2
+    ],
+    "cells": []
+   },
+   "C67": {
+    "name": "4 states",
+    "flags": [
+     "EG",
+     "SY",
+     "JO",
+     "IQ"
+    ],
+    "map": [
+     "EGY",
+     "SYR",
+     "JOR",
+     "IRQ"
+    ],
+    "mapflags": {
+     "EGY": "EG",
+     "JOR": "JO",
+     "SYR": "SY",
+     "IRQ": "IQ"
+    },
+    "anchor": [
+     38.5,
+     31.2
+    ],
+    "cells": []
+   },
+   "C73": {
+    "name": "Egypt, Syria",
+    "flags": [
+     "EG",
+     "SY"
+    ],
+    "map": [
+     "EGY",
+     "SYR"
+    ],
+    "mapflags": {
+     "EGY": "EG",
+     "SYR": "SY"
+    },
+    "anchor": [
+     36.0,
+     30.5
+    ],
+    "cells": []
+   },
+   "C23": {
+    "name": "Iran +3",
+    "flags": [
+     "IR"
+    ],
+    "map": [
+     "IRN",
+     "LBN",
+     "YEM"
+    ],
+    "mapflags": {
+     "IRN": "IR"
+    },
+    "anchor": [
+     53.0,
+     32.5
+    ],
+    "cells": []
+   }
+  },
+  "steps": [
+   {
+    "at": "L3",
+    "cols": [
+     "ISR",
+     "C48"
+    ],
+    "hl": "ISR",
+    "chips": [
+     "ISR",
+     "C48"
+    ],
+    "chip_text": {
+     "ISR": "ISRAEL",
+     "C48": "5 ARMIES"
+    },
+    "cam_codes": [
+     "ISR",
+     "EGY",
+     "JOR",
+     "SYR",
+     "IRQ",
+     "LBN"
+    ],
+    "rows": [
+     {
+      "label": "Population",
+      "at": "L3:About"
+     },
+     {
+      "label": "Armies",
+      "at": "L3:Five"
+     },
+     {
+      "label": "Tanks, day 1",
+      "at": "L4:tanks"
+     },
+     {
+      "label": "Planes, day 1",
+      "at": "L4:warplanes"
+     }
+    ],
+    "fill": {
+     "ISR": "L3:About",
+     "C48": "L3:About"
+    },
+    "cells": {
+     "ISR": [
+      {
+       "txt": "0.8M",
+       "col": "G",
+       "at": "L3:650"
+      },
+      {
+       "txt": "1",
+       "col": "G",
+       "at": "L3:Five+0.3"
+      },
+      {
+       "v": "N",
+       "at": "L4:tanks+0.2"
+      },
+      {
+       "v": "N",
+       "at": "L4:warplanes+0.2"
+      }
+     ],
+     "C48": [
+      {
+       "txt": "30M",
+       "col": "R",
+       "at": "L3:Jews"
+      },
+      {
+       "txt": "5",
+       "col": "R",
+       "at": "L3:armies"
+      },
+      {
+       "v": "Y",
+       "at": "L4:tanks+0.4"
+      },
+      {
+       "v": "Y",
+       "at": "L4:warplanes+0.4"
+      }
+     ]
+    }
+   },
+   {
+    "at": "L5",
+    "cols": [
+     "ISR",
+     "C67"
+    ],
+    "hl": "ISR",
+    "chips": [
+     "ISR",
+     "C67"
+    ],
+    "chip_text": {
+     "ISR": "ISRAEL",
+     "C67": "4 STATES"
+    },
+    "cam_codes": [
+     "ISR",
+     "EGY",
+     "JOR",
+     "SYR",
+     "IRQ"
+    ],
+    "rows": [
+     {
+      "label": "Troops",
+      "at": "L5+0.2"
+     },
+     {
+      "label": "Tanks",
+      "at": "L5:Israel"
+     },
+     {
+      "label": "Warplanes",
+      "at": "L6"
+     }
+    ],
+    "fill": {
+     "ISR": "L5",
+     "C67": "L5"
+    },
+    "cells": {
+     "ISR": [
+      {
+       "txt": "264K",
+       "col": "G",
+       "at": "L5+0.5"
+      },
+      {
+       "txt": "800",
+       "col": "G",
+       "at": "L5:800"
+      },
+      {
+       "txt": "200",
+       "col": "G",
+       "at": "L6+0.2"
+      }
+     ],
+     "C67": [
+      {
+       "txt": "465K",
+       "col": "R",
+       "at": "L5+0.8"
+      },
+      {
+       "txt": "2,800",
+       "col": "R",
+       "at": "L5:2800"
+      },
+      {
+       "txt": "800",
+       "col": "R",
+       "at": "L6+0.5"
+      }
+     ]
+    }
+   },
+   {
+    "at": "L7",
+    "cols": [
+     "ISR",
+     "C73"
+    ],
+    "hl": "ISR",
+    "chips": [
+     "ISR",
+     "C73"
+    ],
+    "chip_text": {
+     "ISR": "ISRAEL",
+     "C73": "EGYPT + SYRIA"
+    },
+    "cam_codes": [
+     "ISR",
+     "EGY",
+     "SYR"
+    ],
+    "rows": [
+     {
+      "label": "Golan tanks",
+      "at": "L7:Golan"
+     },
+     {
+      "label": "Suez front",
+      "at": "L7e"
+     }
+    ],
+    "fill": {
+     "ISR": "L7",
+     "C73": "L7"
+    },
+    "cells": {
+     "ISR": [
+      {
+       "txt": "180",
+       "col": "G",
+       "at": "L7:180"
+      },
+      {
+       "txt": "under 500",
+       "col": "G",
+       "at": "L7e+0.2",
+       "sz": 50
+      }
+     ],
+     "C73": [
+      {
+       "txt": "1,400",
+       "col": "R",
+       "at": "L7:1400"
+      },
+      {
+       "txt": "600K army",
+       "col": "R",
+       "at": "L7e+0.5",
+       "sz": 46
+      }
+     ]
+    }
+   },
+   {
+    "at": "L9",
+    "until": "L12",
+    "cols": [
+     "ISR",
+     "C23"
+    ],
+    "hl": "ISR",
+    "chips": [
+     "LBN",
+     "YEM",
+     "IRN"
+    ],
+    "lit": [
+     "ISR",
+     "C23"
+    ],
+    "chip_text": {
+     "LBN": "HEZBOLLAH",
+     "YEM": "HOUTHIS",
+     "IRN": "IRAN"
+    },
+    "cam_codes": [
+     "ISR",
+     "IRN",
+     "YEM",
+     "LBN"
+    ],
+    "rows": [
+     {
+      "label": "Population",
+      "at": "L10"
+     },
+     {
+      "label": "Area, km²",
+      "at": "L10:people"
+     }
+    ],
+    "fill": {
+     "ISR": "L9",
+     "C23": "L9"
+    },
+    "cells": {
+     "ISR": [
+      {
+       "txt": "10M",
+       "col": "G",
+       "at": "L11:10"
+      },
+      {
+       "txt": "22K",
+       "col": "G",
+       "at": "L11:10+0.4"
+      }
+     ],
+     "C23": [
+      {
+       "txt": "90M",
+       "col": "R",
+       "at": "L10:90"
+      },
+      {
+       "txt": "1.6M",
+       "col": "R",
+       "at": "L10:people+0.2"
+      }
+     ]
+    }
+   }
+  ],
+  "facts": [
+   {
+    "at": "L1:giant",
+    "until": "L2",
+    "y": 1010,
+    "src": "1 SAMUEL 17 · ABOUT 3,000 YEARS AGO",
+    "text": "A giant vs a shepherd with a *sling*",
+    "photo": "photos/dg_elah5.jpg",
+    "credit": "Tel Azekah. Ian Scott, CC BY-SA 2.0"
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "y": 1010,
+    "src": "SINCE 1948",
+    "text": "Israel is *David* in every major war"
+   },
+   {
+    "at": "L4:survived",
+    "until": "L5",
+    "src": "THE PALESTINE POST · 16 MAY 1948",
+    "text": "Israel *survived*",
+    "photo": "photos/prb_post1948.jpg",
+    "credit": "The Palestine Post, public domain"
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "src": "JUNE 1967",
+    "text": "Over in *six* days",
+    "photo": "photos/gl_tanks67.jpg",
+    "credit": "Assaf Kutin, GPO, CC BY-SA 4.0"
+   },
+   {
+    "at": "L8:Six",
+    "until": "L9",
+    "src": "CAMP DAVID 1978 · TREATY 1979",
+    "text": "Then *peace* with Egypt",
+    "photo": "photos/bh_campdavid.jpg",
+    "credit": "US National Archives, public domain"
+   },
+   {
+    "at": "L10:June",
+    "until": "L11",
+    "src": "IDF · JUNE 2025",
+    "text": "Iran: about *550* ballistic missiles",
+    "photo": "photos/tsi_dome1.jpg",
+    "credit": "Shlomo Roded, PikiWiki, CC BY 2.5"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "y": 1010,
+    "src": "1948 · 1967 · 1973 · 2023",
+    "text": "Israel: always the *small side*"
+   }
+  ],
+  "panel_hide": [
+   [
+    0,
+    "L3-0.1"
+   ],
+   [
+    "L12",
+    "END+2"
+   ]
+  ],
+  "cams": [
+   {
+    "at": "L1",
+    "view": [
+     35.0,
+     31.4,
+     8.0,
+     700
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L2",
+    "view": [
+     38.0,
+     31.0,
+     22,
+     700
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L12",
+    "view": [
+     43.5,
+     28.5,
+     40,
+     640
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L15",
+    "view": [
+     35.0,
+     31.4,
+     8.0,
+     700
+    ],
+    "dur": 1.2
+   }
+  ],
+  "labels": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Valley of Elah",
+    "lon": 34.96,
+    "lat": 31.69,
+    "dx": -250,
+    "dy": 10,
+    "lead": true
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Mediterranean|Sea",
+    "lon": 33.4,
+    "lat": 33.1
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Israel",
+    "lon": 34.8,
+    "lat": 30.6
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Judea and Samaria|(West Bank)",
+    "lon": 35.25,
+    "lat": 31.95,
+    "dx": 260,
+    "dy": -40,
+    "lead": true
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Gaza",
+    "lon": 34.38,
+    "lat": 31.42,
+    "dx": -150,
+    "dy": 90,
+    "lead": true
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Jordan",
+    "lon": 36.6,
+    "lat": 30.9
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.65
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Egypt",
+    "lon": 33.3,
+    "lat": 30.2
+   },
+   {
+    "at": "L15",
+    "text": "Valley of Elah",
+    "lon": 34.96,
+    "lat": 31.69,
+    "dx": -250,
+    "dy": 10,
+    "lead": true
+   }
+  ],
+  "cards": [
+   {
+    "at": "L13",
+    "until": "L14",
+    "kind": "debunk"
+   },
+   {
+    "at": "L14",
+    "until": "L15",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L15e+0.15",
+  "tail": 0.75
+ },
+ "sources": [
+  {
+   "label": "1 Samuel 17, traditional dating",
+   "year": "about 1000 BCE",
+   "at": "L1",
+   "until": "L3"
+  },
+  {
+   "label": "Israel CBS; Jewish Virtual Library; UN",
+   "year": 1948,
+   "at": "L3",
+   "until": "L5"
+  },
+  {
+   "label": "Jewish Virtual Library; Tucker, ABC-CLIO",
+   "year": 1967,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "Jewish Virtual Library",
+   "year": 1973,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "IDF via Times of Israel; UN; CIA Factbook",
+   "year": 2025,
+   "at": "L9",
+   "until": "L12"
+  }
+ ],
+ "is_ai_generated": true,
+ "caption_en": "Send this to the next person who asks.\n\nAbout 3,000 years ago, in the Valley of Elah, a shepherd with a sling faced a giant. Since 1948, Israel has been the shepherd in every major war.\n\n1. 1948: about 650,000 Jews. Five armies invaded (Egypt, Transjordan, Syria, Iraq, Lebanon), from states of about 30 million people. Day one: no Israeli tanks, no warplanes.\n2. 1967: about 800 Israeli tanks vs 2,800, about 200 fighter jets vs 800. Over in six days.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. 1973: on the Golan, about 180 Israeli tanks vs 1,400 Syrian tanks. Israel held; in 1979 Egypt signed peace.\n4. Since 7 Oct 2023: HAMAS, Hezbollah, the Houthis, then Iran (about 90 million people). June 2025: about 550 ballistic missiles. Israel: about 10 million. Still standing.\n\nFair note: by summer 1948 Israel had more soldiers in the field than the invaders. It was outnumbered in people and outgunned in heavy weapons, not in every count.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nלפני כ-3,000 שנה, בעמק האלה, רועה עם קלע עמד מול ענק. מאז 1948 ישראל היא הרועה בכל מלחמה גדולה: 1948, חמישה צבאות פלשו. 1967, כ-800 טנקים מול 2,800. 1973, בגולן 180 טנקים מול 1,400. מ-2023: חמאס, חיזבאללה, החות'ים ואיראן. ישראל עדיין עומדת.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: 1 Samuel 17. Israel CBS. Jewish Virtual Library (1948 invasion; Six-Day War overview; IAF in 1967; Yom Kippur War overview). Tucker, Encyclopedia of the Arab-Israeli Conflict (1967 forces). UN World Population Prospects. IDF via Times of Israel, 2025. CIA World Factbook.\nPhotos, Wikimedia Commons: Tel Azekah above the Valley of Elah, Ian Scott, CC BY-SA 2.0; Palestine Post 16 May 1948, PD; Golan Heights 1967, Assaf Kutin, GPO, CC BY-SA 4.0; Camp David 1978, US National Archives, PD; Western Galilee interceptions, Shlomo Roded, PikiWiki, CC BY 2.5.",
+ "hashtags": [
+  "#Israel",
+  "#DavidAndGoliath",
+  "#History"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/gl_tanks67.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Israel vs",
+  "line2": "GOLIATH",
+  "sub": "1948 · 1967 · 1973 · 2023",
+  "credit": "Golan Heights, June 1967. Assaf Kutin, GPO, CC BY-SA 4.0"
+ }
+}
