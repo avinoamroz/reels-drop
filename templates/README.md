@@ -43,6 +43,7 @@ is a report warning ("move the camera"). Other templates are unchanged: their la
 | `map_counter` | motion opener (globe spin, map tear, fold ...) with the hook from frame 0, region zoom, live counter, pins, bar cards, big number, source chips, end card, loop back into the opener | lines + voice, `data.cam0`, counter steps, pins, bars |
 | `data_race` | bar race over time from a CSV or inline table, ranks glide, year label, callout card | lines + voice, `data.csv` or `data.table` |
 | `scorecard` | live "0 out of 4" scorecard, countries around Israel first, sorted best first, "no data" pills, live score per row. Theme mode (23 Nov, `specs/anthems_compare.json`): `"score": false` (no score, up to 6 one-word columns), `"fill": "rows"` (each row fills at its own `at`, the active row glows sky), `data.photos` (full-bleed real photos between beats, credit line), Syria drawn as its current flag | lines + voice, `data.columns` (max 4, each with an icon; 6 with `score: false`), `data.rows` |
+| `scorecard_panel` | one persistent glass scorecard (16 Dec 2026): a translucent navy panel in the same place for the whole reel over the holo map. Row labels appear one by one, countries are scored a few columns at a time (each cell pops on its beat, ticks / crosses / amber "partly, no point" / red badges like DEATH / "NO DATA" pills, live score), the last step highlights one column in gold among its neighbours ("?" until it fills). The map camera flies to each scored country, lifts it and fills it with its flag, with a "TURKEY 4/7" chip on a leader line. Fact chips (tracked mono source line + one line, optional real photo + credit) carry the payoffs; `panel_hide` + `cams` + `labels` give a labelled map close-up (balance line); DEBUNK / IDEA and follow end cards; loops to the hook. Brand strip "ISRAEL FACTS · NOAM ROZ · <TOPIC> 2026" at y 276, one title line (key word in sky), subtitles in their own band (1320 to 1440) with a small Hebrew line (`lines[i].he`) at y 1472 | lines + voice, `data.rows`, `data.countries`, `data.steps`, `data.facts`, `data.labels`, `data.cards`, `data.loop_at` (docstring in `scorecard_panel.py`; example `specs/muslims_freest_v2.json`) |
 | `slang_scene` | Express: stick-figure scene first, Hebrew word as a small bottom line, 2 or 3 English options, mini chat, "Save this for your next meeting"; blue = active/speaker, orange = passive, red = new | lines + voice, `data.speaker`, `data.options`, `data.chat` |
 | `pun_sequence` | humour: one stick figure ("little Roth") grows up, one pun per stage; each scene slides in, a big label pops on the pun word (changed part in yellow), optional small note; hook over the first scene, loops back | lines + voice, `data.stages` [{scene, at, tag, label, label_at, note}], `subs_replace` for hyphenated puns, `cover.bg: "scene"` |
 | `classroom` | story + data: cartoon classroom, every kid a country (flag + name on the desk), hook on the board at frame 0, labelled troublemakers (groups or regimes only) throw paper at the hero who types and blocks, notes to classmates, then the board zooms to full screen: stat card, ranking sorted best first ("no data" pills, hero slot waits), two-number verdict, zoom back for the end card | lines + voice, `data.kids`, `data.bullies`, `data.stat`, `data.ranking`, `data.verdict` (docstring in `classroom.py`) |
@@ -71,6 +72,25 @@ the opener's frame 0), end card (balance line + CTA pill), cover generator, 540p
 Design: navy gradient, sky #45A4DD, yellow numbers, Inter Display ExtraBold, body text 64 px and up, nothing under 36 px,
 max 12 English words per card (lint enforces), whole land of Israel gold with West Bank and Gaza a darker gold and the
 Green Line green (`core/base.py` MapR, same as the 9 Nov remakes).
+
+## Holo map style and the v2 cover (16 Dec 2026)
+
+Learned from a competitor's design (principles only, none of their brand, wording or images): one persistent frame of
+reference, a map that flies to what is being scored, a tiny brand strip, few text layers on one grid, covers as a strict system.
+
+- **Holo map** (`core/holo.py`): dark blue ocean with a faint 5 degree grid, navy land, coastlines and borders glowing cyan,
+  scanlines and a slow scan band. Countries can be lit (cyan tint) or lifted (3D extrude, teal walls) and filled with
+  their flag (Noto flag, cover fit). Map rules kept: the whole land of Israel, Judea and Samaria (West Bank) and Gaza a
+  slightly different shade, the Green Line green, place labels >= 40 px (white, dark outline); never "Palestine" as a country.
+  `scorecard_panel` always uses it; `map_counter` with `"data": {"map_style": "holo"}` (a highlight with `"flag": "TR"`
+  is lifted and flag-filled; `"flag": "IL"` on code `ISR` lifts the whole land of Israel).
+- **Brand strip**: `holo.mono()` tracked mono caps (DejaVu Sans Mono Bold), "ISRAEL FACTS · NOAM ROZ · <TOPIC> 2026"
+  (spec `data.brand.topic`), yellow dots, inside the safe zone (y 276). `holo.chip()` draws the "TURKEY 4/7" label chips.
+- **Cover v2** (`cover_v2.py`, every new reel from now on): `"cover": {"style": "v2", "photo": "photos/<x>.jpg",
+  "focus": [fx, fy], "line1": "...", "line2": "BIG GOLD CAPS", "sub": "7 QUESTIONS · 11 COUNTRIES · ..."}`. A real photo on
+  the top two thirds fading into navy, a thin gold frame inset, line 1 white, line 2 big gold caps, a thin gold divider, a
+  tracked mono subline, the small "NR" mark; all inside the profile-grid crop (y 240 to 1680). Without `photo` a blurred
+  frame at `cover.t` is used. Credit the photo in the caption. Old covers (no `style`) are unchanged.
 
 ## Spec format
 

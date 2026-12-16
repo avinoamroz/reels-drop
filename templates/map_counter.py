@@ -45,6 +45,10 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
               `txt` shows text instead of a number; row `sub` is a small grey line under the row label (>= 36 px).
               The map is dimmed behind it. Example: specs/gaza_who_blocks_v2.json
   layout      {"legacy": true} keeps the old (pre 14 Dec) positions; default is the safe layout (see below)
+  map_style   "holo" (16 Dec 2026): dark blue holo map from core/holo.py (cyan glowing coastlines, grid, scanlines); a
+              highlight becomes a cyan tint, and a highlight with "flag": "TR" lifts the country (3D extrude) and fills it
+              with its flag ("flag": "IL" on code "ISR" lifts the whole land of Israel, territories darker, Green Line green).
+              Place-name chips: use `names` / `pins` as before (labels >= 40 px).
   timeline    {at, until, y, x0, x1, ticks: [{year, label}], connect, connect_s}   thin timeline bar (default y 1505) whose
               marker follows the clock's year; ticks are evenly spaced stops (grey until the clock passes them, then red);
               a tick with "label" gets a 36 px label under the bar; `connect` (anchor) joins the dots with a sky line and turns
@@ -349,13 +353,24 @@ def run(S):
             out = lay if out is None else out * (1 - a) + lay * a; a_tot = max(a_tot, a)
         return a_tot, out
 
+    HOLO = D.get("map_style") == "holo"                  # holo map style (16 Dec 2026, core/holo.py)
+    if HOLO:
+        import holo as HO
+        HR = HO.Holo(); HFLAG = {h_["code"]: h_["flag"] for h_ in D.get("highlight", []) if h_.get("flag")}
+
     def mapimg(cm, hi, hc=None, isr=True):
         key = (tuple(np.round(cm, 4)), tuple(sorted((k, round(v, 2)) for k, v in hi.items())), tuple(sorted((hc or {}).items())), isr)
         if key not in cache:
             if len(cache) > 12: cache.clear()
             lon, lat, lk, cosf, sy = cm
-            cache[key] = MR.render(MR.view(lon, lat, math.exp(lk), cosf, sy), H, hi=[k for k, v in hi.items() if v > 0.02], hi_a=hi,
-                                   hi_c=hc or None, israel=isr)
+            if HOLO:     # highlight -> cyan tint; a highlight with "flag" lifts the country and fills it with its flag
+                v_ = HR.MR.view(lon, lat, math.exp(lk), cosf, sy)
+                lift = {k: v for k, v in hi.items() if k in HFLAG and k != "ISR"}
+                cache[key] = HR.render(v_, H, 0.0, lit={k: v for k, v in hi.items() if k not in HFLAG}, lift=lift,
+                                       flags=HFLAG, isr_flag=hi.get("ISR", 0.0) if "ISR" in HFLAG else 0.0, scan=False)
+            else:
+                cache[key] = MR.render(MR.view(lon, lat, math.exp(lk), cosf, sy), H, hi=[k for k, v in hi.items() if v > 0.02], hi_a=hi,
+                                       hi_c=hc or None, israel=isr)
         return cache[key]
     y_ = np.arange(H, dtype=np.float32)[:, None]
     VIG = (1 - np.maximum(np.clip(1 - y_ / 520, 0, 1) ** 1.6 * 0.45, np.clip((y_ - 1180) / 740, 0, 1) ** 1.2 * 0.62))[..., None]
@@ -376,6 +391,7 @@ def run(S):
                 img2, _ = mapimg(cm_, hi, hc, True); img = (img.astype(np.float32) * (1 - u_) + img2.astype(np.float32) * u_)
         else:
             img, M = mapimg(cm_, hi, hc)
+        if HOLO: img = HO.scanlines(img, t)
         base = img.astype(np.float32) * VIG
         dm = max([win(t, a - 0.3, b, 0.4, 0.4) for a, b in DIM] or [0])
         if dm > 0: base *= (1 - (0.75 if SF else 0.5) * dm)      # safe layout: map at 25% behind a card

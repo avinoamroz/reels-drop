@@ -699,6 +699,9 @@ def cover(S, final, out_jpg):
     """1080x1920: one strong visual (a reel frame, blurred and darkened, or the brand gradient), the hook in huge text inside
     the centre 1080x1440 grid-safe area (y 240 to 1680), optional big number. No faces: pick a frame without people (cover.t)."""
     C = S.get("cover") or {}; d = dur_of(final)
+    if C.get("style") == "v2":                # magazine cover system (16 Dec 2026): templates/cover_v2.py
+        import cover_v2
+        return cover_v2.make(S, final, out_jpg, None if C.get("photo") else grab(final, float(C.get("t", d * 0.6))))
     if (C.get("theme") or S.get("theme")) == "light":       # light theme (people_stock pop_stock_4000): pale frame, ink hook
         bg = grab(final, float(C.get("t", d * 0.6))).astype(np.float32)
         bg = cv2.GaussianBlur(bg, (0, 0), C.get("blur", 18)) * 0.35 + np.array([248, 251, 251], np.float32) * 0.65
