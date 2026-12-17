@@ -26,10 +26,31 @@ NIKUD = re.compile(r"[֑-ׇ]")
 _LEX = {}
 
 
+# Fixed spellings that override the lexicon files (Noam, 17 Dec 2026: "Michael, the origin is mi, K is like kmo, kaf
+# that is emphasized, a K and not like an H, not like a chet. So Mi-K-El."). Picked by hevoice/mk*, mq* auditions of the
+# Hebrew clone 176ee319: the kaf with a dagesh (מִיכָּאֵל) is still read "mi-kha" in 2 of 3 takes; a qof spelling gives a
+# hard K in every take. Spec text and subtitles keep the real spelling (מִיכָּאֵל, כָּ); only the TTS text changes.
+HE_FIX = {
+    "מיכאל": "מִי קָאֵל",        # mee-kah-EL, hard K (mq4: k in 3/3 takes, "ka-el" vowels 3/3)
+    "מיכּאל": "מִי קָאֵל",
+    "כ": "קָה",                  # the "like" part of Michael said alone: "ka", hard K (mq7)
+    "כמו": "קָמוֹ",              # kamo, hard K
+}
+# English narration: Hebrew names get phonemes (Cartesia <<..>>), e.g. the Hebrew form of Michael said in English.
+EN_FIX = {
+    "mikael": "m|iː|k|ɑ|ˈ|ɛ|l", "mika'el": "m|iː|k|ɑ|ˈ|ɛ|l", "mikha'el": "m|iː|k|ɑ|ˈ|ɛ|l",   # Mee-kah-EL
+}
+# The bare Hebrew word אֵל ("El", God) said alone: the Hebrew clone ends it with N ("en") in about 2 of 3 takes
+# (hevoice/nw*, nx*, ny*, mk*, mq*: every spelling tried). Say it with the English clone instead: line "say": "El!",
+# "lang": "en", spec "pron": {"lex": {"el": "ˈ|ɛ|l"}} and subs_replace "El!" -> "אל" (name_michael_v3).
+
+
 def lex(lang):
     if lang not in _LEX:
         p = os.path.join(TPL, f"lexicon_{lang}.json")
         _LEX[lang] = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+        if lang == "he": _LEX[lang].setdefault("words", {}).update(HE_FIX)
+        if lang == "en": _LEX[lang].setdefault("names", {}).update(EN_FIX)
     return _LEX[lang]
 
 

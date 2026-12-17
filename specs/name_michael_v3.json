@@ -1,0 +1,392 @@
+{
+ "id": "name_michael_v3",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Michael?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.0,
+  "gap": 0.15,
+  "maxpause": 0.14,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Numbers chapter thirteen verse thirteen": "Numbers 13:13",
+  "two thousand": "2,000",
+  "מי!": "מי",
+  "El!": "אל",
+  "כ.": "כ"
+ },
+ "lines": [
+  {
+   "say": "Is your name Michael?",
+   "gap": 0.15
+  },
+  {
+   "say": "Your name is Hebrew.",
+   "screen": "Your name is *Hebrew*",
+   "at": "L1:hebrew",
+   "until": "L4",
+   "gap": 0.12
+  },
+  {
+   "say": "מִיכָּאֵל.",
+   "lang": "he",
+   "gap": 0.15
+  },
+  {
+   "say": "And it's a question.",
+   "gap": 0.15
+  },
+  {
+   "say": "מִי!",
+   "lang": "he",
+   "gap": 0.1,
+   "screen": "What *Michael* means",
+   "until": "L11"
+  },
+  {
+   "say": "Who.",
+   "gap": 0.15
+  },
+  {
+   "say": "כָּ.",
+   "lang": "he",
+   "gap": 0.1
+  },
+  {
+   "say": "Like.",
+   "gap": 0.15
+  },
+  {
+   "say": "El!",
+   "lang": "en",
+   "gap": 0.1
+  },
+  {
+   "say": "God.",
+   "gap": 0.15
+  },
+  {
+   "say": "Who is like God?",
+   "gap": 0.2
+  },
+  {
+   "say": "It first appears in the Hebrew Bible. Numbers chapter thirteen verse thirteen.",
+   "screen": "In the *Hebrew Bible*",
+   "gap": 0.15,
+   "until": "L12"
+  },
+  {
+   "say": "Then it travelled the world.",
+   "screen": "Then it *travelled*",
+   "gap": 0.12,
+   "until": "L14"
+  },
+  {
+   "say": "Spain. France. Russia. Sweden. Italy. Romania. Poland. Georgia. New Zealand. Greece. The Arab world.",
+   "gap": 0.2
+  },
+  {
+   "say": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+   "screen": "Born in *Hebrew,* ancient Israel's language",
+   "gap": 0.2,
+   "until": "L15"
+  },
+  {
+   "say": "Not a Michael? Tag one.",
+   "gap": 0.15
+  },
+  {
+   "say": "Follow for your name next.",
+   "gap": 0.12
+  },
+  {
+   "say": "So, tell me:",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "name": "Michael",
+  "he": "מיכאל",
+  "tr": "Mika'el",
+  "word_parts": [
+   [
+    "מי",
+    0
+   ],
+   [
+    "כ",
+    1
+   ],
+   [
+    "אל",
+    2
+   ]
+  ],
+  "parts": {
+   "at": "L4-0.15",
+   "until": "L11",
+   "rows": [
+    {
+     "he": "מי",
+     "tr": "Mi",
+     "en": "who",
+     "at": "L4"
+    },
+    {
+     "he": "כ",
+     "tr": "ka",
+     "en": "like",
+     "at": "L6"
+    },
+    {
+     "he": "אל",
+     "tr": "El",
+     "en": "God",
+     "at": "L8"
+    }
+   ]
+  },
+  "meaning": {
+   "at": "L10",
+   "until": "L11-0.05",
+   "text": "Who is like God?"
+  },
+  "verse": {
+   "at": "L11:bible",
+   "until": "L12-0.05",
+   "ref": "Numbers 13:13",
+   "sub": "Sethur, son of Michael"
+  },
+  "versions": {
+   "map": true,
+   "at": "L13-0.1",
+   "until": "L14-0.05",
+   "items": [
+    {
+     "name": "Miguel",
+     "lang": "Spanish",
+     "code": "ESP",
+     "lon": -3.7,
+     "lat": 40.4,
+     "at": "L13:spain",
+     "flag": "ES"
+    },
+    {
+     "name": "Michel",
+     "lang": "French",
+     "code": "FRA",
+     "lon": 2.3,
+     "lat": 46.6,
+     "at": "L13:france",
+     "flag": "FR"
+    },
+    {
+     "name": "Mikhail",
+     "lang": "Russian",
+     "code": "RUS",
+     "lon": 37.6,
+     "lat": 55.7,
+     "at": "L13:russia",
+     "native": "Михаил",
+     "flag": "RU"
+    },
+    {
+     "name": "Mikael",
+     "lang": "Swedish",
+     "code": "SWE",
+     "lon": 18.1,
+     "lat": 59.3,
+     "at": "L13:sweden",
+     "flag": "SE"
+    },
+    {
+     "name": "Michele",
+     "lang": "Italian",
+     "code": "ITA",
+     "lon": 12.5,
+     "lat": 41.9,
+     "at": "L13:italy",
+     "flag": "IT"
+    },
+    {
+     "name": "Mihai",
+     "lang": "Romanian",
+     "code": "ROU",
+     "lon": 26.1,
+     "lat": 44.4,
+     "at": "L13:romania",
+     "flag": "RO"
+    },
+    {
+     "name": "Michał",
+     "lang": "Polish",
+     "code": "POL",
+     "lon": 21.0,
+     "lat": 52.2,
+     "at": "L13:poland",
+     "flag": "PL"
+    },
+    {
+     "name": "Mikheil",
+     "lang": "Georgian",
+     "code": "GEO",
+     "lon": 44.8,
+     "lat": 41.7,
+     "at": "L13:georgia",
+     "flag": "GE"
+    },
+    {
+     "name": "Mikaere",
+     "lang": "Māori",
+     "code": "NZL",
+     "lon": 174.8,
+     "lat": -41.3,
+     "at": "L13:zealand",
+     "flag": "NZ"
+    },
+    {
+     "name": "Michail",
+     "lang": "Greek",
+     "code": "GRC",
+     "lon": 23.7,
+     "lat": 38.0,
+     "at": "L13:greece",
+     "native": "Μιχαήλ",
+     "flag": "GR"
+    },
+    {
+     "name": "Mikha'il",
+     "lang": "Arabic",
+     "code": "SAU",
+     "lon": 45.0,
+     "lat": 24.0,
+     "at": "L13:arab",
+     "emo": "🌍"
+    }
+   ]
+  },
+  "age": {
+   "at": "L14:over",
+   "until": "L15-0.05",
+   "value": 2000,
+   "from": 0,
+   "suffix": "+",
+   "sub": "years old"
+  },
+  "tag": {
+   "at": "L15",
+   "until": "L16-0.05",
+   "top": "Not a Michael?",
+   "big": "Tag a Michael",
+   "emoji": "👇"
+  },
+  "follow": {
+   "at": "L16",
+   "until": "L17-0.05",
+   "text": "Follow *@noamroz__*",
+   "sub": "for your name next"
+  },
+  "photos": [
+   {
+    "file": "photos/fD_aleppo.jpg",
+    "at": "L11",
+    "until": "L12",
+    "credit": "Aleppo Codex, c. 930, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_michael.jpg",
+    "at": "L12",
+    "until": "L13",
+    "credit": "Guido Reni, St Michael, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   },
+   {
+    "file": "photos/nm_qumran.jpg",
+    "at": "L14",
+    "until": "L15",
+    "credit": "Qumran caves: James Emery, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.5
+   }
+  ],
+  "hook_back": "L17",
+  "morph": {
+   "at": "L0:name",
+   "dur": 0.9
+  }
+ },
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L10e"
+  },
+  {
+   "label": "Numbers 13:13, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "label": "Behind the Name, related names",
+   "year": 2025,
+   "at": "L12",
+   "until": "L13e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L14",
+   "until": "L14e"
+  }
+ ],
+ "cover": {
+  "t": 1.8,
+  "text": "Is your name|*Michael?*",
+  "label": "Your name might be Hebrew"
+ },
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "caption_en": "Is your name Michael? Tag one 👇\n\nYour name is Hebrew: מיכאל (Mikha'el).\nMi (who) + kha (like) + El (God) = \"Who is like God?\".\n\nIt first appears in the Hebrew Bible in Numbers 13:13: Sethur, son of Michael, from the tribe of Asher.\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Miguel (Spanish), Michel (French), Mikhail / Михаил (Russian), Mikael (Swedish), Michele (Italian), Mihai (Romanian), Michał (Polish), Mikheil (Georgian), Mikaere (Māori), Michail / Μιχαήλ (Greek), Mikha'il (Arabic).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Michael? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Michael.\n\nהשם מיכאל הוא שם עברי. מי + כ + אל = \"מי כמו אלוהים?\".\nמופיע לראשונה בתנ\"ך בספר במדבר, פרק י\"ג פסוק י\"ג: סְתוּר בֶּן מִיכָאֵל.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (Numbers 13:13); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Guido Reni, Archangel Michael (c. 1635), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "pron": {
+  "lex": {
+   "el": "ˈ|ɛ|l"
+  }
+ }
+}
