@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "running_map",
  "hook": "*250 million* trees.|Who *planted* them?",
- "duration": 54.5,
+ "duration": 54.47,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/trees_counter.mp4",
@@ -59,7 +59,7 @@
   }
  ],
  "transcript": {
-  "score": 0.967,
+  "score": 0.974,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -78,8 +78,8 @@
     "flag": "ok"
    },
    {
-    "line": "The first forest: olive trees, planted for Herzl.",
-    "score": 0.875,
+    "line": "The first forest: olive trees, in memory of Herzl.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -103,8 +103,8 @@
     "flag": "ok"
    },
    {
-    "line": "Then forests at the edge of the desert, like Yatir.",
-    "score": 0.8,
+    "line": "Then forests on the edge of the Negev, like Yatir.",
+    "score": 0.9,
     "flag": "ok"
    },
    {
@@ -119,7 +119,7 @@
    },
    {
     "line": "To be fair, the early pine forests burned easily. Today, fifty-five to sixty-five percent of new saplings are native and broadleaf trees.",
-    "score": 1.0,
+    "score": 0.958,
     "flag": "ok"
    },
    {
@@ -138,7 +138,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "250 million trees. Who planted them? Israel has more trees today than a century ago, and most of its forests were planted by hand. 1901. The Jewish National Fund is founded. Zero trees. The first forest. All of trees planted for Herzl. 1935. About 1.5 million trees. 1948. Israel is born, and planting takes off. New immigrants plant whole hillsides by hand, By the early 70s, tree number 100 million. Then forests at the edge of the desks, like Yathir. 2010, 240 million. Today, more than 250 million trees. To be fair, the early pine forests burned easily. Today, 55 to 65% of new saplings are native and broadleaf trees. More trees than a century ago. Planted by hand. Heard a claim about Israel? Comment, debunk. If you love Israeli facts, follow Noam Roz for more. So 250 million trees. Who planted them?",
+  "heard": "250 million trees. Who planted them? Israel has more trees today than a century ago, and most of its forests were planted by hand. 1901. The Jewish National Fund is founded. Zero trees. The first forest. Olive trees. In memory of Herzl. 1935. About 1.5 million trees. 1948. Israel is born and planting takes off. New immigrants plant whole hillsides by hand. By the early 70s, tree number 100 million. Then forests on the edge of the Negev, like Yati. 2010, 240 million. Today, more than 250 million trees. To be fair, the early pine forests burned easily. Today, 55-65% of new saplings are native and broadleaf trees. More trees than a century ago. Planted by hand. Heard a claim about Israel. Comment debunk. If you love Israeli facts, follow Noam Raz for more. So 250 million trees. Who planted them?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -151,11 +151,11 @@
   "igmask": "previews/trees_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 54.5,
+ "body_s": 54.46,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -2.2
  },
  "lint_warnings": [],
- "render_s": 225.9
+ "render_s": 282.8
 }
