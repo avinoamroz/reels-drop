@@ -1,0 +1,879 @@
+{
+ "id": "life_expectancy_race",
+ "account": "noamroz__",
+ "template": "running_map",
+ "hook": "*83* years.|Who lives *longest?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.18,
+  "lead": 0.05,
+  "maxpause": 0.3
+ },
+ "subs_replace": {
+  "Eighty-three": "83",
+  "eighty-three": "83",
+  "Nineteen sixty-one": "1961",
+  "nineteen sixty-one": "1961",
+  "Nineteen sixty": "1960",
+  "Nineteen seventy-five": "1975",
+  "twenty fifteen": "2015",
+  "Twenty twenty-four": "2024",
+  "Twenty twenty": "2020",
+  "seventy-nine": "79",
+  "seventy-eight": "78",
+  "seventy-two": "72",
+  "forty-four": "44",
+  "fifty-three": "53",
+  "sixty-three": "63",
+  "twenty-five": "25",
+  "twenty-seven": "27",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Eighty-three years. Who lives longest?",
+   "he": "83 שנה. מי חי הכי הרבה?",
+   "gap": 0.15
+  },
+  {
+   "say": "Life expectancy at birth: Israel, its neighbours, and the United States.",
+   "screen": "Life expectancy *at birth*",
+   "he": "תוחלת חיים בלידה: ישראל, השכנות וארה״ב"
+  },
+  {
+   "say": "Spoiler: a baby born in Israel today can expect four more years than an American.",
+   "screen": "Israel: *4 years* more than the US",
+   "he": "ילד שנולד בישראל: 4 שנים יותר מאמריקאי"
+  },
+  {
+   "say": "Nineteen sixty. The US leads. Israel? No data yet.",
+   "screen": "*1960:* the US leads",
+   "he": "1960: ארה״ב מובילה. לישראל אין נתון"
+  },
+  {
+   "say": "From nineteen sixty-one, Israel is on top, at seventy-two.",
+   "screen": "*1961:* Israel on top at *72*",
+   "he": "מ־1961 ישראל בראש, עם 72"
+  },
+  {
+   "say": "Egypt starts at forty-four. Jordan and Syria at fifty-three.",
+   "screen": "Egypt starts at *44*",
+   "he": "מצרים מתחילה ב־44. ירדן וסוריה ב־53"
+  },
+  {
+   "say": "Nineteen seventy-five: civil war in Lebanon. It drops below sixty.",
+   "screen": "*1975:* civil war in *Lebanon*",
+   "he": "1975: מלחמת אזרחים בלבנון"
+  },
+  {
+   "say": "Then the neighbours climb fast. Jordan gains twenty-five years.",
+   "screen": "Jordan: *+25 years*",
+   "he": "השכנות מטפסות מהר. ירדן: 25 שנה יותר"
+  },
+  {
+   "say": "War in Syria. By twenty fifteen, it falls to sixty-three.",
+   "screen": "*2015:* Syria falls to *63*",
+   "he": "מלחמה בסוריה: ירידה ל־63 ב־2015"
+  },
+  {
+   "say": "Twenty twenty: Covid. Almost everyone dips.",
+   "screen": "*2020:* Covid",
+   "he": "2020: קורונה. כמעט כולן יורדות"
+  },
+  {
+   "say": "Twenty twenty-four: Israel eighty-three. The US seventy-nine. Jordan and Lebanon seventy-eight. Egypt seventy-two.",
+   "screen": "*2024:* Israel *83.2*",
+   "he": "2024: ישראל 83, ארה״ב 79, מצרים 72"
+  },
+  {
+   "say": "The good news: every country here gained years. Egypt gained twenty-seven.",
+   "screen": "Every country *gained*",
+   "he": "החדשות הטובות: כולן הרוויחו שנים"
+  },
+  {
+   "say": "Born in Israel, you can expect about four more years than an American.",
+   "screen": "Israel: *4 years* more than the US",
+   "he": "נולדת בישראל? 4 שנים יותר מאמריקאי"
+  },
+  {
+   "say": "Heard a claim about Israel? Comment debunk. Got an idea? Comment idea.",
+   "he": "טענה? כתבו DEBUNK. רעיון? כתבו IDEA",
+   "gap": 0.1
+  },
+  {
+   "follow": true,
+   "he": "אוהבים עובדות על ישראל? עקבו"
+  },
+  {
+   "say": "So: eighty-three years. Who lives longest?",
+   "he": "אז: 83 שנה. מי חי הכי הרבה?"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "LIFE",
+   "year": 2026
+  },
+  "cam0": [
+   37.0,
+   32.5,
+   20.0,
+   560
+  ],
+  "hook_y": 425,
+  "clock": {
+   "steps": [
+    {
+     "at": "L3",
+     "year": 1960
+    },
+    {
+     "at": "L4",
+     "year": 1960
+    },
+    {
+     "at": "L4:israel",
+     "year": 1961
+    },
+    {
+     "at": "L6",
+     "year": 1961
+    },
+    {
+     "at": "L6:civil",
+     "year": 1975
+    },
+    {
+     "at": "L7",
+     "year": 1976
+    },
+    {
+     "at": "L7e",
+     "year": 2008
+    },
+    {
+     "at": "L8:by",
+     "year": 2012
+    },
+    {
+     "at": "L8:sixty",
+     "year": 2015
+    },
+    {
+     "at": "L9:covid",
+     "year": 2020
+    },
+    {
+     "at": "L10:israel",
+     "year": 2024
+    }
+   ]
+  },
+  "series": {
+   "ISR": {
+    "label": "Israel",
+    "flag": "IL",
+    "hl": true,
+    "pts": [
+     [
+      1960,
+      null
+     ],
+     [
+      1961,
+      72.01
+     ],
+     [
+      1962,
+      72.11
+     ],
+     [
+      1963,
+      null
+     ],
+     [
+      1965,
+      null
+     ],
+     [
+      1966,
+      72.29
+     ],
+     [
+      1967,
+      71.51
+     ],
+     [
+      1970,
+      71.21
+     ],
+     [
+      1975,
+      72.05
+     ],
+     [
+      1980,
+      73.88
+     ],
+     [
+      1985,
+      75.21
+     ],
+     [
+      1990,
+      76.61
+     ],
+     [
+      1995,
+      77.45
+     ],
+     [
+      2000,
+      78.95
+     ],
+     [
+      2005,
+      80.15
+     ],
+     [
+      2010,
+      81.6
+     ],
+     [
+      2015,
+      82.05
+     ],
+     [
+      2019,
+      82.8
+     ],
+     [
+      2020,
+      82.65
+     ],
+     [
+      2021,
+      82.5
+     ],
+     [
+      2022,
+      82.7
+     ],
+     [
+      2023,
+      83.2
+     ],
+     [
+      2024,
+      83.2
+     ]
+    ]
+   },
+   "USA": {
+    "label": "USA",
+    "flag": "US",
+    "pts": [
+     [
+      1960,
+      69.77
+     ],
+     [
+      1961,
+      70.27
+     ],
+     [
+      1965,
+      70.21
+     ],
+     [
+      1970,
+      70.81
+     ],
+     [
+      1975,
+      72.6
+     ],
+     [
+      1980,
+      73.61
+     ],
+     [
+      1985,
+      74.56
+     ],
+     [
+      1990,
+      75.21
+     ],
+     [
+      1995,
+      75.62
+     ],
+     [
+      2000,
+      76.64
+     ],
+     [
+      2005,
+      77.49
+     ],
+     [
+      2010,
+      78.54
+     ],
+     [
+      2015,
+      78.69
+     ],
+     [
+      2019,
+      78.79
+     ],
+     [
+      2020,
+      76.98
+     ],
+     [
+      2021,
+      76.33
+     ],
+     [
+      2022,
+      77.43
+     ],
+     [
+      2023,
+      78.39
+     ],
+     [
+      2024,
+      78.89
+     ]
+    ]
+   },
+   "JOR": {
+    "label": "Jordan",
+    "flag": "JO",
+    "pts": [
+     [
+      1960,
+      52.68
+     ],
+     [
+      1961,
+      53.68
+     ],
+     [
+      1965,
+      57.32
+     ],
+     [
+      1970,
+      59.83
+     ],
+     [
+      1975,
+      64.15
+     ],
+     [
+      1980,
+      66.49
+     ],
+     [
+      1985,
+      68.59
+     ],
+     [
+      1990,
+      70.09
+     ],
+     [
+      1995,
+      70.92
+     ],
+     [
+      2000,
+      71.93
+     ],
+     [
+      2005,
+      72.98
+     ],
+     [
+      2010,
+      73.8
+     ],
+     [
+      2015,
+      75.06
+     ],
+     [
+      2019,
+      76.87
+     ],
+     [
+      2020,
+      75.58
+     ],
+     [
+      2021,
+      74.2
+     ],
+     [
+      2022,
+      77.09
+     ],
+     [
+      2023,
+      77.81
+     ],
+     [
+      2024,
+      77.98
+     ]
+    ]
+   },
+   "LBN": {
+    "label": "Lebanon",
+    "flag": "LB",
+    "pts": [
+     [
+      1960,
+      63.93
+     ],
+     [
+      1961,
+      64.27
+     ],
+     [
+      1965,
+      65.32
+     ],
+     [
+      1970,
+      66.02
+     ],
+     [
+      1975,
+      57.74
+     ],
+     [
+      1980,
+      59.91
+     ],
+     [
+      1985,
+      61.57
+     ],
+     [
+      1990,
+      65.48
+     ],
+     [
+      1995,
+      72.38
+     ],
+     [
+      2000,
+      73.9
+     ],
+     [
+      2005,
+      76.07
+     ],
+     [
+      2010,
+      77.53
+     ],
+     [
+      2015,
+      78.28
+     ],
+     [
+      2019,
+      78.21
+     ],
+     [
+      2020,
+      76.3
+     ],
+     [
+      2021,
+      73.65
+     ],
+     [
+      2022,
+      78.0
+     ],
+     [
+      2023,
+      77.82
+     ],
+     [
+      2024,
+      77.95
+     ]
+    ]
+   },
+   "TUR": {
+    "label": "Turkey",
+    "flag": "TR",
+    "pts": [
+     [
+      1960,
+      50.8
+     ],
+     [
+      1961,
+      51.56
+     ],
+     [
+      1965,
+      54.11
+     ],
+     [
+      1970,
+      56.7
+     ],
+     [
+      1975,
+      59.51
+     ],
+     [
+      1980,
+      62.74
+     ],
+     [
+      1985,
+      65.34
+     ],
+     [
+      1990,
+      67.84
+     ],
+     [
+      1995,
+      69.73
+     ],
+     [
+      2000,
+      71.93
+     ],
+     [
+      2005,
+      73.51
+     ],
+     [
+      2010,
+      74.96
+     ],
+     [
+      2015,
+      76.54
+     ],
+     [
+      2019,
+      77.74
+     ],
+     [
+      2020,
+      76.53
+     ],
+     [
+      2021,
+      75.72
+     ],
+     [
+      2022,
+      77.59
+     ],
+     [
+      2023,
+      77.16
+     ],
+     [
+      2024,
+      77.42
+     ]
+    ]
+   },
+   "SYR": {
+    "label": "Syria",
+    "flag": "SY",
+    "pts": [
+     [
+      1960,
+      52.72
+     ],
+     [
+      1961,
+      53.65
+     ],
+     [
+      1965,
+      56.9
+     ],
+     [
+      1970,
+      60.61
+     ],
+     [
+      1975,
+      64.19
+     ],
+     [
+      1980,
+      66.55
+     ],
+     [
+      1985,
+      68.05
+     ],
+     [
+      1990,
+      69.83
+     ],
+     [
+      1995,
+      70.21
+     ],
+     [
+      2000,
+      70.86
+     ],
+     [
+      2005,
+      72.8
+     ],
+     [
+      2010,
+      73.54
+     ],
+     [
+      2012,
+      66.21
+     ],
+     [
+      2013,
+      65.15
+     ],
+     [
+      2015,
+      63.27
+     ],
+     [
+      2019,
+      70.97
+     ],
+     [
+      2020,
+      71.94
+     ],
+     [
+      2021,
+      72.42
+     ],
+     [
+      2022,
+      72.79
+     ],
+     [
+      2023,
+      72.12
+     ],
+     [
+      2024,
+      72.56
+     ]
+    ]
+   },
+   "EGY": {
+    "label": "Egypt",
+    "flag": "EG",
+    "pts": [
+     [
+      1960,
+      44.44
+     ],
+     [
+      1961,
+      45.15
+     ],
+     [
+      1965,
+      47.58
+     ],
+     [
+      1970,
+      49.0
+     ],
+     [
+      1975,
+      51.73
+     ],
+     [
+      1980,
+      55.67
+     ],
+     [
+      1985,
+      59.41
+     ],
+     [
+      1990,
+      62.51
+     ],
+     [
+      1995,
+      65.21
+     ],
+     [
+      2000,
+      67.33
+     ],
+     [
+      2005,
+      68.36
+     ],
+     [
+      2010,
+      69.08
+     ],
+     [
+      2015,
+      70.14
+     ],
+     [
+      2019,
+      71.21
+     ],
+     [
+      2020,
+      69.79
+     ],
+     [
+      2021,
+      68.98
+     ],
+     [
+      2022,
+      71.01
+     ],
+     [
+      2023,
+      71.63
+     ],
+     [
+      2024,
+      71.81
+     ]
+    ]
+   }
+  },
+  "panel": {
+   "y": 700,
+   "hide": [
+    [
+     "L11",
+     "L12"
+    ]
+   ]
+  },
+  "bars": [
+   {
+    "at": "L3-0.2",
+    "title": "LIFE EXPECTANCY AT BIRTH, YEARS",
+    "series": [
+     "ISR",
+     "USA",
+     "JOR",
+     "LBN",
+     "TUR",
+     "SYR",
+     "EGY"
+    ],
+    "dec": 1,
+    "vmin": 40,
+    "vmax": 85
+   }
+  ],
+  "lit": [
+   {
+    "at": "L1",
+    "until": "L15",
+    "codes": [
+     "EGY",
+     "JOR",
+     "LBN",
+     "SYR",
+     "TUR"
+    ]
+   },
+   {
+    "at": "L1",
+    "until": "L15",
+    "codes": [
+     "ISR"
+    ],
+    "flags": {
+     "ISR": "IL"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "WORLD BANK 2026 · 1960 TO 2024",
+    "text": "Egypt *+27* years. Jordan *+25.* Israel *+11.*",
+    "y": 930
+   }
+  ],
+  "cards": [
+   {
+    "at": "L13",
+    "until": "L14",
+    "kind": "debunk"
+   },
+   {
+    "at": "L14",
+    "until": "L15-0.1",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L15",
+  "tail": 0.5
+ },
+ "sources": [
+  {
+   "label": "World Bank (UN WPP data)",
+   "year": 2026,
+   "at": "L1",
+   "until": "L13"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#health",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bz_tlv.jpg",
+  "focus": [
+   0.5,
+   0.62
+  ],
+  "line1": "Who lives longest?",
+  "line2": "83 YEARS",
+  "sub": "7 COUNTRIES · 1960 TO 2024 · WORLD BANK",
+  "credit": "Tel Aviv promenade. Davidi Vardi, PikiWiki Israel, CC BY 2.5"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n83 years. Who lives longest? Life expectancy at birth, 1960 to 2024 (World Bank, from UN World Population Prospects):\n\n2024: Israel 83.2. USA 78.9. Jordan 78.0. Lebanon 78.0. Turkey 77.4. Syria 72.6. Egypt 71.8.\n1960: USA 69.8, Lebanon 63.9, Jordan 52.7, Syria 52.7, Turkey 50.8, Egypt 44.4. Israel: no 1960 figure (72.0 in 1961).\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe dips: Lebanon's civil war (1975), Syria's war (63.3 by 2015), Covid (2020 and 2021).\nThe good news: every country here gained years. Egypt +27, Jordan +25, Israel +11.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n83 שנה. מי חי הכי הרבה? תוחלת חיים בלידה, 1960 עד 2024 (הבנק העולמי): ישראל 83.2, ארה״ב 78.9, ירדן ולבנון 78, טורקיה 77.4, סוריה 72.6, מצרים 71.8.\n\nהחדשות הטובות: כל המדינות כאן הרוויחו שנים. מצרים 27 שנה, ירדן 25, ישראל 11.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון"
+}

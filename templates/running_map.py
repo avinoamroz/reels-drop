@@ -212,7 +212,8 @@ def run(S):
         fact_on = max([win(t, f["t0"] - 0.1, f["t1"], 0.3, 0.3) for f in FACTS] or [0.0])
         card_on = max([win(t, c["t0"] - 0.1, c["t1"], 0.3, 0.3) for c in CARDS] or [0.0])
         hook_on = max(1 - seg(t, T.E(0) + 0.1, T.E(0) + 0.45), seg(t, LOOP, LOOP + 0.3) if LOOP is not None else 0.0)
-        pa = (1.0 - hide) * (1 - card_on) * (1 - hook_on) * (1 - fact_on)
+        content = max([win(t, x["t0"] - 0.1, x["t1"], 0.3, 0.3) for x in TOT + BARS] or [0.0])
+        pa = (1.0 - hide) * (1 - card_on) * (1 - hook_on) * (1 - fact_on) * content
         if pa > 0.01:
             reg = base[PY0:PY1, PX0:PX1]; bl = cv2.GaussianBlur(reg, (0, 0), 14) * 0.5
             m = GM[..., None] * pa; base[PY0:PY1, PX0:PX1] = reg * (1 - m) + bl * m
@@ -256,27 +257,34 @@ def run(S):
                     with LAY.role("bars title"): HO.mono(cv, b["title"], CX, top + 18, 36, EDGE, ba, 2.0, maxw=800)
                     top += 58
                 keys_ = b["series"]; vals = {k: val(k, yr) for k in keys_}
-                order = sorted(keys_, key=lambda k: (-(vals[k] if vals[k] is not None else -1e18))) if b.get("sort", True) else list(keys_)
-                rk = RANK.setdefault(id(b), {k: float(i) for i, k in enumerate(order)})
-                for i, k in enumerate(order): rk[k] += (i - rk[k]) * 0.18
+                dq_ = int(b.get("dec", 0))                          # ties at the shown precision keep the spec order (no flicker)
+                skey = lambda vv, k: (-(round(vv[k] / float(b.get("scale", 1)), dq_) if vv[k] is not None else -1e18), keys_.index(k))
+                order = sorted(keys_, key=lambda k: skey(vals, k)) if b.get("sort", True) else list(keys_)
+                rk = {k: 0.0 for k in keys_}; NS = 8                # glide: the rank averaged over the last 0.55 s (pure in t)
+                for q in range(NS):
+                    yq = year_at(t - 0.55 * q / (NS - 1)); vq = {k: val(k, yq) for k in keys_}
+                    oq = sorted(keys_, key=lambda k: skey(vq, k)) if b.get("sort", True) else list(keys_)
+                    for i, k in enumerate(oq): rk[k] += i / NS
                 rowh = min(72, (PY1 - 24 - top) / max(1, len(keys_)))
                 vm = b.get("vmax") or max([v for v in vals.values() if v is not None] + [1e-9])
                 lab_w = 300; bx0 = PX0 + 30 + lab_w; bw_max = PX1 - 40 - bx0 - 150
                 for k in keys_:
                     s_ = SER[k]; y = top + rowh * (rk[k] + 0.5); v = vals[k]; hl = s_.get("hl")
+                    dmin = min([abs(rk[k] - rk[j]) for j in keys_ if j != k] or [9.0])   # rows crossing: text fades so it never overlaps
+                    ta = ba * min(1.0, max(0.0, (dmin - 0.5) / 0.3))
                     if hl: cv.rrect(PX0 + 12, y - rowh / 2 + 4, PX1 - PX0 - 24, rowh - 8, 14, GOLD, 0.12 * ba, stroke=GOLD, lw=2, sa=0.7 * ba)
-                    if s_.get("flag"): WG.flag(cv, s_["flag"], PX0 + 52, y, min(52, rowh * 0.75), ba)
-                    with LAY.role("bar label"): cv.text(s_["label"], PX0 + 90, y, min(44, rowh * 0.62), GOLD if hl else WHITE, ba, align="l", maxw=lab_w - 70, minsz=36, shadow=False)
+                    if s_.get("flag"): WG.flag(cv, s_["flag"], PX0 + 52, y, min(52, rowh * 0.75), ta)
+                    with LAY.role("bar label"): cv.text(s_["label"], PX0 + 90, y, min(44, rowh * 0.62), GOLD if hl else WHITE, ta, align="l", maxw=lab_w - 70, minsz=36, shadow=False)
                     if v is None:
                         with LAY.role("bar value"):
                             bw = cv.tw("NO DATA", 36, False) + 26
-                            cv.rrect(bx0, y - 22, bw, 44, 10, "#3A4A66", ba)
-                            cv.text("NO DATA", bx0 + bw / 2, y, 36, "#D5DEEC", ba, bold=False, shadow=False, maxw=bw, minsz=36)
+                            cv.rrect(bx0, y - 22, bw, 44, 10, "#3A4A66", ta)
+                            cv.text("NO DATA", bx0 + bw / 2, y, 36, "#D5DEEC", ta, bold=False, shadow=False, maxw=bw, minsz=36)
                         continue
                     lo = float(b.get("vmin", 0)); w = bw_max * max(0.01, (v - lo) / max(1e-9, vm - lo))
                     cv.rrect(bx0, y - rowh * 0.3, max(8, w), rowh * 0.6, 10, s_.get("color", GOLD if hl else SKY), 0.95 * ba)
                     with LAY.role("bar value"):
-                        cv.text(fmt(v, b.get("dec", 0), "", b.get("suffix", ""), float(b.get("scale", 1))), bx0 + max(8, w) + 14, y, min(46, rowh * 0.64), YEL if hl else WHITE, ba, align="l", maxw=150, minsz=36, shadow=False)
+                        cv.text(fmt(v, b.get("dec", 0), "", b.get("suffix", ""), float(b.get("scale", 1))), bx0 + max(8, w) + 14, y, min(46, rowh * 0.64), YEL if hl else WHITE, ta, align="l", maxw=150, minsz=36, shadow=False)
         # ------------------------------------------------ fact chips
         for f in FACTS:
             fa = win(t, f["t0"] - 0.1, f["t1"], 0.3, 0.3)
