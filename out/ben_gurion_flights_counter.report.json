@@ -2,10 +2,10 @@
  "id": "ben_gurion_flights_counter",
  "account": "noamroz__",
  "template": "live_counter",
- "hook": "*Isolated?* 19 million passengers say no.",
- "duration": 51.13,
+ "hook": "*Isolated.* Still, 19 million flew.",
+ "duration": 54.33,
  "audio": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -2.1
  },
  "outputs": {
@@ -19,8 +19,8 @@
   "3": "out/frames/ben_gurion_flights_counter_3.jpg",
   "last": "out/frames/ben_gurion_flights_counter_last.jpg"
  },
- "caption_en": "Send this to the next person who asks.\n\nIsolated? 19 million passengers say no. In 2025, 19,160,160 passengers passed through Ben Gurion Airport (Israel Airports Authority).\n\n1. 1948: about 40,000 passengers pass through Lod airport. 1950: about 117,000.\n2. 1999: 8.9 million. 2019: an all-time high of 24.8 million.\n3. 2020, Covid: 4.5 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. After October 7, 2023 and the wars that followed, many foreign airlines stopped flying to Israel for months. 2024: 14.5 million.\n5. 2025: back to 19.2 million, up 33% on 2024, even with the June 2025 war with Iran.\n6. Top countries in 2025: Greece 2.29 million passengers, the United States 1.65 million, the United Arab Emirates 1.53 million.\n7. Before the Abraham Accords in 2020 there were no direct flights to Dubai. In 2025: 1,119,786 passengers, the airport's number 2 city after Athens.\n\nIn my view, that's not isolation.\n\nRoutes on the map: a sample of 2025 destinations, not a full list.\n\nHeard a claim about Israel? Comment DEBUNK 👇\nJoin us: follow @noamroz__ and share.",
- "caption_he": "שלחו את זה למי שהבא ישאל.\n\nמבודדים? 19 מיליון נוסעים אומרים שלא. 1948: כ־40,000 נוסעים בלוד. 2019: שיא של 24.8 מיליון. 2025: 19.2 מיליון, אחרי קורונה ומלחמה. בין המדינות המובילות: איחוד האמירויות. לפני 2020 לא היו טיסות ישירות לדובאי, וב־2025: יותר ממיליון נוסעים.\n\nלדעתי, זה לא בידוד.\n\nשמעתם טענה על ישראל? כתבו DEBUNK 👇",
+ "caption_en": "Send this to the next person who asks.\n\nIsolated. Still, 19 million flew. Most of the region won't let Israelis land, and they fly anyway. In 2025, 19,160,160 passengers passed through Ben Gurion Airport (Israel Airports Authority).\n\n1. 1948: about 40,000 passengers pass through Lod airport. 1950: about 117,000.\n2. 1999: 8.9 million. 2019: an all-time high of 24.8 million.\n3. 2020, Covid: 4.5 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. After October 7, 2023 and the wars that followed, many foreign airlines stopped flying to Israel for months. 2024: 14.5 million.\n5. 2025: back to 19.2 million, up 33% on 2024, even with the June 2025 war with Iran.\n6. Top countries in 2025: Greece 2.29 million passengers, the United States 1.65 million, the United Arab Emirates 1.53 million.\n7. Before the Abraham Accords in 2020 there were no direct flights to Dubai. In 2025: 1,119,786 passengers, the airport's number 2 city after Athens.\n\nIn my view: despite the isolation, we still travel, and we still hold strong ties.\n\nRoutes on the map: a sample of 2025 destinations, not a full list.\n\nHeard a claim about Israel? Comment DEBUNK 👇\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nמבודדים. ועדיין, 19 מיליון טסו. רוב האזור לא מאפשר לנו לנחות, ואנחנו טסים בכל זאת. 1948: כ־40,000 נוסעים בלוד. 2019: שיא של 24.8 מיליון. 2025: 19.2 מיליון, אחרי קורונה ומלחמה. בין המדינות המובילות: איחוד האמירויות. לפני 2020 לא היו טיסות ישירות לדובאי, וב־2025: יותר ממיליון נוסעים.\n\nלדעתי: למרות הבידוד, אנחנו עדיין טסים ושומרים על קשרים חזקים.\n\nשמעתם טענה על ישראל? כתבו DEBUNK 👇",
  "hashtags": [
   "#Israel",
   "#travel",
@@ -59,11 +59,11 @@
   }
  ],
  "transcript": {
-  "score": 0.958,
+  "score": 0.955,
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "Isolated? Nineteen million passengers say no.",
+    "line": "Isolated. Still, nineteen million flew. Most of the region won't let you land. Israelis fly anyway.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -113,22 +113,22 @@
     "flag": "ok"
    },
    {
-    "line": "In my view, that's not isolation. Isolated? Nineteen million passengers say no.",
+    "line": "In my view, despite the isolation, we still travel, and we still hold strong ties.",
     "score": 1.0,
     "flag": "ok"
    },
    {
     "line": "Heard a claim about Israel? Comment debunk.",
-    "score": 1.0,
+    "score": 0.857,
     "flag": "ok"
    },
    {
-    "line": "Isolated? Nineteen million passengers say no.",
+    "line": "Isolated. Still, nineteen million flew.",
     "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "Isolated? 19 million passengers say no. 1948. About 40,000 passengers passed through LOD. 1950. 117,000. 50 years later. Almost 9 million. 2019. An all-time high. Almost 25 million. Then COVID. Down to 4.5 million. Then October 7th. And war. Many foreign airlines stopped flying. 2025. Back to over 19 million. The top countries. Greece, the United States, and the United Arab Emirates. Before 2020, there were no direct flights to Dubai. Now, over a million passengers a year. In my view, that's not isolation. Isolated? 19 million passengers say no. Heard a claim about Israel? Comment debunk. If you love Israeli facts, follow Noam Roz for more. Isolated. 19 million passengers say no.",
+  "heard": "Isolated. Still, 19 million flew. Most of the region won't let you land. Israelis fly anyway. 1948. About 40,000 passengers passed through Lod. 1950. 117,000. 50 years later, almost 9 million. 2019. An all-time high. Almost 25 million. Then COVID. Down to 4.5 million. Then October 7th. And war. Many foreign airlines stopped flying. 2025. Back to over 19 million. the top countries, Greece, the United States, and the United Arab Emirates. Before 2020, there were no direct flights to Dubai. Now, over a million passengers a year. In my view, despite the isolation, we still travel, and we still hold strong ties. Heard a claim about Israel? Comment in the comments. If you love Israeli facts, follow Noam Roz for more. Isolated. Still, 19 million flew.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -141,11 +141,11 @@
   "igmask": "previews/ben_gurion_flights_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 51.14,
+ "body_s": 54.33,
  "mix": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 126.7
+ "render_s": 206.0
 }
