@@ -73,3 +73,10 @@ Note: the FB1 publish branch uses connection 4787335, not 653317.
 15 Dec 2026, 12:37 Israel: same. FB1 list execution dcc3a915 SUCCESS, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
 16 Dec 2026, 09:49 Israel: same. FB1 list execution e2ec0c0b started, nothing new on 2850117 (latest still 2 Dec 13:41 UTC). Posted nothing, no message sent.
 16 Dec 2026, 12:49 Israel: FB1 list execution 0ecc072d SUCCESS (4 ops). Make webhook-queue tools (hook-incomings) not available in this session, so the result on 2850117 could not be read; spacing guard and verification cannot run. Posted nothing, no message sent.
+
+## Resolved (17 Dec 2026, 09:49 Israel)
+Root cause: webhook 2850117 answers 410 "There is no scenario listening for this webhook", so FB1 results never land there.
+Workaround that works: the FB1 and Graph GET tools may be missing from the session; run them with `mcp__Make__scenario_run` (FB1 = scenario 5034882, inputs page_id/mode/tag/file_url/description; Graph GET = 5039348, input `path`, returns the body inline).
+Read FB1 results from the execution itself: `mcp__Make__scenario_execution_module_get` scenario 5034882, cycle 1, moduleId 4 for list (input record holds the response JSON), moduleId 6 for publish (input holds `fb1`/`video_id`). Use `_save_result_to_file` and jq. Never read module 1 (data store).
+A new video can take 2 to 3 minutes to show up in list; wait before verifying, never republish.
+17 Dec 09:49: posted Express 18020757947514833 as FB 1171050282564380 (verified). Skipped 18021529100853189 (same caption as 2 Dec post).
