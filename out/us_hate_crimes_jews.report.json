@@ -1,6 +1,139 @@
 {
-  "id": "us_hate_crimes_jews",
-  "status": "FAILED",
-  "run": "50048243248",
-  "log": ""
+ "id": "us_hate_crimes_jews",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*2%* of Americans.|*70%* of hate.",
+ "duration": 50.87,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/us_hate_crimes_jews.mp4",
+  "cover": "covers/us_hate_crimes_jews_cover.jpg",
+  "preview": "previews/us_hate_crimes_jews_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/us_hate_crimes_jews_0.jpg",
+  "1": "out/frames/us_hate_crimes_jews_1.jpg",
+  "3": "out/frames/us_hate_crimes_jews_3.jpg",
+  "last": "out/frames/us_hate_crimes_jews_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nJews are about 2% of American adults (Pew, 2020). Yet of all religion-based hate crime incidents reported to the FBI, most target Jews. Every single year since 2000.\n\n1. 2000: 1,109 anti-Jewish incidents, 75% of religion-based incidents.\n2. 2001, after 9/11, anti-Muslim incidents jump from 28 to 481. Jews stay the number one target.\n3. 2018: Pittsburgh. 11 Jews murdered at the Tree of Life synagogue.\n\nBtw, I take one claim about Israel and the Jews at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. 2023, after October 7: 1,832 incidents (68%). 2024: 1,968, a record (70%). 2025: 1,528, still 63%.\n\nThe fair part: these are only crimes that police report to the FBI, and the number of reporting agencies changes year to year (2021 was a transition year). Most hate crimes against people of every faith are never reported to police (BJS).\n\n1 dot = 100 anti-Jewish incidents since 2000, placed where American Jews live (illustrative).\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nיהודים הם כ־2% מהאמריקאים. אבל מכל פשעי השנאה על רקע דת שמדווחים ל־FBI, רובם מכוונים נגד יהודים, בכל שנה מאז 2000. ב־2000: 75%. אחרי 11 בספטמבר גם התקיפות נגד מוסלמים קפצו, מ־28 ל־481. ב־2018: פיטסבורג, 11 יהודים נרצחו בבית הכנסת. ב־2023, אחרי 7 באוקטובר: 1,832. ב־2024: 1,968, שיא. ב־2025: 1,528, עדיין 63%.\n\nהחלק ההוגן: אלה רק פשעים שהמשטרה מדווחת ל־FBI. הרבה קורבנות, מכל הדתות, לא מדווחים בכלל.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#antisemitism",
+  "#USA",
+  "#Jewish"
+ ],
+ "sources": [
+  {
+   "label": "Pew Research Center",
+   "year": 2020,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "FBI hate crime statistics via JVL",
+   "year": 2025,
+   "at": "L2",
+   "until": "L10"
+  },
+  {
+   "label": "FBI; BJS, Hate Crime Victimization",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.95,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Two percent of Americans. Seventy percent of the hate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jews are about two percent of Americans. Yet of all religious hate crimes reported to the FBI, most target Jews.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Two thousand: seventy five percent.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Two thousand one, after nine eleven, attacks on Muslims jump too, from twenty eight to four hundred eighty one.",
+    "score": 0.947,
+    "flag": "ok"
+   },
+   {
+    "line": "Then, year after year, Jews stay the number one target. More than half, every single year.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty eighteen: Pittsburgh. Eleven Jews murdered in their synagogue.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty twenty three, after October seventh: one thousand eight hundred thirty two.",
+    "score": 0.583,
+    "flag": "MISS"
+   },
+   {
+    "line": "Twenty twenty four: almost two thousand. A record.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty twenty five: down to fifteen hundred. Still sixty three percent.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Two percent of the people. Two thirds of the religious hate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The fair part: these are only crimes police report to the FBI. Many victims, of every faith, never report.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Next time someone says antisemitism is exaggerated, remember this.",
+    "score": 0.889,
+    "flag": "ok"
+   }
+  ],
+  "heard": "2% of Americans, 70% of the hate, Jews are about 2% of Americans, yet of all religious hate crimes reported to the FBI, most target Jews, 2,000, 75%, 2001 after 9-11 attacks on Muslims jump 2 from 28 to 481, then, year after year, Jews stay the number 1 target, more than half every single year, 2018, Pittsburgh, 11 Jews murdered in their synagogue, 2023 after October 7th, 1832, 2024, almost 2000, erect, 2025, down to 1500, still 63%, two percent of the people, two thirds of the religious hate, the fair part. These are only crimes police report to the FBI. Many victims of every faith, never report. Heard a claim about Israel? Comment debunk, got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. Next time someone says anti-Semitism is exaggerated, remember this.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/us_hate_crimes_jews.layout.json",
+  "igmask": "previews/us_hate_crimes_jews_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 50.87,
+ "mix": {
+  "lufs": -16.3,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 145.9
 }
