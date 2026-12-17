@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "running_map",
  "hook": "*83* years.|Who lives *longest?*",
- "duration": 61.73,
+ "duration": 56.1,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/life_expectancy_race.mp4",
@@ -31,11 +31,11 @@
    "label": "World Bank (UN WPP data)",
    "year": 2026,
    "at": "L1",
-   "until": "L13"
+   "until": "L12"
   }
  ],
  "transcript": {
-  "score": 0.975,
+  "score": 0.967,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -75,7 +75,7 @@
    },
    {
     "line": "Then the neighbours climb fast. Jordan gains twenty-five years.",
-    "score": 0.9,
+    "score": 0.8,
     "flag": "ok"
    },
    {
@@ -84,12 +84,7 @@
     "flag": "ok"
    },
    {
-    "line": "Twenty twenty: Covid. Almost everyone dips.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "Twenty twenty-four: Israel eighty-three. The US seventy-nine. Jordan and Lebanon seventy-eight. Egypt seventy-two.",
+    "line": "Twenty twenty-four: Israel eighty-three. The US seventy-nine. Egypt seventy-two.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -114,7 +109,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "83 years. Who lives longest? Life expectancy at birth. Israel, its neighbors, and the United States. Spoiler. A baby born in Israel today can expect four more years than an American. 1960. The U.S. leads. Israel? No data yet. From 1961, Israel is on top. At 72. Egypt starts at 44. Jordan and Syria at 53. 1975. Civil war in Lebanon. It drops below 60. Then the neighbors climb fast. Jordan gains 25 years. War in Syria. By 2015 it falls to 63. 2020, COVID. Almost everyone dips. 2024, Israel 83. The US 79. Jordan and Lebanon 78. Egypt 72. The good news, every country here gained years. Egypt gained 27. Born in Israel, you can expect about 4 more years than in America. Heard a claim about Israel. Comment and debunk. Got an idea? Comment idea? If you love Israeli facts, follow Noam Roz for more. So, 83 years. Who lives longest?",
+  "heard": "83 years. Who lives longest? Life expectancy at birth. Israel, its neighbors, and the United States. Spoiler. A baby born in Israel today can expect four more years than an American. 1960. The U.S. leads. Israel? No data yet. From 1961, Israel is on top at 72. Egypt starts at 44. Jordan and Syria at 53. 1975. Civil war in Lebanon. It drops below 60. Then the neighbors climbed fast. Jordan gains 25 years. War in Syria. By 2015, it falls to 63. 2024, Israel 83. The US 79. Egypt 72. The good news, every country here gained years. Egypt gained 27. War in Israel, you can expect about four more years than in America. Heard a claim about Israel. Comment debunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. So 83 years. Who lives longest?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -127,11 +122,11 @@
   "igmask": "previews/life_expectancy_race_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 61.74,
+ "body_s": 56.1,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -1.7
  },
  "lint_warnings": [],
- "render_s": 295.2
+ "render_s": 282.5
 }
