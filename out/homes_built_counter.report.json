@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "Over *2.8 million* homes.|From *tents.*",
- "duration": 50.63,
+ "duration": 53.63,
  "audio": {
   "lufs": -16.1,
   "true_peak": -2.1
@@ -41,7 +41,7 @@
   }
  ],
  "transcript": {
-  "score": 0.938,
+  "score": 0.944,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -51,7 +51,7 @@
    },
    {
     "line": "Early fifties: a quarter of a million people live in tent and tin hut camps.",
-    "score": 0.867,
+    "score": 0.933,
     "flag": "ok"
    },
    {
@@ -61,8 +61,8 @@
    },
    {
     "line": "New towns appear on the map. Sderot. Eilat.",
-    "score": 0.875,
-    "flag": "ok"
+    "score": 0.75,
+    "flag": "MISS"
    },
    {
     "line": "Almost two hundred thousand homes in five years.",
@@ -71,7 +71,7 @@
    },
    {
     "line": "Then Dimona. Ashdod. Arad. Karmiel.",
-    "score": 0.4,
+    "score": 0.6,
     "flag": "MISS"
    },
    {
@@ -120,7 +120,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Over 2.8 million homes from tents, early 50s, a quarter of a million people live in tent and 10 hut camps, Holocaust survivors, Jews who fled Arab countries, Israel's answer, build, new towns appear on the map, stirrup, Eilat, almost 200,000 homes in five years, then Damona, Ashdaw, Arad, Carmel, and Rahat, the largest Bedouin city, the 70s alone, over 400,000 homes, then the 90s, nearly a million immigrants from the former Soviet Union, cranes everywhere, Tel Aviv starts building up, today. About 60,000 new homes a year, over 2.8 million homes, for a country of 10 million. In my view, that's how you take in refugees, you build. And yes, it's still not enough. Heard a claim about Israel? Comment di bunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. Over 2.8 million homes, from tents.",
+  "heard": "Over 2.8 million homes from tents, early 50s, a quarter of a million people live in tent and tin hut camps, Holocaust survivors, Jews who fled Arab countries, Israel's answer, build. New towns appear on the map, sterile, a lot, almost 200,000 homes in five years. Then, Dimona, Ashutot, Arad, Carmel, and Rahat, the largest Bedouin city. The 70s alone, over 400,000 homes. Then the 90s, Nearly a million immigrants from the former Soviet Union cranes everywhere. Tel Aviv starts building up today. About 60,000 new homes a year. Over 2.8 million homes for a country of 10 million. In my view, that's how you take in refugees you build. And yes, it's still not enough. Heard a claim about Israel? Comment di monk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. Over 2.8 million homes from tents.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -133,11 +133,11 @@
   "igmask": "previews/homes_built_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 50.64,
+ "body_s": 53.63,
  "mix": {
   "lufs": -16.1,
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 149.4
+ "render_s": 176.7
 }
