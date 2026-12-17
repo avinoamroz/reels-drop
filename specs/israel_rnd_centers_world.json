@@ -1,0 +1,526 @@
+{
+ "id": "israel_rnd_centers_world",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*430* global giants|build in Israel.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.07,
+  "gap": 0.12,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Four hundred thirty": "430",
+  "four hundred thirty": "430",
+  "Nineteen sixty four": "1964",
+  "Nineteen seventy two": "1972",
+  "Nineteen seventy four": "1974",
+  "Nineteen ninety one": "1991",
+  "Twenty seventeen": "2017",
+  "Twenty twenty": "2020",
+  "seven billion dollars": "$7 billion",
+  "Twenty eighteen": "2018",
+  "five hundred thirty nine": "539",
+  "thirty five countries": "35 countries",
+  "ninety thousand": "90,000",
+  "forty three billion euros": "€43 billion",
+  "fifty five billion dollars": "$55 billion",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Four hundred thirty global giants build in Israel.",
+   "gap": 0.15
+  },
+  {
+   "say": "Many say: boycott Israel. Let's run the clock on who actually builds there."
+  },
+  {
+   "say": "Nineteen sixty four: Motorola opens in Israel."
+  },
+  {
+   "say": "Nineteen seventy two: an IBM research lab in Haifa. Nineteen seventy four: Intel."
+  },
+  {
+   "say": "Nineteen ninety one: Microsoft. Its first development center outside America."
+  },
+  {
+   "say": "Then they all come. Google. Apple. Facebook. Amazon."
+  },
+  {
+   "say": "Twenty seventeen: Mercedes-Benz. Twenty twenty: Nvidia buys Mellanox, for almost seven billion dollars."
+  },
+  {
+   "say": "Twenty eighteen: a survey counts five hundred thirty nine multinationals, from thirty five countries."
+  },
+  {
+   "say": "Today: about four hundred thirty, with about ninety thousand tech workers."
+  },
+  {
+   "say": "And trade: with the EU, forty three billion euros in goods. With America, fifty five billion dollars."
+  },
+  {
+   "say": "The fair part: surveys count differently, so the totals move. But in my view, the world doesn't boycott Israel. It builds with it."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Next time someone says boycott Israel, check what's inside their phone."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "TECH",
+   "year": 2026
+  },
+  "title": {
+   "text": "Who *builds* in Israel?"
+  },
+  "cam0": [
+   -44.0,
+   36.0,
+   245,
+   700,
+   490
+  ],
+  "panel": [
+   60,
+   880,
+   920,
+   1262
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1964
+    },
+    {
+     "at": "L2",
+     "year": 1964
+    },
+    {
+     "at": "L3",
+     "year": 1964
+    },
+    {
+     "at": "L3:ibm",
+     "year": 1972
+    },
+    {
+     "at": "L3:intel",
+     "year": 1974
+    },
+    {
+     "at": "L4",
+     "year": 1974
+    },
+    {
+     "at": "L4:microsoft",
+     "year": 1991
+    },
+    {
+     "at": "L5",
+     "year": 1991
+    },
+    {
+     "at": "L5:google",
+     "year": 2006
+    },
+    {
+     "at": "L5:apple",
+     "year": 2011
+    },
+    {
+     "at": "L5:facebook",
+     "year": 2013
+    },
+    {
+     "at": "L5:amazon",
+     "year": 2015
+    },
+    {
+     "at": "L6",
+     "year": 2015
+    },
+    {
+     "at": "L6:mercedes",
+     "year": 2017
+    },
+    {
+     "at": "L6:nvidia",
+     "year": 2020
+    },
+    {
+     "at": "L7",
+     "year": 2020
+    },
+    {
+     "at": "L8",
+     "year": 2020
+    },
+    {
+     "at": "L8:today",
+     "year": 2025
+    }
+   ],
+   "x": 250,
+   "y": 990,
+   "size": 96
+  },
+  "hold0": true,
+  "series": {
+   "named": [
+    [
+     1963,
+     0
+    ],
+    [
+     1964,
+     1
+    ],
+    [
+     1972,
+     2
+    ],
+    [
+     1974,
+     3
+    ],
+    [
+     1991,
+     4
+    ],
+    [
+     2006,
+     5
+    ],
+    [
+     2011,
+     6
+    ],
+    [
+     2013,
+     7
+    ],
+    [
+     2015,
+     8
+    ],
+    [
+     2017,
+     9
+    ],
+    [
+     2020,
+     10
+    ]
+   ]
+  },
+  "total": {
+   "series": "named",
+   "label": "GIANTS ON THE MAP",
+   "x": 660,
+   "y": 990,
+   "size": 96,
+   "fmt": "int"
+  },
+  "bars": {
+   "style": "inline",
+   "title": "WHERE THE 539 CAME FROM (2018)",
+   "x0": 100,
+   "x1": 880,
+   "y0": 1112,
+   "rowh": 46,
+   "fs": 38,
+   "lab_w": 230,
+   "val_w": 110,
+   "fmt": "pct",
+   "vmax": 60,
+   "at": "L7",
+   "rows": [
+    {
+     "label": "USA",
+     "value": 55,
+     "hl": true,
+     "at": "L7:multinationals"
+    },
+    {
+     "label": "Europe",
+     "value": 27,
+     "color": "#45A4DD",
+     "at": "L7:multinationals+0.3"
+    },
+    {
+     "label": "Asia-Pacific",
+     "value": 15,
+     "color": "#9FD8F0",
+     "at": "L7:multinationals+0.6"
+    }
+   ]
+  },
+  "routes": {
+   "from": [
+    34.85,
+    32.0
+   ],
+   "inbound": true,
+   "col": "#45A4DD",
+   "items": [
+    {
+     "at": "L2:motorola",
+     "to": [
+      -88.1,
+      42.0
+     ],
+     "label": "Motorola",
+     "ls": 1.6,
+     "bend": 0.22
+    },
+    {
+     "at": "L3:ibm",
+     "to": [
+      -73.7,
+      41.1
+     ],
+     "label": "IBM",
+     "ls": 1.6,
+     "bend": 0.22
+    },
+    {
+     "at": "L3:intel",
+     "to": [
+      -121.96,
+      37.39
+     ],
+     "label": "Intel",
+     "ls": 1.6,
+     "bend": 0.22
+    },
+    {
+     "at": "L4:microsoft",
+     "to": [
+      -122.12,
+      47.67
+     ],
+     "label": "Microsoft",
+     "ls": 1.6,
+     "bend": 0.22
+    },
+    {
+     "at": "L5:google",
+     "to": [
+      -122.08,
+      37.42
+     ],
+     "label": "Google",
+     "ls": 1.6,
+     "bend": 0.22,
+     "ldy": -50,
+     "ldx": 40
+    },
+    {
+     "at": "L5:apple",
+     "to": [
+      -122.03,
+      37.33
+     ],
+     "label": "Apple",
+     "ls": 1.6,
+     "bend": 0.22,
+     "ldy": 50,
+     "ldx": -20
+    },
+    {
+     "at": "L5:facebook",
+     "to": [
+      -122.18,
+      37.48
+     ],
+     "label": "Facebook",
+     "ls": 1.6,
+     "bend": 0.22,
+     "ldy": 105,
+     "ldx": 60
+    },
+    {
+     "at": "L5:amazon",
+     "to": [
+      -122.33,
+      47.61
+     ],
+     "label": "Amazon",
+     "ls": 1.6,
+     "bend": 0.22,
+     "ldy": -50
+    },
+    {
+     "at": "L6:mercedes",
+     "to": [
+      9.18,
+      48.78
+     ],
+     "label": "Mercedes-Benz",
+     "ls": 1.6,
+     "bend": 0.22
+    },
+    {
+     "at": "L6:nvidia",
+     "to": [
+      -121.97,
+      37.37
+     ],
+     "label": "Nvidia",
+     "ls": 1.6,
+     "bend": 0.22,
+     "ldy": 50,
+     "ldx": 40
+    }
+   ]
+  },
+  "captions": [
+   {
+    "at": "L2",
+    "text": "1964: the first"
+   },
+   {
+    "at": "L4",
+    "text": "1991: Microsoft"
+   },
+   {
+    "at": "L5",
+    "text": "The giants arrive"
+   },
+   {
+    "at": "L6",
+    "text": "2020: Mellanox, $6.9B"
+   },
+   {
+    "at": "L7",
+    "text": "2018: 539 multinationals"
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "Today: about 430"
+   }
+  ],
+  "photos": [
+   {
+    "at": "L3:intel",
+    "until": "L4-0.1",
+    "src": "photos/ik_intel.jpg",
+    "credit": "Intel, Haifa. xiquinhosilva, CC BY 2.0",
+    "box": [
+     60,
+     500,
+     920,
+     860
+    ]
+   }
+  ],
+  "panel_hide": [
+   [
+    0,
+    "L0e+0.1"
+   ],
+   [
+    "L9-0.1",
+    "L10e"
+   ]
+  ],
+  "facts": [
+   {
+    "at": "L9",
+    "until": "L9:america",
+    "y": 600,
+    "src": "EUROPEAN COMMISSION, 2025",
+    "text": "EU-Israel goods trade: *€43.3 billion*"
+   },
+   {
+    "at": "L9:america",
+    "until": "L10",
+    "y": 600,
+    "src": "US BEA VIA USAFACTS, 2025",
+    "text": "US-Israel goods and services: *$54.6 billion*"
+   },
+   {
+    "at": "L10",
+    "until": "L10e",
+    "y": 600,
+    "src": "IN MY VIEW",
+    "text": "The world doesn't boycott Israel. It *builds* with it."
+   }
+  ],
+  "cards": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "kind": "debunk"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L13e-0.2",
+  "hook_y": 760,
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Company histories; IIA via IATI",
+   "year": 2025,
+   "at": "L1",
+   "until": "L7"
+  },
+  {
+   "label": "Start-Up Nation Central and PwC",
+   "year": 2019,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "Israel Innovation Authority via IATI",
+   "year": 2025,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "European Commission; US BEA",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#tech",
+  "#startupnation"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/ik_matam.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "Who builds in Israel?",
+  "line2": "430 GLOBAL GIANTS",
+  "sub": "1964 TO 2025 · SNC · IIA · EU · BEA"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nAbout 430 global giants build in Israel. Many say \"boycott Israel\". Let's run the clock on who actually builds there.\n\n1. 1964: Motorola opens in Israel. 1972: IBM's research lab in Haifa. 1974: Intel, its first development center outside the US.\n2. 1991: Microsoft's first R&D center outside America. Then Google (2006), Apple (2011), Facebook (2013), Amazon (2015, Annapurna Labs), Mercedes-Benz (2017), and in 2020 Nvidia buys Mellanox for $6.9 billion.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. 2018: Start-Up Nation Central and PwC counted 539 multinationals from 35 countries (55% American, 27% European, 15% Asia-Pacific). Today: about 430, employing about 90,000 tech workers.\n4. Trade: EU-Israel goods trade €43.3 billion (2025). US-Israel goods and services trade $54.6 billion (2025).\n\nThe fair part: surveys count differently, so the totals move. In my view, the world doesn't boycott Israel. It builds with it.\n\nThe map shows 10 well-known arrivals, not all 430.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nכ־430 ענקיות עולמיות בונות בישראל. 1964: מוטורולה. 1972: מעבדת המחקר של IBM בחיפה. 1974: אינטל. 1991: מיקרוסופט, מרכז הפיתוח הראשון שלה מחוץ לאמריקה. ואז כולן מגיעות: גוגל, אפל, פייסבוק, אמזון, מרצדס, ובשנת 2020 אנבידיה קונה את מלאנוקס ב־6.9 מיליארד דולר. היום: כ־430 חברות רב־לאומיות עם כ־90,000 עובדי הייטק. סחר עם האיחוד האירופי: 43.3 מיליארד יורו בסחורות. עם ארה\"ב: 54.6 מיליארד דולר.\n\nלדעתי, העולם לא מחרים את ישראל. הוא בונה איתה.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: company histories (Motorola Israel, IBM Research Haifa, Intel Israel, Microsoft Israel R&D Center, Google Israel, Apple's Anobit acquisition, Meta/Onavo, Amazon/Annapurna Labs, Mercedes-Benz Tech Center Tel Aviv 2017, Nvidia/Mellanox 2020); Start-Up Nation Central and PwC Israel, multinationals report (2019, via Times of Israel); IATI MNC report (Dec 2025), citing Israel Innovation Authority 2025 High-Tech Employment report and Start-Up Nation Central (~430 MNCs, ~90,000 employees); European Commission, EU trade relations with Israel (2025 goods trade €43.3B); US BEA via USAFacts (2025 US-Israel trade in goods and services $54.6B).\nPhotos: Intel IDC9 Haifa, xiquinhosilva, CC BY 2.0; cover: Matam hi-tech park, Haifa, Zvi Roger, CC BY 3.0; Wikimedia Commons. AI voice (Noam's own cloned voice)."
+}
