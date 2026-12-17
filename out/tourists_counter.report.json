@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*1948:* 4,500 tourists.|Then *this.*",
- "duration": 60.2,
+ "duration": 62.4,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/tourists_counter.mp4",
@@ -35,7 +35,7 @@
   }
  ],
  "transcript": {
-  "score": 0.938,
+  "score": 0.97,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -50,12 +50,12 @@
    },
    {
     "line": "The sixties: pilgrims and Jewish families. Over a hundred thousand a year.",
-    "score": 0.833,
+    "score": 0.917,
     "flag": "ok"
    },
    {
-    "line": "Nineteen sixty-seven: the Six-Day War. A dip. The next year, a record.",
-    "score": 0.929,
+    "line": "Nineteen sixty-seven: the Six-Day War. A dip. The next year, a new high.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -74,9 +74,9 @@
     "flag": "ok"
    },
    {
-    "line": "Twenty nineteen: a record. Four and a half million.",
-    "score": 0.444,
-    "flag": "MISS"
+    "line": "Twenty nineteen: an all-time high. Four and a half million.",
+    "score": 0.818,
+    "flag": "ok"
    },
    {
     "line": "Then Covid. Then October seventh, and the war.",
@@ -85,7 +85,7 @@
    },
    {
     "line": "Last year: one point three million, and climbing.",
-    "score": 1.0,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -100,7 +100,7 @@
    },
    {
     "line": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
-    "score": 0.917,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -109,29 +109,24 @@
     "flag": "ok"
    }
   ],
-  "heard": "1948. 4,500 tourists. Then this. Every war, tourists stop coming. Every time they come back. Watch. The 60s. Pilgrims and Jewish families. Over 100,000 a year. 1967. The Six-Day War. A dip. The next year, a wreck. 1973. The Yom Kippur War. Down again. Then a million a year. Who comes? Americans first. Then France, Russia, Britain, Germany. 1991. The Gulf War. 2002, the second intifada, under 900,000, 2019, erect, 4.5 million, then COVID, then October 7, and the war. Last year, 1.3 million, and climbing, in total, about 98 million tourist visits since 1948. Every war they stop coming, every time they come back. In my view, that's the real vote. Heard a claim about Israel? Comment debunk. Got an idea? Comment IDA. If you love Israeli facts, follow Noam Roz for more. 48, 4,500 tourists than this.",
+  "heard": "1948, 4,500 tourists. Then this. Every war, tourists stop coming. Every time they come back, watch. The 60s, pilgrims, and Jewish families. Over a hundred thousand a year. 1967, the Six-Day War. A dip. The next year, a new high. 1973, the Yom Kippur War. Down again. Then a million a year. Who comes? Americans first. Then, France, Russia, Britain, Germany. 1991, the Gulf War. 2002, the second intifada, under 900,000, 2019, an all-time high, 4.5 million, then COVID, then October 7th, and the war. Last year, 1.3 million in climbing, in total, about 98 million tourist visits since 1948. Every war, they stop coming. Every time they come back, in my view, that's the real vote. Heard a claim about Israel. Comment debunk. Got an idea. Comment idea. If you love Israeli facts, follow Noam Roz for more. 48, 4,500 tourists than this.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 26.50 to 26.75 s: map label \"Britain\" overlaps map label \"Germany\"",
-   "OVERLAP t 40.50 s: bar label \"1990s\" overlaps fact source \"ISRAEL CBS · 1948 TO 2025\"",
-   "OVERLAP t 40.50 s: bar label \"2000s\" overlaps fact \"About 98 million tourist visits\"",
-   "OVERLAP t 40.50 s: bar label \"2010s\" overlaps fact \"About 98 million tourist visits\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/tourists_counter.layout.json",
   "igmask": "previews/tourists_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 60.2,
+ "body_s": 62.4,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -1.9
  },
  "lint_warnings": [],
- "render_s": 193.8
+ "render_s": 176.1
 }
