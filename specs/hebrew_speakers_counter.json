@@ -1,0 +1,474 @@
+{
+ "id": "hebrew_speakers_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*0* native speakers.|Today: *5 million.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Zero native": "0 native",
+  "five million": "5 million",
+  "Eighteen eighty-one": "1881",
+  "Eighteen eighty-two": "1882",
+  "nineteen sixteen": "1916",
+  "thirty-four thousand": "34,000",
+  "Nineteen twenty-two": "1922",
+  "eighty thousand": "80,000",
+  "Nineteen forty-eight": "1948",
+  "nine million": "9 million",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Zero native speakers. Today, five million.",
+   "gap": 0.15
+  },
+  {
+   "say": "For centuries, no child grew up speaking Hebrew. Watch it come back to life."
+  },
+  {
+   "say": "Eighteen eighty-one. Eliezer Ben-Yehuda arrives in Jerusalem."
+  },
+  {
+   "say": "Eighteen eighty-two. His son Itamar becomes the first native speaker of modern Hebrew."
+  },
+  {
+   "say": "Ten years later, just four families speak only Hebrew at home."
+  },
+  {
+   "say": "Then schools start teaching in Hebrew. By nineteen sixteen: about thirty-four thousand speakers."
+  },
+  {
+   "say": "Nineteen twenty-two: over eighty thousand. Hebrew becomes an official language."
+  },
+  {
+   "say": "Nineteen forty-eight: Israel is born. Most Jews born here speak only Hebrew."
+  },
+  {
+   "say": "Then millions of immigrants learn it as adults, from scratch."
+  },
+  {
+   "say": "Today, about nine million people speak Hebrew. About five million as their mother tongue."
+  },
+  {
+   "say": "Fair note: Hebrew never fully died. It lived on in prayer, books and letters."
+  },
+  {
+   "say": "In my view, that's the miracle: a language woke up because its people came home."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Zero native speakers. Today, five million."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "HEBREW",
+   "year": 2026
+  },
+  "title": {
+   "text": "A language comes *back*"
+  },
+  "cam0": [
+   35.0,
+   31.4,
+   7.4,
+   900,
+   280
+  ],
+  "panel_hide": [
+   [
+    0,
+    "L1"
+   ],
+   [
+    "L9:about#2",
+    "L11"
+   ]
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1880
+    },
+    {
+     "at": "L1",
+     "year": 1880
+    },
+    {
+     "at": "L2:eighteen",
+     "year": 1881
+    },
+    {
+     "at": "L3:eighteen",
+     "year": 1882.6
+    },
+    {
+     "at": "L4:ten",
+     "year": 1882
+    },
+    {
+     "at": "L4:four",
+     "year": 1891
+    },
+    {
+     "at": "L5:schools",
+     "year": 1903
+    },
+    {
+     "at": "L5:nineteen",
+     "year": 1916
+    },
+    {
+     "at": "L5e",
+     "year": 1916
+    },
+    {
+     "at": "L6:nineteen",
+     "year": 1922
+    },
+    {
+     "at": "L6e",
+     "year": 1922
+    },
+    {
+     "at": "L7:nineteen",
+     "year": 1948
+    },
+    {
+     "at": "L8:millions",
+     "year": 1950
+    },
+    {
+     "at": "L8e",
+     "year": 2000
+    },
+    {
+     "at": "L9:today",
+     "year": 2018
+    },
+    {
+     "at": "L9e",
+     "year": 2018
+    }
+   ],
+   "y": 570,
+   "size": 110
+  },
+  "series": {
+   "spk": [
+    [
+     1880,
+     0
+    ],
+    [
+     1882,
+     0
+    ],
+    [
+     1882.5,
+     1
+    ],
+    [
+     1903,
+     300
+    ],
+    [
+     1916,
+     34000
+    ],
+    [
+     1922,
+     80396
+    ],
+    [
+     1948,
+     700000
+    ],
+    [
+     2018,
+     9000000
+    ]
+   ],
+   "early": [
+    [
+     1880,
+     0
+    ],
+    [
+     1882,
+     0
+    ],
+    [
+     1882.5,
+     1
+    ],
+    [
+     1903,
+     300
+    ],
+    [
+     1916,
+     34000
+    ],
+    [
+     1922,
+     80396
+    ]
+   ]
+  },
+  "total": {
+   "series": "early",
+   "label": "HEBREW|SPEAKERS",
+   "y": 790,
+   "size": 96,
+   "until": "L7"
+  },
+  "bars": {
+   "title": "SPEAKERS",
+   "x0": 530,
+   "x1": 890,
+   "y0": 930,
+   "rowh": 76,
+   "at": "L3",
+   "vmax": 9000000,
+   "rows": [
+    {
+     "label": "1882",
+     "value": 1,
+     "at": "L3:first"
+    },
+    {
+     "label": "1916",
+     "value": 34000,
+     "fmt": "k",
+     "at": "L5:thirty"
+    },
+    {
+     "label": "1922",
+     "value": 80396,
+     "fmt": "k",
+     "at": "L6:eighty"
+    },
+    {
+     "label": "Today",
+     "value": 9000000,
+     "fmt": "M1",
+     "at": "L9:nine",
+     "hl": true
+    }
+   ]
+  },
+  "rain": {
+   "series": "spk",
+   "per": 10000,
+   "unit": "1 dot = 10,000",
+   "unit_y": 1236,
+   "r": 3.2,
+   "col": "#FFD23F",
+   "points": [
+    [
+     35.21,
+     31.78,
+     16,
+     0.13
+    ],
+    [
+     34.85,
+     32.07,
+     30,
+     0.16
+    ],
+    [
+     35.05,
+     32.8,
+     9,
+     0.12
+    ],
+    [
+     34.79,
+     31.25,
+     6,
+     0.1
+    ],
+    [
+     35.3,
+     32.75,
+     8,
+     0.16
+    ],
+    [
+     34.68,
+     31.8,
+     7,
+     0.1
+    ],
+    [
+     34.9,
+     32.35,
+     8,
+     0.1
+    ],
+    [
+     35.52,
+     33.0,
+     4,
+     0.1
+    ],
+    [
+     34.95,
+     29.56,
+     1,
+     0.03
+    ],
+    [
+     34.9,
+     30.9,
+     2,
+     0.2
+    ]
+   ],
+   "seed": 3
+  },
+  "dots": {
+   "items": [
+    {
+     "lon": 35.215,
+     "lat": 31.785,
+     "n": 1,
+     "r": 9,
+     "col": "#FFFFFF",
+     "at": "L2:eliezer",
+     "label": "Ben-Yehuda",
+     "ls": 3.0,
+     "ldy": -50
+    },
+    {
+     "lon": 35.2,
+     "lat": 31.76,
+     "n": 1,
+     "r": 9,
+     "col": "#FFD23F",
+     "at": "L3:itamar",
+     "label": "Itamar, 1882",
+     "ls": 3.2,
+     "ldy": 52
+    }
+   ],
+   "fill": 0.5
+  },
+  "label_x1": 480,
+  "captions": [
+   {
+    "at": "L1",
+    "text": "No native speakers"
+   },
+   {
+    "at": "L2",
+    "text": "1881: Ben-Yehuda"
+   },
+   {
+    "at": "L3",
+    "text": "1882: the first child"
+   },
+   {
+    "at": "L4",
+    "text": "1891: four families"
+   },
+   {
+    "at": "L5",
+    "text": "Hebrew schools"
+   },
+   {
+    "at": "L6",
+    "text": "1922: official language"
+   },
+   {
+    "at": "L7",
+    "text": "1948: Israel"
+   },
+   {
+    "at": "L8",
+    "text": "Immigrants learn it"
+   },
+   {
+    "at": "L9",
+    "until": "L12",
+    "text": "Today: about 9 million"
+   }
+  ],
+  "facts": [
+   {
+    "at": "L9:about#2",
+    "until": "L10e",
+    "src": "ESTIMATE · 2018",
+    "text": "*5 million* native, *9 million* in all",
+    "y": 1040
+   }
+  ],
+  "cards": [
+   {
+    "at": "L12",
+    "until": "L13",
+    "kind": "debunk"
+   },
+   {
+    "at": "L13",
+    "until": "L14",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L14",
+  "hook_y": 780,
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Census 1916 to 1918; Palestine census 1922",
+   "year": 1922,
+   "at": "L4",
+   "until": "L7"
+  },
+  {
+   "label": "Helman 2014; speakers estimate",
+   "year": 2018,
+   "at": "L7",
+   "until": "L12"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#Hebrew",
+  "#language"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/fh_benyeh1.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "0 native speakers.",
+  "line2": "TODAY: 5 MILLION",
+  "sub": "HEBREW · 1881 TO TODAY"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n0 native speakers. Today, about 5 million. For centuries no child grew up speaking Hebrew.\n\n1. 1881: Eliezer Ben-Yehuda arrives in Jerusalem. 1882: his son Itamar (Ben-Avi), the first native speaker of modern Hebrew.\n2. About 10 years later, by Ben-Yehuda's own account, only four families in Jerusalem spoke only Hebrew at home.\n3. 1916 to 1918 census of the Jews here: about 34,000 (40%) gave Hebrew as their main daily language. 1922 census: 80,396 Hebrew speakers; Hebrew became an official language under the Mandate.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. 1948: 80.9% of Jews born here spoke only Hebrew daily (Helman). Then millions of immigrants learned it as adults.\n5. Today: about 9 million speakers, about 5 million native (2018 estimate). Dots between 1922 and today are an illustrative fill, not yearly data.\n\nFair note: Hebrew never fully died. It lived on in prayer, books and letters. In my view, that's the miracle: a language woke up because its people came home.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nאפס דוברים ילידיים. היום, כחמישה מיליון. 1881: אליעזר בן־יהודה מגיע לירושלים. 1882: בנו איתמר, הדובר הילידי הראשון של העברית החדשה. 1916 עד 1918: כ־34,000 דוברים. 1922: יותר מ־80,000, והעברית שפה רשמית. היום כתשעה מיליון דוברים.\n\nהערה הוגנת: העברית מעולם לא מתה לגמרי, היא חיה בתפילה, בספרים ובמכתבים. לדעתי, זה הנס: שפה התעוררה כי העם שלה חזר הביתה.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: Census of the Jews of the Land of Israel 1916 to 1918 (Bachi 1956; Fischler); Census of Palestine 1922; Palestine Order in Council 1922, art. 82; A. Helman, Becoming Israeli (2014); C. Hagege, On the Death and Life of Languages; speakers estimate 2018 (Ethnologue via Wikipedia).\nCover: Ben Yehuda Street, Jerusalem, Bahnfrend, CC BY-SA 4.0, Wikimedia Commons. AI voice."
+}
