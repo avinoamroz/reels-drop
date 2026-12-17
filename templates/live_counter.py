@@ -24,13 +24,15 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
             n dots sunflower packed (n=1: one glowing dot); label shows for `ls` s (default 2.2)
   rain      {series, per, unit, unit_y, r, col, spread, points: [[lon, lat, weight, spread_deg], ...], seed}
             floor(series(year) / per) dots, scattered around the weighted points (deterministic)
-  routes    {from: [lon, lat], col, items: [{year | at, to: [lon, lat], bend, label, ls}]}   arcs that draw on, then glow
+  routes    {from: [lon, lat], col, inbound (draw from each origin into `from`), items: [{year | at, to: [lon, lat], bend, label, ls}]}   arcs that draw on, then glow
   land      {series, from: "#8C6B3E", to: "#2E86C1"}   whole land of Israel colour from `from` (0) to `to` (1)
   skyline   {x0, x1, base, at, until, items: [{year, h, w}]}   towers rise as their year passes
   captions  [{at | year, until, text}]        tracked mono chip at y 440 (one at a time)
   facts     [{at, until, src, text, y}]       fact chip (mono source line + one line, *x* yellow)
   compare   [{at, until, title, box: [x0, y0, x1, y1], rows: [{label, flag, value, txt, hl}], vmax}]   static bar card
   panel     [x0, y0, x1, y1] glass panel (default 500, 480, 920, 1262); panel_hide [[at, until], ...]
+  photos    [{at | year, until, src, credit, box: [x0, y0, x1, y1]}]   real photo card (repo path, credited, slow zoom);
+            credit line inside the card bottom (36 px). Default box: the map area left of the panel
   cards     [{at, until, kind: "debunk" | "follow"}]
   loop_at   anchor: the data fades, the clock resets, the hook comes back (circular ending)
   hook_y    hook card centre (default 760)
@@ -70,6 +72,7 @@ def _place(cv, txt, x, y, sz, a, col=WHITE):
 
 
 def fmtv(v, fmt="int", prefix="", suffix="", dec=None):
+    if fmt == "auto": fmt = "M" if v >= 1e6 else "k"
     if fmt == "M": s = f"{v / 1e6:.2f}M"
     elif fmt == "M1": s = f"{v / 1e6:.1f}M"
     elif fmt == "k": s = f"{v / 1e3:,.0f}K"
@@ -169,6 +172,20 @@ def run(S):
     for c_ in CMP:
         for k, r in enumerate(c_["rows"]): r["_at"] = A(r["at"]) if r.get("at") is not None else c_["t0"] + 0.3 + 0.15 * k
     CARDS = [dict(c, t0=A(c["at"]), t1=A(c.get("until"), END - 0.6)) for c in D.get("cards", [])]
+    PHOTOS = []
+    for ph in D.get("photos", []):
+        ph = dict(ph, t0=AT(ph)); ph["t1"] = A(ph.get("until"), END - 0.6)
+        pth = os.path.join(REPO, ph["src"])
+        if not os.path.exists(pth):
+            import subprocess as _sp; _sp.run(["git", "-C", REPO, "sparse-checkout", "add", "/" + ph["src"]], check=False, capture_output=True)
+        im = cv2.imread(pth, cv2.IMREAD_COLOR)
+        if im is None: raise SystemExit(f"live_counter: cannot read {ph['src']}")
+        bx0, by0, bx1, by1 = ph.get("box", [60, 560, 480, 1120]); bw_, bh_ = int(bx1 - bx0), int(by1 - by0)
+        fx_, fy_ = ph.get("focus", [0.5, 0.5]); h_, w_ = im.shape[:2]; ar = bw_ / bh_
+        if w_ / h_ > ar: cw = int(h_ * ar); x_ = int(min(max(0, fx_ * w_ - cw / 2), w_ - cw)); im = im[:, x_:x_ + cw]
+        else: ch_ = int(w_ / ar); y_ = int(min(max(0, fy_ * h_ - ch_ / 2), h_ - ch_)); im = im[y_:y_ + ch_]
+        im = cv2.resize(im, (int(bw_ * 1.12), int(bh_ * 1.12)), interpolation=cv2.INTER_AREA)
+        ph["_im"] = im; ph["_box"] = (bx0, by0, bx1, by1); PHOTOS.append(ph)
     TI = D.get("title") or {}; TT0 = A(TI.get("at"), T.E(0) + 0.2); TT1 = A(TI.get("until"), LOOP if LOOP else END)
     TITLES = [dict(x, t0=A(x["at"]), t1=A(x.get("until"), LOOP if LOOP else END)) for x in D.get("titles", [])]
     BRAND = "ISRAEL FACTS · NOAM ROZ · {} {}".format(D.get("brand", {}).get("topic", "FACTS").upper(), D.get("brand", {}).get("year", 2026))
@@ -237,11 +254,13 @@ def run(S):
                     cv.col(YEL, 0.55 * sa); cv.c.fill()
         # ------------------------------------------------ routes
         if RIT and la > 0.01:
-            fx, fy = geo(*ROUT["from"]); col = ROUT.get("col", HO.CYAN_HEX)
+            fx0, fy0 = geo(*ROUT["from"]); col = ROUT.get("col", HO.CYAN_HEX)
             for r in RIT:
                 if t < r["t0"]: continue
                 u = eout((t - r["t0"]) / float(r.get("draw", 0.7)))
                 tx, ty = geo(*r["to"]); bend = r.get("bend", 0.25)
+                if ROUT.get("inbound"): fx, fy, tx, ty = tx, ty, fx0, fy0     # drawn from the origin into Israel
+                else: fx, fy = fx0, fy0
                 mx, my = (fx + tx) / 2, (fy + ty) / 2; dx, dy = tx - fx, ty - fy; L = math.hypot(dx, dy) or 1
                 cx_, cy_ = mx - dy / L * L * bend * (1 if dx >= 0 else -1), my + dx / L * L * bend * (-1 if dx >= 0 else 1)
                 cy_ = min(cy_, my - L * bend * 0.6)
@@ -253,11 +272,12 @@ def run(S):
                 if u > 0.98: cv.circ(tx, ty, 6 + 4 * fresh, YEL if fresh > 0.2 else col, la)
                 if r.get("label"):
                     lab_a = la * win(t, r["t0"] + 0.4, r["t0"] + float(r.get("ls", 2.0)), 0.25, 0.35)
-                    lx, ly = tx + r.get("ldx", 0), ty + r.get("ldy", -48)
+                    ox_, oy_ = (fx, fy) if ROUT.get("inbound") else (tx, ty)
+                    lx, ly = ox_ + r.get("ldx", 0), oy_ + r.get("ldy", -48)
                     if 540 + 30 <= ly <= 1260 - 30:
-                        hw = cv.tw(r["label"], 40) / 2 + 8; lx = min(max(lx, SAFE["x0"] + hw), SAFE["x1"] - hw)
+                        hw = cv.tw(r["label"], 40) / 2 + 8; lx = min(max(lx, SAFE["x0"] + hw), D.get("label_x1", SAFE["x1"]) - hw)
                         with LAY.role("map label"): _place(cv, r["label"], lx, ly, 40, lab_a)
-            cv.circ(fx, fy, 9, GOLD, la); cv.circ(fx, fy, 16, None, 0, stroke=GOLD, lw=2.5)
+            cv.circ(fx0, fy0, 9, GOLD, la); cv.circ(fx0, fy0, 16, None, 0, stroke=GOLD, lw=2.5)
         # ------------------------------------------------ rain dots
         if RAIN and la > 0.01:
             n = int(sv(RAIN["series"], yr) / RAIN["per"]); r_ = RAIN.get("r", 3.2)
@@ -295,6 +315,24 @@ def run(S):
             if lab_a > 0.01:
                 x, y = geo(l["lon"], l["lat"]); sz = l.get("size", 40)
                 with LAY.role("map label"): _place(cv, l["text"], x + l.get("dx", 0), y + l.get("dy", 0), sz, lab_a, col=l.get("col", "#C9D6EA"))
+        # ------------------------------------------------ real photos
+        for ph in PHOTOS:
+            pa_ = win(t, ph["t0"] - 0.1, ph["t1"], 0.35, 0.35) * lf
+            if pa_ <= 0.01: continue
+            bx0, by0, bx1, by1 = ph["_box"]; bw_, bh_ = bx1 - bx0, by1 - by0; im = ph["_im"]
+            z = 1.0 + 0.10 * min(1.0, max(0.0, (t - ph["t0"]) / max(0.5, ph["t1"] - ph["t0"])))
+            zi = cv2.resize(im, None, fx=z / 1.12, fy=z / 1.12, interpolation=cv2.INTER_LINEAR)
+            oy, ox = (zi.shape[0] - int(bh_)) // 2, (zi.shape[1] - int(bw_)) // 2; crop = zi[oy:oy + int(bh_), ox:ox + int(bw_)]
+            rgba = np.dstack([crop[..., ::-1], np.full(crop.shape[:2], 255, np.uint8)])
+            c = cv.c; c.save(); cv.rrect(bx0, by0, bw_, bh_, 26, None, 0); c.new_sub_path()
+            r_ = 26; c.arc(bx1 - r_, by0 + r_, r_, -math.pi / 2, 0); c.arc(bx1 - r_, by1 - r_, r_, 0, math.pi / 2)
+            c.arc(bx0 + r_, by1 - r_, r_, math.pi / 2, math.pi); c.arc(bx0 + r_, by0 + r_, r_, math.pi, 1.5 * math.pi); c.close_path(); c.clip()
+            cv.image(rgba, bx0 + bw_ / 2, by0 + bh_ / 2, 1.0, pa_)
+            c.rectangle(bx0, by1 - 70, bw_, 70); cv.col("#020814", 0.72 * pa_); c.fill()
+            c.restore()
+            cv.rrect(bx0, by0, bw_, bh_, 26, None, 0, stroke=EDGE, lw=2, sa=0.6 * pa_)
+            if ph.get("credit"):
+                with LAY.role("photo credit"): cv.text("Photo: " + ph["credit"], bx0 + 22, by1 - 35, 36, "#C9D6EA", pa_, bold=False, align="l", shadow=False, maxw=bw_ - 44, minsz=36)
         # ------------------------------------------------ the panel
         pv = pa * (1 - cmp_a) * (1 - card_a)
         pc = pv * lf                        # panel content (the glass stays, its numbers fade before the loop)
@@ -360,8 +398,8 @@ def run(S):
                 uy = (DOTS.get("unit_y") if DIT else None) or (RAIN.get("unit_y") if RAIN else None) or PY1 - 40
                 ua = pc * seg(t, T_IN - 0.1, T_IN + 0.3)
                 with LAY.role("legend"):
-                    cv.circ(PX0 + 40, uy, 9, (RAIN or {}).get("col", YEL) if RAIN else DOTS.get("col", YEL), ua)
-                    cv.text(unit, PX0 + 62, uy, 36, "#C9D6EA", ua, bold=False, align="l", shadow=False, maxw=PW - 90, minsz=36)
+                    cv.circ(PX0 + 32, uy, 9, (RAIN or {}).get("col", YEL) if RAIN else DOTS.get("col", YEL), ua)
+                    cv.text(unit, PX0 + 50, uy, 36, "#C9D6EA", ua, bold=False, align="l", shadow=False, maxw=PW - 66, minsz=36)
         # ------------------------------------------------ compare cards
         for c_ in CMP:
             ca = win(t, c_["t0"] - 0.1, c_["t1"], 0.35, 0.35)
@@ -479,7 +517,7 @@ def run(S):
     ev += [(d["t0"], "pop", -30) for d in DIT if d.get("label")]
     ev += [(r["t0"], "whoosh", -34) for r in RIT[:12]]
     ev += [(c_["t0"], "pop", -28) for c_ in CAPS] + [(f["t0"], "pop", -26) for f in FACTS] + [(c_["t0"], "whoosh", -30) for c_ in CMP]
-    ev += [(c["t0"], "pop", -26) for c in CARDS]
+    ev += [(c["t0"], "pop", -26) for c in CARDS] + [(p["t0"], "whoosh", -32) for p in PHOTOS]
     if os.environ.get("TPL_SNAPS"): return snaps(frame, work)
     aud = build_mix(S, T, work, ev)
     final = os.path.join(REPO, "out", f"{S['id']}.mp4"); os.makedirs(os.path.dirname(final), exist_ok=True)
