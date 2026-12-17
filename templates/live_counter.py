@@ -298,6 +298,12 @@ def run(S):
         # ------------------------------------------------ rain dots
         for RN in (RAINS if la > 0.01 else []):
             n = int(sv(RN["series"], yr) / RN["per"]); r_ = RN.get("r", 3.2); RP_ = RN["_pts"]
+            if RN.get("teaser"):            # [a, b]: the map fills to the final count under the hook, then drops back
+                ra_, rb_ = A(RN["teaser"][0]), A(RN["teaser"][1])
+                if ra_ <= t < rb_ + 0.4:
+                    nmx = int(max(v for _, v in SER[RN["series"]]) / RN["per"])
+                    u_ = eout(min(1.0, (t - ra_) / max(0.3, (rb_ - ra_) * 0.7))) * (1 - seg(t, rb_ - 0.1, rb_ + 0.4))
+                    n = max(n, int(nmx * u_))
             c = cv.c; c.new_path()
             for k in range(min(n, len(RP_))):
                 x, y = geo(*RP_[k]); c.new_sub_path(); c.arc(x, y, r_, 0, 2 * math.pi)
