@@ -80,3 +80,4 @@ Workaround that works: the FB1 and Graph GET tools may be missing from the sessi
 Read FB1 results from the execution itself: `mcp__Make__scenario_execution_module_get` scenario 5034882, cycle 1, moduleId 4 for list (input record holds the response JSON), moduleId 6 for publish (input holds `fb1`/`video_id`). Use `_save_result_to_file` and jq. Never read module 1 (data store).
 A new video can take 2 to 3 minutes to show up in list; wait before verifying, never republish.
 17 Dec 09:49: posted Express 18020757947514833 as FB 1171050282564380 (verified). Skipped 18021529100853189 (same caption as 2 Dec post).
+17 Dec 12:49: posted advocacy 17905143408665851 (biggest cities, 5,000 years) as FB 1655255525554186 (verified). Skipped 18120644074636164 (Shahar Hason promo) and 18025489352944072 (colonizer near duplicate).
