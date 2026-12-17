@@ -44,7 +44,7 @@
    "say": "The sixties: pilgrims and Jewish families. Over a hundred thousand a year."
   },
   {
-   "say": "Nineteen sixty-seven: the Six-Day War. A dip. The next year, a record."
+   "say": "Nineteen sixty-seven: the Six-Day War. A dip. The next year, a new high."
   },
   {
    "say": "Nineteen seventy-three: the Yom Kippur War. Down again. Then a million a year."
@@ -56,7 +56,7 @@
    "say": "Nineteen ninety-one: the Gulf War. Two thousand two: the second intifada. Under nine hundred thousand."
   },
   {
-   "say": "Twenty nineteen: a record. Four and a half million."
+   "say": "Twenty nineteen: an all-time high. Four and a half million."
   },
   {
    "say": "Then Covid. Then October seventh, and the war."
@@ -126,7 +126,7 @@
    ],
    [
     "L5",
-    "L6"
+    "L6+0.8"
    ],
    [
     "L10",
@@ -160,7 +160,7 @@
      "year": 1967.5
     },
     {
-     "at": "L3:record",
+     "at": "L3:new",
      "year": 1968.5
     },
     {
@@ -1346,8 +1346,9 @@
       40.7
      ],
      "label": "USA",
-     "ls": 1.8,
-     "bend": 0.22
+     "ls": 1.3,
+     "bend": 0.22,
+     "ldx": 0
     },
     {
      "at": "L5:france",
@@ -1356,8 +1357,9 @@
       48.85
      ],
      "label": "France",
-     "ls": 1.8,
-     "bend": 0.22
+     "ls": 1.3,
+     "bend": 0.22,
+     "ldx": 0
     },
     {
      "at": "L5:russia",
@@ -1366,8 +1368,9 @@
       55.75
      ],
      "label": "Russia",
-     "ls": 1.8,
-     "bend": 0.22
+     "ls": 1.3,
+     "bend": 0.22,
+     "ldx": 0
     },
     {
      "at": "L5:britain",
@@ -1376,8 +1379,9 @@
       51.5
      ],
      "label": "Britain",
-     "ls": 1.8,
-     "bend": 0.22
+     "ls": 1.3,
+     "bend": 0.22,
+     "ldx": -90
     },
     {
      "at": "L5:germany",
@@ -1386,12 +1390,12 @@
       52.5
      ],
      "label": "Germany",
-     "ls": 1.8,
-     "bend": 0.22
+     "ls": 1.3,
+     "bend": 0.22,
+     "ldx": 90
     }
    ]
   },
-  "label_x1": 480,
   "captions": [
    {
     "at": "L1",
@@ -1433,7 +1437,7 @@
   ],
   "facts": [
    {
-    "at": "L10",
+    "at": "L10+0.45",
     "until": "L11e",
     "src": "ISRAEL CBS · 1948 TO 2025",
     "text": "About *98 million* tourist visits",
