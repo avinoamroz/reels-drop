@@ -1,0 +1,476 @@
+{
+ "id": "startups_counter",
+ "account": "noamroz__",
+ "template": "running_map",
+ "hook": "*$230 billion.*|Built by *10 million.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.18,
+  "lead": 0.05,
+  "maxpause": 0.3
+ },
+ "subs_replace": {
+  "Two hundred thirty billion dollars": "$230 billion",
+  "two hundred thirty billion dollars": "$230 billion",
+  "ten million": "10 million",
+  "eleven years": "11 years",
+  "Twenty fifteen": "2015",
+  "Twenty twenty-one": "2021",
+  "Twenty twenty-three": "2023",
+  "Twenty twenty-five": "2025",
+  "seventy exits": "70 exits",
+  "almost eleven billion dollars": "almost $11 billion",
+  "one hundred seventy-one": "171",
+  "eighty-two billion dollars": "$82 billion",
+  "seven and a half billion": "$7.5 billion",
+  "thirty-two billion dollars": "$32 billion",
+  "fifty-nine billion": "$59 billion",
+  "six point three percent": "6.3%",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Two hundred thirty billion dollars. Built by ten million people.",
+   "gap": 0.15,
+   "he": "230 מיליארד דולר. נבנו על ידי 10 מיליון איש"
+  },
+  {
+   "say": "That's what Israeli startups were sold for, in just eleven years.",
+   "screen": "Israeli startup *exits,* 2015 to 2025",
+   "he": "בזה נמכרו סטארטאפים ישראליים ב־11 שנה"
+  },
+  {
+   "say": "Twenty fifteen: seventy exits, almost eleven billion dollars.",
+   "screen": "*2015:* 70 exits",
+   "he": "2015: שבעים אקזיטים, כמעט 11 מיליארד"
+  },
+  {
+   "say": "Each dot is one company sold.",
+   "screen": "1 dot = *1 company sold*",
+   "he": "כל נקודה: חברה אחת שנמכרה"
+  },
+  {
+   "say": "Twenty twenty-one: a record. One hundred seventy-one exits, eighty-two billion dollars.",
+   "screen": "*2021:* a record year",
+   "he": "2021: שיא. 171 אקזיטים, 82 מיליארד"
+  },
+  {
+   "say": "Twenty twenty-three: war. Exits drop to seven and a half billion.",
+   "screen": "*2023:* war",
+   "he": "2023: מלחמה. ירידה ל־7.5 מיליארד"
+  },
+  {
+   "say": "Twenty twenty-five: still at war. Google agrees to buy Wiz, for thirty-two billion dollars.",
+   "screen": "*2025:* Google buys *Wiz*",
+   "he": "2025: עדיין במלחמה. גוגל קונה את Wiz ב־32 מיליארד"
+  },
+  {
+   "say": "That year alone: fifty-nine billion.",
+   "screen": "*2025* alone: *$58.8 billion*",
+   "he": "רק בשנה הזאת: 59 מיליארד"
+  },
+  {
+   "say": "The secret? Israel spends six point three percent of its economy on research. The highest share in the OECD.",
+   "screen": "R&D: *#1* in the OECD",
+   "he": "הסוד? 6.3% מהתוצר למחקר ופיתוח"
+  },
+  {
+   "say": "To be fair, fewer new startups are founded each year than a decade ago.",
+   "screen": "To be fair: *fewer* new startups",
+   "he": "למען ההגינות: נוסדים פחות סטארטאפים מלפני עשור"
+  },
+  {
+   "say": "Still: two hundred thirty billion dollars, from a country of ten million.",
+   "screen": "*$230 billion,* 10 million people",
+   "he": "ועדיין: 230 מיליארד דולר, ממדינה של 10 מיליון"
+  },
+  {
+   "say": "Heard a claim about Israel? Comment debunk. Got an idea? Comment idea.",
+   "gap": 0.1,
+   "he": "טענה? כתבו DEBUNK. רעיון? כתבו IDEA"
+  },
+  {
+   "follow": true,
+   "he": "אוהבים עובדות על ישראל? עקבו"
+  },
+  {
+   "say": "So: two hundred thirty billion dollars. Built by ten million people.",
+   "he": "אז: 230 מיליארד דולר. נבנו על ידי 10 מיליון איש"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "TECH",
+   "year": 2026
+  },
+  "cam0": [
+   35.0,
+   32.05,
+   4.4,
+   770
+  ],
+  "hook_y": 425,
+  "cams": [
+   {
+    "at": "L3",
+    "view": [
+     34.95,
+     32.1,
+     3.0,
+     780
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L6",
+    "view": [
+     35.0,
+     32.05,
+     4.4,
+     770
+    ],
+    "dur": 1.4
+   }
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": "L2",
+     "year": 2015
+    },
+    {
+     "at": "L2e",
+     "year": 2016
+    },
+    {
+     "at": "L3e",
+     "year": 2021
+    },
+    {
+     "at": "L4e",
+     "year": 2021.99
+    },
+    {
+     "at": "L5",
+     "year": 2023
+    },
+    {
+     "at": "L5e",
+     "year": 2023.99
+    },
+    {
+     "at": "L6",
+     "year": 2025
+    },
+    {
+     "at": "L7e",
+     "year": 2025.999
+    }
+   ]
+  },
+  "series": {
+   "value": {
+    "label": "Exit value",
+    "pts": [
+     [
+      2015,
+      0
+     ],
+     [
+      2016,
+      10.7
+     ],
+     [
+      2017,
+      14.2
+     ],
+     [
+      2018,
+      21.6
+     ],
+     [
+      2019,
+      26.5
+     ],
+     [
+      2020,
+      36.4
+     ],
+     [
+      2021,
+      51.8
+     ],
+     [
+      2022,
+      134.3
+     ],
+     [
+      2023,
+      151.2
+     ],
+     [
+      2024,
+      158.7
+     ],
+     [
+      2025,
+      172.1
+     ],
+     [
+      2026,
+      230.9
+     ]
+    ]
+   },
+   "count": {
+    "label": "Exits",
+    "pts": [
+     [
+      2015,
+      0
+     ],
+     [
+      2016,
+      70
+     ],
+     [
+      2017,
+      125
+     ],
+     [
+      2018,
+      195
+     ],
+     [
+      2019,
+      256
+     ],
+     [
+      2020,
+      336
+     ],
+     [
+      2021,
+      396
+     ],
+     [
+      2022,
+      567
+     ],
+     [
+      2023,
+      639
+     ],
+     [
+      2024,
+      684
+     ],
+     [
+      2025,
+      737
+     ],
+     [
+      2026,
+      821
+     ]
+    ]
+   }
+  },
+  "total": [
+   {
+    "series": "value",
+    "label": "SOLD FOR",
+    "dec": 1,
+    "prefix": "$",
+    "suffix": "B"
+   },
+   {
+    "series": "count",
+    "label": "COMPANIES SOLD"
+   }
+  ],
+  "panel": {
+   "y": 1010,
+   "hide": [
+    [
+     "L8",
+     "L10"
+    ]
+   ]
+  },
+  "dots": {
+   "series": "count",
+   "per": 1,
+   "r": 4.5,
+   "seed": 7,
+   "fade": 0.5,
+   "key_text": "1 DOT = 1 COMPANY SOLD",
+   "clusters": [
+    {
+     "lon": 34.79,
+     "lat": 32.08,
+     "w": 10,
+     "spread": 0.09
+    },
+    {
+     "lon": 34.84,
+     "lat": 32.17,
+     "w": 4,
+     "spread": 0.054
+    },
+    {
+     "lon": 34.87,
+     "lat": 32.09,
+     "w": 3,
+     "spread": 0.054
+    },
+    {
+     "lon": 34.99,
+     "lat": 32.79,
+     "w": 2.5,
+     "spread": 0.072
+    },
+    {
+     "lon": 35.21,
+     "lat": 31.78,
+     "w": 2,
+     "spread": 0.072
+    },
+    {
+     "lon": 35.1,
+     "lat": 32.66,
+     "w": 1,
+     "spread": 0.036
+    },
+    {
+     "lon": 34.86,
+     "lat": 32.32,
+     "w": 1,
+     "spread": 0.036
+    },
+    {
+     "lon": 34.81,
+     "lat": 31.89,
+     "w": 1,
+     "spread": 0.036
+    },
+    {
+     "lon": 34.79,
+     "lat": 31.25,
+     "w": 0.8,
+     "spread": 0.054
+    }
+   ]
+  },
+  "labels": [
+   {
+    "at": "L3",
+    "until": "L5",
+    "text": "Tel Aviv",
+    "lon": 34.78,
+    "lat": 32.08,
+    "dx": -120,
+    "dy": 0,
+    "size": 44
+   },
+   {
+    "at": "L3",
+    "until": "L5",
+    "text": "Haifa",
+    "lon": 34.99,
+    "lat": 32.79,
+    "dx": -90,
+    "size": 42
+   },
+   {
+    "at": "L3",
+    "until": "L5",
+    "text": "Jerusalem",
+    "lon": 35.21,
+    "lat": 31.78,
+    "dx": 130,
+    "size": 42
+   }
+  ],
+  "facts": [
+   {
+    "at": "L8",
+    "until": "L9",
+    "src": "OECD MSTI 2025 · R&D, % OF GDP, 2023",
+    "text": "Israel *6.3%.* Korea *5.0%.* OECD average *2.7%.*",
+    "y": 1000
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "src": "RISE ISRAEL 2024 · NEW STARTUPS",
+    "text": "About *1,400* a decade ago. *788* in 2023.",
+    "y": 1000
+   }
+  ],
+  "cards": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "kind": "debunk"
+   },
+   {
+    "at": "L12",
+    "until": "L13-0.1",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L13",
+  "tail": 0.5
+ },
+ "sources": [
+  {
+   "label": "PwC Israel, Exit Report 2025",
+   "year": 2026,
+   "at": "L1",
+   "until": "L8"
+  },
+  {
+   "label": "OECD, Main Science and Technology Indicators",
+   "year": 2025,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "RISE Israel via Times of Israel",
+   "year": 2024,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "PwC Israel, Exit Report 2025",
+   "year": 2026,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "caption_en": "Send this to the next person who asks.\n\n$230 billion. Built by 10 million people.\n\nThat's what Israeli tech companies were sold for from 2015 to 2025 (821 exits, PwC Israel).\n2015: 70 exits, $10.7 billion.\n2021: a record, 171 exits, $82.5 billion.\n2023: war. Exits fall to $7.5 billion.\n2025: still at war. Google agrees to buy Wiz for $32 billion. The year alone: $58.8 billion.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe secret: Israel spends 6.3% of GDP on R&D, the highest share in the OECD (average 2.7%).\nTo be fair: fewer new startups are founded each year than a decade ago (about 1,400 then, 788 in 2023).\n\nPwC counts M&A and IPOs of Israeli tech companies and leaves out follow-on deals, so the real total is higher. 1 dot = 1 company sold; dot places show the main tech hubs, not exact addresses.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n230 מיליארד דולר. נבנו על ידי 10 מיליון איש. בזה נמכרו חברות טכנולוגיה ישראליות בין 2015 ל־2025 (821 אקזיטים). 2021: שיא, 82.5 מיליארד. 2023: מלחמה, 7.5 מיליארד. 2025: עדיין במלחמה, גוגל קונה את Wiz ב־32 מיליארד, והשנה כולה: 58.8 מיליארד.\n\nהסוד: ישראל משקיעה 6.3% מהתוצר במחקר ופיתוח, הכי הרבה ב־OECD. למען ההגינות: נוסדים היום פחות סטארטאפים מלפני עשור.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#startups",
+  "#tech"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bB_tc_tlv.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Built by 10 million people",
+  "line2": "$230 BILLION",
+  "sub": "821 STARTUP EXITS · 2015 TO 2025 · PWC",
+  "credit": "Tel Aviv skyline. Markus Trienke, CC BY-SA 3.0"
+ }
+}
