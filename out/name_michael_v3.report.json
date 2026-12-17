@@ -1,0 +1,288 @@
+{
+ "id": "name_michael_v3",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Michael?*",
+ "duration": 35.17,
+ "audio": {
+  "lufs": -16.4,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/name_michael_v3.mp4",
+  "cover": "covers/name_michael_v3_cover.jpg",
+  "preview": "previews/name_michael_v3_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/name_michael_v3_0.jpg",
+  "1": "out/frames/name_michael_v3_1.jpg",
+  "3": "out/frames/name_michael_v3_3.jpg",
+  "last": "out/frames/name_michael_v3_last.jpg"
+ },
+ "caption_en": "Is your name Michael? Tag one 👇\n\nYour name is Hebrew: מיכאל (Mikha'el).\nMi (who) + kha (like) + El (God) = \"Who is like God?\".\n\nIt first appears in the Hebrew Bible in Numbers 13:13: Sethur, son of Michael, from the tribe of Asher.\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Miguel (Spanish), Michel (French), Mikhail / Михаил (Russian), Mikael (Swedish), Michele (Italian), Mihai (Romanian), Michał (Polish), Mikheil (Georgian), Mikaere (Māori), Michail / Μιχαήλ (Greek), Mikha'il (Arabic).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Michael? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Michael.\n\nהשם מיכאל הוא שם עברי. מי + כ + אל = \"מי כמו אלוהים?\".\nמופיע לראשונה בתנ\"ך בספר במדבר, פרק י\"ג פסוק י\"ג: סְתוּר בֶּן מִיכָאֵל.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (Numbers 13:13); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Aleppo Codex (c. 930), photo J. Segall 1909, public domain; Guido Reni, Archangel Michael (c. 1635), public domain; Qumran caves: James Emery, CC BY 2.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L10e"
+  },
+  {
+   "label": "Numbers 13:13, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L11",
+   "until": "L11e"
+  },
+  {
+   "label": "Behind the Name, related names",
+   "year": 2025,
+   "at": "L12",
+   "until": "L13e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L14",
+   "until": "L14e"
+  }
+ ],
+ "transcript": {
+  "score": 0.965,
+  "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
+  "lines": [
+   {
+    "line": "Is your name Michael?",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Is your name Michael?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Your name is Hebrew.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name is Hebrew.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "מִיכָּאֵל.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "מיכאל",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "And it's a question.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "And it's a question.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "מִי!",
+    "lang": "he",
+    "nikud": true,
+    "heard": "מי?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Who.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Who?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "כָּ.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "עקה",
+    "score": 0.0,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "כ",
+      "heard": "עקה"
+     }
+    ]
+   },
+   {
+    "line": "Like.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Like",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "El!",
+    "lang": "en",
+    "nikud": null,
+    "heard": "L",
+    "score": 0.0,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "el",
+      "heard": "l"
+     }
+    ]
+   },
+   {
+    "line": "God.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "God.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Who is like God?",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Who is like God?",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "It first appears in the Hebrew Bible. Numbers chapter thirteen verse thirteen.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "It first appears in the Hebrew Bible, Numbers chapter 13 verse 13.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Then it travelled the world.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "then it traveled the world.",
+    "score": 0.8,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "travelled",
+      "heard": "traveled"
+     }
+    ]
+   },
+   {
+    "line": "Spain. France. Russia. Sweden. Italy. Romania. Poland. Georgia. New Zealand. Greece. The Arab world.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Spain, France, Russia, Sweden, Italy, Romania, Poland, Georgia, New Zealand, Greece, the Arab world.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Not a Michael? Tag one.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Not a Michael, tag one.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Follow for your name next.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Follow for your name next.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "So, tell me:",
+    "lang": "en",
+    "nikud": null,
+    "heard": "So, tell me.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   }
+  ],
+  "misread": [
+   {
+    "said": "כ",
+    "heard": "עקה",
+    "line": 6
+   },
+   {
+    "said": "el",
+    "heard": "l",
+    "line": 8
+   },
+   {
+    "said": "travelled",
+    "heard": "traveled",
+    "line": 12
+   }
+  ],
+  "expected": "spec lines, each heard in its own language"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/name_michael_v3.layout.json",
+  "igmask": "previews/name_michael_v3_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.4,
+  "true_peak": -2.2
+ },
+ "photos": [
+  {
+   "file": "photos/fD_aleppo.jpg",
+   "credit": "Aleppo Codex, c. 930, public domain"
+  },
+  {
+   "file": "photos/nm_michael.jpg",
+   "credit": "Guido Reni, St Michael, public domain"
+  },
+  {
+   "file": "photos/nm_qumran.jpg",
+   "credit": "Qumran caves: James Emery, CC BY 2.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 114.7
+}
