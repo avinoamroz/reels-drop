@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "running_map",
  "hook": "*83* years.|Who lives *longest?*",
- "duration": 54.3,
+ "duration": 51.47,
  "audio": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -1.9
  },
  "outputs": {
@@ -35,7 +35,7 @@
   }
  ],
  "transcript": {
-  "score": 0.959,
+  "score": 0.966,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -45,8 +45,8 @@
    },
    {
     "line": "Life expectancy at birth: Israel, its neighbours, and the United States.",
-    "score": 0.909,
-    "flag": "ok"
+    "score": 0.727,
+    "flag": "MISS"
    },
    {
     "line": "Spoiler: a baby born in Israel today can expect four more years than an American.",
@@ -54,8 +54,8 @@
     "flag": "ok"
    },
    {
-    "line": "Nineteen sixty. The US leads. Israel? No data yet.",
-    "score": 0.889,
+    "line": "Nineteen sixty. The US is on top. Israel? No data yet.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -65,7 +65,7 @@
    },
    {
     "line": "Egypt starts at forty-four. Jordan and Syria at fifty-three.",
-    "score": 0.909,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -75,7 +75,7 @@
    },
    {
     "line": "Then the neighbours climb fast. Jordan gains twenty-five years.",
-    "score": 0.9,
+    "score": 0.8,
     "flag": "ok"
    },
    {
@@ -95,7 +95,7 @@
    },
    {
     "line": "Born in Israel, you can expect about four more years than an American.",
-    "score": 0.846,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -109,7 +109,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "83 years. Who lives longest? Life expectancy at birth. Israel, its neighbors, and the United States. Spoiler. A baby born in Israel today can expect four more years than an American. 1960. The US leans. Israel. No data yet. From 1961, Israel is on top at 72. Egypt starts at 44. Jordan in Syria at 53. 1975. Civil war in Lebanon. It drops below 60. Then, the neighbors climb fast. Jordan gains 25 years, or in Syria. By 2015, it falls to 63. 2024, Israel 83, the US 79, Egypt 72. The good news, every country here gained years. Egypt gained 27. Born in Israel, you can expect about four more years than in America. Heard a claim about Israel? Comment and debunk. If you love Israeli facts, follow Noam Raz for more. So, 83 years. Who lives longest?",
+  "heard": "83 years. Who lives longest? Life expectancy at birth. Israel hits neighbors in the United States. Spoiler. A baby born in Israel today can expect 4 more years than an American. 1960. The US is on top. Israel? No data yet. From 1961, Israel is on top at 72. Egypt starts at 44. Jordan and Syria at 53. 1975. Civil war in Lebanon. It drops below 60. Then the neighbors climbed fast. Jordan gains 25 years. War in Syria. By 2015, it falls to 63. 2024, Israel 83. The US 79. Egypt 72. The good news, every country here gained years. Egypt gained 27. Born in Israel, you can expect about 4 more years than an American. Heard a claim about Israel? Comment debunk. If you love Israeli facts, follow Noam Raz for more. So 83 years. Who lives longest?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -122,11 +122,11 @@
   "igmask": "previews/life_expectancy_race_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 54.3,
+ "body_s": 51.46,
  "mix": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -1.9
  },
  "lint_warnings": [],
- "render_s": 249.2
+ "render_s": 256.4
 }
