@@ -1,0 +1,164 @@
+{
+ "id": "water_desal_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*60%* desert.|Where's the *water* from?",
+ "duration": 51.53,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/water_desal_counter.mp4",
+  "cover": "covers/water_desal_counter_cover.jpg",
+  "preview": "previews/water_desal_counter_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/water_desal_counter_0.jpg",
+  "1": "out/frames/water_desal_counter_1.jpg",
+  "3": "out/frames/water_desal_counter_3.jpg",
+  "last": "out/frames/water_desal_counter_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n60% desert. So where does Israel get its water? From the sea.\n\n2005: Palmachim and Ashkelon open. 2009: Hadera. 2013: Sorek, one of the biggest in the world. 2015: Ashdod. 2025: Sorek 2, 200 million cubic meters a year on its own.\nToday: almost 800 million cubic meters a year. With the Sea of Galilee, that covers 70 to 80% of Israel's drinking water.\nThe sewage: nearly 90% is treated and reused on farms. Greece, Italy and Spain: 5 to 12%. Only Cyprus is in the same league.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nIn my view, that's how a desert country beats drought: it builds.\nPlant capacities are today's (some started smaller and grew). Reuse figures come from different years and methods.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n60% מדבר. אז מאיפה המים של ישראל? מהים. 2005: פלמחים ואשקלון. 2009: חדרה. 2013: שורק. 2015: אשדוד. 2025: שורק 2, לבדו 200 מיליון קוב בשנה. היום כמעט 800 מיליון קוב בשנה, ויחד עם הכנרת 70 עד 80 אחוז ממי השתייה. וגם: כמעט 90 אחוז מהביוב מטוהר וחוזר לחקלאות.\n\nלדעתי, ככה מדינה מדברית מנצחת בצורת: בונים.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#water",
+  "#innovation"
+ ],
+ "sources": [
+  {
+   "label": "KKL-JNF: the Negev is 60% of Israel",
+   "year": 2026,
+   "at": 0.0,
+   "until": "L2"
+  },
+  {
+   "label": "Israel Water Authority; IDE",
+   "year": 2025,
+   "at": "L2",
+   "until": "L8"
+  },
+  {
+   "label": "Times of Israel (Water Authority), 2026",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "US EPA, Lessons from Israel's water reuse",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "European Commission via WaterWorld",
+   "year": 2016,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.936,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Sixty percent desert. So where does Israel get its water?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "From the sea. Israel turned the Mediterranean into drinking water.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Two thousand four: no big seawater plants yet.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty oh five: Palmachim and Ashkelon open.",
+    "score": 0.571,
+    "flag": "MISS"
+   },
+   {
+    "line": "Twenty oh nine: Hadera.",
+    "score": 0.25,
+    "flag": "MISS"
+   },
+   {
+    "line": "Twenty thirteen: Sorek, one of the biggest in the world.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty fifteen: Ashdod.",
+    "score": 0.667,
+    "flag": "MISS"
+   },
+   {
+    "line": "Twenty twenty-five: Sorek Two. Two hundred million cubic meters a year, on its own.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Today: almost eight hundred million cubic meters a year. Seventy to eighty percent of the drinking water.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And the sewage? Nearly ninety percent is cleaned and reused, on farms.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Greece, Italy and Spain reuse five to twelve percent. Only Cyprus is in the same league.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In my view, that's how a desert country beats drought: it builds.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Sixty percent desert. And the water comes from the sea.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment debunk. Got an idea? Comment idea.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So: sixty percent desert. Where does Israel get its water?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "60% desert. So where does Israel get its water? From the sea. Israel turned the Mediterranean into drinking water. 2004. No big seawater plants yet. 2005. Halmaheem and Ashkelon open. 2009. Hedera. 2013. Sarek. One of the biggest in the world. 2015. Ashutok. 2025. Sarek II. 200 million cubic meters a year on its own. Today, almost 800 million cubic meters a year. 70 to 80% of the drinking water, and the sewage? Nearly 90% is cleaned and reused on farms. Greece, Italy, and Spain reuse 5 to 12%. Only Cyprus is in the same league. In my view, that's how a desert country beats the drought. It builds. 60% desert. And the water comes from the sea. Heard a claim about Israel? Comment debunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. So 60% desert. Where does Israel get its water?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OVERLAP t 26.50 s: photo credit \"Photo: Drip irrigation. Juandev, CC BY-SA 3.0\" overlaps bar label \"Palmachim\"",
+   "OVERLAP t 26.50 s: photo credit \"Photo: Drip irrigation. Juandev, CC BY-SA 3.0\" overlaps bar value \"90\""
+  ],
+  "warnings": [],
+  "file": "out/water_desal_counter.layout.json",
+  "igmask": "previews/water_desal_counter_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 51.53,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 198.3
+}
