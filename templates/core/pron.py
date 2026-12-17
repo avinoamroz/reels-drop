@@ -31,9 +31,8 @@ _LEX = {}
 # Hebrew clone 176ee319: the kaf with a dagesh (מִיכָּאֵל) is still read "mi-kha" in 2 of 3 takes; a qof spelling gives a
 # hard K in every take. Spec text and subtitles keep the real spelling (מִיכָּאֵל, כָּ); only the TTS text changes.
 HE_FIX = {
-    "מיכאל": "מִי קָאֵל",        # mee-kah-EL, hard K (mq4: k in 3/3 takes, "ka-el" vowels 3/3)
-    "מיכּאל": "מִי קָאֵל",
-    "כ": "קָה",                  # the "like" part of Michael said alone: "ka", hard K (mq7)
+    "מיכאל": "מִיקָאֵל",         # mee-kah-EL, hard K and final L in 4/4 takes (mr1); "מִי קָאֵל" lost the L (mr0, v3 render 1)
+    "כ": "קָה",                  # the "like" part of Michael said alone: "ka", hard K; say it with "!" (mr7: 4/4 "ka")
     "כמו": "קָמוֹ",              # kamo, hard K
 }
 # English narration: Hebrew names get phonemes (Cartesia <<..>>), e.g. the Hebrew form of Michael said in English.
