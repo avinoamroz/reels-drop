@@ -18,13 +18,14 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   clock     {steps: [{at, year}], x, y, size, label}   the year, linear between steps
   series    {name: [[year, value], ...]}      linear between points (0 before the first point unless "hold0")
   total     {series, label, x, y, size, lsize, fmt: "int" | "k" | "M" | "M1", prefix, suffix, at, until}
-  bars      {x0, x1, y0, rowh, at, until, title, vmax, rows: [{label, series | value, color, hl, fmt, at, year}]}
+  bars      {x0, x1, y0, rowh, at, until, title, vmax, rows: [{label, series | value, color, hl, fmt, at, year, vmax}]}
             value ticks with the clock (series) or counts up at its `at` (value)
   dots      {unit, unit_y, items: [{year | at, lon, lat, n, r, col, label, ldx, ldy, lsize, ls}]}
             n dots sunflower packed (n=1: one glowing dot); label shows for `ls` s (default 2.2)
   rain      {series, per, unit, unit_y, r, col, spread, points: [[lon, lat, weight, spread_deg], ...], seed}
+  rains     [rain, ...]   several rain layers (e.g. one per region, each its own series and colour); legend from the first
             floor(series(year) / per) dots, scattered around the weighted points (deterministic)
-  routes    {from: [lon, lat], col, inbound (draw from each origin into `from`), items: [{year | at, to: [lon, lat], bend, label, ls}]}   arcs that draw on, then glow
+  routes    {from: [lon, lat], col, inbound (draw from each origin into `from`), teaser: [a, b] (all flash in under the hook), items: [{year | at, to: [lon, lat], bend, label, ls}]}   arcs that draw on, then glow
   land      {series, from: "#8C6B3E", to: "#2E86C1"}   whole land of Israel colour from `from` (0) to `to` (1)
   skyline   {x0, x1, base, at, until, items: [{year, h, w}]}   towers rise as their year passes
   captions  [{at | year, until, text}]        tracked mono chip at y 440 (one at a time)
@@ -146,18 +147,21 @@ def run(S):
     HIDE = [(A(a), A(b)) for a, b in D.get("panel_hide", [])]
     DOTS = D.get("dots") or {}
     DIT = [dict(d, t0=AT(d)) for d in DOTS.get("items", [])]
-    RAIN = D.get("rain")
-    if RAIN:
-        rng = random.Random(RAIN.get("seed", 7)); pts = RAIN["points"]; wsum = sum(p[2] for p in pts)
-        nmax = int(max(v for _, v in SER[RAIN["series"]]) / RAIN["per"]) + 2; RP = []
+    def _rain_pts(RN):
+        rng = random.Random(RN.get("seed", 7)); pts = RN["points"]; wsum = sum(p[2] for p in pts)
+        nmax = int(max(v for _, v in SER[RN["series"]]) / RN["per"]) + 2; out = []
         for k in range(nmax):
             u = rng.random() * wsum; acc = 0
             for p in pts:
                 acc += p[2]
                 if u <= acc: break
-            sp = p[3] if len(p) > 3 else RAIN.get("spread", 0.08)
+            sp = p[3] if len(p) > 3 else RN.get("spread", 0.08)
             ang = rng.random() * 2 * math.pi; rr = sp * math.sqrt(rng.random())
-            RP.append((p[0] + rr * math.cos(ang) / max(0.6, math.cos(math.radians(p[1]))), p[1] + rr * math.sin(ang)))
+            out.append((p[0] + rr * math.cos(ang) / max(0.6, math.cos(math.radians(p[1]))), p[1] + rr * math.sin(ang)))
+        return out
+    RAINS = ([D["rain"]] if D.get("rain") else []) + list(D.get("rains", []))   # rains: several dot series (one per region)
+    RAIN = RAINS[0] if RAINS else None
+    for RN in RAINS: RN["_pts"] = _rain_pts(RN)
     ROUT = D.get("routes") or {}
     RIT = [dict(r, t0=AT(r)) for r in ROUT.get("items", [])]
     LAND = D.get("land")
@@ -255,7 +259,20 @@ def run(S):
         # ------------------------------------------------ routes
         if RIT and la > 0.01:
             fx0, fy0 = geo(*ROUT["from"]); col = ROUT.get("col", HO.CYAN_HEX)
-            for r in RIT:
+            TZ = ROUT.get("teaser")         # [a, b]: every route flashes in fast under the hook, then fades (replayed in order later)
+            tz_a = win(t, A(TZ[0]), A(TZ[1]), 0.05, 0.45) if TZ else 0.0
+            for k_r, r in enumerate(RIT):
+                if tz_a > 0.01 and t < r["t0"]:
+                    a0_ = A(TZ[0]) + 0.08 * k_r; u = eout((t - a0_) / 0.5) if t >= a0_ else 0.0
+                    if u <= 0.001: continue
+                    tx, ty = geo(*r["to"])
+                    fx, fy, tx, ty = (tx, ty, fx0, fy0) if ROUT.get("inbound") else (fx0, fy0, tx, ty)
+                    mx, my = (fx + tx) / 2, (fy + ty) / 2; dx, dy = tx - fx, ty - fy; L = math.hypot(dx, dy) or 1; bend = r.get("bend", 0.25)
+                    cx_, cy_ = mx - dy / L * L * bend * (1 if dx >= 0 else -1), my + dx / L * L * bend * (-1 if dx >= 0 else 1)
+                    cy_ = min(cy_, my - L * bend * 0.6)
+                    pts = [((1 - q) ** 2 * fx + 2 * (1 - q) * q * cx_ + q ** 2 * tx, (1 - q) ** 2 * fy + 2 * (1 - q) * q * cy_ + q ** 2 * ty) for q in (j / 40 * u for j in range(41))]
+                    cv.line(pts, col, 7, 0.3 * tz_a * la); cv.line(pts, col, 2.5, 0.95 * tz_a * la)
+                    continue
                 if t < r["t0"]: continue
                 u = eout((t - r["t0"]) / float(r.get("draw", 0.7)))
                 tx, ty = geo(*r["to"]); bend = r.get("bend", 0.25)
@@ -279,12 +296,12 @@ def run(S):
                         with LAY.role("map label"): _place(cv, r["label"], lx, ly, 40, lab_a)
             cv.circ(fx0, fy0, 9, GOLD, la); cv.circ(fx0, fy0, 16, None, 0, stroke=GOLD, lw=2.5)
         # ------------------------------------------------ rain dots
-        if RAIN and la > 0.01:
-            n = int(sv(RAIN["series"], yr) / RAIN["per"]); r_ = RAIN.get("r", 3.2)
+        for RN in (RAINS if la > 0.01 else []):
+            n = int(sv(RN["series"], yr) / RN["per"]); r_ = RN.get("r", 3.2); RP_ = RN["_pts"]
             c = cv.c; c.new_path()
-            for k in range(min(n, len(RP))):
-                x, y = geo(*RP[k]); c.new_sub_path(); c.arc(x, y, r_, 0, 2 * math.pi)
-            cv.col(RAIN.get("col", YEL), 0.9 * la); c.fill()
+            for k in range(min(n, len(RP_))):
+                x, y = geo(*RP_[k]); c.new_sub_path(); c.arc(x, y, r_, 0, 2 * math.pi)
+            cv.col(RN.get("col", YEL), 0.9 * la); c.fill()
         # ------------------------------------------------ dot items
         for d in DIT:
             if t < d["t0"] or la <= 0.01: continue
@@ -377,7 +394,7 @@ def run(S):
                             with LAY.role("bar label"): cv.text(r["label"], x0, y, fs, GOLD if (r.get("hl") or act) else WHITE, ra, align="l", maxw=lw_, minsz=36)
                             gx0, gx1 = x0 + lw_ + 10, x1 - vw_ - 10
                             cv.rrect(gx0, y - 11, gx1 - gx0, 22, 11, "#FFFFFF", 0.06 * ra)
-                            bw = (gx1 - gx0) * max(0.0, min(1.0, v / vmax))
+                            bw = (gx1 - gx0) * max(0.0, min(1.0, v / float(r.get("vmax") or vmax)))
                             if bw > 1: cv.rrect(gx0, y - 11, max(22, bw), 22, 11, GOLD if act else colr, 0.95 * ra)
                             if v > 0:
                                 with LAY.role("bar value"):
@@ -417,8 +434,8 @@ def run(S):
                 if hl: cv.rrect(bx0 + 14, y - rh / 2 + 6, bx1 - bx0 - 28, rh - 12, 16, GOLD, 0.12 * ra, stroke=GOLD, lw=2, sa=0.8 * ra)
                 lx = bx0 + 34
                 if r.get("flag"): WG.flag(cv, r["flag"], lx + 26, y, 52, ra); lx += 66
-                with LAY.role("compare label"): cv.text(r["label"], lx, y, 44, GOLD if hl else WHITE, ra, align="l", maxw=300 - (66 if r.get("flag") else 0), minsz=36)
-                gx0 = bx0 + 360; gx1 = bx1 - 150; v = float(r["value"]) * eout((t - r["_at"]) / 0.9)
+                with LAY.role("compare label"): cv.text(r["label"], lx, y, 44, GOLD if hl else WHITE, ra, align="l", maxw=c_.get("lab_w", 300) - (66 if r.get("flag") else 0), minsz=36)
+                gx0 = bx0 + c_.get("lab_w", 300) + 60; gx1 = bx1 - 150; v = float(r["value"]) * eout((t - r["_at"]) / 0.9)
                 if r.get("nodata"):
                     with LAY.role("compare value"):
                         cv.rrect(gx0, y - 22, 160, 44, 10, "#3A4A66", ra); cv.text("NO DATA", gx0 + 80, y, 36, "#D5DEEC", ra, bold=False, shadow=False, maxw=150, minsz=36)

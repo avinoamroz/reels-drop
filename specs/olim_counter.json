@@ -9,7 +9,7 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.06,
+  "tempo": 1.0,
   "gap": 0.12,
   "maxpause": 0.24,
   "lead": 0.0
@@ -160,8 +160,8 @@
   ],
   "panel_hide": [
    [
-    0,
-    "L0-0.4"
+    -1,
+    "L1-0.4"
    ]
   ],
   "label_x1": 460,
@@ -2241,6 +2241,10 @@
     32.0
    ],
    "inbound": true,
+   "teaser": [
+    0.1,
+    "L1-0.3"
+   ],
    "col": "#45A4DD",
    "items": [
     {
@@ -2371,8 +2375,8 @@
     ]
    },
    {
-    "at": "L7",
-    "until": "L7+2.6",
+    "at": "L7:Solomon",
+    "until": "L7e+0.2",
     "src": "photos/bh_solomon1.jpg",
     "credit": "T. Israeli, GPO",
     "focus": [
