@@ -2,11 +2,11 @@
  "id": "us_aid_share_gdp",
  "account": "noamroz__",
  "template": "live_counter",
- "hook": "US aid: *20%* of|Israel's economy.",
- "duration": 58.37,
+ "hook": "American aid: *20%* of|Israel's economy.",
+ "duration": 61.8,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -1.8
+  "lufs": -16.0,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/us_aid_share_gdp.mp4",
@@ -41,13 +41,13 @@
   }
  ],
  "transcript": {
-  "score": 0.947,
+  "score": 0.941,
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "U.S. aid: twenty percent of Israel's economy.",
-    "score": 0.625,
-    "flag": "MISS"
+    "line": "American aid: twenty percent of Israel's economy.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Many say America pays for Israel. Let's run the clock.",
@@ -91,7 +91,7 @@
    },
    {
     "line": "Then October seventh. In twenty twenty four, war aid: twelve and a half billion dollars. Two point three percent.",
-    "score": 0.789,
+    "score": 0.737,
     "flag": "MISS"
    },
    {
@@ -101,7 +101,7 @@
    },
    {
     "line": "The honest part: since World War Two, Israel got more U.S. aid than any other country. About three hundred billion dollars, adjusted for inflation.",
-    "score": 0.92,
+    "score": 0.8,
     "flag": "ok"
    },
    {
@@ -125,7 +125,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "USAID, 20% of Israel's economy. Many say America pays for Israel. Let's run the clock. 1970, about 1%. 1974, after the Yom Kippur War, 15. 1980, after peace with Egypt, 20. Then, the aid settles near 3 billion dollars a year. But the economy keeps growing. 1990, under 6%. 2000, under 3. 2023, under 1. Then October 7th. In 2024, War Aid, 12.5 billion dollars. 2.3%. 2025. Back to 0.6. The honest part, since World War II, Israel got more U.S. aid than any other country. About $300 billion adjusted for inflation. And most of it is military aid spent in America on American weapons. In my view, that's not a country living on aid. That's a partnership. Heard a claim about Israel? Comment debunk? Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. So next time someone says America pays Peace for Israel. Show them this.",
+  "heard": "American aid. 20% of Israel's economy. Many say America pays for Israel. Let's run the clock. 1970. About 1%. 1974. After the Yom Kippur War. 15. 1980. After peace with Egypt. 20. Then the aid settles near 3 billion dollars a year. But the economy keeps growing. 1990. Under 6%. 2000. Under 3. 2023. Under 1. Then October 7th. In 2024, war aid, $12.5 billion, 2.3% in 2025. Back to 0.6. The honest part? Since World War II, Israel got more USAID than any other country. About $300 billion adjusted for inflation. And most of it is military aid spent in America on American weapons. In my view, that's not a country living on aid. That's a partnership. Heard a claim about Israel? Comment debunk. Got an idea? Comment idea. Israeli facts, follow Noam Raz for more. So next time someone says America pays for Israel, show them this.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -138,11 +138,11 @@
   "igmask": "previews/us_aid_share_gdp_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 58.37,
+ "body_s": 61.8,
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -1.8
+  "lufs": -16.0,
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 205.4
+ "render_s": 218.6
 }
