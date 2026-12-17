@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*8 in 10* Jews|lived *here.*",
- "duration": 66.2,
+ "duration": 53.03,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -2.0
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/jews_world_1900_today.mp4",
@@ -37,11 +37,11 @@
    "label": "JVL; DellaPergola",
    "year": 2024,
    "at": "L6",
-   "until": "L12"
+   "until": "L11"
   }
  ],
  "transcript": {
-  "score": 0.956,
+  "score": 0.987,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -56,17 +56,17 @@
    },
    {
     "line": "Pogroms in the Russian Empire. Millions sail to America.",
-    "score": 0.889,
-    "flag": "ok"
-   },
-   {
-    "line": "Nineteen thirty-nine: sixteen and a half million Jews in the world.",
-    "score": 0.75,
+    "score": 0.778,
     "flag": "MISS"
    },
    {
-    "line": "Then Nazi Germany and its collaborators murder six million. Europe's Jews fall from nine and a half million to under four.",
-    "score": 0.857,
+    "line": "Nineteen thirty-nine: sixteen and a half million Jews.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Then Nazi Germany and its collaborators murder six million.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -75,7 +75,7 @@
     "flag": "ok"
    },
    {
-    "line": "In Arab countries, eight hundred and fifty thousand Jews. Within thirty years, almost all are gone. Most fled or were forced out.",
+    "line": "Arab countries had eight hundred and fifty thousand Jews. Within thirty years, almost all fled or were forced out.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -85,17 +85,12 @@
     "flag": "ok"
    },
    {
-    "line": "Today: about seven point two million Jews in Israel. Six point three million in America.",
+    "line": "Today: seven point two million in Israel. Six point three in America. One point three in Europe.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Europe: one point three million. Arab countries: a few thousand.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "In nineteen hundred, eight in ten lived in Europe. Today, almost half live in Israel.",
+    "line": "Eight in ten once lived in Europe. Today, almost half live in Israel.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -106,7 +101,7 @@
    },
    {
     "line": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
-    "score": 0.917,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -115,7 +110,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "8 in 10 Jews lived here in 1900. Today, it's under 1 in 10. Watch where they went. Pogroms in the Russian Empire. Millions sailed to America. 1939. 16.5 million Jews in the world. Then Nazi Germany and its collaborators murder 6 million. Europe's Jews fall from 9.5 million to under 4. 1948. Israel is born. Survivors arrive. In Arab countries, 850,000 Jews. Within 30 years, almost all are gone. Most fled or were forced out. 1990, the Soviet Union opens. About a million come to Israel. Today, about 7.2 million Jews in Israel. 6.3 million in America. Europe. 1.3 million. Arab countries. A few thousand. In 1900, 8 in 10 lived in Europe. Today, almost half live in Israel. In my view, Israel isn't a colony. It's where Jews went when much of the world pushed them out. Heard a claim about Israel? Comment dibong. Got an idea? Comment idea. If you love Israeli facts, follow Noam Raz for more. 8 in 10 Jews lived here in 1900.",
+  "heard": "8 in 10 Jews lived here, in 1900. Today, it's under 1 in 10. Watch where they went. Pogrom's in the Russian Empire. Millions sailed to America. 1939, 16 and a half million Jews. Then Nazi Germany and its collaborators murder 6 million. 1948, Israel is born. Survivors arrive. Arab countries had 850,000 Jews. Within 30 years, almost all fled or were forced out. 1990, the Soviet Union opens. About a million come to Israel. Today, 7.2 million in Israel, 6.3 in America, 1.3 in Europe, 8 in 10 once lived in Europe. Today, almost half live in Israel. In my view, Israel isn't a colony, it's where Jews went when much of the world pushed them out. Heard a claim about Israel? Comment, debunk. Got an idea? Comment, idea. If you love Israeli facts, follow Noam Roz for more. 8 in 10 Jews lived here in 1900.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -128,11 +123,11 @@
   "igmask": "previews/jews_world_1900_today_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 66.19,
+ "body_s": 53.03,
  "mix": {
   "lufs": -16.2,
-  "true_peak": -2.0
+  "true_peak": -1.7
  },
  "lint_warnings": [],
- "render_s": 222.9
+ "render_s": 181.5
 }
