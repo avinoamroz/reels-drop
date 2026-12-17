@@ -27,7 +27,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   lit        [{at, until, codes: [ISO3], flags: {ISO3: "TR"}}]  countries lit (cyan) or lifted with a flag (ISR + "IL")
   labels     [{at, until, text, lon, lat, dx, dy, size}]       place names (>= 40 px)
   facts      [{at, until, src, text, y}]           fact chip (tracked mono source + one or two lines, *x* yellow)
-  cards      [{at, until, kind: "debunk" | "follow"}]
+  cards      [{at, until, kind: "debunk" | "idea" | "follow"}]   one keyword per card, never both
   loop_at    anchor: the hook card and the finished map come back (circular ending)
   hook_full  true (default): frame 0 and the loop show the finished map (all dots, last year, final totals)
   lines[i].he   small Hebrew line under the subtitles while line i is spoken
@@ -316,13 +316,13 @@ def run(S):
             sc = max(0.05, back(seg(t, cd["t0"] - 0.1, cd["t0"] + 0.3, lambda u: u))) if t < cd["t0"] + 0.3 else 1.0
             c = cv.c; y = 930; c.save(); c.translate(CX, y); c.scale(sc, sc); c.translate(-CX, -y)
             with LAY.role("end card"):
-                if cd["kind"] == "debunk":
-                    cv.rrect(PX0, 640, PX1 - PX0, 580, 36, "#06122B", 0.94 * ca, stroke=GOLD, lw=3, sa=0.9 * ca)
-                    cv.text("Heard a claim about Israel?", CX, 720, 54, WHITE, ca, maxw=800)
-                    cv.text("Comment", CX, 800, 50, "#C9D6EA", ca, bold=False, maxw=800)
-                    cv.text("DEBUNK", CX, 890, 120, YEL, ca, maxw=800)
-                    cv.text("Got an idea? Comment", CX, 1010, 54, WHITE, ca, maxw=800)
-                    cv.text("IDEA", CX, 1110, 120, YEL, ca, maxw=800)
+                if cd["kind"] in ("debunk", "idea"):
+                    # ONE keyword only (Noam, 17 Dec 2026: never DEBUNK and IDEA together)
+                    q_, kw_ = ("Heard a claim about Israel?", "DEBUNK") if cd["kind"] == "debunk" else ("What should I check next?", "IDEA")
+                    cv.rrect(PX0, 700, PX1 - PX0, 420, 36, "#06122B", 0.94 * ca, stroke=GOLD, lw=3, sa=0.9 * ca)
+                    cv.text(q_, CX, 790, 56, WHITE, ca, maxw=800)
+                    cv.text("Comment", CX, 880, 50, "#C9D6EA", ca, bold=False, maxw=800)
+                    cv.text(kw_, CX, 990, 130, YEL, ca, maxw=800)
                 else:
                     cv.rrect(PX0 + 40, 780, PX1 - PX0 - 80, 300, 36, "#06122B", 0.94 * ca, stroke=SKY, lw=3, sa=0.9 * ca)
                     cv.text("Like Israel facts?", CX, 860, 62, WHITE, ca, maxw=740)
