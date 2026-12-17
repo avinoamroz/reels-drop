@@ -47,7 +47,7 @@
   }
  ],
  "transcript": {
-  "score": 0.921,
+  "score": 0.972,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -57,17 +57,17 @@
    },
    {
     "line": "The UN has two refugee agencies. UNHCR, for refugees everywhere. And UNRWA, only for Palestinian refugees.",
-    "score": 0.875,
+    "score": 0.938,
     "flag": "ok"
    },
    {
     "line": "Twenty seventeen. UNHCR protects seventy one million people. About fifty seven dollars each.",
-    "score": 0.846,
+    "score": 0.923,
     "flag": "ok"
    },
    {
     "line": "UNRWA: five point four million refugees. Two hundred forty three dollars each.",
-    "score": 0.833,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -77,17 +77,17 @@
    },
    {
     "line": "Twenty twenty four. UNHCR: one hundred thirty million people. Thirty eight dollars each.",
-    "score": 0.846,
+    "score": 0.923,
     "flag": "ok"
    },
    {
     "line": "UNRWA: six million. Two hundred thirteen dollars each.",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Why? UNRWA registers the descendants of the refugees of nineteen forty eight, generation after generation. And it doesn't resettle refugees.",
-    "score": 0.95,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -97,7 +97,7 @@
    },
    {
     "line": "The fair part: UNRWA runs schools and clinics, almost like a government. And counting only the thirty six million people UNHCR directly assisted, it's about one",
-    "score": 0.909,
+    "score": 0.939,
     "flag": "ok"
    },
    {
@@ -116,17 +116,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "5 times more money per refugee. Why? The UN has two refugee agencies. UNHDR for refugees everywhere. And UNWA only for Palestinian refugees. 2017. UNHDR protects 71 million people. About $57 each. UNWA. 5.4 million refugees. $243 each. Then the world's displaced keep growing. Syria. Ukraine. Sudan. 2024. UNHDR. 130 million people. $38 each. No, $6 million. $213 each. Why? UNRRA registers the descendants of the refugees of 1948, generation after generation. And it doesn't resettle refugees. UNHCR's job is to end refugee status, return home, integrate, or resettle. The fair part. And we'll run schools and clinics. Almost like a government. And counting only the 36 million people UNHCR directly assisted, it's about $135 each. Still less. In my view, a refugee is a refugee. Same rules for everyone. Heard a claim about Israel? comment debunk, got an idea, comment idea. If you love Israeli facts, follow Noam Raz for more. Next time someone asks why Palestinians are still refugees, ask this.",
+  "heard": "5 times more money per refugee. Why? The UN has 2 refugee agencies. UNHDR for refugees everywhere. And UNRWA only for Palestinian refugees. 2017. UNHDR protects 71 million people. About $57 each. UNRWA. 5.4 million refugees. $243 each. Then the world's displaced keep growing. Syria. Ukraine. Sudan. 2024. UNHDR. 130 million people. $38 each. No, $6 million. $213 dollars each. Why? UNRIA registers the descendants of the refugees of 1948, generation after generation. And it doesn't resettle refugees. UNHCR's job is to end refugee status, return home, integrate, or resettle. The fair part. And we'll run schools and clinics. Almost like a government. And counting only the 36 million people UNHCR directly assisted, it's about $135 dollars each. Still less. In my view, a refugee is a refugee. Same rules for everyone. Heard a claim about Israel? comment debunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Raz for more. Next time someone asks why Palestinians are still refugees, ask this.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 58.00 s: clock \"2024\" overlaps end card \"Follow @noamroz__\"",
-   "OVERLAP t 58.00 s: total \"5.6x\" overlaps end card \"Follow @noamroz__\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/aid_per_person_unrwa_vs_unhcr.layout.json",
   "igmask": "previews/aid_per_person_unrwa_vs_unhcr_igmask.jpg"
@@ -138,5 +135,5 @@
   "true_peak": -1.8
  },
  "lint_warnings": [],
- "render_s": 198.3
+ "render_s": 154.3
 }
