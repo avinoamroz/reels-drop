@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Michael?*",
- "duration": 35.17,
+ "duration": 32.97,
  "audio": {
-  "lufs": -16.4,
-  "true_peak": -2.2
+  "lufs": -16.2,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/name_michael_v3.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.965,
+  "score": 0.977,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
@@ -78,7 +78,7 @@
     "line": "מִיכָּאֵל.",
     "lang": "he",
     "nikud": true,
-    "heard": "מיכאל",
+    "heard": "מיכאל.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -111,16 +111,16 @@
     "misread": []
    },
    {
-    "line": "כָּ.",
+    "line": "כָּ!",
     "lang": "he",
     "nikud": true,
-    "heard": "עקה",
+    "heard": "קא",
     "score": 0.0,
     "flag": "MISS",
     "misread": [
      {
       "said": "כ",
-      "heard": "עקה"
+      "heard": "קא"
      }
     ]
    },
@@ -128,7 +128,7 @@
     "line": "Like.",
     "lang": "en",
     "nikud": null,
-    "heard": "Like",
+    "heard": "Like.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -178,21 +178,16 @@
     "line": "Then it travelled the world.",
     "lang": "en",
     "nikud": null,
-    "heard": "then it traveled the world.",
-    "score": 0.8,
+    "heard": "Then it travelled the world.",
+    "score": 1.0,
     "flag": "ok",
-    "misread": [
-     {
-      "said": "travelled",
-      "heard": "traveled"
-     }
-    ]
+    "misread": []
    },
    {
     "line": "Spain. France. Russia. Sweden. Italy. Romania. Poland. Georgia. New Zealand. Greece. The Arab world.",
     "lang": "en",
     "nikud": null,
-    "heard": "Spain, France, Russia, Sweden, Italy, Romania, Poland, Georgia, New Zealand, Greece, the Arab world.",
+    "heard": "Spain. France. Russia. Sweden. Italy. Romania. Poland. Georgia. New Zealand. Greece. The Arab World.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -228,7 +223,7 @@
     "line": "So, tell me:",
     "lang": "en",
     "nikud": null,
-    "heard": "So, tell me.",
+    "heard": "So tell me.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -237,18 +232,13 @@
   "misread": [
    {
     "said": "כ",
-    "heard": "עקה",
+    "heard": "קא",
     "line": 6
    },
    {
     "said": "el",
     "heard": "l",
     "line": 8
-   },
-   {
-    "said": "travelled",
-    "heard": "traveled",
-    "line": 12
    }
   ],
   "expected": "spec lines, each heard in its own language"
@@ -264,8 +254,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.4,
-  "true_peak": -2.2
+  "lufs": -16.2,
+  "true_peak": -1.9
  },
  "photos": [
   {
@@ -284,5 +274,5 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 114.7
+ "render_s": 112.3
 }
