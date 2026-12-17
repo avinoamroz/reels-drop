@@ -1,0 +1,561 @@
+{
+ "id": "water_desal_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*60%* desert.|Where's the *water* from?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.12,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Sixty percent": "60%",
+  "sixty percent": "60%",
+  "Two thousand four": "2004",
+  "Twenty oh five": "2005",
+  "Twenty oh nine": "2009",
+  "Twenty thirteen": "2013",
+  "Twenty fifteen": "2015",
+  "Twenty twenty-five": "2025",
+  "Sorek Two": "Sorek 2",
+  "Two hundred million": "200 million",
+  "eight hundred million": "800 million",
+  "seventy to eighty percent": "70 to 80%",
+  "ninety percent": "90%",
+  "five to twelve percent": "5 to 12%",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Sixty percent desert. So where does Israel get its water?",
+   "gap": 0.15
+  },
+  {
+   "say": "From the sea. Israel turned the Mediterranean into drinking water."
+  },
+  {
+   "say": "Two thousand four: no big seawater plants yet."
+  },
+  {
+   "say": "Twenty oh five: Palmachim and Ashkelon open."
+  },
+  {
+   "say": "Twenty oh nine: Hadera."
+  },
+  {
+   "say": "Twenty thirteen: Sorek, one of the biggest in the world."
+  },
+  {
+   "say": "Twenty fifteen: Ashdod."
+  },
+  {
+   "say": "Twenty twenty-five: Sorek Two. Two hundred million cubic meters a year, on its own."
+  },
+  {
+   "say": "Today: almost eight hundred million cubic meters a year. Seventy to eighty percent of the drinking water."
+  },
+  {
+   "say": "And the sewage? Nearly ninety percent is cleaned and reused, on farms."
+  },
+  {
+   "say": "Greece, Italy and Spain reuse five to twelve percent. Only Cyprus is in the same league."
+  },
+  {
+   "say": "In my view, that's how a desert country beats drought: it builds."
+  },
+  {
+   "say": "Sixty percent desert. And the water comes from the sea."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment debunk. Got an idea? Comment idea.",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So: sixty percent desert. Where does Israel get its water?"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "WATER",
+   "year": 2026
+  },
+  "title": {
+   "text": "From the *sea* to the *tap*",
+   "at": "L1"
+  },
+  "cam0": [
+   35.0,
+   31.42,
+   6.9,
+   890,
+   272
+  ],
+  "cams": [
+   {
+    "at": "L3",
+    "view": [
+     34.74,
+     31.95,
+     2.3,
+     880,
+     262
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L8",
+    "view": [
+     35.0,
+     31.42,
+     6.9,
+     890,
+     272
+    ],
+    "dur": 1.4
+   }
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 2004
+    },
+    {
+     "at": "L2",
+     "year": 2004
+    },
+    {
+     "at": "L3",
+     "year": 2005
+    },
+    {
+     "at": "L4",
+     "year": 2009
+    },
+    {
+     "at": "L5",
+     "year": 2013
+    },
+    {
+     "at": "L6",
+     "year": 2015
+    },
+    {
+     "at": "L7",
+     "year": 2025
+    },
+    {
+     "at": "L8",
+     "year": 2026
+    }
+   ],
+   "y": 600,
+   "size": 110
+  },
+  "series": {
+   "cap": [
+    [
+     2004,
+     0
+    ],
+    [
+     2005,
+     210
+    ],
+    [
+     2009,
+     210
+    ],
+    [
+     2009.9,
+     337
+    ],
+    [
+     2013,
+     337
+    ],
+    [
+     2013.6,
+     487
+    ],
+    [
+     2015,
+     487
+    ],
+    [
+     2015.6,
+     587
+    ],
+    [
+     2025,
+     587
+    ],
+    [
+     2025.5,
+     787
+    ],
+    [
+     2026,
+     787
+    ]
+   ],
+   "landf": [
+    [
+     2004,
+     0.0
+    ],
+    [
+     2005,
+     0.267
+    ],
+    [
+     2009,
+     0.267
+    ],
+    [
+     2009.9,
+     0.428
+    ],
+    [
+     2013,
+     0.428
+    ],
+    [
+     2013.6,
+     0.619
+    ],
+    [
+     2015,
+     0.619
+    ],
+    [
+     2015.6,
+     0.746
+    ],
+    [
+     2025,
+     0.746
+    ],
+    [
+     2025.5,
+     1.0
+    ],
+    [
+     2026,
+     1.0
+    ]
+   ]
+  },
+  "land": {
+   "series": "landf",
+   "from": "#8C6B3E",
+   "to": "#2E86C1"
+  },
+  "total": {
+   "series": "cap",
+   "label": "FROM THE SEA|MILLION M³ A YEAR",
+   "y": 800,
+   "size": 96
+  },
+  "bars": {
+   "style": "inline",
+   "title": "PLANT CAPACITY",
+   "x0": 520,
+   "x1": 900,
+   "y0": 985,
+   "rowh": 46,
+   "fs": 36,
+   "lab_w": 170,
+   "val_w": 70,
+   "fmt": "int",
+   "rows": [
+    {
+     "label": "Palmachim",
+     "value": 90,
+     "year": 2005
+    },
+    {
+     "label": "Ashkelon",
+     "value": 120,
+     "year": 2005
+    },
+    {
+     "label": "Hadera",
+     "value": 127,
+     "year": 2009
+    },
+    {
+     "label": "Sorek",
+     "value": 150,
+     "year": 2013
+    },
+    {
+     "label": "Ashdod",
+     "value": 100,
+     "year": 2015
+    },
+    {
+     "label": "Sorek 2",
+     "value": 200,
+     "year": 2025
+    }
+   ]
+  },
+  "dots": {
+   "items": [
+    {
+     "year": 2005,
+     "lon": 34.7,
+     "lat": 31.93,
+     "n": 1,
+     "r": 9,
+     "col": "#7FE3FF",
+     "label": "Palmachim",
+     "ls": 2.4,
+     "ldx": -20,
+     "ldy": -48
+    },
+    {
+     "year": 2005,
+     "lon": 34.54,
+     "lat": 31.66,
+     "n": 1,
+     "r": 9,
+     "col": "#7FE3FF",
+     "label": "Ashkelon",
+     "ls": 2.4,
+     "ldx": -10,
+     "ldy": 50
+    },
+    {
+     "year": 2009,
+     "lon": 34.88,
+     "lat": 32.47,
+     "n": 1,
+     "r": 9,
+     "col": "#7FE3FF",
+     "label": "Hadera",
+     "ls": 2.4,
+     "ldy": -48
+    },
+    {
+     "year": 2013,
+     "lon": 34.72,
+     "lat": 31.96,
+     "n": 1,
+     "r": 11,
+     "col": "#7FE3FF",
+     "label": "Sorek",
+     "ls": 2.4,
+     "ldx": 40,
+     "ldy": -48
+    },
+    {
+     "year": 2015,
+     "lon": 34.64,
+     "lat": 31.83,
+     "n": 1,
+     "r": 9,
+     "col": "#7FE3FF",
+     "label": "Ashdod",
+     "ls": 2.4,
+     "ldx": -20,
+     "ldy": 48
+    },
+    {
+     "year": 2025,
+     "lon": 34.715,
+     "lat": 31.945,
+     "n": 1,
+     "r": 13,
+     "col": "#FFD23F",
+     "label": "Sorek 2",
+     "ls": 2.6,
+     "ldx": 40,
+     "ldy": 50
+    }
+   ]
+  },
+  "label_x1": 480,
+  "captions": [
+   {
+    "at": "L2",
+    "text": "2004: no sea plants yet"
+   },
+   {
+    "at": "L3",
+    "text": "The plants open"
+   },
+   {
+    "at": "L8",
+    "text": "70 to 80% of drinking water"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "text": "From the sea"
+   }
+  ],
+  "photos": [
+   {
+    "at": "L5:sorek",
+    "until": "L6-0.1",
+    "src": "photos/gmw_desal.jpg",
+    "credit": "M. Neyman, CC BY-SA",
+    "box": [
+     60,
+     560,
+     480,
+     900
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.1",
+    "src": "photos/mw_drip.jpg",
+    "credit": "Drip irrigation. Juandev, CC BY-SA 3.0",
+    "box": [
+     60,
+     560,
+     920,
+     1000
+    ]
+   }
+  ],
+  "compare": [
+   {
+    "at": "L10",
+    "until": "L11",
+    "title": "Wastewater *reused*",
+    "box": [
+     60,
+     560,
+     920,
+     1060
+    ],
+    "vmax": 100,
+    "rows": [
+     {
+      "label": "Israel",
+      "flag": "IL",
+      "value": 88,
+      "txt": "~90%",
+      "hl": true
+     },
+     {
+      "label": "Cyprus",
+      "flag": "CY",
+      "value": 90,
+      "txt": "90%+"
+     },
+     {
+      "label": "Malta",
+      "flag": "MT",
+      "value": 60,
+      "txt": "60%"
+     },
+     {
+      "label": "Spain, Italy, Greece",
+      "value": 12,
+      "txt": "5 to 12%"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "y": 640,
+    "src": "IN MY VIEW",
+    "text": "Beat drought: *build.*"
+   }
+  ],
+  "panel_hide": [
+   [
+    0,
+    "L1"
+   ],
+   [
+    "L9",
+    "L12+0.4"
+   ]
+  ],
+  "cards": [
+   {
+    "at": "L13",
+    "until": "L14",
+    "kind": "debunk"
+   },
+   {
+    "at": "L14",
+    "until": "L15",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L15",
+  "hook_y": 780,
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "KKL-JNF: the Negev is 60% of Israel",
+   "year": 2026,
+   "at": 0.0,
+   "until": "L2"
+  },
+  {
+   "label": "Israel Water Authority; IDE",
+   "year": 2025,
+   "at": "L2",
+   "until": "L8"
+  },
+  {
+   "label": "Times of Israel (Water Authority), 2026",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "US EPA, Lessons from Israel's water reuse",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "European Commission via WaterWorld",
+   "year": 2016,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "caption_en": "Send this to the next person who asks.\n\n60% desert. So where does Israel get its water? From the sea.\n\n2005: Palmachim and Ashkelon open. 2009: Hadera. 2013: Sorek, one of the biggest in the world. 2015: Ashdod. 2025: Sorek 2, 200 million cubic meters a year on its own.\nToday: almost 800 million cubic meters a year. With the Sea of Galilee, that covers 70 to 80% of Israel's drinking water.\nThe sewage: nearly 90% is treated and reused on farms. Greece, Italy and Spain: 5 to 12%. Only Cyprus is in the same league.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nIn my view, that's how a desert country beats drought: it builds.\nPlant capacities are today's (some started smaller and grew). Reuse figures come from different years and methods.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n60% מדבר. אז מאיפה המים של ישראל? מהים. 2005: פלמחים ואשקלון. 2009: חדרה. 2013: שורק. 2015: אשדוד. 2025: שורק 2, לבדו 200 מיליון קוב בשנה. היום כמעט 800 מיליון קוב בשנה, ויחד עם הכנרת 70 עד 80 אחוז ממי השתייה. וגם: כמעט 90 אחוז מהביוב מטוהר וחוזר לחקלאות.\n\nלדעתי, ככה מדינה מדברית מנצחת בצורת: בונים.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#water",
+  "#innovation"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/mw_negev.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "60% desert. Where's the water from?",
+  "line2": "FROM THE SEA",
+  "sub": "6 PLANTS · 2005 TO 2025 · WATER AUTHORITY",
+  "credit": "Makhtesh Ramon. Godot13, CC BY-SA 4.0"
+ }
+}
