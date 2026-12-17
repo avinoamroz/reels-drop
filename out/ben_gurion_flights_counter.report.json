@@ -1,0 +1,151 @@
+{
+ "id": "ben_gurion_flights_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*Isolated?* 19 million passengers say no.",
+ "duration": 51.67,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/ben_gurion_flights_counter.mp4",
+  "cover": "covers/ben_gurion_flights_counter_cover.jpg",
+  "preview": "previews/ben_gurion_flights_counter_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/ben_gurion_flights_counter_0.jpg",
+  "1": "out/frames/ben_gurion_flights_counter_1.jpg",
+  "3": "out/frames/ben_gurion_flights_counter_3.jpg",
+  "last": "out/frames/ben_gurion_flights_counter_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nIsolated? 19 million passengers say no. In 2025, 19,160,160 passengers passed through Ben Gurion Airport (Israel Airports Authority).\n\n1. 1948: about 40,000 passengers pass through Lod airport. 1950: about 117,000.\n2. 1999: 8.9 million. 2019: a record 24.8 million.\n3. 2020, Covid: 4.5 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. After October 7, 2023 and the wars that followed, many foreign airlines stopped flying to Israel for months. 2024: 14.5 million.\n5. 2025: back to 19.2 million, up 33% on 2024, even with the June 2025 war with Iran.\n6. Top countries in 2025: Greece 2.29 million passengers, the United States 1.65 million, the United Arab Emirates 1.53 million.\n7. Before the Abraham Accords in 2020 there were no direct flights to Dubai. In 2025: 1,119,786 passengers, the airport's number 2 city after Athens.\n\nIn my view, that's not isolation.\n\nRoutes on the map: a sample of 2025 destinations, not a full list.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nמבודדים? 19 מיליון נוסעים אומרים שלא. ב־2025 עברו בנתב\"ג 19,160,160 נוסעים (רשות שדות התעופה). 1948: כ־40,000 נוסעים בשדה התעופה לוד. 1950: כ־117,000. 2019: שיא של 24.8 מיליון. 2020, קורונה: 4.5 מיליון. אחרי 7 באוקטובר והמלחמות, חברות זרות רבות הפסיקו לטוס. 2025: חזרה ל־19.2 מיליון. המדינות המובילות: יוון, ארצות הברית ואיחוד האמירויות. לפני הסכמי אברהם ב־2020 לא היו טיסות ישירות לדובאי, וב־2025: 1,119,786 נוסעים.\n\nלדעתי, זה לא בידוד.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#travel",
+  "#BenGurionAirport"
+ ],
+ "sources": [
+  {
+   "label": "Ben Gurion: Israel Airports Authority",
+   "year": 2025,
+   "at": "L0",
+   "until": "L1"
+  },
+  {
+   "label": "1948: Israel Airports Authority",
+   "year": 2025,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Israel at 70: Israel CBS",
+   "year": 2018,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Ben Gurion: Israel Airports Authority",
+   "year": 2025,
+   "at": "L3",
+   "until": "L9"
+  },
+  {
+   "label": "IAA annual report",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.951,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Isolated? Nineteen million passengers say no.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen forty-eight: about forty thousand passengers pass through Lod.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen fifty: a hundred and seventeen thousand.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Fifty years later: almost nine million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty nineteen: a record. Almost twenty-five million.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Then Covid: down to four and a half million.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Then October seventh, and war. Many foreign airlines stop flying.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty twenty-five: back to over nineteen million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The top countries: Greece, the United States, and the United Arab Emirates.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Before twenty twenty, there were no direct flights to Dubai. Now: over a million passengers a year.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In my view, that's not isolation. Isolated? Nineteen million passengers say no.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Isolated? Nineteen million passengers say no.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Isolated? 19 million passengers say no. 1948. About 40,000 passengers pass through LOD. 1950. 117,000. 50 years later. Almost 9 million. 2019. Erect. Almost 25 million. Then COVID. Down to 4.5 million. Then October 7th and war. Many foreign airlines stop flying. 2025. Back to over 19 million. The top countries. Greece, the United States, and the United Arab Emirates. Before 2020, there were no direct flights to Dubai. Now, over a million passengers a year. In my view, that's not isolation. Isolated, 19 million passengers say no. Heard a claim about Israel? Comment dibunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. Isolated, 19 million passengers say no.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/ben_gurion_flights_counter.layout.json",
+  "igmask": "previews/ben_gurion_flights_counter_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 51.67,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 242.2
+}
