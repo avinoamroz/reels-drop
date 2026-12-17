@@ -9,7 +9,7 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.08,
+  "tempo": 1.1,
   "gap": 0.12,
   "maxpause": 0.24,
   "lead": 0.0
@@ -26,8 +26,8 @@
   "eight hundred and fifty thousand": "850,000",
   "Nineteen ninety": "1990",
   "seven point two million": "7.2 million",
-  "Six point three million": "6.3 million",
-  "one point three million": "1.3 million",
+  "Six point three": "6.3",
+  "One point three": "1.3",
   "one in ten": "1 in 10",
   "Comment debunk": "Comment DEBUNK",
   "Comment idea": "Comment IDEA"
@@ -44,28 +44,25 @@
    "say": "Pogroms in the Russian Empire. Millions sail to America."
   },
   {
-   "say": "Nineteen thirty-nine: sixteen and a half million Jews in the world."
+   "say": "Nineteen thirty-nine: sixteen and a half million Jews."
   },
   {
-   "say": "Then Nazi Germany and its collaborators murder six million. Europe's Jews fall from nine and a half million to under four."
+   "say": "Then Nazi Germany and its collaborators murder six million."
   },
   {
    "say": "Nineteen forty-eight: Israel is born. Survivors arrive."
   },
   {
-   "say": "In Arab countries, eight hundred and fifty thousand Jews. Within thirty years, almost all are gone. Most fled or were forced out."
+   "say": "Arab countries had eight hundred and fifty thousand Jews. Within thirty years, almost all fled or were forced out."
   },
   {
    "say": "Nineteen ninety: the Soviet Union opens. About a million come to Israel."
   },
   {
-   "say": "Today: about seven point two million Jews in Israel. Six point three million in America."
+   "say": "Today: seven point two million in Israel. Six point three in America. One point three in Europe."
   },
   {
-   "say": "Europe: one point three million. Arab countries: a few thousand."
-  },
-  {
-   "say": "In nineteen hundred, eight in ten lived in Europe. Today, almost half live in Israel."
+   "say": "Eight in ten once lived in Europe. Today, almost half live in Israel."
   },
   {
    "say": "In my view, Israel isn't a colony. It's where Jews went when much of the world pushed them out."
@@ -165,7 +162,7 @@
      "year": 1939
     },
     {
-     "at": "L4:nazi",
+     "at": "L4",
      "year": 1939
     },
     {
@@ -185,7 +182,7 @@
      "year": 1948
     },
     {
-     "at": "L6:gone",
+     "at": "L6:forced",
      "year": 1978
     },
     {
@@ -656,7 +653,7 @@
     ]
    },
    {
-    "at": "L6:most",
+    "at": "L6:almost",
     "until": "L7",
     "src": "photos/bh_magicplane.jpg",
     "credit": "Yemen to Israel, 1949, Fritz Cohen, PD",
@@ -699,23 +696,23 @@
    },
    {
     "at": "L8",
-    "until": "L12",
+    "until": "L11",
     "text": "Today: almost half in Israel"
    }
   ],
   "cards": [
    {
-    "at": "L12",
-    "until": "L13",
+    "at": "L11",
+    "until": "L12",
     "kind": "debunk"
    },
    {
-    "at": "L13",
-    "until": "L14",
+    "at": "L12",
+    "until": "L13",
     "kind": "follow"
    }
   ],
-  "loop_at": "L14",
+  "loop_at": "L13",
   "hook_y": 1120,
   "tail": 0.35
  },
@@ -730,7 +727,7 @@
    "label": "JVL; DellaPergola",
    "year": 2024,
    "at": "L6",
-   "until": "L12"
+   "until": "L11"
   }
  ],
  "hashtags": [
