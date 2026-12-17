@@ -1,0 +1,736 @@
+{
+ "id": "ben_gurion_flights_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*Isolated?* 19 million passengers say no.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.0,
+  "gap": 0.12,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Nineteen million": "19 million",
+  "Nineteen forty-eight": "1948",
+  "about forty thousand": "about 40,000",
+  "Nineteen fifty": "1950",
+  "a hundred and seventeen thousand": "117,000",
+  "Fifty years later": "50 years later",
+  "almost nine million": "almost 9 million",
+  "Twenty nineteen": "2019",
+  "almost twenty-five million": "almost 25 million",
+  "four and a half million": "4.5 million",
+  "Twenty twenty-five": "2025",
+  "over nineteen million": "over 19 million",
+  "October seventh": "October 7",
+  "twenty twenty": "2020",
+  "over a million": "over a million",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Isolated? Nineteen million passengers say no.",
+   "gap": 0.15
+  },
+  {
+   "say": "Nineteen forty-eight: about forty thousand passengers pass through Lod."
+  },
+  {
+   "say": "Nineteen fifty: a hundred and seventeen thousand."
+  },
+  {
+   "say": "Fifty years later: almost nine million."
+  },
+  {
+   "say": "Twenty nineteen: a record. Almost twenty-five million."
+  },
+  {
+   "say": "Then Covid: down to four and a half million."
+  },
+  {
+   "say": "Then October seventh, and war. Many foreign airlines stop flying."
+  },
+  {
+   "say": "Twenty twenty-five: back to over nineteen million."
+  },
+  {
+   "say": "The top countries: Greece, the United States, and the United Arab Emirates."
+  },
+  {
+   "say": "Before twenty twenty, there were no direct flights to Dubai. Now: over a million passengers a year."
+  },
+  {
+   "say": "In my view, that's not isolation. Isolated? Nineteen million passengers say no."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Isolated? Nineteen million passengers say no."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ben Gurion: Israel Airports Authority",
+   "year": 2025,
+   "at": "L0",
+   "until": "L1"
+  },
+  {
+   "label": "1948: Israel Airports Authority",
+   "year": 2025,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Israel at 70: Israel CBS",
+   "year": 2018,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Ben Gurion: Israel Airports Authority",
+   "year": 2025,
+   "at": "L3",
+   "until": "L9"
+  },
+  {
+   "label": "IAA annual report",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "FLIGHTS",
+   "year": 2026
+  },
+  "title": {
+   "text": "Ben Gurion *Airport*"
+  },
+  "cam0": [
+   35.0,
+   36.0,
+   95,
+   900,
+   300
+  ],
+  "cams": [
+   {
+    "at": "L1",
+    "view": [
+     35.0,
+     33.0,
+     40,
+     900,
+     290
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L7",
+    "view": [
+     30.0,
+     36.0,
+     110,
+     900,
+     300
+    ],
+    "dur": 1.8
+   },
+   {
+    "at": "L9",
+    "view": [
+     45.0,
+     29.0,
+     45,
+     900,
+     270
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L10",
+    "view": [
+     30.0,
+     36.0,
+     110,
+     900,
+     300
+    ],
+    "dur": 1.6
+   }
+  ],
+  "panel": [
+   480,
+   480,
+   920,
+   1262
+  ],
+  "panel_hide": [
+   [
+    -1,
+    "L1-0.4"
+   ],
+   [
+    "L3+0.1",
+    "L3e-0.2"
+   ],
+   [
+    "L9-0.1",
+    "L10-0.2"
+   ]
+  ],
+  "label_x1": 460,
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1948
+    },
+    {
+     "at": "L1",
+     "year": 1948
+    },
+    {
+     "at": "L2",
+     "year": 1948.2
+    },
+    {
+     "at": "L2e",
+     "year": 1950.6
+    },
+    {
+     "at": "L3+0.2",
+     "year": 1950.6
+    },
+    {
+     "at": "L3e-0.3",
+     "year": 1999.6
+    },
+    {
+     "at": "L4",
+     "year": 1999.6
+    },
+    {
+     "at": "L4e",
+     "year": 2019.6
+    },
+    {
+     "at": "L5",
+     "year": 2019.6
+    },
+    {
+     "at": "L5e",
+     "year": 2020.6
+    },
+    {
+     "at": "L6",
+     "year": 2020.6
+    },
+    {
+     "at": "L6e",
+     "year": 2024.6
+    },
+    {
+     "at": "L7",
+     "year": 2024.6
+    },
+    {
+     "at": "L7e",
+     "year": 2025.6
+    }
+   ],
+   "y": 572,
+   "size": 96
+  },
+  "series": {
+   "pax": [
+    [
+     1948.0,
+     40000
+    ],
+    [
+     1950.0,
+     117000
+    ],
+    [
+     1950.6,
+     117000
+    ],
+    [
+     1999.6,
+     8916436
+    ],
+    [
+     2000.6,
+     9879470
+    ],
+    [
+     2001.6,
+     8349657
+    ],
+    [
+     2002.6,
+     7308977
+    ],
+    [
+     2003.6,
+     7392026
+    ],
+    [
+     2004.6,
+     8051895
+    ],
+    [
+     2005.6,
+     8917421
+    ],
+    [
+     2006.6,
+     9221558
+    ],
+    [
+     2007.6,
+     10526562
+    ],
+    [
+     2008.6,
+     11550433
+    ],
+    [
+     2009.6,
+     10925970
+    ],
+    [
+     2010.6,
+     12160339
+    ],
+    [
+     2011.6,
+     12978605
+    ],
+    [
+     2012.6,
+     13133992
+    ],
+    [
+     2013.6,
+     14227612
+    ],
+    [
+     2014.6,
+     14925369
+    ],
+    [
+     2015.6,
+     16299406
+    ],
+    [
+     2016.6,
+     17936810
+    ],
+    [
+     2017.6,
+     20781226
+    ],
+    [
+     2018.6,
+     22949676
+    ],
+    [
+     2019.6,
+     24821767
+    ],
+    [
+     2020.6,
+     4457439
+    ],
+    [
+     2021.6,
+     6719901
+    ],
+    [
+     2022.6,
+     20008532
+    ],
+    [
+     2023.6,
+     21882716
+    ],
+    [
+     2024.6,
+     14532427
+    ],
+    [
+     2025.6,
+     19160160
+    ]
+   ]
+  },
+  "total": {
+   "series": "pax",
+   "label": "PASSENGERS|THAT YEAR",
+   "y": 742,
+   "size": 72
+  },
+  "bars": {
+   "style": "inline",
+   "title": "PASSENGERS",
+   "x0": 500,
+   "x1": 900,
+   "y0": 870,
+   "rowh": 46,
+   "fs": 38,
+   "lab_w": 100,
+   "val_w": 120,
+   "fmt": "auto",
+   "vmax": 25000000,
+   "rows": [
+    {
+     "label": "1948",
+     "value": 40000,
+     "year": 1948,
+     "fmt": "k"
+    },
+    {
+     "label": "1950",
+     "value": 117000,
+     "year": 1950.5,
+     "fmt": "k"
+    },
+    {
+     "label": "1999",
+     "value": 8916436,
+     "year": 1999.6,
+     "fmt": "M1"
+    },
+    {
+     "label": "2019",
+     "value": 24821767,
+     "year": 2019.6,
+     "fmt": "M1",
+     "hl": true
+    },
+    {
+     "label": "2020",
+     "value": 4457439,
+     "year": 2020.6,
+     "fmt": "M1"
+    },
+    {
+     "label": "2024",
+     "value": 14532427,
+     "year": 2024.6,
+     "fmt": "M1"
+    },
+    {
+     "label": "2025",
+     "value": 19160160,
+     "year": 2025.6,
+     "fmt": "M1",
+     "hl": true
+    }
+   ]
+  },
+  "routes": {
+   "from": [
+    34.89,
+    32.0
+   ],
+   "col": "#45A4DD",
+   "teaser": [
+    0.1,
+    "L1-0.3"
+   ],
+   "items": [
+    {
+     "at": "L7+0.00",
+     "to": [
+      23.73,
+      37.98
+     ]
+    },
+    {
+     "at": "L7+0.12",
+     "to": [
+      33.62,
+      34.92
+     ]
+    },
+    {
+     "at": "L7+0.36",
+     "to": [
+      -74.0,
+      40.7
+     ]
+    },
+    {
+     "at": "L7+0.48",
+     "to": [
+      -0.12,
+      51.5
+     ]
+    },
+    {
+     "at": "L7+0.60",
+     "to": [
+      2.35,
+      48.85
+     ]
+    },
+    {
+     "at": "L7+0.72",
+     "to": [
+      12.5,
+      41.9
+     ]
+    },
+    {
+     "at": "L7+0.84",
+     "to": [
+      19.04,
+      47.5
+     ]
+    },
+    {
+     "at": "L7+0.96",
+     "to": [
+      100.5,
+      13.75
+     ]
+    },
+    {
+     "at": "L7+1.08",
+     "to": [
+      54.37,
+      24.45
+     ]
+    },
+    {
+     "at": "L7+1.20",
+     "to": [
+      -8.0,
+      31.63
+     ]
+    },
+    {
+     "at": "L7+1.32",
+     "to": [
+      13.4,
+      52.52
+     ]
+    },
+    {
+     "at": "L7+1.44",
+     "to": [
+      -3.7,
+      40.42
+     ]
+    },
+    {
+     "at": "L7+1.56",
+     "to": [
+      16.37,
+      48.2
+     ]
+    },
+    {
+     "at": "L7+1.68",
+     "to": [
+      26.1,
+      44.43
+     ]
+    },
+    {
+     "at": "L7+1.80",
+     "to": [
+      14.42,
+      50.08
+     ]
+    },
+    {
+     "at": "L7+1.92",
+     "to": [
+      31.24,
+      30.04
+     ]
+    },
+    {
+     "at": "L7+2.04",
+     "to": [
+      77.2,
+      28.6
+     ]
+    },
+    {
+     "at": "L7+2.16",
+     "to": [
+      44.8,
+      41.7
+     ]
+    },
+    {
+     "at": "L7+2.28",
+     "to": [
+      8.54,
+      47.37
+     ]
+    },
+    {
+     "at": "L9",
+     "to": [
+      55.27,
+      25.2
+     ],
+     "label": "Dubai",
+     "ls": 3.0,
+     "ldy": 50
+    }
+   ]
+  },
+  "compare": [
+   {
+    "at": "L8",
+    "until": "L9",
+    "title": "Top countries, *2025*",
+    "box": [
+     60,
+     560,
+     920,
+     1000
+    ],
+    "lab_w": 300,
+    "rows": [
+     {
+      "label": "Greece",
+      "flag": "GR",
+      "value": 2285326,
+      "txt": "2.29M"
+     },
+     {
+      "label": "USA",
+      "flag": "US",
+      "value": 1652277,
+      "txt": "1.65M"
+     },
+     {
+      "label": "UAE",
+      "flag": "AE",
+      "value": 1527770,
+      "txt": "1.53M",
+      "hl": true
+     }
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L9",
+    "until": "L10-0.6",
+    "src": "IAA 2025 · ABRAHAM ACCORDS 2020",
+    "text": "Dubai: *1,119,786* passengers",
+    "y": 570
+   }
+  ],
+  "photos": [
+   {
+    "at": "L1",
+    "until": "L2e",
+    "src": "photos/bh_magicplane.jpg",
+    "credit": "Lydda 1949, F. Cohen",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "box": [
+     60,
+     600,
+     460,
+     980
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "at": "L1",
+    "text": "1948: Lod airport"
+   },
+   {
+    "at": "L3",
+    "text": "50 years later"
+   },
+   {
+    "at": "L4",
+    "text": "2019: record"
+   },
+   {
+    "at": "L5",
+    "text": "2020: Covid"
+   },
+   {
+    "at": "L6",
+    "text": "2023 to 2025: war"
+   },
+   {
+    "at": "L7",
+    "text": "2025: 19.2 million"
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "text": "Since 2020: Dubai"
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "text": "Not isolated"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "kind": "debunk"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L13",
+  "hook_y": 780,
+  "tail": 0.35
+ },
+ "hashtags": [
+  "#Israel",
+  "#travel",
+  "#BenGurionAirport"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/sdm_bgu.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Isolated?",
+  "line2": "19 MILLION FLEW",
+  "sub": "BEN GURION AIRPORT · 2025 · IAA",
+  "credit": "Ben Gurion Airport. McKaby, CC BY-SA 4.0"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nIsolated? 19 million passengers say no. In 2025, 19,160,160 passengers passed through Ben Gurion Airport (Israel Airports Authority).\n\n1. 1948: about 40,000 passengers pass through Lod airport. 1950: about 117,000.\n2. 1999: 8.9 million. 2019: a record 24.8 million.\n3. 2020, Covid: 4.5 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. After October 7, 2023 and the wars that followed, many foreign airlines stopped flying to Israel for months. 2024: 14.5 million.\n5. 2025: back to 19.2 million, up 33% on 2024, even with the June 2025 war with Iran.\n6. Top countries in 2025: Greece 2.29 million passengers, the United States 1.65 million, the United Arab Emirates 1.53 million.\n7. Before the Abraham Accords in 2020 there were no direct flights to Dubai. In 2025: 1,119,786 passengers, the airport's number 2 city after Athens.\n\nIn my view, that's not isolation.\n\nRoutes on the map: a sample of 2025 destinations, not a full list.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nמבודדים? 19 מיליון נוסעים אומרים שלא. ב־2025 עברו בנתב\"ג 19,160,160 נוסעים (רשות שדות התעופה). 1948: כ־40,000 נוסעים בשדה התעופה לוד. 1950: כ־117,000. 2019: שיא של 24.8 מיליון. 2020, קורונה: 4.5 מיליון. אחרי 7 באוקטובר והמלחמות, חברות זרות רבות הפסיקו לטוס. 2025: חזרה ל־19.2 מיליון. המדינות המובילות: יוון, ארצות הברית ואיחוד האמירויות. לפני הסכמי אברהם ב־2020 לא היו טיסות ישירות לדובאי, וב־2025: 1,119,786 נוסעים.\n\nלדעתי, זה לא בידוד.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: Israel Airports Authority, Ben Gurion annual report 2025 (19,160,160 passengers; 2024: 14,532,614; top cities and countries); IAA passenger statistics 1999 to 2024 (as listed on Wikipedia, Ben Gurion Airport); IAA history, the 1940s (about 40,000 passengers in 1948); Israel CBS, Israel at 70 (2018): about 117,000 passengers in 1950; Abraham Accords, 2020 (first direct Israel to UAE flights).\nPhotos, Wikimedia Commons: Lydda airport 1949 (Operation Magic Carpet), Fritz Cohen, Government Press Office, public domain; cover: Ben Gurion Airport aerial view, McKaby, CC BY-SA 4.0. AI voice."
+}
