@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*14* Nobel laureates.|One *tiny* country.",
- "duration": 56.77,
+ "duration": 57.27,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -2.0
+  "lufs": -16.1,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/nobel_counter.mp4",
@@ -41,7 +41,7 @@
   }
  ],
  "transcript": {
-  "score": 0.926,
+  "score": 0.939,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -56,7 +56,7 @@
    },
    {
     "line": "Nineteen sixty-six. The first: Shmuel Yosef Agnon, for literature.",
-    "score": 0.8,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -66,8 +66,8 @@
    },
    {
     "line": "Nineteen ninety-four. Rabin and Peres. Peace again.",
-    "score": 0.625,
-    "flag": "MISS"
+    "score": 0.875,
+    "flag": "ok"
    },
    {
     "line": "Then science takes over. Kahneman. Hershko and Ciechanover.",
@@ -76,8 +76,8 @@
    },
    {
     "line": "Aumann. Ada Yonath, the first Israeli woman to win.",
-    "score": 0.889,
-    "flag": "ok"
+    "score": 0.667,
+    "flag": "MISS"
    },
    {
     "line": "Shechtman. Levitt and Warshel. Angrist. And Mokyr, in twenty twenty-five.",
@@ -120,7 +120,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "14 Nobel laureates. One tiny country. Israel has about 1 in 800 people on earth. Watch the count! 1966. The first. Shmuyosef Agnon. For Literature. 1978. Menachem Begin. For Peace with Egypt. 1994. Robin in Paris. Peace Again. Then Science Takes Over. Kahneman. Hershko and Sikhonover. Amen. Ada Yonath. The first Israeli woman to win. Czechman. Levitt and Warshall. Hengrist. And Mokir in 2025. 14 laureates. 6 of them in chemistry. Now the whole world. Jews are about 0.2% of humanity, yet more than 1 in 5 Nobel laureates is Jewish. In my view, that's not genes. It's a culture of questions and arguments. Fair note. Some are dual citizens who did much of their work abroad. Heard a claim about Israel. Comment debunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. 14 Nobel laureates. One tiny country.",
+  "heard": "14 Nobel laureates. One tiny country. Israel has about 1 in 800 people on earth. Watch the count. 1966. The first, Shmuel Yosef Agnon for Literature. 1978. Menachem begin for Peace with Egypt. 1994. Rabin and Paris. Peace again. Then science takes over. Kahneman. Hershko and Shekhanover. Elman. Arionath, the first Israeli woman to win. Scheckner, Levitt and Worschel, Ingrest and Mokir. In 2025, 14 laureates, 6 of them in chemistry, now the whole world. Jews are about 0.2% of humanity, yet more than 1 in 5 Nobel laureates is Jewish. In my view, that's not genes. It's a culture of questions and arguments. Fair note, some are dual citizens who did much of their work abroad. Heard a claim about Israel? Comment debunk. Got an idea? Comment idea. If you love Israeli facts, Follow Noam Roz for more. Fourteen Nobel laureates, one tiny country.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -133,11 +133,11 @@
   "igmask": "previews/nobel_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 56.76,
+ "body_s": 57.25,
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -2.0
+  "lufs": -16.1,
+  "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 167.2
+ "render_s": 164.2
 }
