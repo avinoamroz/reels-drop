@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*100* years of war.|Israel's *share?*",
- "duration": 66.47,
+ "duration": 58.4,
  "audio": {
-  "lufs": -16.0,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/wars_100_years_share.mp4",
@@ -64,7 +64,89 @@
    "until": "L13-0.2"
   }
  ],
- "transcript": null,
+ "transcript": {
+  "score": 0.988,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "A hundred years of war. Israel's share?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Since nineteen twenty six. The deadliest wars and mass killings, by regime.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "China's civil war. Stalin's Soviet Union: about 20 million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "World War Two: 55 to 66 million.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Mao's China: about 40 million, most in a famine his regime caused.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Korea. Vietnam. Sudan. Ethiopia's Derg. Cambodia's Khmer Rouge.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The Iran-Iraq war. Rwanda's genocide. Congo: almost 4 million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Afghanistan. Iraq. Syria: up to 620,000. Yemen.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Total: over 150 million dead.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now every war Israel fought since nineteen forty eight. All sides, Gaza included.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "About 180,000. Roughly one tenth of one percent.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every life counts. But in twenty twenty five, Israel got 15 of 26 UN condemnations.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "More than the rest of the world combined. In my view, that's not about the death toll.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Comment DEBUNK with a claim, or IDEA with an idea.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "A hundred years of war. Israel's share?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "A hundred years of war. Israel's share? Since 1926. The deadliest wars and mass killings by regime. China's civil war. Stalin's Soviet Union, about 20 million. World War II, 55 to 66 million. Mao's China, about 40 million. Most in a famine his regime caused. Korea, Vietnam, Sudan. Ethiopia's Derg. Cambodia's Khmer Rouge. The Iran-Iraq War. Rwanda's genocide. Congo, almost 4 million. Afghanistan, Iraq. Syria, up to 620,000. Yemen, total, over 150 million dead. Now, every war Israel fought since 1948. All sides, Gaza included. About 180,000, roughly one-tenth of 1%. Every life counts. But in 2025, Israel got 15 of 26 UN condemnations. More than the rest of the world combined. In my view, that's not about the death toll. Comment D-Beam with a claim, or IDEA with an idea. If you love Israeli facts, follow Noam Raz for more. 100 years of war, Israel share.",
+  "expected": "spec lines"
+ },
  "status": "rendered, not posted",
  "layout": {
   "result": "pass",
@@ -75,11 +157,11 @@
   "igmask": "previews/wars_100_years_share_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 66.48,
+ "body_s": 58.39,
  "mix": {
-  "lufs": -16.0,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -1.7
  },
  "lint_warnings": [],
- "render_s": 196.2
+ "render_s": 173.1
 }
