@@ -1,0 +1,145 @@
+{
+ "id": "israel_grows_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "1948: *806,000* people. Today?",
+ "duration": 49.6,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/israel_grows_counter.mp4",
+  "cover": "covers/israel_grows_counter_cover.jpg",
+  "preview": "previews/israel_grows_counter_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_grows_counter_0.jpg",
+  "1": "out/frames/israel_grows_counter_1.jpg",
+  "3": "out/frames/israel_grows_counter_3.jpg",
+  "last": "out/frames/israel_grows_counter_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n1948: 806,000 people. Today? 10.3 million (CBS, September 2026). Almost 13 times bigger.\n\n1. 1949: 1 million. 1958: 2 million, many of them refugees from Europe and the Arab world.\n2. Homes go up: about 2.8 million homes built since 1950. New towns appear and the desert fills in.\n3. 1990: the Soviet gates open. Nearly a million arrive.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. Universities: from 2 in 1950 to 63 institutions in 2016. Students: 2,833 then, 313,400 in 2016/17.\n5. Income per person (GDP per capita, fixed prices, so after inflation): about 6.9 times the 1950 level by 2017.\n6. 2026: 10.3 million: about 7.83 million Jews and others, 2.17 million Arabs and about 300,000 foreign residents.\n7. Every district grew. Largest today: Center 2.41 million, North 1.58, Tel Aviv 1.54, South 1.44, Jerusalem 1.33, Haifa 1.16, Israelis in Judea and Samaria (West Bank) 0.51 (2024).\n\nIn my view, that's the real story: almost 13 times bigger, through every war.\n\n1 dot = 25,000 people, placed by today's districts (illustrative). Population line: CBS yearly averages.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n1948: 806,000 תושבים. היום? 10.3 מיליון (הלמ\"ס, ספטמבר 2026). כמעט פי 13. 1949: מיליון. 1958: שני מיליון, רבים מהם פליטים מאירופה ומארצות ערב. נבנו כ־2.8 מיליון דירות מאז 1950, קמו עיירות חדשות והמדבר התמלא. 1990: שערי ברית המועצות נפתחים וכמעט מיליון מגיעים. אוניברסיטאות: משתיים ל־63 מוסדות. הכנסה לנפש: בערך פי 7 מ־1950, אחרי אינפלציה. היום: כ־7.83 מיליון יהודים ואחרים, 2.17 מיליון ערבים וכ־300 אלף תושבים זרים.\n\nלדעתי, זה הסיפור האמיתי: כמעט פי 13, דרך כל מלחמה.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#history",
+  "#population"
+ ],
+ "sources": [
+  {
+   "label": "Population: Israel CBS",
+   "year": 2026,
+   "at": "L1",
+   "until": "L6"
+  },
+  {
+   "label": "Israel at 70: Israel CBS",
+   "year": 2018,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "Population: Israel CBS",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "Districts: Israel CBS",
+   "year": 2024,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.968,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Nineteen forty-eight: eight hundred and six thousand people. Today?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Almost thirteen times bigger. Here's how.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen forty-nine: one million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen fifty-eight: two million. Refugees from Europe and the Arab world.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Homes go up. New towns appear. The desert fills in.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen ninety: the Soviet gates open. Nearly a million arrive.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Universities: from two to sixty-three.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Income per person: about seven times higher than in nineteen fifty, after inflation.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty twenty-six: ten point three million. Jews, Arabs, and others.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every district grew. The Center most.",
+    "score": 0.667,
+    "flag": "MISS"
+   },
+   {
+    "line": "In my view, that's the real story: almost thirteen times bigger, through every war.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen forty-eight: eight hundred and six thousand people. Today?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "1948, 806,000 people. Today, almost 13 times bigger. Here's how. 1949, 1,000,000. 1958, 2,000,000. Refugees from Europe and the Arab world. Homes go up. New towns appear. The desert fills in. 1990, the Soviet gates open. Nearly a million arrive. Universities, from 2-63. Income per person, about 7 times higher than 1950, after inflation. 2026. 10.3 million. Jews, Arabs, and others. Every district grew. The centermost. In my view, that's the real story. Almost 13 times bigger through every war. Heard a claim about Israel? Comment debunk. Got an idea? Comment idea. If you love Israeli facts, follow Noam Roz for more. 1948. 806,000 people. Today?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/israel_grows_counter.layout.json",
+  "igmask": "previews/israel_grows_counter_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 49.6,
+ "mix": {
+  "lufs": -16.3,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 118.5
+}
