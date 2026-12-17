@@ -1,0 +1,1353 @@
+{
+ "id": "israel_grows_counter",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "1948: *806,000* people. Today?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "eight hundred and six thousand": "806,000",
+  "Almost thirteen times": "Almost 13 times",
+  "Nineteen forty-nine": "1949",
+  "Nineteen fifty-eight": "1958",
+  "Nineteen ninety": "1990",
+  "Twenty twenty-six": "2026",
+  "two to sixty-three": "2 to 63",
+  "seven times": "7 times",
+  "nineteen fifty": "1950",
+  "ten point three million": "10.3 million",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Nineteen forty-eight: eight hundred and six thousand people. Today?",
+   "gap": 0.15
+  },
+  {
+   "say": "Almost thirteen times bigger. Here's how."
+  },
+  {
+   "say": "Nineteen forty-nine: one million."
+  },
+  {
+   "say": "Nineteen fifty-eight: two million. Refugees from Europe and the Arab world."
+  },
+  {
+   "say": "Homes go up. New towns appear. The desert fills in."
+  },
+  {
+   "say": "Nineteen ninety: the Soviet gates open. Nearly a million arrive."
+  },
+  {
+   "say": "Universities: from two to sixty-three."
+  },
+  {
+   "say": "Income per person: about seven times higher than in nineteen fifty, after inflation."
+  },
+  {
+   "say": "Twenty twenty-six: ten point three million. Jews, Arabs, and others."
+  },
+  {
+   "say": "Every district grew. The Center most."
+  },
+  {
+   "say": "In my view, that's the real story: almost thirteen times bigger, through every war."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Nineteen forty-eight: eight hundred and six thousand people. Today?"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Population: Israel CBS",
+   "year": 2026,
+   "at": "L1",
+   "until": "L6"
+  },
+  {
+   "label": "Israel at 70: Israel CBS",
+   "year": 2018,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "Population: Israel CBS",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "Districts: Israel CBS",
+   "year": 2024,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "GROWTH",
+   "year": 2026
+  },
+  "title": {
+   "text": "How *Israel* grew"
+  },
+  "cam0": [
+   35.05,
+   31.42,
+   6.9,
+   890,
+   255
+  ],
+  "panel": [
+   480,
+   480,
+   920,
+   1262
+  ],
+  "panel_hide": [
+   [
+    -1,
+    "L1-0.4"
+   ]
+  ],
+  "label_x1": 460,
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1948
+    },
+    {
+     "at": "L1",
+     "year": 1948
+    },
+    {
+     "at": "L2e",
+     "year": 1949.95
+    },
+    {
+     "at": "L3:two",
+     "year": 1958.5
+    },
+    {
+     "at": "L3e",
+     "year": 1960
+    },
+    {
+     "at": "L4e",
+     "year": 1989.5
+    },
+    {
+     "at": "L5e",
+     "year": 1999
+    },
+    {
+     "at": "L7e",
+     "year": 2017
+    },
+    {
+     "at": "L8:million",
+     "year": 2026.7
+    }
+   ],
+   "y": 572,
+   "size": 96
+  },
+  "series": {
+   "pop": [
+    [
+     1948.0,
+     806000
+    ],
+    [
+     1948.37,
+     806000
+    ],
+    [
+     1949.9,
+     1000000
+    ],
+    [
+     1950.5,
+     1370000
+    ],
+    [
+     1951.5,
+     1578000
+    ],
+    [
+     1952.5,
+     1630000
+    ],
+    [
+     1953.5,
+     1669000
+    ],
+    [
+     1954.5,
+     1718000
+    ],
+    [
+     1955.5,
+     1789000
+    ],
+    [
+     1956.5,
+     1872000
+    ],
+    [
+     1957.5,
+     1976000
+    ],
+    [
+     1958.5,
+     2032000
+    ],
+    [
+     1959.5,
+     2089000
+    ],
+    [
+     1960.5,
+     2150000
+    ],
+    [
+     1961.5,
+     2234000
+    ],
+    [
+     1962.5,
+     2332000
+    ],
+    [
+     1963.5,
+     2430000
+    ],
+    [
+     1964.5,
+     2526000
+    ],
+    [
+     1965.5,
+     2598000
+    ],
+    [
+     1966.5,
+     2657000
+    ],
+    [
+     1967.5,
+     2776000
+    ],
+    [
+     1968.5,
+     2841000
+    ],
+    [
+     1969.5,
+     2930000
+    ],
+    [
+     1970.5,
+     3022000
+    ],
+    [
+     1971.5,
+     3121000
+    ],
+    [
+     1972.5,
+     3225000
+    ],
+    [
+     1973.5,
+     3338000
+    ],
+    [
+     1974.5,
+     3422000
+    ],
+    [
+     1975.5,
+     3493000
+    ],
+    [
+     1976.5,
+     3575000
+    ],
+    [
+     1977.5,
+     3653000
+    ],
+    [
+     1978.5,
+     3738000
+    ],
+    [
+     1979.5,
+     3836000
+    ],
+    [
+     1980.5,
+     3922000
+    ],
+    [
+     1981.5,
+     3978000
+    ],
+    [
+     1982.5,
+     4064000
+    ],
+    [
+     1983.5,
+     4119000
+    ],
+    [
+     1984.5,
+     4200000
+    ],
+    [
+     1985.5,
+     4266000
+    ],
+    [
+     1986.5,
+     4331000
+    ],
+    [
+     1987.5,
+     4407000
+    ],
+    [
+     1988.5,
+     4477000
+    ],
+    [
+     1989.5,
+     4560000
+    ],
+    [
+     1990.5,
+     4822000
+    ],
+    [
+     1991.5,
+     5059000
+    ],
+    [
+     1992.5,
+     5196000
+    ],
+    [
+     1993.5,
+     5328000
+    ],
+    [
+     1994.5,
+     5472000
+    ],
+    [
+     1995.5,
+     5612000
+    ],
+    [
+     1996.5,
+     5758000
+    ],
+    [
+     1997.5,
+     5900000
+    ],
+    [
+     1998.5,
+     6041000
+    ],
+    [
+     1999.5,
+     6209000
+    ],
+    [
+     2000.5,
+     6369000
+    ],
+    [
+     2001.5,
+     6509000
+    ],
+    [
+     2002.5,
+     6631000
+    ],
+    [
+     2003.5,
+     6748000
+    ],
+    [
+     2004.5,
+     6870000
+    ],
+    [
+     2005.5,
+     6991000
+    ],
+    [
+     2006.5,
+     7117000
+    ],
+    [
+     2007.5,
+     7244000
+    ],
+    [
+     2008.5,
+     7419000
+    ],
+    [
+     2009.5,
+     7552000
+    ],
+    [
+     2010.5,
+     7695000
+    ],
+    [
+     2011.5,
+     7837000
+    ],
+    [
+     2012.5,
+     7985000
+    ],
+    [
+     2013.5,
+     8135000
+    ],
+    [
+     2014.5,
+     8297000
+    ],
+    [
+     2015.5,
+     8463000
+    ],
+    [
+     2016.5,
+     8629000
+    ],
+    [
+     2017.5,
+     8798000
+    ],
+    [
+     2018.5,
+     8968000
+    ],
+    [
+     2019.5,
+     9141000
+    ],
+    [
+     2020.5,
+     9290000
+    ],
+    [
+     2021.5,
+     9453000
+    ],
+    [
+     2022.5,
+     9662000
+    ],
+    [
+     2023.5,
+     9915000
+    ],
+    [
+     2024.5,
+     10055000
+    ],
+    [
+     2025.5,
+     10177000
+    ],
+    [
+     2026.7,
+     10305000
+    ]
+   ],
+   "homes": [
+    [
+     1949,
+     0
+    ],
+    [
+     1950,
+     0
+    ],
+    [
+     1951,
+     39200
+    ],
+    [
+     1952,
+     78400
+    ],
+    [
+     1953,
+     117600
+    ],
+    [
+     1954,
+     156800
+    ],
+    [
+     1955,
+     196000
+    ],
+    [
+     1956,
+     222000
+    ],
+    [
+     1957,
+     248000
+    ],
+    [
+     1958,
+     274000
+    ],
+    [
+     1959,
+     300000
+    ],
+    [
+     1960,
+     326000
+    ],
+    [
+     1961,
+     353000
+    ],
+    [
+     1962,
+     380000
+    ],
+    [
+     1963,
+     407000
+    ],
+    [
+     1964,
+     434000
+    ],
+    [
+     1965,
+     461000
+    ],
+    [
+     1966,
+     491400
+    ],
+    [
+     1967,
+     521800
+    ],
+    [
+     1968,
+     552200
+    ],
+    [
+     1969,
+     582600
+    ],
+    [
+     1970,
+     613000
+    ],
+    [
+     1971,
+     656800
+    ],
+    [
+     1972,
+     700600
+    ],
+    [
+     1973,
+     744400
+    ],
+    [
+     1974,
+     788200
+    ],
+    [
+     1975,
+     832000
+    ],
+    [
+     1976,
+     876000
+    ],
+    [
+     1977,
+     920000
+    ],
+    [
+     1978,
+     964000
+    ],
+    [
+     1979,
+     1008000
+    ],
+    [
+     1980,
+     1052000
+    ],
+    [
+     1981,
+     1083000
+    ],
+    [
+     1982,
+     1114000
+    ],
+    [
+     1983,
+     1145000
+    ],
+    [
+     1984,
+     1176000
+    ],
+    [
+     1985,
+     1207000
+    ],
+    [
+     1986,
+     1228600
+    ],
+    [
+     1987,
+     1250200
+    ],
+    [
+     1988,
+     1271800
+    ],
+    [
+     1989,
+     1293400
+    ],
+    [
+     1990,
+     1315000
+    ],
+    [
+     1991,
+     1357000
+    ],
+    [
+     1992,
+     1399000
+    ],
+    [
+     1993,
+     1441000
+    ],
+    [
+     1994,
+     1483000
+    ],
+    [
+     1995,
+     1525000
+    ],
+    [
+     1996,
+     1563000
+    ],
+    [
+     1997,
+     1616000
+    ],
+    [
+     1998,
+     1684000
+    ],
+    [
+     1999,
+     1738000
+    ],
+    [
+     2000,
+     1784000
+    ],
+    [
+     2001,
+     1828000
+    ],
+    [
+     2002,
+     1867000
+    ],
+    [
+     2003,
+     1906000
+    ],
+    [
+     2004,
+     1941000
+    ],
+    [
+     2005,
+     1974000
+    ],
+    [
+     2006,
+     2007000
+    ],
+    [
+     2007,
+     2038000
+    ],
+    [
+     2008,
+     2068000
+    ],
+    [
+     2009,
+     2098000
+    ],
+    [
+     2010,
+     2131000
+    ],
+    [
+     2011,
+     2164000
+    ],
+    [
+     2012,
+     2198000
+    ],
+    [
+     2013,
+     2235000
+    ],
+    [
+     2014,
+     2277000
+    ],
+    [
+     2015,
+     2322000
+    ],
+    [
+     2016,
+     2366000
+    ],
+    [
+     2017,
+     2412000
+    ],
+    [
+     2018,
+     2459800
+    ],
+    [
+     2019,
+     2510100
+    ],
+    [
+     2020,
+     2558100
+    ],
+    [
+     2021,
+     2604100
+    ],
+    [
+     2022,
+     2650900
+    ],
+    [
+     2023,
+     2704633
+    ],
+    [
+     2024,
+     2765595
+    ],
+    [
+     2025,
+     2818868
+    ],
+    [
+     2026,
+     2878618
+    ]
+   ],
+   "gdp": [
+    [
+     1948,
+     1.0
+    ],
+    [
+     1950,
+     1.0
+    ],
+    [
+     1951,
+     1.101
+    ],
+    [
+     1952,
+     1.16
+    ],
+    [
+     1953,
+     1.223
+    ],
+    [
+     1954,
+     1.289
+    ],
+    [
+     1955,
+     1.358
+    ],
+    [
+     1956,
+     1.432
+    ],
+    [
+     1957,
+     1.509
+    ],
+    [
+     1958,
+     1.59
+    ],
+    [
+     1959,
+     1.676
+    ],
+    [
+     1960,
+     1.767
+    ],
+    [
+     1961,
+     1.862
+    ],
+    [
+     1962,
+     1.963
+    ],
+    [
+     1963,
+     2.069
+    ],
+    [
+     1964,
+     2.181
+    ],
+    [
+     1965,
+     2.298
+    ],
+    [
+     1966,
+     2.278
+    ],
+    [
+     1967,
+     2.257
+    ],
+    [
+     1968,
+     2.429
+    ],
+    [
+     1969,
+     2.613
+    ],
+    [
+     1970,
+     2.812
+    ],
+    [
+     1971,
+     3.026
+    ],
+    [
+     1972,
+     3.256
+    ],
+    [
+     1973,
+     3.278
+    ],
+    [
+     1974,
+     3.301
+    ],
+    [
+     1975,
+     3.324
+    ],
+    [
+     1976,
+     3.348
+    ],
+    [
+     1977,
+     3.371
+    ],
+    [
+     1978,
+     3.412
+    ],
+    [
+     1979,
+     3.452
+    ],
+    [
+     1980,
+     3.494
+    ],
+    [
+     1981,
+     3.536
+    ],
+    [
+     1982,
+     3.578
+    ],
+    [
+     1983,
+     3.621
+    ],
+    [
+     1984,
+     3.665
+    ],
+    [
+     1985,
+     3.738
+    ],
+    [
+     1986,
+     3.813
+    ],
+    [
+     1987,
+     3.889
+    ],
+    [
+     1988,
+     3.967
+    ],
+    [
+     1989,
+     4.046
+    ],
+    [
+     1990,
+     4.151
+    ],
+    [
+     1991,
+     4.259
+    ],
+    [
+     1992,
+     4.37
+    ],
+    [
+     1993,
+     4.484
+    ],
+    [
+     1994,
+     4.6
+    ],
+    [
+     1995,
+     4.72
+    ],
+    [
+     1996,
+     4.842
+    ],
+    [
+     1997,
+     4.905
+    ],
+    [
+     1998,
+     4.969
+    ],
+    [
+     1999,
+     5.034
+    ],
+    [
+     2000,
+     5.311
+    ],
+    [
+     2001,
+     5.247
+    ],
+    [
+     2002,
+     5.184
+    ],
+    [
+     2003,
+     5.122
+    ],
+    [
+     2004,
+     5.291
+    ],
+    [
+     2005,
+     5.465
+    ],
+    [
+     2006,
+     5.646
+    ],
+    [
+     2007,
+     5.832
+    ],
+    [
+     2008,
+     5.855
+    ],
+    [
+     2009,
+     5.879
+    ],
+    [
+     2010,
+     6.073
+    ],
+    [
+     2011,
+     6.273
+    ],
+    [
+     2012,
+     6.374
+    ],
+    [
+     2013,
+     6.476
+    ],
+    [
+     2014,
+     6.579
+    ],
+    [
+     2015,
+     6.684
+    ],
+    [
+     2016,
+     6.791
+    ],
+    [
+     2017,
+     6.9
+    ],
+    [
+     2026.7,
+     6.9
+    ]
+   ]
+  },
+  "total": {
+   "series": "pop",
+   "label": "PEOPLE|IN ISRAEL",
+   "y": 742,
+   "size": 72
+  },
+  "bars": {
+   "style": "inline",
+   "title": "ALSO GROWING",
+   "x0": 500,
+   "x1": 900,
+   "y0": 905,
+   "rowh": 76,
+   "fs": 40,
+   "lab_w": 130,
+   "val_w": 120,
+   "rows": [
+    {
+     "label": "Homes",
+     "series": "homes",
+     "fmt": "auto",
+     "vmax": 2900000
+    },
+    {
+     "label": "Income",
+     "series": "gdp",
+     "fmt": "dec",
+     "dec": 1,
+     "suffix": "x",
+     "vmax": 7.0
+    }
+   ]
+  },
+  "rain": {
+   "series": "pop",
+   "per": 25000,
+   "unit": "1 dot = 25,000 people",
+   "unit_y": 1236,
+   "r": 4.2,
+   "col": "#FFD23F",
+   "seed": 3,
+   "points": [
+    [
+     34.92,
+     32.12,
+     2409,
+     0.14
+    ],
+    [
+     34.79,
+     32.06,
+     1539,
+     0.06
+    ],
+    [
+     35.3,
+     32.82,
+     1100,
+     0.18
+    ],
+    [
+     35.55,
+     33.02,
+     480,
+     0.13
+    ],
+    [
+     34.85,
+     31.2,
+     800,
+     0.2
+    ],
+    [
+     34.62,
+     31.73,
+     644,
+     0.09
+    ],
+    [
+     35.02,
+     32.72,
+     1160,
+     0.1
+    ],
+    [
+     35.18,
+     31.77,
+     1332,
+     0.09
+    ],
+    [
+     35.2,
+     31.95,
+     514,
+     0.14
+    ]
+   ]
+  },
+  "facts": [
+   {
+    "at": "L6",
+    "until": "L6e+0.3",
+    "src": "ISRAEL CBS · 1950 AND 2016",
+    "text": "Students: *2,833* to *313,400*",
+    "y": 1020
+   }
+  ],
+  "photos": [
+   {
+    "at": "L5",
+    "until": "L5e+0.1",
+    "src": "photos/pb_soviet.jpg",
+    "credit": "T. Israeli, GPO",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "box": [
+     60,
+     600,
+     460,
+     980
+    ]
+   },
+   {
+    "at": "L8",
+    "until": "L8e+0.1",
+    "src": "photos/cn2_ta.jpg",
+    "credit": "Ynhockey",
+    "box": [
+     60,
+     600,
+     460,
+     980
+    ]
+   }
+  ],
+  "compare": [
+   {
+    "at": "L9",
+    "until": "L10",
+    "title": "Where *10 million* live (2024)",
+    "box": [
+     60,
+     560,
+     920,
+     1250
+    ],
+    "lab_w": 330,
+    "rows": [
+     {
+      "label": "Center",
+      "value": 2.41,
+      "txt": "2.41M"
+     },
+     {
+      "label": "North",
+      "value": 1.58,
+      "txt": "1.58M"
+     },
+     {
+      "label": "Tel Aviv",
+      "value": 1.54,
+      "txt": "1.54M"
+     },
+     {
+      "label": "South",
+      "value": 1.44,
+      "txt": "1.44M"
+     },
+     {
+      "label": "Jerusalem",
+      "value": 1.33,
+      "txt": "1.33M"
+     },
+     {
+      "label": "Haifa",
+      "value": 1.16,
+      "txt": "1.16M"
+     },
+     {
+      "label": "J&S (West Bank)",
+      "value": 0.51,
+      "txt": "0.51M"
+     }
+    ]
+   }
+  ],
+  "captions": [
+   {
+    "at": "L2",
+    "text": "1949: 1 million"
+   },
+   {
+    "at": "L3",
+    "text": "1958: 2 million"
+   },
+   {
+    "at": "L4",
+    "text": "Building"
+   },
+   {
+    "at": "L5",
+    "text": "1990: the Soviet gates open"
+   },
+   {
+    "at": "L6",
+    "text": "Universities"
+   },
+   {
+    "at": "L7",
+    "text": "Income per person"
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "2026: 10.3 million"
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "text": "Almost 13 times bigger"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "kind": "debunk"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L13",
+  "hook_y": 780,
+  "tail": 0.35
+ },
+ "hashtags": [
+  "#Israel",
+  "#history",
+  "#population"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/cn2_ta.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "1948: 806,000.",
+  "line2": "TODAY?",
+  "sub": "1948 TO 2026 · ISRAEL CBS",
+  "credit": "Tel Aviv skyline. Ynhockey, CC BY-SA 4.0"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n1948: 806,000 people. Today? 10.3 million (CBS, September 2026). Almost 13 times bigger.\n\n1. 1949: 1 million. 1958: 2 million, many of them refugees from Europe and the Arab world.\n2. Homes go up: about 2.8 million homes built since 1950. New towns appear and the desert fills in.\n3. 1990: the Soviet gates open. Nearly a million arrive.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. Universities: from 2 in 1950 to 63 institutions in 2016. Students: 2,833 then, 313,400 in 2016/17.\n5. Income per person (GDP per capita, fixed prices, so after inflation): about 6.9 times the 1950 level by 2017.\n6. 2026: 10.3 million: about 7.83 million Jews and others, 2.17 million Arabs and about 300,000 foreign residents.\n7. Every district grew. Largest today: Center 2.41 million, North 1.58, Tel Aviv 1.54, South 1.44, Jerusalem 1.33, Haifa 1.16, Israelis in Judea and Samaria (West Bank) 0.51 (2024).\n\nIn my view, that's the real story: almost 13 times bigger, through every war.\n\n1 dot = 25,000 people, placed by today's districts (illustrative). Population line: CBS yearly averages.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n1948: 806,000 תושבים. היום? 10.3 מיליון (הלמ\"ס, ספטמבר 2026). כמעט פי 13. 1949: מיליון. 1958: שני מיליון, רבים מהם פליטים מאירופה ומארצות ערב. נבנו כ־2.8 מיליון דירות מאז 1950, קמו עיירות חדשות והמדבר התמלא. 1990: שערי ברית המועצות נפתחים וכמעט מיליון מגיעים. אוניברסיטאות: משתיים ל־63 מוסדות. הכנסה לנפש: בערך פי 7 מ־1950, אחרי אינפלציה. היום: כ־7.83 מיליון יהודים ואחרים, 2.17 מיליון ערבים וכ־300 אלף תושבים זרים.\n\nלדעתי, זה הסיפור האמיתי: כמעט פי 13, דרך כל מלחמה.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: Israel CBS, Israel at 70 (2018): about 806,000 at independence, students and institutions (1950/51 and 2016/17), GDP per capita 6.9 times 1950 by 2017 (fixed prices), chart 45 growth by period; CBS yearly average population 1950 to 2025; CBS Israel in Figures, Rosh Hashana 2026 (10.305 million, 7.828 million Jews and others, 2.173 million Arabs); CBS population by district 2024; CBS dwellings completed (see our homes video for the full list).\nPhotos, Wikimedia Commons: Soviet immigrants 1990, Tsvika Israeli, Government Press Office, CC BY-SA 3.0; Tel Aviv skyline, Ynhockey, CC BY-SA 4.0. AI voice."
+}
