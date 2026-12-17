@@ -1,0 +1,142 @@
+{
+ "id": "aid_per_person_unrwa_vs_unhcr",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*5x* more per refugee.|Why?",
+ "duration": 65.03,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -1.8
+ },
+ "outputs": {
+  "mp4": "out/aid_per_person_unrwa_vs_unhcr.mp4",
+  "cover": "covers/aid_per_person_unrwa_vs_unhcr_cover.jpg",
+  "preview": "previews/aid_per_person_unrwa_vs_unhcr_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/aid_per_person_unrwa_vs_unhcr_0.jpg",
+  "1": "out/frames/aid_per_person_unrwa_vs_unhcr_1.jpg",
+  "3": "out/frames/aid_per_person_unrwa_vs_unhcr_3.jpg",
+  "last": "out/frames/aid_per_person_unrwa_vs_unhcr_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n5x more money per refugee. Why? The UN has two refugee agencies: UNHCR, for refugees everywhere, and UNRWA, only for Palestinian refugees.\n\n1. 2017: UNHCR protected 71.4 million people and spent about $4.1 billion: about $57 each. UNRWA: 5.4 million registered refugees, $1.31 billion: about $243 each.\n2. 2024: UNHCR, 129.9 million people, $4.93 billion: about $38 each. UNRWA, about 6 million, $1.27 billion: about $213 each. That's about 5.6 times more.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Why the gap? UNRWA registers the descendants of the 1948 refugees, generation after generation, and its mandate does not include resettlement. UNHCR works toward ending refugee status: return home, local integration or resettlement.\n\nThe fair part: UNRWA runs schools and clinics, almost like a government, while UNHCR works with host governments. And if you count only the 36.4 million people UNHCR directly assisted in 2024, it's about $135 each. Still less.\n\nIn my view, a refugee is a refugee. Same rules for everyone.\n\nPer person = total expenses / people. Shown: 2017, 2022, 2023, 2024 (the clock animates between them). UNHCR 2023 figures derived from its 2024 report. 1 dot = 1 million people UNHCR protects (illustrative placement); gold = UNRWA.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nפי 5 יותר כסף לכל פליט. למה? לאו\"ם יש שתי סוכנויות פליטים: UNHCR לכל הפליטים בעולם, ו־UNRWA רק לפליטים הפלסטינים. ב־2024: UNHCR, כ־130 מיליון איש, כ־38 דולר לאדם. UNRWA, כ־6 מיליון, כ־213 דולר לאדם.\n\nלמה? UNRWA רושמת את צאצאי הפליטים של 1948, דור אחרי דור, והיא לא מיישבת פליטים מחדש. התפקיד של UNHCR הוא לסיים את מעמד הפליט: חזרה הביתה, השתלבות או יישוב מחדש.\n\nהחלק ההוגן: UNRWA מפעילה בתי ספר ומרפאות, כמעט כמו ממשלה. ואם סופרים רק את 36 מיליון האנשים ש־UNHCR סייעה להם ישירות, זה כ־135 דולר לאדם. עדיין פחות.\n\nלדעתי, פליט הוא פליט. אותם כללים לכולם.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#UNRWA",
+  "#refugees",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "UNRWA and UNHCR financial reports",
+   "year": 2024,
+   "at": "L1",
+   "until": "L7"
+  },
+  {
+   "label": "UNRWA; UNHCR mandates",
+   "year": 2024,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "UNHCR Global Report",
+   "year": 2024,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.921,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Five times more money per refugee. Why?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The UN has two refugee agencies. UNHCR, for refugees everywhere. And UNRWA, only for Palestinian refugees.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty seventeen. UNHCR protects seventy one million people. About fifty seven dollars each.",
+    "score": 0.846,
+    "flag": "ok"
+   },
+   {
+    "line": "UNRWA: five point four million refugees. Two hundred forty three dollars each.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Then the world's displaced keep growing. Syria. Ukraine. Sudan.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty twenty four. UNHCR: one hundred thirty million people. Thirty eight dollars each.",
+    "score": 0.846,
+    "flag": "ok"
+   },
+   {
+    "line": "UNRWA: six million. Two hundred thirteen dollars each.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Why? UNRWA registers the descendants of the refugees of nineteen forty eight, generation after generation. And it doesn't resettle refugees.",
+    "score": 0.95,
+    "flag": "ok"
+   },
+   {
+    "line": "UNHCR's job is to end refugee status: return home, integrate, or resettle.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The fair part: UNRWA runs schools and clinics, almost like a government. And counting only the thirty six million people UNHCR directly assisted, it's about one",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "In my view, a refugee is a refugee. Same rules for everyone.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Next time someone asks why Palestinians are still refugees, ask this.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "5 times more money per refugee. Why? The UN has two refugee agencies. UNHDR for refugees everywhere. And UNWA only for Palestinian refugees. 2017. UNHDR protects 71 million people. About $57 each. UNWA. 5.4 million refugees. $243 each. Then the world's displaced keep growing. Syria. Ukraine. Sudan. 2024. UNHDR. 130 million people. $38 each. No, $6 million. $213 each. Why? UNRRA registers the descendants of the refugees of 1948, generation after generation. And it doesn't resettle refugees. UNHCR's job is to end refugee status, return home, integrate, or resettle. The fair part. And we'll run schools and clinics. Almost like a government. And counting only the 36 million people UNHCR directly assisted, it's about $135 each. Still less. In my view, a refugee is a refugee. Same rules for everyone. Heard a claim about Israel? comment debunk, got an idea, comment idea. If you love Israeli facts, follow Noam Raz for more. Next time someone asks why Palestinians are still refugees, ask this.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OVERLAP t 58.00 s: clock \"2024\" overlaps end card \"Follow @noamroz__\"",
+   "OVERLAP t 58.00 s: total \"5.6x\" overlaps end card \"Follow @noamroz__\""
+  ],
+  "warnings": [],
+  "file": "out/aid_per_person_unrwa_vs_unhcr.layout.json",
+  "igmask": "previews/aid_per_person_unrwa_vs_unhcr_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 65.04,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -1.8
+ },
+ "lint_warnings": [],
+ "render_s": 198.3
+}
