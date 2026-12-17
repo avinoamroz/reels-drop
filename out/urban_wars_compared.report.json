@@ -6,7 +6,7 @@
  "duration": 58.97,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.6
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/urban_wars_compared.mp4",
@@ -89,7 +89,7 @@
   }
  ],
  "transcript": {
-  "score": 0.969,
+  "score": 0.988,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -139,12 +139,12 @@
    },
    {
     "line": "Israel's warnings: 9 million leaflets. 15 million texts. 100,000 calls.",
-    "score": 0.917,
+    "score": 1.0,
     "flag": "ok"
    },
    {
     "line": "The toll: nearly 75,000 dead, fighters included, per Gaza's HAMAS-run ministry. The civilian share is disputed.",
-    "score": 0.842,
+    "score": 0.947,
     "flag": "ok"
    },
    {
@@ -168,16 +168,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "We'd have done better. Really? Six city battles. One scorecard. Rosny. Russia. Up to 27,000 civilians killed. Fallujah. America. About 800. Aleppo. Syria and Russia. Over 21,000 civilians. Mosul. Iraq and the US-led coalition. Up to 11,000 dead. Civilians told to stay home. Mali. A UN probe. A French strike killed 19 civilians at a wedding. France denies it. Mariupol. Russia. At least 8,000 dead. Now Gaza. Two million people. Two years. Hundreds of miles of Hamas tunnels. Israel's warning's 9 million leaflets. 15 million texts. 100,000 calls. Atoll. Nearly 75,000 dead. Fighters included per Gaza's Hamas ministry. The civilian's share is disputed. Urban warfare expert John Spencer. No army did more to protect civilians. Critics disagree. Every civilian death is a tragedy. Before you say you'd do better, check the scorecard. Comment debunk with a claim. Or idea with an idea. If you love Israeli facts, follow Noam Raz for more. We'd have done better. Really?",
+  "heard": "We'd have done better. Really? Six city battles. One scorecard. Rosny. Russia. Up to 27,000 civilians killed. Fallujah. America. About 800. Aleppo. Syria and Russia. Over 21,000 civilians. Mosul. Iraq and the US-led coalition. Up to 11,000 dead. Civilians told to stay home. Mali. A UN probe. A French strike killed 19 civilians at a wedding. France denies it. Mariupol. Russia. At least 8,000 dead. Now Gaza. Two million people. Two years. Hundreds of miles of Hamas tunnels. Israel's warnings, 9 million leaflets. 15 million texts. 100,000 calls. The toll, nearly 75,000 dead. Fighters included per Gaza's Hamas ministry. The civilian share is disputed. Urban warfare expert John Spencer. No army did more to protect civilians. Critics disagree. Every civilian death is a tragedy. Before you say you'd do better, check the scorecard. Comment, debunk with a claim. Or idea with an idea. If you love Israeli facts, follow Noam Raz for more. We'd have done better. Really?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 5.00 s: map label \"Grozny\" overlaps clock \"1995\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/urban_wars_compared.layout.json",
   "igmask": "previews/urban_wars_compared_igmask.jpg"
@@ -186,10 +184,10 @@
  "body_s": 58.98,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.6
+  "true_peak": -2.0
  },
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 200.0
+ "render_s": 191.4
 }
