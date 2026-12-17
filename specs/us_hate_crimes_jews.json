@@ -1,0 +1,972 @@
+{
+ "id": "us_hate_crimes_jews",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*2%* of Americans.|*70%* of hate.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Two percent": "2%",
+  "two percent": "2%",
+  "Seventy percent": "70%",
+  "Two thousand one": "2001",
+  "Two thousand": "2000",
+  "seventy five percent": "75%",
+  "nine eleven": "9/11",
+  "twenty eight": "28",
+  "four hundred eighty one": "481",
+  "Twenty eighteen": "2018",
+  "Eleven Jews": "11 Jews",
+  "Twenty twenty three": "2023",
+  "October seventh": "October 7",
+  "one thousand eight hundred thirty two": "1,832",
+  "Twenty twenty four": "2024",
+  "two thousand.": "2,000.",
+  "Twenty twenty five": "2025",
+  "fifteen hundred": "1,500",
+  "sixty three percent": "63%",
+  "Two thirds": "two thirds",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment idea": "Comment IDEA"
+ },
+ "lines": [
+  {
+   "say": "Two percent of Americans. Seventy percent of the hate.",
+   "gap": 0.15
+  },
+  {
+   "say": "Jews are about two percent of Americans. Yet of all religious hate crimes reported to the FBI, most target Jews."
+  },
+  {
+   "say": "Two thousand: seventy five percent."
+  },
+  {
+   "say": "Two thousand one, after nine eleven, attacks on Muslims jump too, from twenty eight to four hundred eighty one."
+  },
+  {
+   "say": "Then, year after year, Jews stay the number one target. More than half, every single year."
+  },
+  {
+   "say": "Twenty eighteen: Pittsburgh. Eleven Jews murdered in their synagogue."
+  },
+  {
+   "say": "Twenty twenty three, after October seventh: one thousand eight hundred thirty two."
+  },
+  {
+   "say": "Twenty twenty four: almost two thousand. A record."
+  },
+  {
+   "say": "Twenty twenty five: down to fifteen hundred. Still sixty three percent."
+  },
+  {
+   "say": "Two percent of the people. Two thirds of the religious hate."
+  },
+  {
+   "say": "The fair part: these are only crimes police report to the FBI. Many victims, of every faith, never report."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Next time someone says antisemitism is exaggerated, remember this."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "FBI DATA",
+   "year": 2026
+  },
+  "title": {
+   "text": "Who do *hate crimes* target?"
+  },
+  "cam0": [
+   -96.0,
+   38.0,
+   54,
+   700,
+   470
+  ],
+  "panel": [
+   60,
+   880,
+   920,
+   1262
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 2000
+    },
+    {
+     "at": "L3",
+     "year": 2000
+    },
+    {
+     "at": "L3:eleven",
+     "year": 2001
+    },
+    {
+     "at": "L4",
+     "year": 2001
+    },
+    {
+     "at": "L4e",
+     "year": 2017
+    },
+    {
+     "at": "L5",
+     "year": 2017
+    },
+    {
+     "at": "L5:pittsburgh",
+     "year": 2018
+    },
+    {
+     "at": "L6",
+     "year": 2018
+    },
+    {
+     "at": "L6:october",
+     "year": 2023
+    },
+    {
+     "at": "L7",
+     "year": 2023
+    },
+    {
+     "at": "L7:four",
+     "year": 2024
+    },
+    {
+     "at": "L8",
+     "year": 2024
+    },
+    {
+     "at": "L8:five",
+     "year": 2025
+    }
+   ],
+   "x": 250,
+   "y": 1000,
+   "size": 96
+  },
+  "hold0": true,
+  "series": {
+   "share": [
+    [
+     2000,
+     75.34
+    ],
+    [
+     2001,
+     57.06
+    ],
+    [
+     2002,
+     65.29
+    ],
+    [
+     2003,
+     69.02
+    ],
+    [
+     2004,
+     69.43
+    ],
+    [
+     2005,
+     69.11
+    ],
+    [
+     2006,
+     66.14
+    ],
+    [
+     2007,
+     69.21
+    ],
+    [
+     2008,
+     66.69
+    ],
+    [
+     2009,
+     71.45
+    ],
+    [
+     2010,
+     67.1
+    ],
+    [
+     2011,
+     62.53
+    ],
+    [
+     2012,
+     61.33
+    ],
+    [
+     2013,
+     60.62
+    ],
+    [
+     2014,
+     60.06
+    ],
+    [
+     2015,
+     51.33
+    ],
+    [
+     2016,
+     53.73
+    ],
+    [
+     2017,
+     59.97
+    ],
+    [
+     2018,
+     58.84
+    ],
+    [
+     2019,
+     62.66
+    ],
+    [
+     2020,
+     67.04
+    ],
+    [
+     2021,
+     51.38
+    ],
+    [
+     2022,
+     54.95
+    ],
+    [
+     2023,
+     67.88
+    ],
+    [
+     2024,
+     70.72
+    ],
+    [
+     2025,
+     63.46
+    ]
+   ],
+   "jew": [
+    [
+     2000,
+     1109
+    ],
+    [
+     2001,
+     1043
+    ],
+    [
+     2002,
+     931
+    ],
+    [
+     2003,
+     927
+    ],
+    [
+     2004,
+     954
+    ],
+    [
+     2005,
+     848
+    ],
+    [
+     2006,
+     967
+    ],
+    [
+     2007,
+     969
+    ],
+    [
+     2008,
+     1013
+    ],
+    [
+     2009,
+     931
+    ],
+    [
+     2010,
+     887
+    ],
+    [
+     2011,
+     771
+    ],
+    [
+     2012,
+     674
+    ],
+    [
+     2013,
+     625
+    ],
+    [
+     2014,
+     609
+    ],
+    [
+     2015,
+     695
+    ],
+    [
+     2016,
+     684
+    ],
+    [
+     2017,
+     938
+    ],
+    [
+     2018,
+     835
+    ],
+    [
+     2019,
+     953
+    ],
+    [
+     2020,
+     787
+    ],
+    [
+     2021,
+     817
+    ],
+    [
+     2022,
+     1122
+    ],
+    [
+     2023,
+     1832
+    ],
+    [
+     2024,
+     1968
+    ],
+    [
+     2025,
+     1528
+    ]
+   ],
+   "mus": [
+    [
+     2000,
+     28
+    ],
+    [
+     2001,
+     481
+    ],
+    [
+     2002,
+     155
+    ],
+    [
+     2003,
+     149
+    ],
+    [
+     2004,
+     156
+    ],
+    [
+     2005,
+     128
+    ],
+    [
+     2006,
+     156
+    ],
+    [
+     2007,
+     115
+    ],
+    [
+     2008,
+     105
+    ],
+    [
+     2009,
+     107
+    ],
+    [
+     2010,
+     160
+    ],
+    [
+     2011,
+     157
+    ],
+    [
+     2012,
+     130
+    ],
+    [
+     2013,
+     135
+    ],
+    [
+     2014,
+     154
+    ],
+    [
+     2015,
+     257
+    ],
+    [
+     2016,
+     307
+    ],
+    [
+     2017,
+     273
+    ],
+    [
+     2018,
+     188
+    ],
+    [
+     2019,
+     176
+    ],
+    [
+     2020,
+     104
+    ],
+    [
+     2021,
+     152
+    ],
+    [
+     2022,
+     158
+    ],
+    [
+     2023,
+     236
+    ],
+    [
+     2024,
+     228
+    ],
+    [
+     2025,
+     205
+    ]
+   ],
+   "cum": [
+    [
+     1999.001,
+     0
+    ],
+    [
+     2000,
+     1109
+    ],
+    [
+     2000.001,
+     1109
+    ],
+    [
+     2001,
+     2152
+    ],
+    [
+     2001.001,
+     2152
+    ],
+    [
+     2002,
+     3083
+    ],
+    [
+     2002.001,
+     3083
+    ],
+    [
+     2003,
+     4010
+    ],
+    [
+     2003.001,
+     4010
+    ],
+    [
+     2004,
+     4964
+    ],
+    [
+     2004.001,
+     4964
+    ],
+    [
+     2005,
+     5812
+    ],
+    [
+     2005.001,
+     5812
+    ],
+    [
+     2006,
+     6779
+    ],
+    [
+     2006.001,
+     6779
+    ],
+    [
+     2007,
+     7748
+    ],
+    [
+     2007.001,
+     7748
+    ],
+    [
+     2008,
+     8761
+    ],
+    [
+     2008.001,
+     8761
+    ],
+    [
+     2009,
+     9692
+    ],
+    [
+     2009.001,
+     9692
+    ],
+    [
+     2010,
+     10579
+    ],
+    [
+     2010.001,
+     10579
+    ],
+    [
+     2011,
+     11350
+    ],
+    [
+     2011.001,
+     11350
+    ],
+    [
+     2012,
+     12024
+    ],
+    [
+     2012.001,
+     12024
+    ],
+    [
+     2013,
+     12649
+    ],
+    [
+     2013.001,
+     12649
+    ],
+    [
+     2014,
+     13258
+    ],
+    [
+     2014.001,
+     13258
+    ],
+    [
+     2015,
+     13953
+    ],
+    [
+     2015.001,
+     13953
+    ],
+    [
+     2016,
+     14637
+    ],
+    [
+     2016.001,
+     14637
+    ],
+    [
+     2017,
+     15575
+    ],
+    [
+     2017.001,
+     15575
+    ],
+    [
+     2018,
+     16410
+    ],
+    [
+     2018.001,
+     16410
+    ],
+    [
+     2019,
+     17363
+    ],
+    [
+     2019.001,
+     17363
+    ],
+    [
+     2020,
+     18150
+    ],
+    [
+     2020.001,
+     18150
+    ],
+    [
+     2021,
+     18967
+    ],
+    [
+     2021.001,
+     18967
+    ],
+    [
+     2022,
+     20089
+    ],
+    [
+     2022.001,
+     20089
+    ],
+    [
+     2023,
+     21921
+    ],
+    [
+     2023.001,
+     21921
+    ],
+    [
+     2024,
+     23889
+    ],
+    [
+     2024.001,
+     23889
+    ],
+    [
+     2025,
+     25417
+    ]
+   ]
+  },
+  "total": {
+   "series": "share",
+   "label": "ANTI-JEWISH SHARE",
+   "x": 660,
+   "y": 1000,
+   "size": 96,
+   "fmt": "pct"
+  },
+  "bars": {
+   "style": "inline",
+   "title": "",
+   "x0": 100,
+   "x1": 880,
+   "y0": 1112,
+   "rowh": 52,
+   "fs": 40,
+   "lab_w": 250,
+   "val_w": 120,
+   "fmt": "int",
+   "vmax": 2000,
+   "rows": [
+    {
+     "label": "Anti-Jewish",
+     "series": "jew",
+     "hl": true
+    },
+    {
+     "label": "Anti-Muslim",
+     "series": "mus",
+     "color": "#45A4DD"
+    }
+   ]
+  },
+  "rain": {
+   "series": "cum",
+   "per": 100,
+   "unit": "1 dot = 100 anti-Jewish incidents",
+   "unit_y": 1226,
+   "r": 4.5,
+   "col": "#FFD23F",
+   "points": [
+    [
+     -74.0,
+     40.7,
+     40,
+     1.2
+    ],
+    [
+     -118.2,
+     34.05,
+     12,
+     1.2
+    ],
+    [
+     -80.2,
+     26.1,
+     9,
+     0.8
+    ],
+    [
+     -87.6,
+     41.9,
+     5,
+     0.8
+    ],
+    [
+     -75.2,
+     39.95,
+     5,
+     0.6
+    ],
+    [
+     -71.06,
+     42.36,
+     5,
+     0.6
+    ],
+    [
+     -77.0,
+     38.9,
+     5,
+     0.6
+    ],
+    [
+     -122.4,
+     37.77,
+     4,
+     0.8
+    ],
+    [
+     -76.6,
+     39.3,
+     2,
+     0.4
+    ],
+    [
+     -81.7,
+     41.5,
+     1.5,
+     0.5
+    ],
+    [
+     -84.4,
+     33.75,
+     2,
+     0.6
+    ],
+    [
+     -105.0,
+     39.7,
+     1.5,
+     0.6
+    ],
+    [
+     -83.05,
+     42.33,
+     1.5,
+     0.5
+    ],
+    [
+     -122.3,
+     47.6,
+     1,
+     0.5
+    ],
+    [
+     -112.0,
+     33.45,
+     1.5,
+     0.6
+    ],
+    [
+     -95.4,
+     29.76,
+     1.5,
+     0.6
+    ],
+    [
+     -96.8,
+     32.8,
+     1.5,
+     0.6
+    ],
+    [
+     -80.0,
+     40.44,
+     1,
+     0.4
+    ]
+   ],
+   "seed": 3
+  },
+  "dots": {
+   "items": [
+    {
+     "lon": -79.92,
+     "lat": 40.44,
+     "n": 1,
+     "r": 9,
+     "col": "#FFFFFF",
+     "at": "L5:pittsburgh",
+     "label": "Pittsburgh",
+     "ls": 3.0,
+     "ldy": -50
+    }
+   ]
+  },
+  "captions": [
+   {
+    "at": "L2",
+    "text": "2000"
+   },
+   {
+    "at": "L3",
+    "text": "2001: after 9/11"
+   },
+   {
+    "at": "L4",
+    "text": "Every year: over half"
+   },
+   {
+    "at": "L5",
+    "text": "2018: Tree of Life"
+   },
+   {
+    "at": "L6",
+    "text": "2023: after October 7"
+   },
+   {
+    "at": "L7",
+    "text": "2024: a record"
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "2025"
+   }
+  ],
+  "panel_hide": [
+   [
+    0,
+    "L0e+0.1"
+   ],
+   [
+    "L9-0.1",
+    "L10e"
+   ]
+  ],
+  "facts": [
+   {
+    "at": "L9",
+    "until": "L10",
+    "y": 600,
+    "src": "PEW 2020 · FBI 2025",
+    "text": "*2%* of the people. *Two thirds* of religious hate."
+   },
+   {
+    "at": "L10",
+    "until": "L10e",
+    "y": 600,
+    "src": "BJS: MOST HATE CRIMES GO UNREPORTED",
+    "text": "Only crimes *police report* to the FBI."
+   }
+  ],
+  "cards": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "kind": "debunk"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L13e-0.2",
+  "hook_y": 760,
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Pew Research Center",
+   "year": 2020,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "FBI hate crime statistics via JVL",
+   "year": 2025,
+   "at": "L2",
+   "until": "L10"
+  },
+  {
+   "label": "FBI; BJS, Hate Crime Victimization",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "hashtags": [
+  "#antisemitism",
+  "#USA",
+  "#Jewish"
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 26.0,
+  "line1": "2% of Americans.",
+  "line2": "70% OF THE HATE",
+  "sub": "FBI HATE CRIME DATA · 2000 TO 2025"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nJews are about 2% of American adults (Pew, 2020). Yet of all religion-based hate crime incidents reported to the FBI, most target Jews. Every single year since 2000.\n\n1. 2000: 1,109 anti-Jewish incidents, 75% of religion-based incidents.\n2. 2001, after 9/11, anti-Muslim incidents jump from 28 to 481. Jews stay the number one target.\n3. 2018: Pittsburgh. 11 Jews murdered at the Tree of Life synagogue.\n\nBtw, I take one claim about Israel and the Jews at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. 2023, after October 7: 1,832 incidents (68%). 2024: 1,968, a record (70%). 2025: 1,528, still 63%.\n\nThe fair part: these are only crimes that police report to the FBI, and the number of reporting agencies changes year to year (2021 was a transition year). Most hate crimes against people of every faith are never reported to police (BJS).\n\n1 dot = 100 anti-Jewish incidents since 2000, placed where American Jews live (illustrative).\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nיהודים הם כ־2% מהאמריקאים. אבל מכל פשעי השנאה על רקע דת שמדווחים ל־FBI, רובם מכוונים נגד יהודים, בכל שנה מאז 2000. ב־2000: 75%. אחרי 11 בספטמבר גם התקיפות נגד מוסלמים קפצו, מ־28 ל־481. ב־2018: פיטסבורג, 11 יהודים נרצחו בבית הכנסת. ב־2023, אחרי 7 באוקטובר: 1,832. ב־2024: 1,968, שיא. ב־2025: 1,528, עדיין 63%.\n\nהחלק ההוגן: אלה רק פשעים שהמשטרה מדווחת ל־FBI. הרבה קורבנות, מכל הדתות, לא מדווחים בכלל.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: FBI Uniform Crime Reporting Program, Hate Crime Statistics 2000 to 2025 (religion-based incidents by bias), as compiled by the Jewish Virtual Library; ADL on the 2024 FBI data; Pew Research Center, Jewish Americans in 2020 (2.4% of US adults); Bureau of Justice Statistics, Hate Crime Victimization (most hate crimes not reported to police).\nAI voice (Noam's own cloned voice)."
+}
