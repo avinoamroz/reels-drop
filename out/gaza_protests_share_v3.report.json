@@ -1,0 +1,124 @@
+{
+ "id": "gaza_protests_share_v3",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "Deadliest war of *2025?*|Not Gaza.",
+ "duration": 42.53,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/gaza_protests_share_v3.mp4",
+  "cover": "covers/gaza_protests_share_v3_cover.jpg",
+  "preview": "previews/gaza_protests_share_v3_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/gaza_protests_share_v3_0.jpg",
+  "1": "out/frames/gaza_protests_share_v3_1.jpg",
+  "3": "out/frames/gaza_protests_share_v3_3.jpg",
+  "last": "out/frames/gaza_protests_share_v3_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nThe deadliest war of 2025? Not Gaza. It was Russia's war on Ukraine: at least 94,700 killed (Uppsala UCDP). And Sudan saw mass killings in El Fasher.\n\nNow count the protests:\n1. October 2023: in the first three weeks, about 4,200 demonstrations linked to the war, 38% of all demonstrations ACLED recorded worldwide.\n2. Two years later: about 48,000 Gaza-linked demonstrations in 137 countries, 15% of all protests on Earth. About half in the Middle East (Yemen, Morocco, Turkey, Iran), 8,300 in Europe.\n3. By the end of 2025: more than 51,000.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe fair part: ACLED also counts Gaza as nearly 14% of political-violence deaths worldwide in the same two years (about 66,200 of 480,000). It is a deadly war. But Uppsala (UCDP) found the deadliest war of 2025 was Russia's war on Ukraine (at least 94,700 killed), and Sudan saw mass killings in El Fasher. We found no published global protest count for Sudan.\n\nIn my view, every war deserves the world's attention. Not just one.\n\nRunning total animated between ACLED's published counts (Oct 2023, Oct 2025, end of 2025). 1 dot = 150 protests: about 22,000 in the Middle East and 8,300 in Europe (ACLED via SRF); the rest placed by region for illustration.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nהמלחמה הקטלנית ביותר של 2025? לא עזה. מלחמת רוסיה באוקראינה: לפחות 94,700 הרוגים. ובסודן, הרג המוני באל־פאשר. עכשיו נספור הפגנות.\nבשלושת השבועות הראשונים: כ־4,200 הפגנות, 38% מכל ההפגנות בעולם. אחרי שנתיים: כ־48,000 הפגנות ב־137 מדינות, 15% מכל ההפגנות על פני כדור הארץ. כמחצית במזרח התיכון, 8,300 באירופה. עד סוף 2025: יותר מ־51,000.\n\nהחלק ההוגן: לפי ACLED, עזה היא גם כ־14% ממקרי המוות באלימות פוליטית בעולם באותן שנתיים. זו מלחמה קטלנית. אבל המלחמה הקטלנית ביותר של 2025, לפי אוניברסיטת אופסלה, הייתה מלחמת רוסיה באוקראינה (לפחות 94,700 הרוגים), ובסודן היו טבח המוני באל־פאשר. לא מצאנו ספירה עולמית מפורסמת של הפגנות למען סודן.\n\nלדעתי, כל מלחמה ראויה לתשומת הלב של העולם. לא רק אחת.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Gaza",
+  "#Sudan",
+  "#Ukraine"
+ ],
+ "sources": [
+  {
+   "label": "Uppsala UCDP, press release",
+   "year": 2026,
+   "at": "L1",
+   "until": "L3"
+  },
+  {
+   "label": "ACLED",
+   "year": 2025,
+   "at": "L3",
+   "until": "L6"
+  },
+  {
+   "label": "ACLED data factsheet",
+   "year": 2025,
+   "at": "L6",
+   "until": "L8"
+  }
+ ],
+ "transcript": {
+  "score": 0.928,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Deadliest war of twenty twenty five? Not Gaza.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It was Russia's war on Ukraine. Over ninety four thousand killed, says Uppsala University.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And in Sudan, mass killings in El Fasher.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Now count the protests. Gaza, from October twenty twenty three: four thousand two hundred, in three weeks.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Two years later: forty eight thousand, in a hundred thirty seven countries. Fifteen percent of all protests on Earth.",
+    "score": 0.947,
+    "flag": "ok"
+   },
+   {
+    "line": "Sudan? We found no published count.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "To be fair, Gaza is a deadly war too: about fourteen percent of political violence deaths, says ACLED.",
+    "score": 0.722,
+    "flag": "MISS"
+   },
+   {
+    "line": "In my view, every war deserves attention. Not just one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Comment DEBUNK with any claim.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which war was the deadliest?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Deadliest war of 2025, not Gaza. It was Russia's war on Ukraine. Over 94,000 killed, says Uppsala University. And in Sudan, mass killings in al-Fashir. Now count the protests. Gaza from October 2023, 4,200 in three weeks. Two years later, 48,000 in 137 countries, 15% of all protests on Earth. Sudan, we found no published count. To be fair, Gaza's deadly war War 2. About 14% of political violence deaths, says ACL. In my view, every war deserves attention. Not just one. Comment debunk with any claim. If you love Israeli facts, follow Noam Raz for more. So, which war was the deadliest?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/gaza_protests_share_v3.layout.json",
+  "igmask": "previews/gaza_protests_share_v3_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 42.52,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 133.6
+}
