@@ -1,0 +1,161 @@
+{
+ "id": "trees_counter",
+ "account": "noamroz__",
+ "template": "running_map",
+ "hook": "*250 million* trees.|Who *planted* them?",
+ "duration": 57.77,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/trees_counter.mp4",
+  "cover": "covers/trees_counter_cover.jpg",
+  "preview": "previews/trees_counter_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/trees_counter_0.jpg",
+  "1": "out/frames/trees_counter_1.jpg",
+  "3": "out/frames/trees_counter_3.jpg",
+  "last": "out/frames/trees_counter_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n250 million trees. Who planted them?\n\n1901: the Jewish National Fund (KKL-JNF) is founded. Zero trees.\nThe first forest: olive trees planted in Herzl's memory at Hulda.\n1935: the JNF counts about 1.5 million trees (1,473,000).\n1948: Israel is born and planting takes off. New immigrants plant whole hillsides by hand.\nEarly 1970s: tree number 100 million.\nThen forests at the edge of the desert, like Yatir.\n2010: 240 million. Today: more than 250 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nTo be fair: the early pine forests burned easily. Today 55 to 65% of new saplings are native and broadleaf trees.\n\nKKL-JNF says Israel is one of the few countries with more trees today than a century ago.\n\n1 dot = 1 million trees. Milestones from KKL-JNF and the JTA archive; years in between are drawn as straight lines.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n250 מיליון עצים. מי שתל אותם? ב־1901 נוסדה קרן קיימת לישראל, עם אפס עצים. ב־1935 כמיליון וחצי עצים. ב־1948 קמה המדינה, ועולים חדשים נטעו גבעות שלמות ביד. בתחילת שנות השבעים: העץ ה־100 מיליון. ב־2010: 240 מיליון. היום: יותר מ־250 מיליון.\n\nלמען ההגינות: יערות האורן המוקדמים נשרפו בקלות. היום 55 עד 65 אחוז מהשתילים החדשים הם עצים מקומיים ורחבי עלים.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#trees",
+  "#history"
+ ],
+ "sources": [
+  {
+   "label": "KKL-JNF, Forest facts and figures",
+   "year": 2026,
+   "at": "L1",
+   "until": "L4"
+  },
+  {
+   "label": "JNF count, JTA",
+   "year": 1935,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "KKL-JNF history; JTA, 1969",
+   "year": 1969,
+   "at": "L5",
+   "until": "L9"
+  },
+  {
+   "label": "KKL-JNF (240M, 2010); JNF-USA (250M+)",
+   "year": 2026,
+   "at": "L9",
+   "until": "L11"
+  },
+  {
+   "label": "KKL-JNF, Forest facts and figures",
+   "year": 2026,
+   "at": "L11",
+   "until": "L13"
+  }
+ ],
+ "transcript": {
+  "score": 0.975,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Two hundred fifty million trees. Who planted them?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel has more trees today than a century ago, and most of its forests were planted by hand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen oh one. The Jewish National Fund is founded. Zero trees.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The first forest: olive trees, planted for Herzl.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen thirty-five: about one point five million trees.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nineteen forty-eight. Israel is born, and planting takes off.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "New immigrants plant whole hillsides, by hand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "By the early seventies: tree number one hundred million.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Then forests at the edge of the desert, like Yatir.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty ten: two hundred forty million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Today: more than two hundred fifty million trees.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "To be fair, the early pine forests burned easily. Today, fifty-five to sixty-five percent of new saplings are native and broadleaf trees.",
+    "score": 0.958,
+    "flag": "ok"
+   },
+   {
+    "line": "More trees than a century ago. Planted by hand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment debunk. Got an idea? Comment idea.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So: two hundred fifty million trees. Who planted them?",
+    "score": 0.889,
+    "flag": "ok"
+   }
+  ],
+  "heard": "250 million trees. Who planted them? Israel has more trees today than a century ago, and most of its forests were planted by hand. 1901. The Jewish National Fund is founded. Zero trees. The first forest. Olive trees planted for Herzl. 1935. About 1.5 million trees. 1948. Israel is born, and planting takes off. New immigrants plant whole hillsides by hand. by the early 70s, tree number 100 million, then forests at the edge of the dust, like Yatir. 2010, 240 million. Today, more than 250 million trees. To be fair, the early pine forests burned easily. Today, 55-65% of new saplings are native and broadleaf trees. More trees than a century ago. Planted by hand, heard a claim about Israel, comment debunk, got an idea, comment idea. If you love Israeli facts, follow Noam Raz for more. So 250 million trees, who planted them?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/trees_counter.layout.json",
+  "igmask": "previews/trees_counter_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 57.78,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 305.8
+}
