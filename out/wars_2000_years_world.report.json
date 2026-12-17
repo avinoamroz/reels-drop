@@ -1,0 +1,144 @@
+{
+ "id": "wars_2000_years_world",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*2,000* years of war.|Where's *Israel?*",
+ "duration": 53.77,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/wars_2000_years_world.mp4",
+  "cover": "covers/wars_2000_years_world_cover.jpg",
+  "preview": "previews/wars_2000_years_world_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/wars_2000_years_world_0.jpg",
+  "1": "out/frames/wars_2000_years_world_1.jpg",
+  "3": "out/frames/wars_2000_years_world_3.jpg",
+  "last": "out/frames/wars_2000_years_world_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n2,000 years of war. Where's Israel? The deadliest wars and mass killings since year 1, on one map (Matthew White's estimates; Pinker's where higher):\n\n1. China's Three Kingdoms 4.1M. An Lushan revolt 13M (White) to 36M (Pinker). Genghis Khan's Mongols 40M. Timur 17M.\n2. Atlantic slave trade 16M (White) to 18M (Pinker). Thirty Years' War 7.5M. Taiping war 20M.\n3. World War I 15M. Stalin 20M. World War II 55M (Pinker) to 66M (White). Mao 40M.\n4. Korea 3M. Vietnam 4.2M. Iran-Iraq 0.7M. Rwanda 0.94M. Congo 3.8M. Sudan's wars 2.6M. Syria 350,000 (UN) to 620,000 (SOHR).\nTotal: over 270 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe Arab-Israeli conflict, every war since 1948, all sides, fighters included, Gaza included: about 180,000 (my sum of published counts; Gaza figure from the HAMAS-run health ministry, Dec 2026). On this map, less than one dot.\n\nEvery life counts. So which conflict do you hear about every single day?\n\nAncient numbers are rough: they often come from census drops that mix deaths with people who fled or went uncounted. 1 dot = 1 million dead.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n2,000 שנות מלחמה. איפה ישראל? שלוש הממלכות בסין, מרד אן לושאן, המונגולים, טימור, סחר העבדים האטלנטי, מלחמת שלושים השנים, מרד טאיפינג, שתי מלחמות העולם, סטלין, מאו, קוריאה, וייטנאם, איראן-עיראק, רואנדה, קונגו, סודן, סוריה: יותר מ־270 מיליון הרוגים. הסכסוך הערבי-ישראלי, כל המלחמות מאז 1948, כל הצדדים, כולל עזה: כ־180,000. על המפה הזו, פחות מנקודה אחת. כל חיים חשובים. אז על איזה סכסוך אתם שומעים כל יום?\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#history",
+  "#war"
+ ],
+ "sources": [
+  {
+   "label": "M. White 2011; S. Pinker 2011",
+   "year": 2011,
+   "at": "L2",
+   "until": "L8-0.2"
+  },
+  {
+   "label": "White 2011; UN OHCHR; SOHR",
+   "year": 2024,
+   "at": "L8",
+   "until": "L9-0.2"
+  },
+  {
+   "label": "War tables; Gaza MoH (HAMAS-run)",
+   "year": 2026,
+   "at": "L9",
+   "until": "L12-0.2"
+  }
+ ],
+ "transcript": {
+  "score": 0.94,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Two thousand years of war. Where's Israel?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The deadliest wars and mass killings since year one. One dot is a million dead.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "China's Three Kingdoms: 4 million. The An Lushan revolt: 13 to 36 million.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Genghis Khan's Mongols: about 40 million. Timur: 17 million.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "The Atlantic slave trade: 16 million. The Thirty Years' War.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "China's Taiping war: 20 million.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "World War One. Stalin. World War Two: up to 66 million. Mao: 40 million.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Korea. Vietnam. Iran and Iraq. Rwanda. Congo. Sudan. Syria.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Over 270 million dead.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now the Arab-Israeli conflict. Every war since nineteen forty eight, all sides, Gaza included.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "About 180,000. On this map, less than one dot.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every life counts. So which conflict do you hear about every single day?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Comment DEBUNK with a claim, or IDEA with an idea.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "Two thousand years of war. Where's Israel?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "2,000 years of war. Where's Israel? The deadliest wars and mass killings since year one. One dot is a million dead. China's three kingdoms. Four million. The English on revolt. 13 to 36 million. Genghis Khan's Mongols. About 40 million. Timmer. 17 million. The Atlantic slave trade. 16 million. The 30 years war. China's typing war. 20 million. World War I. Stalin. World War II. Up to 66 million. Mao. 40 million. Korea. Vietnam. Iran and Iraq. Rwanda. Congo. Sudan. Syria. Over 270 million dead. Now, the Arab-Israeli conflict. Every war since 1948, all sides, Gaza included. About 180,000. On this map, less than one dot. Every life counts. So which conflict do you hear about every single day? Comment Db up with a claim. Or IDA with an idea. If you love Israeli facts, follow Noam Raz for more. 2000 years of war. Where is Israel?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/wars_2000_years_world.layout.json",
+  "igmask": "previews/wars_2000_years_world_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 53.78,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 171.5
+}
