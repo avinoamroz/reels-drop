@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "Britain, 2000: *405*|incidents. Today?",
- "duration": 60.23,
+ "duration": 62.43,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.8
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/europe_antisemitic_incidents.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.968,
+  "score": 0.949,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -83,18 +83,18 @@
    },
    {
     "line": "Twenty fourteen, the Gaza war. Britain passes a thousand. Germany: sixteen hundred crimes.",
-    "score": 0.923,
+    "score": 0.846,
     "flag": "ok"
    },
    {
-    "line": "Then October seventh. Britain, twenty twenty three: four thousand two hundred ninety eight. A record.",
-    "score": 0.867,
+    "line": "Then October seventh. Britain, twenty twenty three: four thousand two hundred ninety eight. The most ever.",
+    "score": 0.938,
     "flag": "ok"
    },
    {
     "line": "Germany, twenty twenty five: six and a half thousand. Almost half linked to Israel.",
-    "score": 1.0,
-    "flag": "ok"
+    "score": 0.786,
+    "flag": "MISS"
    },
    {
     "line": "And Britain today: three thousand seven hundred. Nine times two thousand.",
@@ -122,7 +122,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Britain 2000. 405 anti-Semitic incidents. Today, let's run the clock. Britain, France, Germany. 1999. France records 82 anti-Semitic acts. Then the second Intifada. 2000. 744. And it repeats. Every war in the Middle East, a spike in Europe. 2014, the Gaza War. Britain passes 1000. Germany. 1600 crimes. Then October 7th. Britain 2023. 4298. Erect. Germany. 2025. Six and a half thousand. Almost half linked to Israel. And Britain today. 3,700. Nine times two thousand. The fair part. Each country counts differently. Britain counts incidents. Germany counts crimes. But all three point the same way. In my view, when Israel is at war, Jews in Europe to pay the price. Heard a claim about Israel? Comment, debunk. Got an idea? Comment, idea. If you love Israeli facts, follow Noam Raz for more. Next time someone says it's only about Israel, rewind.",
+  "heard": "Britain 2000, 405 anti-Semitic incidents. Today, let's run the clock. Britain, France, Germany. 1999, France records 82 anti-Semitic acts. Then the second intifada, 2,744. And it repeats, every war in the Middle East, a spike in Europe. 2014, the Gaza War. Britain passes 1,000. Germany, 1,600 crimes. Then October 7th. Britain, 2023, 4,298, the most ever. Germany, 2025, 6,500, almost half linked to Israel. And Britain today, 3,700, nine times 2,000. The fair part, each country counts differently. Britain counts incidents, Germany counts crimes, but all three point the same way. In my view, when Israel is at war, Jews in Europe pay the price. Heard a claim about Israel, comment debunk, got an idea, comment IDEA. If you love Israeli facts, follow Noam Roz for more. Next time someone says it's only about Israel Rewind.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -135,11 +135,11 @@
   "igmask": "previews/europe_antisemitic_incidents_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 60.24,
+ "body_s": 62.43,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.8
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 168.8
+ "render_s": 172.0
 }
