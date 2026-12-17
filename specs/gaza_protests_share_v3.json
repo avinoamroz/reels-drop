@@ -1,0 +1,491 @@
+{
+ "account": "noamroz__",
+ "template": "live_counter",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.1,
+  "maxpause": 0.22,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Forty eight thousand": "48,000",
+  "forty eight thousand": "48,000",
+  "Fifteen percent": "15%",
+  "fifteen percent": "15%",
+  "four thousand two hundred": "4,200",
+  "Thirty eight percent": "38%",
+  "thirty eight percent": "38%",
+  "a hundred thirty seven": "137",
+  "eight thousand three hundred": "8,300",
+  "fifty one thousand": "51,000",
+  "fourteen percent": "14%",
+  "twenty twenty five": "2025",
+  "twenty twenty three": "2023",
+  "ninety four thousand": "94,000",
+  "Comment debunk": "Comment DEBUNK"
+ },
+ "hashtags": [
+  "#Gaza",
+  "#Sudan",
+  "#Ukraine"
+ ],
+ "id": "gaza_protests_share_v3",
+ "hook": "Deadliest war of *2025?*|Not Gaza.",
+ "lines": [
+  {
+   "say": "Deadliest war of twenty twenty five? Not Gaza.",
+   "gap": 0.15
+  },
+  {
+   "say": "It was Russia's war on Ukraine. Over ninety four thousand killed, says Uppsala University."
+  },
+  {
+   "say": "And in Sudan, mass killings in El Fasher."
+  },
+  {
+   "say": "Now count the protests. Gaza, from October twenty twenty three: four thousand two hundred, in three weeks."
+  },
+  {
+   "say": "Two years later: forty eight thousand, in a hundred thirty seven countries. Fifteen percent of all protests on Earth."
+  },
+  {
+   "say": "Sudan? We found no published count."
+  },
+  {
+   "say": "To be fair, Gaza is a deadly war too: about fourteen percent of political violence deaths, says ACLED."
+  },
+  {
+   "say": "In my view, every war deserves attention. Not just one."
+  },
+  {
+   "say": "Comment DEBUNK with any claim."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, which war was the deadliest?"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "PROTEST",
+   "year": 2026
+  },
+  "title": {
+   "text": "Which war gets the *streets?*"
+  },
+  "cam0": [
+   20.0,
+   24.0,
+   235,
+   700,
+   500
+  ],
+  "panel": [
+   60,
+   880,
+   920,
+   1262
+  ],
+  "series": {
+   "cum": [
+    [
+     2023.76,
+     0
+    ],
+    [
+     2023.82,
+     4200
+    ],
+    [
+     2025.77,
+     48000
+    ],
+    [
+     2025.999,
+     51000
+    ]
+   ]
+  },
+  "total": {
+   "series": "cum",
+   "label": "GAZA-LINKED PROTESTS",
+   "x": 660,
+   "y": 990,
+   "size": 96,
+   "fmt": "int"
+  },
+  "rain": {
+   "series": "cum",
+   "per": 150,
+   "unit": "1 dot = 150 protests",
+   "unit_y": 1232,
+   "r": 4,
+   "col": "#FFD23F",
+   "points": [
+    [
+     44.2,
+     15.4,
+     7000,
+     3.0
+    ],
+    [
+     -6.8,
+     33.0,
+     4500,
+     3.0
+    ],
+    [
+     32.9,
+     39.9,
+     3500,
+     4.0
+    ],
+    [
+     51.4,
+     35.7,
+     3000,
+     5.0
+    ],
+    [
+     31.2,
+     30.0,
+     1000,
+     3.0
+    ],
+    [
+     36.0,
+     31.9,
+     1200,
+     1.5
+    ],
+    [
+     44.4,
+     33.3,
+     900,
+     3.0
+    ],
+    [
+     35.5,
+     33.9,
+     900,
+     1.0
+    ],
+    [
+     -0.1,
+     51.5,
+     1800,
+     2.5
+    ],
+    [
+     2.35,
+     48.9,
+     1500,
+     2.5
+    ],
+    [
+     10.0,
+     51.0,
+     1700,
+     3.5
+    ],
+    [
+     12.5,
+     41.9,
+     1300,
+     3.0
+    ],
+    [
+     -3.7,
+     40.4,
+     1000,
+     3.0
+    ],
+    [
+     4.9,
+     52.4,
+     1000,
+     2.0
+    ],
+    [
+     -77.0,
+     39.0,
+     4500,
+     7.0
+    ],
+    [
+     -118.0,
+     34.0,
+     1800,
+     4.0
+    ],
+    [
+     -79.4,
+     43.7,
+     1200,
+     3.0
+    ],
+    [
+     73.0,
+     31.5,
+     2500,
+     4.0
+    ],
+    [
+     106.8,
+     -6.2,
+     1800,
+     3.0
+    ],
+    [
+     90.4,
+     23.8,
+     1500,
+     2.0
+    ],
+    [
+     101.7,
+     3.1,
+     1000,
+     2.0
+    ],
+    [
+     151.2,
+     -33.9,
+     1000,
+     3.0
+    ],
+    [
+     3.4,
+     6.5,
+     400,
+     3.0
+    ],
+    [
+     -58.4,
+     -34.6,
+     436,
+     6.0
+    ]
+   ],
+   "seed": 21
+  },
+  "tail": 0.3,
+  "hook_y": 760,
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 2023.76
+    },
+    {
+     "at": "L3",
+     "year": 2023.76
+    },
+    {
+     "at": "L3:weeks",
+     "year": 2023.82
+    },
+    {
+     "at": "L4",
+     "year": 2023.82
+    },
+    {
+     "at": "L4:later",
+     "year": 2025.77
+    },
+    {
+     "at": "L4e",
+     "year": 2025.999
+    }
+   ],
+   "x": 250,
+   "y": 990,
+   "size": 96
+  },
+  "bars": {
+   "style": "inline",
+   "title": "WHERE (ACLED, 2 YEARS)",
+   "x0": 100,
+   "x1": 880,
+   "y0": 1122,
+   "rowh": 50,
+   "fs": 40,
+   "lab_w": 250,
+   "val_w": 140,
+   "fmt": "int",
+   "vmax": 24000,
+   "at": "L4:fifteen",
+   "rows": [
+    {
+     "label": "Middle East",
+     "value": 22000,
+     "hl": true,
+     "at": "L4:fifteen",
+     "prefix": "~"
+    },
+    {
+     "label": "Europe",
+     "value": 8300,
+     "color": "#45A4DD",
+     "at": "L4:fifteen+0.4"
+    }
+   ]
+  },
+  "captions": [
+   {
+    "at": "L1",
+    "text": "Ukraine: 94,700+ killed"
+   },
+   {
+    "at": "L2",
+    "text": "Sudan: El Fasher"
+   },
+   {
+    "at": "L3",
+    "text": "Now count the protests"
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "text": "Gaza: 15% of all protests"
+   }
+  ],
+  "facts": [
+   {
+    "at": "L5",
+    "until": "L6",
+    "y": 600,
+    "src": "SUDAN PROTESTS",
+    "text": "Global count: *none published* that we found"
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "y": 600,
+    "src": "ACLED, 2025",
+    "text": "Gaza: about *14%* of political-violence deaths"
+   },
+   {
+    "at": "L7",
+    "until": "L7e",
+    "y": 600,
+    "src": "IN MY VIEW",
+    "text": "Every war deserves attention. *Not just one.*"
+   }
+  ],
+  "labels": [
+   {
+    "text": "Ukraine",
+    "lon": 31.0,
+    "lat": 49.0,
+    "dy": -52,
+    "at": "L1",
+    "until": "L3"
+   },
+   {
+    "text": "Sudan",
+    "lon": 25.3,
+    "lat": 13.6,
+    "dy": 52,
+    "at": "L2",
+    "until": "L3"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.4,
+    "lat": 31.45,
+    "dy": 52,
+    "at": "L3",
+    "until": "L4"
+   }
+  ],
+  "dots": {
+   "items": [
+    {
+     "lon": 31.0,
+     "lat": 49.0,
+     "n": 1,
+     "r": 9,
+     "col": "#FF6B6B",
+     "at": "L1:ukraine"
+    },
+    {
+     "lon": 25.3,
+     "lat": 13.6,
+     "n": 1,
+     "r": 9,
+     "col": "#FF6B6B",
+     "at": "L2:sudan"
+    },
+    {
+     "lon": 34.4,
+     "lat": 31.45,
+     "n": 1,
+     "r": 9,
+     "col": "#FFFFFF",
+     "at": "L3:gaza"
+    }
+   ]
+  },
+  "loop_at": "L10e-0.2",
+  "panel_hide": [
+   [
+    0,
+    "L3-0.1"
+   ],
+   [
+    "L5-0.1",
+    "END+1"
+   ]
+  ],
+  "cards": [
+   {
+    "at": "L8",
+    "until": "L9",
+    "kind": "debunk"
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "kind": "follow"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Uppsala UCDP, press release",
+   "year": 2026,
+   "at": "L1",
+   "until": "L3"
+  },
+  {
+   "label": "ACLED",
+   "year": 2025,
+   "at": "L3",
+   "until": "L6"
+  },
+  {
+   "label": "ACLED data factsheet",
+   "year": 2025,
+   "at": "L6",
+   "until": "L8"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 6.0,
+  "line1": "Deadliest war of 2025?",
+  "line2": "NOT GAZA",
+  "sub": "UCDP · ACLED · 2023 TO 2025"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nThe deadliest war of 2025? Not Gaza. It was Russia's war on Ukraine: at least 94,700 killed (Uppsala UCDP). And Sudan saw mass killings in El Fasher.\n\nNow count the protests:\n1. October 2023: in the first three weeks, about 4,200 demonstrations linked to the war, 38% of all demonstrations ACLED recorded worldwide.\n2. Two years later: about 48,000 Gaza-linked demonstrations in 137 countries, 15% of all protests on Earth. About half in the Middle East (Yemen, Morocco, Turkey, Iran), 8,300 in Europe.\n3. By the end of 2025: more than 51,000.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe fair part: ACLED also counts Gaza as nearly 14% of political-violence deaths worldwide in the same two years (about 66,200 of 480,000). It is a deadly war. But Uppsala (UCDP) found the deadliest war of 2025 was Russia's war on Ukraine (at least 94,700 killed), and Sudan saw mass killings in El Fasher. We found no published global protest count for Sudan.\n\nIn my view, every war deserves the world's attention. Not just one.\n\nRunning total animated between ACLED's published counts (Oct 2023, Oct 2025, end of 2025). 1 dot = 150 protests: about 22,000 in the Middle East and 8,300 in Europe (ACLED via SRF); the rest placed by region for illustration.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nהמלחמה הקטלנית ביותר של 2025? לא עזה. מלחמת רוסיה באוקראינה: לפחות 94,700 הרוגים. ובסודן, הרג המוני באל־פאשר. עכשיו נספור הפגנות.\nבשלושת השבועות הראשונים: כ־4,200 הפגנות, 38% מכל ההפגנות בעולם. אחרי שנתיים: כ־48,000 הפגנות ב־137 מדינות, 15% מכל ההפגנות על פני כדור הארץ. כמחצית במזרח התיכון, 8,300 באירופה. עד סוף 2025: יותר מ־51,000.\n\nהחלק ההוגן: לפי ACLED, עזה היא גם כ־14% ממקרי המוות באלימות פוליטית בעולם באותן שנתיים. זו מלחמה קטלנית. אבל המלחמה הקטלנית ביותר של 2025, לפי אוניברסיטת אופסלה, הייתה מלחמת רוסיה באוקראינה (לפחות 94,700 הרוגים), ובסודן היו טבח המוני באל־פאשר. לא מצאנו ספירה עולמית מפורסמת של הפגנות למען סודן.\n\nלדעתי, כל מלחמה ראויה לתשומת הלב של העולם. לא רק אחת.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "caption_sources": "Sources: ACLED, infographic \"Global demonstrations in response to the Israel-Palestine conflict\" (7 Nov 2023: about 4,200 events in the first three weeks, 38% of all demonstrations worldwide); ACLED, two years after 7 October 2023 (about 48,000 demonstrations in 137 countries, 15% of all demonstrations; ACLED on X, Oct 2025) and data factsheet (Gaza: over 66,200 of over 480,000 political-violence fatalities); SRF (Oct 2025) citing ACLED (about 22,000 in the Middle East, 8,300 in Europe); press citing ACLED (more than 51,000 by end of 2025); Uppsala Conflict Data Program, press release 9 Jun 2026 (2025: Russia-Ukraine at least 94,700 deaths, the deadliest conflict; El Fasher one-sided violence).\nAI voice (Noam's own cloned voice)."
+}
