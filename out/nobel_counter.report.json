@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*14* Nobel laureates.|One *tiny* country.",
- "duration": 52.87,
+ "duration": 53.33,
  "audio": {
-  "lufs": -16.3,
-  "true_peak": -2.1
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/nobel_counter.mp4",
@@ -19,8 +19,8 @@
   "3": "out/frames/nobel_counter_3.jpg",
   "last": "out/frames/nobel_counter_last.jpg"
  },
- "caption_en": "Send this to the next person who asks.\n\n14 Nobel laureates. One tiny country, with about 1 in 800 people on Earth.\n\n1. 1966: Agnon (Literature). 1978: Begin (Peace). 1994: Rabin and Peres (Peace).\n2. Then science: Kahneman (2002), Hershko and Ciechanover (2004), Aumann (2005), Ada Yonath (2009, the first Israeli woman), Shechtman (2011), Levitt and Warshel (2013), Angrist (2021), Mokyr (2025).\n3. Chemistry 6, Economics 4, Peace 3, Literature 1.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. Jews are about 0.2% of humanity, yet about 22% of individual laureates (at least 220 of 965, 1901 to 2025).\n\nIn my view, that's not genes. It's a culture of questions and arguments. Fair note: Levitt, Warshel, Angrist and Mokyr are dual citizens who did much of their work abroad. Dots: city most linked to each laureate (illustrative).\n\nHeard a claim about Israel? Comment DEBUNK 👇\nJoin us: follow @noamroz__ and share.",
- "caption_he": "שלחו את זה למי שהבא ישאל.\n\n14 זוכי פרס נובל. מדינה אחת קטנה. בישראל חי בערך אחד מכל 800 בני אדם בעולם. 1966: הראשון, ש\"י עגנון. 1978: מנחם בגין. 1994: רבין ופרס. ואז המדע: כהנמן, הרשקו וצ'חנובר, אומן, עדה יונת (הישראלית הראשונה שזכתה), שכטמן, לויט וורשל, אנגריסט, ומוקיר ב־2025. שישה מהם בכימיה.\n\nבעולם: היהודים הם כ־0.2% מהאנושות, ובכל זאת יותר מאחד מכל חמישה זוכי נובל הוא יהודי.\n\nלדעתי, זה לא גנים. זו תרבות של שאלות וויכוחים. הערה הוגנת: חלקם בעלי אזרחות כפולה שעשו את רוב עבודתם בחו\"ל.\n\nשמעתם טענה על ישראל? כתבו DEBUNK 👇",
+ "caption_en": "Send this to the next person who asks.\n\n14 Nobel laureates. One tiny country, with about 1 in 800 people on Earth.\n\n1. 1966: Agnon (Literature). 1978: Begin (Peace). 1994: Rabin and Peres (Peace).\n2. Then science: Kahneman (2002), Hershko and Ciechanover (2004), Aumann (2005), Ada Yonath (2009, the first Israeli woman), Shechtman (2011), Levitt and Warshel (2013), Angrist (2021), Mokyr (2025).\n3. Chemistry 6, Economics 4, Peace 3, Literature 1.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. Jews are about 0.2% of humanity, yet about 22% of individual laureates (at least 220 of 965, 1901 to 2025).\n\nThat's not genes. It's a culture of questions and arguments. Dots: city most linked to each laureate (illustrative).\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n14 זוכי פרס נובל. מדינה אחת קטנה. בישראל חי בערך אחד מכל 800 בני אדם בעולם. 1966: הראשון, ש\"י עגנון. 1978: מנחם בגין. 1994: רבין ופרס. ואז המדע: כהנמן, הרשקו וצ'חנובר, אומן, עדה יונת (הישראלית הראשונה שזכתה), שכטמן, לויט וורשל, אנגריסט, ומוקיר ב־2025. שישה מהם בכימיה.\n\nבעולם: היהודים הם כ־0.2% מהאנושות, ובכל זאת יותר מאחד מכל חמישה זוכי נובל הוא יהודי.\n\nזה לא גנים. זו תרבות של שאלות וויכוחים.",
  "hashtags": [
   "#Israel",
   "#NobelPrize",
@@ -37,11 +37,11 @@
    "label": "Jewish laureates: JVL; world Jews: JPR",
    "year": 2025,
    "at": "L9",
-   "until": "L13"
+   "until": "L12"
   }
  ],
  "transcript": {
-  "score": 0.93,
+  "score": 0.908,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -56,7 +56,7 @@
    },
    {
     "line": "Nineteen sixty-six. The first: Shmuel Yosef Agnon, for literature.",
-    "score": 0.9,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -71,8 +71,8 @@
    },
    {
     "line": "Then science takes over. Kahneman. Hershko and Ciechanover.",
-    "score": 0.875,
-    "flag": "ok"
+    "score": 0.75,
+    "flag": "MISS"
    },
    {
     "line": "Aumann. Ada Yonath, the first Israeli woman to win.",
@@ -81,7 +81,7 @@
    },
    {
     "line": "Shechtman. Levitt and Warshel. Angrist. And Mokyr, in twenty twenty-five.",
-    "score": 0.727,
+    "score": 0.545,
     "flag": "MISS"
    },
    {
@@ -100,17 +100,7 @@
     "flag": "ok"
    },
    {
-    "line": "In my view, that's not genes. It's a culture of questions and arguments.",
-    "score": 0.923,
-    "flag": "ok"
-   },
-   {
-    "line": "Fair note: some are dual citizens who did much of their work abroad.",
-    "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "Heard a claim about Israel? Comment debunk.",
+    "line": "That's not genes. It's a culture of questions and arguments.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -120,7 +110,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "14 Nobel laureates. One tiny country. Israel has about 1 in 800 people on earth. Watch the count. 1966. The first, Shmuel Yosef Agnone for Literature. 1978. Menachem begin for Peace with Egypt. 1994. Rabin and Paris. Peace again. Then science takes over. Kahneman. Hershko and Shekhanover. Amen. Adeyanath. The first Israeli woman to win. Shekhan. Levitt and Worshel, Angrist, and Wocher in 2025. Fourteen laureates, six of them in chemistry, now the whole world. Jews are about 0.2% of humanity, yet more than one in five Nobel laureates is Jewish. In my view, that's not genius. It's a culture of questions and arguments. Fair note, some are dual citizens who did much of their work abroad. Heard a claim about Israel. Comment, debunk. If you love Israeli facts, follow Noam Roz for more. Fourteen Nobel laureates, one tiny country.",
+  "heard": "14 Nobel laureates. One tiny country. Israel has about 1 in 800 people on earth. Watch the count. 1966. The first, Shmuel Yosef Agnon. For Literature. 1978. Menachem Begin. For Peace with Egypt. 1994. Rabin and Paris. Peace Again. Then, Science Takes Over. Kahneman. Hirschko and Shekhanova. Almon, Adayana the first Israeli woman to win, Shekman, Levit and Warsaw, Angost, and Mokir in 2025. Fourteen laureates, six of them in chemistry, now the whole world. Jews are about 0.2 percent of humanity. Yet more than one in five Nobel laureates is Jewish. That's not genes, it's a culture of questions and arguments. If you love Israeli facts, follow Noam Rose for more. 14 Nobel laureates, one tiny country.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -133,11 +123,40 @@
   "igmask": "previews/nobel_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 52.86,
+ "body_s": 53.34,
  "mix": {
-  "lufs": -16.3,
-  "true_peak": -2.1
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 171.7
+ "render_s": 210.7,
+ "pron_gate": {
+  "result": "pass",
+  "n": 23,
+  "failed": [],
+  "unknown": [
+   "agnon",
+   "angrist",
+   "aumann",
+   "begin",
+   "ciechanover",
+   "country",
+   "earth",
+   "egypt",
+   "hershko",
+   "kahneman",
+   "menachem",
+   "mokyr",
+   "nobel",
+   "peres",
+   "rabin",
+   "shechtman",
+   "shmuel",
+   "warshel",
+   "yonath",
+   "yosef"
+  ],
+  "sheet": "out/nobel_counter.pron.mp3",
+  "vocalised": []
+ }
 }
