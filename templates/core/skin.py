@@ -27,7 +27,7 @@ PRESETS = {
                      ocean="#07130F", land="#1D4739", land_b="#3F8A72", grid="#5FE3B3", font="Poppins"),
     "graphite": dict(bg0="#111316", bg1="#2A2F38", accent="#1E9BD7", hi="#FF5CA8", text="#FFFFFF", soft="#D8DEE8", muted="#8E97A6",
                      ocean="#0C0E11", land="#2B313B", land_b="#5A6576", grid="#4FD8FF", font="FiraSans"),
-    "lagoon":   dict(bg0="#05222A", bg1="#0E4350", accent="#1C9C8E", hi="#FFB04D", text="#F5FFFE", soft="#CDEDEA", muted="#86B5B5",
+    "lagoon":   dict(bg0="#05222A", bg1="#0E4350", accent="#1C9C8E", hi="#8CF0FF", text="#F5FFFE", soft="#CDEDEA", muted="#86B5B5",
                      ocean="#041A20", land="#13434D", land_b="#2E808B", grid="#7FE7D9", font="DMSans"),
     "royal":    dict(bg0="#0F112C", bg1="#2A2E6E", accent="#5D6CF5", hi="#5CF2C8", text="#FFFFFF", soft="#D9DEFF", muted="#949BD0",
                      ocean="#0A0C24", land="#242866", land_b="#4B53AA", grid="#9DB2FF", font="ArchivoBlack"),
