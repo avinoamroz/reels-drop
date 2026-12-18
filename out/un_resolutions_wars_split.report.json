@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "split_footage",
  "hook": "1.5 million dead.|How many *resolutions?*",
- "duration": 63.07,
+ "duration": 62.17,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.2,
+  "true_peak": -1.8
  },
  "outputs": {
   "mp4": "out/un_resolutions_wars_split.mp4",
@@ -71,11 +71,11 @@
   }
  ],
  "transcript": {
-  "score": 0.987,
+  "score": 0.98,
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "Almost one and a half million dead. How many U.N. resolutions?",
+    "line": "Almost one and a half million dead. How many UN resolutions?",
     "score": 1.0,
     "flag": "ok"
    },
@@ -91,7 +91,7 @@
    },
    {
     "line": "Who's the killer? Not Jews. Meh.",
-    "score": 0.833,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -126,7 +126,7 @@
    },
    {
     "line": "Resolutions? One hundred eighty-eight. Wait, Jews? Pile them up.",
-    "score": 1.0,
+    "score": 0.8,
     "flag": "ok"
    },
    {
@@ -145,12 +145,12 @@
     "flag": "ok"
    },
    {
-    "line": "So next time someone says the U.N. counts every victim, ask them.",
+    "line": "So next time someone says the UN counts every victim, ask them.",
     "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "Almost one and a half million dead. How many U.N. resolutions? Dead in conflicts since 2011. Syria, over 400,000 dead. Resolutions, about one a year. Who is the killer? Not Jews. Meh. Ethiopia, over 300,000. Zero. Afghanistan, over 200,000. Zero. Sudan, Yemen, Iraq, Nigeria, Congo, zero, zero, zero. 10 more conflicts. Zero. Next. Now, Israel and the Palestinians, About 80,000 dead. How many were Hamas fighters? Hamas admitted 6,000. Israel says over 22,000. Resolutions? 188. Wait, Jews, pile them up. And most came before October 7th, in years with a few hundred deaths. You say lives matter? Almost one and a half million dead. About 10 resolutions. 80,000 dead. 188. Every death is a tragedy. Gaza's too. But that's not human rights. That's obsession. If you love Israeli facts, follow Noam Rose. for more. So next time someone says the UN counts every victim, ask them.",
+  "heard": "Almost one and a half million dead. How many UN resolutions? Dead in conflicts since 2011. Syria, over 400,000 dead. Resolutions, about one a year. Who's the killer? Not Jews, meh, Ethiopia. Over 300,000, zero. Afghanistan, over 200,000, zero. Sudan, Yemen, Iraq, Nigeria, Congo, zero, zero, zero. 10 more conflicts, zero. Next, now Israel and the Palestinians, about 80,000 dead. How many were Hamas fighters? Hamas admitted 6,000. Israel says over 22,000. Resolutions, 188. Weight juice. Pile them up. And most came before October 7th. In years with a few hundred deaths, you say lives matter. Almost one and a half million dead, about 10 resolutions. 80,000 dead, 188. Every death is a tragedy. Gaza's too. But that's not human rights. That's obsession. If you love Israeli facts, follow Noam Rose for more. So next time someone says the UN counts every victim, ask them.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -163,21 +163,20 @@
   "igmask": "previews/un_resolutions_wars_split_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 63.08,
+ "body_s": 62.16,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.2,
+  "true_peak": -1.8
  },
  "lint_warnings": [],
- "render_s": 109.4,
+ "render_s": 142.2,
  "pron_gate": {
-  "result": "fail",
-  "n": 19,
-  "failed": [
-   "U.N (score 0.48 < 0.5)"
-  ],
+  "result": "pass",
+  "n": 18,
+  "failed": [],
   "unknown": [
    "congo",
+   "ethiopia",
    "gaza",
    "iraq",
    "one",
@@ -186,7 +185,6 @@
    "syria",
    "three",
    "two",
-   "u_n",
    "years",
    "yemen"
   ],

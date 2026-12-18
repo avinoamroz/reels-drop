@@ -4,10 +4,10 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.9,
+   "secs": 4.18,
    "words": 11,
    "exact": true,
-   "text": "Almost one and a half million dead. How many U.N. resolutions?",
+   "text": "Almost one and a half million dead. How many UN resolutions?",
    "gate": {
     "takes": 1,
     "spliced": [],
@@ -16,17 +16,8 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n ɪ",
-      "score": 1.0,
-      "ok": true,
-      "why": []
-     },
-     {
-      "word": "U.N",
-      "slug": "u_n",
-      "target_ipa": "jˌuːˈɛnz",
-      "heard_ipa": "j uː w ɛ n ɹ ʌ",
-      "score": 0.62,
+      "heard_ipa": "s w o n",
+      "score": 0.767,
       "ok": true,
       "why": []
      }
@@ -36,7 +27,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.32,
+   "secs": 3.11,
    "words": 6,
    "exact": true,
    "text": "Dead in conflicts since twenty eleven."
@@ -44,7 +35,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.55,
+   "secs": 6.36,
    "words": 11,
    "exact": true,
    "text": "Syria: over four hundred thousand dead. Resolutions? About one a year.",
@@ -56,8 +47,8 @@
       "word": "Syria",
       "slug": "syria",
       "target_ipa": "sˈɪɹiə",
-      "heard_ipa": "s ɪ ɹ i ɐ",
-      "score": 0.92,
+      "heard_ipa": "s i5 ɹ əɜ",
+      "score": 0.6,
       "ok": true,
       "why": []
      },
@@ -65,7 +56,7 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w a n iː",
+      "heard_ipa": "w aː n aɪ",
       "score": 0.867,
       "ok": true,
       "why": []
@@ -76,7 +67,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.13,
+   "secs": 3.76,
    "words": 6,
    "exact": true,
    "text": "Who's the killer? Not Jews. Meh."
@@ -84,19 +75,28 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.3,
+   "secs": 3.81,
    "words": 6,
    "exact": true,
    "text": "Ethiopia: over three hundred thousand. Zero.",
    "gate": {
-    "takes": 2,
+    "takes": 1,
     "spliced": [],
     "words": [
+     {
+      "word": "Ethiopia",
+      "slug": "ethiopia",
+      "target_ipa": "ˌiːθɪˈoʊpiə",
+      "heard_ipa": "i θ i o p i a",
+      "score": 0.886,
+      "ok": true,
+      "why": []
+     },
      {
       "word": "three",
       "slug": "three",
       "target_ipa": "θɹˈiː",
-      "heard_ipa": "θ ɹ iː ŋ",
+      "heard_ipa": "θ ɹ iː h aɪ",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -107,7 +107,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.13,
+   "secs": 3.67,
    "words": 6,
    "exact": true,
    "text": "Afghanistan: over two hundred thousand. Zero.",
@@ -119,7 +119,7 @@
       "word": "two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t uː h",
+      "heard_ipa": "t uː",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -130,7 +130,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.59,
+   "secs": 7.85,
    "words": 8,
    "exact": true,
    "text": "Sudan. Yemen. Iraq. Nigeria. Congo. Zero, zero, zero.",
@@ -142,10 +142,13 @@
       "word": "Sudan",
       "slug": "sudan",
       "target_ipa": "suːdˈæn",
-      "heard_ipa": "s uː d æ n",
-      "score": 1.0,
+      "heard_ipa": "s i.5 t iɛ5 n",
+      "score": 0.26,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.26 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "Yemen",
@@ -169,13 +172,10 @@
       "word": "Congo",
       "slug": "congo",
       "target_ipa": "kˈɑːŋɡoʊ",
-      "heard_ipa": "k a5 ŋ t uoɜ",
-      "score": 0.46,
+      "heard_ipa": "k ŋ k ou5",
+      "score": 0.72,
       "ok": true,
-      "why": [
-       "score 0.46 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
-      ]
+      "why": []
      }
     ]
    }
@@ -183,7 +183,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.69,
+   "secs": 3.72,
    "words": 5,
    "exact": true,
    "text": "Ten more conflicts. Zero. Next."
@@ -191,7 +191,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.09,
+   "secs": 4.55,
    "words": 9,
    "exact": true,
    "text": "Now, Israel and the Palestinians? About eighty thousand dead.",
@@ -203,8 +203,8 @@
       "word": "Palestinians",
       "slug": "palestinians",
       "target_ipa": "pˌæləstˈɪniːənz",
-      "heard_ipa": "p æ l ə s t ɪ n iː ə n z",
-      "score": 1.0,
+      "heard_ipa": "p æ l ə s t ɪ n ɪ ə n z",
+      "score": 0.967,
       "ok": true,
       "why": []
      }
@@ -214,7 +214,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.39,
+   "secs": 5.57,
    "words": 14,
    "exact": true,
    "text": "How many were <<h|ɑ|ˈ|m|ɑ|s>> fighters? <<h|ɑ|ˈ|m|ɑ|s>> admitted six thousand. Israel says over twenty-two thousand.",
@@ -226,7 +226,7 @@
       "word": "HAMAS",
       "slug": "hamas",
       "target_ipa": "hɑˈmɑs",
-      "heard_ipa": "h ə m aː s f",
+      "heard_ipa": "h ʌ m aː s f aɪ",
       "score": 0.84,
       "ok": true,
       "why": []
@@ -235,8 +235,8 @@
       "word": "HAMAS",
       "slug": "hamas",
       "target_ipa": "hɑˈmɑs",
-      "heard_ipa": "h m aː s e d",
-      "score": 0.72,
+      "heard_ipa": "a m aː s ə",
+      "score": 0.64,
       "ok": true,
       "why": []
      }
@@ -246,7 +246,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.08,
+   "secs": 5.15,
    "words": 9,
    "exact": true,
    "text": "Resolutions? One hundred eighty-eight. Wait, Jews? Pile them up.",
@@ -256,61 +256,6 @@
     "words": [
      {
       "word": "One",
-      "slug": "one",
-      "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n",
-      "score": 1.0,
-      "ok": true,
-      "why": []
-     }
-    ]
-   }
-  },
-  {
-   "lang": "en",
-   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.99,
-   "words": 13,
-   "exact": true,
-   "text": "And most came before October seventh, in years with a few hundred deaths.",
-   "gate": {
-    "takes": 1,
-    "spliced": [],
-    "words": [
-     {
-      "word": "years",
-      "slug": "years",
-      "target_ipa": "jˈɪɹz",
-      "heard_ipa": "n j ɪ z w ɪ ð",
-      "score": 0.75,
-      "ok": true,
-      "why": []
-     }
-    ]
-   }
-  },
-  {
-   "lang": "en",
-   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 8.54,
-   "words": 20,
-   "exact": true,
-   "text": "You say lives matter? Almost one and a half million dead: about ten resolutions. Eighty thousand dead: one hundred eighty-eight.",
-   "gate": {
-    "takes": 1,
-    "spliced": [],
-    "words": [
-     {
-      "word": "one",
-      "slug": "one",
-      "target_ipa": "wˈʌn",
-      "heard_ipa": "w ɔ n ə n",
-      "score": 0.767,
-      "ok": true,
-      "why": []
-     },
-     {
-      "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
       "heard_ipa": "w a5 n h əɜ",
@@ -324,7 +269,65 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 7.52,
+   "secs": 4.32,
+   "words": 13,
+   "exact": true,
+   "text": "And most came before October seventh, in years with a few hundred deaths.",
+   "gate": {
+    "takes": 1,
+    "spliced": [],
+    "words": [
+     {
+      "word": "years",
+      "slug": "years",
+      "target_ipa": "jˈɪɹz",
+      "heard_ipa": "n iː z w ɪ",
+      "score": 0.4,
+      "ok": true,
+      "why": [
+       "score 0.40 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "lang": "en",
+   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "secs": 8.5,
+   "words": 20,
+   "exact": true,
+   "text": "You say lives matter? Almost one and a half million dead: about ten resolutions. Eighty thousand dead: one hundred eighty-eight.",
+   "gate": {
+    "takes": 1,
+    "spliced": [],
+    "words": [
+     {
+      "word": "one",
+      "slug": "one",
+      "target_ipa": "wˈʌn",
+      "heard_ipa": "w ʌ n",
+      "score": 1.0,
+      "ok": true,
+      "why": []
+     },
+     {
+      "word": "one",
+      "slug": "one",
+      "target_ipa": "wˈʌn",
+      "heard_ipa": "w aː h",
+      "score": 0.533,
+      "ok": true,
+      "why": []
+     }
+    ]
+   }
+  },
+  {
+   "lang": "en",
+   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "secs": 5.85,
    "words": 14,
    "exact": true,
    "text": "Every death is a tragedy. Gaza's too. But that's not human rights. That's obsession.",
@@ -336,8 +339,8 @@
       "word": "Gaza",
       "slug": "gaza",
       "target_ipa": "ɡˈɑːzə",
-      "heard_ipa": "ɡ a z ɪ ʃ t",
-      "score": 0.725,
+      "heard_ipa": "k a z ɪ s t",
+      "score": 0.625,
       "ok": true,
       "why": []
      }
@@ -347,25 +350,10 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.13,
+   "secs": 3.81,
    "words": 12,
    "exact": true,
-   "text": "So next time someone says the U.N. counts every victim, ask them.",
-   "gate": {
-    "takes": 1,
-    "spliced": [],
-    "words": [
-     {
-      "word": "U.N",
-      "slug": "u_n",
-      "target_ipa": "jˌuːˈɛnz",
-      "heard_ipa": "j uː w æ n k",
-      "score": 0.54,
-      "ok": true,
-      "why": []
-     }
-    ]
-   }
+   "text": "So next time someone says the UN counts every victim, ask them."
   }
  ]
 }
