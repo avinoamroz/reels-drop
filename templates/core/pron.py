@@ -44,6 +44,9 @@ EN_FIX = {
 # The bare Hebrew word אֵל ("El", God) said alone: the Hebrew clone ends it with N ("en") in about 2 of 3 takes
 # (hevoice/nw*, nx*, ny*, mk*, mq*: every spelling tried). Say it with the English clone instead: line "say": "El!",
 # "lang": "en", spec "pron": {"lex": {"el": "ˈ|ɛ|l"}} and subs_replace "El!" -> "אל" (name_michael_v3).
+# Same for גבר (gever) said alone: every vowelised spelling is read "gebe" with a B, so "Gever!" by the English clone,
+# lex "gever": "ˈ|ɡ|ɛ|v|ɛ|r" (name_gabriel_v3). Full names said with "!" (גַּבְרִיאֵל!, דָּנִיאֵל! one word, never דָּנִי אֵל):
+# the final L comes in about half the takes and the gate (pron_gate.py) keeps a take that ends in L.
 
 
 def lex(lang):
