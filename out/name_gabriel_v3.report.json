@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Gabriel?*",
- "duration": 38.33,
+ "duration": 36.0,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.3,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/name_gabriel_v3.mp4",
@@ -96,24 +96,24 @@
     "line": "Gever!",
     "lang": "en",
     "nikud": null,
-    "heard": "Gever",
-    "score": 1.0,
-    "flag": "ok",
-    "misread": []
+    "heard": "give her",
+    "score": 0.0,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "gever",
+      "heard": "give her"
+     }
+    ]
    },
    {
     "line": "A strong man.",
     "lang": "en",
     "nikud": null,
-    "heard": "strong man",
-    "score": 0.667,
-    "flag": "MISS",
-    "misread": [
-     {
-      "said": "a",
-      "heard": ""
-     }
-    ]
+    "heard": "A strong man.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "El!",
@@ -151,15 +151,10 @@
     "line": "It first appears in the Hebrew Bible. Daniel chapter eight verse sixteen.",
     "lang": "en",
     "nikud": null,
-    "heard": "It first appears in the Hebrew Bible, Daniel 8, verse 16.",
-    "score": 0.917,
+    "heard": "It first appears in the Hebrew Bible, Daniel chapter 8 verse 16.",
+    "score": 1.0,
     "flag": "ok",
-    "misread": [
-     {
-      "said": "chapter",
-      "heard": ""
-     }
-    ]
+    "misread": []
    },
    {
     "line": "Then it travelled the world.",
@@ -179,7 +174,7 @@
     "line": "Italy. Russia. Hungary. Serbia. Bulgaria. The Netherlands. Greece. Turkey. Finland. France. The Arab world.",
     "lang": "en",
     "nikud": null,
-    "heard": "Italy. Russia. Hungary. Serbia. Bulgaria. The Netherlands. Greece. Turkey. Finland. France. The Arab world.",
+    "heard": "Italy, Russia, Hungary, Serbia, Bulgaria, the Netherlands, Greece, Turkey, Finland, France, the Arab world.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -197,13 +192,13 @@
     "line": "Not a Gabriel? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not by Gabriel. Tag 1.",
-    "score": 0.8,
-    "flag": "ok",
+    "heard": "Nauta Gabriel, tag one.",
+    "score": 0.6,
+    "flag": "MISS",
     "misread": [
      {
-      "said": "a",
-      "heard": "by"
+      "said": "not a",
+      "heard": "nauta"
      }
     ]
    },
@@ -228,9 +223,9 @@
   ],
   "misread": [
    {
-    "said": "a",
-    "heard": "",
-    "line": 5
+    "said": "gever",
+    "heard": "give her",
+    "line": 4
    },
    {
     "said": "el",
@@ -238,18 +233,13 @@
     "line": 6
    },
    {
-    "said": "chapter",
-    "heard": "",
-    "line": 9
-   },
-   {
     "said": "travelled",
     "heard": "traveled",
     "line": 10
    },
    {
-    "said": "a",
-    "heard": "by",
+    "said": "not a",
+    "heard": "nauta",
     "line": 13
    }
   ],
@@ -266,8 +256,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.3,
+  "true_peak": -2.1
  },
  "photos": [
   {
@@ -286,13 +276,11 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 92.3,
+ "render_s": 132.6,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 8,
-  "failed": [
-   "Gabriel (ending not /l|o|ʊ|u|w/)"
-  ],
+  "failed": [],
   "unknown": [
    "bible",
    "netherlands"
