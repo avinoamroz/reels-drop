@@ -4,7 +4,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.53,
+   "secs": 1.72,
    "words": 4,
    "exact": true,
    "text": "Is your name Gabriel?",
@@ -27,7 +27,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.74,
+   "secs": 1.39,
    "words": 4,
    "exact": true,
    "text": "Your name is Hebrew."
@@ -35,20 +35,20 @@
   {
    "lang": "he",
    "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
-   "secs": 0.98,
+   "secs": 0.65,
    "words": 1,
    "exact": true,
    "text": "גַּבְרִיאֵל!",
    "gate": {
-    "takes": 1,
+    "takes": 5,
     "spliced": [],
     "words": [
      {
       "word": "גַּבְרִיאֵל",
       "slug": "he_gbryal",
       "target_ipa": "gavʁiˈʔel",
-      "heard_ipa": "ɡ a v r i l",
-      "score": 0.857,
+      "heard_ipa": "ɡ a v r i e l",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -58,7 +58,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.25,
+   "secs": 1.67,
    "words": 4,
    "exact": true,
    "text": "And it's about strength."
@@ -66,7 +66,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 0.51,
+   "secs": 0.74,
    "words": 1,
    "exact": true,
    "text": "<<ˈ|ɡ|ɛ|v|ɛ|r>>!",
@@ -89,7 +89,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.11,
+   "secs": 1.07,
    "words": 3,
    "exact": true,
    "text": "A strong man."
@@ -97,63 +97,27 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 0.51,
+   "secs": 0.6,
    "words": 1,
    "exact": true,
    "text": "<<ˈ|ɛ|l>>!",
    "gate": {
-    "takes": 2,
-    "spliced": [],
+    "takes": 5,
+    "spliced": [
+     "el"
+    ],
     "words": [
      {
       "word": "El",
       "slug": "el",
       "target_ipa": "ˈɛl",
-      "heard_ipa": "ɛ l",
-      "score": 1.0,
+      "heard_ipa": "h ɛ",
+      "score": 0.5,
       "ok": true,
-      "why": []
-     }
-    ]
-   }
-  },
-  {
-   "lang": "en",
-   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.67,
-   "words": 7,
-   "exact": true,
-   "text": "God. So, a strong man of God."
-  },
-  {
-   "lang": "en",
-   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.09,
-   "words": 12,
-   "exact": true,
-   "text": "It first appears in the Hebrew Bible. Daniel chapter eight verse sixteen.",
-   "gate": {
-    "takes": 5,
-    "spliced": [],
-    "words": [
-     {
-      "word": "Bible",
-      "slug": "bible",
-      "target_ipa": "bˈaɪbəl",
-      "heard_ipa": "b aɪ b oː",
-      "score": 0.717,
-      "ok": true,
-      "why": []
-     },
-     {
-      "word": "Daniel",
-      "slug": "daniel",
-      "target_ipa": "ˈdænjəl",
-      "heard_ipa": "d e ɲ o s",
-      "score": 0.317,
-      "ok": false,
       "why": [
-       "score 0.32 < 0.6"
+       "score 0.50 < 0.6",
+       "ending not /l/",
+       "golden clip spliced in"
       ]
      }
     ]
@@ -162,7 +126,52 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.21,
+   "secs": 3.9,
+   "words": 7,
+   "exact": true,
+   "text": "God. So, a strong man of God."
+  },
+  {
+   "lang": "en",
+   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "secs": 5.48,
+   "words": 12,
+   "exact": true,
+   "text": "It first appears in the Hebrew Bible. <<ˈ|d|æ|n|j|ə|l>> chapter eight verse sixteen.",
+   "gate": {
+    "takes": 5,
+    "spliced": [
+     "daniel"
+    ],
+    "words": [
+     {
+      "word": "Bible",
+      "slug": "bible",
+      "target_ipa": "bˈaɪbəl",
+      "heard_ipa": "v aɪ b ɚ",
+      "score": 0.767,
+      "ok": true,
+      "why": []
+     },
+     {
+      "word": "Daniel",
+      "slug": "daniel",
+      "target_ipa": "ˈdænjəl",
+      "heard_ipa": "d e ɲ j o k ts",
+      "score": 0.483,
+      "ok": true,
+      "why": [
+       "score 0.48 < 0.6",
+       "golden clip spliced in"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "lang": "en",
+   "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
+   "secs": 1.58,
    "words": 5,
    "exact": true,
    "text": "Then it travelled the world."
@@ -170,7 +179,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 11.89,
+   "secs": 12.21,
    "words": 14,
    "exact": true,
    "text": "Italy. Russia. Hungary. Serbia. Bulgaria. The Netherlands. Greece. Turkey. Finland. France. The Arab world.",
@@ -182,8 +191,8 @@
       "word": "Netherlands",
       "slug": "netherlands",
       "target_ipa": "nˈɛðɜːləndz",
-      "heard_ipa": "n ɛ ð ə l ə n s",
-      "score": 0.844,
+      "heard_ipa": "n ɛ ð ɚ l ə n z",
+      "score": 0.789,
       "ok": true,
       "why": []
      }
@@ -193,7 +202,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.57,
+   "secs": 7.11,
    "words": 19,
    "exact": true,
    "text": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel."
@@ -201,20 +210,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.32,
+   "secs": 3.2,
    "words": 5,
    "exact": true,
    "text": "Not a Gabriel? Tag one.",
    "gate": {
-    "takes": 2,
+    "takes": 1,
     "spliced": [],
     "words": [
      {
       "word": "Gabriel",
       "slug": "gabriel",
       "target_ipa": "ˈɡeɪbriəl",
-      "heard_ipa": "ʌ ŋ ɡ eɪ b ɹ i oː",
-      "score": 0.757,
+      "heard_ipa": "ʌ k ɡ eɪ b ɹ ɨ oː",
+      "score": 0.657,
       "ok": true,
       "why": []
      }
@@ -224,7 +233,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.97,
+   "secs": 3.34,
    "words": 8,
    "exact": true,
    "text": "Follow for your name next. So, tell me:"

@@ -5,7 +5,7 @@
  "result": "fail",
  "n": 8,
  "failed": [
-  "Daniel (score 0.32 < 0.6)"
+  "Gabriel (ending not /l|o|ʊ|u|w/)"
  ],
  "unknown": [
   "bible",
@@ -17,15 +17,42 @@
    "word": "Gabriel",
    "slug": "gabriel",
    "line": 0,
-   "t0": 0.793,
-   "t1": 1.366,
+   "t0": 0.978,
+   "t1": 1.489,
    "voice": "en",
    "status": "approved",
    "why_risky": "lexicon",
    "target_ipa": "ˈɡeɪbriəl",
-   "heard_ipa": "ɡ eɪ b ɹ i oː",
-   "heard_seg": "gebrio",
-   "score": 0.757,
+   "heard_ipa": "ɡ eɪ b ɹ i ʌ",
+   "heard_seg": "gebriʌ",
+   "score": 0.8,
+   "stress": null,
+   "asr": null,
+   "raw_take": {
+    "heard_ipa": "ɡ eɪ b ɹ i oː",
+    "score": 0.757,
+    "ok": true,
+    "why": []
+   },
+   "ok": true,
+   "why": [
+    "ending not /l|o|ʊ|u|w/",
+    "passes on the raw TTS take (house chain blurred it)"
+   ]
+  },
+  {
+   "word": "גַּבְרִיאֵל",
+   "slug": "he_gbryal",
+   "line": 2,
+   "t0": 3.405,
+   "t1": 3.947,
+   "voice": "he",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "gavʁiˈʔel",
+   "heard_ipa": "ɡ a v r i e l",
+   "heard_seg": "gavriel",
+   "score": 1.0,
    "stress": null,
    "asr": null,
    "raw_take": null,
@@ -33,38 +60,11 @@
    "why": []
   },
   {
-   "word": "גַּבְרִיאֵל",
-   "slug": "he_gbryal",
-   "line": 2,
-   "t0": 3.624,
-   "t1": 4.305,
-   "voice": "he",
-   "status": "approved",
-   "why_risky": "lexicon",
-   "target_ipa": "gavʁiˈʔel",
-   "heard_ipa": "ɡ a v r i",
-   "heard_seg": "gavri",
-   "score": 0.714,
-   "stress": null,
-   "asr": null,
-   "raw_take": {
-    "heard_ipa": "ɡ a v r i ɛ l",
-    "score": 0.943,
-    "ok": true,
-    "why": []
-   },
-   "ok": true,
-   "why": [
-    "ending not /l/",
-    "passes on the raw TTS take (house chain blurred it)"
-   ]
-  },
-  {
    "word": "Gever",
    "slug": "gever",
    "line": 4,
-   "t0": 6.097,
-   "t1": 6.576,
+   "t0": 5.769,
+   "t1": 6.404,
    "voice": "en",
    "status": "approved",
    "why_risky": "lexicon",
@@ -82,8 +82,8 @@
    "word": "El",
    "slug": "el",
    "line": 6,
-   "t0": 8.085,
-   "t1": 8.488,
+   "t0": 7.821,
+   "t1": 8.363,
    "voice": "en",
    "status": "approved",
    "why_risky": "lexicon",
@@ -101,15 +101,15 @@
    "word": "Bible",
    "slug": "bible",
    "line": 9,
-   "t0": 12.917,
-   "t1": 13.319,
+   "t0": 13.395,
+   "t1": 13.813,
    "voice": "en",
    "status": "unknown",
    "why_risky": "lexicon",
    "target_ipa": "bˈaɪbəl",
-   "heard_ipa": "uː b aɪ b ʊ",
-   "heard_seg": "baɪbʊ",
-   "score": 0.717,
+   "heard_ipa": "v aɪ b ɚ",
+   "heard_seg": "vaɪbər",
+   "score": 0.767,
    "stress": null,
    "asr": null,
    "raw_take": null,
@@ -120,43 +120,34 @@
    "word": "Daniel",
    "slug": "daniel",
    "line": 9,
-   "t0": 13.459,
-   "t1": 13.908,
+   "t0": 13.953,
+   "t1": 14.526,
    "voice": "en",
    "status": "approved",
    "why_risky": "lexicon",
    "target_ipa": "ˈdænjəl",
-   "heard_ipa": "d e ɲ o",
-   "heard_seg": "deɲo",
-   "score": 0.317,
+   "heard_ipa": "d e n j o t",
+   "heard_seg": "denjo",
+   "score": 0.65,
    "stress": null,
    "asr": null,
-   "raw_take": {
-    "heard_ipa": "d e ɲ o s",
-    "score": 0.317,
-    "ok": false,
-    "why": [
-     "score 0.32 < 0.6"
-    ]
-   },
-   "ok": false,
-   "why": [
-    "score 0.32 < 0.6"
-   ]
+   "raw_take": null,
+   "ok": true,
+   "why": []
   },
   {
    "word": "Netherlands",
    "slug": "netherlands",
    "line": 11,
-   "t0": 20.72,
-   "t1": 21.479,
+   "t0": 21.43,
+   "t1": 22.111,
    "voice": "en",
    "status": "unknown",
    "why_risky": "lexicon",
    "target_ipa": "nˈɛðɜːləndz",
-   "heard_ipa": "n ɛ ð ə v a n s",
-   "heard_seg": "nɛðəvans",
-   "score": 0.689,
+   "heard_ipa": "n ɛ ð ɚ l ə n z",
+   "heard_seg": "nɛðərlənz",
+   "score": 0.789,
    "stress": null,
    "asr": null,
    "raw_take": null,
@@ -167,32 +158,41 @@
    "word": "Gabriel",
    "slug": "gabriel",
    "line": 13,
-   "t0": 31.456,
-   "t1": 32.091,
+   "t0": 33.123,
+   "t1": 33.696,
    "voice": "en",
    "status": "approved",
    "why_risky": "lexicon",
    "target_ipa": "ˈɡeɪbriəl",
-   "heard_ipa": "ʌ ŋ ɡ eɪ b ɹ i oː",
-   "heard_seg": "gebrio",
-   "score": 0.757,
+   "heard_ipa": "ɐ ɡ eɪ b ɹ ɨ ʌ",
+   "heard_seg": "gebrɨʌ",
+   "score": 0.7,
    "stress": null,
    "asr": null,
-   "raw_take": null,
-   "ok": true,
-   "why": []
+   "raw_take": {
+    "heard_ipa": "ɐ ɡ eɪ b ɹ ɨ ʌ",
+    "score": 0.7,
+    "ok": false,
+    "why": [
+     "ending not /l|o|ʊ|u|w/"
+    ]
+   },
+   "ok": false,
+   "why": [
+    "ending not /l|o|ʊ|u|w/"
+   ]
   }
  ],
  "sheet": "out/name_gabriel_v3.pron.mp3",
  "howto": "Internal QA: out/<id>.pron.mp3 strings every risky word (beep between). Fix a word: templates/PRONUNCIATION.md",
  "sheet_order": [
-  "Gabriel",
   "גַּבְרִיאֵל",
   "Gever",
   "El",
   "Bible",
   "Daniel",
-  "Netherlands"
+  "Netherlands",
+  "Gabriel"
  ],
  "vocalised": [
   {

@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Gabriel?*",
- "duration": 36.3,
+ "duration": 38.33,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/name_gabriel_v3.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.955,
+  "score": 0.943,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
@@ -96,24 +96,24 @@
     "line": "Gever!",
     "lang": "en",
     "nikud": null,
-    "heard": "Ever.",
-    "score": 0.0,
-    "flag": "MISS",
-    "misread": [
-     {
-      "said": "gever",
-      "heard": "ever"
-     }
-    ]
+    "heard": "Gever",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "A strong man.",
     "lang": "en",
     "nikud": null,
-    "heard": "A strong man.",
-    "score": 1.0,
-    "flag": "ok",
-    "misread": []
+    "heard": "strong man",
+    "score": 0.667,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "a",
+      "heard": ""
+     }
+    ]
    },
    {
     "line": "El!",
@@ -151,10 +151,15 @@
     "line": "It first appears in the Hebrew Bible. Daniel chapter eight verse sixteen.",
     "lang": "en",
     "nikud": null,
-    "heard": "It first appears in the Hebrew Bible, Daniel chapter 8 verse 16.",
-    "score": 1.0,
+    "heard": "It first appears in the Hebrew Bible, Daniel 8, verse 16.",
+    "score": 0.917,
     "flag": "ok",
-    "misread": []
+    "misread": [
+     {
+      "said": "chapter",
+      "heard": ""
+     }
+    ]
    },
    {
     "line": "Then it travelled the world.",
@@ -174,7 +179,7 @@
     "line": "Italy. Russia. Hungary. Serbia. Bulgaria. The Netherlands. Greece. Turkey. Finland. France. The Arab world.",
     "lang": "en",
     "nikud": null,
-    "heard": "Italy, Russia, Hungary, Serbia, Bulgaria, the Netherlands, Greece, Turkey, Finland, France, the Arab world.",
+    "heard": "Italy. Russia. Hungary. Serbia. Bulgaria. The Netherlands. Greece. Turkey. Finland. France. The Arab world.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -183,7 +188,7 @@
     "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
     "lang": "en",
     "nikud": null,
-    "heard": "Your name is over 2,000 years old and it was born in Hebrew, the language of ancient Israel.",
+    "heard": "Your name is over 2,000 years old, and it was born in Hebrew, the language of ancient Israel.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -192,13 +197,13 @@
     "line": "Not a Gabriel? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not in Gabriel, tag one.",
+    "heard": "Not by Gabriel. Tag 1.",
     "score": 0.8,
     "flag": "ok",
     "misread": [
      {
       "said": "a",
-      "heard": "in"
+      "heard": "by"
      }
     ]
    },
@@ -223,14 +228,19 @@
   ],
   "misread": [
    {
-    "said": "gever",
-    "heard": "ever",
-    "line": 4
+    "said": "a",
+    "heard": "",
+    "line": 5
    },
    {
     "said": "el",
     "heard": "l",
     "line": 6
+   },
+   {
+    "said": "chapter",
+    "heard": "",
+    "line": 9
    },
    {
     "said": "travelled",
@@ -239,7 +249,7 @@
    },
    {
     "said": "a",
-    "heard": "in",
+    "heard": "by",
     "line": 13
    }
   ],
@@ -247,19 +257,17 @@
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OUTSIDE t 31.25 s: tag \"Tag a Gabriel\" (box x 54 to 922, y 804 to 942) crosses the left edge 60, right edge 920, IG buttons"
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/name_gabriel_v3.layout.json",
   "igmask": "previews/name_gabriel_v3_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -1.9
  },
  "photos": [
   {
@@ -278,12 +286,12 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 111.9,
+ "render_s": 92.3,
  "pron_gate": {
   "result": "fail",
   "n": 8,
   "failed": [
-   "Daniel (score 0.32 < 0.6)"
+   "Gabriel (ending not /l|o|ʊ|u|w/)"
   ],
   "unknown": [
    "bible",
