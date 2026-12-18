@@ -1,0 +1,228 @@
+{
+ "id": "test_pg_michael",
+ "gate": "gate1",
+ "model": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+ "result": "fail",
+ "n": 8,
+ "failed": [
+  "Michael (ending not /l/)",
+  "Michael (ending not /l/)"
+ ],
+ "unknown": [
+  "bible",
+  "zealand"
+ ],
+ "auto_added": [],
+ "words": [
+  {
+   "word": "Michael",
+   "slug": "michael",
+   "line": 0,
+   "t0": 0.824,
+   "t1": 1.397,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈmaɪkəl",
+   "heard_ipa": "m aɪ k oː",
+   "heard_seg": "maɪko",
+   "score": 0.717,
+   "stress": null,
+   "asr": null,
+   "raw_take": {
+    "heard_ipa": "m aɪ k oː",
+    "score": 0.717,
+    "ok": false,
+    "why": [
+     "ending not /l/"
+    ]
+   },
+   "ok": false,
+   "why": [
+    "ending not /l/"
+   ]
+  },
+  {
+   "word": "מִיכָּאֵל",
+   "slug": "he_mykal",
+   "line": 2,
+   "t0": 2.988,
+   "t1": 3.53,
+   "voice": "he",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "mikaˈʔel",
+   "heard_ipa": "m i k a e l",
+   "heard_seg": "mikael",
+   "score": 1.0,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "מִי",
+   "slug": "he_my",
+   "line": 4,
+   "t0": 5.462,
+   "t1": 5.973,
+   "voice": "he",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "mi",
+   "heard_ipa": "m i",
+   "heard_seg": "mi",
+   "score": 1.0,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "כָּ",
+   "slug": "he_k",
+   "line": 6,
+   "t0": 7.065,
+   "t1": 7.514,
+   "voice": "he",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ka",
+   "heard_ipa": "k a",
+   "heard_seg": "ka",
+   "score": 1.0,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "El",
+   "slug": "el",
+   "line": 8,
+   "t0": 8.358,
+   "t1": 8.899,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈɛl",
+   "heard_ipa": "iɛ5",
+   "heard_seg": "ɛ",
+   "score": 0.5,
+   "stress": null,
+   "asr": null,
+   "raw_take": {
+    "heard_ipa": "ɛ l",
+    "score": 1.0,
+    "ok": true,
+    "why": []
+   },
+   "ok": true,
+   "why": [
+    "score 0.50 < 0.6",
+    "ending not /l/",
+    "passes on the raw TTS take (house chain blurred it)"
+   ]
+  },
+  {
+   "word": "Bible",
+   "slug": "bible",
+   "line": 11,
+   "t0": 12.46,
+   "t1": 12.878,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "bˈaɪbəl",
+   "heard_ipa": "b aɪ b ʊ ŋ",
+   "heard_seg": "baɪbʊ",
+   "score": 0.717,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Zealand",
+   "slug": "zealand",
+   "line": 13,
+   "t0": 22.898,
+   "t1": 23.347,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "zˈiːlənd",
+   "heard_ipa": "z iː a n t",
+   "heard_seg": "ziant",
+   "score": 0.7,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Michael",
+   "slug": "michael",
+   "line": 15,
+   "t0": 31.974,
+   "t1": 32.516,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈmaɪkəl",
+   "heard_ipa": "ʌ m aɪ k oː",
+   "heard_seg": "maɪko",
+   "score": 0.717,
+   "stress": null,
+   "asr": null,
+   "raw_take": {
+    "heard_ipa": "ɐ m aɪ k oː",
+    "score": 0.717,
+    "ok": false,
+    "why": [
+     "ending not /l/"
+    ]
+   },
+   "ok": false,
+   "why": [
+    "ending not /l/"
+   ]
+  }
+ ],
+ "sheet": "out/test_pg_michael.pron.mp3",
+ "howto": "Internal QA: out/<id>.pron.mp3 strings every risky word (beep between). Fix a word: templates/PRONUNCIATION.md",
+ "sheet_order": [
+  "Michael",
+  "מִיכָּאֵל",
+  "מִי",
+  "כָּ",
+  "El",
+  "Bible",
+  "Zealand"
+ ],
+ "vocalised": [
+  {
+   "say": "מִיכָּאֵל.",
+   "lang": "he",
+   "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
+   "tts": "מִיקָאֵל."
+  },
+  {
+   "say": "מִי!",
+   "lang": "he",
+   "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
+   "tts": "מִי!"
+  },
+  {
+   "say": "כָּ!",
+   "lang": "he",
+   "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
+   "tts": "קָה!"
+  }
+ ]
+}
