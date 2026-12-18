@@ -1,0 +1,133 @@
+{
+ "id": "gdp_neighbours_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "10M Israelis. 150M neighbours.|Who's *richer?*",
+ "duration": 43.67,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/gdp_neighbours_split.mp4",
+  "cover": "covers/gdp_neighbours_split_cover.jpg",
+  "preview": "previews/gdp_neighbours_split_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/gdp_neighbours_split_0.jpg",
+  "1": "out/frames/gdp_neighbours_split_1.jpg",
+  "3": "out/frames/gdp_neighbours_split_3.jpg",
+  "last": "out/frames/gdp_neighbours_split_last.jpg"
+ },
+ "caption_en": "10 million Israelis. 150 million neighbours. Who's richer? 🗺️\n\nEgypt, Jordan, Lebanon and Syria: over 150 million people. Put all their economies together ($492B), and Israel, 10 million people, is still bigger ($542B). Per person: $54,291 against $3,104, over 15 times more (IMF 2024).\n\nAnd still, some call us colonizers. Colonizers take the riches and ship them home. We build.\n\nPeace with Egypt since 1979. Peace with Jordan since 1994. Wars don't make us richer. We'd rather build technology and new medicine: Waze, Mobileye, Wix, PillCam, drip irrigation and more.\n\nEmpires spread by taking land. We spread by sending the world new technology.\n\nFollow @noamroz__ for the next number.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "10 מיליון ישראלים. 150 מיליון שכנים. מי עשיר יותר? מצרים, ירדן, לבנון וסוריה יחד, ועדיין הכלכלה של ישראל גדולה יותר, ולכל אדם פי 15 ויותר. ובכל זאת, יש שקוראים לנו קולוניאליסטים. שלום עם מצרים מאז 1979, שלום עם ירדן מאז 1994. אימפריות התפשטו בכיבוש אדמה, אנחנו מתפשטים כששולחים לעולם טכנולוגיה.",
+ "hashtags": [
+  "#Israel",
+  "#Economy",
+  "#MiddleEast"
+ ],
+ "sources": [
+  {
+   "label": "World Bank population",
+   "year": 2024,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "IMF WEO via Worldometers (Syria: World Bank 2023)",
+   "year": 2024,
+   "at": "L3",
+   "until": "L5"
+  },
+  {
+   "label": "US State Dept, Office of the Historian",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  }
+ ],
+ "transcript": {
+  "score": 0.982,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Ten million Israelis. A hundred fifty million neighbors. Who's richer?",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "They call us colonizers. Honestly, they'd wish we colonized them.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Look around. Egypt. Jordan. Lebanon. Syria. Over a hundred fifty million people.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Put all their economies together, and Israel, ten million people, is still bigger.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Per person, Israelis produce over fifteen times more than everyone around us.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Peace with Egypt since nineteen seventy-nine. Peace with Jordan since nineteen ninety-four.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So no, we're not busy colonizing. Every time someone attacks, we defend, and get back to building.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Empires spread by taking land. We spread by sending the world new technology.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So next time they call us colonizers, show them the numbers.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "10 million Israelis, 150 million neighbors. Who's richer? They call us colonizers. Honestly, they'd wish we colonized them. Look around. Egypt, Jordan, Lebanon, Syria. Over 150 million people put all their economies together, and Israel, 10 million people, is still bigger. Per person, Israelis produce over 15 times more than everyone around us. Peace with Egypt since 1979. Peace with Jordan since 1994. So no, we're not busy colonizing. Every time someone attacks, we defend and get back to building. Empires spread by taking land. We spread by sending the world new technology. If you love Israeli facts, follow Noam Rose for more. So next time they call us colonizers, show them the numbers.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/gdp_neighbours_split.layout.json",
+  "igmask": "previews/gdp_neighbours_split_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 43.65,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 137.9,
+ "pron_gate": {
+  "result": "pass",
+  "n": 7,
+  "failed": [],
+  "unknown": [
+   "egypt",
+   "jordan",
+   "lebanon",
+   "syria",
+   "world"
+  ],
+  "sheet": "out/gdp_neighbours_split.pron.mp3",
+  "vocalised": []
+ }
+}
