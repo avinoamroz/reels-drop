@@ -1,0 +1,205 @@
+{
+ "id": "name_gabriel_v3",
+ "gate": "gate1",
+ "model": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+ "result": "fail",
+ "n": 8,
+ "failed": [
+  "Daniel (score 0.32 < 0.6)"
+ ],
+ "unknown": [
+  "bible",
+  "netherlands"
+ ],
+ "auto_added": [],
+ "words": [
+  {
+   "word": "Gabriel",
+   "slug": "gabriel",
+   "line": 0,
+   "t0": 0.793,
+   "t1": 1.366,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈɡeɪbriəl",
+   "heard_ipa": "ɡ eɪ b ɹ i oː",
+   "heard_seg": "gebrio",
+   "score": 0.757,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "גַּבְרִיאֵל",
+   "slug": "he_gbryal",
+   "line": 2,
+   "t0": 3.624,
+   "t1": 4.305,
+   "voice": "he",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "gavʁiˈʔel",
+   "heard_ipa": "ɡ a v r i",
+   "heard_seg": "gavri",
+   "score": 0.714,
+   "stress": null,
+   "asr": null,
+   "raw_take": {
+    "heard_ipa": "ɡ a v r i ɛ l",
+    "score": 0.943,
+    "ok": true,
+    "why": []
+   },
+   "ok": true,
+   "why": [
+    "ending not /l/",
+    "passes on the raw TTS take (house chain blurred it)"
+   ]
+  },
+  {
+   "word": "Gever",
+   "slug": "gever",
+   "line": 4,
+   "t0": 6.097,
+   "t1": 6.576,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈɡɛvɛr",
+   "heard_ipa": "ɡ ɛ v ɚ",
+   "heard_seg": "gɛvər",
+   "score": 0.86,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "El",
+   "slug": "el",
+   "line": 6,
+   "t0": 8.085,
+   "t1": 8.488,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈɛl",
+   "heard_ipa": "ɛ l",
+   "heard_seg": "ɛl",
+   "score": 1.0,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Bible",
+   "slug": "bible",
+   "line": 9,
+   "t0": 12.917,
+   "t1": 13.319,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "bˈaɪbəl",
+   "heard_ipa": "uː b aɪ b ʊ",
+   "heard_seg": "baɪbʊ",
+   "score": 0.717,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Daniel",
+   "slug": "daniel",
+   "line": 9,
+   "t0": 13.459,
+   "t1": 13.908,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈdænjəl",
+   "heard_ipa": "d e ɲ o",
+   "heard_seg": "deɲo",
+   "score": 0.317,
+   "stress": null,
+   "asr": null,
+   "raw_take": {
+    "heard_ipa": "d e ɲ o s",
+    "score": 0.317,
+    "ok": false,
+    "why": [
+     "score 0.32 < 0.6"
+    ]
+   },
+   "ok": false,
+   "why": [
+    "score 0.32 < 0.6"
+   ]
+  },
+  {
+   "word": "Netherlands",
+   "slug": "netherlands",
+   "line": 11,
+   "t0": 20.72,
+   "t1": 21.479,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "nˈɛðɜːləndz",
+   "heard_ipa": "n ɛ ð ə v a n s",
+   "heard_seg": "nɛðəvans",
+   "score": 0.689,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Gabriel",
+   "slug": "gabriel",
+   "line": 13,
+   "t0": 31.456,
+   "t1": 32.091,
+   "voice": "en",
+   "status": "approved",
+   "why_risky": "lexicon",
+   "target_ipa": "ˈɡeɪbriəl",
+   "heard_ipa": "ʌ ŋ ɡ eɪ b ɹ i oː",
+   "heard_seg": "gebrio",
+   "score": 0.757,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  }
+ ],
+ "sheet": "out/name_gabriel_v3.pron.mp3",
+ "howto": "Internal QA: out/<id>.pron.mp3 strings every risky word (beep between). Fix a word: templates/PRONUNCIATION.md",
+ "sheet_order": [
+  "Gabriel",
+  "גַּבְרִיאֵל",
+  "Gever",
+  "El",
+  "Bible",
+  "Daniel",
+  "Netherlands"
+ ],
+ "vocalised": [
+  {
+   "say": "גַּבְרִיאֵל!",
+   "lang": "he",
+   "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
+   "tts": "גַּבְרִיאֵל!"
+  }
+ ]
+}
