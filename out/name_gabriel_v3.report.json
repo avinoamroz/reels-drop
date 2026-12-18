@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Gabriel?*",
- "duration": 36.0,
+ "duration": 36.83,
  "audio": {
-  "lufs": -16.3,
-  "true_peak": -2.1
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/name_gabriel_v3.mp4",
@@ -53,14 +53,14 @@
   }
  ],
  "transcript": {
-  "score": 0.943,
+  "score": 0.955,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
     "line": "Is your name Gabriel?",
     "lang": "en",
     "nikud": null,
-    "heard": "Is your name Gabriel?",
+    "heard": "is your name Gabriel.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -96,7 +96,7 @@
     "line": "Gever!",
     "lang": "en",
     "nikud": null,
-    "heard": "give her",
+    "heard": "Give her.",
     "score": 0.0,
     "flag": "MISS",
     "misread": [
@@ -133,10 +133,15 @@
     "line": "God.",
     "lang": "en",
     "nikud": null,
-    "heard": "God.",
-    "score": 1.0,
-    "flag": "ok",
-    "misread": []
+    "heard": "got.",
+    "score": 0.0,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "god",
+      "heard": "got"
+     }
+    ]
    },
    {
     "line": "So, a strong man of God.",
@@ -192,15 +197,10 @@
     "line": "Not a Gabriel? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Nauta Gabriel, tag one.",
-    "score": 0.6,
-    "flag": "MISS",
-    "misread": [
-     {
-      "said": "not a",
-      "heard": "nauta"
-     }
-    ]
+    "heard": "Not a Gabriel, tag one.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "Follow for your name next.",
@@ -215,7 +215,7 @@
     "line": "So, tell me:",
     "lang": "en",
     "nikud": null,
-    "heard": "So, tell me.",
+    "heard": "So tell me",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -233,14 +233,14 @@
     "line": 6
    },
    {
+    "said": "god",
+    "heard": "got",
+    "line": 7
+   },
+   {
     "said": "travelled",
     "heard": "traveled",
     "line": 10
-   },
-   {
-    "said": "not a",
-    "heard": "nauta",
-    "line": 13
    }
   ],
   "expected": "spec lines, each heard in its own language"
@@ -256,8 +256,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.3,
-  "true_peak": -2.1
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "photos": [
   {
@@ -276,7 +276,7 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 132.6,
+ "render_s": 101.8,
  "pron_gate": {
   "result": "pass",
   "n": 8,
