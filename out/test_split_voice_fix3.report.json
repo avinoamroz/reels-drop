@@ -1,0 +1,186 @@
+{
+ "id": "test_split_voice_fix3",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "Voice takes *3*",
+ "duration": 99.0,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/test_split_voice_fix3.mp4",
+  "cover": "covers/test_split_voice_fix3_cover.jpg",
+  "preview": "previews/test_split_voice_fix3_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/test_split_voice_fix3_0.jpg",
+  "1": "out/frames/test_split_voice_fix3_1.jpg",
+  "3": "out/frames/test_split_voice_fix3_3.jpg",
+  "last": "out/frames/test_split_voice_fix3_last.jpg"
+ },
+ "caption_en": "",
+ "caption_he": "",
+ "hashtags": [],
+ "sources": [
+  {
+   "label": "voice test",
+   "year": 2026
+  }
+ ],
+ "transcript": {
+  "score": 0.992,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Eleven countries. Where are Muslims free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Eleven countries. Where are Muslims free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Is gay sex legal? Are gay couples recognised? Can you leave your religion? Can women travel alone?",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "Is gay sex legal? Are gay couples recognised? Can you leave your religion? Can women travel alone?",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "Jordan: two. Egypt: one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jordan: two. Egypt: one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iraq: one. Gay sex there can mean up to 15 years in prison.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iraq: one. Gay sex there can mean up to 15 years in prison.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And a Muslim Arab judge sits on its Supreme Court.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And a Muslim Arab judge sits on its Supreme Court.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, where are Muslims free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, where are Muslims free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Four questions. Judge Lebanon like Israel. Ready?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Four questions. Judge Lebanon like Israel. Ready?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Seventy-eight years later, twelve official refugee camps are still there.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Seventy-eight years later, twelve official refugee camps are still there.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Citizenship? No. Own a home? Since 2001, the law says no. Work as a doctor, lawyer or engineer? Barred from over 30 professions.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Citizenship? No. Own a home? Since 2001, the law says no. Work as a doctor, lawyer or engineer? Barred from over 30 professions.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Even a home they already owned cannot be passed on to their children.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Even a home they already owned cannot be passed on to their children.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Lebanon is rarely called apartheid. Israel is called it daily.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Lebanon is rarely called apartheid. Israel is called it daily.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "11 countries. Where are Muslims free? 11 countries. Where are Muslims free? Is gay sex legal? Are gay couples recognized? Can you leave your religion? Can women travel alone? Is gay sex legal? Are gay couples recognized? Can you leave your religion? Can women travel alone? Jordan 2. Egypt 1. Jordan 2. Egypt 1. Iraq 1. Gay sex there can mean up to 15 years in prison. Iraq. One. Gay sex there can mean up to 15 years in prison. And a Muslim Arab judge sits on its Supreme Court. And a Muslim Arab judge sits on its Supreme Court. So, where are Muslims free? So, where are Muslims free? Four questions. Judge Lebanon like Israel. Ready? Four questions. Judge Lebanon like Israel. Ready? 78 years later, 12 official refugee camps are still there. 78 years later, 12 official refugee camps are still there. Citizenship? No. Own a home? Since 2001, the law says no. Work as a doctor, lawyer, or engineer, barred from over 30 professions. Citizenship? No. Own a home. Since 2001, the law says no. Work as a doctor, lawyer, or engineer, barred from over 30 professions. Even a home they already owned cannot be passed on to their children. Even a home they already owned cannot be passed on to their children. Lebanon is rarely called apartheid. Israel is called it daily. Lebanon is rarely called apartheid. Israel is called it daily.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/test_split_voice_fix3.layout.json",
+  "igmask": "previews/test_split_voice_fix3_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 99.01,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "lint_warnings": [],
+ "render_s": 164.3,
+ "pron_gate": {
+  "result": "pass",
+  "n": 30,
+  "failed": [],
+  "unknown": [
+   "court",
+   "egypt",
+   "iraq",
+   "lebanon",
+   "muslim",
+   "muslims",
+   "one",
+   "seventy_eight",
+   "supreme",
+   "two",
+   "years"
+  ],
+  "sheet": "out/test_split_voice_fix3.pron.mp3",
+  "vocalised": []
+ }
+}
