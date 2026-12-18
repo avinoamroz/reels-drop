@@ -1,0 +1,6 @@
+{
+  "id": "test_pg_unrwa",
+  "status": "FAILED",
+  "run": "50207869228",
+  "log": "[02:16:55] gate: phoneme model unavailable (\nWav2Vec2PhonemeCTCTokenizer requires the phonemizer library but it was not found in your environment. You can install it with pip:\n`pip install phonemizer`. Pl)\npronunciation gate: the phoneme model could not load (torch/transformers missing?). Nothing is voiced without the gate in CI; spec \"pron_gate\": {\"off\": true} skips it.\n"
+}
