@@ -16,6 +16,7 @@ def back(u, c=1.7): u = min(1.0, max(0.0, u)); return 1 + (c + 1) * (u - 1) ** 3
 def seg(t, a, b, f=ease): return f((t - a) / (b - a)) if b > a else float(t >= a)
 def win(t, a, b, fi=0.25, fo=0.25): return min(seg(t, a, a + fi), 1 - seg(t, b - fo, b))
 MINSZ = [999]; USED = []
+SKIN = dict(on=False, family=None, map={})   # core/skin.py (18 Dec 2026): font family + hex colour remap for a whole reel
 
 # ------------------------------------------------------------------ safe layout + layout recorder (14 Dec 2026)
 # Noam 14 Dec: text overlapped and sat under Instagram's UI. SAFE is the usable box (x 60 to 920, y 250 to 1500: top 250 px
@@ -142,9 +143,12 @@ class Canvas:
         s.surf = cairo.ImageSurface.create_for_data(s.buf, cairo.FORMAT_ARGB32, W, H, W * 4); s.c = cairo.Context(s.surf)
         s.c.set_antialias(cairo.ANTIALIAS_BEST)
     def out(s): s.surf.flush(); return s.buf[..., :3].copy()
-    def col(s, h, a=1.0): r, g, b = rgb(h); s.c.set_source_rgba(r, g, b, a)
+    def col(s, h, a=1.0):
+        if SKIN["on"] and isinstance(h, str): h = SKIN["map"].get(h.upper(), h)
+        r, g, b = rgb(h); s.c.set_source_rgba(r, g, b, a)
     def face(s, bold=True):
-        s.c.select_font_face("Inter Display" if bold else "Inter", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
+        fam = SKIN["family"] if SKIN["on"] and SKIN["family"] else ("Inter Display" if bold else "Inter")
+        s.c.select_font_face(fam, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
     def tw(s, txt, sz, bold=True): s.face(bold); s.c.set_font_size(sz); return s.c.text_extents(txt).x_advance
     def text(s, txt, cx, cy, sz, col=WHITE, a=1.0, bold=True, maxw=1000, align="c", shadow=True, minsz=36):
         txt = re.sub(r"[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]", "", txt) if isinstance(txt, str) else txt   # on-screen Hebrew is always plain: nikud only goes to the voice (Noam 18 Dec)

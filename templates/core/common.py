@@ -52,6 +52,8 @@ def load_spec(path):
     S.setdefault("lines", []); S.setdefault("sources", []); S.setdefault("data", {})
     S["_path"] = os.path.abspath(path)
     S["_hook"] = wrap_hook(S.get("hook", ""))
+    if S.get("skin"):                     # colour + font skin (core/skin.py), before the template module is imported
+        import skin as SK_; SK_.apply(S["skin"])
     follow_defaults(S)
     CUR["S"] = S
     return S
@@ -736,7 +738,7 @@ def cover(S, final, out_jpg):
         bg = cv2.GaussianBlur(bg, (0, 0), C.get("blur", 18)) * 0.42
     else: bg = BG.copy()
     y = np.arange(H, dtype=np.float32)[:, None, None] / H
-    bg = bg * (1 - 0.35 * np.clip(1 - np.abs(y - 0.5) * 2.2, 0, 1)) + np.array([97, 50, 22], np.float32) * 0.35 * np.clip(1 - np.abs(y - 0.5) * 2.2, 0, 1)
+    bg = bg * (1 - 0.35 * np.clip(1 - np.abs(y - 0.5) * 2.2, 0, 1)) + np.array(SKIN.get("cover_tint") or [97, 50, 22], np.float32) * 0.35 * np.clip(1 - np.abs(y - 0.5) * 2.2, 0, 1)
     cv = Canvas(bg)
     cv.rrect(0, 240, 1080, 1440, 0, None)
     cv_out = cv.out().astype(np.float32)

@@ -12,6 +12,10 @@ GOLD_RGB = (255, 205, 80)
 
 
 import os
+if os.environ.get("REEL_SKIN"):        # colour + font skin (templates/core/skin.py) handed to subprocesses (map opener)
+    import json as _j
+    _sk = _j.loads(os.environ["REEL_SKIN"]); FONT = _sk.get("font") or FONT
+    if _sk.get("hi"): GOLD_RGB = tuple(int(_sk["hi"].lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
 HEEBO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts", "Heebo-800.ttf")
 
 
@@ -36,9 +40,9 @@ def make_he(text, size=124, maxw=1000):
     return np.asarray(im).astype(np.float32) / 255
 
 
-def make(text, size=124, maxw=1000, col=(255, 255, 255), gold=GOLD_RGB, font=None):
+def make(text, size=124, maxw=1000, col=(255, 255, 255), gold=None, font=None):
     """col / gold: text and *word* colours (RGB); defaults white and gold (people_stock light theme: ink and dark gold)"""
-    gold_c = gold
+    gold = GOLD_RGB if gold is None else gold; gold_c = gold
     import re
     if re.search(r"[֐-׿]", text): return make_he(text, size, maxw)
     fnt = ImageFont.truetype(font or FONT, size); lines = [l.strip() for l in text.split("|")]
