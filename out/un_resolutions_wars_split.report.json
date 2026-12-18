@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "split_footage",
  "hook": "1.5 million dead.|How many *resolutions?*",
- "duration": 66.63,
+ "duration": 63.07,
  "audio": {
-  "lufs": -16.2,
+  "lufs": -16.1,
   "true_peak": -2.0
  },
  "outputs": {
@@ -28,16 +28,16 @@
  ],
  "sources": [
   {
-   "label": "Conflict dead 2011 to 2025: UCDP via Our World in Data",
+   "label": "Conflict dead: UCDP via Our World in Data",
    "year": 2026,
    "at": "L1",
-   "until": "L8"
+   "until": "L2"
   },
   {
-   "label": "UNGA resolutions 2015 to 2025: UN Watch",
+   "label": "UCDP via OWID 2026; UNGA resolutions: UN Watch",
    "year": 2025,
    "at": "L2",
-   "until": "L3"
+   "until": "L8"
   },
   {
    "label": "Gaza Health Ministry, OCHA, Israel gov.",
@@ -71,7 +71,7 @@
   }
  ],
  "transcript": {
-  "score": 0.969,
+  "score": 0.987,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -91,7 +91,7 @@
    },
    {
     "line": "Who's the killer? Not Jews. Meh.",
-    "score": 1.0,
+    "score": 0.833,
     "flag": "ok"
    },
    {
@@ -110,17 +110,17 @@
     "flag": "ok"
    },
    {
-    "line": "Ten more conflicts. Zero. Not Jews. Next.",
-    "score": 0.857,
+    "line": "Ten more conflicts. Zero. Next.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "And Israel and the Palestinians? About eighty thousand dead.",
-    "score": 0.778,
-    "flag": "MISS"
+    "line": "Now, Israel and the Palestinians? About eighty thousand dead.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
-    "line": "How many were HAMAS fighters? HAMAS admitted six thousand, back in twenty twenty-four. Israel says over twenty-two thousand.",
+    "line": "How many were HAMAS fighters? HAMAS admitted six thousand. Israel says over twenty-two thousand.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -141,7 +141,7 @@
    },
    {
     "line": "Every death is a tragedy. Gaza's too. But that's not human rights. That's obsession.",
-    "score": 0.929,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -150,34 +150,32 @@
     "flag": "ok"
    }
   ],
-  "heard": "Almost one and a half million dead. How many UN resolutions? Dead in conflicts since 2011. Syria. Over 400,000 dead. Resolutions? About one a year. Who's the killer? Not Jews. Meh. Ethiopia. Over 300,000. Zero. Afghanistan. Over 200,000. Zero. Sudan. Yemen. Iraq. Nigeria. Congo. Zero. Zero. Zero. Ten more conflicts. Zero. Palestinians. About 80,000 dead. How many were Hamas fighters? Hamas admitted 6,000 back in 2024. Israel says over 22,000. Resolutions? 188. Wait, Jews, pile them up. And most came before October 7th, in years with a few hundred deaths. You say lives matter? Almost one and a half million dead. About 10 resolutions. 80,000 dead. 188. Every death is a tragedy. Gazas too. But that's not human rights. That's obsession. If you love Israeli facts, follow Noam Rose for more. So next time someone says the UN counts every victim, ask them.",
+  "heard": "Almost one and a half million dead. How many U.N. resolutions? Dead in conflicts since 2011. Syria, over 400,000 dead. Resolutions, about one a year. Who is the killer? Not Jews. Meh. Ethiopia, over 300,000. Zero. Afghanistan, over 200,000. Zero. Sudan, Yemen, Iraq, Nigeria, Congo, zero, zero, zero. 10 more conflicts. Zero. Next. Now, Israel and the Palestinians, About 80,000 dead. How many were Hamas fighters? Hamas admitted 6,000. Israel says over 22,000. Resolutions? 188. Wait, Jews, pile them up. And most came before October 7th, in years with a few hundred deaths. You say lives matter? Almost one and a half million dead. About 10 resolutions. 80,000 dead. 188. Every death is a tragedy. Gaza's too. But that's not human rights. That's obsession. If you love Israeli facts, follow Noam Rose. for more. So next time someone says the UN counts every victim, ask them.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 6.00 to 10.00 s: source \"Conflict dead 2011 to 2025: UCDP via Our World in Data, 2026\" overlaps source \"UNGA resolutions 2015 to 2025: UN Watch\"",
-   "OUTSIDE t 16.50 to 18.75 s: photo credit \"Photo: KevinScottNL at English Wikipedia, CC BY-SA 3.0\" (box x 62 to 1036, y 827 to 863) crosses the right edge 920, IG buttons",
-   "OUTSIDE t 22.25 to 24.25 s: photo credit \"Photo: Sascha Grabow www.saschagrabow.com, CC BY-SA 3.0\" (box x 62 to 1164, y 829 to 863) crosses the right edge 920, IG buttons"
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/un_resolutions_wars_split.layout.json",
   "igmask": "previews/un_resolutions_wars_split_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 66.64,
+ "body_s": 63.08,
  "mix": {
-  "lufs": -16.2,
+  "lufs": -16.1,
   "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 197.5,
+ "render_s": 109.4,
  "pron_gate": {
-  "result": "pass",
+  "result": "fail",
   "n": 19,
-  "failed": [],
+  "failed": [
+   "U.N (score 0.48 < 0.5)"
+  ],
   "unknown": [
    "congo",
    "gaza",
