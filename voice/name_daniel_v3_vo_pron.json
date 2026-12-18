@@ -4,23 +4,26 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.44,
+   "secs": 1.59,
    "words": 4,
    "exact": true,
-   "text": "Is your name Daniel?",
+   "text": "Is your name <<ˈ|d|æ|n|j|ə|l>>?",
    "gate": {
     "takes": 5,
-    "spliced": [],
+    "spliced": [
+     "daniel"
+    ],
     "words": [
      {
       "word": "Daniel",
       "slug": "daniel",
       "target_ipa": "ˈdænjəl",
-      "heard_ipa": "d e ɲ j o",
+      "heard_ipa": "d e n ɲ o",
       "score": 0.483,
-      "ok": false,
+      "ok": true,
       "why": [
-       "score 0.48 < 0.6"
+       "score 0.48 < 0.6",
+       "golden clip spliced in"
       ]
      }
     ]
@@ -29,7 +32,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.28,
+   "secs": 1.25,
    "words": 4,
    "exact": true,
    "text": "Your name is Hebrew."
@@ -37,7 +40,7 @@
   {
    "lang": "he",
    "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
-   "secs": 0.79,
+   "secs": 0.84,
    "words": 1,
    "exact": true,
    "text": "דָּנִיאֵל!",
@@ -49,7 +52,7 @@
       "word": "דָּנִיאֵל",
       "slug": "he_dnyal",
       "target_ipa": "daniˈjel",
-      "heard_ipa": "d a n i ɛ l",
+      "heard_ipa": "d a n j ɛ l",
       "score": 0.8,
       "ok": true,
       "why": []
@@ -60,7 +63,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.04,
+   "secs": 1.9,
    "words": 5,
    "exact": true,
    "text": "And it's a full sentence."
@@ -68,7 +71,7 @@
   {
    "lang": "he",
    "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
-   "secs": 0.88,
+   "secs": 0.6,
    "words": 1,
    "exact": true,
    "text": "דָּנִי.",
@@ -80,8 +83,8 @@
       "word": "דָּנִי",
       "slug": "he_dny",
       "target_ipa": "dani",
-      "heard_ipa": "d a n i",
-      "score": 1.0,
+      "heard_ipa": "d e n i",
+      "score": 0.825,
       "ok": true,
       "why": []
      }
@@ -91,7 +94,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 0.84,
+   "secs": 1.49,
    "words": 2,
    "exact": true,
    "text": "My judge."
@@ -99,7 +102,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 0.69,
+   "secs": 0.64,
    "words": 1,
    "exact": true,
    "text": "<<ˈ|ɛ|l>>!",
@@ -113,7 +116,7 @@
       "word": "El",
       "slug": "el",
       "target_ipa": "ˈɛl",
-      "heard_ipa": "ɛ",
+      "heard_ipa": "iɛ5",
       "score": 0.5,
       "ok": true,
       "why": [
@@ -128,7 +131,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.14,
+   "secs": 2.88,
    "words": 5,
    "exact": true,
    "text": "God. God is my judge."
@@ -136,20 +139,22 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.09,
+   "secs": 3.9,
    "words": 12,
    "exact": true,
-   "text": "You'll find it in the Hebrew Bible. Daniel chapter one verse six.",
+   "text": "You'll find it in the Hebrew Bible. <<ˈ|d|æ|n|j|ə|l>> chapter one verse six.",
    "gate": {
     "takes": 5,
-    "spliced": [],
+    "spliced": [
+     "daniel"
+    ],
     "words": [
      {
       "word": "You'll",
       "slug": "you_ll",
       "target_ipa": "jˈuːl",
-      "heard_ipa": "j oː f a",
-      "score": 0.533,
+      "heard_ipa": "j u f",
+      "score": 0.667,
       "ok": true,
       "why": []
      },
@@ -157,8 +162,8 @@
       "word": "Bible",
       "slug": "bible",
       "target_ipa": "bˈaɪbəl",
-      "heard_ipa": "b aɪ b ʊ",
-      "score": 0.717,
+      "heard_ipa": "v aɪ b oː",
+      "score": 0.55,
       "ok": true,
       "why": []
      },
@@ -166,11 +171,12 @@
       "word": "Daniel",
       "slug": "daniel",
       "target_ipa": "ˈdænjəl",
-      "heard_ipa": "d e n oʊ tʃ",
-      "score": 0.483,
-      "ok": false,
+      "heard_ipa": "t iɛ5 j u5 ts.",
+      "score": 0.317,
+      "ok": true,
       "why": [
-       "score 0.48 < 0.6"
+       "score 0.32 < 0.6",
+       "golden clip spliced in"
       ]
      }
     ]
@@ -187,7 +193,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 13.89,
+   "secs": 11.28,
    "words": 16,
    "exact": true,
    "text": "Italy. Russia. Hungary. Turkey. The Netherlands. Serbia. Finland. Ukraine. Wales. The Basque Country. The Arab world.",
@@ -199,8 +205,8 @@
       "word": "Netherlands",
       "slug": "netherlands",
       "target_ipa": "nˈɛðɜːləndz",
-      "heard_ipa": "n ɛ ð ɚ l ə n s",
-      "score": 0.744,
+      "heard_ipa": "ð ə n ɛ ð ɚ l ə n n z",
+      "score": 0.789,
       "ok": true,
       "why": []
      },
@@ -208,8 +214,8 @@
       "word": "Basque",
       "slug": "basque",
       "target_ipa": "bˈæsk",
-      "heard_ipa": "b a s k",
-      "score": 0.9,
+      "heard_ipa": "b æ s k",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -228,7 +234,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.39,
+   "secs": 5.48,
    "words": 19,
    "exact": true,
    "text": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel."
@@ -236,20 +242,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.46,
+   "secs": 2.18,
    "words": 5,
    "exact": true,
-   "text": "Not a Daniel? Tag one.",
+   "text": "Not a <<ˈ|d|æ|n|j|ə|l>>? Tag one.",
    "gate": {
-    "takes": 1,
+    "takes": 3,
     "spliced": [],
     "words": [
      {
       "word": "Daniel",
       "slug": "daniel",
       "target_ipa": "ˈdænjəl",
-      "heard_ipa": "d e n j o",
-      "score": 0.65,
+      "heard_ipa": "d æ n ɲ j ɔ l",
+      "score": 0.733,
       "ok": true,
       "why": []
      }
@@ -259,7 +265,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.65,
+   "secs": 2.88,
    "words": 8,
    "exact": true,
    "text": "Follow for your name next. So, tell me:"

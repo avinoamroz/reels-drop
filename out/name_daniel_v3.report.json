@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "name_origin",
  "hook": "Is your name|*Daniel?*",
- "duration": 34.4,
+ "duration": 35.47,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -2.0
+  "lufs": -16.4,
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/name_daniel_v3.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.966,
+  "score": 0.977,
   "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
   "lines": [
    {
@@ -96,15 +96,10 @@
     "line": "דָּנִי.",
     "lang": "he",
     "nikud": true,
-    "heard": "ודני",
-    "score": 0.0,
-    "flag": "MISS",
-    "misread": [
-     {
-      "said": "דני",
-      "heard": "ודני"
-     }
-    ]
+    "heard": "דני",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
    },
    {
     "line": "My judge.",
@@ -142,7 +137,7 @@
     "line": "God is my judge.",
     "lang": "en",
     "nikud": null,
-    "heard": "God is my judge.",
+    "heard": "God is my judge",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -151,7 +146,7 @@
     "line": "You'll find it in the Hebrew Bible. Daniel chapter one verse six.",
     "lang": "en",
     "nikud": null,
-    "heard": "You'll find it in the Hebrew Bible, Daniel chapter 1 verse 6.",
+    "heard": "You'll find it in the Hebrew Bible. Daniel, Chapter 1, Verse 6.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -160,7 +155,7 @@
     "line": "Then it travelled the world.",
     "lang": "en",
     "nikud": null,
-    "heard": "Then it traveled the world.",
+    "heard": "then it traveled the world.",
     "score": 0.8,
     "flag": "ok",
     "misread": [
@@ -192,7 +187,7 @@
     "line": "Not a Daniel? Tag one.",
     "lang": "en",
     "nikud": null,
-    "heard": "Not a Daniel, tag one.",
+    "heard": "Not a Daniel. Tag 1.",
     "score": 1.0,
     "flag": "ok",
     "misread": []
@@ -218,11 +213,6 @@
   ],
   "misread": [
    {
-    "said": "דני",
-    "heard": "ודני",
-    "line": 4
-   },
-   {
     "said": "el",
     "heard": "l",
     "line": 6
@@ -246,8 +236,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -2.0
+  "lufs": -16.4,
+  "true_peak": -2.2
  },
  "photos": [
   {
@@ -266,14 +256,11 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 85.4,
+ "render_s": 102.4,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 11,
-  "failed": [
-   "Daniel (score 0.50 < 0.6)",
-   "Daniel (score 0.32 < 0.6)"
-  ],
+  "failed": [],
   "unknown": [
    "basque",
    "bible",
