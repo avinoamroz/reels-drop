@@ -1,0 +1,198 @@
+{
+ "id": "un_resolutions_wars_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "1.5 million dead.|How many *resolutions?*",
+ "duration": 66.63,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/un_resolutions_wars_split.mp4",
+  "cover": "covers/un_resolutions_wars_split_cover.jpg",
+  "preview": "previews/un_resolutions_wars_split_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/un_resolutions_wars_split_0.jpg",
+  "1": "out/frames/un_resolutions_wars_split_1.jpg",
+  "3": "out/frames/un_resolutions_wars_split_3.jpg",
+  "last": "out/frames/un_resolutions_wars_split_last.jpg"
+ },
+ "caption_en": "1.5 million dead. How many UN resolutions? 🇺🇳\n\nConflict dead since 2011 (UCDP via Our World in Data) against UN General Assembly resolutions, 2015 to 2025 (UN Watch):\n\n1. Syria: about 416,000 dead. About 10 resolutions.\n2. Ethiopia 333,000, Afghanistan 210,000, Sudan 110,000, Yemen 69,000, Iraq 64,000, Nigeria 59,000, DR Congo 50,000, 10 more conflicts 164,000. Resolutions: 0.\n3. Israelis and Palestinians since 2011: about 80,000 dead (Gaza figure from the HAMAS run Health Ministry, which does not separate fighters and civilians). HAMAS admitted about 6,000 fighters killed (Reuters, Feb 2024). Israel says over 22,000 (IDF).\n4. Resolutions against Israel: 188. About 140 of them came from 2015 to 2022, before October 7, in years with a few hundred deaths on both sides (OCHA).\n\nOther conflicts: 1 resolution per 147,000 dead. Israel: 1 per 427.\n\nEvery death is a tragedy. Gaza's too. But that's not human rights. That's obsession.\n\nWhich number surprised you? Tell me in the comments.\nFollow @noamroz__ for the next number.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "מיליון וחצי הרוגים. כמה החלטות או\"ם? מאז 2011 נהרגו בסכסוכים בעולם כמעט 1.5 מיליון בני אדם: סוריה כ-416 אלף (כ-10 החלטות), אתיופיה, אפגניסטן, סודן, תימן, עיראק, ניגריה, קונגו ועוד 10 סכסוכים: 0 החלטות. ישראלים ופלסטינים מאז 2011: כ-80 אלף הרוגים. החלטות נגד ישראל בעצרת הכללית, 2015 עד 2025: 188, רובן עוד לפני 7 באוקטובר. כל מוות הוא טרגדיה, גם בעזה. אבל זה לא זכויות אדם. זו אובססיה.",
+ "hashtags": [
+  "#Israel",
+  "#UN",
+  "#Gaza"
+ ],
+ "sources": [
+  {
+   "label": "Conflict dead 2011 to 2025: UCDP via Our World in Data",
+   "year": 2026,
+   "at": "L1",
+   "until": "L8"
+  },
+  {
+   "label": "UNGA resolutions 2015 to 2025: UN Watch",
+   "year": 2025,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Gaza Health Ministry, OCHA, Israel gov.",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "Reuters 2024; IDF via Times of Israel",
+   "year": 2026,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "UN Watch",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "OCHA; UN Watch",
+   "year": 2022,
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "UCDP 2026, Gaza Health Ministry 2026, UN Watch",
+   "year": 2025,
+   "at": "L12",
+   "until": "L13"
+  }
+ ],
+ "transcript": {
+  "score": 0.969,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Almost one and a half million dead. How many U.N. resolutions?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Dead in conflicts since twenty eleven.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Syria: over four hundred thousand dead. Resolutions? About one a year.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Who's the killer? Not Jews. Meh.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Ethiopia: over three hundred thousand. Zero.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Afghanistan: over two hundred thousand. Zero.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Sudan. Yemen. Iraq. Nigeria. Congo. Zero, zero, zero.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Ten more conflicts. Zero. Not Jews. Next.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "And Israel and the Palestinians? About eighty thousand dead.",
+    "score": 0.778,
+    "flag": "MISS"
+   },
+   {
+    "line": "How many were HAMAS fighters? HAMAS admitted six thousand, back in twenty twenty-four. Israel says over twenty-two thousand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Resolutions? One hundred eighty-eight. Wait, Jews? Pile them up.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And most came before October seventh, in years with a few hundred deaths.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "You say lives matter? Almost one and a half million dead: about ten resolutions. Eighty thousand dead: one hundred eighty-eight.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every death is a tragedy. Gaza's too. But that's not human rights. That's obsession.",
+    "score": 0.929,
+    "flag": "ok"
+   },
+   {
+    "line": "So next time someone says the U.N. counts every victim, ask them.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Almost one and a half million dead. How many UN resolutions? Dead in conflicts since 2011. Syria. Over 400,000 dead. Resolutions? About one a year. Who's the killer? Not Jews. Meh. Ethiopia. Over 300,000. Zero. Afghanistan. Over 200,000. Zero. Sudan. Yemen. Iraq. Nigeria. Congo. Zero. Zero. Zero. Ten more conflicts. Zero. Palestinians. About 80,000 dead. How many were Hamas fighters? Hamas admitted 6,000 back in 2024. Israel says over 22,000. Resolutions? 188. Wait, Jews, pile them up. And most came before October 7th, in years with a few hundred deaths. You say lives matter? Almost one and a half million dead. About 10 resolutions. 80,000 dead. 188. Every death is a tragedy. Gazas too. But that's not human rights. That's obsession. If you love Israeli facts, follow Noam Rose for more. So next time someone says the UN counts every victim, ask them.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OVERLAP t 6.00 to 10.00 s: source \"Conflict dead 2011 to 2025: UCDP via Our World in Data, 2026\" overlaps source \"UNGA resolutions 2015 to 2025: UN Watch\"",
+   "OUTSIDE t 16.50 to 18.75 s: photo credit \"Photo: KevinScottNL at English Wikipedia, CC BY-SA 3.0\" (box x 62 to 1036, y 827 to 863) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 22.25 to 24.25 s: photo credit \"Photo: Sascha Grabow www.saschagrabow.com, CC BY-SA 3.0\" (box x 62 to 1164, y 829 to 863) crosses the right edge 920, IG buttons"
+  ],
+  "warnings": [],
+  "file": "out/un_resolutions_wars_split.layout.json",
+  "igmask": "previews/un_resolutions_wars_split_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 66.64,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 197.5,
+ "pron_gate": {
+  "result": "pass",
+  "n": 19,
+  "failed": [],
+  "unknown": [
+   "congo",
+   "gaza",
+   "iraq",
+   "one",
+   "palestinians",
+   "sudan",
+   "syria",
+   "three",
+   "two",
+   "u_n",
+   "years",
+   "yemen"
+  ],
+  "sheet": "out/un_resolutions_wars_split.pron.mp3",
+  "vocalised": []
+ }
+}
