@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*Isolated.* Still, 19 million flew.",
- "duration": 54.5,
+ "duration": 50.43,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.1
+  "lufs": -16.2,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/ben_gurion_flights_counter.mp4",
@@ -31,31 +31,31 @@
    "label": "Ben Gurion: Israel Airports Authority",
    "year": 2025,
    "at": "L0",
-   "until": "L1"
+   "until": "L2"
   },
   {
    "label": "1948: Israel Airports Authority",
    "year": 2025,
-   "at": "L1",
-   "until": "L2"
-  },
-  {
-   "label": "Israel at 70: Israel CBS",
-   "year": 2018,
    "at": "L2",
    "until": "L3"
   },
   {
+   "label": "Israel at 70: Israel CBS",
+   "year": 2018,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
    "label": "Ben Gurion: Israel Airports Authority",
    "year": 2025,
-   "at": "L3",
-   "until": "L9"
+   "at": "L4",
+   "until": "L10"
   },
   {
    "label": "IAA annual report",
    "year": 2025,
-   "at": "L9",
-   "until": "L11"
+   "at": "L10",
+   "until": "L12"
   }
  ],
  "transcript": {
@@ -63,7 +63,12 @@
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "Isolated. Still, nineteen million flew. Most of the region won't let you land. Israelis fly anyway.",
+    "line": "Isolated. Still, nineteen million flew.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Most of the region won't let you land. Israelis fly anyway.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -89,7 +94,7 @@
    },
    {
     "line": "Then Covid: down to four and a half million.",
-    "score": 1.0,
+    "score": 0.889,
     "flag": "ok"
    },
    {
@@ -99,12 +104,12 @@
    },
    {
     "line": "Twenty twenty-five: back to over nineteen million.",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "The top countries: Greece, the United States, and the United Arab Emirates.",
-    "score": 1.0,
+    "score": 0.917,
     "flag": "ok"
    },
    {
@@ -128,7 +133,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Isolated. Still, 19 million flew. Most of the region won't let you land. Israelis fly anyway. 1948. About 40,000 passengers passed through Lod. 1950. 117,000. 50 years later, almost 9 million. 2019. An all-time high. Almost 25 million. Then COVID. Down to four and a half million. Then, October 7th, and war. Many foreign airlines stopped flying. 2025 backed over 19 million, the top countries, Greece, the United States, and the United Arab Emirates. Before 2020, there were no direct flights to Dubai. Now, over a million passengers a year. In my view, despite the isolation, we still travel, and we still hold strong ties. Heard a claim about Israel. Comment, debunk. If you love Israeli facts, Follow Noam Roz for more. Isolated. Still. 19 million flu.",
+  "heard": "isolated. Still, 19 million flew. Most of the region won't let you land. Israelis fly anyway. 1948, about 40,000 passengers passed through Lod. 1950, 117,000. 50 years later, almost 9 million. 2019, an all-time high. Almost 25 million. Then COVID, down to 4.5 million. Then October 7th, and war. Many foreign airlines stopped flying. 2025, back to over 19 million. The top countries, Greece, United States, and the United Arab Emirates. Before 2020, there were no direct flights to Dubai. Now, over a million passengers a year. In my view, despite the isolation, we still travel. And we still hold strong ties. Heard a claim about Israel. Comment. Debunk. If you love Israeli facts, follow Noam Raz for more. Isolated. Still, 19 million flu.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -141,11 +146,11 @@
   "igmask": "previews/ben_gurion_flights_counter_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 54.51,
+ "body_s": 50.43,
  "mix": {
   "lufs": -16.2,
-  "true_peak": -2.1
+  "true_peak": -1.9
  },
  "lint_warnings": [],
- "render_s": 170.9
+ "render_s": 213.3
 }
