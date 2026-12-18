@@ -39,7 +39,8 @@ jobs:
           # pronunciation gate (job "gate": true): the phoneme recogniser of templates/core/pron_gate.py
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('ref/follow_tts/job.json')).get('gate') else 1)"; then
             pip install -q --retries 5 torch --extra-index-url https://download.pytorch.org/whl/cpu
-            pip install -q --retries 5 transformers==4.44.2
+            sudo apt-get install -y -qq --no-install-recommends espeak-ng > /dev/null
+            pip install -q --retries 5 transformers==4.44.2 phonemizer
             for f in $(python3 -c "import json;d=json.load(open('ref/follow_tts/job.json')).get('install') or {};print(' '.join(v for k,v in d.items() if k in ('raw','chain')))"); do
               git sparse-checkout add "/$f" "/${f%.wav}_words.json" || true; done
           fi

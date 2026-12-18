@@ -84,6 +84,7 @@ def stats(y, words, sr=44100):
 def gate_check(y, sr, words, fw):
     """pronunciation gate on the follow line words that have a lexicon entry -> (ok, results)"""
     import pron_gate as G
+    if not G.Phon.ready(): raise SystemExit("gate: phoneme model unavailable (see the log above)")
     res = []
     for j, w in enumerate(fw):
         prev = G.bare(fw[j - 1]) if j else ""; nxt = G.bare(fw[j + 1]) if j + 1 < len(fw) else ""
