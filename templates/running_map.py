@@ -294,7 +294,8 @@ def run(S):
             c = cv.c; c.save(); c.translate(CX, y0 + h / 2); c.scale(sc, sc); c.translate(-CX, -(y0 + h / 2))
             cv.rrect(PX0, y0, PX1 - PX0, h, 26, "#06122B", 0.93 * fa, stroke=GOLD, lw=2.5, sa=0.9 * fa)
             tx0 = PX0 + 34; tw_ = PX1 - 30 - tx0
-            with LAY.role("fact source"): HO.mono(cv, f["src"], tx0, y0 + 46, 36, HO.CYAN_HEX, fa, 1.5, align="l", maxw=tw_)
+            if f.get("src"):
+                with LAY.role("fact source"): HO.mono(cv, f["src"], tx0, y0 + 46, 36, HO.CYAN_HEX, fa, 1.5, align="l", maxw=tw_)
             words = f["text"].split(); lines = [[]]; fs = f.get("size", 54)
             for w_ in words:
                 if lines[-1] and cv.tw(" ".join(x.replace("*", "") for x in lines[-1] + [w_]), fs) > tw_: lines.append([w_])
