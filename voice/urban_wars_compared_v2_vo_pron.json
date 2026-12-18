@@ -4,7 +4,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.04,
+   "secs": 2.55,
    "words": 5,
    "exact": true,
    "text": "We'd have done better. Really?",
@@ -16,8 +16,8 @@
       "word": "We'd",
       "slug": "we_d",
       "target_ipa": "wˈiːd",
-      "heard_ipa": "w iː d ʌ v",
-      "score": 1.0,
+      "heard_ipa": "w iː r ʌ v",
+      "score": 0.667,
       "ok": true,
       "why": []
      }
@@ -27,7 +27,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.93,
+   "secs": 3.3,
    "words": 8,
    "exact": true,
    "text": "Same test for every army: deaths per day."
@@ -35,7 +35,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.69,
+   "secs": 5.94,
    "words": 10,
    "exact": true,
    "text": "Grozny, Russia. twenty five thousand civilians in nine weeks. three hundred and eighty five a day.",
@@ -67,7 +67,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.67,
+   "secs": 5.29,
    "words": 12,
    "exact": true,
    "text": "Fallujah, America. About eight hundred civilians in six weeks. seventeen a day."
@@ -75,10 +75,10 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.78,
-   "words": 13,
+   "secs": 6.46,
+   "words": 12,
    "exact": true,
-   "text": "Aleppo, Syria and Russia. twenty one thousand civilians in over four years. thirteen a day.",
+   "text": "Aleppo, Syria and Russia. twenty one thousand civilians in four years. thirteen a day.",
    "gate": {
     "takes": 1,
     "spliced": [],
@@ -87,10 +87,13 @@
       "word": "Syria",
       "slug": "syria",
       "target_ipa": "sˈɪɹiə",
-      "heard_ipa": "s i ɹ ɐ",
-      "score": 0.64,
+      "heard_ipa": "ɕ i5 ɹ iɛ5",
+      "score": 0.46,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.46 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "Russia",
@@ -105,7 +108,7 @@
       "word": "years",
       "slug": "years",
       "target_ipa": "jˈɪɹz",
-      "heard_ipa": "j ɪ z",
+      "heard_ipa": "ɚ j ɪ z",
       "score": 0.75,
       "ok": true,
       "why": []
@@ -116,7 +119,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.97,
+   "secs": 7.76,
    "words": 13,
    "exact": true,
    "text": "Mosul, Iraq and the American-led coalition. ten thousand in nine months. thirty six a day.",
@@ -128,8 +131,8 @@
       "word": "Iraq",
       "slug": "iraq",
       "target_ipa": "ɪɹˈæk",
-      "heard_ipa": "j ɚ ɹ æ k",
-      "score": 0.75,
+      "heard_ipa": "j ɨ ɹ æ k",
+      "score": 0.825,
       "ok": true,
       "why": []
      },
@@ -148,7 +151,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.41,
+   "secs": 6.27,
    "words": 14,
    "exact": true,
    "text": "Raqqa, the coalition. one thousand six hundred civilians in four months. twelve a day."
@@ -156,20 +159,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.15,
+   "secs": 4.32,
    "words": 10,
    "exact": true,
    "text": "Mariupol, Russia. eight thousand in under three months. ninety four a day.",
    "gate": {
-    "takes": 1,
+    "takes": 2,
     "spliced": [],
     "words": [
      {
       "word": "Mariupol",
       "slug": "mariupol",
       "target_ipa": "mˈɛɹɪjˌuːpɑːl",
-      "heard_ipa": "m e ɹ i j o p o l",
-      "score": 0.789,
+      "heard_ipa": "n a ɹ i j o p oː v ɹ a",
+      "score": 0.6,
       "ok": true,
       "why": []
      },
@@ -177,8 +180,8 @@
       "word": "Russia",
       "slug": "russia",
       "target_ipa": "ɹˈʌʃə",
-      "heard_ipa": "ɹ ʌ ʃ ɐ",
-      "score": 0.9,
+      "heard_ipa": "ɹ a ʃ ɐ",
+      "score": 0.8,
       "ok": true,
       "why": []
      },
@@ -186,8 +189,8 @@
       "word": "three",
       "slug": "three",
       "target_ipa": "θɹˈiː",
-      "heard_ipa": "s ɹ iː m aɪ",
-      "score": 0.667,
+      "heard_ipa": "θ ɹ iː m ʌ",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -197,7 +200,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.43,
+   "secs": 4.64,
    "words": 10,
    "exact": true,
    "text": "Gaza. Two million people. Hundreds of miles of <<h|ɑ|ˈ|m|ɑ|s>> tunnels.",
@@ -209,7 +212,7 @@
       "word": "Gaza",
       "slug": "gaza",
       "target_ipa": "ɡˈɑːzə",
-      "heard_ipa": "ə ɡ aː z ə",
+      "heard_ipa": "ɡ aː z ə",
       "score": 0.9,
       "ok": true,
       "why": []
@@ -218,8 +221,8 @@
       "word": "Two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "th u5",
-      "score": 0.55,
+      "heard_ipa": "ts u5",
+      "score": 0.5,
       "ok": true,
       "why": []
      },
@@ -227,8 +230,8 @@
       "word": "HAMAS",
       "slug": "hamas",
       "target_ipa": "hɑˈmɑs",
-      "heard_ipa": "v h ə m a s",
-      "score": 0.84,
+      "heard_ipa": "f ə m a s t",
+      "score": 0.64,
       "ok": true,
       "why": []
      }
@@ -238,7 +241,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.59,
+   "secs": 4.46,
    "words": 8,
    "exact": true,
    "text": "Israel's warnings: nine million leaflets. fifteen million texts."
@@ -246,10 +249,10 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 8.96,
-   "words": 16,
+   "secs": 7.89,
+   "words": 14,
    "exact": true,
-   "text": "The toll: over sixty seven thousand dead in seven hundred and thirty four days, fighters included, per HAMAS-run officials. ninety two a day.",
+   "text": "HAMAS-run officials count over sixty seven thousand dead in seven hundred and thirty four days, fighters included. ninety two a day.",
    "gate": {
     "takes": 1,
     "spliced": [],
@@ -258,7 +261,7 @@
       "word": "HAMAS-run",
       "slug": "hamas_run",
       "target_ipa": "hˈɑːməzɹˈʌn",
-      "heard_ipa": "h æ m ʌ z ɹ ʌ n ə f",
+      "heard_ipa": "h æ m ʌ z ɹ ʌ n f",
       "score": 0.9,
       "ok": true,
       "why": []
@@ -269,7 +272,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.73,
+   "secs": 5.62,
    "words": 8,
    "exact": true,
    "text": "Per day: Grozny three hundred and eighty five. Mariupol ninety four. Gaza ninety two.",
@@ -281,8 +284,8 @@
       "word": "Grozny",
       "slug": "grozny",
       "target_ipa": "ɡɹˈɑːzni",
-      "heard_ipa": "ɡ ɹ z n iː",
-      "score": 0.833,
+      "heard_ipa": "k ɹ aː z n iː θ ɹ",
+      "score": 0.867,
       "ok": true,
       "why": []
      },
@@ -290,8 +293,8 @@
       "word": "Mariupol",
       "slug": "mariupol",
       "target_ipa": "mˈɛɹɪjˌuːpɑːl",
-      "heard_ipa": "m e ɹ j o p u n",
-      "score": 0.611,
+      "heard_ipa": "m e ɹ i j o p o n a",
+      "score": 0.678,
       "ok": true,
       "why": []
      },
@@ -310,10 +313,10 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.74,
-   "words": 7,
+   "secs": 5.43,
+   "words": 8,
    "exact": true,
-   "text": "Per one thousand residents: Grozny sixty three. Gaza thirty two.",
+   "text": "For every one thousand residents: Grozny sixty three. Gaza thirty two.",
    "gate": {
     "takes": 1,
     "spliced": [],
@@ -331,7 +334,7 @@
       "word": "Gaza",
       "slug": "gaza",
       "target_ipa": "ɡˈɑːzə",
-      "heard_ipa": "k aː z ə f",
+      "heard_ipa": "k a z ə t",
       "score": 0.8,
       "ok": true,
       "why": []
@@ -342,7 +345,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.95,
+   "secs": 5.02,
    "words": 13,
    "exact": true,
    "text": "Before you say you'd do better, check the numbers. Which one surprised you?",
@@ -354,8 +357,8 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n s ə",
-      "score": 1.0,
+      "heard_ipa": "w a n s ə",
+      "score": 0.867,
       "ok": true,
       "why": []
      }
@@ -365,7 +368,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.97,
+   "secs": 1.95,
    "words": 5,
    "exact": true,
    "text": "We'd have done better. Really?",
