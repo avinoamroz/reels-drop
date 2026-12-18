@@ -4,20 +4,22 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.83,
+   "secs": 2.29,
    "words": 7,
    "exact": true,
-   "text": "Two thousand years of war. Where's Israel?",
+   "text": "Two thousand years of <<w|ɔː|r>>. Where's Israel?",
    "gate": {
-    "takes": 1,
-    "spliced": [],
+    "takes": 5,
+    "spliced": [
+     "war"
+    ],
     "words": [
      {
       "word": "Two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "ts i.5 t",
-      "score": 0.5,
+      "heard_ipa": "t uː ð",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -25,24 +27,21 @@
       "word": "years",
       "slug": "years",
       "target_ipa": "jˈɪɹz",
-      "heard_ipa": "n iː z ʌ v",
-      "score": 0.4,
+      "heard_ipa": "n ɪ z ʌ v",
+      "score": 0.5,
       "ok": true,
-      "why": [
-       "score 0.40 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
-      ]
+      "why": []
      },
      {
       "word": "war",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
-      "heard_ipa": "v oː",
-      "score": 0.2,
+      "target_ipa": "wɔːr",
+      "heard_ipa": "w oː",
+      "score": 0.533,
       "ok": true,
       "why": [
-       "score 0.20 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+       "score 0.53 < 0.6",
+       "golden clip spliced in"
       ]
      }
     ]
@@ -51,7 +50,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.39,
+   "secs": 5.06,
    "words": 15,
    "exact": true,
    "text": "The deadliest wars and mass killings since year one. One dot is a million dead.",
@@ -72,8 +71,8 @@
       "word": "One",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n d",
-      "score": 1.0,
+      "heard_ipa": "w a n d",
+      "score": 0.867,
       "ok": true,
       "why": []
      }
@@ -83,7 +82,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.62,
+   "secs": 6.92,
    "words": 13,
    "exact": true,
    "text": "China's Three Kingdoms: four million. The An Lushan revolt: thirteen to thirty six million.",
@@ -95,7 +94,7 @@
       "word": "China",
       "slug": "china",
       "target_ipa": "tʃˈaɪnə",
-      "heard_ipa": "tʃ aɪ n ɪ s t",
+      "heard_ipa": "tʃ aɪ n ɪ z",
       "score": 0.86,
       "ok": true,
       "why": []
@@ -104,8 +103,8 @@
       "word": "Three",
       "slug": "three",
       "target_ipa": "θɹˈiː",
-      "heard_ipa": "θ ɹ iː k",
-      "score": 1.0,
+      "heard_ipa": "d ɹ i k",
+      "score": 0.667,
       "ok": true,
       "why": []
      },
@@ -122,8 +121,8 @@
       "word": "An",
       "slug": "an",
       "target_ipa": "ˈæn",
-      "heard_ipa": "n m",
-      "score": 0.5,
+      "heard_ipa": "ɛ n m",
+      "score": 0.8,
       "ok": true,
       "why": []
      },
@@ -131,8 +130,8 @@
       "word": "Lushan",
       "slug": "lushan",
       "target_ipa": "lˈʌʃən",
-      "heard_ipa": "n m uː ʃ a n ɹ",
-      "score": 0.58,
+      "heard_ipa": "l uː ʃ aː n ɹ ə",
+      "score": 0.78,
       "ok": true,
       "why": []
      }
@@ -142,7 +141,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.97,
+   "secs": 6.27,
    "words": 9,
    "exact": true,
    "text": "Genghis Khan's Mongols: about forty million. Timur: seventeen million.",
@@ -154,8 +153,8 @@
       "word": "Khan",
       "slug": "khan",
       "target_ipa": "kˈɑːn",
-      "heard_ipa": "s k aɪ n z",
-      "score": 0.567,
+      "heard_ipa": "k ɑː n z m",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -163,7 +162,7 @@
       "word": "Mongols",
       "slug": "mongols",
       "target_ipa": "mˈɔŋɡɑːlz",
-      "heard_ipa": "z m a ŋ ɡ ʊ s",
+      "heard_ipa": "m ʌ ŋ ɡ oʊ s",
       "score": 0.6,
       "ok": true,
       "why": []
@@ -174,13 +173,15 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.37,
+   "secs": 4.7,
    "words": 10,
    "exact": true,
-   "text": "The Atlantic slave trade: sixteen million. The Thirty Years' War.",
+   "text": "The Atlantic slave trade: sixteen million. The Thirty Years' <<w|ɔː|r>>.",
    "gate": {
-    "takes": 4,
-    "spliced": [],
+    "takes": 5,
+    "spliced": [
+     "war"
+    ],
     "words": [
      {
       "word": "Atlantic",
@@ -195,7 +196,7 @@
       "word": "Thirty",
       "slug": "thirty",
       "target_ipa": "θˈɜːɾi",
-      "heard_ipa": "ð ə θ ɚ ɾ i j",
+      "heard_ipa": "θ ɚ ɾ i j",
       "score": 0.775,
       "ok": true,
       "why": []
@@ -212,11 +213,14 @@
      {
       "word": "War",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
-      "heard_ipa": "s w oː",
+      "target_ipa": "wɔːr",
+      "heard_ipa": "w oː",
       "score": 0.533,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.53 < 0.6",
+       "golden clip spliced in"
+      ]
      }
     ]
    }
@@ -224,20 +228,22 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.46,
+   "secs": 2.82,
    "words": 5,
    "exact": true,
-   "text": "China's Taiping war: twenty million.",
+   "text": "China's Taiping <<w|ɔː|r>>: twenty million.",
    "gate": {
-    "takes": 3,
-    "spliced": [],
+    "takes": 5,
+    "spliced": [
+     "war"
+    ],
     "words": [
      {
       "word": "China",
       "slug": "china",
       "target_ipa": "tʃˈaɪnə",
-      "heard_ipa": "tʃ aɪ n ə z t",
-      "score": 1.0,
+      "heard_ipa": "tʃ aɪ n ɪ z",
+      "score": 0.86,
       "ok": true,
       "why": []
      },
@@ -245,7 +251,7 @@
       "word": "Taiping",
       "slug": "taiping",
       "target_ipa": "tˈeɪpɪŋ",
-      "heard_ipa": "s t aɪ p ɪ ŋ",
+      "heard_ipa": "t aɪ p ɪ ŋ w",
       "score": 0.74,
       "ok": true,
       "why": []
@@ -253,11 +259,14 @@
      {
       "word": "war",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
-      "heard_ipa": "n w oː",
+      "target_ipa": "wɔːr",
+      "heard_ipa": "w oː",
       "score": 0.533,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.53 < 0.6",
+       "golden clip spliced in"
+      ]
      }
     ]
    }
@@ -265,34 +274,34 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 8.27,
+   "secs": 6.92,
    "words": 14,
    "exact": true,
-   "text": "World War One. Stalin. World War Two: up to sixty six million. Mao: forty million.",
+   "text": "World <<w|ɔː|r>> One. Stalin. World <<w|ɔː|r>> Two: up to sixty six million. Mao: forty million.",
    "gate": {
-    "takes": 2,
+    "takes": 3,
     "spliced": [],
     "words": [
      {
       "word": "World",
       "slug": "world",
       "target_ipa": "wˈɜːld",
-      "heard_ipa": "w ɚ d w",
-      "score": 0.9,
+      "heard_ipa": "ei5 d",
+      "score": 0.325,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.32 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "War",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
-      "heard_ipa": "d w m",
-      "score": 0.333,
+      "target_ipa": "wɔːr",
+      "heard_ipa": "m w ʌ ɹ",
+      "score": 0.767,
       "ok": true,
-      "why": [
-       "score 0.33 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
-      ]
+      "why": []
      },
      {
       "word": "One",
@@ -307,15 +316,18 @@
       "word": "World",
       "slug": "world",
       "target_ipa": "wˈɜːld",
-      "heard_ipa": "w əɜ n w",
-      "score": 0.5,
+      "heard_ipa": "u5 ə5 w",
+      "score": 0.25,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.25 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "War",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
+      "target_ipa": "wɔːr",
       "heard_ipa": "w ɚ t",
       "score": 0.767,
       "ok": true,
@@ -325,8 +337,8 @@
       "word": "Two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t uː",
-      "score": 1.0,
+      "heard_ipa": "t i.5",
+      "score": 0.65,
       "ok": true,
       "why": []
      }
@@ -336,7 +348,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 9.85,
+   "secs": 9.24,
    "words": 9,
    "exact": true,
    "text": "Korea. Vietnam. Iran and Iraq. Rwanda. Congo. Sudan. Syria.",
@@ -357,7 +369,7 @@
       "word": "Rwanda",
       "slug": "rwanda",
       "target_ipa": "ɹʊˈændə",
-      "heard_ipa": "ɹ ʊ w a n d ɐ",
+      "heard_ipa": "ɹ ʊ w aː n d ɐ",
       "score": 0.717,
       "ok": true,
       "why": []
@@ -366,8 +378,8 @@
       "word": "Congo",
       "slug": "congo",
       "target_ipa": "kˈɑːŋɡoʊ",
-      "heard_ipa": "k ɑː n t ɑu5",
-      "score": 0.58,
+      "heard_ipa": "x a5 ŋ ɡ ou5",
+      "score": 0.6,
       "ok": true,
       "why": []
      },
@@ -375,8 +387,8 @@
       "word": "Sudan",
       "slug": "sudan",
       "target_ipa": "suːdˈæn",
-      "heard_ipa": "s uː d a5 n",
-      "score": 0.74,
+      "heard_ipa": "s uː d æ n",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -384,8 +396,8 @@
       "word": "Syria",
       "slug": "syria",
       "target_ipa": "sˈɪɹiə",
-      "heard_ipa": "s ɪ ɹ i ɐ",
-      "score": 0.92,
+      "heard_ipa": "s iː ɹ i ɐ",
+      "score": 0.84,
       "ok": true,
       "why": []
      }
@@ -395,7 +407,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.04,
+   "secs": 2.55,
    "words": 7,
    "exact": true,
    "text": "Over two hundred and seventy million dead."
@@ -403,29 +415,29 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.32,
+   "secs": 6.22,
    "words": 14,
    "exact": true,
-   "text": "Now the Arab-Israeli conflict. Every war since nineteen forty eight, all sides, Gaza included.",
+   "text": "Now the Arab-Israeli conflict. Every <<w|ɔː|r>> since nineteen forty eight, all sides, Gaza included.",
    "gate": {
-    "takes": 1,
+    "takes": 3,
     "spliced": [],
     "words": [
      {
       "word": "Arab-Israeli",
       "slug": "arab_israeli",
       "target_ipa": "ˈæɹəbɪzɹˈeɪli",
-      "heard_ipa": "æ ɹ ʌ b ɪ z ɹ eɪ l i k",
-      "score": 0.96,
+      "heard_ipa": "æ ɹ b ɪ z ɹ ɪ l i k",
+      "score": 0.86,
       "ok": true,
       "why": []
      },
      {
       "word": "war",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
-      "heard_ipa": "w oʊ",
-      "score": 0.533,
+      "target_ipa": "wɔːr",
+      "heard_ipa": "w ɚ s",
+      "score": 0.767,
       "ok": true,
       "why": []
      },
@@ -433,8 +445,8 @@
       "word": "Gaza",
       "slug": "gaza",
       "target_ipa": "ɡˈɑːzə",
-      "heard_ipa": "ɡ aː z ɪ ŋ",
-      "score": 0.725,
+      "heard_ipa": "k aː z ə",
+      "score": 0.8,
       "ok": true,
       "why": []
      }
@@ -444,7 +456,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.67,
+   "secs": 4.64,
    "words": 9,
    "exact": true,
    "text": "About one hundred and eighty thousand. On this map, less than one dot.",
@@ -456,8 +468,8 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n d ɐ",
-      "score": 1.0,
+      "heard_ipa": "w a n d a",
+      "score": 0.867,
       "ok": true,
       "why": []
      }
@@ -467,7 +479,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.37,
+   "secs": 3.9,
    "words": 13,
    "exact": true,
    "text": "Every life counts. So which conflict do you hear about every single day?"
@@ -475,19 +487,21 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.02,
+   "secs": 2.77,
    "words": 7,
    "exact": true,
-   "text": "Two thousand years of war. Where's Israel?",
+   "text": "Two thousand years of <<w|ɔː|r>>. Where's Israel?",
    "gate": {
-    "takes": 1,
-    "spliced": [],
+    "takes": 5,
+    "spliced": [
+     "war"
+    ],
     "words": [
      {
       "word": "Two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t y d",
+      "heard_ipa": "t i.5 t",
       "score": 0.65,
       "ok": true,
       "why": []
@@ -496,24 +510,21 @@
       "word": "years",
       "slug": "years",
       "target_ipa": "jˈɪɹz",
-      "heard_ipa": "n iː z ʊ v",
-      "score": 0.4,
+      "heard_ipa": "n ɪ ɹ z oʊ",
+      "score": 0.75,
       "ok": true,
-      "why": [
-       "score 0.40 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
-      ]
+      "why": []
      },
      {
       "word": "war",
       "slug": "war",
-      "target_ipa": "wˈɔːɹ",
-      "heard_ipa": "oː",
+      "target_ipa": "wɔːr",
+      "heard_ipa": "v uː",
       "score": 0.2,
       "ok": true,
       "why": [
-       "score 0.20 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+       "score 0.20 < 0.6",
+       "golden clip spliced in"
       ]
      }
     ]

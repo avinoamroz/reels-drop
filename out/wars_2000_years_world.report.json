@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*2,000* years of war.|Where's *Israel?*",
- "duration": 56.1,
+ "duration": 57.27,
  "audio": {
-  "lufs": -16.0,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/wars_2000_years_world.mp4",
@@ -47,12 +47,12 @@
   }
  ],
  "transcript": {
-  "score": 0.942,
+  "score": 0.957,
   "model": "faster-whisper small.en",
   "lines": [
    {
     "line": "Two thousand years of war. Where's Israel?",
-    "score": 0.857,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -112,11 +112,11 @@
    },
    {
     "line": "Two thousand years of war. Where's Israel?",
-    "score": 0.857,
+    "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "2,000 years of war. Where is Israel? The deadliest wars and mass killings since year 1. One dot is a million dead. China's three kingdoms. Four million. The Anmushan Revolt. 13-36 million. Genghis Khan's Mongols. About 40 million. Timur. 17 million. The Atlantic slave trade. 16 million. The 30 years war. China's Taiping war. 20 million. World War I. Stalin. World War II. Up to 66 million. Mao. 40 million. Korea, Vietnam, Iran, and Iraq. Rwanda, Congo, Sudan, Syria. Over 270 million dead. Now, the Arab-Israeli conflict. Every war since 1948? All sides? Gaza included. About 180,000. On this map, less than one dot. Every life counts. So which conflict do you hear about every single day? If you love Israeli facts, follow Noam Rose for more. 2000 years of war. Where is Israel?",
+  "heard": "2000 years of war, where is Israel? The deadliest wars and mass killings since year one. One dot is a million dead. China's three kingdoms. Four million. The Anushan Revolt. 13-36 million. Genghis Khan's Mongols. About 40 million. Timur. 17 million. The Atlantic slave trade. 16 million. The 30 years war. China's Taiping war. 20 million. World War I. Stalin. World War II. Up to 66 million, Mao, 40 million, Korea, Vietnam, Iran and Iraq, Rwanda, Congo, Sudan, Syria. Over 270 million dead. Now the Arab-Israeli conflict. Every war since 1948, all sides, Gaza included. About 180,000. On this map, less than one dot. Every life counts. So which conflict do you hear about every single day? If you love Israeli facts, Follow No One Rose for more. 2,000 years of worth. Where's Israel?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -129,18 +129,21 @@
   "igmask": "previews/wars_2000_years_world_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 56.11,
+ "body_s": 57.25,
  "mix": {
-  "lufs": -16.0,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 194.7,
+ "render_s": 195.6,
  "pron_gate": {
   "result": "fail",
   "n": 37,
   "failed": [
-   "war (score 0.20 < 0.5)"
+   "war (score 0.20 < 0.6)",
+   "War (score 0.20 < 0.6)",
+   "war (score 0.20 < 0.6)",
+   "war (score 0.20 < 0.6)"
   ],
   "unknown": [
    "an",
@@ -162,7 +165,6 @@
    "thirty",
    "three",
    "two",
-   "war",
    "world",
    "years"
   ],
