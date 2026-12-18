@@ -212,7 +212,7 @@ def run(S):
             ph = playhead(t)
             ya_ = ha * (1 - hu) * (seg(t, SEGS[0]["t0"] - 0.2, SEGS[0]["t0"] + 0.2) if SEGS else 0)
             if ph is not None and ya_ > 0.01:
-                yr = int(round(ph)); yr = 1 if yr == 0 else yr; ytxt = f"{-yr} BCE" if yr < 0 else (f"{yr} CE" if yr < 1000 else ("TODAY" if yr >= Y1 else str(yr)))
+                yr = int(math.floor(ph + 1e-6)); yr = 1 if yr == 0 else yr; ytxt = f"{-yr} BCE" if yr < 0 else (f"{yr} CE" if yr < 1000 else ("TODAY" if yr >= Y1 else str(yr)))
                 with LAY.role("year counter"): cv.text(ytxt, CX, YEAR_Y, 120, YEL, ya_, maxw=760)
             # callout (one at a time) under the hero bar, leader line to its year
             for cl in CALLS:
