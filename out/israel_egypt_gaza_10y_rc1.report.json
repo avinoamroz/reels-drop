@@ -1,0 +1,187 @@
+{
+ "id": "israel_egypt_gaza_10y_rc1",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*7* numbers: Israel or Egypt?",
+ "duration": 66.43,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -1.8
+ },
+ "outputs": {
+  "mp4": "out/israel_egypt_gaza_10y_rc1.mp4",
+  "cover": "covers/israel_egypt_gaza_10y_rc1_cover.jpg",
+  "preview": "previews/israel_egypt_gaza_10y_rc1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_egypt_gaza_10y_rc1_0.jpg",
+  "1": "out/frames/israel_egypt_gaza_10y_rc1_1.jpg",
+  "3": "out/frames/israel_egypt_gaza_10y_rc1_3.jpg",
+  "last": "out/frames/israel_egypt_gaza_10y_rc1_last.jpg"
+ },
+ "caption_en": "Israel or Egypt: who kept Gaza going? 8 numbers. 🇮🇱🇪🇬\n\nThe 10 years before 7 Oct 2023:\n👷 Work: about 18,000 Gazans held Israeli work permits (2023). Egypt: no work scheme for Gazans found.\n🚶 Exits, 2022: 424,417 via Erez (Israel), 144,899 via Rafah (Egypt).\n🚚 Truckloads in, 2022: 74,096 from Israel, 32,353 from Egypt.\n⚡ Power: 120 MW from Israel. Egypt's lines gave 20 to 28 MW until 2018.\n💧 Water, 2022: 18.5 million m³ from Israel. From Egypt: none.\n⛽ Fuel, 2022: Egypt supplied over 91% of Gaza's petrol and diesel. All power plant diesel came from Israel.\n🚑 Patients, Dec 2022: 1,433 exit permits via Israel, 162 ambulance transfers via Egypt (different counts).\n📦 Exports, 2022: 5,834 truckloads via Israel, 1,696 via Egypt.\n\nEgypt's side: in Oct 2014, Sinai militants (Ansar Beit al-Maqdis, later ISIS Sinai Province) killed about 30 Egyptian soldiers. Egypt said weapons came through Gaza's tunnels; HAMAS denied it. Egypt closed Rafah and razed 3,255 buildings (HRW).\nIsrael restricts Gaza too, since HAMAS took over in 2007, after rocket fire. Both cite security.\n\nWhich number surprised you?\n\nWe connect the dots here, so you can explain Israel and win the argument. Follow @noamroz__ for the next dot.\n\nSources: ACAPS 2023; OCHA 2016, 2018, 2022; PCBS 2023; WHO oPt Dec 2022; HRW 2015; Al-Monitor 2014; Israel MFA 2007; COGAT 2010. Photos: U.S. Army, public domain; A. Amra, CC BY-SA 3.0 IGO; IDF, CC BY 2.0. Made with AI tools.",
+ "caption_he": "ישראל או מצרים: מי החזיק את עזה? 10 השנים שלפני 7 באוקטובר.\nעבודה: כ־18,000 עזתים עם היתרי עבודה בישראל. במצרים: לא נמצאה תוכנית כזו. יציאות ב־2022: 424,417 דרך ארז, 144,899 דרך רפיח. משאיות: 74,096 מישראל, 32,353 ממצרים. חשמל: 120 מגה־וואט מישראל, ממצרים 0 מאז 2018. מים: 18.5 מיליון מ\"ק מישראל, ממצרים אפס. דלק: מצרים סיפקה מעל 91% מהבנזין והסולר. יצוא: 5,834 משאיות דרך ישראל, 1,696 דרך מצרים.\nהצד של מצרים: ב־2014 מחבלים בסיני הרגו כ־30 חיילים מצרים. מצרים טענה שנשק עבר במנהרות מעזה, וחמאס הכחיש. גם ישראל מגבילה את עזה מאז השתלטות חמאס ב־2007. שני הצדדים: ביטחון.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Egypt"
+ ],
+ "sources": [
+  {
+   "label": "Israel MFA; OCHA",
+   "year": 2023,
+   "at": "L0",
+   "until": "L1-0.1"
+  },
+  {
+   "label": "ACAPS; OCHA",
+   "year": 2023,
+   "at": "L1",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "OCHA 2016, 2018; PCBS water 2022; OCHA fuel 2022",
+   "year": 2023,
+   "at": "L4",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "WHO oPt, Dec 2022; OCHA 2022",
+   "year": 2023,
+   "at": "L7",
+   "until": "L8-0.1"
+  },
+  {
+   "label": "HRW 2015; Al-Monitor 2014",
+   "year": 2015,
+   "at": "L8",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "Israel MFA 2007; COGAT 2010",
+   "year": 2010,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.947,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Seven numbers. Who kept Gaza alive before October seventh? Israel, or Egypt?",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Jobs: eighteen thousand Gazan work permits in Israel. Egypt: none found.",
+    "score": 0.818,
+    "flag": "ok"
+   },
+   {
+    "line": "People out: four hundred twenty-four thousand via Israel, a hundred forty-five thousand via Egypt.",
+    "score": 0.938,
+    "flag": "ok"
+   },
+   {
+    "line": "Trucks in: seventy-four thousand from Israel, thirty-two thousand from Egypt.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Power: one hundred twenty megawatts from Israel. Egypt: zero since twenty eighteen.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Water: eighteen and a half million cubic meters. Egypt: none.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Fuel is Egypt's win: ninety-one percent of Gaza's petrol and diesel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Patients, one month: fourteen hundred via Israel, one hundred sixty-two via Egypt. Different counts.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt's side: in twenty fourteen, Sinai militants killed about thirty soldiers. Egypt said arms came through Gaza's tunnels. HAMAS denied it.",
+    "score": 0.952,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt closed Rafah and razed over three thousand buildings on the border.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel restricts Gaza too, since HAMAS took over in two thousand seven. Both say: security.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "We connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow to connect the next dot.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, who really kept Gaza alive?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "7 numbers. Who kept Gaza alive before October 7th? Israel or Egypt? Ejabs. 18,000 Dazan work permits in Israel. Egypt. None found. People out. 424,000 via Israel. 145,000 via Egypt. Trucks in. 74,000 from Israel. 32,000 from Egypt. Power. 120 megawatts from Israel. Egypt. Zero since 2018. It's water. 18 and a half million cubic meters. Egypt. since 2018. It's water. 18.5 million cubic meters. Egypt? None. Fuel is Egypt's win. 91% of Gaza's petrol and diesel. Patience? One month. 1,400 via Israel. 162 via Egypt. Different counts. Egypt sighed. In 2014, Sinai militants killed about 30 soldiers. Egypt said arms came through Gaza's tunnels. Hamas denied it. Egypt closed Rafa and raised over 3,000 buildings on the border. Israel restricts Gaza too, since Hamas took over in 2007. Both say security. We connect the dots so you can be Israel's best advocate. Follow to connect the next dot. If you love Israeli facts, follow Noam Rose for more. So who really kept Gaza alive?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [
+   "map label \"Kerem Shalom\" kept off screen at t 55.50 to 61.75 s (its y 1254 to 1254 is outside the main visual zone 540 to 1260): move the camera or the label"
+  ],
+  "file": "out/israel_egypt_gaza_10y_rc1.layout.json",
+  "igmask": "previews/israel_egypt_gaza_10y_rc1_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 64.93,
+ "opener": {
+  "style": "map_puzzle",
+  "opener_s": 2.4,
+  "narration_starts": 1.5
+ },
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 251.2,
+ "pron_gate": {
+  "result": "pass",
+  "n": 27,
+  "failed": [],
+  "unknown": [
+   "egypt",
+   "gaza",
+   "gazan",
+   "one",
+   "rafah",
+   "sinai",
+   "thirty",
+   "three",
+   "two"
+  ],
+  "sheet": "out/israel_egypt_gaza_10y_rc1.pron.mp3",
+  "vocalised": []
+ }
+}
