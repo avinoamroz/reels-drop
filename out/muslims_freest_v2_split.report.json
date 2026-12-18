@@ -1,0 +1,192 @@
+{
+ "id": "muslims_freest_v2_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "Where are Muslims *most free?*",
+ "duration": 55.07,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/muslims_freest_v2_split.mp4",
+  "cover": "covers/muslims_freest_v2_split_cover.jpg",
+  "preview": "previews/muslims_freest_v2_split_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/muslims_freest_v2_split_0.jpg",
+  "1": "out/frames/muslims_freest_v2_split_1.jpg",
+  "3": "out/frames/muslims_freest_v2_split_3.jpg",
+  "last": "out/frames/muslims_freest_v2_split_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nWhere are Muslims most free in the Middle East? 7 questions, 11 countries, the same test for every government.\n\n1. Turkey 4/7, but Freedom House rates it Not Free.\n2. Lebanon 2, Jordan 2, Egypt 1, Iraq 1 (gay sex: up to 15 years in prison since 2024), UAE 1.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Saudi Arabia, Iran, Qatar and Yemen: 0. In Saudi Arabia, Iran and Yemen, leaving Islam can carry the death penalty.\n4. Israel, where Muslims are a minority: 7 out of 7. In 2026 Arab parties won 19 of 120 Knesset seats, and Justice Khaled Kabub, a Muslim, sits on the Supreme Court.\n\nNot on this chart: Gaza and Judea and Samaria (West Bank). Their own leaders have held no parliamentary election since 2006.\n\nAmber = partly (no point).\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nאיפה המוסלמים הכי חופשיים במזרח התיכון? 7 שאלות, 11 מדינות, אותו מבחן לכל ממשלה. טורקיה 4, לבנון וירדן 2, מצרים, עיראק והאמירויות 1, סעודיה, איראן, קטאר ותימן 0. ישראל, שבה המוסלמים מיעוט: 7 מתוך 7. ב-2026 מפלגות ערביות זכו ב-19 מתוך 120 מושבים, והשופט חאלד כבוב, מוסלמי, יושב בבית המשפט העליון. לא בטבלה: עזה ויהודה ושומרון (הגדה המערבית); ההנהגה שלהם לא ערכה בחירות לפרלמנט מאז 2006.",
+ "hashtags": [
+  "#Israel",
+  "#MiddleEast",
+  "#Freedom"
+ ],
+ "sources": [
+  {
+   "label": "Freedom House 2026, ILGA, HRW, national laws",
+   "year": 2026,
+   "at": "L2",
+   "until": "L11"
+  },
+  {
+   "label": "Israel Central Elections Committee",
+   "year": 2026,
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "Judiciary of Israel",
+   "year": 2022,
+   "at": "L12",
+   "until": "L13"
+  },
+  {
+   "label": "Palestinian Central Elections Commission",
+   "year": 2006,
+   "at": "L14",
+   "until": "L15"
+  }
+ ],
+ "transcript": {
+  "score": 0.974,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Where are Muslims most free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Seven questions. Same test for every government.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Can you vote? Can anyone run? Is the country rated free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Is gay sex legal? Are gay couples recognised? Can you leave your religion? Can women travel alone?",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "Turkey: four. But it's rated not free. Lebanon: two.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jordan: two. Egypt: one.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Iraq: one. Gay sex there can mean up to 15 years in prison.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "Saudi Arabia: zero. Leaving Islam can mean death.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iran: zero. The UAE: one. Qatar and Yemen: zero.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "One country left. Muslims there are a minority.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel. Seven out of seven.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In twenty twenty-six, Arab parties won 19 of 120 Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And a Muslim judge, Khaled Kabub, sits on its Supreme Court.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "Not on this chart: Gaza, and Judea and Samaria, also called the West Bank.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Their own leaders have held no parliamentary election since two thousand six.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, where are Muslims most free?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Where are Muslims most free? Seven questions. Same test for every government. Can you vote? Can anyone run? Is the country rated free? Is gay sex legal? Are gay couples recognized? Can you leave your religion? Can women travel alone? Turkey? Four. But it's rated not free. Lebanon? Two. Egypt? Two. Egypt? One. Iran? One. Gay sex there can mean up to 15 years in prison. Saudi Arabia? Zero. Leaving Islam can mean death. Iran? Zero. The UAE? One. Qatar and Yemen? Zero. One country left. Muslims there are a minority. Israel. Seven out of seven. In 2026, Arab parties won 19 of 120 Knesset seats. And a Muslim judge, Khaled Khabib, sits on its Supreme Court. Not on this chart. Gaza and Judea and Samaria. Also called the West Bank. Their own leaders have held no parliamentary election since 2006. If you love Israeli facts, follow Noam Rose for more. So, where are Muslims most free?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/muslims_freest_v2_split.layout.json",
+  "igmask": "previews/muslims_freest_v2_split_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 55.08,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 181.3,
+ "pron_gate": {
+  "result": "pass",
+  "n": 28,
+  "failed": [],
+  "unknown": [
+   "arabia",
+   "bank",
+   "country",
+   "court",
+   "egypt",
+   "gaza",
+   "iraq",
+   "islam",
+   "judea",
+   "kabub",
+   "khaled",
+   "muslim",
+   "muslims",
+   "one",
+   "samaria",
+   "supreme",
+   "two",
+   "uae",
+   "west",
+   "years",
+   "yemen"
+  ],
+  "sheet": "out/muslims_freest_v2_split.pron.mp3",
+  "vocalised": []
+ }
+}
