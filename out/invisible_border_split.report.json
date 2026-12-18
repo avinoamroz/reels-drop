@@ -1,0 +1,172 @@
+{
+ "id": "invisible_border_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "Gaza has *2* borders.|Seen both?",
+ "duration": 53.73,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/invisible_border_split.mp4",
+  "cover": "covers/invisible_border_split_cover.jpg",
+  "preview": "previews/invisible_border_split_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/invisible_border_split_0.jpg",
+  "1": "out/frames/invisible_border_split_1.jpg",
+  "3": "out/frames/invisible_border_split_3.jpg",
+  "last": "out/frames/invisible_border_split_last.jpg"
+ },
+ "caption_en": "Gaza has 2 borders. Seen both? 🗺️\n\nEveryone talks about one of them.\n\n🇮🇱 Israel and Gaza: Israel restricts it, after HAMAS killed about 1,200 people on 7 October 2023, and after years of rockets: 18,928 rockets and mortars from 2001 to 2015 (Israel MFA) and about 13,200 from Oct 2023 to Oct 2024 (IDF).\n🇪🇬 Egypt and Gaza: 13 km (CIA World Factbook). Since HAMAS took over Gaza in June 2007, Egypt has kept the Rafah crossing shut for long stretches. From Oct 2014 to Sep 2015 it opened on just 34 days (UN OCHA).\n🧱 From 2013 to 2015 Egypt demolished at least 3,255 buildings in its own Rafah for a buffer zone (Human Rights Watch, 2015).\n🌊 In 2015 Egypt flooded the smuggling tunnels with seawater (Al Jazeera).\nEgypt's stated reasons: terror in Sinai, weapons smuggling, and HAMAS ties to the Muslim Brotherhood.\n\nIf Israel is evil for closing its border, what about Egypt? Maybe both have the same reason: HAMAS.\n\nSend this to someone who has only heard about one border.\nFollow @noamroz__ for the next map.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "לעזה יש שני גבולות יבשתיים. כולם מדברים רק על אחד. ישראל מגבילה את המעבר אחרי שחמאס רצח כ-1,200 איש ב-7 באוקטובר 2023, ואחרי יותר מ-30,000 רקטות ופצצות מרגמה מאז 2001. הגבול עם מצרים: 13 ק\"מ. מאז שחמאס השתלט על עזה ב-2007, מצרים החזיקה את מעבר רפיח סגור לתקופות ארוכות, ובשנה אחת הוא נפתח רק 34 ימים. מצרים הרסה יותר מ-3,000 מבנים לאזור חיץ והציפה את המנהרות במי ים. אם ישראל רעה כי סגרה את הגבול, מה עם מצרים? אולי לשתיהן אותה סיבה: חמאס.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Egypt",
+  "#Rafah"
+ ],
+ "sources": [
+  {
+   "label": "CIA World Factbook",
+   "year": 2025,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Israeli gov. via NPR",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Israel MFA 2001 to 2015; IDF via Ynet",
+   "year": 2024,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "UN OCHA",
+   "year": 2015,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "Human Rights Watch",
+   "year": 2015,
+   "at": "L7",
+   "until": "L7:flooded"
+  },
+  {
+   "label": "Al Jazeera",
+   "year": 2015,
+   "at": "L7:flooded",
+   "until": "L8"
+  }
+ ],
+ "transcript": {
+  "score": 0.98,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Gaza has two borders. Seen both? This one is the most invisible border in the world.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This is Gaza. This is Egypt. And this is the border.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Everybody says Israel is blockading Gaza. Why?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "On October seventh, HAMAS crossed here and killed about twelve hundred people.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Plus over thirty thousand rockets and mortars since two thousand one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And this border? Egypt has kept it shut for long stretches since two thousand seven.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In one year, it opened on just thirty-four days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt demolished over three thousand buildings for a buffer zone, and flooded the tunnels with seawater.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Why? Terror in Sinai, weapons smuggling, and HAMAS ties to the Muslim Brotherhood.",
+    "score": 0.846,
+    "flag": "ok"
+   },
+   {
+    "line": "If Israel is evil for closing its border, what about Egypt, which closed its border too?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Maybe both have the same reason: HAMAS.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So next time someone says only Israel closes Gaza, show them the other border.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Gaza has two borders, seen both? This one is the most invisible border in the world. This is Gaza. This is Egypt. And this is the border. Everybody says Israel is blockading Gaza. Why? On October 7th, Hamas crossed here and killed about 1200 people. Plus over 30,000 rockets and mortars since 2001. And this border? Egypt has kept it shut for long stretches since 2007. In one year, it opened on just 34 days. Egypt demolished over 3,000 buildings for a buffer zone and flooded the tunnels with seawater. Why? Terror and Sinai weapon smuggling and Hamas ties to the Muslim Brotherhood. If Israel is evil for closing its border, what about Egypt, which closed its border too? Maybe both have the same reason, Hamas. If you love Israeli facts, follow Noam Rose for more. So next time someone says only Israel closes Gaza, show them the other border.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/invisible_border_split.layout.json",
+  "igmask": "previews/invisible_border_split_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 53.75,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 100.8,
+ "pron_gate": {
+  "result": "pass",
+  "n": 23,
+  "failed": [],
+  "unknown": [
+   "brotherhood",
+   "egypt",
+   "gaza",
+   "muslim",
+   "one",
+   "sinai",
+   "thirty",
+   "three",
+   "two",
+   "world"
+  ],
+  "sheet": "out/invisible_border_split.pron.mp3",
+  "vocalised": []
+ }
+}
