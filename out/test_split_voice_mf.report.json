@@ -1,0 +1,78 @@
+{
+ "id": "test_split_voice_mf",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "Where are Muslims *most free?*",
+ "duration": 5.1,
+ "audio": {
+  "lufs": -15.8,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/test_split_voice_mf.mp4",
+  "cover": "covers/test_split_voice_mf_cover.jpg",
+  "preview": "previews/test_split_voice_mf_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/test_split_voice_mf_0.jpg",
+  "1": "out/frames/test_split_voice_mf_1.jpg",
+  "3": "out/frames/test_split_voice_mf_3.jpg",
+  "last": "out/frames/test_split_voice_mf_last.jpg"
+ },
+ "caption_en": "",
+ "caption_he": "",
+ "hashtags": [],
+ "sources": [
+  {
+   "label": "voice test",
+   "year": 2026
+  }
+ ],
+ "transcript": {
+  "score": 1.0,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Where are Muslims most free?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, where are Muslims most free?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Where are Muslims most free? So, where are Muslims most free?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/test_split_voice_mf.layout.json",
+  "igmask": "previews/test_split_voice_mf_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 5.11,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 20.7,
+ "pron_gate": {
+  "result": "pass",
+  "n": 2,
+  "failed": [],
+  "unknown": [
+   "muslims"
+  ],
+  "sheet": "out/test_split_voice_mf.pron.mp3",
+  "vocalised": []
+ }
+}

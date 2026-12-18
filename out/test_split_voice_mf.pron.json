@@ -1,0 +1,58 @@
+{
+ "id": "test_split_voice_mf",
+ "gate": "gate1",
+ "model": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+ "result": "pass",
+ "n": 2,
+ "failed": [],
+ "unknown": [
+  "muslims"
+ ],
+ "auto_added": [],
+ "words": [
+  {
+   "word": "Muslims",
+   "slug": "muslims",
+   "line": 0,
+   "t0": 0.642,
+   "t1": 1.108,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "mˈʊzlɪmz",
+   "heard_ipa": "m ʌ s l ə m z m",
+   "heard_seg": "mʌsləmz",
+   "score": 0.743,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Muslims",
+   "slug": "muslims",
+   "line": 1,
+   "t0": 3.579,
+   "t1": 4.044,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "mˈʊzlɪmz",
+   "heard_ipa": "ɹ m ʊ s ə m z m",
+   "heard_seg": "mʊsəmz",
+   "score": 0.7,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  }
+ ],
+ "sheet": "out/test_split_voice_mf.pron.mp3",
+ "howto": "Internal QA: out/<id>.pron.mp3 strings every risky word (beep between). Fix a word: templates/PRONUNCIATION.md",
+ "sheet_order": [
+  "Muslims"
+ ],
+ "vocalised": []
+}
