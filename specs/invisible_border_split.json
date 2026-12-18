@@ -1,0 +1,510 @@
+{
+ "id": "invisible_border_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "remake_of": "invisible_border (https://www.instagram.com/reel/Dg0ZMJ-O13V/, about 650 likes): same script and numbers, real photos on top",
+ "hook": "Gaza has *2* borders.|Seen both?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.12,
+  "maxpause": 0.22,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "two thousand one": "2001",
+  "two thousand seven": "2007"
+ },
+ "lines": [
+  {
+   "say": "Gaza has two borders. Seen both? This one is the most invisible border in the world."
+  },
+  {
+   "say": "This is Gaza. This is Egypt. And this is the border."
+  },
+  {
+   "say": "Everybody says Israel is blockading Gaza. Why?"
+  },
+  {
+   "say": "On October seventh, HAMAS crossed here and killed about twelve hundred people."
+  },
+  {
+   "say": "Plus over thirty thousand rockets and mortars since two thousand one."
+  },
+  {
+   "say": "And this border? Egypt has kept it shut for long stretches since two thousand seven."
+  },
+  {
+   "say": "In one year, it opened on just thirty-four days."
+  },
+  {
+   "say": "Egypt demolished over three thousand buildings for a buffer zone, and flooded the tunnels with seawater."
+  },
+  {
+   "say": "Why? Terror in Sinai, weapons smuggling, and HAMAS ties to the Muslim Brotherhood."
+  },
+  {
+   "say": "If Israel is evil for closing its border, what about Egypt, which closed its border too?"
+  },
+  {
+   "say": "Maybe both have the same reason: HAMAS."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So next time someone says only Israel closes Gaza, show them the other border."
+  }
+ ],
+ "data": {
+  "brand": {
+   "year": 2026
+  },
+  "footage": [
+   {
+    "at": 0,
+    "file": "photos/tsi_sinaispace.jpg",
+    "credit": "NASA/Chris Hadfield, public domain",
+    "label": "EGYPT, GAZA AND ISRAEL FROM SPACE",
+    "kb": [
+     0.5,
+     0.5,
+     1.05,
+     0.5,
+     0.5,
+     1.25
+    ]
+   },
+   {
+    "at": "L1",
+    "map": {
+     "view": [
+      34.35,
+      31.25,
+      1.4
+     ],
+     "lit": [],
+     "israel_flag": false,
+     "labels": [
+      {
+       "text": "Gaza",
+       "lon": 34.38,
+       "lat": 31.45
+      },
+      {
+       "text": "Egypt",
+       "lon": 34.0,
+       "lat": 31.0
+      },
+      {
+       "text": "Israel",
+       "lon": 34.75,
+       "lat": 31.2
+      }
+     ]
+    }
+   },
+   {
+    "at": "L1:Egypt",
+    "map": {
+     "view": [
+      34.35,
+      31.25,
+      1.4
+     ],
+     "lit": [
+      "EGY"
+     ],
+     "israel_flag": false,
+     "labels": [
+      {
+       "text": "Gaza",
+       "lon": 34.38,
+       "lat": 31.45
+      },
+      {
+       "text": "Egypt",
+       "lon": 34.0,
+       "lat": 31.0
+      },
+      {
+       "text": "Israel",
+       "lon": 34.75,
+       "lat": 31.2
+      }
+     ]
+    }
+   },
+   {
+    "at": "L1:border",
+    "file": "photos/gw2_rafah1983.jpg",
+    "credit": "Evdpnl, CC BY-SA 4.0",
+    "label": "RAFAH CROSSING FROM THE AIR, 1983",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L2",
+    "file": "photos/eb_raf2.jpg",
+    "credit": "Jaber Jehad Badwan, CC BY-SA 4.0",
+    "label": "RAFAH, GAZA SIDE",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ]
+   },
+   {
+    "at": "L3",
+    "file": "photos/ec3_kfaraza1.jpg",
+    "credit": "Oren Rozen, CC BY-SA 4.0",
+    "label": "KFAR AZA, ISRAEL",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L4",
+    "file": "photos/hh_rocket5.jpg",
+    "credit": "IDF, CC BY-SA 3.0",
+    "label": "ROCKET FIRED FROM GAZA, 2012",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L5",
+    "file": "photos/eb_raf1.jpg",
+    "credit": "Gigi Ibrahim, CC BY 2.0",
+    "label": "RAFAH CROSSING, EGYPT",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L7",
+    "file": "photos/gw2_rafah1983.jpg",
+    "credit": "Evdpnl, CC BY-SA 4.0",
+    "label": "RAFAH BORDER, FROM THE AIR",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L7:flooded",
+    "file": "photos/gw2_tunnel.jpg",
+    "credit": "IDF, CC BY 2.0",
+    "label": "SMUGGLING TUNNEL, RAFAH",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L8",
+    "file": "photos/fD_sinai.jpg",
+    "credit": "Grand Parc Bordeaux, CC BY 2.0",
+    "label": "SINAI, EGYPT",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L8:smuggling",
+    "file": "photos/eb_tun1.jpg",
+    "credit": "IDF, CC BY-SA 2.0",
+    "label": "HAMAS TUNNEL, GAZA",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L9",
+    "file": "photos/jl_eg_cairo.jpg",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0",
+    "label": "CAIRO, EGYPT",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L10",
+    "file": "photos/eb_tun1.jpg",
+    "credit": "IDF, CC BY-SA 2.0",
+    "label": "HAMAS TUNNEL, GAZA",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L11",
+    "file": "photos/eb_raf1.jpg",
+    "credit": "Gigi Ibrahim, CC BY 2.0",
+    "label": "RAFAH CROSSING, EGYPT",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L12:other",
+    "file": "photos/tsi_sinaispace.jpg",
+    "credit": "NASA/Chris Hadfield, public domain",
+    "label": "EGYPT, GAZA AND ISRAEL FROM SPACE",
+    "kb": [
+     0.5,
+     0.5,
+     1.05,
+     0.5,
+     0.5,
+     1.25
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "at": 0,
+    "until": "L1-0.1",
+    "kind": "stat",
+    "head": "GAZA'S LAND BORDERS",
+    "big": "2",
+    "sub": "Everyone talks about *one*"
+   },
+   {
+    "at": "L1",
+    "kind": "stat",
+    "head": "THE GAZA AND EGYPT BORDER",
+    "big": "13 km",
+    "sub": "the one nobody *talks about*",
+    "col": "S"
+   },
+   {
+    "at": "L2",
+    "kind": "quote",
+    "text": "Israel is blockading Gaza",
+    "by": "WHAT EVERYBODY SAYS"
+   },
+   {
+    "at": "L3",
+    "kind": "stat",
+    "head": "7 OCTOBER 2023",
+    "big": "~1,200",
+    "sub": "killed by *HAMAS*"
+   },
+   {
+    "at": "L4",
+    "kind": "stat",
+    "head": "ROCKETS AND MORTARS · SINCE 2001",
+    "big": "30,000+",
+    "sub": "fired from *Gaza*"
+   },
+   {
+    "at": "L5",
+    "kind": "text",
+    "head": "EGYPT · RAFAH CROSSING",
+    "lines": [
+     "Shut for long stretches",
+     "since *2007*"
+    ]
+   },
+   {
+    "at": "L6",
+    "kind": "stat",
+    "head": "OCT 2014 TO SEP 2015",
+    "big": "34 days",
+    "sub": "open in a *whole year*"
+   },
+   {
+    "at": "L7",
+    "kind": "stat",
+    "head": "EGYPT'S BUFFER ZONE · 2013 TO 2015",
+    "big": "3,255",
+    "sub": "buildings *demolished*"
+   },
+   {
+    "at": "L7:flooded",
+    "kind": "text",
+    "head": "EGYPT · 2015",
+    "lines": [
+     "Tunnels flooded",
+     "with *seawater*"
+    ]
+   },
+   {
+    "at": "L8",
+    "kind": "checks",
+    "head": "EGYPT'S STATED REASONS",
+    "rows": [
+     {
+      "label": "Terror in Sinai",
+      "mark": "Y",
+      "at": "L8:Terror"
+     },
+     {
+      "label": "Weapons smuggling",
+      "mark": "Y",
+      "at": "L8:smuggling"
+     },
+     {
+      "label": "HAMAS ties",
+      "mark": "Y",
+      "at": "L8:ties"
+     }
+    ]
+   },
+   {
+    "at": "L9",
+    "kind": "text",
+    "lines": [
+     "Israel closes it: *evil*",
+     "Egypt closes it: *silence*"
+    ],
+    "sz": 72
+   },
+   {
+    "at": "L10",
+    "kind": "text",
+    "lines": [
+     "Same reason:",
+     "*HAMAS*"
+    ],
+    "sz": 100
+   },
+   {
+    "at": "L11",
+    "kind": "follow",
+    "q": "*Send this* to someone who knows one border"
+   },
+   {
+    "at": "L12:other",
+    "kind": "stat",
+    "head": "GAZA'S LAND BORDERS",
+    "big": "2",
+    "sub": "Everyone talks about *one*"
+   }
+  ],
+  "loop_at": "L12:other",
+  "tail": 0.5
+ },
+ "sources": [
+  {
+   "label": "CIA World Factbook",
+   "year": 2025,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Israeli gov. via NPR",
+   "year": 2023,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Israel MFA 2001 to 2015; IDF via Ynet",
+   "year": 2024,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "UN OCHA",
+   "year": 2015,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "Human Rights Watch",
+   "year": 2015,
+   "at": "L7",
+   "until": "L7:flooded"
+  },
+  {
+   "label": "Al Jazeera",
+   "year": 2015,
+   "at": "L7:flooded",
+   "until": "L8"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/eb_raf1.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Gaza has 2 borders.",
+  "line2": "SEEN BOTH?",
+  "sub": "RAFAH · 13 KM · EGYPT",
+  "credit": "Rafah crossing. Gigi Ibrahim, CC BY 2.0"
+ },
+ "caption_en": "Gaza has 2 borders. Seen both? 🗺️\n\nEveryone talks about one of them.\n\n🇮🇱 Israel and Gaza: Israel restricts it, after HAMAS killed about 1,200 people on 7 October 2023, and after years of rockets: 18,928 rockets and mortars from 2001 to 2015 (Israel MFA) and about 13,200 from Oct 2023 to Oct 2024 (IDF).\n🇪🇬 Egypt and Gaza: 13 km (CIA World Factbook). Since HAMAS took over Gaza in June 2007, Egypt has kept the Rafah crossing shut for long stretches. From Oct 2014 to Sep 2015 it opened on just 34 days (UN OCHA).\n🧱 From 2013 to 2015 Egypt demolished at least 3,255 buildings in its own Rafah for a buffer zone (Human Rights Watch, 2015).\n🌊 In 2015 Egypt flooded the smuggling tunnels with seawater (Al Jazeera).\nEgypt's stated reasons: terror in Sinai, weapons smuggling, and HAMAS ties to the Muslim Brotherhood.\n\nIf Israel is evil for closing its border, what about Egypt? Maybe both have the same reason: HAMAS.\n\nSend this to someone who has only heard about one border.\nFollow @noamroz__ for the next map.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "לעזה יש שני גבולות יבשתיים. כולם מדברים רק על אחד. ישראל מגבילה את המעבר אחרי שחמאס רצח כ-1,200 איש ב-7 באוקטובר 2023, ואחרי יותר מ-30,000 רקטות ופצצות מרגמה מאז 2001. הגבול עם מצרים: 13 ק\"מ. מאז שחמאס השתלט על עזה ב-2007, מצרים החזיקה את מעבר רפיח סגור לתקופות ארוכות, ובשנה אחת הוא נפתח רק 34 ימים. מצרים הרסה יותר מ-3,000 מבנים לאזור חיץ והציפה את המנהרות במי ים. אם ישראל רעה כי סגרה את הגבול, מה עם מצרים? אולי לשתיהן אותה סיבה: חמאס.",
+ "caption_sources": "Sources: CIA World Factbook; UN OCHA 2015; Human Rights Watch 2015; Al Jazeera 2015; Israeli gov. via NPR 2023; Israel MFA; IDF via Ynet 2024.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#Egypt",
+  "#Rafah"
+ ],
+ "caption_photos": "Photos (Wikimedia Commons): NASA/Chris Hadfield (public domain); Evdpnl, Jaber Jehad Badwan, Oren Rozen (CC BY-SA 4.0); IDF (CC BY-SA 3.0); Gigi Ibrahim, IDF, Grand Parc Bordeaux (CC BY 2.0); IDF (CC BY-SA 2.0); Vyacheslav Argenberg (CC BY 4.0)."
+}
