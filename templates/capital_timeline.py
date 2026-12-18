@@ -163,7 +163,8 @@ def run(S):
         # ------------------------------------------------ cards dim the panel content
         ta = win(t, TOT["t0"] - 0.1, TOT["t1"], 0.3, 0.3) if TOT else 0.0
         qa = win(t, Q["t0"] - 0.1, Q["t1"], 0.3, 0.3) if Q else 0.0
-        ca = pa * (1 - 0.97 * max(ta, qa))
+        dimw = max(win(t, TOT["t0"] - 0.5, TOT["t1"] + 0.35, 0.3, 0.3) if TOT else 0.0, win(t, Q["t0"] - 0.5, Q["t1"] + 0.35, 0.3, 0.3) if Q else 0.0)
+        ca = pa * (1 - dimw)                       # panel content is gone before a card's text comes in (no overlap)
         if pa > 0.01:
             cv.rrect(PX0, PY0, PX1 - PX0, PY1 - PY0, 34, GLASS, 0.62 * pa, stroke=EDGE, lw=2, sa=0.38 * pa)
             cv.line([(PX0 + 40, PY0 + 1.5), (PX1 - 40, PY0 + 1.5)], "#FFFFFF", 1.5, 0.25 * pa)
