@@ -34,7 +34,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   panel     [x0, y0, x1, y1] glass panel (default 500, 480, 920, 1262); panel_hide [[at, until], ...]
   photos    [{at | year, until, src, credit, box: [x0, y0, x1, y1]}]   real photo card (repo path, credited, slow zoom);
             credit line inside the card bottom (36 px). Default box: the map area left of the panel
-  cards     [{at, until, kind: "debunk" | "idea" | "follow"}]
+  cards     [{at, until, kind: "debunk" | "share" | "ask" (+q, core/end_cta.py) | "idea" | "follow"}]
   loop_at   anchor: the data fades, the clock resets, the hook comes back (circular ending)
   hook_y    hook card centre (default 760)
 Map style: holo (always). Map rules: whole land of Israel, Judea and Samaria (West Bank) and Gaza a slightly different
@@ -46,6 +46,7 @@ import numpy as np
 from common import *
 import common as CM
 import holo as HO
+import end_cta as EC
 import map_tear as mt
 
 GOLD = "#FFC94D"; GLASS = "#071430"; EDGE = "#9FD8F0"
@@ -455,7 +456,8 @@ def run(S):
             if fa <= 0.01: continue
             y0 = f.get("y", 560); h = 200
             cv.rrect(60, y0, 860, h, 26, "#06122B", 0.94 * fa, stroke=GOLD, lw=2.5, sa=0.9 * fa)
-            with LAY.role("fact source"): HO.mono(cv, f["src"], 92, y0 + 46, 36, HO.CYAN_HEX, fa, 1.5, align="l", maxw=800)
+            if f.get("src"):
+                with LAY.role("fact source"): HO.mono(cv, f["src"], 92, y0 + 46, 36, HO.CYAN_HEX, fa, 1.5, align="l", maxw=800)
             words = f["text"].split(); lines = [[]]
             for w_ in words:
                 if lines[-1] and cv.tw(" ".join(x.replace("*", "") for x in lines[-1] + [w_]), 50) > 790: lines.append([w_])
@@ -476,7 +478,8 @@ def run(S):
             sc = max(0.05, back(seg(t, cd["t0"] - 0.1, cd["t0"] + 0.3, lambda u: u))) if t < cd["t0"] + 0.3 else 1.0
             c = cv.c; y = 930; c.save(); c.translate(CX, y); c.scale(sc, sc); c.translate(-CX, -y)
             with LAY.role("end card"):
-                if cd["kind"] in ("debunk", "idea"):
+                if cd["kind"] in EC.KINDS: EC.draw(cv, cd, ca, 60, 860, CX)
+                elif cd["kind"] in ("debunk", "idea"):
                     # ONE keyword only (Noam, 17 Dec 2026: never DEBUNK and IDEA together)
                     q_, kw_ = ("Heard a claim about Israel?", "DEBUNK") if cd["kind"] == "debunk" else ("What should I check next?", "IDEA")
                     cv.rrect(60, 700, 860, 460, 36, "#06122B", 0.94 * ca, stroke=GOLD, lw=3, sa=0.9 * ca)
