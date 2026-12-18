@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "split_footage",
  "remake_of": "lebanon_like_israel (live https://www.instagram.com/reel/Dgs2yIphHle/): same script and voice, real footage on top",
- "hook": "Lebanon,|judged like *Israel.*|*Ready?*",
+ "hook": "4 questions. Judge Lebanon like *Israel.*",
  "music": {
   "bed": "doc_piano",
   "lufs": -16
@@ -16,12 +16,8 @@
  },
  "lines": [
   {
-   "say": "Lebanon, judged like Israel. Ready?",
-   "_src": [
-    0,
-    0,
-    5
-   ]
+   "say": "Four questions. Judge Lebanon like Israel. Ready?",
+   "wav": "voice/lebanon_like_israel_split_h4.wav"
   },
   {
    "say": "The test: the same apartheid definition used on Israel.",
@@ -40,12 +36,16 @@
    ]
   },
   {
+   "say": "Seventy-eight years later, twelve official refugee camps are still there.",
+   "wav": "voice/lebanon_like_israel_split_camps.wav"
+  },
+  {
    "say": "Citizenship? No. Own a home? Since 2001, the law says no. Work as a doctor, lawyer or engineer? Barred from over 30 professions.",
-   "_src": [
-    3,
-    0,
-    24
-   ]
+   "wav": "voice/lebanon_like_israel_split_home.wav"
+  },
+  {
+   "say": "Even a home they already owned cannot be passed on to their children.",
+   "wav": "voice/lebanon_like_israel_split_inherit.wav"
   },
   {
    "say": "By the same definition used on Israel: is this apartheid? You decide.",
@@ -65,11 +65,7 @@
   },
   {
    "say": "Lebanon is rarely called apartheid. Israel is called it daily.",
-   "_src": [
-    7,
-    0,
-    10
-   ]
+   "wav": "voice/lebanon_like_israel_split_aparth.wav"
   },
   {
    "say": "One standard.",
@@ -139,7 +135,7 @@
     ]
    },
    {
-    "at": "L3:Work",
+    "at": "L4:Work",
     "file": "photos/jl_lb_beirut.jpg",
     "credit": "Vyacheslav Argenberg, CC BY 4.0",
     "label": "BEIRUT, LEBANON",
@@ -153,7 +149,7 @@
     ]
    },
    {
-    "at": "L4",
+    "at": "L6",
     "file": "photos/jl_lb_serail.jpg",
     "credit": "Pjposullivan1, CC BY-SA 2.0",
     "label": "GRAND SERAIL, BEIRUT",
@@ -167,7 +163,7 @@
     ]
    },
    {
-    "at": "L5",
+    "at": "L7",
     "file": "photos/ctx_sak1.jpg",
     "credit": "Shlomo Roded, PikiWiki, CC BY 2.5",
     "label": "SAKHNIN, ISRAEL",
@@ -181,7 +177,7 @@
     ]
    },
    {
-    "at": "L5:Arab#2",
+    "at": "L7:Arab#2",
     "file": "photos/jl_il_knesset.jpg",
     "credit": "Clema12, CC BY-SA 4.0",
     "label": "THE KNESSET, JERUSALEM",
@@ -195,7 +191,7 @@
     ]
    },
    {
-    "at": "L5:judges",
+    "at": "L7:judges",
     "file": "photos/npz_court2.jpg",
     "credit": "israeltourism, CC BY 2.0",
     "label": "SUPREME COURT, JERUSALEM",
@@ -209,7 +205,7 @@
     ]
    },
    {
-    "at": "L6",
+    "at": "L8",
     "file": "photos/bc_pw_beirut.jpg",
     "credit": "Wusel007, CC BY-SA 3.0",
     "label": "BEIRUT, LEBANON",
@@ -223,7 +219,7 @@
     ]
    },
    {
-    "at": "L6:Israel",
+    "at": "L8:Israel",
     "file": "photos/bc_fd_jlm.jpg",
     "credit": "MathKnight, Z. Evenor, CC BY-SA 4.0",
     "label": "JERUSALEM, ISRAEL",
@@ -237,7 +233,7 @@
     ]
    },
    {
-    "at": "L8",
+    "at": "L10",
     "file": "photos/cs_tlv3.jpg",
     "credit": "Suicasmo, CC BY-SA 4.0",
     "label": "TEL AVIV, ISRAEL",
@@ -277,28 +273,44 @@
    },
    {
     "at": "L3",
+    "kind": "stat",
+    "head": "UNRWA · 2024",
+    "big": "12",
+    "sub": "official camps, *78 years* on"
+   },
+   {
+    "at": "L4",
     "kind": "checks",
     "head": "FINDINGS 2 TO 4",
     "rows": [
      {
       "label": "Citizenship",
       "mark": "N",
-      "at": "L3:No"
+      "at": "L4:No"
      },
      {
       "label": "Own a home",
       "mark": "N",
-      "at": "L3:says"
+      "at": "L4:says"
      },
      {
       "label": "30+ professions",
       "mark": "N",
-      "at": "L3:Barred"
+      "at": "L4:Barred"
      }
     ]
    },
    {
-    "at": "L4",
+    "at": "L5",
+    "kind": "text",
+    "head": "FINDING 5 · LAW 296, 2001",
+    "lines": [
+     "A home they owned",
+     "*cannot pass* to their children"
+    ]
+   },
+   {
+    "at": "L6",
     "kind": "text",
     "head": "BY THE SAME DEFINITION",
     "lines": [
@@ -308,21 +320,21 @@
     "sz": 72
    },
    {
-    "at": "L5",
+    "at": "L7",
     "kind": "stat",
     "head": "ISRAEL",
     "big": "1 in 5",
     "sub": "citizens are *Arab*"
    },
    {
-    "at": "L5:Arab#2",
+    "at": "L7:Arab#2",
     "kind": "stat",
     "head": "KNESSET · OCT 2026",
     "big": "19",
     "sub": "seats for *Arab parties*"
    },
    {
-    "at": "L5:judges",
+    "at": "L7:judges",
     "kind": "text",
     "head": "SUPREME COURT",
     "lines": [
@@ -331,7 +343,7 @@
     ]
    },
    {
-    "at": "L6",
+    "at": "L8",
     "kind": "text",
     "lines": [
      "Lebanon: *rarely*",
@@ -341,7 +353,7 @@
     "head": "CALLED APARTHEID"
    },
    {
-    "at": "L7",
+    "at": "L9",
     "kind": "text",
     "lines": [
      "One *standard.*"
@@ -349,12 +361,12 @@
     "sz": 110
    },
    {
-    "at": "L8",
+    "at": "L10",
     "kind": "follow",
     "q": "Your verdict: *same test* for all?"
    },
    {
-    "at": "L9",
+    "at": "L11",
     "kind": "intro",
     "head": "UNDER REVIEW · LEBANON",
     "flags": [
@@ -363,7 +375,7 @@
     "line": "The test used on *Israel*"
    }
   ],
-  "loop_at": "L9",
+  "loop_at": "L11",
   "tail": 0.45
  },
  "sources": [
@@ -380,31 +392,43 @@
    "until": "L3"
   },
   {
-   "label": "HRW 2010; Amnesty International",
-   "year": 2023,
+   "label": "UNRWA, camps in Lebanon",
+   "year": 2024,
    "at": "L3",
    "until": "L4"
   },
   {
+   "label": "HRW 2010; Amnesty International",
+   "year": 2023,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Amnesty International",
+   "year": 2007,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
    "label": "Israel Central Bureau of Statistics",
    "year": "end of 2025",
-   "at": "L5",
-   "until": "L5:Arab#2"
+   "at": "L7",
+   "until": "L7:Arab#2"
   },
   {
    "label": "Knesset election results",
    "year": "Oct 2026",
-   "at": "L5:Arab#2",
-   "until": "L5:judges"
+   "at": "L7:Arab#2",
+   "until": "L7:judges"
   },
   {
    "label": "Judiciary of Israel",
    "year": 2022,
-   "at": "L5:judges",
-   "until": "L6"
+   "at": "L7:judges",
+   "until": "L8"
   }
  ],
- "caption_en": "Lebanon, judged like Israel. Ready? 🇱🇧\n\nSame test, same definition: the one Amnesty (2022) and Human Rights Watch (2021) use on Israel. The Rome Statute: \"institutionalized regime of systematic oppression and domination\". Real facts only:\n\n1. Palestinian refugees have lived in Lebanon since 1948. About 450,000 are registered with UNRWA. They have no Lebanese citizenship.\n2. A 2001 law bars them from owning property (Human Rights Watch, 2010).\n3. They are barred from over 30 professions, including health care, engineering and law (Amnesty International).\n\nBy the same definition used on Israel: is this apartheid? You decide.\n\nIsrael: about 21% of citizens are Arab. They vote, Arab parties won 19 Knesset seats in October 2026, and Justice Khaled Kabub has sat on the Supreme Court since 2022.\n\nLebanon is rarely called apartheid. Israel is called it daily. One standard.\n\nYour verdict: same test for all? Tell me in the comments.\nSend this to the next person who asks.\nFollow @noamroz__ for the next country. Join us: follow @noamroz__ and share.",
+ "caption_en": "4 questions. Judge Lebanon like Israel. Ready? 🇱🇧\n\nSame test, same definition: the one Amnesty (2022) and Human Rights Watch (2021) use on Israel. The Rome Statute: \"institutionalized regime of systematic oppression and domination\". Real facts only:\n\n1. Palestinian refugees have lived in Lebanon since 1948. About 450,000 are registered with UNRWA. They have no Lebanese citizenship. 78 years later, 12 official refugee camps are still there (UNRWA, 2024).\n2. A 2001 law bars them from owning property (Human Rights Watch, 2010). Even a home they already owned cannot be passed on to their children (Amnesty International, 2007).\n3. They are barred from over 30 professions, including health care, engineering and law (Amnesty International).\n\nBy the same definition used on Israel: is this apartheid? You decide.\n\nIsrael: about 21% of citizens are Arab. They vote, Arab parties won 19 Knesset seats in October 2026, and Justice Khaled Kabub has sat on the Supreme Court since 2022.\n\nLebanon is rarely called apartheid. Israel is called it daily. One standard.\n\nYour verdict: same test for all? Tell me in the comments.\nSend this to the next person who asks.\nFollow @noamroz__ for the next country. Join us: follow @noamroz__ and share.",
  "caption_he": "לבנון, אם היו בודקים אותה כמו את ישראל, לפי אותה הגדרת אפרטהייד שאמנסטי וארגון Human Rights Watch מפעילים על ישראל. עובדות בלבד: פליטים פלסטינים חיים בלבנון מאז 1948, כ-450,000 רשומים באונר\"א, ואין להם אזרחות. חוק מ-2001 אוסר עליהם להחזיק ברכוש, ונאסר עליהם לעבוד ביותר מ-30 מקצועות. לפי אותה הגדרה, האם זה אפרטהייד? תחליטו אתם. בישראל כ-21% מהאזרחים ערבים, הם מצביעים, המפלגות הערביות זכו ב-19 מושבים, ושופט ערבי יושב בבית המשפט העליון. אותו סטנדרט לכולן. מה הפסק דין שלכם?",
  "hashtags": [
   "#Israel",
@@ -419,10 +443,10 @@
    0.5,
    0.45
   ],
-  "line1": "Lebanon, judged",
+  "line1": "Judge Lebanon",
   "line2": "LIKE ISRAEL",
-  "sub": "SAME TEST · SAME DEFINITION · 3 FINDINGS"
+  "sub": "4 QUESTIONS · 1 DEFINITION · 5 FINDINGS"
  },
- "caption_sources": "Sources: Rome Statute art. 7 (1998); Amnesty 2022, 2023; HRW 2010, 2021; UNRWA; Israel CBS 2025; Knesset results Oct 2026; Judiciary of Israel 2022.",
+ "caption_sources": "Sources: Rome Statute art. 7 (1998); Amnesty 2007, 2022, 2023; HRW 2010, 2021; UNRWA 2023, 2024; Israel CBS 2025; Knesset results Oct 2026; Judiciary of Israel 2022.",
  "caption_photos": "Photos (Wikimedia Commons): Mehrdad Sarhangi, Choinowski, deutsch_laender, Vyacheslav Argenberg, Pjposullivan1, Shlomo Roded (PikiWiki), Clema12, israeltourism, Wusel007, MathKnight and Zachi Evenor, Suicasmo (CC BY / CC BY-SA)."
 }
