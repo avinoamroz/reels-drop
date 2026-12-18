@@ -103,7 +103,7 @@ def run(S):
         FT[-1]["t1"] = LOOP; FT.append(dict(FT[0], t0=LOOP, t1=END + 1, _loop=True))
     R = HO.Holo() if any(f.get("map") for f in FT) else None
 
-    def camv(lon, lat, wd, sy=470.0):
+    def camv(lon, lat, wd, sy=520.0):
         cosf = max(0.6, math.cos(math.radians(min(62, abs(lat))))); return (lon, lat, W / (wd * cosf), cosf, sy)
 
     def shot(f, t):
@@ -278,13 +278,14 @@ def run(S):
         # place chip + photo credit (not under the hook)
         ff = f if u >= 0.5 or not cur else FT[cur - 1]
         ca = (1 - ha) * ((1 - seg(t, ff["t1"] - 0.35, ff["t1"])) if ff["t1"] < END else 1.0)
+        if ff.get("_bu") is not None: ca *= seg(t, ff["_bu"] + 0.2, ff["_bu"] + 0.6)       # no place name while the photo is a mystery
         if ff.get("label") and ca > 0.01:
             with LAY.role("place chip"): HO.chip(cv, ff["label"], CX, CHIP_Y, 40, ca * seg(t, ff["t0"] + 0.15, ff["t0"] + 0.45), maxw=800)
         if ff.get("credit") and ca > 0.01:
             with LAY.role("photo credit"):
                 cv.text("Photo: " + ff["credit"], SAFE["x0"], CRED_Y, 36, "#D5DEEC", ca * 0.9, bold=False, align="l", maxw=SAFE["w"], minsz=36)
         # brand strip
-        if ha < 0.99:
+        if ha < 0.99 and not mf:
             with LAY.role("brand"): HO.mono(cv, BRAND, CX, 276, 36, "#CFEFFF", 1 - ha, 2.0, cols=BRAND_COLS, maxw=SAFE["w"])
         # glass panel + the card
         vis = [(c, (1 - seg(t, c["t1"] - 0.25, c["t1"])) if c["t0"] <= 0 else win(t, c["t0"] - 0.1, c["t1"], 0.25, 0.25)) for c in CARDS]
