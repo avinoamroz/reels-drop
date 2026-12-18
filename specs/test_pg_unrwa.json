@@ -1,0 +1,517 @@
+{
+ "id": "test_pg_unrwa",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*5x* more per refugee.|Why?",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.12,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Five times": "5x",
+  "Twenty seventeen": "2017",
+  "seventy one million": "71 million",
+  "fifty seven dollars": "$57",
+  "five point four million": "5.4 million",
+  "Two hundred forty three dollars": "$243",
+  "Twenty twenty four": "2024",
+  "one hundred thirty million": "130 million",
+  "Thirty eight dollars": "$38",
+  "six million": "6 million",
+  "Two hundred thirteen dollars": "$213",
+  "nineteen forty eight": "1948",
+  "thirty six million": "36 million",
+  "one hundred thirty five dollars": "$135",
+  "Comment debunk": "Comment DEBUNK",
+  "Comment, debunk": "Comment DEBUNK"
+ },
+ "lines": [
+  {
+   "say": "Five times more money per refugee. Why?",
+   "gap": 0.15
+  },
+  {
+   "say": "The UN has two refugee agencies. UNHCR, for everyone. UNRWA, only for Palestinian refugees."
+  },
+  {
+   "say": "Twenty seventeen. UNHCR protects seventy one million people. About fifty seven dollars each."
+  },
+  {
+   "say": "UNRWA: five point four million refugees. Two hundred forty three dollars each."
+  },
+  {
+   "say": "Then the world's displaced keep growing."
+  },
+  {
+   "say": "Twenty twenty four. UNHCR: one hundred thirty million people. Thirty eight dollars each."
+  },
+  {
+   "say": "UNRWA: six million. Two hundred thirteen dollars each."
+  },
+  {
+   "say": "Why? UNRWA registers descendants of the nineteen forty eight refugees, generation after generation, and doesn't resettle them."
+  },
+  {
+   "say": "UNHCR's job is to end refugee status: return home, integrate, or resettle."
+  },
+  {
+   "say": "The fair part: UNRWA runs schools and clinics, like a government. Counting only those UNHCR directly assisted: one hundred thirty five dollars each. Still less."
+  },
+  {
+   "say": "In my view, a refugee is a refugee. Same rules for everyone."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment, debunk."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Next time someone asks why Palestinians are still refugees, ask this."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "UN AID",
+   "year": 2026
+  },
+  "title": {
+   "text": "UN money *per refugee*"
+  },
+  "cam0": [
+   32.0,
+   24.0,
+   118,
+   700,
+   470
+  ],
+  "panel": [
+   60,
+   880,
+   920,
+   1262
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 2017
+    },
+    {
+     "at": "L4",
+     "year": 2017
+    },
+    {
+     "at": "L4e",
+     "year": 2022
+    },
+    {
+     "at": "L5",
+     "year": 2022
+    },
+    {
+     "at": "L5:four",
+     "year": 2024
+    }
+   ],
+   "x": 250,
+   "y": 990,
+   "size": 96
+  },
+  "hold0": true,
+  "series": {
+   "rw": [
+    [
+     2017,
+     242.7
+    ],
+    [
+     2022,
+     222.8
+    ],
+    [
+     2023,
+     247.5
+    ],
+    [
+     2024,
+     213.3
+    ]
+   ],
+   "hc": [
+    [
+     2017,
+     57.2
+    ],
+    [
+     2022,
+     49.8
+    ],
+    [
+     2023,
+     42.2
+    ],
+    [
+     2024,
+     38.0
+    ]
+   ],
+   "ratio": [
+    [
+     2017,
+     4.24
+    ],
+    [
+     2022,
+     4.47
+    ],
+    [
+     2023,
+     5.87
+    ],
+    [
+     2024,
+     5.62
+    ]
+   ],
+   "pop": [
+    [
+     2017,
+     71.4
+    ],
+    [
+     2022,
+     112.6
+    ],
+    [
+     2023,
+     122.5
+    ],
+    [
+     2024,
+     129.9
+    ]
+   ]
+  },
+  "total": {
+   "series": "ratio",
+   "label": "UNRWA VS UNHCR",
+   "x": 660,
+   "y": 990,
+   "size": 96,
+   "fmt": "dec",
+   "dec": 1,
+   "suffix": "x"
+  },
+  "bars": {
+   "style": "inline",
+   "title": "$ PER PERSON",
+   "x0": 100,
+   "x1": 880,
+   "y0": 1122,
+   "rowh": 52,
+   "fs": 40,
+   "lab_w": 150,
+   "val_w": 120,
+   "fmt": "int",
+   "vmax": 260,
+   "rows": [
+    {
+     "label": "UNRWA",
+     "series": "rw",
+     "prefix": "$",
+     "hl": true
+    },
+    {
+     "label": "UNHCR",
+     "series": "hc",
+     "prefix": "$",
+     "color": "#45A4DD"
+    }
+   ]
+  },
+  "rain": {
+   "series": "pop",
+   "per": 1,
+   "unit": "1 dot = 1 million people",
+   "unit_y": 1232,
+   "r": 5,
+   "col": "#45A4DD",
+   "points": [
+    [
+     35.0,
+     39.0,
+     3.6,
+     3
+    ],
+    [
+     53.0,
+     32.0,
+     3.5,
+     4
+    ],
+    [
+     69.0,
+     30.0,
+     3.0,
+     3
+    ],
+    [
+     -74.0,
+     4.6,
+     2.9,
+     3
+    ],
+    [
+     10.0,
+     51.0,
+     2.6,
+     3
+    ],
+    [
+     32.0,
+     1.5,
+     1.7,
+     2
+    ],
+    [
+     30.0,
+     15.0,
+     12,
+     4
+    ],
+    [
+     31.0,
+     49.0,
+     10,
+     4
+    ],
+    [
+     38.5,
+     35.0,
+     7.2,
+     2
+    ],
+    [
+     25.0,
+     -2.5,
+     7,
+     4
+    ],
+    [
+     66.0,
+     34.0,
+     6,
+     3
+    ],
+    [
+     92.0,
+     21.5,
+     1.0,
+     1
+    ],
+    [
+     45.0,
+     15.5,
+     4.5,
+     2
+    ],
+    [
+     -66.0,
+     7.0,
+     7.9,
+     3
+    ],
+    [
+     40.0,
+     8.0,
+     4.4,
+     3
+    ],
+    [
+     8.0,
+     10.0,
+     3.6,
+     3
+    ],
+    [
+     20.0,
+     7.0,
+     2.5,
+     3
+    ],
+    [
+     44.0,
+     5.0,
+     4,
+     2
+    ],
+    [
+     43.5,
+     33.0,
+     2,
+     2
+    ]
+   ],
+   "seed": 4
+  },
+  "dots": {
+   "items": [
+    {
+     "lon": 36.0,
+     "lat": 31.9,
+     "n": 2,
+     "r": 5,
+     "step": 9,
+     "col": "#FFD23F",
+     "at": "L3"
+    },
+    {
+     "lon": 34.4,
+     "lat": 31.4,
+     "n": 2,
+     "r": 5,
+     "step": 9,
+     "col": "#FFD23F",
+     "at": "L3+0.2"
+    },
+    {
+     "lon": 35.2,
+     "lat": 32.0,
+     "n": 1,
+     "r": 5,
+     "col": "#FFD23F",
+     "at": "L3+0.4"
+    },
+    {
+     "lon": 36.3,
+     "lat": 33.5,
+     "n": 1,
+     "r": 5,
+     "col": "#FFD23F",
+     "at": "L3+0.6"
+    },
+    {
+     "lon": 35.5,
+     "lat": 33.9,
+     "n": 1,
+     "r": 5,
+     "col": "#FFD23F",
+     "at": "L3+0.8",
+     "label": "UNRWA",
+     "ldx": -80,
+     "ldy": -50,
+     "ls": 3.0
+    }
+   ]
+  },
+  "captions": [
+   {
+    "at": "L1",
+    "text": "Two UN refugee agencies"
+   },
+   {
+    "at": "L2",
+    "text": "2017"
+   },
+   {
+    "at": "L4",
+    "text": "More displaced people"
+   },
+   {
+    "at": "L5",
+    "text": "2024"
+   },
+   {
+    "at": "L7",
+    "until": "L8e",
+    "text": "Why the gap?"
+   }
+  ],
+  "panel_hide": [
+   [
+    0,
+    "L0e+0.1"
+   ],
+   [
+    "L9-0.1",
+    "END+1"
+   ]
+  ],
+  "facts": [
+   {
+    "at": "L9",
+    "until": "L9:counting",
+    "y": 600,
+    "src": "UNRWA ANNUAL REPORT 2024",
+    "text": "UNRWA runs *schools and clinics.*"
+   },
+   {
+    "at": "L9:counting",
+    "until": "L10",
+    "y": 600,
+    "src": "UNHCR GLOBAL REPORT 2024",
+    "text": "36.4 million directly assisted: about *$135* each"
+   },
+   {
+    "at": "L10",
+    "until": "L10e",
+    "y": 600,
+    "src": "IN MY VIEW",
+    "text": "A refugee is a refugee. *Same rules.*"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L12",
+    "until": "L13",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L13e-0.2",
+  "hook_y": 760,
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "UNRWA and UNHCR financial reports",
+   "year": 2024,
+   "at": "L1",
+   "until": "L7"
+  },
+  {
+   "label": "UNRWA; UNHCR mandates",
+   "year": 2024,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "UNHCR Global Report",
+   "year": 2024,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "hashtags": [
+  "#UNRWA",
+  "#refugees",
+  "#Israel"
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 54.2,
+  "line1": "UN money per refugee:",
+  "line2": "$213 VS $38",
+  "sub": "UNRWA VS UNHCR · 2024"
+ },
+ "caption_en": "Send this to the next person who asks.\n\n5x more money per refugee. Why? The UN has two refugee agencies: UNHCR, for refugees everywhere, and UNRWA, only for Palestinian refugees.\n\n1. 2017: UNHCR protected 71.4 million people and spent about $4.1 billion: about $57 each. UNRWA: 5.4 million registered refugees, $1.31 billion: about $243 each.\n2. 2024: UNHCR, 129.9 million people, $4.93 billion: about $38 each. UNRWA, about 6 million, $1.27 billion: about $213 each. That's about 5.6 times more.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Why the gap? UNRWA registers the descendants of the 1948 refugees, generation after generation, and its mandate does not include resettlement. UNHCR works toward ending refugee status: return home, local integration or resettlement.\n\nThe fair part: UNRWA runs schools and clinics, almost like a government, while UNHCR works with host governments. And if you count only the 36.4 million people UNHCR directly assisted in 2024, it's about $135 each. Still less.\n\nIn my view, a refugee is a refugee. Same rules for everyone.\n\nPer person = total expenses / people. Shown: 2017, 2022, 2023, 2024 (the clock animates between them). UNHCR 2023 figures derived from its 2024 report. 1 dot = 1 million people UNHCR protects (illustrative placement); gold = UNRWA.\n\nHeard a claim about Israel? Comment DEBUNK and I'll check it in a video 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nפי 5 יותר כסף לכל פליט. למה? לאו\"ם יש שתי סוכנויות פליטים: UNHCR לכל הפליטים בעולם, ו־UNRWA רק לפליטים הפלסטינים. ב־2024: UNHCR, כ־130 מיליון איש, כ־38 דולר לאדם. UNRWA, כ־6 מיליון, כ־213 דולר לאדם.\n\nלמה? UNRWA רושמת את צאצאי הפליטים של 1948, דור אחרי דור, והיא לא מיישבת פליטים מחדש. התפקיד של UNHCR הוא לסיים את מעמד הפליט: חזרה הביתה, השתלבות או יישוב מחדש.\n\nהחלק ההוגן: UNRWA מפעילה בתי ספר ומרפאות, כמעט כמו ממשלה. ואם סופרים רק את 36 מיליון האנשים ש־UNHCR סייעה להם ישירות, זה כ־135 דולר לאדם. עדיין פחות.\n\nלדעתי, פליט הוא פליט. אותם כללים לכולם.\n\nשמעתם טענה על ישראל? כתבו DEBUNK ואבדוק אותה בסרטון",
+ "caption_sources": "Sources: UNRWA financial reports and audited financial statements (UN documents A/75/5/Add.4, A/78/5/Add.4, A/79/5/Add.4, A/80/5/Add.4): total expenses 2017 $1,310.44M, 2022 $1,312.39M, 2023 $1,460.54M, 2024 $1,273.23M; refugees served 5.4M (2017), 5.89M (2022), about 5.9M (2023), 5.97M (2024, UNRWA Annual Report 2024). UNHCR: expenditure 2017 $4,083M (UNHCR reporting); Global Report 2022 ($5.607B, 112.6M people); Global Report 2024 ($4.933B, 129.9M people, 36.4M directly assisted; 2023 derived: about $5.17B, about 122.5M); Global Trends 2017 (71.4M people of concern).\nAI voice (Noam's own cloned voice)."
+}

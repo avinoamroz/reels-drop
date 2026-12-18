@@ -1,5 +1,14 @@
 # Reel templates (spec to reel on GitHub)
 
+> **Pronunciation gate (18 Dec 2026), on every render.** Hebrew sent to any voice is vocalised automatically (Dicta
+> Nakdan, lexicon overrides on top; the render stops if no nakdan answers; on-screen Hebrew stays plain). Every
+> narration line is scanned for risky words (lexicon words, Hebrew, proper nouns, acronyms, non-dictionary words);
+> those lines get up to 5 takes, each risky word is checked by a phoneme recogniser against the target IPA in
+> `templates/pron_lexicon.json`, and a word that fails every take gets its golden clip (`voice/golden/<slug>.wav`)
+> spliced in. After the render the job goes RED if any risky word still fails. Internal QA files:
+> `out/<id>.pron.json` (target vs heard IPA, vocalised text) and `out/<id>.pron.mp3`. Noam does not check by ear.
+> How it works and how to add a word: `templates/PRONUNCIATION.md`.
+
 One short JSON spec in `specs/<id>.json` becomes one finished reel. Push the spec and the `spec-render` workflow
 (`.github/workflows/spec-render.yml`) renders it on GitHub: voice, render, transcript check, then it commits
 

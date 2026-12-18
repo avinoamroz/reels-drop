@@ -147,6 +147,7 @@ class Canvas:
         s.c.select_font_face("Inter Display" if bold else "Inter", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
     def tw(s, txt, sz, bold=True): s.face(bold); s.c.set_font_size(sz); return s.c.text_extents(txt).x_advance
     def text(s, txt, cx, cy, sz, col=WHITE, a=1.0, bold=True, maxw=1000, align="c", shadow=True, minsz=36):
+        txt = re.sub(r"[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]", "", txt) if isinstance(txt, str) else txt   # on-screen Hebrew is always plain: nikud only goes to the voice (Noam 18 Dec)
         if a <= 0.01 or not txt: return
         assert not any(d in txt for d in DASHES), txt
         s.face(bold)

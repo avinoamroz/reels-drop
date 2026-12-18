@@ -73,6 +73,7 @@ jobs:
             /templates/
             /specs/${{ matrix.id }}.json
             /voice/${{ matrix.id }}_*
+            /voice/golden/
       - name: Rehook source and named voice file
         run: |
           src=$(jq -r 'if (.template == "rehook" or .template == "column_recut") then .data.source else empty end' "$SPEC")
@@ -89,15 +90,18 @@ jobs:
           path: |
             ~/.cache/pip
             ~/.cache/huggingface
-          key: spec-render-v1
+          key: spec-render-v2-gate
       - name: Install tools
         timeout-minutes: 20
         run: |
           for i in 1 2 3; do
-            sudo timeout 240 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o DPkg::Lock::Timeout=120 update -qq && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o DPkg::Lock::Timeout=120 install -y -qq --no-install-recommends ffmpeg fonts-inter fonts-noto-color-emoji libcairo2 libcairo2-dev pkg-config libsndfile1 jq > /dev/null && break
+            sudo timeout 240 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o DPkg::Lock::Timeout=120 update -qq && sudo timeout 300 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o DPkg::Lock::Timeout=120 install -y -qq --no-install-recommends ffmpeg fonts-inter fonts-noto-color-emoji libcairo2 libcairo2-dev pkg-config libsndfile1 jq espeak-ng > /dev/null && break
             sleep 20
           done
           pip install -q --retries 5 --timeout 60 pycairo numpy scipy pillow python-bidi soundfile opencv-python-headless requests num2words faster-whisper==1.2.1
+          # pronunciation gate (templates/PRONUNCIATION.md): phoneme recogniser + Dicta's open nakdan model (fallback)
+          pip install -q --retries 5 --timeout 60 torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q --retries 5 --timeout 60 transformers==4.44.2
           ffmpeg -hide_banner -filters 2>/dev/null | grep -q rubberband && echo "rubberband ok" || echo "no rubberband (asetrate fallback)"
       - name: Voice
         id: v
@@ -123,6 +127,14 @@ jobs:
         continue-on-error: true
         timeout-minutes: 15
         run: python templates/check.py "$SPEC" 2>&1 | tee -a /tmp/log.txt
+      - name: Pronunciation gate
+        if: steps.r.outcome == 'success' && github.event.inputs.mode != 'layout'
+        timeout-minutes: 20
+        run: |
+          # every risky word (names, Hebrew, acronyms, lexicon words) checked by a phoneme recogniser on the final voice:
+          # red on any fail. Writes out/<id>.pron.json + out/<id>.pron.mp3 (internal QA). templates/PRONUNCIATION.md
+          set -o pipefail
+          python templates/core/pron_gate.py final "$SPEC" 2>&1 | tee -a /tmp/log.txt
       - name: Layout check
         if: steps.r.outcome == 'success'
         run: |
@@ -139,8 +151,14 @@ jobs:
               '{id:$id, status:"FAILED", run:$run, log:.}' > "out/$ID.report.json"
           fi
           git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
-          for f in "out/$ID.mp4" "out/$ID.report.json" "out/$ID.layout.json" "previews/${ID}_igmask.jpg" out/frames/${ID}_*.jpg "covers/${ID}_cover.jpg" "previews/${ID}_540.mp4" voice/${ID}_vo.wav voice/${ID}_vo_words.json voice/${ID}_vo.hash voice/${ID}_vo_pron.json; do
+          for f in "out/$ID.mp4" "out/$ID.report.json" "out/$ID.layout.json" "previews/${ID}_igmask.jpg" out/frames/${ID}_*.jpg "covers/${ID}_cover.jpg" "previews/${ID}_540.mp4" voice/${ID}_vo.wav voice/${ID}_vo_words.json voice/${ID}_vo.hash voice/${ID}_vo_pron.json "out/$ID.pron.json" "out/$ID.pron.mp3"; do
             if [ -f "$f" ]; then git add --sparse -f "$f"; fi
+          done
+          # new golden clips and auto-added unknown words (voice/golden/<slug>.*): only files main does not have yet,
+          # so two reels that meet the same new word never conflict
+          git -c gc.auto=0 fetch -q --filter=blob:none origin main || true
+          for f in $(git ls-files --others --exclude-standard voice/golden/ 2>/dev/null); do
+            if [ -z "$(git ls-tree --name-only origin/main -- "$f")" ]; then git add --sparse -f "$f"; fi
           done
           git -c gc.auto=0 commit -q -m "spec-render: $ID" || { echo "nothing to commit"; exit 0; }
           for i in 1 2 3 4 5 6 7 8 9 10; do

@@ -232,23 +232,33 @@ def pron_plan(S):
 def cartesia_runs(S, plan, pre):
     """one Cartesia call per run of lines with the same language and voice; PCM joined with 0.25 s of silence;
     word timestamps folded back onto the spec's own words -> pre.wav + pre_words.json"""
-    import wave, pron as PR
-    runs = []
-    for p in plan:
-        if runs and runs[-1][0] == (p[1], p[2]): runs[-1][1].append(p)
-        else: runs.append(((p[1], p[2]), [p]))
+    import wave, pron as PR, pron_gate as PG
+    gate = PG.enabled(S) and PG.Phon.ready()          # pronunciation gate (core/pron_gate.py, 18 Dec 2026)
+    if PG.enabled(S) and not gate:
+        if PG.IN_CI: raise SystemExit("pronunciation gate: the phoneme model could not load (torch/transformers missing?). "
+                                      "Nothing is voiced without the gate in CI; spec \"pron_gate\": {\"off\": true} skips it.")
+        log("pron gate: phoneme model missing locally, voicing WITHOUT the gate (CI never does this)")
+    if gate: runs, _ = PG.split_runs(S, plan)
+    else:
+        runs = []
+        for p in plan:
+            if runs and runs[-1][0] == (p[1], p[2]): runs[-1][1].append(p)
+            else: runs.append(((p[1], p[2]), [p], []))
     pcm, words, t_off, info = bytearray(), [], 0.0, []
-    for k, ((lg, vid), ps) in enumerate(runs):
+    for k, ((lg, vid), ps, occs) in enumerate(runs):
         pairs = [x for p in ps for x in p[3]]
-        tmp = f"{pre}_r{k}"
-        sec, n = cartesia(PR.tts_text(pairs), tmp, lg, vid)
-        W_ = json.load(open(tmp + "_words.json")); grp, exact = PR.regroup(W_, pairs)
-        if not exact: log(f"pron: run {k} ({lg}) Cartesia gave {len(W_)} words for {sum(len(c.split()) for _, c in pairs)}: timestamps mapped proportionally")
-        with wave.open(tmp + ".wav") as w: fr = w.readframes(w.getnframes())
+        tmp = f"{pre}_r{k}"; gi = None
+        if occs:                                       # a line with risky words: up to 5 takes, phoneme check, golden splice
+            fr, grp, gi = PG.voice_line(S, ps, occs, cartesia, tmp, lg, vid); exact = True; n = len(grp); sec = len(fr) / 88200
+        else:
+            sec, n = cartesia(PR.tts_text(pairs), tmp, lg, vid)
+            W_ = json.load(open(tmp + "_words.json")); grp, exact = PR.regroup(W_, pairs)
+            if not exact: log(f"pron: run {k} ({lg}) Cartesia gave {len(W_)} words for {sum(len(c.split()) for _, c in pairs)}: timestamps mapped proportionally")
+            with wave.open(tmp + ".wav") as w: fr = w.readframes(w.getnframes())
         if k: pcm += b"\x00\x00" * int(0.25 * 44100); t_off += 0.25
         words += [dict(word=g["word"], start=round(g["start"] + t_off, 3), end=round(g["end"] + t_off, 3)) for g in grp]
         pcm += fr; t_off += len(fr) / 88200
-        info.append(dict(lang=lg, voice=vid, secs=round(sec, 2), words=n, exact=exact, text=PR.tts_text(pairs)))
+        info.append(dict(lang=lg, voice=vid, secs=round(sec, 2), words=n, exact=exact, text=PR.tts_text(pairs), **({"gate": gi} if gi else {})))
         for f in (tmp + ".wav", tmp + "_words.json"):
             try: os.remove(f)
             except OSError: pass
@@ -270,7 +280,12 @@ def get_voice(S):
     h = "p2:" + script_hash([f"{lg}|{v}|" + " ".join(c for _, c in pr) for _, lg, v, pr in plan])
     if os.path.exists(pre + ".wav") and os.path.exists(pre + "_words.json") and os.path.exists(pre + ".hash") \
             and open(pre + ".hash").read().strip() in (h, legacy):
-        return pre + ".wav", pre + "_words.json", "cached voice (script unchanged)"
+        bad = None
+        if os.environ.get("CARTESIA_API_KEY", "").strip() and os.environ.get("PRON_RECHECK_CACHED", "1") != "0":
+            import pron_gate as PG           # pronunciation gate: a cached voice whose risky words fail is voiced again
+            bad = PG.check_cached(S, plan, pre + ".wav", pre + "_words.json")
+            if bad: log("pron gate: cached voice fails on " + "; ".join(bad) + ": voicing again with takes")
+        if not bad: return pre + ".wav", pre + "_words.json", "cached voice (script unchanged)"
     if os.environ.get("CARTESIA_API_KEY", "").strip() and not S.get("voice", {}).get("file"):
         sec, n, info = cartesia_runs(S, plan, pre)
         open(pre + ".hash", "w").write(h)
@@ -389,6 +404,7 @@ class Timing:
 def hebrew_img(txt, sz, col=(255, 255, 255)):
     from PIL import Image, ImageDraw, ImageFont
     from bidi.algorithm import get_display
+    txt = re.sub(r"[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]", "", txt)          # on-screen Hebrew is always plain: nikud only goes to the voice (Noam 18 Dec)
     f = ImageFont.truetype(HEEBO, int(sz), layout_engine=ImageFont.Layout.BASIC); vis = get_display(txt)   # basic layout + bidi = right order everywhere
     w = int(f.getlength(vis)) + 20; h = int(sz * 1.5)
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ImageDraw.Draw(im).text((10, h / 2), vis, font=f, fill=tuple(col) + (255,), anchor="lm")

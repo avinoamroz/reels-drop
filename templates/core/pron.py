@@ -9,11 +9,13 @@ English (lexicon templates/lexicon_en.json):
 Hebrew (lexicon templates/lexicon_he.json):
   numbers -> Hebrew words (feminine counting form, masculine before the nouns in lexicon "masc_nouns"; years as words)
   lexicon words -> their fixed vowelised spelling (words the voice got wrong)
-  everything else -> automatic nikud from Dicta Nakdan (nakdan API), sentence by sentence
+  everything else -> automatic nikud, ALWAYS (Noam 18 Dec 2026): Dicta Nakdan API, else Dicta's open model
+  dicta-il/dictabert-large-char-menaked; text that already has nikud is kept; if no nakdan answers the render stops
+  (NikudMissing). Hebrew words inside English lines are vocalised the same way.
 Every original word of the spec ("say") maps to one TTS chunk (one or more words), so the spec text, subtitles and
 anchors stay exactly as written; regroup() folds Cartesia's word timestamps back onto the original words.
 Spec switches: "pron": {"off": true} (no pass), "pron": {"lex": {"word": "ˈ|w|ɜ|r|d"}} (extra English phonemes),
-"pron": {"nikud": "lex" | "full" | "light" | "raw"} (Hebrew nikud mode, default "lex", see he_mode); a line's
+"pron": {"nikud": "full" | "light"} (Hebrew nikud mode, default "full"; "lex"/"raw" are read as "full", see he_mode); a line's
 "pron_off": true or "nikud": <mode> applies to that line only.
 ElevenLabs is not used for TTS (Cartesia only since Oct 2026); el_alias() gives the ElevenLabs form if it comes back."""
 import os, re, json, unicodedata
@@ -50,6 +52,15 @@ def lex(lang):
         _LEX[lang] = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
         if lang == "he": _LEX[lang].setdefault("words", {}).update(HE_FIX)
         if lang == "en": _LEX[lang].setdefault("names", {}).update(EN_FIX)
+        # the gate lexicon (templates/pron_lexicon.json, 18 Dec 2026): its approved TTS forms apply here too, so a word
+        # added there is both voiced and checked. Existing entries above win (no change to tested forms).
+        gp = os.path.join(TPL, "pron_lexicon.json")
+        if os.path.exists(gp):
+            for e in json.load(open(gp, encoding="utf-8")).get("words", {}).values():
+                if e.get("voice") != lang or e.get("status") != "approved": continue
+                for m in e.get("match", []):
+                    if lang == "en" and e.get("cartesia") and not e.get("context"): _LEX[lang]["names"].setdefault(m.lower(), e["cartesia"])
+                    if lang == "he" and e.get("tts") and NIKUD.search(e["tts"]): _LEX[lang]["words"].setdefault(m, e["tts"])
     return _LEX[lang]
 
 
@@ -349,15 +360,54 @@ def nakdan(text, timeout=40):
 LIGHT_STRIP = re.compile(r"[\u05B0\u05BC\u05BD\u05BF]")      # shva, dagesh/mapiq, meteg, rafe
 
 
+ALLOW_PLAIN = os.environ.get("PRON_ALLOW_PLAIN_HE") == "1"     # audition tools only (tools/he_voice.py), never reels
+
+
 def he_mode(m):
-    """nikud mode: "lex" (default: plain text, nikud only on lexicon words and phrases), "full" (Dicta nikud on every
-    word), "light" (Dicta vowels without dagesh and shva), "raw" (no nikud at all, numbers still as words)"""
-    if m is True: return "full"
-    if m in (False, None, "off"): return "raw" if m is not None else "lex"
+    """nikud mode. AUTOMATIC NIKUD RULE (Noam, 18 Dec 2026): every Hebrew word sent to any voice is fully vocalised by
+    code, every time; Hebrew without nikud never reaches the voice. So the default is "full" (automatic nakdan on every
+    word, lexicon overrides on top), and the old "lex" / "raw" modes are read as "full". "light" (vowels without dagesh
+    and shva) stays allowed. Only audition tools may send plain Hebrew (env PRON_ALLOW_PLAIN_HE=1)."""
+    if m is True or m is None: return "full"
+    if m in (False, "off"): m = "raw"
+    if m in ("lex", "raw") and not ALLOW_PLAIN: return "full"
     return m
 
 
-def he_pass(text, use_nikud="lex", notes=None):
+NAKDAN_MODEL = "dicta-il/dictabert-large-char-menaked"      # Dicta's open nakdan model (fallback when the API is down)
+_NKM = {}
+
+
+def nakdan_model(text):
+    """automatic nikud with Dicta's open model on HuggingFace (transformers, CPU). None on failure."""
+    try:
+        if "m" not in _NKM:
+            from transformers import AutoModel, AutoTokenizer
+            _NKM["t"] = AutoTokenizer.from_pretrained(NAKDAN_MODEL)
+            _NKM["m"] = AutoModel.from_pretrained(NAKDAN_MODEL, trust_remote_code=True).eval()
+        out = _NKM["m"].predict([text], _NKM["t"])
+        s = out[0] if isinstance(out, (list, tuple)) else out
+        s = s if isinstance(s, str) else str(s)
+        s = re.sub(r"[\u0591-\u05AF\u05BD\u05C0\u05C3|]", "", s)
+        return unicodedata.normalize("NFC", s) if NIKUD.search(s) else None
+    except Exception as ex:
+        print(f"nakdan model failed: {str(ex)[:200]}", flush=True); return None
+
+
+def vocalise(text):
+    """automatic nikud: Dicta Nakdan API, else the open Dicta model. -> (vowelised text, engine) or (None, None)"""
+    v = nakdan(text)
+    if v and len(v.split()) == len(text.split()): return v, "dicta-api"
+    v = nakdan_model(text)
+    if v and len(v.split()) == len(text.split()): return v, "dicta-model"
+    return None, None
+
+
+class NikudMissing(SystemExit):
+    pass
+
+
+def he_pass(text, use_nikud="full", notes=None):
     """-> [(original word, tts chunk)]. Order: numbers -> lexicon -> Dicta nikud for the rest (modes "full"/"light").
     Tested 20 Nov (hevoice/audition.json): Cartesia sonic-3 reads PLAIN Hebrew better than fully vowelised Hebrew
     (every voice: plain 0.91 to 1.00 vs full nikud 0.70 to 0.82 word accuracy by Hebrew ASR), so the default is "lex"."""
@@ -378,24 +428,49 @@ def he_pass(text, use_nikud="lex", notes=None):
         num = he_number(core, nxt, masc) if core else None
         key = NIKUD.sub("", core)
         if num: out.append([tok, a + num + b, "num"])
-        elif mode == "lex" and i in fixed: out.append([tok, a + fixed[i] + b, "lex"])     # phrases: the lex-mode homograph fix (full/light leave context to Dicta)
+        elif mode != "raw" and i in fixed and NIKUD.search(fixed[i]): out.append([tok, a + fixed[i] + b, "lex"])   # lexicon phrases (homographs) override the nakdan
         elif mode != "raw" and key in WL: out.append([tok, a + WL[key] + b, "lex"])
         elif not HEB.search(core) or NIKUD.search(core): out.append([tok, tok, "keep"])      # English word, digits, or already vowelised
         else: out.append([tok, tok, "auto"])
     if mode in ("full", "light") and any(k == "auto" for _, _, k in out):
         line = " ".join(c for _, c, _ in out)
-        v = nakdan(line)
+        v, eng = vocalise(line)
         vt = v.split() if v else []
-        if v and len(vt) == len(line.split()):
+        if v:
             k = 0
             for o in out:
                 n = len(o[1].split())
                 if o[2] == "auto": o[1] = " ".join(vt[k:k + n]) if mode == "full" else LIGHT_STRIP.sub("", " ".join(vt[k:k + n]))
                 k += n
-            if notes is not None: notes.append(f"nikud: dicta ({mode})")
+            if notes is not None: notes.append(f"nikud: {eng} ({mode})")
+        elif not ALLOW_PLAIN:
+            raise NikudMissing(f"AUTOMATIC NIKUD FAILED for: {line[:120]!r}. Neither the Dicta Nakdan API nor the open model "
+                               f"{NAKDAN_MODEL} answered. Hebrew without nikud never goes to the voice (Noam 18 Dec): render stopped.")
         elif notes is not None:
-            notes.append("nikud: FAILED (" + ("no answer" if not v else f"{len(vt)} vs {len(line.split())} words") + "), plain text sent")
+            notes.append("nikud: FAILED, plain text sent (audition mode)")
+    if mode != "raw" and not ALLOW_PLAIN:
+        plain_left = [o[1] for o in out if HEB.search(o[1]) and any(HEB.search(t) and not NIKUD.search(t) for t in o[1].split())]
+        if plain_left: raise NikudMissing(f"Hebrew without nikud would reach the voice: {plain_left[:5]} (render stopped)")
     return [(o[0], o[1]) for o in out]
+
+
+def he_in_en(pairs, notes=None):
+    """Hebrew words inside an English line (said by the English voice) are vocalised too, lexicon first"""
+    L = lex("he"); WL = L.get("words", {}); idx = [i for i, (_, c) in enumerate(pairs) if HEB.search(c) and not NIKUD.search(c)]
+    if not idx: return pairs
+    pairs = list(pairs); rest = []
+    for i in idx:
+        a, core, b = split_tok(pairs[i][1]); key = NIKUD.sub("", core)
+        if key in WL: pairs[i] = (pairs[i][0], a + WL[key] + b)
+        else: rest.append(i)
+    if rest:
+        v, eng = vocalise(" ".join(pairs[i][1] for i in rest))
+        if not v:
+            if ALLOW_PLAIN: return pairs
+            raise NikudMissing(f"AUTOMATIC NIKUD FAILED for Hebrew in an English line: {[pairs[i][1] for i in rest]} (render stopped)")
+        for i, w in zip(rest, v.split()): pairs[i] = (pairs[i][0], w)
+        if notes is not None: notes.append(f"nikud (Hebrew in English line): {eng}")
+    return pairs
 
 
 # ------------------------------------------------------------------ shared
@@ -403,8 +478,8 @@ def prepare(text, lang="en", spec_pron=None, line=None, notes=None):
     P = spec_pron or {}; line = line or {}
     if P.get("off") or line.get("pron_off"): return [(t, t) for t in text.split()]
     if lang == "he":
-        return he_pass(text, use_nikud=line.get("nikud", P.get("nikud", "lex")), notes=notes)
-    return en_pass(text, P.get("lex"), notes)
+        return he_pass(text, use_nikud=line.get("nikud", P.get("nikud", "full")), notes=notes)
+    return he_in_en(en_pass(text, P.get("lex"), notes), notes)
 
 
 def tts_text(pairs): return " ".join(c for _, c in pairs)

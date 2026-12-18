@@ -32,7 +32,7 @@ def run(S):
     hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 330); CY = D.get("card_y", 960); SZ = D.get("size", 92)
     SAY = [L for L in S["lines"] if L.get("say", "").strip()]
     shown = {}
-    if D.get("show_tts"):          # show the vowelised text the voice got (nikud lines), so the intended reading is visible
+    if D.get("show_tts"):          # the text the voice got (its nikud is stripped on screen: on-screen Hebrew is always plain, Noam 18 Dec)
         plan, _ = pron_plan(S)
         for L, lg, v, pr in plan:
             if lg == "he" and not L.get("pron_off"): shown[id(L)] = " ".join(c for _, c in pr)

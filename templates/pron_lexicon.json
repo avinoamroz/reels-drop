@@ -1,0 +1,911 @@
+{
+ "_note": "THE approved pronunciation lexicon (pronunciation gate, Noam 18 Dec 2026). One entry per word and voice. display = how it is written, match = the forms the risk scan looks for (lower case, Hebrew without nikud), voice = en (Cartesia 'Noam Roz - reels' cd06f613) or he (Hebrew clone 176ee319), tts = the exact text sent to that voice, cartesia = the Cartesia phonemes (English), ipa = the target IPA the phoneme recogniser must hear, status = approved (Noam or a verified fix) | unknown (target not yet confirmed by ear) | avoid (never say it with this voice: 'use' names the entry to use instead). Optional rules on the heard IPA: has [regex], not [regex], ends regex (last phonemes), stress 'enforce' | 'warn', min (score, default 0.6). Golden clips: voice/golden/<slug>.wav (+ .json). How to add a word: templates/PRONUNCIATION.md.",
+ "_safe": [
+  "I",
+  "OK",
+  "TV",
+  "AI",
+  "UK",
+  "US",
+  "USA",
+  "UN",
+  "EU",
+  "CEO",
+  "GDP",
+  "DNA",
+  "NATO",
+  "God",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+  "Israel",
+  "Israeli",
+  "Israelis",
+  "Jewish",
+  "Jews",
+  "Jew",
+  "Arab",
+  "Arabs",
+  "English",
+  "Hebrew",
+  "America",
+  "American",
+  "Europe",
+  "European",
+  "Instagram",
+  "Follow",
+  "Comment"
+ ],
+ "words": {
+  "hamas": {
+   "display": "HAMAS",
+   "match": [
+    "hamas"
+   ],
+   "voice": "en",
+   "tts": "<<h|ɑ|ˈ|m|ɑ|s>>",
+   "cartesia": "h|ɑ|ˈ|m|ɑ|s",
+   "ipa": "hɑˈmɑs",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "has": [
+    "m"
+   ],
+   "ends": "s|z"
+  },
+  "hezbollah": {
+   "display": "Hezbollah",
+   "match": [
+    "hezbollah"
+   ],
+   "voice": "en",
+   "tts": "<<ˌ|h|ɛ|z|b|ə|ˈ|l|ɑ>>",
+   "cartesia": "ˌ|h|ɛ|z|b|ə|ˈ|l|ɑ",
+   "ipa": "ˌhɛzbəˈlɑ",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "druze": {
+   "display": "Druze",
+   "match": [
+    "druze"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|d|r|uː|z>>",
+   "cartesia": "ˈ|d|r|uː|z",
+   "ipa": "ˈdruːz",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "kampf": {
+   "display": "Kampf",
+   "match": [
+    "kampf"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|k|ɑ|m|p|f>>",
+   "cartesia": "ˈ|k|ɑ|m|p|f",
+   "ipa": "ˈkɑmpf",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "corniche": {
+   "display": "Corniche",
+   "match": [
+    "corniche"
+   ],
+   "voice": "en",
+   "tts": "<<k|ɔ|r|ˈ|n|iː|ʃ>>",
+   "cartesia": "k|ɔ|r|ˈ|n|iː|ʃ",
+   "ipa": "kɔrˈniːʃ",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "hasbara": {
+   "display": "Hasbara",
+   "match": [
+    "hasbara"
+   ],
+   "voice": "en",
+   "tts": "<<h|ɑ|s|b|ɑ|ˈ|r|ɑ>>",
+   "cartesia": "h|ɑ|s|b|ɑ|ˈ|r|ɑ",
+   "ipa": "hɑsbɑˈrɑ",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "sderot": {
+   "display": "Sderot",
+   "match": [
+    "sderot"
+   ],
+   "voice": "en",
+   "tts": "<<s|d|ɛ|ˈ|r|oʊ|t>>",
+   "cartesia": "s|d|ɛ|ˈ|r|oʊ|t",
+   "ipa": "sdɛˈroʊt",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "tiberias": {
+   "display": "Tiberias",
+   "match": [
+    "tiberias"
+   ],
+   "voice": "en",
+   "tts": "<<t|aɪ|ˈ|b|ɪ|r|i|ə|s>>",
+   "cartesia": "t|aɪ|ˈ|b|ɪ|r|i|ə|s",
+   "ipa": "taɪˈbɪriəs",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "jethro": {
+   "display": "Jethro",
+   "match": [
+    "jethro"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|dʒ|ɛ|θ|r|oʊ>>",
+   "cartesia": "ˈ|dʒ|ɛ|θ|r|oʊ",
+   "ipa": "ˈdʒɛθroʊ",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "nabi": {
+   "display": "Nabi",
+   "match": [
+    "nabi"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|n|ɑ|b|i>>",
+   "cartesia": "ˈ|n|ɑ|b|i",
+   "ipa": "ˈnɑbi",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "context": {
+    "next": [
+     "shu'ayb",
+     "shuayb",
+     "shuaib",
+     "shu'aib"
+    ]
+   }
+  },
+  "shu'ayb": {
+   "display": "Shu'ayb",
+   "match": [
+    "shu'ayb"
+   ],
+   "voice": "en",
+   "tts": "<<ʃ|uː|ˈ|eɪ|b>>",
+   "cartesia": "ʃ|uː|ˈ|eɪ|b",
+   "ipa": "ʃuːˈeɪb",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "shuayb": {
+   "display": "Shuayb",
+   "match": [
+    "shuayb"
+   ],
+   "voice": "en",
+   "tts": "<<ʃ|uː|ˈ|eɪ|b>>",
+   "cartesia": "ʃ|uː|ˈ|eɪ|b",
+   "ipa": "ʃuːˈeɪb",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "shuaib": {
+   "display": "Shuaib",
+   "match": [
+    "shuaib"
+   ],
+   "voice": "en",
+   "tts": "<<ʃ|uː|ˈ|eɪ|b>>",
+   "cartesia": "ʃ|uː|ˈ|eɪ|b",
+   "ipa": "ʃuːˈeɪb",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "shu'aib": {
+   "display": "Shu'aib",
+   "match": [
+    "shu'aib"
+   ],
+   "voice": "en",
+   "tts": "<<ʃ|uː|ˈ|eɪ|b>>",
+   "cartesia": "ʃ|uː|ˈ|eɪ|b",
+   "ipa": "ʃuːˈeɪb",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "ayalon": {
+   "display": "Ayalon",
+   "match": [
+    "ayalon"
+   ],
+   "voice": "en",
+   "tts": "<<ˌ|ɑ|j|ɑ|ˈ|l|oʊ|n>>",
+   "cartesia": "ˌ|ɑ|j|ɑ|ˈ|l|oʊ|n",
+   "ipa": "ˌɑjɑˈloʊn",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "knesset": {
+   "display": "Knesset",
+   "match": [
+    "knesset"
+   ],
+   "voice": "en",
+   "tts": "<<k|ə|ˈ|n|ɛ|s|ɪ|t>>",
+   "cartesia": "k|ə|ˈ|n|ɛ|s|ɪ|t",
+   "ipa": "kəˈnɛsɪt",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "kibbutz": {
+   "display": "Kibbutz",
+   "match": [
+    "kibbutz"
+   ],
+   "voice": "en",
+   "tts": "<<k|ɪ|ˈ|b|ʊ|t|s>>",
+   "cartesia": "k|ɪ|ˈ|b|ʊ|t|s",
+   "ipa": "kɪˈbʊts",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "kibbutzim": {
+   "display": "Kibbutzim",
+   "match": [
+    "kibbutzim"
+   ],
+   "voice": "en",
+   "tts": "<<ˌ|k|ɪ|b|ʊ|ˈ|t|s|iː|m>>",
+   "cartesia": "ˌ|k|ɪ|b|ʊ|ˈ|t|s|iː|m",
+   "ipa": "ˌkɪbʊˈtsiːm",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "idf": {
+   "display": "IDF",
+   "match": [
+    "idf"
+   ],
+   "voice": "en",
+   "tts": "<<ˌ|aɪ|ˌ|d|iː|ˈ|ɛ|f>>",
+   "cartesia": "ˌ|aɪ|ˌ|d|iː|ˈ|ɛ|f",
+   "ipa": "ˌaɪˌdiːˈɛf",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "mossad": {
+   "display": "Mossad",
+   "match": [
+    "mossad"
+   ],
+   "voice": "en",
+   "tts": "<<m|oʊ|ˈ|s|ɑ|d>>",
+   "cartesia": "m|oʊ|ˈ|s|ɑ|d",
+   "ipa": "moʊˈsɑd",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "shin": {
+   "display": "Shin",
+   "match": [
+    "shin"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|ʃ|ɪ|n>>",
+   "cartesia": "ˈ|ʃ|ɪ|n",
+   "ipa": "ˈʃɪn",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "context": {
+    "next": [
+     "bet"
+    ]
+   }
+  },
+  "bet": {
+   "display": "Bet",
+   "match": [
+    "bet"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|b|ɛ|t>>",
+   "cartesia": "ˈ|b|ɛ|t",
+   "ipa": "ˈbɛt",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "context": {
+    "prev": [
+     "shin"
+    ]
+   }
+  },
+  "noam": {
+   "display": "Noam",
+   "match": [
+    "noam"
+   ],
+   "voice": "en",
+   "tts": "<<n|oʊ|ˈ|ɑ|m>>",
+   "cartesia": "n|oʊ|ˈ|ɑ|m",
+   "ipa": "noʊˈɑm",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "context": {
+    "next": [
+     "roz",
+     "roz's"
+    ]
+   }
+  },
+  "unrwa": {
+   "display": "UNRWA",
+   "match": [
+    "unrwa"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|ʌ|n|r|ɑː>>",
+   "cartesia": "ˈ|ʌ|n|r|ɑː",
+   "ipa": "ˈʌnrɑː",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "has": [
+    "n"
+   ]
+  },
+  "unhcr": {
+   "display": "UNHCR",
+   "match": [
+    "unhcr"
+   ],
+   "voice": "en",
+   "tts": "<<j|uː|ˌ|ɛ|n|ˌ|eɪ|tʃ|ˌ|s|iː|ˈ|ɑː|r>>",
+   "cartesia": "j|uː|ˌ|ɛ|n|ˌ|eɪ|tʃ|ˌ|s|iː|ˈ|ɑː|r",
+   "ipa": "juːˌɛnˌeɪtʃˌsiːˈɑːr",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "has": [
+    "s"
+   ],
+   "ends": "r|ɑ|a"
+  },
+  "acled": {
+   "display": "ACLED",
+   "match": [
+    "acled"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|eɪ|k|l|ɛ|d>>",
+   "cartesia": "ˈ|eɪ|k|l|ɛ|d",
+   "ipa": "ˈeɪklɛd",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "has": [
+    "k.?l"
+   ],
+   "ends": "d|t",
+   "note": "was read 'Akl' (17 Dec): the final 'ed' must be heard"
+  },
+  "fasher": {
+   "display": "Fasher",
+   "match": [
+    "fasher"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|f|ɑː|ʃ|ə|r>>",
+   "cartesia": "ˈ|f|ɑː|ʃ|ə|r",
+   "ipa": "ˈfɑːʃər",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "uppsala": {
+   "display": "Uppsala",
+   "match": [
+    "uppsala"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|ʊ|p|s|ɑː|l|ə>>",
+   "cartesia": "ˈ|ʊ|p|s|ɑː|l|ə",
+   "ipa": "ˈʊpsɑːlə",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "palmachim": {
+   "display": "Palmachim",
+   "match": [
+    "palmachim"
+   ],
+   "voice": "en",
+   "tts": "<<p|ɑ|l|m|ɑ|ˈ|h|iː|m>>",
+   "cartesia": "p|ɑ|l|m|ɑ|ˈ|h|iː|m",
+   "ipa": "pɑlmɑˈhiːm",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "ashkelon": {
+   "display": "Ashkelon",
+   "match": [
+    "ashkelon"
+   ],
+   "voice": "en",
+   "tts": "<<ɑ|ʃ|k|ɛ|ˈ|l|oʊ|n>>",
+   "cartesia": "ɑ|ʃ|k|ɛ|ˈ|l|oʊ|n",
+   "ipa": "ɑʃkɛˈloʊn",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "hadera": {
+   "display": "Hadera",
+   "match": [
+    "hadera"
+   ],
+   "voice": "en",
+   "tts": "<<h|ɑ|ˈ|d|ɛ|r|ɑ>>",
+   "cartesia": "h|ɑ|ˈ|d|ɛ|r|ɑ",
+   "ipa": "hɑˈdɛrɑ",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "sorek": {
+   "display": "Sorek",
+   "match": [
+    "sorek"
+   ],
+   "voice": "en",
+   "tts": "<<s|ɔ|ˈ|r|ɛ|k>>",
+   "cartesia": "s|ɔ|ˈ|r|ɛ|k",
+   "ipa": "sɔˈrɛk",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "ashdod": {
+   "display": "Ashdod",
+   "match": [
+    "ashdod"
+   ],
+   "voice": "en",
+   "tts": "<<ɑ|ʃ|ˈ|d|oʊ|d>>",
+   "cartesia": "ɑ|ʃ|ˈ|d|oʊ|d",
+   "ipa": "ɑʃˈdoʊd",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "yatir": {
+   "display": "Yatir",
+   "match": [
+    "yatir"
+   ],
+   "voice": "en",
+   "tts": "<<j|ɑ|ˈ|t|iː|r>>",
+   "cartesia": "j|ɑ|ˈ|t|iː|r",
+   "ipa": "jɑˈtiːr",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "wiz": {
+   "display": "Wiz",
+   "match": [
+    "wiz"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|w|ɪ|z>>",
+   "cartesia": "ˈ|w|ɪ|z",
+   "ipa": "ˈwɪz",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "hulda": {
+   "display": "Hulda",
+   "match": [
+    "hulda"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|h|uː|l|d|ɑ>>",
+   "cartesia": "ˈ|h|uː|l|d|ɑ",
+   "ipa": "ˈhuːldɑ",
+   "status": "approved",
+   "from": "lexicon_en.json"
+  },
+  "debunk": {
+   "display": "debunk",
+   "match": [
+    "debunk"
+   ],
+   "voice": "en",
+   "tts": "<<d|iː|ˈ|b|ʌ|ŋ|k>>",
+   "cartesia": "d|iː|ˈ|b|ʌ|ŋ|k",
+   "ipa": "diːˈbʌŋk",
+   "status": "approved",
+   "from": "lexicon_en.json",
+   "ends": "ŋk|nk|k",
+   "stress": "enforce",
+   "note": "dee-BUNK, stress on BUNK (Noam 17 Dec)"
+  },
+  "roz": {
+   "display": "Roz",
+   "match": [
+    "roz"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|r|ɑː|z>>",
+   "cartesia": "ˈ|r|ɑː|z",
+   "ipa": "ˈrɑːz",
+   "context": {
+    "prev": [
+     "noam"
+    ]
+   },
+   "status": "approved",
+   "from": "lexicon_en.json case_sensitive"
+  },
+  "mikael": {
+   "display": "Mika'el",
+   "match": [
+    "mikael",
+    "mika'el",
+    "mikha'el"
+   ],
+   "voice": "en",
+   "tts": "<<m|iː|k|ɑ|ˈ|ɛ|l>>",
+   "cartesia": "m|iː|k|ɑ|ˈ|ɛ|l",
+   "ipa": "miːkɑˈɛl",
+   "has": [
+    "k"
+   ],
+   "not": [
+    "i[xχh]"
+   ],
+   "ends": "l",
+   "status": "approved",
+   "from": "pron.py EN_FIX",
+   "note": "Hebrew form of Michael in English narration: mee-kah-EL, hard K, never kh"
+  },
+  "el": {
+   "display": "El (אל)",
+   "match": [
+    "el"
+   ],
+   "voice": "en",
+   "tts": "<<ˈ|ɛ|l>>",
+   "cartesia": "ˈ|ɛ|l",
+   "ipa": "ˈɛl",
+   "ends": "l",
+   "not": [
+    "n$"
+   ],
+   "status": "approved",
+   "from": "name_michael_v3 spec pron.lex",
+   "note": "the Hebrew word אל said alone: ALWAYS the English voice (the Hebrew clone says 'en' in 2 of 3 takes). Spec line say 'El!', lang en, subs_replace 'El!' -> 'אל'"
+  },
+  "michael": {
+   "display": "Michael",
+   "match": [
+    "michael"
+   ],
+   "voice": "en",
+   "tts": "Michael",
+   "ipa": "ˈmaɪkəl",
+   "ends": "l",
+   "status": "approved",
+   "note": "the English name in English narration (MY-kul)"
+  },
+  "gabriel": {
+   "display": "Gabriel",
+   "match": [
+    "gabriel"
+   ],
+   "voice": "en",
+   "tts": "Gabriel",
+   "ipa": "ˈɡeɪbriəl",
+   "ends": "l",
+   "status": "approved",
+   "note": "English name in English narration; the final L must be heard"
+  },
+  "daniel": {
+   "display": "Daniel",
+   "match": [
+    "daniel"
+   ],
+   "voice": "en",
+   "tts": "Daniel",
+   "ipa": "ˈdænjəl",
+   "ends": "l",
+   "status": "approved",
+   "note": "English name in English narration; the final L must be heard"
+  },
+  "karmiel": {
+   "display": "Karmiel",
+   "match": [
+    "karmiel"
+   ],
+   "voice": "en",
+   "tts": "Karmiel",
+   "ipa": "kɑrmiˈɛl",
+   "status": "unknown",
+   "note": "target IPA from the standard Israeli pronunciation; not yet heard by Noam",
+   "ends": "l"
+  },
+  "peres": {
+   "display": "Peres",
+   "match": [
+    "peres"
+   ],
+   "voice": "en",
+   "tts": "Peres",
+   "ipa": "ˈpɛrɛs",
+   "status": "unknown",
+   "note": "target IPA from the standard Israeli pronunciation; not yet heard by Noam"
+  },
+  "aumann": {
+   "display": "Aumann",
+   "match": [
+    "aumann"
+   ],
+   "voice": "en",
+   "tts": "Aumann",
+   "ipa": "ˈaʊmɑn",
+   "status": "unknown",
+   "note": "target IPA from the standard Israeli pronunciation; not yet heard by Noam"
+  },
+  "rabin": {
+   "display": "Rabin",
+   "match": [
+    "rabin"
+   ],
+   "voice": "en",
+   "tts": "Rabin",
+   "ipa": "rɑˈbiːn",
+   "status": "unknown",
+   "note": "target IPA from the standard Israeli pronunciation; not yet heard by Noam"
+  },
+  "herzl": {
+   "display": "Herzl",
+   "match": [
+    "herzl"
+   ],
+   "voice": "en",
+   "tts": "Herzl",
+   "ipa": "ˈhɛrtsəl",
+   "status": "unknown",
+   "note": "target IPA from the standard Israeli pronunciation; not yet heard by Noam",
+   "ends": "l"
+  },
+  "he_nvem": {
+   "display": "נועם",
+   "match": [
+    "נועם"
+   ],
+   "voice": "he",
+   "tts": "נֹעַם",
+   "ipa": "noˈʔam",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Noam"
+  },
+  "he_rz": {
+   "display": "רז",
+   "match": [
+    "רז"
+   ],
+   "voice": "he",
+   "tts": "רָז",
+   "ipa": "ˈʁaz",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Roz"
+  },
+  "he_aqsprs": {
+   "display": "אקספרס",
+   "match": [
+    "אקספרס"
+   ],
+   "voice": "he",
+   "tts": "אֶקְסְפְּרֶס",
+   "ipa": "ˈekspʁes",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Express"
+  },
+  "he_aynglysh": {
+   "display": "אינגליש",
+   "match": [
+    "אינגליש"
+   ],
+   "voice": "he",
+   "tts": "אִינְגְּלִישׁ",
+   "ipa": "ˈiŋgliʃ",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "English"
+  },
+  "he_pytsr": {
+   "display": "פיצ'ר",
+   "match": [
+    "פיצ'ר"
+   ],
+   "voice": "he",
+   "tts": "פִיצֶ'ר",
+   "ipa": "ˈfitʃeʁ",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "feature"
+  },
+  "he_ddlyyn": {
+   "display": "דדליין",
+   "match": [
+    "דדליין"
+   ],
+   "voice": "he",
+   "tts": "דֶּדְלַיין",
+   "ipa": "ˈdedlajn",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "deadline"
+  },
+  "he_pydbq": {
+   "display": "פידבק",
+   "match": [
+    "פידבק"
+   ],
+   "voice": "he",
+   "tts": "פִידְבֶּק",
+   "ipa": "ˈfidbek",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "feedback"
+  },
+  "he_mykal": {
+   "display": "מיכאל",
+   "match": [
+    "מיכאל"
+   ],
+   "voice": "he",
+   "tts": "מִיקָאֵל",
+   "ipa": "mikaˈʔel",
+   "status": "approved",
+   "from": "pron.py HE_FIX",
+   "gloss": "Michael (Hebrew)",
+   "has": [
+    "k"
+   ],
+   "not": [
+    "i[xχh]"
+   ],
+   "ends": "l",
+   "note": "mi-ka-EL, hard K like kmo, never kh (Noam 17 Dec); qof spelling: hard K and final L in 4/4 takes"
+  },
+  "he_gbryal": {
+   "display": "גבריאל",
+   "match": [
+    "גבריאל"
+   ],
+   "voice": "he",
+   "tts": "גַּבְרִיאֵל",
+   "ipa": "gavʁiˈʔel",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Gabriel (Hebrew)",
+   "ends": "l",
+   "note": "the final L was lost (Dec 2026)"
+  },
+  "he_dnyal": {
+   "display": "דניאל",
+   "match": [
+    "דניאל"
+   ],
+   "voice": "he",
+   "tts": "דָּנִיֵּאל",
+   "ipa": "daniˈjel",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Daniel (Hebrew)",
+   "ends": "l",
+   "note": "the final L was lost (Dec 2026)"
+  },
+  "he_yvchnn": {
+   "display": "יוחנן",
+   "match": [
+    "יוחנן"
+   ],
+   "voice": "he",
+   "tts": "יוֹחָנָן",
+   "ipa": "joχaˈnan",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Yochanan"
+  },
+  "he_chnh": {
+   "display": "חנה",
+   "match": [
+    "חנה"
+   ],
+   "voice": "he",
+   "tts": "חַנָּה",
+   "ipa": "χaˈna",
+   "status": "approved",
+   "from": "lexicon_he.json",
+   "gloss": "Hana"
+  },
+  "he_k": {
+   "display": "כ",
+   "match": [
+    "כ"
+   ],
+   "voice": "he",
+   "tts": "קָה",
+   "ipa": "ka",
+   "status": "approved",
+   "from": "pron.py HE_FIX",
+   "gloss": "ka (like)",
+   "has": [
+    "k"
+   ],
+   "not": [
+    "[xχh]"
+   ],
+   "note": "say it with '!': 4/4 'ka'"
+  },
+  "he_kmv": {
+   "display": "כמו",
+   "match": [
+    "כמו"
+   ],
+   "voice": "he",
+   "tts": "קָמוֹ",
+   "ipa": "kaˈmo",
+   "status": "approved",
+   "from": "pron.py HE_FIX",
+   "gloss": "kmo (like)",
+   "has": [
+    "k"
+   ],
+   "not": [
+    "^[xχh]"
+   ]
+  },
+  "he_my": {
+   "display": "מי",
+   "match": [
+    "מי"
+   ],
+   "voice": "he",
+   "tts": "מִי",
+   "ipa": "mi",
+   "status": "approved",
+   "gloss": "mi (who)",
+   "note": "said alone with '!'"
+  },
+  "he_al": {
+   "display": "אל",
+   "match": [
+    "אל"
+   ],
+   "voice": "he",
+   "tts": "אֵל",
+   "ipa": "ˈʔel",
+   "status": "avoid",
+   "gloss": "El (God)",
+   "use": "el",
+   "note": "never through the Hebrew clone: it says 'en' in about 2 of 3 takes (every spelling tried). Use the English voice: line say 'El!', lang en (lexicon entry 'el')"
+  }
+ }
+}

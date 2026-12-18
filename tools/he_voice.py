@@ -12,6 +12,7 @@
   {"do": "clone", "clip": "ref/noam_he_sample.wav", "name": "Noam Roz - Hebrew", "language": "he"}   Cartesia clone,
                                                       once (skipped if hevoice/clone.json has an id) -> hevoice/clone.json"""
 import os, sys, json, subprocess, re, time
+os.environ.setdefault("PRON_ALLOW_PLAIN_HE", "1")   # audition tool: may compare plain vs vowelised Hebrew (reels never may, core/pron.py he_mode)
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(REPO, "templates", "core"))
 OUT = os.path.join(REPO, "hevoice"); KEY = os.environ.get("CARTESIA_API_KEY", "").strip()
 API = "https://api.cartesia.ai"; HDR = {"X-API-Key": KEY, "Cartesia-Version": "2025-04-16"}
