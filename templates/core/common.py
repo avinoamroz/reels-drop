@@ -35,6 +35,8 @@ FOLLOW_SCREEN = "Like Israel facts? Follow *@noamroz__*"
 # ref/follow_line_tts.wav keep that exact cut (their renders were checked with it).
 # 9 Dec (Noam): no break inside the line. Take 4 = take 3 with the 1.07 s gap between "follow" and "Noam Roz" cut to
 # about 0.1 s and the gap after "Roz" cut to 0.14 s (8 ms crossfades). Default for all new reels.
+# 18 Dec (Noam): t4 was heard "Noam Raz". Roz rhymes with rose /roʊz/: t4 (+ follow_line_tts_chain.wav) re-voiced in context
+# through the pronunciation gate (tools/follow_tts.py gate mode, job ref/follow_tts/job.json tag roz_), same file names.
 FOLLOW_TTS = "ref/follow_line_tts_t4.wav"
 FOLLOW_TTS_ALL = ("ref/follow_line_tts.wav", "ref/follow_line_tts_t3.wav", "ref/follow_line_tts_t4.wav")
 OWN_FOLLOW = ("ref/follow_line_noam.wav", "ref/follow_line_noam_short.wav")

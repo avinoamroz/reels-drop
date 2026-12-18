@@ -11,12 +11,19 @@ Job: {"follow": "If you love Israeli facts, follow Noam Roz for more.", "takes":
 For each take: ref/follow_tts/take<k>.wav (raw Cartesia 44.1 kHz cut, no house chain: the render applies it, like every
 narration line) + take<k>_words.json (one entry per follow line word, seconds inside the cut), and in ref/follow_tts/report.json:
 whisper small.en transcript of the house-chained cut, name check (Noam + Roz/Raz), pitch median / variety / rate vs the ref.
+Gate mode (18 Dec 2026, job "gate": true): every follow-line word with an entry in templates/pron_lexicon.json (Noam, Roz)
+is cut by the word timestamps and checked by the pronunciation gate's phoneme recogniser (templates/core/pron_gate.py
+check_cut), on the raw cut AND the house-chained cut; whisper must not hear "Raz", and no gap inside "follow Noam Roz for
+more" may pass "max_gap" (default 0.3 s). "stop_on_pass": stop at the first take that passes. "install": {"raw": "ref/x.wav",
+"chain": "ref/y.wav"}: the passing take replaces the shared raw cut (+ _words.json) and the house-chained cut (48 kHz, trimmed,
+loudness of the file it replaces). No passing take: nothing is installed and the job fails.
 No key is printed. Nothing here posts anything."""
 import os, sys, json, re, subprocess
 import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, "templates", "core"))
 import pron as PR
+GATE_MAX_GAP = 0.3
 
 OUT = os.path.join(REPO, "ref", "follow_tts")
 
@@ -72,6 +79,43 @@ def stats(y, words, sr=44100):
     return dict(pitch_hz=round(float(np.median(f)), 1) if len(f) else 0.0,
                 pitch_var_st=round(float(np.percentile(st, 90) - np.percentile(st, 10)), 2),
                 rate_wps=round(len(words) / max(0.3, span - gaps), 2))
+
+
+def gate_check(y, sr, words, fw):
+    """pronunciation gate on the follow line words that have a lexicon entry -> (ok, results)"""
+    import pron_gate as G
+    res = []
+    for j, w in enumerate(fw):
+        prev = G.bare(fw[j - 1]) if j else ""; nxt = G.bare(fw[j + 1]) if j + 1 < len(fw) else ""
+        e = G.lookup(w, "en", prev, nxt)
+        if not e or not e.get("ipa"): continue
+        occ = dict(word=w, slug=e["slug"], target=e["ipa"], entry=e, voice="en", auto=False)
+        a = max(0, int((words[j]["start"] - 0.06) * sr)); b = min(len(y), int((words[j]["end"] + 0.08) * sr))
+        r = G.check_cut(G.to16k(y[a:b], sr), occ); r["k"] = j; res.append(r)
+    return all(r["ok"] for r in res) and bool(res), res
+
+
+def install(cut, words, dest):
+    """the passing take -> the shared follow files (raw cut + words, house-chained 48 kHz cut)"""
+    raw = os.path.join(REPO, dest["raw"]); sf.write(raw, cut, 44100, subtype="PCM_16")
+    json.dump(words, open(raw[:-4] + "_words.json", "w"), indent=1); print("installed", dest["raw"])
+    if dest.get("chain"):
+        cp = os.path.join(REPO, dest["chain"]); SR = 48000; tempo = float(dest.get("tempo", 1.1))
+        def lufs(x):
+            o = subprocess.run(["ffmpeg", "-v", "info", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0", "-af", "ebur128",
+                                "-f", "null", "-"], input=x.astype(np.float32).tobytes(), capture_output=True).stderr.decode()
+            return float(o[o.rfind("I:"):].split()[1])
+        tgt = None
+        if os.path.exists(cp):
+            old, osr = sf.read(cp, dtype="float32"); old = old.mean(1) if old.ndim > 1 else old
+            if osr == SR: tgt = lufs(old)
+        p = subprocess.run(["ffmpeg", "-v", "error", "-i", raw, "-af", f"rubberband=pitch=0.9715:formant=preserved,bass=g=2:f=135,atempo={tempo}",
+                            "-ar", str(SR), "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True)
+        h = np.frombuffer(p.stdout, np.float32).copy(); k = (len(h) / SR) / (len(cut) / 44100)
+        a = max(0.0, words[0]["start"] * k - 0.05); b = min(len(h) / SR, words[-1]["end"] * k + 0.10)
+        h = h[int(a * SR):int(b * SR)].copy(); f = int(0.01 * SR); h[:f] *= np.linspace(0, 1, f); h[-f:] *= np.linspace(1, 0, f)
+        if tgt is not None: h *= 10 ** ((tgt - lufs(h)) / 20)
+        h = np.clip(h, -0.999, 0.999); sf.write(cp, h, SR, subtype="PCM_16"); print("installed", dest["chain"], "lufs", tgt)
 
 
 def main(job_path):
@@ -133,7 +177,31 @@ def main(job_path):
         r = dict(take=k, name=T.get("name", ""), file=f"ref/follow_tts/{tag}take{k}.wav", context=text, tts_text=tts_txt, exact_words=exact,
                  secs=round(len(cut) / 44100, 2), transcript=tx, transcript_context=txc, name_ok=name_ok, name_exact=name_exact,
                  stats=st, dist_to_ref=d, voice=vid)
-        rep["takes"].append(r); print(json.dumps(r, ensure_ascii=False), flush=True)
+        if J.get("gate"):
+            gok, gres = gate_check(cut, 44100, words, fw)
+            kk = len(h) / 16000 / (len(cut) / 44100)
+            cok, cres = gate_check(h, 16000, [dict(start=w["start"] * kk, end=w["end"] * kk) for w in words], fw)
+            i0 = next((j for j, w in enumerate(fw) if w.lower().startswith("follow")), 0)
+            gap = max([words[j + 1]["start"] - words[j]["end"] for j in range(i0, len(words) - 1)] or [0.0])
+            raz = bool(re.search(r"\br(a|ah|aa)[sz]\b|\bra's\b", tx, re.I))
+            r.update(gate_raw=[{x: g.get(x) for x in ("word", "heard_ipa", "heard_seg", "score", "ok", "why")} for g in gres],
+                     gate_chain=[{x: g.get(x) for x in ("word", "heard_ipa", "heard_seg", "score", "ok", "why")} for g in cres],
+                     max_gap=round(gap, 3), whisper_raz=raz,
+                     gate_ok=bool(gok and cok and not raz and gap <= float(J.get("max_gap", GATE_MAX_GAP))))
+            r["_cut"], r["_words"] = cut, words
+        rep["takes"].append(r); print(json.dumps({x: v for x, v in r.items() if not x.startswith("_")}, ensure_ascii=False), flush=True)
+        if J.get("gate") and r["gate_ok"] and J.get("stop_on_pass"): break
+    if J.get("gate"):
+        passed = [t for t in rep["takes"] if t["gate_ok"]]
+        best = sorted(passed, key=lambda t: (not t["name_exact"], t["dist_to_ref"] if t["dist_to_ref"] is not None else 0))[0] if passed else None
+        rep["best"] = best["take"] if best else None; rep["gate_pass"] = bool(best)
+        if best and J.get("install"):
+            install(best["_cut"], best["_words"], J["install"]); rep["installed"] = dict(J["install"], take=best["file"])
+        for t in rep["takes"]: t.pop("_cut", None); t.pop("_words", None)
+        json.dump(rep, open(f"{OUT}/report{'_' + tag.strip('_') if tag else ''}.json", "w"), indent=1, ensure_ascii=False)
+        print("gate:", "PASS take " + str(best["take"]) + " " + best["transcript"] if best else "NO TAKE PASSED")
+        if not best: sys.exit(1)
+        return
     ok = [t for t in rep["takes"] if t["name_ok"]] or rep["takes"]
     best = sorted(ok, key=lambda t: (not t["name_exact"], t["dist_to_ref"] if t["dist_to_ref"] is not None else 0))[0]
     rep["best"] = best["take"]

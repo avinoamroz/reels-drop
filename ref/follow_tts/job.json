@@ -1,23 +1,23 @@
 {
- "follow": "Maybe Egypt is the one blockading Gaza? Israel restricts Gaza too, since HAMAS took over in two thousand seven, after rockets and attacks. Its stated reason: security.",
+ "follow": "If you love Israeli facts, follow Noam Roz for more.",
  "ref": "voice/gaza_who_blocks_vo.wav",
- "tag": "gwbB_",
+ "tag": "roz_",
+ "gate": true,
+ "stop_on_pass": true,
+ "max_gap": 0.3,
+ "install": {"raw": "ref/follow_line_tts_t4.wav", "chain": "ref/follow_line_tts_chain.wav", "tempo": 1.1},
  "takes": [
-  {
-   "name": "gwbB_1",
-   "before": "So why does no one talk about this border?",
-   "after": "Both borders are closed. Only one gets the cameras."
-  },
-  {
-   "name": "gwbB_2",
-   "before": "So why does no one talk about this border?",
-   "after": "Both borders are closed. Only one gets the cameras."
-  },
-  {
-   "name": "gwbB_3",
-   "before": "So why does no one talk about this border?",
-   "after": "Both borders are closed. Only one gets the cameras."
-  }
+  {"name": "roz_ph_1", "before": "Both borders are closed. Only one gets the cameras.", "after": "Send this to the next person who asks."},
+  {"name": "roz_ph_2", "before": "That is the part nobody tells you.", "after": "Heard a claim about Israel? Comment debunk."},
+  {"name": "roz_ph_3", "before": "Now you know the facts.", "after": "Send this to the next person who asks."},
+  {"name": "roz_ph_4", "before": "Both borders are closed. Only one gets the cameras.", "after": "Heard a claim about Israel? Comment debunk."},
+  {"name": "roz_rose_5", "before": "Both borders are closed. Only one gets the cameras.", "after": "Send this to the next person who asks.",
+   "follow_tts": "If you love Israeli facts, follow <<n|oʊ|ˈ|ɑ|m>> Rose for more."},
+  {"name": "roz_rose_6", "before": "That is the part nobody tells you.", "after": "Heard a claim about Israel? Comment debunk.",
+   "follow_tts": "If you love Israeli facts, follow <<n|oʊ|ˈ|ɑ|m>> Rose for more."},
+  {"name": "roz_rose_7", "before": "Now you know the facts.", "after": "Send this to the next person who asks.",
+   "follow_tts": "If you love Israeli facts, follow <<n|oʊ|ˈ|ɑ|m>> Rose for more."},
+  {"name": "roz_ph_8", "before": "Now you know the facts.", "after": "Heard a claim about Israel? Comment debunk."}
  ],
- "_note": "9 Dec: gaza_who_blocks_v2 new lines 12 + 13 in one take (split locally at 'Israel'), spliced between kept lines 11 and 14."
+ "_note": "18 Dec (Noam): the shared follow line was heard 'Noam Raz'. Roz rhymes with rose /roʊz/. Re-voiced through the pronunciation gate (phoneme check on Noam and Roz, raw and house-chained); the first passing take replaces ref/follow_line_tts_t4.wav (+ _words.json) and ref/follow_line_tts_chain.wav. Takes 5 to 7 send the plain respelling 'Rose' to Cartesia as a fallback."
 }
