@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "*2,000* years of war.|Where's *Israel?*",
- "duration": 55.33,
+ "duration": 56.7,
  "audio": {
-  "lufs": -16.3,
+  "lufs": -16.1,
   "true_peak": -2.1
  },
  "outputs": {
@@ -19,8 +19,8 @@
   "3": "out/frames/wars_2000_years_world_3.jpg",
   "last": "out/frames/wars_2000_years_world_last.jpg"
  },
- "caption_en": "Send this to the next person who asks.\n\n2,000 years of war. Where's Israel? The deadliest wars and mass killings since year 1 on one map (Matthew White; Pinker where higher):\n\n1. Three Kingdoms 4.1M. An Lushan 13M to 36M. Mongols 40M. Timur 17M.\n2. Atlantic slave trade 16M to 18M. Thirty Years' War 7.5M. Taiping 20M.\n3. World War I 15M. Stalin 20M. World War II 55M to 66M. Mao 40M.\n4. Korea 3M. Vietnam 4.2M. Iran-Iraq 0.7M. Rwanda 0.94M. Congo 3.8M. Sudan 2.6M. Syria up to 0.62M.\nTotal: over 270 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe Arab-Israeli conflict since 1948, all sides, Gaza included: about 180,000 (Gaza: HAMAS-run health ministry). Less than one dot.\n\nEvery life counts. So which conflict do you hear about every single day?\n\nAncient numbers are rough. 1 dot = 1 million dead.\n\nHeard a claim about Israel? Comment DEBUNK 👇\nJoin us: follow @noamroz__ and share.",
- "caption_he": "שלחו את זה למי שהבא ישאל.\n\n2,000 שנות מלחמה: יותר מ־270 מיליון הרוגים. הסכסוך הערבי-ישראלי מאז 1948, כל הצדדים, כולל עזה: כ־180,000. פחות מנקודה אחת. אז על איזה סכסוך אתם שומעים כל יום?\n\nשמעתם טענה על ישראל? כתבו DEBUNK 👇",
+ "caption_en": "Send this to the next person who asks.\n\n2,000 years of war. Where's Israel? The deadliest wars and mass killings since year 1 on one map (Matthew White; Pinker where higher):\n\n1. Three Kingdoms 4.1M. An Lushan 13M to 36M. Mongols 40M. Timur 17M.\n2. Atlantic slave trade 16M to 18M. Thirty Years' War 7.5M. Taiping 20M.\n3. World War I 15M. Stalin 20M. World War II 55M to 66M. Mao 40M.\n4. Korea 3M. Vietnam 4.2M. Iran-Iraq 0.7M. Rwanda 0.94M. Congo 3.8M. Sudan 2.6M. Syria up to 0.62M.\nTotal: over 270 million.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\nThe Arab-Israeli conflict since 1948, all sides, Gaza included: about 180,000 (Gaza: HAMAS-run health ministry). Less than one dot.\n\nEvery life counts. So which conflict do you hear about every single day?\n\nAncient numbers are rough. 1 dot = 1 million dead.\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n2,000 שנות מלחמה: יותר מ־270 מיליון הרוגים. הסכסוך הערבי-ישראלי מאז 1948, כל הצדדים, כולל עזה: כ־180,000. פחות מנקודה אחת. אז על איזה סכסוך אתם שומעים כל יום?",
  "hashtags": [
   "#Israel",
   "#history",
@@ -47,7 +47,7 @@
   }
  ],
  "transcript": {
-  "score": 0.945,
+  "score": 0.971,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -62,8 +62,8 @@
    },
    {
     "line": "China's Three Kingdoms: 4 million. The An Lushan revolt: 13 to 36 million.",
-    "score": 0.786,
-    "flag": "MISS"
+    "score": 0.929,
+    "flag": "ok"
    },
    {
     "line": "Genghis Khan's Mongols: about 40 million. Timur: 17 million.",
@@ -77,7 +77,7 @@
    },
    {
     "line": "China's Taiping war: 20 million.",
-    "score": 0.8,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -107,11 +107,6 @@
    },
    {
     "line": "Every life counts. So which conflict do you hear about every single day?",
-    "score": 0.923,
-    "flag": "ok"
-   },
-   {
-    "line": "Heard a claim about Israel? Comment debunk.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -121,7 +116,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "2000 years of war. Where's Israel? The deadliest wars and mass killings since year one. One dot is a million dead. China's three kingdoms. Four million. The Anlushan Revolt. 13-36 million. Genghis Khan's Mongols. About 40 million. Timur. 17 million. The Atlantic slave trade. 16 million. The 30 years war. China's typing war. 20 million. World War I. Stalin. World War II. Up to 66 million. Mao. 40 million. Korea. Vietnam. Iran and Iraq. Rwanda. Congo, Sudan, Syria. Over 270 million dead. Now the Arab-Israeli conflict. Every war since 1948, all sides, Gaza included. About 180,000. On this map, less than one dot. Every lead counts. So which conflict do you hear about every single day? Heard a claim about Israel? Comment, debunk. If you love Israeli facts, follow Noam Raz for more. 2,000 years of war. Where's Israel?",
+  "heard": "2000 years of war. Where's Israel? The deadliest wars and mass killings since year one. One dot is a million dead. China's three kingdoms. Four million. The An-Lushan Revolt. 13-36 million. Genghis Khan's Mongols. About 40 million. Timur, 17 million. The Atlantic slave trade, 16 million. The 30 Years War. China's Taiping War. 20 million. World War I. Stalin. World War II. Up to 66 million. Mao. 40 million. Korea, Vietnam, Iran, and Iraq, Rwanda, Congo, Sudan, Syria. Over 270 million dead. Now the Arab-Israeli conflict. Every war since 1948. All sides, Gaza included. About 180,000. On this map, less than one dot. Every life counts. So which conflict do you hear about every single day? If you love Israeli facts, follow Noam Rose for more. 2000 years of war. Where's Israel?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -134,11 +129,38 @@
   "igmask": "previews/wars_2000_years_world_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 55.34,
+ "body_s": 56.7,
  "mix": {
-  "lufs": -16.3,
+  "lufs": -16.1,
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 171.3
+ "render_s": 178.3,
+ "pron_gate": {
+  "result": "fail",
+  "n": 29,
+  "failed": [
+   "War (score 0.20 < 0.5)"
+  ],
+  "unknown": [
+   "an",
+   "arab_israeli",
+   "atlantic",
+   "gaza",
+   "iraq",
+   "khan",
+   "kingdoms",
+   "lushan",
+   "mongols",
+   "one",
+   "taiping",
+   "thirty",
+   "three",
+   "two",
+   "war",
+   "years"
+  ],
+  "sheet": "out/wars_2000_years_world.pron.mp3",
+  "vocalised": []
+ }
 }
