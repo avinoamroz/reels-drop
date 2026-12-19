@@ -21,12 +21,11 @@
   "Fourteen years": "14 years",
   "Eighteen ninety": "1890",
   "Forty Orthodox": "40 Orthodox",
-  "twenty-five cents": "25 cents",
   "nineteen twenty": "1920",
   "nineteen forty-seven": "1947",
   "eighteen eighty-four": "1884",
   "hundredth": "100th",
-  "Four great": "4 great",
+  "Four hospitals": "4 hospitals",
   "Part two": "Part 2"
  },
  "lines": [
@@ -35,35 +34,35 @@
    "gap": 0.15
   },
   {
-   "say": "Each one has Jewish roots. Now look where the names point.",
+   "say": "Jewish roots. Look where the names point.",
    "screen": "Look where the *names* point"
   },
   {
-   "say": "Eighteen fifty-two. Nine men from Jewish charities plan the Jews' Hospital in New York.",
+   "say": "Eighteen fifty-two. Jewish charities plan the Jews' Hospital.",
    "screen": "*1852:* the Jews' Hospital"
   },
   {
-   "say": "Fourteen years later, it takes a new name. Mount Sinai. The mountain of the Torah.",
+   "say": "Fourteen years later: Mount Sinai. The mountain of the Torah.",
    "screen": "*#1* Mount Sinai Hospital"
   },
   {
-   "say": "Eighteen ninety, the Lower East Side. Forty Orthodox Jews start a hospital, for twenty-five cents each.",
+   "say": "Eighteen ninety. Forty Orthodox Jews, Lower East Side.",
    "screen": "*1890:* the Lower East Side"
   },
   {
-   "say": "They call it Beth Israel. Hebrew for House of Israel.",
+   "say": "They call it Beth Israel. House of Israel.",
    "screen": "*#2* Beth Israel: House of *Israel*"
   },
   {
-   "say": "Brooklyn, nineteen twenty. Israel Hospital merges with Zion Hospital. Zion is a hill in Jerusalem.",
+   "say": "Brooklyn, nineteen twenty. Israel Hospital merges with Zion Hospital. Zion is Jerusalem's hill.",
    "screen": "*#3* Israel Zion Hospital"
   },
   {
-   "say": "In nineteen forty-seven, it becomes Maimonides. Named after the rabbi and doctor whose tomb is in Tiberias.",
+   "say": "In nineteen forty-seven, it becomes Maimonides, after the rabbi and doctor whose tomb is in Tiberias.",
    "screen": "Today: *Maimonides*"
   },
   {
-   "say": "And the Bronx, eighteen eighty-four. New York's synagogues honor Moses Montefiore on his hundredth birthday.",
+   "say": "The Bronx, eighteen eighty-four. Synagogues honor Moses Montefiore's hundredth birthday.",
    "screen": "*#4* Montefiore"
   },
   {
@@ -71,11 +70,11 @@
    "screen": "Outside Jerusalem's *Old City* walls"
   },
   {
-   "say": "Four great hospitals in New York. Every name points to the same small corner of the map.",
+   "say": "Four hospitals. One small corner of the map.",
    "screen": "*4* hospitals. *1* small corner of the map."
   },
   {
-   "say": "Part two: the American towns named after this land. It's on my profile.",
+   "say": "Part two, American towns, is on my profile.",
    "screen": "*Part 2* on my profile"
   },
   {
@@ -241,6 +240,13 @@
     "alpha": 1.0
    },
    {
+    "at": "L10",
+    "until": "L11",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.6
+   },
+   {
     "at": "L12",
     "until": "END",
     "code": "ISR",
@@ -325,7 +331,7 @@
    },
    {
     "at": "L2+0.6",
-    "until": "L3:mount-0.4",
+    "until": "L2:plan",
     "lon": -73.95,
     "lat": 40.79,
     "label": "Manhattan",
@@ -333,7 +339,7 @@
    },
    {
     "at": "L3:mount+0.9",
-    "until": "L4-0.3",
+    "until": "L3:torah-0.4",
     "lon": 33.975,
     "lat": 28.539,
     "label": "Mount Sinai, Egypt",
@@ -356,7 +362,7 @@
     "color": "yellow"
    },
    {
-    "at": "L6:zion#2+0.7",
+    "at": "L6:zion#2+0.6",
     "until": "L7:tomb-0.6",
     "lon": 35.229,
     "lat": 31.772,
@@ -381,14 +387,14 @@
    },
    {
     "at": "L9+0.9",
-    "until": "L10",
+    "until": "L9:outside-0.1",
     "lon": 35.2245,
     "lat": 31.7716,
     "label": "Jerusalem, 1860",
     "color": "yellow"
    },
    {
-    "at": "L10+1.4",
+    "at": "L10+0.3",
     "until": "L12",
     "lon": 33.975,
     "lat": 28.539,
@@ -396,7 +402,7 @@
     "color": "yellow"
    },
    {
-    "at": "L10+1.6",
+    "at": "L10+0.5",
     "until": "L12",
     "lon": 35.229,
     "lat": 31.772,
@@ -404,7 +410,7 @@
     "color": "yellow"
    },
    {
-    "at": "L10+1.8",
+    "at": "L10+0.7",
     "until": "L12",
     "lon": 35.531,
     "lat": 32.789,
@@ -422,28 +428,33 @@
     "size": 52
    }
   ],
-  "big": [
-   {
-    "at": "L10",
-    "until": "L10:every-0.1",
-    "value": 4,
-    "from": 0,
-    "sub": "hospitals with Jewish roots"
-   }
-  ],
   "photos": [
    {
-    "file": "photos/bB_tc_nyc.jpg",
+    "file": "templates/photos/israel_names/bB_tc_nyc.jpg",
     "at": "L1+0.2",
     "until": "L2-0.1",
     "credit": "Oleg Yunakov, CC BY-SA 4.0",
     "dim": 0.35
    },
    {
-    "file": "photos/fD_sinai.jpg",
-    "at": "L3:torah-0.3",
+    "file": "templates/photos/israel_names/nyh_mtsinai.jpg",
+    "at": "L2:plan",
+    "until": "L3:mount-0.4",
+    "credit": "Eden, Janine and Jim, CC BY 2.0",
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/israel_names/fD_sinai.jpg",
+    "at": "L3:torah-0.4",
     "until": "L4-0.1",
     "credit": "Grand Parc Bordeaux, CC BY 2.0",
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/israel_names/nyh_windmill.jpg",
+    "at": "L9:outside-0.1",
+    "until": "L10-0.05",
+    "credit": "Ralf Roletschek, GFDL 1.2",
     "dim": 0.3
    }
   ],
@@ -451,19 +462,19 @@
  },
  "sources": [
   {
-   "label": "MOUNT SINAI HEALTH SYSTEM · HISTORY",
+   "label": "MOUNT SINAI HEALTH SYSTEM",
    "year": 1852,
    "at": "L2",
    "until": "L4"
   },
   {
-   "label": "MOUNT SINAI BETH ISRAEL · ARCHIVES",
+   "label": "MOUNT SINAI BETH ISRAEL ARCHIVES",
    "year": 1890,
    "at": "L4",
    "until": "L6"
   },
   {
-   "label": "MAIMONIDES MEDICAL CENTER · HISTORY",
+   "label": "MAIMONIDES MEDICAL CENTER",
    "year": 1947,
    "at": "L6",
    "until": "L8"
@@ -477,15 +488,15 @@
  ],
  "cover": {
   "style": "v2",
-  "photo": "photos/fD_sinai.jpg",
+  "photo": "templates/photos/israel_names/nyh_mtsinai.jpg",
   "focus": [
    0.5,
-   0.42
+   0.4
   ],
   "line1": "4 New York hospitals",
   "line2": "ONE MAP",
   "sub": "PART 1 OF 3 · NAMED AFTER ISRAEL",
-  "credit": "Mount Sinai (Jebel Musa). Grand Parc Bordeaux, CC BY 2.0"
+  "credit": "Mount Sinai Hospital, Manhattan. Eden, Janine and Jim, CC BY 2.0"
  },
  "hashtags": [
   "#Israel",
