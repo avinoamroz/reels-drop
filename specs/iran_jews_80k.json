@@ -319,29 +319,43 @@
     "draw": 0.6
    }
   ],
-  "counter": {
-   "label": "Jews in Iran",
-   "at": "L1",
-   "until": "L11e",
-   "steps": [
-    {
-     "at": "L1:iran",
-     "value": 80000,
-     "src": "1979, before the revolution"
-    },
-    {
-     "at": "L8:leave",
-     "value": 20000,
-     "text": "under 20,000",
-     "src": "after the revolution"
-    },
-    {
-     "at": "L10",
-     "value": 9826,
-     "src": "Iran census, 2016"
-    }
-   ]
-  },
+  "counter": [
+   {
+    "label": "Jews in Iran",
+    "at": "L1",
+    "until": "L2e",
+    "steps": [
+     {
+      "at": "L1:iran",
+      "value": 80000,
+      "src": "1979, before the revolution"
+     }
+    ]
+   },
+   {
+    "label": "Jews in Iran",
+    "at": "L7",
+    "until": "L11e",
+    "steps": [
+     {
+      "at": "L7",
+      "value": 80000,
+      "src": "1979"
+     },
+     {
+      "at": "L8:leave",
+      "value": 20000,
+      "text": "under 20,000",
+      "src": "after the revolution"
+     },
+     {
+      "at": "L10",
+      "value": 9826,
+      "src": "Iran census, 2016"
+     }
+    ]
+   }
+  ],
   "photos": [
    {
     "file": "templates/photos/niche5/ur_cyrus.jpg",
