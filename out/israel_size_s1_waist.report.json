@@ -1,0 +1,97 @@
+{
+ "id": "israel_size_s1_waist",
+ "account": "noamroz__",
+ "template": "size_story",
+ "hook": "Israel's narrowest point: *15* km",
+ "duration": 11.6,
+ "audio": {
+  "lufs": -15.9,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/israel_size_s1_waist.mp4",
+  "cover": "covers/israel_size_s1_waist_cover.jpg",
+  "preview": "previews/israel_size_s1_waist_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_size_s1_waist_0.jpg",
+  "1": "out/frames/israel_size_s1_waist_1.jpg",
+  "3": "out/frames/israel_size_s1_waist_3.jpg",
+  "last": "out/frames/israel_size_s1_waist_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "BICOM: Israel's narrowest width about 15 km (9 mi)",
+   "year": 2026,
+   "at": "L0e+0.5",
+   "until": "L2:lay+0.3"
+  },
+  {
+   "label": "WorldAtlas: Manhattan 13.4 mi (21.6 km) long",
+   "year": 2026,
+   "at": "L2:lay+0.9"
+  }
+ ],
+ "transcript": {
+  "score": 0.964,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Israel at its narrowest? Just fifteen kilometres.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "From the Green Line to the sea.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now lay that same line on Manhattan.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It runs out before the island does.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Israel at its narrowest? Just 15 kilometers. From the green line to the sea. Now lay that same line on Manhattan. It runs out before the island does.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/israel_size_s1_waist.layout.json",
+  "igmask": "previews/israel_size_s1_waist_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 11.61,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "story": true,
+ "lint_warnings": [],
+ "render_s": 27.7,
+ "pron_gate": {
+  "result": "pass",
+  "n": 5,
+  "failed": [],
+  "unknown": [
+   "green",
+   "island",
+   "line",
+   "manhattan"
+  ],
+  "sheet": "out/israel_size_s1_waist.pron.mp3",
+  "vocalised": []
+ }
+}
