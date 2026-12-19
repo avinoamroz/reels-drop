@@ -1,0 +1,439 @@
+{
+ "id": "iran_jews_80k",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*80,000* Jews.|Where did they go?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.04,
+  "gap": 0.06,
+  "maxpause": 0.15,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Eighty thousand": "80,000",
+  "eighty thousand": "80,000",
+  "nineteen seventy-nine": "1979",
+  "twenty sixteen": "2016",
+  "two thousand five hundred": "2,500",
+  "Nine thousand, eight hundred and twenty-six": "9,826",
+  "forty years": "40 years"
+ },
+ "lines": [
+  {
+   "say": "Eighty thousand Jews. Where did they go?",
+   "gap": 0.1
+  },
+  {
+   "say": "Iran, nineteen seventy-nine. One of the oldest Jewish communities on earth.",
+   "screen": "Iran, *1979:* about *80,000* Jews"
+  },
+  {
+   "say": "How old? Take a guess.",
+   "screen": "How old?"
+  },
+  {
+   "say": "Over two thousand five hundred years. Persia's King Cyrus let the Jews of Babylon go home, and the Bible calls him anointed.",
+   "screen": "*2,500+* years. King Cyrus"
+  },
+  {
+   "say": "The Purim story is set in Shushan, in today's Iran. Iran still has a shrine to Esther and Mordechai, in Hamadan.",
+   "screen": "Purim happens in *Iran*"
+  },
+  {
+   "say": "So what emptied it? One day in May. And almost nobody talks about it.",
+   "screen": "*One day* in May"
+  },
+  {
+   "say": "February, nineteen seventy-nine. The Islamic Revolution.",
+   "screen": "*1979:* the Islamic Revolution"
+  },
+  {
+   "say": "Three months later, the new regime shoots Habib Elghanian, head of the Tehran Jewish Society. The charge: contacts with Israel.",
+   "screen": "*9 May 1979:* Habib Elghanian executed"
+  },
+  {
+   "say": "After that, three in four leave. To Los Angeles, to Israel, to Europe.",
+   "screen": "*3 in 4* leave"
+  },
+  {
+   "say": "So how many are left? Iran's own census, twenty sixteen.",
+   "screen": "How many are *left?*"
+  },
+  {
+   "say": "Nine thousand, eight hundred and twenty-six.",
+   "screen": "Iran census *2016:* *9,826*"
+  },
+  {
+   "say": "From eighty thousand, in under forty years.",
+   "screen": "From *80,000.* In under 40 years."
+  },
+  {
+   "say": "Is your family one of them? Tell me where they came from.",
+   "screen": "Is your family one of them?"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "Eighty thousand Jews. Where did they go?",
+   "screen": "*80,000* Jews. Where did they go?"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "hook_y": 1000,
+  "cam0": [
+   51.0,
+   32.5,
+   22.0
+  ],
+  "brand": {
+   "text": "Israel Facts · Noam Roz",
+   "show": [
+    [
+     "L1",
+     "L2"
+    ]
+   ]
+  },
+  "cams": [
+   {
+    "at": 0.05,
+    "view": [
+     51.0,
+     32.5,
+     20.0,
+     760
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L3-0.2",
+    "view": [
+     43.0,
+     32.5,
+     22.0,
+     760
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     49.0,
+     33.5,
+     8.0,
+     760
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6-0.2",
+    "view": [
+     51.4,
+     35.7,
+     6.0,
+     760
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L8-0.2",
+    "view": [
+     -20.0,
+     35.0,
+     190.0,
+     760
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     53.0,
+     32.5,
+     20.0,
+     760
+    ],
+    "dur": 1.3
+   }
+  ],
+  "highlight": [
+   {
+    "at": -0.5,
+    "until": "END",
+    "code": "IRN",
+    "flag": "IR",
+    "alpha": 0.85
+   },
+   {
+    "at": "L8:israel",
+    "until": "L8e",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.9
+   }
+  ],
+  "names": [
+   {
+    "at": "L1",
+    "until": "L2e",
+    "text": "Iran",
+    "lon": 54.5,
+    "lat": 31.0,
+    "size": 52
+   },
+   {
+    "at": "L1",
+    "until": "L2e",
+    "text": "Iraq",
+    "lon": 43.5,
+    "lat": 33.0,
+    "size": 44
+   },
+   {
+    "at": "L3+0.5",
+    "until": "L3e",
+    "text": "Babylon",
+    "lon": 44.42,
+    "lat": 32.54,
+    "size": 44,
+    "dy": 50
+   },
+   {
+    "at": "L3+0.5",
+    "until": "L3e",
+    "text": "Jerusalem",
+    "lon": 35.23,
+    "lat": 31.78,
+    "size": 44,
+    "dy": 50
+   }
+  ],
+  "pins": [
+   {
+    "at": "L4:shushan",
+    "until": "L4e",
+    "lon": 48.25,
+    "lat": 32.19,
+    "label": "Shushan (Susa)",
+    "color": "yellow"
+   },
+   {
+    "at": "L4:hamadan",
+    "until": "L4e",
+    "lon": 48.51,
+    "lat": 34.8,
+    "label": "Hamadan",
+    "color": "yellow"
+   },
+   {
+    "at": "L6",
+    "until": "L7e",
+    "lon": 51.39,
+    "lat": 35.69,
+    "label": "Tehran",
+    "color": "yellow"
+   }
+  ],
+  "routes": [
+   {
+    "at": "L3:go",
+    "until": "L3e",
+    "path": [
+     [
+      44.42,
+      32.54
+     ],
+     [
+      38.5,
+      34.5
+     ],
+     [
+      35.23,
+      31.78
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L8:angeles",
+    "until": "L8e",
+    "path": [
+     [
+      51.39,
+      35.69
+     ],
+     [
+      10.0,
+      52.0
+     ],
+     [
+      -60.0,
+      50.0
+     ],
+     [
+      -118.24,
+      34.05
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L8:israel",
+    "until": "L8e",
+    "path": [
+     [
+      51.39,
+      35.69
+     ],
+     [
+      34.8,
+      32.08
+     ]
+    ],
+    "kind": "flow",
+    "draw": 0.6
+   },
+   {
+    "at": "L8:europe",
+    "until": "L8e",
+    "path": [
+     [
+      51.39,
+      35.69
+     ],
+     [
+      16.37,
+      48.21
+     ]
+    ],
+    "kind": "flow",
+    "draw": 0.6
+   }
+  ],
+  "counter": {
+   "label": "Jews in Iran",
+   "at": "L1",
+   "until": "L11e",
+   "steps": [
+    {
+     "at": "L1:iran",
+     "value": 80000,
+     "src": "1979, before the revolution"
+    },
+    {
+     "at": "L8:leave",
+     "value": 20000,
+     "text": "under 20,000",
+     "src": "after the revolution"
+    },
+    {
+     "at": "L10",
+     "value": 9826,
+     "src": "Iran census, 2016"
+    }
+   ]
+  },
+  "photos": [
+   {
+    "file": "templates/photos/niche5/ur_cyrus.jpg",
+    "at": "L3:cyrus",
+    "until": "L3:anointed+0.4",
+    "credit": "Cyrus Cylinder, British Museum: Mike Peel, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/niche5/bh_esther.jpg",
+    "at": "L4:shrine",
+    "until": "L4e",
+    "credit": "Tomb of Esther and Mordechai, Hamadan: yuen yan, CC BY-SA 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.35
+   },
+   {
+    "file": "templates/photos/niche5/tsi_azadi.jpg",
+    "at": "L6:revolution",
+    "until": "L6e",
+    "credit": "Azadi Tower, Tehran: Asadi, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.35
+   }
+  ],
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Jewish Virtual Library",
+   "year": 2026,
+   "at": "L1",
+   "until": "L3"
+  },
+  {
+   "label": "Cyrus Cylinder · Isaiah 45:1 · Book of Esther",
+   "year": 2026,
+   "at": "L3",
+   "until": "L5"
+  },
+  {
+   "label": "JTA archive · Jewish Virtual Library",
+   "year": 1979,
+   "at": "L6",
+   "until": "L9"
+  },
+  {
+   "label": "Statistical Centre of Iran, census",
+   "year": 2016,
+   "at": "L9",
+   "until": "L12"
+  }
+ ],
+ "caption_en": "The number at the end comes from Iran's own census.\n\nOn the eve of the 1979 revolution about 80,000 Jews lived in Iran, one of the oldest Jewish communities on earth. Where did they go?\n\n1. They were not newcomers. In 538 BCE Persia's King Cyrus let the Jews of Babylon go home; Isaiah 45:1 calls him \"anointed\".\n2. The Purim story is set in Shushan, and Iran still has a shrine to Esther and Mordechai in Hamadan.\n\nBtw, I take one story about Israel and the Jews at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. February 1979: the Islamic Revolution. On 9 May 1979 the new regime executed Habib Elghanian, president of the Tehran Jewish Society, accused of contacts with Israel. After that, about three in four left: to Los Angeles, Israel and Europe.\n4. Iran's 2016 census: 9,826 Jews. From 80,000, in under 40 years.\n\nIs your family one of them? Tell me where they came from.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "ערב המהפכה ב-1979 חיו באיראן כ-80,000 יהודים, אחת הקהילות היהודיות העתיקות בעולם, עם שורשים של יותר מ-2,500 שנה (כורש, מגילת אסתר בשושן). ב-9 במאי 1979 המשטר החדש הוציא להורג את חביב אלקניאן, יושב ראש האגודה היהודית בטהרן, באשמת קשרים עם ישראל. אחרי זה כשלושה מכל ארבעה עזבו: ללוס אנג'לס, לישראל ולאירופה. מפקד האוכלוסין של איראן ב-2016: 9,826 יהודים.\n\nגם המשפחה שלכם משם? ספרו לי מאיפה.",
+ "hashtags": [
+  "#Iran",
+  "#PersianJews",
+  "#Israel"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/niche5/bh_esther.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "80,000 Jews in Iran",
+  "line2": "WHERE DID THEY GO?",
+  "sub": "CYRUS · 1979 · 2016 CENSUS",
+  "credit": "Tomb of Esther and Mordechai, Hamadan. yuen yan, CC BY-SA 2.0"
+ }
+}

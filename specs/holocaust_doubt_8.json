@@ -1,0 +1,385 @@
+{
+ "id": "holocaust_doubt_8",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*1 in 4* doubt|the Holocaust.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.03,
+  "gap": 0.06,
+  "maxpause": 0.15,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "One in four": "1 in 4",
+  "one in four": "1 in 4",
+  "Eight countries": "8 countries",
+  "a thousand": "1,000",
+  "six million": "6 million",
+  "Six million": "6 million",
+  "sixteen percent": "16%",
+  "seventeen": "17",
+  "nineteen": "19",
+  "twenty-three": "23",
+  "Twenty-four percent": "24%",
+  "Forty-six percent": "46%",
+  "three point two million": "3.2 million"
+ },
+ "lines": [
+  {
+   "say": "One in four doubt the Holocaust.",
+   "gap": 0.1
+  },
+  {
+   "say": "Eight countries, a thousand adults each. Did it happen, and were six million Jews really murdered?",
+   "screen": "*8* countries. *1,000* adults each."
+  },
+  {
+   "say": "Start with the best score. Guess which country.",
+   "screen": "The best score?"
+  },
+  {
+   "say": "The United States: sixteen percent doubt it. The UK, seventeen."
+  },
+  {
+   "say": "Hungary, nineteen. Poland and Romania, twenty-three."
+  },
+  {
+   "say": "Now Germany. The country that did it. Twenty-four percent.",
+   "screen": "*Germany:* 24%"
+  },
+  {
+   "say": "And the worst? Two countries tie.",
+   "screen": "And the *worst?*"
+  },
+  {
+   "say": "Austria and France. One in four."
+  },
+  {
+   "say": "And in France it gets worse. Forty-six percent of young adults had never heard of the Holocaust, or weren't sure.",
+   "screen": "France, 18 to 29: *46%* never heard, or unsure"
+  },
+  {
+   "say": "So where do they hear about it instead? Their feed. One denial reel on Instagram: three point two million views.",
+   "screen": "One denial reel: *3.2 million* views"
+  },
+  {
+   "say": "So here's the number to remember. Six million.",
+   "screen": "*6,000,000*"
+  },
+  {
+   "say": "Send this to someone who has never heard it.",
+   "screen": "Send this to someone who *never heard it*"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "One in four doubt the Holocaust.",
+   "screen": "*1 in 4* doubt the Holocaust"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "hook_y": 1000,
+  "cam0": [
+   -20.0,
+   45.0,
+   120.0
+  ],
+  "brand": {
+   "text": "Israel Facts · Noam Roz",
+   "show": [
+    [
+     "L1",
+     "L2"
+    ]
+   ]
+  },
+  "cams": [
+   {
+    "at": 0.05,
+    "view": [
+     -20.0,
+     45.0,
+     110.0,
+     800
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L3-0.2",
+    "view": [
+     -40.0,
+     45.0,
+     110.0,
+     800
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.2",
+    "view": [
+     18.0,
+     49.0,
+     30.0,
+     800
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L7-0.2",
+    "view": [
+     8.0,
+     47.5,
+     22.0,
+     800
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     -20.0,
+     45.0,
+     110.0,
+     800
+    ],
+    "dur": 1.3
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L3:sixteen",
+    "until": "L8e",
+    "code": "USA",
+    "flag": "US",
+    "alpha": 0.95
+   },
+   {
+    "at": "L3:seventeen",
+    "until": "L8e",
+    "code": "GBR",
+    "flag": "GB",
+    "alpha": 0.95
+   },
+   {
+    "at": "L4:nineteen",
+    "until": "L8e",
+    "code": "HUN",
+    "flag": "HU",
+    "alpha": 0.95
+   },
+   {
+    "at": "L4:poland",
+    "until": "L8e",
+    "code": "POL",
+    "flag": "PL",
+    "alpha": 0.95
+   },
+   {
+    "at": "L4:romania",
+    "until": "L8e",
+    "code": "ROU",
+    "flag": "RO",
+    "alpha": 0.95
+   },
+   {
+    "at": "L5:percent",
+    "until": "L8e",
+    "code": "DEU",
+    "flag": "DE",
+    "alpha": 0.95
+   },
+   {
+    "at": "L7:four",
+    "until": "L8e",
+    "code": "AUT",
+    "flag": "AT",
+    "alpha": 0.95
+   },
+   {
+    "at": "L7:four",
+    "until": "L8e",
+    "code": "FRA",
+    "flag": "FR",
+    "alpha": 0.95
+   }
+  ],
+  "bars": [
+   {
+    "at": "L3",
+    "until": "L8-0.15",
+    "title": "Doubt it happened, or doubt 6 million",
+    "vmax": 30,
+    "rows": [
+     {
+      "label": "United States",
+      "flag": "US",
+      "value": 16,
+      "txt": "16%",
+      "at": "L3:sixteen",
+      "hl": false
+     },
+     {
+      "label": "United Kingdom",
+      "flag": "GB",
+      "value": 17,
+      "txt": "17%",
+      "at": "L3:seventeen",
+      "hl": false
+     },
+     {
+      "label": "Hungary",
+      "flag": "HU",
+      "value": 19,
+      "txt": "19%",
+      "at": "L4:nineteen",
+      "hl": false
+     },
+     {
+      "label": "Poland",
+      "flag": "PL",
+      "value": 23,
+      "txt": "23%",
+      "at": "L4:poland",
+      "hl": false
+     },
+     {
+      "label": "Romania",
+      "flag": "RO",
+      "value": 23,
+      "txt": "23%",
+      "at": "L4:romania",
+      "hl": false
+     },
+     {
+      "label": "Germany",
+      "flag": "DE",
+      "value": 24,
+      "txt": "24%",
+      "at": "L5:percent",
+      "hl": false
+     },
+     {
+      "label": "Austria",
+      "flag": "AT",
+      "value": 25,
+      "txt": "25%",
+      "at": "L7:four",
+      "hl": true
+     },
+     {
+      "label": "France",
+      "flag": "FR",
+      "value": 25,
+      "txt": "25%",
+      "at": "L7:four",
+      "hl": true
+     }
+    ]
+   }
+  ],
+  "big": [
+   {
+    "at": "L10:six",
+    "until": "L10e",
+    "value": 6000000,
+    "from": 1,
+    "sub": "Jews murdered in the Holocaust"
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/niche5/ec3_westerbork.jpg",
+    "at": "L1:murdered",
+    "until": "L1e",
+    "credit": "Westerbork, deportation train to Auschwitz, 1944: Rudolf Breslauer, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3,
+    "gray": true
+   },
+   {
+    "file": "templates/photos/niche5/nt_auschwitz2.jpg",
+    "at": "L5:did",
+    "until": "L5e",
+    "credit": "Birkenau gate: Michel Zacharz, CC BY-SA 2.5",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/niche5/sm_vienna.jpg",
+    "at": "L8",
+    "until": "L8:worse",
+    "credit": "Stadttempel, Vienna: Dnalor 01, CC BY-SA 3.0 AT",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.3
+   }
+  ],
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Claims Conference, 8-country survey",
+   "year": 2025,
+   "at": "L1",
+   "until": "L9"
+  },
+  {
+   "label": "Fortune, Instagram reels report",
+   "year": 2025,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "Yad Vashem · Claims Conference",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "caption_en": "Germany is not last.\n\nThe Claims Conference asked 1,000 adults in each of 8 countries whether the Holocaust happened and whether 6 million Jews were really murdered. Share who doubted it:\n\n1. United States 16%, United Kingdom 17%, Hungary 19%.\n2. Poland 23%, Romania 23%, Germany 24%.\n\nBtw, I take one claim about Jews and Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Austria and France: 25%. One in four.\n4. In France, 46% of 18 to 29 year olds had not heard of the Holocaust or were unsure. Fortune found one Holocaust denial reel on Instagram with 3.2 million views.\n\nThe number to remember: 6 million.\n\nSend this to someone who has never heard it.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "ועידת התביעות שאלה 1,000 מבוגרים בכל אחת מ-8 מדינות אם השואה קרתה ואם באמת נרצחו 6 מיליון יהודים. שיעור המטילים ספק: ארה\"ב 16%, בריטניה 17%, הונגריה 19%, פולין ורומניה 23%, גרמניה 24%, אוסטריה וצרפת 25%. בצרפת 46% מבני 18 עד 29 לא שמעו על השואה או לא היו בטוחים. המספר שצריך לזכור: 6 מיליון.\n\nשלחו את זה למי שעוד לא שמע.",
+ "hashtags": [
+  "#Holocaust",
+  "#NeverAgain",
+  "#History"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/niche5/nt_auschwitz2.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "8 countries. 1 question.",
+  "line2": "WHO DOUBTS IT?",
+  "sub": "CLAIMS CONFERENCE · 8,000 ADULTS · 2025",
+  "credit": "Birkenau gate: Michel Zacharz, CC BY-SA 2.5"
+ }
+}
