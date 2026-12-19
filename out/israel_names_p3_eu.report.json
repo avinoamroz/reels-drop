@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*5* European towns|rebuilt *Jerusalem.*",
- "duration": 53.0,
+ "duration": 51.7,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -1.7
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/israel_names_p3_eu.mp4",
@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.978,
+  "score": 0.986,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -94,8 +94,8 @@
     "flag": "ok"
    },
    {
-    "line": "Near Moscow, sixteen fifty-six: New Jerusalem. A local river plays the Jordan.",
-    "score": 0.923,
+    "line": "Near Moscow, sixteen fifty-six. A patriarch builds New Jerusalem, around a copy of the Holy Sepulchre.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -134,7 +134,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Five European towns rebuilt Jerusalem. Bologna. Fifth century. A bishop copies the Holy Sepulchre of Jerusalem. Locals call it Holy Jerusalem. Bruges. A family takes notes in Jerusalem and builds a copy at home. Eastern Germany. A pilgrim back from the Holy Land copies it for 23 years. The Italian Alps. A friar builds a new Jerusalem on a mountain. Near Moscow, 1656. New Jerusalem. A local river plays the Jordans. And London, 1413. King Henry IV plans a trip to the Holy Land. A prophecy says he'll die in Jerusalem. He collapses in Westminster Abbey, wakes up, and asks where he is. The answer, the Jerusalem Chamber. He dies there. Over 1500 years of copies. The original never moved. Which copy have you seen? If you love Israeli facts, follow Noam Rose for more. So, five European towns rebuilt Jerusalem.",
+  "heard": "Five European towns rebuilt Jerusalem. Bologna, fifth century. A bishop copies the Holy Sepulchre of Jerusalem. Locals call it Holy Jerusalem. It's Bruges. A family takes notes in Jerusalem and builds a copy at home. Eastern Germany. A pilgrim back from the Holy Land copies it for 23 years. The Italian Alps. A friar builds a new Jerusalem on a mountain near Moscow, 1656. A patriarch builds new Jerusalem around a copy of the Holy Sepulchre. And London, 1413. King Henry IV plans a trip to the Holy Land. A prophecy says he'll die in Jerusalem. He collapses in Westminster Abbey, wakes up, and asks where he is. The answer, the Jerusalem Chamber. He dies there. Over 1500 years of copies. The original never moved. Which copy have you seen? If you love Israeli facts, follow Noam Rose for more. So five European towns rebuilt Jerusalem.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -143,28 +143,26 @@
   "enforced": true,
   "violations": [],
   "warnings": [
-   "map label \"Bruges\" kept off screen at t 11.00 to 11.75 s (its y 466 to 500 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Görlitz\" kept off screen at t 15.50 to 16.25 s (its y 450 to 555 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Istra\" kept off screen at t 24.50 to 25.25 s (its y 326 to 552 is outside the main visual zone 540 to 1260): move the camera or the label"
+   "map label \"Bruges\" kept off screen at t 11.50 to 12.00 s (its y 442 to 500 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Görlitz\" kept off screen at t 15.75 to 16.25 s (its y 444 to 501 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Istra\" kept off screen at t 24.00 to 24.75 s (its y 339 to 454 is outside the main visual zone 540 to 1260): move the camera or the label"
   ],
   "file": "out/israel_names_p3_eu.layout.json",
   "igmask": "previews/israel_names_p3_eu_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 52.99,
+ "body_s": 51.7,
  "opener": null,
  "mix": {
   "lufs": -16.2,
-  "true_peak": -1.7
+  "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 171.9,
+ "render_s": 164.0,
  "pron_gate": {
-  "result": "fail",
-  "n": 33,
-  "failed": [
-   "Jordan (missing /r/)"
-  ],
+  "result": "pass",
+  "n": 34,
+  "failed": [],
   "unknown": [
    "abbey",
    "alps",
