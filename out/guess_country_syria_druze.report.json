@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "scorecard_panel",
  "hook": "Over *1,700* killed.|Guess the *country.*",
- "duration": 44.7,
+ "duration": 47.07,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -2.1
+  "true_peak": -1.8
  },
  "outputs": {
   "mp4": "out/guess_country_syria_druze.mp4",
@@ -26,20 +26,7 @@
   "#Druze",
   "#Syria"
  ],
- "sources": [
-  {
-   "label": "UN Commission of Inquiry on Syria",
-   "year": 2026,
-   "at": "L1",
-   "until": "L9"
-  },
-  {
-   "label": "IDF, Government of Israel, Knesset records",
-   "year": 2022,
-   "at": "L10",
-   "until": "L13"
-  }
- ],
+ "sources": [],
  "transcript": {
   "score": 0.991,
   "model": "faster-whisper small.en",
@@ -115,33 +102,28 @@
     "flag": "ok"
    }
   ],
-  "heard": "Over 1700 killed. Guess the country. A religious minority lives in its own province in the south. One July, government forces moved in. Men were separated from women and children and executed. Then armed tribes joined the attacks. Nearly 200,000 people fled their homes. A UN inquiry says some acts may be crimes against humanity. So, which country is it? This country is Syria. Suida, July 2025. The minority, the Druze. Now Druze citizens of Israel. A Druze officer rose to Major General in the Israeli army. Druze ministers have served in Israel's government. And Druze lawmakers have served in the Knesset for decades. If you love Israeli facts, follow Noam Rose for more. So guess the country!",
+  "heard": "Over 1700 killed. Guess the country. A religious minority lives in its own province in the south. One July, government forces moved in. Men were separated from women and children and executed. Then armed tribes joined the attacks. Nearly 200,000 people fled their homes. A UN inquiry says some acts may be crimes against humanity. So, which country is it? This country is Syria. Swaita, July 2025. The minority, the Druze. Now Druze citizens of Israel. A Druze officer rose to Major General in the Israeli army. Druze ministers have served in Israel's government. And Druze lawmakers have served in the Knesset for decades. If you love Israeli facts, follow Noam Rose for more. So guess the country!",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OUTSIDE t 0.00 to 44.50 s: brand \"ISRAEL FACTS · NOAM ROZ · GUESS THE COUNTRY 2026\" (box x -50 to 1030, y 262 to 290) crosses the left edge 60, right edge 920, IG buttons",
-   "OUTSIDE t 17.50 to 20.50 s: hebrew \"ועדת חקירה של האו\"ם: חלק מהמעשים עשויים להיות פשעים נגד האנושות.\" (box x -98 to 1076, y 1455 to 1490) crosses the left edge 60, right edge 920, IG buttons",
-   "OUTSIDE t 22.50 to 28.00 s: hebrew \"המדינה הזאת היא סוריה. סווידא, יולי 2025. המיעוט: הדרוזים.\" (box x 14 to 966, y 1456 to 1489) crosses the left edge 60, right edge 920, IG buttons",
-   "OUTSIDE t 33.50 to 36.00 s: fact source \"GOVERNMENT OF ISRAEL · 2017, 2021\" (box x 265 to 1007, y 455 to 483) crosses the right edge 920, IG buttons",
-   "OVERLAP t 39.75 s: row label \"Druze general\" overlaps end card \"Like Israel facts?\"",
-   "OVERLAP t 39.75 s: row label \"Druze minister\" overlaps end card \"Follow @noamroz__\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/guess_country_syria_druze.layout.json",
   "igmask": "previews/guess_country_syria_druze_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 44.69,
+ "body_s": 47.06,
  "mix": {
   "lufs": -16.0,
-  "true_peak": -2.1
+  "true_peak": -1.8
  },
- "lint_warnings": [],
- "render_s": 196.6,
+ "lint_warnings": [
+  "no sources"
+ ],
+ "render_s": 199.6,
  "pron_gate": {
   "result": "pass",
   "n": 16,
