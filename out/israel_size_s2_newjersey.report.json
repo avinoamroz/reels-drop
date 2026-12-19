@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "size_story",
  "hook": "*22,072* km²: about New Jersey",
- "duration": 11.7,
+ "duration": 12.1,
  "audio": {
-  "lufs": -16.1,
+  "lufs": -16.0,
   "true_peak": -2.2
  },
  "outputs": {
@@ -48,7 +48,7 @@
   }
  ],
  "transcript": {
-  "score": 0.944,
+  "score": 1.0,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -57,9 +57,9 @@
     "flag": "ok"
    },
    {
-    "line": "Or Wales.",
-    "score": 0.5,
-    "flag": "MISS"
+    "line": "Or the size of Wales.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "Or Slovenia.",
@@ -72,7 +72,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Israel is about the size of New Jersey. Four whales. Or Slovenia. Same outline. True size. Every time.",
+  "heard": "Israel is about the size of New Jersey or the size of Wales or Slovenia. Same outline, true size, every time.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -85,14 +85,14 @@
   "igmask": "previews/israel_size_s2_newjersey_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 11.7,
+ "body_s": 12.1,
  "mix": {
-  "lufs": -16.1,
+  "lufs": -16.0,
   "true_peak": -2.2
  },
  "story": true,
  "lint_warnings": [],
- "render_s": 42.9,
+ "render_s": 31.0,
  "pron_gate": {
   "result": "pass",
   "n": 4,
