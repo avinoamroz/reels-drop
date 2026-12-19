@@ -1,0 +1,109 @@
+{
+ "id": "israel_size_s2_newjersey",
+ "account": "noamroz__",
+ "template": "size_story",
+ "hook": "*22,072* km²: about New Jersey",
+ "duration": 11.7,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/israel_size_s2_newjersey.mp4",
+  "cover": "covers/israel_size_s2_newjersey_cover.jpg",
+  "preview": "previews/israel_size_s2_newjersey_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_size_s2_newjersey_0.jpg",
+  "1": "out/frames/israel_size_s2_newjersey_1.jpg",
+  "3": "out/frames/israel_size_s2_newjersey_3.jpg",
+  "last": "out/frames/israel_size_s2_newjersey_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Israel CBS: 22,072 km², incl. Golan Heights and East Jerusalem",
+   "year": 2023,
+   "at": 0,
+   "until": "L0e+0.4"
+  },
+  {
+   "label": "US Census Bureau: New Jersey total area 22,591 km²",
+   "year": 2010,
+   "at": "L0e+0.4",
+   "until": "L1+0.25"
+  },
+  {
+   "label": "ONS Standard Area Measurements: Wales",
+   "year": 2024,
+   "at": "L1+1.1",
+   "until": "L2+0.2"
+  },
+  {
+   "label": "Government of Slovenia: 20,271 km²",
+   "year": 2026,
+   "at": "L2+0.7"
+  }
+ ],
+ "transcript": {
+  "score": 0.944,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Israel is about the size of New Jersey.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Or Wales.",
+    "score": 0.5,
+    "flag": "MISS"
+   },
+   {
+    "line": "Or Slovenia.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Same outline. True size. Every time.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Israel is about the size of New Jersey. Four whales. Or Slovenia. Same outline. True size. Every time.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/israel_size_s2_newjersey.layout.json",
+  "igmask": "previews/israel_size_s2_newjersey_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 11.7,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.2
+ },
+ "story": true,
+ "lint_warnings": [],
+ "render_s": 42.9,
+ "pron_gate": {
+  "result": "pass",
+  "n": 4,
+  "failed": [],
+  "unknown": [
+   "jersey",
+   "new",
+   "slovenia",
+   "wales"
+  ],
+  "sheet": "out/israel_size_s2_newjersey.pron.mp3",
+  "vocalised": []
+ }
+}
