@@ -22,7 +22,7 @@
   "Eighteen ninety": "1890",
   "Forty Orthodox": "40 Orthodox",
   "nineteen twenty": "1920",
-  "nineteen forty-seven": "1947",
+  "Nineteen forty-seven": "1947",
   "eighteen eighty-four": "1884",
   "a hundred": "100",
   "Four hospitals": "4 hospitals",
@@ -59,12 +59,12 @@
    "screen": "*#3* Israel Zion Hospital"
   },
   {
-   "say": "In nineteen forty-seven, it becomes Maimonides, after the rabbi and doctor whose tomb is in Tiberias.",
+   "say": "Nineteen forty-seven: it becomes Maimonides. The rabbi and doctor whose tomb is in Tiberias.",
    "screen": "Today: *Maimonides*"
   },
   {
-   "say": "The Bronx, eighteen eighty-four. Synagogues honor Moses Montefiore. He's turning a hundred.",
-   "screen": "*#4* Montefiore"
+   "say": "The Bronx, eighteen eighty-four. Synagogues honor Moses Montefiore's birthday.",
+   "screen": "*#4* Montefiore, *1884*"
   },
   {
    "say": "He built the first Jewish neighborhood outside Jerusalem's Old City walls.",
@@ -167,8 +167,8 @@
    {
     "at": "L7:tomb-0.4",
     "view": [
-     35.45,
-     32.55,
+     35.5,
+     32.82,
      2.4,
      880
     ],
@@ -198,8 +198,8 @@
     "at": "L10",
     "view": [
      34.9,
-     30.9,
-     8.0,
+     30.75,
+     11.0,
      900
     ],
     "dur": 1.2
@@ -417,7 +417,16 @@
     "dim": 0.3
    }
   ],
-  "tail": 0.35
+  "tail": 0.35,
+  "big": [
+   {
+    "at": "L10",
+    "until": "L10:one-0.1",
+    "value": 4,
+    "from": 0,
+    "sub": "New York hospitals"
+   }
+  ]
  },
  "sources": [
   {
