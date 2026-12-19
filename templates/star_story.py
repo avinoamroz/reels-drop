@@ -137,7 +137,7 @@ def run(S):
         for tt, y in YEARS:
             if t >= tt: prev, cur, t0 = cur, y, tt
         if cur is None: return None
-        if prev is None: return cur
+        if prev is None or prev < 0 or cur < 0: return cur     # no roll across eras (a frame must never show a year that is not a beat)
         u = ease(seg(t, t0, t0 + 0.8, lambda v: v)); return prev + (cur - prev) * u
 
     def ytxt(y):
