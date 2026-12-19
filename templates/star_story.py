@@ -165,7 +165,7 @@ def run(S):
         arr = np.ndarray((FLAGH, FLAGW, 4), np.uint8, sf.get_data()).copy()
         dy = 16 * np.sin(_xs / FLAGW * 2 * math.pi * 1.2 - t * 3.0) * (_xs / FLAGW)
         sh = 1 + 0.10 * np.cos(_xs / FLAGW * 2 * math.pi * 1.2 - t * 3.0) * (_xs / FLAGW)
-        out = cv2.remap(arr, _xs, _ys + dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+        out = cv2.remap(arr, _xs, (_ys + dy).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         out[..., :3] = np.clip(out[..., :3].astype(np.float32) * sh[..., None], 0, 255).astype(np.uint8)
         rgba = out[..., [2, 1, 0, 3]]                     # cairo BGRA -> RGBA for Canvas.image
         return rgba
