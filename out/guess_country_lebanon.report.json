@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "scorecard_panel",
  "hook": "*30+* jobs banned.|Guess the *country.*",
- "duration": 47.93,
+ "duration": 48.27,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -0.9
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/guess_country_lebanon.mp4",
@@ -26,28 +26,9 @@
   "#Lebanon",
   "#MiddleEast"
  ],
- "sources": [
-  {
-   "label": "Amnesty 2023, HRW 2010, UK Home Office",
-   "year": 2024,
-   "at": "L1",
-   "until": "L9"
-  },
-  {
-   "label": "Lebanon law 296 of 2001, Amnesty",
-   "year": 2023,
-   "at": "L9",
-   "until": "L10"
-  },
-  {
-   "label": "NPR 2026, Judiciary of Israel, Rosen and Miaari",
-   "year": 2025,
-   "at": "L11",
-   "until": "L14"
-  }
- ],
+ "sources": [],
  "transcript": {
-  "score": 0.977,
+  "score": 1.0,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -71,8 +52,8 @@
     "flag": "ok"
    },
    {
-    "line": "Want to buy a home? Since two thousand one, the law says no.",
-    "score": 0.846,
+    "line": "Buying a home? Since two thousand one, the law says no.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -106,8 +87,8 @@
     "flag": "ok"
    },
    {
-    "line": "In twenty twenty-six, Arab parties won nineteen of a hundred and twenty Knesset seats.",
-    "score": 0.933,
+    "line": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -131,34 +112,28 @@
     "flag": "ok"
    }
   ],
-  "heard": "30 plus jobs banned. Guess the country. They're Palestinians. Their families arrived here in 1948. Three generations born here. Still no citizenship. So they can't vote. Wanna buy a home? Since 2001, the law says no. Want to be a doctor? A lawyer? An engineer? Over 30 professions are off limits. And their camps are ringed by checkpoints. Born here. Raised here. Still foreigners. So which country is it? This country is Lebanon. Now the same test for Arab citizens of Israel. In 2026, Arab parties won 19 of 120 Knesset seats. A Muslim judge sits on the Supreme Court. One in four doctors is Arab. Almost half the pharmacists. Send this to the next person who asks. So, guess the country.",
+  "heard": "30 plus jobs banned. Guess the country. They're Palestinians. Their families arrived here in 1948. Three generations born here. Still no citizenship. So they can't vote. Buying a home. Since 2001, the law says no. Want to be a doctor? A lawyer? An engineer. Over 30 professions are off limits. And their camps are ringed by checkpoints. Born here. Raised here. Still foreigners. So, which country is it? This country is Lebanon. Now, the same test for Arab citizens of Israel. In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on the Supreme Court. One in four doctors is Arab, almost half the pharmacists. Send this to the next person who asks. So, guess the country.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OUTSIDE t 0.00 to 47.75 s: brand \"ISRAEL FACTS · NOAM ROZ · GUESS THE COUNTRY 2026\" (box x -50 to 1030, y 262 to 290) crosses the left edge 60, right edge 920, IG buttons",
-   "OVERLAP t 4.75 to 6.00 s: source \"Amnesty 2023, HRW 2010, UK Home Office, 2024\" overlaps subtitle \"Their families arrived here in nineteen\"",
-   "OUTSIDE t 16.25 to 21.75 s: hebrew \"רופא, עורך דין, מהנדס? יותר מ-30 מקצועות סגורים בפניהם.\" (box x 29 to 951, y 1457 to 1490) crosses the left edge 60, right edge 920, IG buttons",
-   "OVERLAP t 19.50 to 21.75 s: source \"Amnesty 2023, HRW 2010, UK Home Office, 2024\" overlaps subtitle \"Over 30 professions are off limits.\"",
-   "OVERLAP t 34.75 to 35.75 s: source \"NPR 2026, Judiciary of Israel, Rosen and Miaari, 2025\" overlaps subtitle \"Arab parties won nineteen of a\"",
-   "OVERLAP t 36.00 to 37.50 s: source \"NPR 2026, Judiciary of Israel, Rosen and Miaari, 2025\" overlaps subtitle \"hundred and twenty Knesset seats.\"",
-   "OUTSIDE t 40.50 to 43.75 s: hebrew \"אחד מכל ארבעה רופאים הוא ערבי. כמעט חצי מהרוקחים.\" (box x 48 to 932, y 1456 to 1490) crosses the left edge 60, right edge 920, IG buttons"
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/guess_country_lebanon.layout.json",
   "igmask": "previews/guess_country_lebanon_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 47.93,
+ "body_s": 48.28,
  "mix": {
   "lufs": -16.2,
-  "true_peak": -0.9
+  "true_peak": -2.0
  },
- "lint_warnings": [],
- "render_s": 209.4,
+ "lint_warnings": [
+  "no sources"
+ ],
+ "render_s": 161.2,
  "pron_gate": {
   "result": "pass",
   "n": 19,
