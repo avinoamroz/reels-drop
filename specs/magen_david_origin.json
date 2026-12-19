@@ -1,0 +1,251 @@
+{
+ "id": "magen_david_origin",
+ "account": "noamroz__",
+ "template": "star_story",
+ "hook": "This star is *2,700*|years old",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.04,
+  "gap": 0.02,
+  "maxpause": 0.35
+ },
+ "lines": [
+  {
+   "say": "This star is twenty seven hundred years old."
+  },
+  {
+   "say": "So how did it end up on Israel's flag?"
+  },
+  {
+   "say": "Legend says King David carried it on his shield. Magen Daveed: David's shield."
+  },
+  {
+   "say": "True? No ancient text links David to this star."
+  },
+  {
+   "say": "The oldest real one is tiny. Guess where it was found."
+  },
+  {
+   "say": "Sidon, in today's Lebanon. A Jewish seal, seventh century B.C.E."
+  },
+  {
+   "say": "But here's the strange part: for two thousand years, it wasn't really a Jewish symbol."
+  },
+  {
+   "say": "Jews, Christians and Muslims all drew it, as decoration and magic."
+  },
+  {
+   "say": "In ten oh eight, a scribe painted it into the oldest complete Hebrew Bible."
+  },
+  {
+   "say": "So when did it turn Jewish? In 1354, a king let Prague's Jews fly their own flag, with this star."
+  },
+  {
+   "say": "In 1897, the Zionists made it their emblem. Then came the darkest chapter."
+  },
+  {
+   "say": "The Nazis forced Jews to wear it as a badge of shame."
+  },
+  {
+   "say": "Seven years later, it flew on Israel's flag. Twenty seven hundred years, and still flying."
+  }
+ ],
+ "subs_replace": {
+  "ten oh eight": "1008",
+  "seventh century B.C.E.": "7th century BCE",
+  "Daveed": "David"
+ },
+ "data": {
+  "brand": {
+   "topic": "MAGEN DAVID",
+   "year": 2026
+  },
+  "span": [
+   -700,
+   2026
+  ],
+  "cam0": [
+   35.0,
+   31.6,
+   16.0
+  ],
+  "loop_at": "L12:twenty",
+  "beats": [
+   {
+    "at": 0,
+    "kind": "star",
+    "v": "draw"
+   },
+   {
+    "at": "L2",
+    "kind": "star",
+    "v": "shield",
+    "title": "The legend: *David's shield*"
+   },
+   {
+    "at": "L3",
+    "kind": "star",
+    "v": "draw",
+    "title": "No ancient source says so"
+   },
+   {
+    "at": "L4",
+    "kind": "star",
+    "v": "seal",
+    "title": "The oldest real one?"
+   },
+   {
+    "at": "L5",
+    "kind": "star",
+    "v": "seal",
+    "year": -650,
+    "title": "A seal from *Sidon*",
+    "cam": [
+     35.6,
+     33.7,
+     7.0
+    ],
+    "lit": "LBN"
+   },
+   {
+    "at": "L6",
+    "kind": "star",
+    "v": "many",
+    "title": "For centuries: *decoration*",
+    "cam": [
+     28.0,
+     38.0,
+     40.0
+    ]
+   },
+   {
+    "at": "L8",
+    "kind": "photo",
+    "file": "photos/mdv_codex.jpg",
+    "credit": "Leningrad Codex, folio 474, public domain",
+    "year": 1008,
+    "title": "Oldest complete *Hebrew Bible*",
+    "cam": [
+     31.2,
+     30.0,
+     10.0
+    ],
+    "lit": "EGY",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ]
+   },
+   {
+    "at": "L9:1354",
+    "kind": "photo",
+    "file": "photos/sm_prague.jpg",
+    "credit": "Old New Synagogue, Prague. Yair Haklai, CC BY-SA 4.0",
+    "year": 1354,
+    "title": "*Prague:* their own flag",
+    "cam": [
+     14.4,
+     50.1,
+     12.0
+    ],
+    "lit": "CZE"
+   },
+   {
+    "at": "L10",
+    "kind": "photo",
+    "file": "photos/mdv_basel.jpg",
+    "credit": "Basel, 1897. GPO, public domain",
+    "year": 1897,
+    "title": "The *Zionist* emblem",
+    "cam": [
+     7.6,
+     47.5,
+     12.0
+    ],
+    "lit": "CHE"
+   },
+   {
+    "at": "L11",
+    "kind": "star",
+    "v": "badge",
+    "year": 1941,
+    "title": "Nazi Germany: *a badge of shame*",
+    "cam": [
+     13.4,
+     52.5,
+     14.0
+    ],
+    "lit": "DEU"
+   },
+   {
+    "at": "L12",
+    "kind": "star",
+    "v": "flag",
+    "year": 1948,
+    "title": "The flag of *Israel*",
+    "cam": [
+     35.0,
+     31.6,
+     9.0
+    ],
+    "isr_flag": true
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Encyclopaedia Judaica, Magen David",
+   "year": 2007,
+   "at": "L2",
+   "until": "L8"
+  },
+  {
+   "label": "Leningrad Codex, Cairo",
+   "year": 1008,
+   "at": "L8",
+   "until": "L9:1354"
+  },
+  {
+   "label": "Encyclopaedia Judaica, Magen David",
+   "year": 2007,
+   "at": "L9:1354",
+   "until": "L11"
+  },
+  {
+   "label": "USHMM: Reich badge decree, 1 Sep 1941",
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "Israel State Archives: flag adopted 28 Oct 1948",
+   "at": "L12",
+   "until": "L12:twenty"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/mdv_codex.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "This star is",
+  "line2": "2,700 YEARS OLD",
+  "sub": "SIDON · CAIRO · PRAGUE · BASEL · ISRAEL"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nThis star is about 2,700 years old. So how did it end up on Israel's flag?\n\n1. Legend says King David carried it on his shield, hence the name Magen David, \"David's shield\". No ancient text links David to the star. Using the name for this star is first recorded in the early 14th century (Sefer ha-Gevul).\n2. The oldest undisputed example: a Jewish seal from Sidon, in today's Lebanon, 7th century BCE.\n3. For centuries it was a shape everyone used, as decoration and magic: Jews, Christians and Muslims (in Islam it was known as the Seal of Solomon). It sits next to a pentagram on the frieze of the ancient synagogue at Capernaum.\n4. 1008: the Leningrad Codex, the oldest complete Hebrew Bible, written in Cairo, has a six-pointed star on its carpet page.\n\nBtw, I check one piece of Israel's story at a time against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n5. 1354: Charles IV let the Jews of Prague carry their own flag, with the hexagram on it. From then on it became a distinctly Jewish symbol.\n6. 1897: the Zionist movement made it its emblem.\n7. 1941: the Nazis forced every Jew in the Reich aged 6 and over to wear it as a yellow badge.\n8. 28 October 1948: it went onto the flag of Israel.\n\nDo you wear this star? Tell me in the comments 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nלכוכב הזה כ-2,700 שנה. אז איך הוא הגיע לדגל ישראל? האגדה אומרת שהוא היה על המגן של דוד המלך, אבל אף טקסט עתיק לא קושר את דוד לכוכב. הדוגמה הוודאית העתיקה ביותר: חותם יהודי מצידון, המאה ה-7 לפני הספירה. במשך מאות שנים יהודים, נוצרים ומוסלמים השתמשו בו כקישוט וכסמל מאגי. ב-1008 הוא צויר בכתב יד לנינגרד, התנ\"ך השלם העתיק ביותר. ב-1354 קרל הרביעי התיר ליהודי פראג לשאת דגל משלהם, ועליו המגן דוד. ב-1897 התנועה הציונית אימצה אותו, הנאצים הפכו אותו לטלאי צהוב, וב-28 באוקטובר 1948 הוא עלה על דגל ישראל.\n\nאתם עונדים מגן דוד? ספרו לי בתגובות",
+ "hashtags": [
+  "#Israel",
+  "#MagenDavid",
+  "#JewishHistory"
+ ],
+ "caption_sources": "Sources: Encyclopaedia Judaica, \"Magen David\" (2007; after Gershom Scholem). Gershom Scholem, \"The Star of David: History of a Symbol\", in The Messianic Idea in Judaism (1971). National Library of Israel, \"The Story of the Star of David\". Leningrad Codex (Cairo, 1008), National Library of Russia. USHMM Holocaust Encyclopedia, \"Jewish Badge During the Nazi Era\" (Reich decree of 1 Sep 1941). Israel State Archives, \"The Flag and the Emblem\" (adopted 28 Oct 1948). Photos, Wikimedia Commons: Leningrad Codex carpet page, public domain; First Zionist Congress, Basel 1897, Government Press Office, public domain; Old New Synagogue, Prague, Yair Haklai, CC BY-SA 4.0."
+}
