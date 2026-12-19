@@ -1,0 +1,254 @@
+{
+ "id": "gaza_logic_board_v2",
+ "account": "noamroz__",
+ "template": "elders_board",
+ "hook": "*2* closed borders.|*1* villain?",
+ "duration": 45.33,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/gaza_logic_board_v2.mp4",
+  "cover": "covers/gaza_logic_board_v2_cover.jpg",
+  "preview": "previews/gaza_logic_board_v2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/gaza_logic_board_v2_0.jpg",
+  "1": "out/frames/gaza_logic_board_v2_1.jpg",
+  "3": "out/frames/gaza_logic_board_v2_3.jpg",
+  "last": "out/frames/gaza_logic_board_v2_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#DoubleStandard"
+ ],
+ "sources": [
+  {
+   "label": "CIA World Factbook: Gaza land borders, Israel 59 km, Egypt 13 km",
+   "year": 2021,
+   "at": "L1",
+   "until": "L2e+0.2"
+  },
+  {
+   "label": "Israel cites security, since HAMAS took Gaza in 2007 (UN humanitarian office, OCHA)",
+   "year": 2022,
+   "at": "L3",
+   "until": "L6e+0.2"
+  },
+  {
+   "label": "UN OCHA: Rafah opened 32 days in 2015, 44 days in 2016",
+   "year": 2017,
+   "at": "L7",
+   "until": "L8e+0.2"
+  },
+  {
+   "label": "Power: Office of the Quartet. Water: Palestinian Central Bureau of Statistics (PCBS). Trucks: UN OCHA",
+   "year": 2022,
+   "at": "L9",
+   "until": "L11e+0.2"
+  },
+  {
+   "label": "Egypt's power lines cut since February 2018 (Quartet). Most fuel, 91%, came via Egypt (UN OCHA)",
+   "year": 2022,
+   "at": "L12",
+   "until": "L14e+0.3"
+  }
+ ],
+ "transcript": {
+  "score": 0.945,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Gaza logic, one oh one.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel closes its border with Gaza. So Israel is...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Correct!",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt closes its border with Gaza. So Egypt is...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Also blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "No! Why would you think that?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But Rafah opened just 32 days in 2015!",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Details.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Round two. Israel sends 120 megawatts, 18.5 million cubic metres of water, and 74,000 trucks a year.",
+    "score": 0.958,
+    "flag": "ok"
+   },
+   {
+    "line": "To a territory run by <<h|ɑ|ˈ|m|ɑ|s>>, that fires rockets at it. Not enough? Israel is causing a humanitarian crisis.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Correct.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt sends zero megawatts, no water, and 32,000 trucks. Not enough. So Egypt is...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Also causing...?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "No! Why would you think that?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Should Egypt be judged by the same rule?",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "So... who's blockading Gaza?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Gaza Logic 101. Israel closes its border with Gaza, so Israel is- Blockading Gaza? Correct. Egypt closes its border with Gaza, so Egypt is- Also, blockading Gaza. No. Why would you think that? But Rafa opened just 32 days in 2015. Details. Round 2. Israel sends 120 megawatts, 18.5 million cubic meters of water, and 74,000 trucks a year, to a territory run by Hamas that fires rockets at it. Not enough? Israel is causing a humanitarian crisis. Correct. Egypt sends zero megawatts, no water, and 32,000 trucks. Not enough. So Egypt is... Also causing. Why would you think that? Should Egypt be judged by the same ruler? If you love Israeli facts, follow Noam Rose for more. So, who's blockading Gaza?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": false,
+  "violations": [
+   "OUTSIDE t 0.00 to 45.25 s: text \"Israel Facts\" (box x 122 to 320, y 135 to 164) crosses the top edge 250, IG header",
+   "OUTSIDE t 0.00 to 45.25 s: text \"2 closed borders. 1 villain?\" (box x 62 to 1018, y 269 to 329) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 0.00 to 45.25 s: text \"STUDENT\" (box x 828 to 994, y 1277 to 1303) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 0.25 to 1.50 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 0.25 to 0.75 s: subtitle \"Gaza logic\" (box x 406 to 674, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 1.25 to 1.75 s: subtitle \"101.\" (box x 494 to 585, y 1669 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 2.00 to 4.25 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 2.00 to 5.25 s: source \"CIA World Factbook: Gaza land borders,\" (box x 178 to 902, y 1466 to 1501) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 2.00 to 5.25 s: source \"Israel 59 km, Egypt 13 km, 2021\" (box x 257 to 823, y 1513 to 1551) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 2.00 to 3.50 s: subtitle \"Israel closes its border with Gaza.\" (box x 111 to 970, y 1669 to 1711) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 4.00 to 4.25 s: subtitle \"So Israel is...?\" (box x 365 to 714, y 1669 to 1711) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 4.50 to 5.25 s: text \"STUDENT\" (box x 448 to 632, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 4.50 to 5.25 s: subtitle \"Blockading Gaza?\" (box x 310 to 770, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 5.50 to 9.00 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 5.50 to 6.00 s: subtitle \"Correct!\" (box x 434 to 644, y 1669 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 5.75 to 12.00 s: source \"Israel cites security, since HAMAS took Gaza\" (box x 134 to 946, y 1465 to 1502) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 5.75 to 12.00 s: source \"in 2007 (UN humanitarian office, OCHA), 2022\" (box x 118 to 962, y 1512 to 1549) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 6.25 to 7.75 s: subtitle \"Egypt closes its border with Gaza.\" (box x 106 to 976, y 1669 to 1722) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 8.00 to 9.00 s: subtitle \"So Egypt is...?\" (box x 360 to 720, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 9.25 to 10.25 s: text \"STUDENT\" (box x 448 to 632, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 9.25 to 10.25 s: subtitle \"Also blockading Gaza?\" (box x 245 to 833, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 10.50 to 12.00 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 10.50 to 12.00 s: subtitle \"No! Why would you think that?\" (box x 146 to 935, y 1669 to 1722) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 12.25 to 14.25 s: text \"STUDENT\" (box x 448 to 632, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 12.25 to 13.50 s: subtitle \"But Rafah opened just 32 days\" (box x 150 to 932, y 1669 to 1722) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 12.50 to 15.00 s: source \"UN OCHA: Rafah opened 32 days\" (box x 240 to 842, y 1465 to 1502) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 12.50 to 15.00 s: source \"in 2015, 44 days in 2016, 2017\" (box x 268 to 813, y 1513 to 1550) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 13.75 to 14.25 s: subtitle \"in 2015!\" (box x 442 to 638, y 1669 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 14.50 to 28.75 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 14.50 to 15.00 s: subtitle \"Details.\" (box x 446 to 634, y 1669 to 1711) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 15.25 to 16.00 s: subtitle \"Round two.\" (box x 396 to 685, y 1669 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 15.50 to 29.25 s: source \"Power: Office of the Quartet. Water: Palestinian Central\" (box x 66 to 1014, y 1466 to 1497) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 15.50 to 29.25 s: source \"Bureau of Statistics (PCBS). Trucks: UN OCHA, 2022\" (box x 63 to 1018, y 1512 to 1549) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 16.25 to 18.25 s: subtitle \"Israel sends 120 megawatts\" (box x 184 to 898, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 18.50 to 20.75 s: subtitle \"18.5 million cubic metres of water\" (box x 108 to 972, y 1669 to 1711) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 21.00 to 22.50 s: subtitle \"and 74,000 trucks a year.\" (box x 211 to 868, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 22.75 to 24.50 s: subtitle \"To a territory run by HAMAS\" (box x 175 to 904, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 24.75 to 25.50 s: subtitle \"that fires rockets at it.\" (box x 256 to 822, y 1669 to 1711) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 26.00 to 26.25 s: subtitle \"Not enough?\" (box x 376 to 706, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 26.75 to 28.75 s: subtitle \"Israel is causing a humanitarian crisis.\" (box x 72 to 1009, y 1670 to 1721) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 29.00 to 29.25 s: text \"STUDENT\" (box x 448 to 632, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 29.00 to 29.25 s: subtitle \"Correct.\" (box x 434 to 644, y 1669 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 29.50 to 35.50 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 29.75 to 38.00 s: source \"Egypt's power lines cut since February 2018 (Quartet).\" (box x 72 to 1008, y 1466 to 1502) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 29.75 to 38.00 s: source \"Most fuel, 91%, came via Egypt (UN OCHA), 2022\" (box x 91 to 990, y 1512 to 1551) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 29.75 to 31.00 s: subtitle \"Egypt sends zero megawatts\" (box x 168 to 914, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 31.25 to 31.75 s: subtitle \"no water\" (box x 428 to 654, y 1673 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 32.00 to 33.25 s: subtitle \"and 32,000 trucks.\" (box x 295 to 784, y 1669 to 1719) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 33.50 to 34.00 s: subtitle \"Not enough.\" (box x 384 to 696, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 34.25 to 35.75 s: subtitle \"So Egypt is...?\" (box x 360 to 720, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 36.00 to 36.50 s: text \"STUDENT\" (box x 448 to 632, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 36.00 to 36.50 s: subtitle \"Also causing...?\" (box x 337 to 741, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 36.75 to 38.00 s: text \"PROFESSOR\" (box x 424 to 658, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 36.75 to 38.00 s: subtitle \"No! Why would you think that?\" (box x 146 to 935, y 1669 to 1722) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 38.25 to 42.75 s: text \"NOAM\" (box x 480 to 600, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 38.25 to 39.00 s: subtitle \"Should Egypt be judged by the\" (box x 148 to 932, y 1669 to 1722) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 39.25 to 39.50 s: subtitle \"same rule?\" (box x 399 to 680, y 1669 to 1711) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 40.00 to 41.00 s: subtitle \"If you love Israeli facts\" (box x 254 to 828, y 1669 to 1722) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 41.25 to 42.75 s: subtitle \"follow Noam Roz for more.\" (box x 197 to 881, y 1669 to 1710) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 43.25 to 44.50 s: text \"STUDENT\" (box x 448 to 632, y 1590 to 1619) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 43.25 to 44.75 s: subtitle \"So... who's blockading Gaza?\" (box x 164 to 915, y 1669 to 1722) crosses the bottom edge 1500, IG caption"
+  ],
+  "warnings": [],
+  "file": "out/gaza_logic_board_v2.layout.json",
+  "igmask": "previews/gaza_logic_board_v2_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "avatar_slot": {
+  "x": 20,
+  "y": 1290,
+  "w": 440,
+  "h": 630
+ },
+ "pages": 1,
+ "photos": 3,
+ "lint_warnings": [],
+ "render_s": 63.2,
+ "pron_gate": {
+  "result": "pass",
+  "n": 15,
+  "failed": [],
+  "unknown": [
+   "egypt",
+   "gaza",
+   "one",
+   "rafah",
+   "two"
+  ],
+  "sheet": "out/gaza_logic_board_v2.pron.mp3",
+  "vocalised": []
+ }
+}
