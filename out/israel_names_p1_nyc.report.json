@@ -1,6 +1,182 @@
 {
-  "id": "israel_names_p1_nyc",
-  "status": "FAILED",
-  "run": "50509638123",
-  "log": ""
+ "id": "israel_names_p1_nyc",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*4* New York hospitals.|*One* map.",
+ "duration": 51.87,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/israel_names_p1_nyc.mp4",
+  "cover": "covers/israel_names_p1_nyc_cover.jpg",
+  "preview": "previews/israel_names_p1_nyc_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_names_p1_nyc_0.jpg",
+  "1": "out/frames/israel_names_p1_nyc_1.jpg",
+  "3": "out/frames/israel_names_p1_nyc_3.jpg",
+  "last": "out/frames/israel_names_p1_nyc_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#NewYork",
+  "#JewishHistory"
+ ],
+ "sources": [
+  {
+   "label": "MOUNT SINAI HEALTH SYSTEM",
+   "year": 1852,
+   "at": "L2",
+   "until": "L4"
+  },
+  {
+   "label": "MOUNT SINAI BETH ISRAEL ARCHIVES",
+   "year": 1890,
+   "at": "L4",
+   "until": "L6"
+  },
+  {
+   "label": "MAIMONIDES MEDICAL CENTER",
+   "year": 1947,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "MONTEFIORE · MISHKENOT SHA'ANANIM",
+   "year": 1884,
+   "at": "L8",
+   "until": "L10"
+  }
+ ],
+ "transcript": {
+  "score": 0.976,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Four New York hospitals. One map.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jewish roots. Look where the names point.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Eighteen fifty-two. Jewish charities plan the Jews' Hospital.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Fourteen years later: Mount Sinai. The mountain of the Torah.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Eighteen ninety. Forty Orthodox Jews, Lower East Side.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "They call it Beth Israel. House of Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Brooklyn, nineteen twenty. Israel Hospital merges with Zion Hospital. Zion is Jerusalem's hill.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In nineteen forty-seven, it becomes Maimonides, after the rabbi and doctor whose tomb is in Tiberias.",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "The Bronx, eighteen eighty-four. Synagogues honor Moses Montefiore. He's turning a hundred.",
+    "score": 0.846,
+    "flag": "ok"
+   },
+   {
+    "line": "He built the first Jewish neighborhood outside Jerusalem's Old City walls.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Four hospitals. One small corner of the map.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Part two, American towns, is on my profile.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, four New York hospitals. One map.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Four New York hospitals. One map. Jewish roots. Look where the names point. 1852. Jewish charities plan the Jews' hospital. 14 years later, Mount Sinai. The mountain of the Torah. 1890. 40 Orthodox Jews. Lower east side. They call it Beth Israel. House of Israel. Brooklyn. 1920. Israel Hospital merges with Zion Hospital. Zion is Jerusalem's hill. In 1947, it becomes Maimonides, after the rabbi and doctor whose tomb is in Tiberius. The Bronx, 1884. Synagogues honor Moses Montefior. He's turning 100. He built the first Jewish neighborhood outside Jerusalem's old city walls. Four hospitals. One small corner of the map. Part 2, American Towns, is on my profile. If you love Israeli facts, follow Noam Rose for more. So, four New York hospitals, one map.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [
+   "map label \"Sinai\" kept off screen at t 39.50 to 40.00 s (its y 1234 to 2282 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Tiberias\" kept off screen at t 39.75 to 45.00 s (its y 472 to 553 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"New York\" kept off screen at t 45.75 to 46.25 s (its y -474 to 506 is outside the main visual zone 540 to 1260): move the camera or the label"
+  ],
+  "file": "out/israel_names_p1_nyc.layout.json",
+  "igmask": "previews/israel_names_p1_nyc_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 51.87,
+ "opener": null,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 129.5,
+ "pron_gate": {
+  "result": "pass",
+  "n": 32,
+  "failed": [],
+  "unknown": [
+   "beth",
+   "bronx",
+   "city",
+   "east",
+   "hospital",
+   "house",
+   "jerusalem",
+   "lower",
+   "maimonides",
+   "montefiore",
+   "moses",
+   "mount",
+   "new",
+   "old",
+   "one",
+   "orthodox",
+   "side",
+   "sinai",
+   "torah",
+   "two",
+   "years",
+   "york",
+   "zion"
+  ],
+  "sheet": "out/israel_names_p1_nyc.pron.mp3",
+  "vocalised": []
+ }
 }
