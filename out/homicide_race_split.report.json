@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "split_footage",
  "hook": "*14x* more likely.|Same country.",
- "duration": 56.87,
+ "duration": 58.13,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -1.7
+  "true_peak": -1.8
  },
  "outputs": {
   "mp4": "out/homicide_race_split.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.987,
+  "score": 0.994,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -82,8 +82,8 @@
     "flag": "ok"
    },
    {
-    "line": "Jordan, Saudi Arabia and Germany report about one.",
-    "score": 0.875,
+    "line": "Saudi Arabia and Germany report about one.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -137,7 +137,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "14 times more likely to be murdered. Same country. Murders per 100,000 people. Israel starts at 2.5 and mostly falls. By 2022, 1.6. Then it jumps. In 2024, the latest year, about 2.8. Turkey 3.2. The United States, almost 6. Jordan's Saudi Arabia and Germany report about 1. Now split Israel in 2. Jewish Israelis, under 1 per 100,000, lower than Germany. Arab Israelis, 10.5, almost double the United States. Arab Israelis are 14 times more likely to be murdered. Most Arab and Jewish Israelis live in peace. Many victims are peaceful Arab citizens, caught between crime organizations and smuggled guns. And 2025 was worse. 252 Arab citizens killed, the most on ruck. And the state is failing to protect them. Send this to the next person who asks, 14 times more likely, same country.",
+  "heard": "14 times more likely to be murdered. Same country. Murders per 100,000 people. Israel starts at 2.5 and mostly falls. By 2022, 1.6. Then it jumps. In 2024, the latest year, about 2.8. Turkey, 3.2. The United States, almost 6. Saudi Arabia and Germany report about 1. now, split Israel in two. Jewish Israelis, under 1 per 100,000, lower than Germany. Arab Israelis, 10.5, almost double the United States. Arab Israelis are 14 times more likely to be murdered. Most Arab and Jewish Israelis live in peace. Many victims are peaceful Arab citizens, caught between crime organizations and smuggled guns, and 2025 was worse. 252 Arab citizens killed, the most on rekt. And the state is failing to protect them. Send this to the next person who asks. 14 times more likely. Same country.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -150,20 +150,17 @@
   "igmask": "previews/homicide_race_split_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 56.88,
+ "body_s": 58.15,
  "mix": {
   "lufs": -16.0,
-  "true_peak": -1.7
+  "true_peak": -1.8
  },
  "lint_warnings": [],
- "render_s": 175.4,
+ "render_s": 174.5,
  "pron_gate": {
-  "result": "fail",
-  "n": 25,
-  "failed": [
-   "Jordan (score 0.38 < 0.6)",
-   "two (score 0.30 < 0.5)"
-  ],
+  "result": "pass",
+  "n": 24,
+  "failed": [],
   "unknown": [
    "arabia",
    "country",
