@@ -145,7 +145,7 @@ def run(S):
         if y < 0: return f"c. {-y} BCE"
         return str(y)
 
-    BRAND = "ISRAEL FACTS · NOAM ROZ · {} {}".format(D.get("brand", {}).get("topic", "FACTS").upper(), D.get("brand", {}).get("year", 2026))
+    BRAND = " ".join(x for x in ["ISRAEL FACTS · NOAM ROZ · " + D.get("brand", {}).get("topic", "FACTS").upper(), str(D.get("brand", {}).get("year", 2026) or "")] if x)
     BRAND_COLS = {i: YEL for i, ch in enumerate(BRAND) if ch == "·"}
     hook_img = hook_make(S, size=D.get("hook_size", 100)); HY = D.get("hook_y", 400)
     CH = sub_chunks(T, S.get("subs_replace"))
