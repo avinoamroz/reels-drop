@@ -8,7 +8,7 @@
   "lufs": -16
  },
  "voice": {
-  "tempo": 1.05,
+  "tempo": 1.1,
   "gap": 0.35,
   "maxpause": 0.3
  },
@@ -20,19 +20,19 @@
  "lines": [
   {
    "say": "Thirty-one Israels fit in Texas.",
-   "gap": 0.8
+   "gap": 0.35
   },
   {
    "say": "The whole United States? Four hundred forty-five.",
-   "gap": 0.7
+   "gap": 0.35
   },
   {
    "say": "Saudi Arabia? Ninety-seven.",
-   "gap": 0.7
+   "gap": 0.35
   },
   {
    "say": "The Arab League states? Almost six hundred.",
-   "gap": 0.7
+   "gap": 0.35
   },
   {
    "say": "And Russia? Seven hundred seventy-five."
@@ -139,7 +139,8 @@
     "name": "Russia",
     "value": 775
    }
-  ]
+  ],
+  "tail": 0.7
  },
  "sources": [
   {
@@ -175,5 +176,6 @@
  "cover": {
   "t": 2.5,
   "text": "How many *Israels*|fit in Texas?"
- }
+ },
+ "rev": 2
 }
