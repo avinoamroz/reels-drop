@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "Bethlehem, *2,000* years ago:|whose land?",
- "duration": 66.3,
+ "duration": 61.13,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/bethlehem_whose_land.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.983,
+  "score": 0.976,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -67,7 +67,7 @@
     "flag": "ok"
    },
    {
-    "line": "So let's check three things. The map, the sign on the cross, and the name.",
+    "line": "So let's check three things: the map, the sign, the name.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -78,11 +78,11 @@
    },
    {
     "line": "And Matthew's Gospel names the town: Bethlehem of Judea.",
-    "score": 1.0,
+    "score": 0.889,
     "flag": "ok"
    },
    {
-    "line": "Not Palestine. That name isn't on any map yet. Hold that thought.",
+    "line": "Not Palestine. That name isn't on any map yet.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -98,7 +98,7 @@
    },
    {
     "line": "Three, the name. A hundred years later, Judea revolts against Rome, and loses.",
-    "score": 1.0,
+    "score": 0.923,
     "flag": "ok"
    },
    {
@@ -112,8 +112,8 @@
     "flag": "ok"
    },
    {
-    "line": "And Arabic? It comes with the caliphate's armies, in six thirty-seven. Six hundred years after him.",
-    "score": 0.882,
+    "line": "And Arabic? It comes with the caliphate's armies, six hundred years after him.",
+    "score": 0.923,
     "flag": "ok"
    },
    {
@@ -132,7 +132,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Bethlehem 2,000 years ago whose land every Christmas the same post goes viral Jesus was Palestinian So let's check three things the map the sign on the cross and the name one the map Rome rules here through a local king Herod and Matthew's gospel names the town Bethlehem of Judea not Palestine That name isn't on any map yet Hold that thought to the sign around the year 30 Rome crucifies him in Jerusalem above his head in Hebrew Latin and Greek. Jesus of Nazareth, King of the Jews. Three the name. A hundred years later, Judea revolts against Rome and loses. In the year 135, Emperor Hadrian renames Judea, Syria-Palestina. Named after the Philistines, a people the Bible calls Israel's enemy. In Arabic, it comes with the Caliphates armies in 637, six hundred years after. So here's the answer. A Jew born in Judea under a sign that said, King of the Jews. Send this to the next person who posts it. If you love Israeli facts, follow Noam Rose for more. Bethlehem, 2,000 years ago, whose land?",
+  "heard": "Bethlehem 2000 years ago, whose land? Every Christmas, the same post goes viral. Jesus was Palestinian. So let's check three things. The map, the sign, the name. One, the map. Rome rules here through a local king, Herod. And Matthew's gospel name is the town. Bethlehem of Judea, not Palestine. That name isn't on any map yet. Two, the sign. Around the year 30, Rome crucifies him in Jerusalem. Above his head in Hebrew, Latin and Greek. Jesus of Nazareth, king of the Jews. Three the name. 100 years later, Judea revolts against Rome and loses. In the year 135, Emperor Hadrian renames Judea, Syria-Palestina. Named after the Philistines, a people the Bible calls Israel's enemy, and Arabic, it comes with the Caliphates armies 600 years after him. So here's the answer. A Jew born in Judea, under a sign that said, King of the Jews. Send this to the next person who posts it. If you love Israeli facts, follow Noam Rose for more. Bethlehem, 2,000 years ago. Whose land?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -141,24 +141,24 @@
   "enforced": true,
   "violations": [],
   "warnings": [
-   "map label \"Lebanon\" kept off screen at t 3.25 to 10.50 s (its y 474 to 474 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Bethlehem\" kept off screen at t 51.75 to 51.75 s (its y 562 to 562 is outside the main visual zone 540 to 1260): move the camera or the label"
+   "map label \"Lebanon\" kept off screen at t 3.00 to 9.75 s (its y 474 to 474 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Bethlehem\" kept off screen at t 47.25 to 47.25 s (its y 550 to 550 is outside the main visual zone 540 to 1260): move the camera or the label"
   ],
   "file": "out/bethlehem_whose_land.layout.json",
   "igmask": "previews/bethlehem_whose_land_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 66.29,
+ "body_s": 61.15,
  "opener": null,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 154.8,
+ "render_s": 162.5,
  "pron_gate": {
   "result": "pass",
-  "n": 48,
+  "n": 47,
   "failed": [],
   "unknown": [
    "arabic",
@@ -187,7 +187,6 @@
    "rome",
    "syria",
    "thirty",
-   "thirty_seven",
    "three",
    "two",
    "years"
