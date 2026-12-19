@@ -1,0 +1,191 @@
+{
+ "id": "israel_names_p3_eu",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*5* European towns|rebuilt *Jerusalem.*",
+ "duration": 50.93,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/israel_names_p3_eu.mp4",
+  "cover": "covers/israel_names_p3_eu_cover.jpg",
+  "preview": "previews/israel_names_p3_eu_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_names_p3_eu_0.jpg",
+  "1": "out/frames/israel_names_p3_eu_1.jpg",
+  "3": "out/frames/israel_names_p3_eu_3.jpg",
+  "last": "out/frames/israel_names_p3_eu_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Jerusalem",
+  "#Europe"
+ ],
+ "sources": [
+  {
+   "label": "SANTO STEFANO, BOLOGNA",
+   "year": "400s",
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "JERUSALEM CHURCH, BRUGES",
+   "year": "1400s",
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "HOLY SEPULCHRE, GÖRLITZ",
+   "year": "1481 to 1504",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "SACRO MONTE DI VARALLO",
+   "year": "1400s",
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "NEW JERUSALEM MONASTERY",
+   "year": 1656,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "WESTMINSTER ABBEY",
+   "year": 1413,
+   "at": "L6",
+   "until": "L10"
+  }
+ ],
+ "transcript": {
+  "score": 0.978,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Five European towns rebuilt Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Bologna, fifth century. A bishop copies the Holy Sepulchre of Jerusalem. Locals call it Holy Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Bruges. A family takes notes in Jerusalem, and builds a copy at home.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Eastern Germany. A pilgrim back from the Holy Land copies it, for twenty-three years.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The Italian Alps. A friar builds a New Jerusalem on a mountain.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Near Moscow, sixteen fifty-six: New Jerusalem. A local river plays the Jordan.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And London, fourteen thirteen. King Henry the Fourth plans a trip to the Holy Land.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "A prophecy says he'll die in Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "He collapses in Westminster Abbey, wakes up, and asks where he is.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The answer: the Jerusalem Chamber. He dies there.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Over fifteen hundred years of copies. The original never moved.",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Which copy have you seen?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, five European towns rebuilt Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Five European towns rebuild Jerusalem. Bologna. Fifth century. A bishop copies the Holy Sepulchre of Jerusalem. Locals call it Holy Jerusalem. Bruges. A family takes notes in Jerusalem and builds a copy at home. Eastern Germany. A pilgrim back from the Holy Land copies it for 23 years. The Italian Alps. A friar builds a new Jerusalem on a mountain. Near Moscow. 1656. New Jerusalem. A local river plays the Jordan. In London. 1413. King Henry IV plans a trip to the Holy Land. A prophecy says he'll die in Jerusalem. He collapses in Westminster Abbey, wakes up, and asks where he is. The answer? The Jerusalem Chamber. He dies there. Over 1,500 years of copies. The original never moved. Which copy have you seen? If you love Israeli facts, follow Noam Rose for more. So, five European towns rebuilt Jerusalem.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [
+   "map label \"Jerusalem\" kept off screen at t 0.50 to 44.00 s (its y 1229 to 1286 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Bruges\" kept off screen at t 11.50 to 12.25 s (its y 452 to 536 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Görlitz\" kept off screen at t 16.25 to 17.00 s (its y 461 to 501 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Istra\" kept off screen at t 25.00 to 25.50 s (its y 326 to 398 is outside the main visual zone 540 to 1260): move the camera or the label"
+  ],
+  "file": "out/israel_names_p3_eu.layout.json",
+  "igmask": "previews/israel_names_p3_eu_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 50.93,
+ "opener": null,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -1.9
+ },
+ "lint_warnings": [],
+ "render_s": 165.2,
+ "pron_gate": {
+  "result": "pass",
+  "n": 33,
+  "failed": [],
+  "unknown": [
+   "abbey",
+   "alps",
+   "chamber",
+   "eastern",
+   "fourth",
+   "germany",
+   "henry",
+   "holy",
+   "italian",
+   "jerusalem",
+   "jordan",
+   "king",
+   "land",
+   "london",
+   "moscow",
+   "new",
+   "sepulchre",
+   "westminster",
+   "years"
+  ],
+  "sheet": "out/israel_names_p3_eu.pron.mp3",
+  "vocalised": []
+ }
+}
