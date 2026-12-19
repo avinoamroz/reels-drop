@@ -83,3 +83,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 17 Dec 12:49: posted advocacy 17905143408665851 (biggest cities, 5,000 years) as FB 1655255525554186 (verified). Skipped 18120644074636164 (Shahar Hason promo) and 18025489352944072 (colonizer near duplicate).
 18 Dec 09:49: posted Express 18151827646504340 (numbers in English) as FB 1503901585233325 (verified). Nothing skipped.
 18 Dec 12:47: posted advocacy 18123657289776524 (presenting your unit, Hebrew sketch) as FB 2072127703457027 (verified). Skipped 18041292092814684 (colonizer near duplicate) and 17926332978433418 (3,000 years near duplicate).
+19 Dec 09:50: posted Express 18056946287685308 (3 levels of learning English) as FB 1745035807183748 (verified). Nothing skipped.
