@@ -27,31 +27,31 @@
   {
    "say": "Thirty plus jobs, banned. Guess the country.",
    "gap": 0.2,
-   "he": "יותר מ-30 מקצועות אסורים. נחשו איזו מדינה."
+   "he": "30+ מקצועות אסורים. נחשו איזו מדינה."
   },
   {
    "say": "They're Palestinians. Their families arrived here in nineteen forty-eight.",
-   "he": "הם פלסטינים. המשפחות שלהם הגיעו לכאן ב-1948."
+   "he": "פלסטינים. המשפחות הגיעו ב-1948."
   },
   {
    "say": "Three generations, born here. Still no citizenship.",
-   "he": "שלושה דורות שנולדו כאן. ועדיין בלי אזרחות."
+   "he": "שלושה דורות. עדיין בלי אזרחות."
   },
   {
    "say": "So they can't vote.",
    "he": "אז הם לא יכולים להצביע."
   },
   {
-   "say": "Want to buy a home? Since two thousand one, the law says no.",
-   "he": "לקנות דירה? מאז 2001 החוק אומר לא."
+   "say": "Buying a home? Since two thousand one, the law says no.",
+   "he": "לקנות דירה? מאז 2001: אסור."
   },
   {
    "say": "Want to be a doctor, a lawyer, an engineer? Over thirty professions are off limits.",
-   "he": "רופא, עורך דין, מהנדס? יותר מ-30 מקצועות סגורים בפניהם."
+   "he": "רופא, עו\"ד, מהנדס? 30+ מקצועות סגורים."
   },
   {
    "say": "And their camps are ringed by checkpoints.",
-   "he": "והמחנות שלהם מוקפים במחסומים."
+   "he": "המחנות מוקפים במחסומים."
   },
   {
    "say": "Born here. Raised here. Still foreigners.",
@@ -68,19 +68,19 @@
   },
   {
    "say": "Now, the same test for Arab citizens of Israel.",
-   "he": "עכשיו, אותו מבחן לאזרחים הערבים של ישראל."
+   "he": "אותו מבחן לאזרחים הערבים בישראל."
   },
   {
-   "say": "In twenty twenty-six, Arab parties won nineteen of a hundred and twenty Knesset seats.",
-   "he": "ב-2026 מפלגות ערביות זכו ב-19 מתוך 120 מושבים."
+   "say": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+   "he": "ב-2026: 19 מושבים למפלגות ערביות."
   },
   {
    "say": "A Muslim judge sits on the Supreme Court.",
-   "he": "שופט מוסלמי יושב בבית המשפט העליון."
+   "he": "שופט מוסלמי בבית המשפט העליון."
   },
   {
    "say": "One in four doctors is Arab. Almost half the pharmacists.",
-   "he": "אחד מכל ארבעה רופאים הוא ערבי. כמעט חצי מהרוקחים."
+   "he": "רבע מהרופאים ערבים. כמעט חצי מהרוקחים."
   },
   {
    "say": "Send this to the next person who asks.",
@@ -93,7 +93,7 @@
  ],
  "data": {
   "brand": {
-   "topic": "GUESS THE COUNTRY",
+   "topic": "GUESS",
    "year": 2026
   },
   "title": {
@@ -135,7 +135,7 @@
    },
    {
     "label": "Buy a home",
-    "at": "L4:buy"
+    "at": "L4:buying"
    },
    {
     "label": "Doctor or lawyer",
@@ -197,7 +197,7 @@
       },
       {
        "v": "N",
-       "at": "L4:buy"
+       "at": "L4:buying"
       },
       {
        "v": "N",
@@ -257,20 +257,26 @@
   ],
   "facts": [
    {
-    "at": "L4:law",
+    "at": "L1",
+    "until": "L4",
+    "src": "AMNESTY INTERNATIONAL · 2023",
+    "text": "*450,000* registered refugees"
+   },
+   {
+    "at": "L4",
     "until": "L5",
     "src": "LAW 296 · 2001",
     "text": "Palestinians *can't buy* property"
    },
    {
-    "at": "L5:thirty",
+    "at": "L5",
     "until": "L6",
     "src": "AMNESTY INTERNATIONAL · 2023",
     "text": "*30+* professions off limits"
    },
    {
-    "at": "L6:checkpoints",
-    "until": "L7",
+    "at": "L6",
+    "until": "L8",
     "src": "UK HOME OFFICE · 2024",
     "text": "*Checkpoints* around the camps"
    },
@@ -300,26 +306,6 @@
   "loop_at": "L15",
   "tail": 0.35
  },
- "sources": [
-  {
-   "label": "Amnesty 2023, HRW 2010, UK Home Office",
-   "year": 2024,
-   "at": "L1",
-   "until": "L9"
-  },
-  {
-   "label": "Lebanon law 296 of 2001, Amnesty",
-   "year": 2023,
-   "at": "L9",
-   "until": "L10"
-  },
-  {
-   "label": "NPR 2026, Judiciary of Israel, Rosen and Miaari",
-   "year": 2025,
-   "at": "L11",
-   "until": "L14"
-  }
- ],
  "hashtags": [
   "#Israel",
   "#Lebanon",

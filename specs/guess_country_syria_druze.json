@@ -9,7 +9,7 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.06,
+  "tempo": 1.0,
   "gap": 0.1,
   "maxpause": 0.3,
   "lead": 0.0
@@ -26,11 +26,11 @@
   {
    "say": "Over seventeen hundred killed. Guess the country.",
    "gap": 0.2,
-   "he": "יותר מ-1,700 הרוגים. נחשו איזו מדינה."
+   "he": "1,700+ הרוגים. נחשו איזו מדינה."
   },
   {
    "say": "A religious minority lives in its own province in the south.",
-   "he": "מיעוט דתי חי במחוז משלו בדרום."
+   "he": "מיעוט דתי, במחוז משלו בדרום."
   },
   {
    "say": "One July, government forces moved in.",
@@ -38,19 +38,19 @@
   },
   {
    "say": "Men were separated from women and children, and executed.",
-   "he": "גברים הופרדו מנשים וילדים, והוצאו להורג."
+   "he": "גברים הופרדו והוצאו להורג."
   },
   {
    "say": "Then armed tribes joined the attacks.",
-   "he": "אחר כך שבטים חמושים הצטרפו להתקפות."
+   "he": "אחר כך הצטרפו שבטים חמושים."
   },
   {
    "say": "Nearly two hundred thousand people fled their homes.",
-   "he": "כמעט 200,000 איש ברחו מהבתים שלהם."
+   "he": "כמעט 200,000 ברחו מהבתים."
   },
   {
    "say": "A U.N. inquiry says some acts may be crimes against humanity.",
-   "he": "ועדת חקירה של האו\"ם: חלק מהמעשים עשויים להיות פשעים נגד האנושות."
+   "he": "האו\"ם: אולי פשעים נגד האנושות."
   },
   {
    "say": "So, which country is it?",
@@ -59,15 +59,15 @@
   {
    "say": "This country is Syria. Sweida, July twenty twenty-five. The minority: the Druze.",
    "gap": 0.25,
-   "he": "המדינה הזאת היא סוריה. סווידא, יולי 2025. המיעוט: הדרוזים."
+   "he": "זו סוריה. סווידא, 2025. הדרוזים."
   },
   {
    "say": "Now, Druze citizens of Israel.",
-   "he": "עכשיו, האזרחים הדרוזים של ישראל."
+   "he": "עכשיו, הדרוזים אזרחי ישראל."
   },
   {
    "say": "A Druze officer rose to major general in the Israeli army.",
-   "he": "קצין דרוזי הגיע לדרגת אלוף בצה\"ל."
+   "he": "קצין דרוזי הגיע לדרגת אלוף."
   },
   {
    "say": "Druze ministers have served in Israel's government.",
@@ -75,7 +75,7 @@
   },
   {
    "say": "And Druze lawmakers have served in the Knesset for decades.",
-   "he": "וחברי כנסת דרוזים מכהנים בכנסת כבר עשרות שנים."
+   "he": "דרוזים בכנסת כבר עשרות שנים."
   },
   {
    "follow": true,
@@ -88,7 +88,7 @@
  ],
  "data": {
   "brand": {
-   "topic": "GUESS THE COUNTRY",
+   "topic": "GUESS",
    "year": 2026
   },
   "title": {
@@ -295,14 +295,14 @@
   ],
   "facts": [
    {
-    "at": "L3:executed",
-    "until": "L4",
+    "at": "L2",
+    "until": "L5",
     "src": "UN COMMISSION OF INQUIRY · 2026",
     "text": "Men separated, then *executed*"
    },
    {
-    "at": "L5:fled",
-    "until": "L6",
+    "at": "L5",
+    "until": "L8",
     "src": "UN COMMISSION OF INQUIRY · 2026",
     "text": "*1,700+* killed, *~200,000* displaced"
    },
@@ -315,10 +315,8 @@
    {
     "at": "L11",
     "until": "L12",
-    "src": "GOVERNMENT OF ISRAEL · 2017, 2021",
-    "text": "Ministers *Ayoob Kara* and *Hamad Amar*",
-    "photo": "photos/jl_il_knesset.jpg",
-    "credit": "Clema12, CC BY-SA 4.0"
+    "src": "ISRAELI GOVERNMENT · 2017, 2021",
+    "text": "Ministers *Ayoob Kara* and *Hamad Amar*"
    },
    {
     "at": "L12",
@@ -343,7 +341,7 @@
   ],
   "panel_hide": [
    [
-    "L13",
+    "L13-0.6",
     "L14"
    ]
   ],
@@ -355,20 +353,6 @@
    }
   ]
  },
- "sources": [
-  {
-   "label": "UN Commission of Inquiry on Syria",
-   "year": 2026,
-   "at": "L1",
-   "until": "L9"
-  },
-  {
-   "label": "IDF, Government of Israel, Knesset records",
-   "year": 2022,
-   "at": "L10",
-   "until": "L13"
-  }
- ],
  "hashtags": [
   "#Israel",
   "#Druze",
