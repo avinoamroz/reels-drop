@@ -1,0 +1,185 @@
+{
+ "id": "guess_country_jordan",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*100,000+,* no citizenship.|Guess the *country.*",
+ "duration": 54.43,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/guess_country_jordan.mp4",
+  "cover": "covers/guess_country_jordan_cover.jpg",
+  "preview": "previews/guess_country_jordan_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/guess_country_jordan_0.jpg",
+  "1": "out/frames/guess_country_jordan_1.jpg",
+  "3": "out/frames/guess_country_jordan_3.jpg",
+  "last": "out/frames/guess_country_jordan_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Jordan",
+  "#MiddleEast"
+ ],
+ "sources": [
+  {
+   "label": "FMR 2006, Amnesty 2023, HRW",
+   "year": 2010,
+   "at": "L1",
+   "until": "L9"
+  },
+  {
+   "label": "Amnesty International, Jordan census 2016",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "NPR 2026, Judiciary of Israel, Rosen and Miaari",
+   "year": 2025,
+   "at": "L11",
+   "until": "L14"
+  }
+ ],
+ "transcript": {
+  "score": 0.972,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "A hundred thousand plus. No citizenship. Guess the country.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "They're Palestinians from Gaza. They fled here in nineteen sixty-seven.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Almost sixty years later, still no citizenship. Just a temporary passport.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Most government jobs? Closed to them.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Lawyer or engineer? They can't join the professional unions.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "University? They pay foreigner prices.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And owning land was banned until twenty eighteen.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "From two thousand four to two thousand eight, over two thousand seven hundred citizens of Palestinian origin lost their citizenship.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which country is it?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This country is Jordan. Most Palestinians there are citizens. These Gazans are not.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "Now, the same test for Arab citizens of Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A Muslim judge sits on the Supreme Court.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "And one in four doctors is Arab.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Did you guess it? Tell me in the comments.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, guess the country.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "100,000 plus. No citizenship. Guess the country. They're Palestinians from Gaza. They fled here in 1967. Almost 60 years later, still no citizenship. Just a temporary passport. Most government jobs, close to them. Lawyer or engineer. They can't join the professional unions. University? They pay foreigner prices. And owning land was banned until 2018. From 2004 to 2008, over 2,700 citizens of Palestinian origin lost their citizenship, so which country is it? This country is Jordan's, most Palestinians there are citizens. These Gazans are not. Now, the same test for Arab citizens of Israel. In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on a Supreme Court, and one in four doctors is Arab. Did you guess it? Tell me in the comments. So, guess the country.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OUTSIDE t 0.00 to 54.25 s: brand \"ISRAEL FACTS · NOAM ROZ · GUESS THE COUNTRY 2026\" (box x -50 to 1030, y 262 to 290) crosses the left edge 60, right edge 920, IG buttons",
+   "OUTSIDE t 15.50 to 18.75 s: hebrew \"עורך דין או מהנדס? אסור להם להצטרף לאיגודים המקצועיים.\" (box x 18 to 961, y 1456 to 1490) crosses the left edge 60, right edge 920, IG buttons",
+   "OUTSIDE t 24.00 to 30.25 s: hebrew \"בין 2004 ל-2008, יותר מ-2,700 אזרחים ממוצא פלסטיני איבדו את האזרחות.\" (box x -96 to 1078, y 1456 to 1490) crosses the left edge 60, right edge 920, IG buttons",
+   "OUTSIDE t 32.75 to 38.00 s: hebrew \"המדינה הזאת היא ירדן. רוב הפלסטינים שם אזרחים. העזתים האלה לא.\" (box x -56 to 1036, y 1456 to 1490) crosses the left edge 60, right edge 920, IG buttons",
+   "OVERLAP t 43.00 to 45.50 s: source \"NPR 2026, Judiciary of Israel, Rosen and Miaari, 2025\" overlaps subtitle \"Arab parties won nineteen Knesset seats.\""
+  ],
+  "warnings": [],
+  "file": "out/guess_country_jordan.layout.json",
+  "igmask": "previews/guess_country_jordan_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 54.43,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 150.3,
+ "pron_gate": {
+  "result": "fail",
+  "n": 22,
+  "failed": [
+   "Jordan (missing /r/)"
+  ],
+  "unknown": [
+   "can_t",
+   "country",
+   "court",
+   "gaza",
+   "gazans",
+   "land",
+   "muslim",
+   "one",
+   "palestinian",
+   "palestinians",
+   "supreme",
+   "they_re",
+   "two",
+   "years"
+  ],
+  "sheet": "out/guess_country_jordan.pron.mp3",
+  "vocalised": []
+ }
+}
