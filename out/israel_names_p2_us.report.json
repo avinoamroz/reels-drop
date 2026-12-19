@@ -1,6 +1,203 @@
 {
-  "id": "israel_names_p2_us",
-  "status": "FAILED",
-  "run": "50507069997",
-  "log": "5:50:52] gate: take 1/5 [en] 'Back on Long Island, a postmaster picks Mount Sinai. Legend says he po': all risky words pass\n[15:50:52] gate: golden clip saved: voice/golden/long.wav\n[15:50:52] gate: golden clip saved: voice/golden/mount.wav\n[15:50:55] gate: take 1/5 [en] 'In Portland, Oregon, a hill is named Mount Tabor, after the mountain i': FAIL Galilee (score 0.27 < 0.5)\n[15:50:57] gate: take 2/5 [en] 'In Portland, Oregon, a hill is named Mount Tabor, after the mountain i': all risky words pass\n[15:50:57] gate: golden clip saved: voice/golden/portland.wav\n[15:50:57] gate: golden clip saved: voice/golden/oregon.wav\n[15:50:57] gate: golden clip saved: voice/golden/tabor.wav\n[15:50:57] gate: golden clip saved: voice/golden/galilee.wav\n[15:50:59] gate: take 1/5 [en] 'And Zion, Illinois. A whole city, named after Mount Zion in Jerusalem.': all risky words pass\n[15:50:59] gate: golden clip saved: voice/golden/zion.wav\n[15:50:59] gate: golden clip saved: voice/golden/illinois.wav\n[15:51:00] gate: take 1/5 [en] 'Five of these names are older than the United States itself.': all risky words pass\n[15:51:01] gate: take 1/5 [en] 'America has been naming towns after this land for almost four hundred ': all risky words pass\n[15:51:01] gate: take 1/5 [en] \"Part three: Europe. It's on my profile.\": all risky words pass\n[15:51:02] pron [en]: Eight American towns came from here.\n[15:51:02] pron [en]: Christmas Eve, seventeen forty-one. A Moravian bishop names a Pennsylvania settlement after Bethlehem of Judea.\n[15:51:02] pron [en]: A year earlier, the same Moravians had founded Nazareth, Pennsylvania. After the town where Jesus grew up.\n[15:51:02] pron [en]: Salem, Massachusetts, sixteen twenty-nine. From the Hebrew shalom, and an old name for Jerusalem.\n[15:51:02] pron [en]: Long Island, sixteen ninety-two. A settlement renames itself Jericho.\n[15:51:02] pron [en]: Connecticut, seventeen oh eight. A new town is named Hebron, where the Bible buries Abraham.\n[15:51:02] pron [en]: Back on Long Island, a postmaster picks Mount Sinai. Legend says he pointed a knitting needle at his Bible.\n[15:51:02] pron [en]: In Portland, Oregon, a hill is named Mount Tabor, after the mountain in the Galilee.\n[15:51:02] pron [en]: And Zion, Illinois. A whole city, named after Mount Zion in Jerusalem.\n[15:51:02] pron [en]: Five of these names are older than the United States itself.\n[15:51:02] pron [en]: America has been naming towns after this land for almost four hundred years.\n[15:51:02] pron [en]: Part three: Europe. It's on my profile.\n[15:51:02] pron [en]: So, eight American towns came from here.\nvoice ok: Cartesia sonic-3 (68.0 s, 160 words, 13 run(s), pronunciation pass) voice/israel_names_p2_us_vo.wav\n[15:51:03] voice: cached voice (script unchanged)\n[ WARN:0@2.624] global loadsave.cpp:279 findDecoder imread_('/home/runner/work/reels-drop/reels-drop/photos/bm_hebron.jpg'): can't open/read file: check file path/integrity\nphoto_story: cannot read photo photos/bm_hebron.jpg\n"
+ "id": "israel_names_p2_us",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*8* American towns|came from *here.*",
+ "duration": 49.37,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/israel_names_p2_us.mp4",
+  "cover": "covers/israel_names_p2_us_cover.jpg",
+  "preview": "previews/israel_names_p2_us_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_names_p2_us_0.jpg",
+  "1": "out/frames/israel_names_p2_us_1.jpg",
+  "3": "out/frames/israel_names_p2_us_3.jpg",
+  "last": "out/frames/israel_names_p2_us_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#America",
+  "#History"
+ ],
+ "sources": [
+  {
+   "label": "CITY OF BETHLEHEM, PA · NAZARETH, PA",
+   "year": 1741,
+   "at": "L1",
+   "until": "L3"
+  },
+  {
+   "label": "SALEM HISTORY · PSALM 76",
+   "year": 1629,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "JERICHO PUBLIC LIBRARY",
+   "year": 1692,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "HEBRON HISTORICAL SOCIETY · GENESIS 23",
+   "year": 1708,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "MOUNT SINAI, NY POST OFFICE",
+   "year": 1841,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "MOUNT TABOR, PORTLAND · ZION, ILLINOIS",
+   "year": 1901,
+   "at": "L7",
+   "until": "L9"
+  }
+ ],
+ "transcript": {
+  "score": 0.969,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Eight American towns came from here.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Christmas Eve, seventeen forty-one. Moravians name a Pennsylvania town after Bethlehem of Judea.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "A year earlier, Nazareth, Pennsylvania. Where Jesus grew up.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Salem, Massachusetts, sixteen twenty-nine. From shalom, and an old name for Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Long Island, sixteen ninety-two. A settlement renames itself Jericho.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Connecticut, seventeen oh eight. A town named Hebron, where the Bible buries Abraham.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Mount Sinai, Long Island. Legend says a postmaster picked it with a knitting needle.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Portland, Oregon: Mount Tabor, after the mountain in the Galilee.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And Zion, Illinois. A whole city named after Mount Zion.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Five of these names are older than the United States.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Almost four hundred years, and counting.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Part three, Europe, is on my profile.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, eight American towns came from here.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Eight American towns came from here. Christmas Eve, 1741. Moravian's name of Pennsylvania town after Bethlehem of Judea. A year earlier, Nazareth, Pennsylvania, where Jesus grew up. Salem, Massachusetts, 1629. From Shalom, and an old name for Jerusalem. Long Island, 1692. A settlement renames itself Jericho. Connecticut, 1708. A town named Hebron, where the Bible buries Abraham. Mount Sinai, Long Island. Legend says a postmaster picked it within knitting needle. Portland, Oregon, Mount Tabor, after the mountain in the Galilee, and Zion, Illinois, a whole city named after Mount Zion. Five of these names are older than the United States, almost 400 years and counting. Part 3, Europe is on my profile. If you love Israeli facts, follow Noam Rose for more. So, eight American towns came from here.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [
+   "map label \"Nazareth\" kept off screen at t 10.00 to 10.25 s (its y 1836 to 2466 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Jericho\" kept off screen at t 19.00 to 19.00 s (its y 1342 to 1342 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Hebron\" kept off screen at t 21.75 to 22.00 s (its y 2380 to 3541 is outside the main visual zone 540 to 1260): move the camera or the label"
+  ],
+  "file": "out/israel_names_p2_us.layout.json",
+  "igmask": "previews/israel_names_p2_us_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 49.37,
+ "opener": null,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 156.2,
+ "pron_gate": {
+  "result": "pass",
+  "n": 38,
+  "failed": [],
+  "unknown": [
+   "abraham",
+   "an",
+   "bethlehem",
+   "bible",
+   "city",
+   "eve",
+   "galilee",
+   "hebron",
+   "illinois",
+   "island",
+   "jericho",
+   "jerusalem",
+   "jesus",
+   "judea",
+   "long",
+   "massachusetts",
+   "moravians",
+   "mount",
+   "nazareth",
+   "old",
+   "oregon",
+   "pennsylvania",
+   "portland",
+   "renames",
+   "sinai",
+   "states",
+   "tabor",
+   "three",
+   "twenty_nine",
+   "united",
+   "years",
+   "zion"
+  ],
+  "sheet": "out/israel_names_p2_us.pron.mp3",
+  "vocalised": []
+ }
 }
