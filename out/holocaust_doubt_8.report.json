@@ -2,11 +2,11 @@
  "id": "holocaust_doubt_8",
  "account": "noamroz__",
  "template": "map_counter",
- "hook": "*1 in 4* doubt|the Holocaust.",
- "duration": 48.63,
+ "hook": "*1* in *4* doubt|the Holocaust.",
+ "duration": 51.53,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/holocaust_doubt_8.mp4",
@@ -47,7 +47,7 @@
   }
  ],
  "transcript": {
-  "score": 0.977,
+  "score": 1.0,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -66,8 +66,8 @@
     "flag": "ok"
    },
    {
-    "line": "The United States: sixteen percent doubt it. The UK, seventeen.",
-    "score": 0.8,
+    "line": "The United States: sixteen percent doubt it. The United Kingdom, seventeen.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -97,7 +97,7 @@
    },
    {
     "line": "So where do they hear about it instead? Their feed. One denial reel on Instagram: three point two million views.",
-    "score": 0.95,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -116,7 +116,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "One in four doubt the Holocaust. Eight countries. A thousand adults each. Did it happen? And were six million Jews really murdered? Start with the best score. Guess which country? The United States. 16% doubted. The UK. 17. Hungary. 19. Poland. And Romania. 23. Now Germany. The country that did it. 24%. And the worst? Two countries tie. Austria and France. One in four. And in France it gets worse. 46% of young adults had never heard of the Holocaust or weren't sure. So where did they hear about it instead? Their feed. One denial reel on Instagram. 3.2 million views. So here's the number to remember. 6 million. Send this to someone who has never heard it. If you love Israeli facts, follow Noam Rose for more. One in four doubt the Holocaust.",
+  "heard": "One in four doubt the holocaust. Eight countries, a thousand adults each. Did it happen? And were six million Jews really murdered? Start with the best score. Guess which country? The United States, 16% doubt it. The United Kingdom, 17. Hungary, 19. Poland and Romania, 23. Now Germany, the country that did it, 24%. And the worst? Two countries tie. Austria and France, one in four. And in France it gets worse, 46% of young adults had never heard of the Holocaust or weren't sure. So where do they hear about it instead? Their feed. One denial reel on Instagram. 3.2 million views. So here's the number to remember. 6 million. Send this to someone who has never heard it. If you love Israeli facts, follow Noam Rose for more. One in four doubt the Holocaust.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -129,17 +129,17 @@
   "igmask": "previews/holocaust_doubt_8_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 48.63,
+ "body_s": 51.53,
  "opener": null,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 100.0,
+ "render_s": 124.0,
  "pron_gate": {
   "result": "pass",
-  "n": 21,
+  "n": 23,
   "failed": [],
   "unknown": [
    "country",
@@ -147,6 +147,7 @@
    "france",
    "germany",
    "holocaust",
+   "kingdom",
    "one",
    "poland",
    "romania",
