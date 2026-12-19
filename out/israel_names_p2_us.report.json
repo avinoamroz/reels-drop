@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*8* American towns|came from *here.*",
- "duration": 49.37,
+ "duration": 50.13,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/israel_names_p2_us.mp4",
@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.977,
+  "score": 0.985,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -74,8 +74,8 @@
     "flag": "ok"
    },
    {
-    "line": "Christmas Eve, seventeen forty-one. Moravians name a Pennsylvania town after Bethlehem of Judea.",
-    "score": 0.929,
+    "line": "Christmas Eve, seventeen forty-one. Moravian settlers name a Pennsylvania town after Bethlehem of Judea.",
+    "score": 0.933,
     "flag": "ok"
    },
    {
@@ -99,8 +99,8 @@
     "flag": "ok"
    },
    {
-    "line": "Mount Sinai, Long Island. Legend says a postmaster picked it with a knitting needle.",
-    "score": 0.857,
+    "line": "Mount Sinai, New York. Legend says the postmaster chose it with a knitting needle.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -115,7 +115,7 @@
    },
    {
     "line": "Five of these names are older than the United States.",
-    "score": 1.0,
+    "score": 0.9,
     "flag": "ok"
    },
    {
@@ -134,7 +134,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Eight American towns came from here. Christmas Eve, 1741. Moravians named a Pennsylvania town after Bethlehem of Judea. A year earlier, Nazareth, Pennsylvania, where Jesus grew up. Salem, Massachusetts, 1629. From Shalom, and an old name for Jerusalem. Long Island, 1692. A settlement renames itself Jericho. Connecticut, 1708. A town named Hebron, where the Bible buries Abraham. Mount Sinai, Long Island. Legend says a postmaster picked it within knitting needle. Portland, Oregon. Mount Tabor, after the mountain in the Galilee, and Zion, Illinois, a whole city named after Mount Zion. Five of these names are older than the United States, almost 400 years and counting. Part 3, Europe is on my profile. If you love Israeli facts, follow Noam Rose for more. So eight American towns came from here.",
+  "heard": "Eight American towns came from here. Christmas Eve 1741. Moravian settlers named a Pennsylvania town after Bethlehem of Judea. A year earlier, Nazareth, Pennsylvania, where Jesus grew up. Salem, Massachusetts, 1629. From Shalom and an old name for Jerusalem. Long Island, 1692. A settlement renames itself Jericho. Connecticut, 1708. A town named Hebron where the Bible buries Abraham. Mount Sinai, New York. Legend says the postmaster chose it with a knitting needle. Portland, Oregon, Mount Tabor, After the Mountain in the Galilee, and Zion, Illinois, a whole city named after Mount Zion. Five of these names are older in the United States, almost 400 years and counting. Part 3 Europe is on my profile. If you love Israeli facts, follow Noam Rose for more. So eight American towns came from here.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -147,14 +147,14 @@
   "igmask": "previews/israel_names_p2_us_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 49.37,
+ "body_s": 50.15,
  "opener": null,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -1.9
  },
  "lint_warnings": [],
- "render_s": 84.1,
+ "render_s": 115.0,
  "pron_gate": {
   "result": "pass",
   "n": 38,
@@ -176,9 +176,10 @@
    "judea",
    "long",
    "massachusetts",
-   "moravians",
+   "moravian",
    "mount",
    "nazareth",
+   "new",
    "old",
    "oregon",
    "pennsylvania",
@@ -191,6 +192,7 @@
    "twenty_nine",
    "united",
    "years",
+   "york",
    "zion"
   ],
   "sheet": "out/israel_names_p2_us.pron.mp3",
