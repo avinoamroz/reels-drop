@@ -1,6 +1,178 @@
 {
-  "id": "magen_david_origin",
-  "status": "FAILED",
-  "run": "50525147053",
-  "log": "k/reels-drop/reels-drop/templates/core/common.py\", line 637, in layout_pass\n    with mp.get_context(\"fork\").Pool(os.cpu_count()) as P: items = P.map(_lay_one, ts, chunksize=4)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py\", line 367, in map\n    return self._map_async(func, iterable, mapstar, chunksize).get()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py\", line 774, in get\n    raise self._value\ncv2.error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1442: error: (-215:Assertion failed) (map1.type() == CV_16SC2 && (map2.empty() || map2.type() == CV_16UC1 || map2.type() == CV_16SC1)) || (map1.type() == CV_32FC1 && map2.type() == CV_32FC1) || (map1.type() == CV_32FC2 && map2.empty()) in function 'remap'\n\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/reels-drop/reels-drop/templates/render.py\", line 49, in <module>\n    main()\n  File \"/home/runner/work/reels-drop/reels-drop/templates/render.py\", line 34, in main\n    extra = mod.run(S) or {}\n            ^^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/star_story.py\", line 288, in run\n    encode(frame, END, f\"{work}/mix.m4a\", final, loop=True)\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 661, in encode\n    layout_pass(frame, dur)\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 639, in layout_pass\n    log(\"layout pass: pool failed, sequential:\", str(e)[:120]); items = [_lay_one(t) for t in ts]\n                                                                         ^^^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 620, in _lay_one\n    try: _LF[0](t)\n         ^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/star_story.py\", line 235, in frame\n    stage_star(cv, b or dict(t0=0.0), t, sa)\n  File \"/home/runner/work/reels-drop/reels-drop/templates/star_story.py\", line 201, in stage_star\n    im = flag_img(t); sc = 0.9 + 0.1 * eout(seg(t, t0, t0 + 0.8, lambda x: x))\n         ^^^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/star_story.py\", line 168, in flag_img\n    out = cv2.remap(arr, _xs, _ys + dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ncv2.error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1442: error: (-215:Assertion failed) (map1.type() == CV_16SC2 && (map2.empty() || map2.type() == CV_16UC1 || map2.type() == CV_16SC1)) || (map1.type() == CV_32FC1 && map2.type() == CV_32FC1) || (map1.type() == CV_32FC2 && map2.empty()) in function 'remap'\n\n"
+ "id": "magen_david_origin",
+ "account": "noamroz__",
+ "template": "star_story",
+ "hook": "This star is *2,700*|years old",
+ "duration": 54.4,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/magen_david_origin.mp4",
+  "cover": "covers/magen_david_origin_cover.jpg",
+  "preview": "previews/magen_david_origin_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/magen_david_origin_0.jpg",
+  "1": "out/frames/magen_david_origin_1.jpg",
+  "3": "out/frames/magen_david_origin_3.jpg",
+  "last": "out/frames/magen_david_origin_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nThis star is about 2,700 years old. So how did it end up on Israel's flag?\n\n1. Legend says King David carried it on his shield, hence the name Magen David, \"David's shield\". No ancient text links David to the star. Using the name for this star is first recorded in the early 14th century (Sefer ha-Gevul).\n2. The oldest undisputed example: a Jewish seal from Sidon, in today's Lebanon, 7th century BCE.\n3. For centuries it was a shape everyone used, as decoration and magic: Jews, Christians and Muslims (in Islam it was known as the Seal of Solomon). It sits next to a pentagram on the frieze of the ancient synagogue at Capernaum.\n4. 1008: the Leningrad Codex, the oldest complete Hebrew Bible, written in Cairo, has a six-pointed star on its carpet page.\n\nBtw, I check one piece of Israel's story at a time against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n5. 1354: Charles IV let the Jews of Prague carry their own flag, with the hexagram on it. From then on it became a distinctly Jewish symbol.\n6. 1897: the Zionist movement made it its emblem.\n7. 1941: the Nazis forced every Jew in the Reich aged 6 and over to wear it as a yellow badge.\n8. 28 October 1948: it went onto the flag of Israel.\n\nDo you wear this star? Tell me in the comments 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nלכוכב הזה כ-2,700 שנה. אז איך הוא הגיע לדגל ישראל? האגדה אומרת שהוא היה על המגן של דוד המלך, אבל אף טקסט עתיק לא קושר את דוד לכוכב. הדוגמה הוודאית העתיקה ביותר: חותם יהודי מצידון, המאה ה-7 לפני הספירה. במשך מאות שנים יהודים, נוצרים ומוסלמים השתמשו בו כקישוט וכסמל מאגי. ב-1008 הוא צויר בכתב יד לנינגרד, התנ\"ך השלם העתיק ביותר. ב-1354 קרל הרביעי התיר ליהודי פראג לשאת דגל משלהם, ועליו המגן דוד. ב-1897 התנועה הציונית אימצה אותו, הנאצים הפכו אותו לטלאי צהוב, וב-28 באוקטובר 1948 הוא עלה על דגל ישראל.\n\nאתם עונדים מגן דוד? ספרו לי בתגובות",
+ "hashtags": [
+  "#Israel",
+  "#MagenDavid",
+  "#JewishHistory"
+ ],
+ "sources": [
+  {
+   "label": "Encyclopaedia Judaica, Magen David",
+   "year": 2007,
+   "at": "L2",
+   "until": "L8"
+  },
+  {
+   "label": "Leningrad Codex, Cairo",
+   "year": 1008,
+   "at": "L8",
+   "until": "L9:1354"
+  },
+  {
+   "label": "Encyclopaedia Judaica, Magen David",
+   "year": 2007,
+   "at": "L9:1354",
+   "until": "L11"
+  },
+  {
+   "label": "USHMM: Reich badge decree, 1 Sep 1941",
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "Israel State Archives: flag adopted 28 Oct 1948",
+   "at": "L12",
+   "until": "L12:twenty"
+  }
+ ],
+ "transcript": {
+  "score": 0.922,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "This star is twenty seven hundred years old.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "So how did it end up on Israel's flag?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Legend says King David carried it on his shield. Magen Daveed: David's shield.",
+    "score": 0.846,
+    "flag": "ok"
+   },
+   {
+    "line": "True? No ancient text links David to this star.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The oldest real one is tiny. Guess where it was found.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Sidon, in today's Lebanon. A Jewish seal, seventh century B.C.E.",
+    "score": 0.667,
+    "flag": "MISS"
+   },
+   {
+    "line": "But here's the strange part: for two thousand years, it wasn't really a Jewish symbol.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jews, Christians and Muslims all drew it, as decoration and magic.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In ten oh eight, a scribe painted it into the oldest complete Hebrew Bible.",
+    "score": 0.786,
+    "flag": "MISS"
+   },
+   {
+    "line": "So when did it turn Jewish? In 1354, a king let Prague's Jews fly their own flag, with this star.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In 1897, the Zionists made it their emblem. Then came the darkest chapter.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "The Nazis forced Jews to wear it as a badge of shame.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Seven years later, it flew on Israel's flag. Twenty seven hundred years, and still flying.",
+    "score": 0.867,
+    "flag": "ok"
+   }
+  ],
+  "heard": "This star is 2,700 years old. So how did it end up on Israel's flag? Legend says King David carried it on his shield Magan David David's shield true no ancient text links David to the star the oldest real one is tiny Guess where it was found Sidon in today's Lebanon a Jewish seal 7th century BCE, but here's the strange part for 2,000 years it wasn't really a Jewish symbol. Jews, Christians and Muslims all drew it as decoration and magic. In 1008, the scribe painted it into the oldest complete Hebrew Bible. So when did it turn Jewish? In 1354, a king let Prague's Jews fly their own flag with this star. In 1897, the Zionist made it their emblem. Then came the darkest chapter. The Nazis forced Jews to wear it as a badge of shame. Seven years later, it flew on Israel's flag. 2700 years and still line.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OUTSIDE t 3.00 to 51.75 s: brand \"ISRAEL FACTS · NOAM ROZ · MAGEN DAVID 2026\" (box x 18 to 962, y 262 to 290) crosses the left edge 60, right edge 920, IG buttons",
+   "OUTSIDE t 36.75 to 41.25 s: credit \"Old New Synagogue, Prague. Yair Haklai, CC BY-SA 4.0\" (box x 8 to 972, y 1165 to 1201) crosses the left edge 60, right edge 920, IG buttons"
+  ],
+  "warnings": [],
+  "file": "out/magen_david_origin.layout.json",
+  "igmask": "previews/magen_david_origin_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 54.41,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [
+  "source without year: USHMM: Reich badge decree, 1 Sep 1941",
+  "source without year: Israel State Archives: flag adopted 28 Oct 1948"
+ ],
+ "render_s": 173.7,
+ "pron_gate": {
+  "result": "pass",
+  "n": 24,
+  "failed": [],
+  "unknown": [
+   "bible",
+   "christians",
+   "david",
+   "king",
+   "lebanon",
+   "magic",
+   "muslims",
+   "nazis",
+   "old",
+   "one",
+   "prague",
+   "two",
+   "years",
+   "zionists"
+  ],
+  "sheet": "out/magen_david_origin.pron.mp3",
+  "vocalised": []
+ }
 }
