@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "split_footage",
  "hook": "*173* UN resolutions.|Guess who.",
- "duration": 54.47,
+ "duration": 54.2,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -1.7
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/thats_why_un_split.mp4",
@@ -34,7 +34,8 @@
    "until": "L2"
   },
   {
-   "label": "UN CERD est. 2018; HRC vote 6 Oct 2022",
+   "label": "UN CERD est. 2018; HRC vote, 6 Oct",
+   "year": 2022,
    "at": "L2",
    "until": "L4"
   },
@@ -78,7 +79,7 @@
    },
    {
     "line": "The Human Rights Council voted down even a debate. Nineteen to seventeen. Resolutions: zero.",
-    "score": 1.0,
+    "score": 0.929,
     "flag": "ok"
    },
    {
@@ -87,8 +88,8 @@
     "flag": "ok"
    },
    {
-    "line": "Sri Lanka. A UN panel: up to forty thousand civilians killed in a few months. Resolutions: zero.",
-    "score": 0.941,
+    "line": "Sri Lanka. A UN panel: up to forty thousand civilians killed in the final months. Resolutions: zero.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -122,30 +123,26 @@
     "flag": "ok"
    }
   ],
-  "heard": "173 UN resolutions. Guess who? Same question. Four countries. How many General Assembly resolutions? China. A UN committee. Up to a million people held in camps. The Human Rights Council voted down even a debate. 19 to 17. Resolutions. Zero. Ethiopia. In Tigray, hundreds of thousands of civilians died. Resolutions. Zero. Sri Lanka. A UN panel. Up to 40,000 civilians killed in few months. Resolutions, zero. The Rights Council even commended the government in a text Sri Lanka wrote. Israel, 173. 2015 to 2024. Everyone else on earth, combined, 80. Same UN, different rules. One country is the Jewish state. Follow me for more Israel facts. 173. Guess who?",
+  "heard": "173 UN resolutions. Guess who? Same question, four countries. How many general assembly resolutions? China. A UN committee. Up to a million people held in camps. The Human Rights Council voted down even a debate. 19-17. Resolutions? Zero. Ethiopia. In Tigray, hundreds of thousands of civilians died. Resolutions? Zero. Sri Lanka. A UN panel. up to 40,000 civilians killed in the final months. Resolutions. Zero. The Rights Council even commended the government in a text Sri Lanka wrote. Israel. 173. 2015 to 2024. Everyone else on earth combined. 80. Same UN. Different rules. One country is the Jewish state. Follow me for more Israel facts. 173. Guess who?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OUTSIDE t 33.00 to 37.25 s: card sub \"HUMAN RIGHTS COUNCIL ON SRI LANKA · 2009\" (box x 40 to 940, y 1203 to 1231) crosses the left edge 60, right edge 920, IG buttons"
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/thats_why_un_split.layout.json",
   "igmask": "previews/thats_why_un_split_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 54.46,
+ "body_s": 54.21,
  "mix": {
   "lufs": -16.2,
-  "true_peak": -1.7
+  "true_peak": -2.1
  },
- "lint_warnings": [
-  "source without year: UN CERD est. 2018; HRC vote 6 Oct 2022"
- ],
- "render_s": 169.0,
+ "lint_warnings": [],
+ "render_s": 127.4,
  "pron_gate": {
   "result": "pass",
   "n": 23,
