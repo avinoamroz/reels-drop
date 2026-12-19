@@ -1,0 +1,335 @@
+{
+ "id": "guess_country_lebanon",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*30+* jobs banned.|Guess the *country.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.1,
+  "maxpause": 0.3,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Thirty plus": "30+",
+  "thirty plus": "30+",
+  "nineteen forty-eight": "1948",
+  "two thousand one": "2001",
+  "twenty twenty-six": "2026",
+  "nineteen of a hundred and twenty": "19 of 120",
+  "Over thirty": "Over 30"
+ },
+ "lines": [
+  {
+   "say": "Thirty plus jobs, banned. Guess the country.",
+   "gap": 0.2,
+   "he": "יותר מ-30 מקצועות אסורים. נחשו איזו מדינה."
+  },
+  {
+   "say": "They're Palestinians. Their families arrived here in nineteen forty-eight.",
+   "he": "הם פלסטינים. המשפחות שלהם הגיעו לכאן ב-1948."
+  },
+  {
+   "say": "Three generations, born here. Still no citizenship.",
+   "he": "שלושה דורות שנולדו כאן. ועדיין בלי אזרחות."
+  },
+  {
+   "say": "So they can't vote.",
+   "he": "אז הם לא יכולים להצביע."
+  },
+  {
+   "say": "Want to buy a home? Since two thousand one, the law says no.",
+   "he": "לקנות דירה? מאז 2001 החוק אומר לא."
+  },
+  {
+   "say": "Want to be a doctor, a lawyer, an engineer? Over thirty professions are off limits.",
+   "he": "רופא, עורך דין, מהנדס? יותר מ-30 מקצועות סגורים בפניהם."
+  },
+  {
+   "say": "And their camps are ringed by checkpoints.",
+   "he": "והמחנות שלהם מוקפים במחסומים."
+  },
+  {
+   "say": "Born here. Raised here. Still foreigners.",
+   "he": "נולדו כאן. גדלו כאן. ועדיין זרים."
+  },
+  {
+   "say": "So, which country is it?",
+   "he": "אז איזו מדינה זו?"
+  },
+  {
+   "say": "This country is Lebanon.",
+   "gap": 0.25,
+   "he": "המדינה הזאת היא לבנון."
+  },
+  {
+   "say": "Now, the same test for Arab citizens of Israel.",
+   "he": "עכשיו, אותו מבחן לאזרחים הערבים של ישראל."
+  },
+  {
+   "say": "In twenty twenty-six, Arab parties won nineteen of a hundred and twenty Knesset seats.",
+   "he": "ב-2026 מפלגות ערביות זכו ב-19 מתוך 120 מושבים."
+  },
+  {
+   "say": "A Muslim judge sits on the Supreme Court.",
+   "he": "שופט מוסלמי יושב בבית המשפט העליון."
+  },
+  {
+   "say": "One in four doctors is Arab. Almost half the pharmacists.",
+   "he": "אחד מכל ארבעה רופאים הוא ערבי. כמעט חצי מהרוקחים."
+  },
+  {
+   "say": "Send this to the next person who asks.",
+   "he": "שלחו את זה למי שהבא ישאל."
+  },
+  {
+   "say": "So, guess the country.",
+   "he": "אז, נחשו איזו מדינה."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "GUESS THE COUNTRY",
+   "year": 2026
+  },
+  "title": {
+   "text": "Guess the *country*"
+  },
+  "titles": [
+   {
+    "at": "L9",
+    "until": "L10",
+    "text": "This is *Lebanon*"
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Arab citizens of *Israel*"
+   }
+  ],
+  "cam0": [
+   35.9,
+   32.4,
+   11.5,
+   560
+  ],
+  "score": false,
+  "legend": "",
+  "row0": 862,
+  "rowh": 82,
+  "label_sz": 46,
+  "cell_sz": 56,
+  "head_sz": 44,
+  "rows": [
+   {
+    "label": "Citizenship",
+    "at": "L2:citizenship"
+   },
+   {
+    "label": "Vote",
+    "at": "L3:vote"
+   },
+   {
+    "label": "Buy a home",
+    "at": "L4:buy"
+   },
+   {
+    "label": "Doctor or lawyer",
+    "at": "L5:doctor"
+   },
+   {
+    "label": "Move freely",
+    "at": "L6:checkpoints"
+   }
+  ],
+  "countries": {
+   "Q": {
+    "name": "Country ?",
+    "flags": [
+     ""
+    ],
+    "short": "?"
+   },
+   "LBN": {
+    "name": "Lebanon",
+    "flag": "LB",
+    "short": "LBN",
+    "cells": [
+     "N",
+     "N",
+     "N",
+     "N",
+     "P"
+    ]
+   },
+   "ISR": {
+    "name": "Israel",
+    "flag": "IL",
+    "short": "ISR",
+    "cells": [
+     "Y",
+     "Y",
+     "Y",
+     "Y",
+     "Y"
+    ]
+   }
+  },
+  "steps": [
+   {
+    "at": "L1",
+    "cols": [
+     "Q"
+    ],
+    "cells": {
+     "Q": [
+      {
+       "v": "N",
+       "at": "L2:citizenship"
+      },
+      {
+       "v": "N",
+       "at": "L3:vote"
+      },
+      {
+       "v": "N",
+       "at": "L4:buy"
+      },
+      {
+       "v": "N",
+       "at": "L5:doctor"
+      },
+      {
+       "v": "P",
+       "at": "L6:checkpoints"
+      }
+     ]
+    },
+    "cam": [
+     35.9,
+     32.4,
+     11.5,
+     560
+    ],
+    "chips": [],
+    "lit": [],
+    "hl": "Q"
+   },
+   {
+    "at": "L9",
+    "cols": [
+     "LBN"
+    ],
+    "fill": {
+     "LBN": "L9:lebanon"
+    },
+    "hl": "LBN",
+    "chips": [
+     "LBN"
+    ],
+    "cam_codes": [
+     "LBN"
+    ]
+   },
+   {
+    "at": "L10",
+    "cols": [
+     "LBN",
+     "ISR"
+    ],
+    "fill": {
+     "LBN": "L10",
+     "ISR": "L10:israel"
+    },
+    "hl": "ISR",
+    "chips": [
+     "ISR"
+    ],
+    "cam_codes": [
+     "ISR",
+     "LBN"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L4:law",
+    "until": "L5",
+    "src": "LAW 296 · 2001",
+    "text": "Palestinians *can't buy* property"
+   },
+   {
+    "at": "L5:thirty",
+    "until": "L6",
+    "src": "AMNESTY INTERNATIONAL · 2023",
+    "text": "*30+* professions off limits"
+   },
+   {
+    "at": "L6:checkpoints",
+    "until": "L7",
+    "src": "UK HOME OFFICE · 2024",
+    "text": "*Checkpoints* around the camps"
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "NPR · 2026",
+    "text": "Arab parties: *19* of 120 Knesset seats",
+    "photo": "photos/jl_il_knesset.jpg",
+    "credit": "Clema12, CC BY-SA 4.0"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "src": "JUDICIARY OF ISRAEL · 2022",
+    "text": "Justice Khaled Kabub: *Supreme Court*",
+    "photo": "photos/npz_court.jpg",
+    "credit": "Fallaner, CC BY-SA 4.0"
+   },
+   {
+    "at": "L13",
+    "until": "L14",
+    "src": "ROSEN AND MIAARI · 2025",
+    "text": "Arab: *1 in 4* doctors, *49%* of pharmacists"
+   }
+  ],
+  "loop_at": "L15",
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Amnesty 2023, HRW 2010, UK Home Office",
+   "year": 2024,
+   "at": "L1",
+   "until": "L9"
+  },
+  {
+   "label": "Lebanon law 296 of 2001, Amnesty",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "NPR 2026, Judiciary of Israel, Rosen and Miaari",
+   "year": 2025,
+   "at": "L11",
+   "until": "L14"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#Lebanon",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 14.0,
+  "line1": "Born here. Still foreigners.",
+  "line2": "GUESS THE COUNTRY",
+  "sub": "5 CLUES · 1 COUNTRY · 1 TWIST"
+ }
+}

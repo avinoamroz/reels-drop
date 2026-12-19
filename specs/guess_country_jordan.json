@@ -1,0 +1,336 @@
+{
+ "id": "guess_country_jordan",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*100,000+,* no citizenship.|Guess the *country.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.1,
+  "maxpause": 0.3,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "A hundred thousand plus": "100,000+",
+  "nineteen sixty-seven": "1967",
+  "twenty eighteen": "2018",
+  "two thousand four": "2004",
+  "two thousand eight": "2008",
+  "two thousand seven hundred": "2,700",
+  "twenty twenty-six": "2026",
+  "Almost sixty": "Almost 60"
+ },
+ "lines": [
+  {
+   "say": "A hundred thousand plus. No citizenship. Guess the country.",
+   "gap": 0.2,
+   "he": "יותר מ-100,000 איש בלי אזרחות. נחשו איזו מדינה."
+  },
+  {
+   "say": "They're Palestinians from Gaza. They fled here in nineteen sixty-seven.",
+   "he": "הם פלסטינים מעזה. הם ברחו לכאן ב-1967."
+  },
+  {
+   "say": "Almost sixty years later, still no citizenship. Just a temporary passport.",
+   "he": "כמעט 60 שנה אחר כך, עדיין בלי אזרחות. רק דרכון זמני."
+  },
+  {
+   "say": "Most government jobs? Closed to them.",
+   "he": "רוב המשרות בממשלה? סגורות בפניהם."
+  },
+  {
+   "say": "Lawyer or engineer? They can't join the professional unions.",
+   "he": "עורך דין או מהנדס? אסור להם להצטרף לאיגודים המקצועיים."
+  },
+  {
+   "say": "University? They pay foreigner prices.",
+   "he": "אוניברסיטה? הם משלמים מחיר של זרים."
+  },
+  {
+   "say": "And owning land was banned until twenty eighteen.",
+   "he": "ובעלות על קרקע הייתה אסורה עד 2018."
+  },
+  {
+   "say": "From two thousand four to two thousand eight, over two thousand seven hundred citizens of Palestinian origin lost their citizenship.",
+   "he": "בין 2004 ל-2008, יותר מ-2,700 אזרחים ממוצא פלסטיני איבדו את האזרחות."
+  },
+  {
+   "say": "So, which country is it?",
+   "he": "אז איזו מדינה זו?"
+  },
+  {
+   "say": "This country is Jordan. Most Palestinians there are citizens. These Gazans are not.",
+   "gap": 0.25,
+   "he": "המדינה הזאת היא ירדן. רוב הפלסטינים שם אזרחים. העזתים האלה לא."
+  },
+  {
+   "say": "Now, the same test for Arab citizens of Israel.",
+   "he": "עכשיו, אותו מבחן לאזרחים הערבים של ישראל."
+  },
+  {
+   "say": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+   "he": "ב-2026 מפלגות ערביות זכו ב-19 מושבים בכנסת."
+  },
+  {
+   "say": "A Muslim judge sits on the Supreme Court.",
+   "he": "שופט מוסלמי יושב בבית המשפט העליון."
+  },
+  {
+   "say": "And one in four doctors is Arab.",
+   "he": "ואחד מכל ארבעה רופאים הוא ערבי."
+  },
+  {
+   "say": "Did you guess it? Tell me in the comments.",
+   "he": "ניחשתם? ספרו לי בתגובות."
+  },
+  {
+   "say": "So, guess the country.",
+   "he": "אז, נחשו איזו מדינה."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "GUESS THE COUNTRY",
+   "year": 2026
+  },
+  "title": {
+   "text": "Guess the *country*"
+  },
+  "titles": [
+   {
+    "at": "L9",
+    "until": "L10",
+    "text": "This is *Jordan*"
+   },
+   {
+    "at": "L10",
+    "until": "L14",
+    "text": "Arab citizens of *Israel*"
+   }
+  ],
+  "cam0": [
+   35.9,
+   32.4,
+   11.5,
+   560
+  ],
+  "score": false,
+  "legend": "",
+  "row0": 862,
+  "rowh": 82,
+  "label_sz": 46,
+  "cell_sz": 56,
+  "head_sz": 44,
+  "rows": [
+   {
+    "label": "Citizenship",
+    "at": "L2:citizenship"
+   },
+   {
+    "label": "Government job",
+    "at": "L3:government"
+   },
+   {
+    "label": "Join law union",
+    "at": "L4:unions"
+   },
+   {
+    "label": "Local tuition",
+    "at": "L5:foreigner"
+   },
+   {
+    "label": "Own land",
+    "at": "L6:land"
+   }
+  ],
+  "countries": {
+   "Q": {
+    "name": "Country ?",
+    "flags": [
+     ""
+    ],
+    "short": "?"
+   },
+   "JOR": {
+    "name": "Jordan",
+    "flag": "JO",
+    "short": "JOR",
+    "cells": [
+     "N",
+     "N",
+     "N",
+     "N",
+     "P"
+    ]
+   },
+   "ISR": {
+    "name": "Israel",
+    "flag": "IL",
+    "short": "ISR",
+    "cells": [
+     "Y",
+     "Y",
+     "Y",
+     "Y",
+     "Y"
+    ]
+   }
+  },
+  "steps": [
+   {
+    "at": "L1",
+    "cols": [
+     "Q"
+    ],
+    "cells": {
+     "Q": [
+      {
+       "v": "N",
+       "at": "L2:citizenship"
+      },
+      {
+       "v": "N",
+       "at": "L3:government"
+      },
+      {
+       "v": "N",
+       "at": "L4:unions"
+      },
+      {
+       "v": "N",
+       "at": "L5:foreigner"
+      },
+      {
+       "v": "P",
+       "at": "L6:land"
+      }
+     ]
+    },
+    "cam": [
+     35.9,
+     32.4,
+     11.5,
+     560
+    ],
+    "chips": [],
+    "lit": [],
+    "hl": "Q"
+   },
+   {
+    "at": "L9",
+    "cols": [
+     "JOR"
+    ],
+    "fill": {
+     "JOR": "L9:jordan"
+    },
+    "hl": "JOR",
+    "chips": [
+     "JOR"
+    ],
+    "cam_codes": [
+     "JOR"
+    ]
+   },
+   {
+    "at": "L10",
+    "cols": [
+     "JOR",
+     "ISR"
+    ],
+    "fill": {
+     "JOR": "L10",
+     "ISR": "L10:israel"
+    },
+    "hl": "ISR",
+    "chips": [
+     "ISR"
+    ],
+    "cam_codes": [
+     "ISR",
+     "JOR"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L2:temporary",
+    "until": "L3",
+    "src": "FORCED MIGRATION REVIEW · 2006",
+    "text": "Up to *150,000* Gazans, *no* citizenship"
+   },
+   {
+    "at": "L4:unions",
+    "until": "L5",
+    "src": "AMNESTY INTERNATIONAL · 2023",
+    "text": "Barred from law and *engineering* unions"
+   },
+   {
+    "at": "L7:over",
+    "until": "L8",
+    "src": "HUMAN RIGHTS WATCH · 2010",
+    "text": "*2,700+* stripped of citizenship"
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "NPR · 2026",
+    "text": "Arab parties: *19* of 120 Knesset seats",
+    "photo": "photos/jl_il_knesset.jpg",
+    "credit": "Clema12, CC BY-SA 4.0"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "src": "JUDICIARY OF ISRAEL · 2022",
+    "text": "Justice Khaled Kabub: *Supreme Court*",
+    "photo": "photos/npz_court.jpg",
+    "credit": "Fallaner, CC BY-SA 4.0"
+   },
+   {
+    "at": "L13",
+    "until": "L14",
+    "src": "ROSEN AND MIAARI · 2025",
+    "text": "*1 in 4* doctors in Israel is Arab"
+   }
+  ],
+  "loop_at": "L15",
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "FMR 2006, Amnesty 2023, HRW",
+   "year": 2010,
+   "at": "L1",
+   "until": "L9"
+  },
+  {
+   "label": "Amnesty International, Jordan census 2016",
+   "year": 2023,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "NPR 2026, Judiciary of Israel, Rosen and Miaari",
+   "year": 2025,
+   "at": "L11",
+   "until": "L14"
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#Jordan",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 14.0,
+  "line1": "60 years. No passport.",
+  "line2": "GUESS THE COUNTRY",
+  "sub": "5 CLUES · 1 COUNTRY · 1 TWIST"
+ }
+}
