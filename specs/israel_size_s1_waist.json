@@ -1,0 +1,208 @@
+{
+ "id": "israel_size_s1_waist",
+ "hook": "Israel's narrowest point: *15* km",
+ "account": "noamroz__",
+ "template": "size_story",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.05,
+  "gap": 0.35,
+  "maxpause": 0.3
+ },
+ "story": true,
+ "is_ai_generated": true,
+ "layout": {
+  "enforce": true
+ },
+ "lines": [
+  {
+   "say": "Israel at its narrowest? Just fifteen kilometres.",
+   "gap": 0.5
+  },
+  {
+   "say": "From the Green Line to the sea.",
+   "gap": 0.6
+  },
+  {
+   "say": "Now lay that same line on Manhattan.",
+   "gap": 1.0
+  },
+  {
+   "say": "It runs out before the island does."
+  }
+ ],
+ "data": {
+  "cam0": [
+   34.92,
+   32.18,
+   170,
+   900
+  ],
+  "drift": [
+   0.12,
+   1.5
+  ],
+  "cams": [
+   {
+    "at": "L1-0.2",
+    "view": [
+     34.89,
+     32.18,
+     75,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L2:lay",
+    "view": [
+     -73.965,
+     40.8,
+     30,
+     860
+    ],
+    "dur": 1.6
+   }
+  ],
+  "plain": [
+   [
+    "L2:lay+0.7",
+    "END+2"
+   ]
+  ],
+  "home_on": [
+   [
+    0,
+    "L2:lay+1.0"
+   ]
+  ],
+  "highlight": [
+   {
+    "target": "NYC5",
+    "at": "L2:lay+0.9",
+    "fill": "#132B52",
+    "line": "#3C70B0",
+    "fa": 0.95,
+    "lw": 2
+   },
+   {
+    "target": "MANH",
+    "at": "L2:lay+0.9",
+    "lw": 3
+   }
+  ],
+  "lines": [
+   {
+    "at": 0.0,
+    "until": "L2:lay+0.5",
+    "pts": [
+     [
+      34.804,
+      32.196
+     ],
+     [
+      34.956,
+      32.161
+     ]
+    ],
+    "grow": 0.7,
+    "label": "15 km",
+    "dy": -62,
+    "size": 56
+   },
+   {
+    "at": "L2e+0.05",
+    "pts": [
+     [
+      -74.0151,
+      40.7003
+     ],
+     [
+      -73.95,
+      40.8259
+     ]
+    ],
+    "grow": 1.1,
+    "label": "15 km",
+    "lab": [
+     -73.985,
+     40.762
+    ],
+    "dx": -190,
+    "dy": 0,
+    "size": 56
+   }
+  ],
+  "pins": [
+   {
+    "at": 0.5,
+    "until": "L2:lay+0.4",
+    "lon": 34.78,
+    "lat": 32.08,
+    "text": "Tel Aviv",
+    "dx": -150,
+    "dy": 40,
+    "size": 46
+   }
+  ],
+  "tags": [
+   {
+    "at": 0.6,
+    "until": "L2:lay+0.4",
+    "lon": 35.25,
+    "lat": 32.12,
+    "text": "Judea and Samaria",
+    "dx": 120,
+    "dy": -30,
+    "size": 42,
+    "col": "grey"
+   },
+   {
+    "at": 0.6,
+    "until": "L2:lay+0.4",
+    "lon": 35.25,
+    "lat": 32.12,
+    "text": "(West Bank)",
+    "dx": 120,
+    "dy": 34,
+    "size": 42,
+    "col": "grey"
+   }
+  ],
+  "panels": [
+   {
+    "at": "L0e+0.5",
+    "until": "L2:lay+0.3",
+    "name": "Israel at its narrowest",
+    "big": "15 km",
+    "sub": "from the Green Line to the sea"
+   },
+   {
+    "at": "L2:lay+0.9",
+    "name": "Manhattan",
+    "big": "21.6 km long",
+    "sub": "Israel at its narrowest: 15 km"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "BICOM: Israel's narrowest width about 15 km (9 mi)",
+   "year": 2026,
+   "at": "L0e+0.5",
+   "until": "L2:lay+0.3"
+  },
+  {
+   "label": "WorldAtlas: Manhattan 13.4 mi (21.6 km) long",
+   "year": 2026,
+   "at": "L2:lay+0.9"
+  }
+ ],
+ "cover": {
+  "t": 2.5,
+  "text": "Israel at its narrowest:|*15* km"
+ }
+}

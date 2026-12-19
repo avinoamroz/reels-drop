@@ -1,0 +1,164 @@
+{
+ "id": "israel_size_s4_florida",
+ "hook": "Israel top to bottom: *420* km",
+ "account": "noamroz__",
+ "template": "size_story",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.05,
+  "gap": 0.35,
+  "maxpause": 0.3
+ },
+ "story": true,
+ "is_ai_generated": true,
+ "layout": {
+  "enforce": true
+ },
+ "lines": [
+  {
+   "say": "Israel, top to bottom? About four hundred twenty kilometres.",
+   "gap": 0.5
+  },
+  {
+   "say": "Drop it on Florida, starting at Jacksonville.",
+   "gap": 0.5
+  },
+  {
+   "say": "It doesn't even reach Miami.",
+   "gap": 0.9
+  },
+  {
+   "say": "Share this with a friend who thinks Israel is huge."
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.15,
+   31.45,
+   760,
+   900
+  ],
+  "drift": [
+   0.1,
+   1.5
+  ],
+  "cams": [
+   {
+    "at": "L1:drop",
+    "view": [
+     -81.4,
+     28.0,
+     820,
+     900
+    ],
+    "dur": 1.6
+   }
+  ],
+  "lines": [
+   {
+    "at": 0.2,
+    "until": "L1:drop+0.3",
+    "pts": [
+     [
+      35.578,
+      33.277
+     ],
+     [
+      34.951,
+      29.557
+     ]
+    ],
+    "grow": 1.0,
+    "label": "420 km",
+    "lab": [
+     35.26,
+     31.4
+    ],
+    "dx": 200,
+    "dy": 0,
+    "size": 56
+   }
+  ],
+  "highlight": [
+   {
+    "target": "FL",
+    "at": "L1:drop+0.6",
+    "fa": 0.95
+   }
+  ],
+  "beats": [
+   {
+    "target": "FL",
+    "ll": [
+     [
+      -82.072,
+      28.346
+     ]
+    ],
+    "at": "L1:jacksonville+0.2",
+    "fly": [
+     "L1:drop",
+     "L1:jacksonville+0.2"
+    ],
+    "hero": 1,
+    "no_counter": true,
+    "clip": false
+   }
+  ],
+  "pins": [
+   {
+    "at": "L1:jacksonville",
+    "lon": -81.656,
+    "lat": 30.332,
+    "text": "Jacksonville",
+    "dx": 230,
+    "dy": 30,
+    "size": 48
+   },
+   {
+    "at": "L2:miami",
+    "lon": -80.192,
+    "lat": 25.762,
+    "text": "Miami",
+    "dx": -150,
+    "dy": 0,
+    "size": 48
+   }
+  ],
+  "panels": [
+   {
+    "at": "L0e+0.5",
+    "until": "L3-0.2",
+    "name": "Israel, top to bottom",
+    "big": "420 km",
+    "sub": "Jacksonville to Miami: 528 km"
+   }
+  ]
+ },
+ "end": {
+  "at": "L3",
+  "balance": "Share this with a friend who thinks Israel is *huge*",
+  "cta": "Follow @noamroz__"
+ },
+ "sources": [
+  {
+   "label": "Israel MFA: Israel is some 420 km long",
+   "year": 2026,
+   "at": 0.3,
+   "until": "L1:drop+0.4"
+  },
+  {
+   "label": "distancefrom.co: Jacksonville to Miami 528 km, straight line",
+   "year": 2026,
+   "at": "L1:jacksonville",
+   "until": "L3-0.2"
+  }
+ ],
+ "cover": {
+  "t": 2.5,
+  "text": "Israel top to bottom:|*420* km"
+ }
+}

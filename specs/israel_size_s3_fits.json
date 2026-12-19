@@ -1,0 +1,179 @@
+{
+ "id": "israel_size_s3_fits",
+ "hook": "*31* Israels fit in Texas",
+ "account": "noamroz__",
+ "template": "size_story",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.05,
+  "gap": 0.35,
+  "maxpause": 0.3
+ },
+ "story": true,
+ "is_ai_generated": true,
+ "layout": {
+  "enforce": true
+ },
+ "lines": [
+  {
+   "say": "Thirty-one Israels fit in Texas.",
+   "gap": 0.8
+  },
+  {
+   "say": "The whole United States? Four hundred forty-five.",
+   "gap": 0.7
+  },
+  {
+   "say": "Saudi Arabia? Ninety-seven.",
+   "gap": 0.7
+  },
+  {
+   "say": "The Arab League states? Almost six hundred.",
+   "gap": 0.7
+  },
+  {
+   "say": "And Russia? Seven hundred seventy-five."
+  }
+ ],
+ "data": {
+  "cam0": [
+   -99.3,
+   31.3,
+   1900,
+   900
+  ],
+  "drift": [
+   0.1,
+   1.5
+  ],
+  "cams": [
+   {
+    "at": "L1-0.2",
+    "view": [
+     -112,
+     50,
+     7600,
+     950
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L2-0.3",
+    "view": [
+     44.5,
+     24.5,
+     2800,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L3-0.2",
+    "view": [
+     22,
+     23,
+     8200,
+     900
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L4-0.3",
+    "view": [
+     98,
+     60,
+     9800,
+     900
+    ],
+    "dur": 1.2
+   }
+  ],
+  "beats": [
+   {
+    "target": "TX",
+    "at": 0.3,
+    "hero": 2,
+    "hero_gap": 0.3,
+    "fill": 1.0,
+    "counter_at": "L0e+0.35",
+    "until": "L1+0.3",
+    "name": "Texas",
+    "value": 31
+   },
+   {
+    "target": "USA",
+    "at": "L1:whole",
+    "hero": 1,
+    "fill": 1.3,
+    "until": "L2",
+    "name": "The United States",
+    "value": 445
+   },
+   {
+    "target": "SAU",
+    "at": "L2:arabia",
+    "n": 97,
+    "hero": 1,
+    "fill": 0.9,
+    "until": "L3",
+    "name": "Saudi Arabia",
+    "value": 97
+   },
+   {
+    "target": "ARAB",
+    "at": "L3:league",
+    "hero": 1,
+    "fill": 1.3,
+    "until": "L4",
+    "name": "Arab League states",
+    "value": 596
+   },
+   {
+    "target": "RUS",
+    "at": "L4:russia",
+    "hero": 1,
+    "fill": 1.4,
+    "name": "Russia",
+    "value": 775
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Israel CBS: 22,072 km², incl. Golan Heights and East Jerusalem",
+   "year": 2023,
+   "at": 0,
+   "until": "L0e+0.35"
+  },
+  {
+   "label": "US Census Bureau, total area (land and water)",
+   "year": 2010,
+   "at": "L0e+0.35",
+   "until": "L2"
+  },
+  {
+   "label": "UN Statistics Division, surface area",
+   "year": 2024,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Arab League members' areas summed, excl. West Bank and Gaza",
+   "year": 2026,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "UN Statistics Division, surface area",
+   "year": 2024,
+   "at": "L4"
+  }
+ ],
+ "cover": {
+  "t": 2.5,
+  "text": "How many *Israels*|fit in Texas?"
+ }
+}

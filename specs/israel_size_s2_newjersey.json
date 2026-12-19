@@ -1,0 +1,132 @@
+{
+ "id": "israel_size_s2_newjersey",
+ "hook": "*22,072* km²: about New Jersey",
+ "account": "noamroz__",
+ "template": "size_story",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.05,
+  "gap": 0.35,
+  "maxpause": 0.3
+ },
+ "story": true,
+ "is_ai_generated": true,
+ "layout": {
+  "enforce": true
+ },
+ "lines": [
+  {
+   "say": "Israel is about the size of New Jersey.",
+   "gap": 0.9
+  },
+  {
+   "say": "Or Wales.",
+   "gap": 1.3
+  },
+  {
+   "say": "Or Slovenia.",
+   "gap": 1.0
+  },
+  {
+   "say": "Same outline. True size. Every time."
+  }
+ ],
+ "data": {
+  "cam0": [
+   -74.55,
+   40.15,
+   680,
+   900
+  ],
+  "drift": [
+   0.1,
+   1.5
+  ],
+  "cams": [
+   {
+    "at": "L1-0.15",
+    "view": [
+     -3.7,
+     52.3,
+     680,
+     900
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L2-0.1",
+    "view": [
+     14.9,
+     46.1,
+     680,
+     900
+    ],
+    "dur": 1.0
+   }
+  ],
+  "beats": [
+   {
+    "target": "NJ",
+    "at": 0.35,
+    "hero": 1,
+    "counter_at": "L0e+0.4",
+    "until": "L1+0.25",
+    "name": "New Jersey",
+    "big": "22,591 km²",
+    "sub": "Israel: 22,072 km²",
+    "clip": false
+   },
+   {
+    "target": "WLS",
+    "at": "L1+1.25",
+    "hero": 1,
+    "until": "L2+0.2",
+    "name": "Wales",
+    "big": "20,783 km²",
+    "sub": "Israel: 22,072 km²",
+    "clip": false
+   },
+   {
+    "target": "SVN",
+    "at": "L2+0.85",
+    "hero": 1,
+    "name": "Slovenia",
+    "big": "20,271 km²",
+    "sub": "Israel: 22,072 km²",
+    "clip": false
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Israel CBS: 22,072 km², incl. Golan Heights and East Jerusalem",
+   "year": 2023,
+   "at": 0,
+   "until": "L0e+0.4"
+  },
+  {
+   "label": "US Census Bureau: New Jersey total area 22,591 km²",
+   "year": 2010,
+   "at": "L0e+0.4",
+   "until": "L1+0.25"
+  },
+  {
+   "label": "ONS Standard Area Measurements: Wales",
+   "year": 2024,
+   "at": "L1+1.1",
+   "until": "L2+0.2"
+  },
+  {
+   "label": "Government of Slovenia: 20,271 km²",
+   "year": 2026,
+   "at": "L2+0.7"
+  }
+ ],
+ "cover": {
+  "t": 2.5,
+  "text": "Israel:|about *New Jersey*"
+ }
+}
