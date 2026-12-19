@@ -1,0 +1,899 @@
+{
+ "id": "israel_names_p3_eu",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*5* European towns|rebuilt *Jerusalem.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.08,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Five European": "5 European",
+  "five European": "5 European",
+  "twenty-three years": "23 years",
+  "sixteen fifty-six": "1656",
+  "Fourteen thirteen": "1413",
+  "fifteen hundred years": "1,500 years",
+  "Henry the Fourth": "Henry IV"
+ },
+ "lines": [
+  {
+   "say": "Five European towns rebuilt Jerusalem.",
+   "gap": 0.15
+  },
+  {
+   "say": "Not as a metaphor. In stone, after walking there.",
+   "screen": "Not a metaphor. *In stone.*"
+  },
+  {
+   "say": "Bologna, fifth century. A bishop copies the Holy Sepulchre of Jerusalem. Locals call it Holy Jerusalem.",
+   "screen": "*#1* Bologna, Italy"
+  },
+  {
+   "say": "Bruges. A merchant family travels to Jerusalem, takes notes, and builds the Jerusalem Church at home.",
+   "screen": "*#2* Bruges, Belgium"
+  },
+  {
+   "say": "In eastern Germany, a pilgrim comes home from the Holy Land and copies it. It takes twenty-three years.",
+   "screen": "*#3* Görlitz, Germany"
+  },
+  {
+   "say": "In the Italian Alps, a friar builds a small Holy Land on a mountain. They call it the New Jerusalem.",
+   "screen": "*#4* Varallo, Italy"
+  },
+  {
+   "say": "Near Moscow, sixteen fifty-six. A patriarch founds New Jerusalem. The local river plays the Jordan.",
+   "screen": "*#5* Istra, Russia"
+  },
+  {
+   "say": "And London. Fourteen thirteen. King Henry the Fourth plans a journey to the Holy Land.",
+   "screen": "*Bonus:* London, *1413*"
+  },
+  {
+   "say": "A prophecy said he would die in Jerusalem.",
+   "screen": "He would die *in Jerusalem*"
+  },
+  {
+   "say": "He collapses at Westminster Abbey, wakes up, and asks where he is.",
+   "screen": "Westminster Abbey"
+  },
+  {
+   "say": "The answer: Jerusalem. The Jerusalem Chamber. He dies there.",
+   "screen": "The *Jerusalem* Chamber"
+  },
+  {
+   "say": "Europe has copied Jerusalem for over fifteen hundred years. The original never moved.",
+   "screen": "The original *never moved*"
+  },
+  {
+   "say": "Which copy have you seen? Tell me in the comments.",
+   "screen": "Which copy have *you* seen?"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, five European towns rebuilt Jerusalem.",
+   "screen": "*5* European towns rebuilt *Jerusalem*"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "cam0": [
+   20.5,
+   43.0,
+   44.0
+  ],
+  "hook_y": 420,
+  "brand": {
+   "text": "Israel Facts · Noam Roz",
+   "show": [
+    [
+     "L1",
+     "L2"
+    ]
+   ]
+  },
+  "cams": [
+   {
+    "at": 0.05,
+    "view": [
+     20.5,
+     43.0,
+     44.0,
+     900
+    ],
+    "dur": 2.8
+   },
+   {
+    "at": "L2-0.3",
+    "view": [
+     11.348,
+     44.492,
+     10.0,
+     860
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L2e-1.7",
+    "view": [
+     23.29,
+     38.13,
+     40.0,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L3-0.3",
+    "view": [
+     3.225,
+     51.209,
+     10.0,
+     860
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L3e-1.7",
+    "view": [
+     19.23,
+     41.49,
+     40.0,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.3",
+    "view": [
+     14.988,
+     51.152,
+     10.0,
+     860
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L4e-1.7",
+    "view": [
+     25.11,
+     41.47,
+     40.0,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L5-0.3",
+    "view": [
+     8.256,
+     45.815,
+     10.0,
+     860
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L5e-1.7",
+    "view": [
+     21.74,
+     38.8,
+     40.0,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6-0.3",
+    "view": [
+     36.844,
+     55.92,
+     10.0,
+     860
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L6e-1.7",
+    "view": [
+     36.04,
+     43.85,
+     40.0,
+     900
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L7-0.3",
+    "view": [
+     -0.13,
+     51.5,
+     7.0,
+     860
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L11",
+    "view": [
+     20.0,
+     43.5,
+     46.0,
+     900
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L13",
+    "view": [
+     20.5,
+     43.0,
+     44.0,
+     900
+    ],
+    "dur": 2.0
+   }
+  ],
+  "highlight": [
+   {
+    "at": -0.5,
+    "until": "L2-0.2",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.9
+   },
+   {
+    "at": "L11",
+    "until": "L13",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.9
+   },
+   {
+    "at": "L14",
+    "until": "END",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.9
+   }
+  ],
+  "routes": [
+   {
+    "at": 0.3,
+    "until": "L2-0.3",
+    "path": [
+     [
+      11.348,
+      44.492
+     ],
+     [
+      23.29,
+      41.13
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L11+0.20",
+    "until": "L13",
+    "path": [
+     [
+      11.348,
+      44.492
+     ],
+     [
+      23.29,
+      41.13
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L14+0.10",
+    "until": "END",
+    "path": [
+     [
+      11.348,
+      44.492
+     ],
+     [
+      23.29,
+      41.13
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L2e-1.6",
+    "until": "L3-0.2",
+    "path": [
+     [
+      11.348,
+      44.492
+     ],
+     [
+      23.29,
+      41.13
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": 0.44999999999999996,
+    "until": "L2-0.3",
+    "path": [
+     [
+      3.225,
+      51.209
+     ],
+     [
+      19.23,
+      44.49
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L11+0.35",
+    "until": "L13",
+    "path": [
+     [
+      3.225,
+      51.209
+     ],
+     [
+      19.23,
+      44.49
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L14+0.20",
+    "until": "END",
+    "path": [
+     [
+      3.225,
+      51.209
+     ],
+     [
+      19.23,
+      44.49
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L3e-1.6",
+    "until": "L4-0.2",
+    "path": [
+     [
+      3.225,
+      51.209
+     ],
+     [
+      19.23,
+      44.49
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": 0.6,
+    "until": "L2-0.3",
+    "path": [
+     [
+      14.988,
+      51.152
+     ],
+     [
+      25.11,
+      44.47
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L11+0.50",
+    "until": "L13",
+    "path": [
+     [
+      14.988,
+      51.152
+     ],
+     [
+      25.11,
+      44.47
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L14+0.30",
+    "until": "END",
+    "path": [
+     [
+      14.988,
+      51.152
+     ],
+     [
+      25.11,
+      44.47
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L4e-1.6",
+    "until": "L5-0.2",
+    "path": [
+     [
+      14.988,
+      51.152
+     ],
+     [
+      25.11,
+      44.47
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": 0.75,
+    "until": "L2-0.3",
+    "path": [
+     [
+      8.256,
+      45.815
+     ],
+     [
+      21.74,
+      41.8
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L11+0.65",
+    "until": "L13",
+    "path": [
+     [
+      8.256,
+      45.815
+     ],
+     [
+      21.74,
+      41.8
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L14+0.40",
+    "until": "END",
+    "path": [
+     [
+      8.256,
+      45.815
+     ],
+     [
+      21.74,
+      41.8
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L5e-1.6",
+    "until": "L6-0.2",
+    "path": [
+     [
+      8.256,
+      45.815
+     ],
+     [
+      21.74,
+      41.8
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": 0.8999999999999999,
+    "until": "L2-0.3",
+    "path": [
+     [
+      36.844,
+      55.92
+     ],
+     [
+      36.04,
+      46.85
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L11+0.80",
+    "until": "L13",
+    "path": [
+     [
+      36.844,
+      55.92
+     ],
+     [
+      36.04,
+      46.85
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L14+0.50",
+    "until": "END",
+    "path": [
+     [
+      36.844,
+      55.92
+     ],
+     [
+      36.04,
+      46.85
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   },
+   {
+    "at": "L6e-1.6",
+    "until": "L7-0.2",
+    "path": [
+     [
+      36.844,
+      55.92
+     ],
+     [
+      36.04,
+      46.85
+     ],
+     [
+      35.229,
+      31.778
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   }
+  ],
+  "pins": [
+   {
+    "at": 0.1,
+    "until": "L2-0.3",
+    "lon": 11.348,
+    "lat": 44.492,
+    "color": "yellow"
+   },
+   {
+    "at": "L14+0.00",
+    "until": "END",
+    "lon": 11.348,
+    "lat": 44.492,
+    "color": "yellow"
+   },
+   {
+    "at": "L2+0.6",
+    "until": "L3-0.35",
+    "lon": 11.348,
+    "lat": 44.492,
+    "label": "Bologna",
+    "color": "yellow"
+   },
+   {
+    "at": 0.2,
+    "until": "L2-0.3",
+    "lon": 3.225,
+    "lat": 51.209,
+    "color": "yellow"
+   },
+   {
+    "at": "L14+0.10",
+    "until": "END",
+    "lon": 3.225,
+    "lat": 51.209,
+    "color": "yellow"
+   },
+   {
+    "at": "L3+0.6",
+    "until": "L4-0.35",
+    "lon": 3.225,
+    "lat": 51.209,
+    "label": "Bruges",
+    "color": "yellow"
+   },
+   {
+    "at": 0.30000000000000004,
+    "until": "L2-0.3",
+    "lon": 14.988,
+    "lat": 51.152,
+    "color": "yellow"
+   },
+   {
+    "at": "L14+0.20",
+    "until": "END",
+    "lon": 14.988,
+    "lat": 51.152,
+    "color": "yellow"
+   },
+   {
+    "at": "L4+0.6",
+    "until": "L5-0.35",
+    "lon": 14.988,
+    "lat": 51.152,
+    "label": "Görlitz",
+    "color": "yellow"
+   },
+   {
+    "at": 0.4,
+    "until": "L2-0.3",
+    "lon": 8.256,
+    "lat": 45.815,
+    "color": "yellow"
+   },
+   {
+    "at": "L14+0.30",
+    "until": "END",
+    "lon": 8.256,
+    "lat": 45.815,
+    "color": "yellow"
+   },
+   {
+    "at": "L5+0.6",
+    "until": "L6-0.35",
+    "lon": 8.256,
+    "lat": 45.815,
+    "label": "Varallo",
+    "color": "yellow"
+   },
+   {
+    "at": 0.5,
+    "until": "L2-0.3",
+    "lon": 36.844,
+    "lat": 55.92,
+    "color": "yellow"
+   },
+   {
+    "at": "L14+0.40",
+    "until": "END",
+    "lon": 36.844,
+    "lat": 55.92,
+    "color": "yellow"
+   },
+   {
+    "at": "L6+0.6",
+    "until": "L7-0.35",
+    "lon": 36.844,
+    "lat": 55.92,
+    "label": "Istra",
+    "color": "yellow"
+   },
+   {
+    "at": 0.2,
+    "until": "L2-0.3",
+    "lon": 35.229,
+    "lat": 31.778,
+    "label": "Jerusalem",
+    "color": "yellow"
+   },
+   {
+    "at": "L7+0.6",
+    "until": "L10-0.2",
+    "lon": -0.1275,
+    "lat": 51.4994,
+    "label": "London",
+    "color": "yellow"
+   },
+   {
+    "at": "L10:chamber",
+    "until": "L11-0.3",
+    "lon": -0.1275,
+    "lat": 51.4994,
+    "label": "Jerusalem Chamber",
+    "color": "yellow"
+   },
+   {
+    "at": "L11:original-0.3",
+    "until": "L13",
+    "lon": 35.229,
+    "lat": 31.778,
+    "label": "Jerusalem",
+    "color": "yellow"
+   },
+   {
+    "at": "L14+0.3",
+    "until": "END",
+    "lon": 35.229,
+    "lat": 31.778,
+    "label": "Jerusalem",
+    "color": "yellow"
+   }
+  ],
+  "big": [
+   {
+    "at": "L11",
+    "until": "L11:original-0.4",
+    "value": 1500,
+    "from": 0,
+    "suffix": "+",
+    "sub": "years of copies"
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/wfs_sepulchre.jpg",
+    "at": "L2:sepulchre-0.2",
+    "until": "L2:locals-0.1",
+    "credit": "Berthold Werner, public domain",
+    "dim": 0.3
+   }
+  ],
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "SANTO STEFANO, BOLOGNA",
+   "year": "400s",
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "JERUSALEM CHURCH, BRUGES",
+   "year": "1400s",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "HOLY SEPULCHRE, GÖRLITZ",
+   "year": "1481 to 1504",
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "SACRO MONTE DI VARALLO",
+   "year": "1400s",
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "NEW JERUSALEM MONASTERY",
+   "year": 1656,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "WESTMINSTER ABBEY",
+   "year": 1413,
+   "at": "L7",
+   "until": "L11"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/wfs_sepulchre.jpg",
+  "focus": [
+   0.5,
+   0.42
+  ],
+  "line1": "5 European towns",
+  "line2": "REBUILT JERUSALEM",
+  "sub": "PART 3 OF 3 · NAMED AFTER ISRAEL",
+  "credit": "Church of the Holy Sepulchre, Jerusalem. Berthold Werner, public domain"
+ },
+ "hashtags": [
+  "#Israel",
+  "#Jerusalem",
+  "#Europe"
+ ]
+}
