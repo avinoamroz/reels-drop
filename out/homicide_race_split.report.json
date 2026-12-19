@@ -6,7 +6,7 @@
  "duration": 56.87,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -1.8
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/homicide_race_split.mp4",
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.994,
+  "score": 0.987,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -83,7 +83,7 @@
    },
    {
     "line": "Jordan, Saudi Arabia and Germany report about one.",
-    "score": 1.0,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -137,7 +137,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "14 times more likely to be murdered. Same country. Murders per 100,000 people. Israel starts at 2.5 and mostly falls. By 2022, 1.6. Then it jumps. In 2024, the latest year, about 2.8. Turkey, 3.2. The United States, almost 6. Jordan. Saudi Arabia and Germany report about 1. Now split Israel in 2. Jewish Israelis. Under 1 per 100,000. Lower than Germany. Arab Israelis 10.5, almost double the United States. Arab Israelis are 14 times more likely to be murdered. Most Arab and Jewish Israelis live in peace. Many victims are peaceful Arab citizens, caught between crime organizations and smuggled guns. In 2025 was worse, 252 Arab citizens killed, the most on-wrecked, and the state is failing to protect them. Send this to the next person who asks, 14 times more likely, same country.",
+  "heard": "14 times more likely to be murdered. Same country. Murders per 100,000 people. Israel starts at 2.5 and mostly falls. By 2022, 1.6. Then it jumps. In 2024, the latest year, about 2.8. Turkey 3.2. The United States, almost 6. Jordan's Saudi Arabia and Germany report about 1. Now split Israel in 2. Jewish Israelis, under 1 per 100,000, lower than Germany. Arab Israelis, 10.5, almost double the United States. Arab Israelis are 14 times more likely to be murdered. Most Arab and Jewish Israelis live in peace. Many victims are peaceful Arab citizens, caught between crime organizations and smuggled guns. And 2025 was worse. 252 Arab citizens killed, the most on ruck. And the state is failing to protect them. Send this to the next person who asks, 14 times more likely, same country.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -150,18 +150,19 @@
   "igmask": "previews/homicide_race_split_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 56.85,
+ "body_s": 56.88,
  "mix": {
   "lufs": -16.0,
-  "true_peak": -1.8
+  "true_peak": -1.7
  },
  "lint_warnings": [],
- "render_s": 176.0,
+ "render_s": 175.4,
  "pron_gate": {
   "result": "fail",
   "n": 25,
   "failed": [
-   "Jordan (score 0.27 < 0.6; missing /r/)"
+   "Jordan (score 0.38 < 0.6)",
+   "two (score 0.30 < 0.5)"
   ],
   "unknown": [
    "arabia",
