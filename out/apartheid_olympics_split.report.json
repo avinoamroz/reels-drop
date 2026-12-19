@@ -1,0 +1,198 @@
+{
+ "id": "apartheid_olympics_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "6 countries.|*5* laws split people.",
+ "duration": 54.9,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -1.6
+ },
+ "outputs": {
+  "mp4": "out/apartheid_olympics_split.mp4",
+  "cover": "covers/apartheid_olympics_split_cover.jpg",
+  "preview": "previews/apartheid_olympics_split_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/apartheid_olympics_split_0.jpg",
+  "1": "out/frames/apartheid_olympics_split_1.jpg",
+  "3": "out/frames/apartheid_olympics_split_3.jpg",
+  "last": "out/frames/apartheid_olympics_split_last.jpg"
+ },
+ "caption_en": "6 countries. 5 laws split people. Find the odd one out.\n\nLaws that split people by race, origin or faith:\n📜 South Africa, 1950: every person classified by race, by law (Population Registration Act).\n📜 Lebanon: Palestinian refugees barred from over 30 professions and from owning property.\n📜 Myanmar: a 1982 law leaves the Rohingya stateless.\n📜 Kuwait: about 92,000 stateless residents, mostly Bidoon.\n📜 Saudi Arabia: no public worship for non Muslims.\n\nIsrael: Arab citizens (about 21%) vote on the same ballot, Arab parties won 19 of 120 seats in Oct 2026, Justice Khaled Kabub sits on the Supreme Court, and about 1 in 4 doctors is Arab.\n\nThe checkpoints in Judea and Samaria (West Bank) came after the Second Intifada (1,048 Israelis killed, 2000 to 2005): a security measure, not rule by race.\n\nHeard a claim about Israel? Comment DEBUNK.\n\nFollow @noamroz__ for one claim at a time, checked.\nLike Israel facts? Follow @noamroz__ and share.",
+ "caption_he": "6 מדינות. 5 חוקים שמפרידים בין אנשים. מצאו את היוצאת דופן.\n\nדרום אפריקה 1950: סיווג גזעי בחוק. לבנון: פליטים פלסטינים מנועים מ-30 מקצועות ומבעלות על רכוש. מיאנמר: חוק מ-1982 משאיר את הרוהינגה בלי אזרחות. כווית: כ-92,000 חסרי אזרחות, רובם בדון. סעודיה: אין פולחן ציבורי ללא מוסלמים. ישראל: האזרחים הערבים מצביעים באותה קלפי, שופט ערבי יושב בבית המשפט העליון, ובערך אחד מכל ארבעה רופאים הוא ערבי. המחסומים ביהודה ושומרון הגיעו אחרי האינתיפאדה השנייה: ביטחון, לא גזע.",
+ "hashtags": [
+  "#Israel",
+  "#Apartheid",
+  "#DoubleStandard"
+ ],
+ "sources": [
+  {
+   "label": "Britannica: Population Registration Act",
+   "year": 1950,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Amnesty and HRW (Lebanon, 2001 property law)",
+   "year": 2010,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "HRW and UN: Myanmar Citizenship Law",
+   "year": 1982,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "UNHCR, end of 2023",
+   "year": 2023,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "USCIRF",
+   "year": 2024,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Israel CBS; Rosen and Miaari",
+   "year": 2025,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "Shin Bet via JTA",
+   "year": 2005,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "Knesset election final results (i24NEWS)",
+   "year": 2026,
+   "at": "L10",
+   "until": "L11"
+  }
+ ],
+ "transcript": {
+  "score": 0.958,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Six countries. Five laws that split people. Find the odd one out.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "South Africa, nineteen fifty: every person classified by race, by law.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Lebanon: Palestinian refugees barred from over thirty professions, and from owning property.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Myanmar: a nineteen eighty two law leaves the Rohingya stateless.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Kuwait: about ninety two thousand stateless residents, mostly Bidoon.",
+    "score": 0.778,
+    "flag": "MISS"
+   },
+   {
+    "line": "Saudi Arabia: no public worship for non Muslims.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now Israel. Arab citizens are about one in five.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "They vote on the same ballot. An Arab justice sits on the Supreme Court. About one in four doctors is Arab.",
+    "score": 0.952,
+    "flag": "ok"
+   },
+   {
+    "line": "The checkpoints in Judea and Samaria came after the Second Intifada, when over a thousand Israelis were killed.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "A security measure, not rule by race.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel's law that splits its citizens by race? Arab parties won nineteen seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Heard a claim about Israel? Comment debunk.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Six countries. Five laws that split people.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Six countries, five laws that split people, find the odd one out. South Africa, 1950, every person classified by race, by law. Lebanon, Palestinian refugees barred from over 30 professions, and from owning property. Myanmar, a 1982 law leaves the Rohingya stateless. Wait, about 92,000 stateless residents, mostly by Dune. Saudi Arabia, no public worship for non-Muslims. Now Israel, Arab citizens are about one in five. They vote on the same ballot, and Arab justice sits on the Supreme Court. About one in four doctors is Arab. The checkpoints in Judean Samaria came after the Second Intifada, when over a thousand Israelis were killed. A security measure, not rule by race. Israel's law that splits its citizens by race. Arab parties won 19 seats. Per to claim about Israel, comment debunk. Six countries. Five laws that split people.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OUTSIDE t 19.25 to 22.75 s: photo credit \"Photo: Francisco Anzola from United States, CC BY 2.0\" (box x 62 to 1009, y 827 to 862) crosses the right edge 920, IG buttons"
+  ],
+  "warnings": [],
+  "file": "out/apartheid_olympics_split.layout.json",
+  "igmask": "previews/apartheid_olympics_split_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 54.89,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -1.6
+ },
+ "lint_warnings": [],
+ "render_s": 133.7,
+ "pron_gate": {
+  "result": "pass",
+  "n": 22,
+  "failed": [],
+  "unknown": [
+   "africa",
+   "an",
+   "arabia",
+   "bidoon",
+   "court",
+   "intifada",
+   "judea",
+   "kuwait",
+   "lebanon",
+   "muslims",
+   "one",
+   "palestinian",
+   "rohingya",
+   "samaria",
+   "second",
+   "supreme",
+   "thirty",
+   "two"
+  ],
+  "sheet": "out/apartheid_olympics_split.pron.mp3",
+  "vocalised": []
+ }
+}
