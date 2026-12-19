@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*5* Jewish communities|you'd never guess.",
- "duration": 69.27,
+ "duration": 62.2,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.9
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/jews_5_places.mp4",
@@ -55,11 +55,11 @@
    "label": "Abayudaya, community records",
    "year": 2026,
    "at": "L10",
-   "until": "L13"
+   "until": "L12"
   }
  ],
  "transcript": {
-  "score": 0.983,
+  "score": 0.981,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -68,7 +68,7 @@
     "flag": "ok"
    },
    {
-    "line": "And the last one chose Judaism by itself, about a hundred years ago.",
+    "line": "And the last one chose it, about a hundred years ago.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -84,12 +84,12 @@
    },
    {
     "line": "Kosher law: no eating the sciatic nerve. Today, five hundred to a thousand people there claim Jewish roots.",
-    "score": 1.0,
+    "score": 0.944,
     "flag": "ok"
    },
    {
     "line": "Number two: India. Kochi's synagogue, from fifteen sixty-eight. Its floor: hand-painted Chinese tiles.",
-    "score": 0.933,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -104,11 +104,11 @@
    },
    {
     "line": "The sand recalls hidden Jews in Spain and Portugal, muffling their footsteps at prayer.",
-    "score": 1.0,
+    "score": 0.929,
     "flag": "ok"
    },
    {
-    "line": "Number four: Ethiopia. Beta Israel kept their faith for centuries. Today, most live in Israel.",
+    "line": "Number four: Ethiopia's Beta Israel. Kept their faith for centuries. Today, most live in Israel.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -119,11 +119,6 @@
    },
    {
     "line": "A military leader declares his community Jewish. Today, about two thousand Abayudaya.",
-    "score": 0.917,
-    "flag": "ok"
-   },
-   {
-    "line": "Idi Amin banned their prayers. About three hundred prayed in secret.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -138,7 +133,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Five Jewish communities you'd never guess. And the last one chose Judaism by itself, about a hundred years ago. Number one, China. In Kaifeng, a synagogue stood in 1163. Their neighbors called them the religion that removes the sinew. Guess why? Kosher law, no eating the sciatic nerve. Today, 500 to a thousand people there claim Jewish roots. Number two, India. Kochi's synagogue from 1568. It's floor. Hand-painted Chinese tiles. and number three has a floor of sand. Curaçao, in the Caribbean, the oldest surviving synagogue in the Americas. The sand recalls hidden Jews in Spain and Portugal, muffling their footsteps at prayer. Number four, Ethiopia. Beta Israel kept their faith for centuries. Today, most live in Israel. And number five, the one that chose it. Uganda, 1919. A military leader declares his community Jewish. Today about 2,000 Abayudayah. Idi Amin banned their prayers. About 300 prayed in secret. 5 places, thousands of miles apart. 1 people. If you love Israeli facts, follow Noam Rose for more. 5 Jewish communities, you'd never guess.",
+  "heard": "Five Jewish communities, you'd never guess, and the last one chose it about a hundred years ago. Number one, China. In Kaifeng, a synagogue stood in 1163. Their neighbors called them the religion that removes the sinew. Guess why? kosher law. No eating the sciatic nerve. Today, 500 to 1,000 people there claim Jewish roots. Number two, India. Kochi's synagogue from 1568. Its floor, hand-painted Chinese tiles. And number three has a floor of sand. Curaçao, in the Caribbean, the oldest surviving synagogue in the Americas. The Sanra calls hidden Jews in Spain and Portugal, muffling their footsteps at prayer. Number four, Ethiopia's Beta Israel, kept their faith for centuries. Today, most live in Israel. And number five, the one that chose it, Uganda, 1919. A military leader declares his community Jewish. Today, about 2,000 Abayudaya, five places, thousands of miles apart, one people. If you love Israeli facts, follow Noam Rose for more. 5 Jewish communities you'd never guess.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -151,30 +146,28 @@
   "igmask": "previews/jews_5_places_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 69.25,
+ "body_s": 62.19,
  "opener": null,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.9
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 205.9,
+ "render_s": 155.0,
  "pron_gate": {
   "result": "pass",
-  "n": 28,
+  "n": 25,
   "failed": [],
   "unknown": [
    "abayudaya",
    "americas",
-   "amin",
+   "beta",
    "caribbean",
    "china",
    "chinese",
    "curacao",
    "ethiopia",
-   "idi",
    "india",
-   "judaism",
    "kaifeng",
    "muffling",
    "one",
