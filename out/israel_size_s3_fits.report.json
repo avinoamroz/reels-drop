@@ -1,0 +1,126 @@
+{
+ "id": "israel_size_s3_fits",
+ "account": "noamroz__",
+ "template": "size_story",
+ "hook": "*31* Israels fit in Texas",
+ "duration": 16.27,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/israel_size_s3_fits.mp4",
+  "cover": "covers/israel_size_s3_fits_cover.jpg",
+  "preview": "previews/israel_size_s3_fits_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_size_s3_fits_0.jpg",
+  "1": "out/frames/israel_size_s3_fits_1.jpg",
+  "3": "out/frames/israel_size_s3_fits_3.jpg",
+  "last": "out/frames/israel_size_s3_fits_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Israel CBS: 22,072 km², incl. Golan Heights and East Jerusalem",
+   "year": 2023,
+   "at": 0,
+   "until": "L0e+0.35"
+  },
+  {
+   "label": "US Census Bureau, total area (land and water)",
+   "year": 2010,
+   "at": "L0e+0.35",
+   "until": "L2"
+  },
+  {
+   "label": "UN Statistics Division, surface area",
+   "year": 2024,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Arab League members' areas summed, excl. West Bank and Gaza",
+   "year": 2026,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "UN Statistics Division, surface area",
+   "year": 2024,
+   "at": "L4"
+  }
+ ],
+ "transcript": {
+  "score": 1.0,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Thirty-one Israels fit in Texas.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The whole United States? Four hundred forty-five.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Saudi Arabia? Ninety-seven.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The Arab League states? Almost six hundred.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And Russia? Seven hundred seventy-five.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "31 Israels fit in Texas, the whole United States 445, Saudi Arabia 97, the Arab League states almost 600, and Russia 775.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/israel_size_s3_fits.layout.json",
+  "igmask": "previews/israel_size_s3_fits_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 16.27,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "story": true,
+ "lint_warnings": [],
+ "render_s": 75.9,
+ "pron_gate": {
+  "result": "pass",
+  "n": 11,
+  "failed": [],
+  "unknown": [
+   "arabia",
+   "israels",
+   "league",
+   "ninety_seven",
+   "russia",
+   "saudi",
+   "states",
+   "texas",
+   "thirty_one",
+   "united"
+  ],
+  "sheet": "out/israel_size_s3_fits.pron.mp3",
+  "vocalised": []
+ }
+}
