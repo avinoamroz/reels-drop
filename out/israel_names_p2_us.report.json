@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.969,
+  "score": 0.984,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -100,7 +100,7 @@
    },
    {
     "line": "Mount Sinai, Long Island. Legend says a postmaster picked it with a knitting needle.",
-    "score": 0.857,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -134,7 +134,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Eight American towns came from here. Christmas Eve, 1741. Moravian's name of Pennsylvania town after Bethlehem of Judea. A year earlier, Nazareth, Pennsylvania, where Jesus grew up. Salem, Massachusetts, 1629. From Shalom, and an old name for Jerusalem. Long Island, 1692. A settlement renames itself Jericho. Connecticut, 1708. A town named Hebron, where the Bible buries Abraham. Mount Sinai, Long Island. Legend says a postmaster picked it within knitting needle. Portland, Oregon, Mount Tabor, after the mountain in the Galilee, and Zion, Illinois, a whole city named after Mount Zion. Five of these names are older than the United States, almost 400 years and counting. Part 3, Europe is on my profile. If you love Israeli facts, follow Noam Rose for more. So, eight American towns came from here.",
+  "heard": "Eight American towns came from here, Christmas Eve, 1741, Moravian's name of Pennsylvania town after Bethlehem of Judea, a year earlier, Nazareth, Pennsylvania, where Jesus grew up, Salem, Massachusetts, 1629, from Shalom and an old name for Jerusalem, Long Island, 1692, a settlement renames itself Jericho, Connecticut, 1708, a town named Hebron, where the Bible buries Abraham, Mount Sinai, Long Island, legend says a postmaster picked it with a knitting needle. Portland, Oregon, Mount Tabor, after the mountain in the Galilee, and Zion, Illinois, a whole city named after Mount Zion. Five of these names are older than the United States, almost 400 years and counting. Part 3, Europe is on my profile. If you love Israeli facts, follow Noam Rose for more. So, eight American towns came from here.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -142,11 +142,7 @@
   "result": "pass",
   "enforced": true,
   "violations": [],
-  "warnings": [
-   "map label \"Nazareth\" kept off screen at t 10.00 to 10.25 s (its y 1836 to 2466 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Jericho\" kept off screen at t 19.00 to 19.00 s (its y 1342 to 1342 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Hebron\" kept off screen at t 21.75 to 22.00 s (its y 2380 to 3541 is outside the main visual zone 540 to 1260): move the camera or the label"
-  ],
+  "warnings": [],
   "file": "out/israel_names_p2_us.layout.json",
   "igmask": "previews/israel_names_p2_us_igmask.jpg"
  },
@@ -158,7 +154,7 @@
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 156.2,
+ "render_s": 133.2,
  "pron_gate": {
   "result": "pass",
   "n": 38,
