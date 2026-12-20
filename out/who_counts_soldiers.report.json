@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "scorecard_panel",
  "hook": "Every war counts *soldiers.*|Except *1.*",
- "duration": 66.03,
+ "duration": 64.67,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.6
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/who_counts_soldiers.mp4",
@@ -95,7 +95,7 @@
   }
  ],
  "transcript": {
-  "score": 0.963,
+  "score": 0.958,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -135,7 +135,7 @@
    },
    {
     "line": "And Israel? In two thousand six: 119 soldiers. 44 civilians.",
-    "score": 1.0,
+    "score": 0.929,
     "flag": "ok"
    },
    {
@@ -179,12 +179,12 @@
     "flag": "ok"
    },
    {
-    "line": "Every war counts soldiers. Except one.",
+    "line": "Because every war counts soldiers. Except one.",
     "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "Every war counts soldiers, except one. Ukraine, 55,000 soldiers killed, almost 17,000 civilians. Russia hides its losses. Reporters still named over 300,000 soldiers. Afghanistan, 120,000 soldiers and fighters, 47,000 civilians. Iraq flips it. Almost 40,000 fighters, over 112,000 civilians. Syria, 343,000 fighters, 164,000 civilians. The smallest one? The Falklands, 904 soldiers, 3 civilians. And Israel? In 2006, 119 soldiers, 44 civilians. Since October 7th, 1318 in uniform, 1029 civilians. Now Gaza. The health ministry run by Hamas, 74,808 dead. Fighters? Not reported. Israel's estimate? Over 24,000 fighters. They count children, women, the elderly. Why don't they count fighters? Send this to the next person who asks, every war counts soldiers, except one.",
+  "heard": "Every war counts soldiers except one. Ukraine, 55,000 soldiers killed, almost 17,000 civilians. Russia hides its losses. Reporters still named over 300,000 soldiers. Afghanistan, 120,000 soldiers and fighters, 47,000 civilians. Iraq flips it, almost 40,000 fighters, over 112,000 civilians. Syria, 343,000 fighters, 164,000 civilians. The smallest one? The Falklands. 904 soldiers. 3 civilians. And Israel? 2006. 119 soldiers. 44 civilians. Since October 7th, 1318 in uniform. 1029 civilians. Now Gaza. The health ministry? Run by Hamas. 74,808 dead. Fighters? Not reported. Israel's estimate? Over 24,000 fighters. They count children, women, the elderly. Why don't they count fighters? Send this to the next person who asks, because every war counts soldiers, except one.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -197,19 +197,17 @@
   "igmask": "previews/who_counts_soldiers_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 66.04,
+ "body_s": 64.66,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.6
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 238.6,
+ "render_s": 236.2,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 14,
-  "failed": [
-   "war (score 0.20 < 0.5)"
-  ],
+  "failed": [],
   "unknown": [
    "falklands",
    "gaza",
