@@ -1,0 +1,184 @@
+{
+ "id": "tallest_towers_race",
+ "account": "noamroz__",
+ "template": "tower_race",
+ "hook": "*10* towers.|Who builds *fastest?*",
+ "duration": 57.97,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/tallest_towers_race.mp4",
+  "cover": "covers/tallest_towers_race_cover.jpg",
+  "preview": "previews/tallest_towers_race_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/tallest_towers_race_0.jpg",
+  "1": "out/frames/tallest_towers_race_1.jpg",
+  "3": "out/frames/tallest_towers_race_3.jpg",
+  "last": "out/frames/tallest_towers_race_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Skyscrapers",
+  "#BurjKhalifa",
+  "#Architecture"
+ ],
+ "sources": [
+  {
+   "label": "CTBUH: real floors and build years",
+   "year": 2026,
+   "at": "L1",
+   "until": "L7:wildcard"
+  },
+  {
+   "label": "Broad Group, via Mingtiandi",
+   "year": 2015,
+   "at": "L7:wildcard",
+   "until": "L10:no"
+  },
+  {
+   "label": "CTBUH Skyscraper Center",
+   "year": 2026,
+   "at": "L10:no",
+   "until": "L13"
+  },
+  {
+   "label": "Arabian Business, Burj floor cycle",
+   "year": 2007,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "transcript": {
+  "score": 0.982,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Ten giant towers. One race. Who builds the fastest?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Same start line. Each one climbs at its real speed, from the record books.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Dubai's Burj Khalifa takes the lead. But keep your eye on Beijing.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Month sixty. The Beijing tower finishes first!",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So is it the fastest? Watch. One by one, they pass it.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Month seventy-two. Burj Khalifa tops out at a hundred sixty-three floors. Shanghai, Seoul and two more finish with it.",
+    "score": 0.952,
+    "flag": "ok"
+   },
+   {
+    "line": "The slow lane? New York needs ninety-six months. Mecca's Clock Tower, a hundred and twenty.",
+    "score": 0.938,
+    "flag": "ok"
+   },
+   {
+    "line": "Then a wildcard crashes the race.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Mini Sky City, China. Fifty-seven floors in nineteen days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "How? Factory blocks, stacked like Lego. Three floors a day.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But it's no giant. So among the ten tallest, who really built fastest?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Rank them by floors per month, and the tallest wins. Burj Khalifa.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "About one floor every thirteen days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And at its peak? A new floor every three days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which one would you climb?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Ten giant towers. One race. Who builds the fastest? Same start line. Each one climbs at its real speed, from the record books. Dubai's Burj Khalifa takes the lead, but keep your eye on Beijing. Month 60. The Beijing Tower finishes first. So is it the fastest? Watch. One by one, they pass it. Month 72. Burj Khalifa tops out at 163 floors. Shanghai, Seoul, and two more finish with it. the slow lane. New York needs 96 months. Mecca's clock tower, 120. Then a wild card crashes the race. Mini Sky City, China, 57 floors in 19 days. How? Factory blocks stacked like Lego, 3 floors a day. But it's no giant. So among the 10 tallest, who really built fastest? Rank them by floors per month. And the tallest wins. Burj Khalifa. About one floor every 13 days. And at At its peak, a new floor every three days. So, which one would you climb?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"DAY\"",
+   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"FLOORS\"",
+   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"19\"",
+   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"57\""
+  ],
+  "warnings": [],
+  "file": "out/tallest_towers_race.layout.json",
+  "igmask": "previews/tallest_towers_race_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 111.1,
+ "pron_gate": {
+  "result": "fail",
+  "n": 28,
+  "failed": [
+   "two (score 0.00 < 0.5)"
+  ],
+  "unknown": [
+   "beijing",
+   "burj",
+   "china",
+   "city",
+   "clock",
+   "dubai",
+   "line",
+   "new",
+   "one",
+   "seoul",
+   "three",
+   "tower",
+   "two",
+   "york"
+  ],
+  "sheet": "out/tallest_towers_race.pron.mp3",
+  "vocalised": []
+ }
+}
