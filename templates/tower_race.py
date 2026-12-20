@@ -114,14 +114,14 @@ def run(S):
         """-> per tower (x, h_px, value, mode for the label, label alpha factor), unit text + alpha"""
         k = max(i for i, m in enumerate(MO) if t >= m["t0"])
         cur = MO[k]; prev = MO[k - 1] if k else cur
-        u = ease((t - cur["t0"]) / cur["d"]) if k else 1.0
+        r_ = min(1.0, max(0.0, (t - cur["t0"]) / cur["d"])) if k else 1.0; u = ease(r_)
         xs, hs, vs, lm, la = [], [], [], [], []
         for i in range(n):
             xa = x0 + pitch * (prev["rank"][i] + 0.5); xb = x0 + pitch * (cur["rank"][i] + 0.5)
             ha = HMAX * np.nan_to_num(prev["vals"][i]) / prev["top"]; hb = HMAX * np.nan_to_num(cur["vals"][i]) / cur["top"]
             xs.append(xa + (xb - xa) * u); hs.append(ha + (hb - ha) * u)
             vs.append(cur["vals"][i] if u >= 0.5 else prev["vals"][i]); lm.append(cur if u >= 0.5 else prev)
-            la.append(1.0 if u >= 1 or not k else (max(0.0, 1 - u / 0.1) if u < 0.5 else max(0.0, (u - 0.9) / 0.1)))
+            la.append(1.0 if r_ >= 1 or not k else (max(0.0, 1 - r_ / 0.08) if r_ < 0.5 else max(0.0, (r_ - 0.92) / 0.08)))
         ua = 1.0 if (not k or u >= 1) else abs(2 * u - 1)
         return xs, hs, vs, lm, la, (cur if u >= 0.5 else prev), ua
 
