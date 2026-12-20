@@ -1,0 +1,162 @@
+{
+ "id": "guess_country_jordan_fx1",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*100,000+,* no citizenship.|Guess the *country.*",
+ "duration": 61.33,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/guess_country_jordan_fx1.mp4",
+  "cover": "covers/guess_country_jordan_fx1_cover.jpg",
+  "preview": "previews/guess_country_jordan_fx1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/guess_country_jordan_fx1_0.jpg",
+  "1": "out/frames/guess_country_jordan_fx1_1.jpg",
+  "3": "out/frames/guess_country_jordan_fx1_3.jpg",
+  "last": "out/frames/guess_country_jordan_fx1_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Jordan",
+  "#MiddleEast"
+ ],
+ "sources": [],
+ "transcript": {
+  "score": 0.989,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "A hundred thousand plus. No citizenship. Guess the country. Then we run the same test on Israel.",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "They are Palestinians from Gaza. They fled here in nineteen sixty-seven.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Almost sixty years later, still no citizenship. Just a temporary passport. And it gets worse.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Most government jobs? Off limits.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Lawyer or engineer? They can't join the professional unions.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "University? They pay foreigner prices. But here's the strange part.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Owning land was banned until twenty eighteen. And that's not even the biggest number.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "From two thousand four to two thousand eight, over two thousand seven hundred citizens of Palestinian origin lost their citizenship.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which country is it? Not the one most people guess.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This country is Jordan. Most Palestinians there are citizens. These Gazans are not.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "Now, the same test for Arab citizens of Israel. Guess how many Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A Muslim judge sits on the Supreme Court.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And one in four doctors is Arab.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Same five rows. Israel: five out of five.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, guess the country.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "100,000 plus. No citizenship. Guess the country. Then we run the same test on Israel. They are Palestinians from Gaza. They fled here in 1967. Almost 60 years later. Still no citizenship. Just a temporary passport. And it gets worse. Most government jobs. Off limits. Lawyer or engineer? They can't join the professional unions. University? They pay foreigner prices. But here's the strange part. Owning land was banned until 2018. And that's not even the biggest number. From 2004 to 2008, over 2,700 citizens of Palestinian origin lost their citizenship. So, which country is it? Not the one most people guess. This country is Jordan's. Most Palestinians there are citizens. These Gazans are not. Now, the same test for Arab citizens of Israel. Guess how many Knesset seats? In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on the Supreme Court and one in four doctors is Arab. Same five rows. Israel, five out of five. So guess the country.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/guess_country_jordan_fx1.layout.json",
+  "igmask": "previews/guess_country_jordan_fx1_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 61.33,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -1.9
+ },
+ "lint_warnings": [
+  "no sources"
+ ],
+ "render_s": 263.5,
+ "pron_gate": {
+  "result": "fail",
+  "n": 24,
+  "failed": [
+   "Jordan (missing /r/)"
+  ],
+  "unknown": [
+   "can_t",
+   "country",
+   "court",
+   "gaza",
+   "gazans",
+   "land",
+   "muslim",
+   "one",
+   "palestinian",
+   "palestinians",
+   "part",
+   "supreme",
+   "two",
+   "years"
+  ],
+  "sheet": "out/guess_country_jordan_fx1.pron.mp3",
+  "vocalised": []
+ }
+}
