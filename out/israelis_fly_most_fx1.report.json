@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*9 in 10* leave|by *plane*",
- "duration": 54.83,
+ "duration": 54.1,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -1.9
+  "true_peak": -0.5
  },
  "outputs": {
   "mp4": "out/israelis_fly_most_fx1.mp4",
@@ -54,12 +54,12 @@
   }
  ],
  "transcript": {
-  "score": 0.98,
+  "score": 0.968,
   "model": "faster-whisper small.en",
   "lines": [
    {
     "line": "Nine in ten Israeli trips abroad leave by plane.",
-    "score": 1.0,
+    "score": 0.889,
     "flag": "ok"
    },
    {
@@ -73,8 +73,8 @@
     "flag": "ok"
    },
    {
-    "line": "South and east: Egypt and Jordan. Open, since the peace treaties of 1979 and 1994.",
-    "score": 0.947,
+    "line": "South and east: open, since the peace treaties of 1979 for Egypt and 1994 for Jordan.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -94,7 +94,7 @@
    },
    {
     "line": "Brits and Germans travel more. But six in ten German trips abroad go by car, bus or train.",
-    "score": 1.0,
+    "score": 0.944,
     "flag": "ok"
    },
    {
@@ -124,11 +124,11 @@
    },
    {
     "line": "Until then, nine in ten of us leave by plane.",
-    "score": 1.0,
+    "score": 0.9,
     "flag": "ok"
    }
   ],
-  "heard": "Nine in ten Israeli trips abroad leave by plane, because Israel's borders aren't exactly road trip friendly. North, Lebanon, and Syria. Closed, south and east, Egypt and Jordan's open since the peace treaties of 1979 and 1994. Still, almost everyone takes off from here. So who travels abroad the most? Trips per person in 2019. Israel, about one trip a year. Twice the Americans, Brits and Germans travel more. But 6 in 10 German trips abroad go by car, bus, or train. Count only flights, and Israelis fly abroad almost twice as often as Germans. Over a lifetime, that's roughly 80 trips abroad. And since 2020, the Abraham Accords added direct flights to Dubai and Abu Dhabi. If the neighbors ever open up, we'll drive. Where would you go first? Follow Noam Rose for more Israel Facts. Until then, 9 in 10 of us leave by plane.",
+  "heard": "9 and 10 Israeli trips abroad leave by plane, because Israel's borders aren't exactly road trip friendly. North, Lebanon, and Syria. Closed. South and East. Open, since the peace treaties of 1979 for Egypt and 1994 for Jordan. Still, almost everyone takes off from here. So who travels abroad the most? Trips per person in 2019. Israel. About one trip a year. Twice the Americans. Brits and Germans travel more. But 6 and 10 German trips abroad abroad, go by car, bus, or train. Count only flights, and Israelis fly abroad almost twice as often as Germans. Over a lifetime, that's roughly 80 trips abroad. And since 2020, the Abraham Accords added direct flights to Dubai and Abu Dhabi. If the neighbors ever open up, we'll drive. Where would you go first? Follow Noam Rose for more Israel Facts. Until then, 9 and 10 of us leave by plane.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -137,48 +137,45 @@
   "enforced": true,
   "violations": [
    "OVERLAP t 0.50 to 2.75 s: source \"CBS, Statistical Abstract of Israel, 2024\" overlaps hook \"hook\"",
-   "OUTSIDE t 11.00 to 15.75 s: photo credit \"Photo: Allenby Bridge: Kounosu, CC BY-SA 3.0\" (box x 135 to 946, y 1395 to 1431) crosses the right edge 920, IG buttons",
-   "OVERLAP t 11.00 to 11.25 s: photo credit \"Photo: Allenby Bridge: Kounosu, CC BY-SA 3.0\" overlaps subtitle \"Egypt and Jordan.\"",
-   "OVERLAP t 11.50 to 13.00 s: photo credit \"Photo: Allenby Bridge: Kounosu, CC BY-SA 3.0\" overlaps subtitle \"Open, since the peace treaties of\"",
-   "OVERLAP t 13.25 to 15.75 s: photo credit \"Photo: Allenby Bridge: Kounosu, CC BY-SA 3.0\" overlaps subtitle \"1979 and 1994.\"",
-   "OVERLAP t 17.00 to 17.75 s: photo credit \"Photo: Ben Gurion Airport: Rakoon, CC0\" overlaps subtitle \"Still, almost everyone takes off from\"",
-   "OVERLAP t 18.00 s: photo credit \"Photo: Ben Gurion Airport: Rakoon, CC0\" overlaps subtitle \"here.\"",
-   "OVERLAP t 18.75 to 20.00 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"So who travels abroad the most?\"",
-   "OVERLAP t 20.25 to 21.25 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"Trips per person\"",
-   "OVERLAP t 21.50 to 22.25 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"in 2019.\"",
-   "OVERLAP t 22.50 to 24.75 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"Israel: about one trip a year.\"",
-   "OVERLAP t 25.50 to 26.25 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"Twice the Americans.\"",
-   "OUTSIDE t 31.50 to 33.00 s: photo credit \"Photo: Austria-Germany border: High Contrast, CC BY 3.0 de\" (box x 16 to 1066, y 1395 to 1431) crosses the left edge 60, right edge 920, IG buttons",
-   "OVERLAP t 31.50 to 32.00 s: photo credit \"Photo: Austria-Germany border: High Contrast, CC BY 3.0 de\" overlaps subtitle \"abroad go by car\"",
-   "OVERLAP t 32.25 to 33.00 s: photo credit \"Photo: Austria-Germany border: High Contrast, CC BY 3.0 de\" overlaps subtitle \"bus or train.\"",
-   "OVERLAP t 33.50 to 34.50 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" overlaps subtitle \"Count only flights\"",
-   "OVERLAP t 34.75 to 36.25 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" overlaps subtitle \"and Israelis fly abroad almost twice\"",
-   "OVERLAP t 36.50 to 37.50 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" overlaps subtitle \"as often as Germans.\"",
-   "OVERLAP t 43.75 s: photo credit \"Photo: El Al 787: km30192002, CC BY 2.0\" overlaps subtitle \"the Abraham Accords added direct flights\"",
-   "OVERLAP t 44.00 to 45.25 s: photo credit \"Photo: El Al 787: km30192002, CC BY 2.0\" overlaps subtitle \"to Dubai and Abu Dhabi.\""
+   "OUTSIDE t 15.75 s: photo credit \"Photo: Allenby Bridge: Kounosu, CC BY-SA 3.0\" (box x 135 to 946, y 1395 to 1431) crosses the right edge 920, IG buttons",
+   "OVERLAP t 15.75 s: photo credit \"Photo: Allenby Bridge: Kounosu, CC BY-SA 3.0\" overlaps subtitle \"Jordan.\"",
+   "OVERLAP t 17.25 to 18.00 s: photo credit \"Photo: Ben Gurion Airport: Rakoon, CC0\" overlaps subtitle \"Still, almost everyone takes off from\"",
+   "OVERLAP t 18.25 s: photo credit \"Photo: Ben Gurion Airport: Rakoon, CC0\" overlaps subtitle \"here.\"",
+   "OVERLAP t 18.75 to 20.50 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"So who travels abroad the most?\"",
+   "OVERLAP t 21.00 to 21.75 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"Trips per person\"",
+   "OVERLAP t 22.00 to 23.00 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"in 2019.\"",
+   "OVERLAP t 23.25 to 25.00 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"Israel: about one trip a year.\"",
+   "OVERLAP t 25.25 to 26.25 s: overlay \"Departures per resident: World Bank / UN Tourism\" overlaps subtitle \"Twice the Americans.\"",
+   "OUTSIDE t 30.75 to 31.75 s: photo credit \"Photo: Austria-Germany border: High Contrast, CC BY 3.0 de\" (box x 16 to 1066, y 1395 to 1431) crosses the left edge 60, right edge 920, IG buttons",
+   "OVERLAP t 30.75 s: photo credit \"Photo: Austria-Germany border: High Contrast, CC BY 3.0 de\" overlaps subtitle \"abroad go by car\"",
+   "OVERLAP t 31.25 to 31.75 s: photo credit \"Photo: Austria-Germany border: High Contrast, CC BY 3.0 de\" overlaps subtitle \"bus or train.\"",
+   "OUTSIDE t 32.25 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" (box x 60 to 922, y 1378 to 1470) crosses the right edge 920, IG buttons",
+   "OVERLAP t 32.25 to 33.25 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" overlaps subtitle \"Count only flights\"",
+   "OVERLAP t 33.50 to 35.25 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" overlaps subtitle \"and Israelis fly abroad almost twice\"",
+   "OVERLAP t 35.50 to 36.50 s: overlay \"Israel: CBS departures. EU: Eurostat trips of 1+ nights.\" overlaps subtitle \"as often as Germans.\"",
+   "OVERLAP t 42.50 to 42.75 s: photo credit \"Photo: El Al 787: km30192002, CC BY 2.0\" overlaps subtitle \"the Abraham Accords added direct flights\"",
+   "OVERLAP t 43.00 to 44.00 s: photo credit \"Photo: El Al 787: km30192002, CC BY 2.0\" overlaps subtitle \"to Dubai and Abu Dhabi.\""
   ],
   "warnings": [
-   "map label \"Closed\" kept off screen at t 6.50 to 18.00 s (its y -89 to 412 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Taba\" kept off screen at t 10.25 to 18.00 s (its y 1370 to 2593 is outside the main visual zone 540 to 1260): move the camera or the label"
+   "map label \"Closed\" kept off screen at t 6.75 to 18.25 s (its y -89 to 412 is outside the main visual zone 540 to 1260): move the camera or the label",
+   "map label \"Taba\" kept off screen at t 13.75 to 18.25 s (its y 1370 to 2593 is outside the main visual zone 540 to 1260): move the camera or the label"
   ],
   "file": "out/israelis_fly_most_fx1.layout.json",
   "igmask": "previews/israelis_fly_most_fx1_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 54.83,
+ "body_s": 54.09,
  "opener": null,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -0.5
  },
  "lint_warnings": [],
- "render_s": 126.6,
+ "render_s": 87.9,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 16,
-  "failed": [
-   "Jordan (missing /r/)"
-  ],
+  "failed": [],
   "unknown": [
    "abraham",
    "abu",
