@@ -209,9 +209,9 @@
     "dec": 1
    },
    {
-    "at": "L14",
+    "at": "L14:one",
     "key": "h",
-    "dur": 1.2,
+    "dur": 1.0,
     "unit": "HEIGHT IN METERS",
     "dec": 0
    }
@@ -293,7 +293,7 @@
   "big": [
    {
     "at": "L12:One",
-    "until": "L13e+0.3",
+    "until": "L14:one",
     "y": 880,
     "steps": [
      {
@@ -304,7 +304,7 @@
       "roll": 1.2
      },
      {
-      "at": "L13:three",
+      "at": "L13:peak",
       "from": 13,
       "value": 3,
       "sub": "days per floor at its peak",
@@ -351,7 +351,11 @@
  ],
  "cover": {
   "style": "v2",
-  "t": 9.0,
+  "photo": "templates/photos/towers/skyline_cover.jpg",
+  "focus": [
+   0.5,
+   0.6
+  ],
   "line1": "The 10 tallest towers",
   "line2": "WHICH ROSE FASTEST?",
   "sub": "CTBUH 2026 · FLOORS PER MONTH"
