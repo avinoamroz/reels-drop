@@ -1,18 +1,76 @@
 {
  "follow": "Follow Noam Roz for more Israel facts.",
  "ref": "voice/gaza_who_blocks_vo.wav",
- "tag": "one_",
+ "tag": "one2_",
  "gate": true,
  "stop_on_pass": true,
  "max_gap": 0.25,
- "install": {"raw": "ref/follow_line_one.wav", "chain": "ref/follow_line_one_chain.wav", "tempo": 1.1},
+ "install": {
+  "raw": "ref/follow_line_one.wav",
+  "chain": "ref/follow_line_one_chain.wav",
+  "tempo": 1.1
+ },
  "takes": [
-  {"name": "one_1", "before": "Could this happen in your country? Tell me below.", "after": "So here's the headline nobody shares."},
-  {"name": "one_2", "before": "No country is all green. What counts is what it does next.", "after": "So, which one would you invest in?"},
-  {"name": "one_3", "before": "Now you know the facts.", "after": "Send this to the next person who asks."},
-  {"name": "one_4", "before": "That is the part nobody tells you.", "after": "Until then, nine in ten of us leave by plane."},
-  {"name": "one_5", "before": "Could this happen in your country? Tell me below.", "after": "Send this to the next person who asks."},
-  {"name": "one_6", "before": "Now you know the facts.", "after": "So here's the headline nobody shares."}
+  {
+   "name": "one2_1",
+   "before": "Could this happen in your country? Tell me below.",
+   "after": "So here's the headline nobody shares."
+  },
+  {
+   "name": "one2_2",
+   "before": "No country is all green. What counts is what it does next.",
+   "after": "So, which one would you invest in?"
+  },
+  {
+   "name": "one2_3",
+   "before": "That is the part nobody tells you.",
+   "after": "Until then, nine in ten of us leave by plane."
+  },
+  {
+   "name": "one2_4",
+   "before": "Could this happen in your country? Tell me below.",
+   "after": "Send this to the next person who asks."
+  },
+  {
+   "name": "one2_5",
+   "before": "Which animal is your country?",
+   "after": "Five countries as animals. By data."
+  },
+  {
+   "name": "one2_6",
+   "before": "And Druze lawmakers have served in the Knesset for decades.",
+   "after": "So, guess the country."
+  },
+  {
+   "name": "one2_7",
+   "before": "No country is all green. What counts is what it does next.",
+   "after": "So here's the headline nobody shares."
+  },
+  {
+   "name": "one2_8",
+   "before": "That is the part nobody tells you.",
+   "after": "Send this to the next person who asks."
+  },
+  {
+   "name": "one2_9",
+   "before": "Which animal is your country?",
+   "after": "So, which one would you invest in?"
+  },
+  {
+   "name": "one2_10",
+   "before": "Now you know the facts.",
+   "after": "Until then, nine in ten of us leave by plane."
+  },
+  {
+   "name": "one2_11",
+   "before": "And Druze lawmakers have served in the Knesset for decades.",
+   "after": "Five countries as animals. By data."
+  },
+  {
+   "name": "one2_12",
+   "before": "Could this happen in your country? Tell me below.",
+   "after": "Until then, nine in ten of us leave by plane."
+  }
  ],
  "_note": "20 Dec (Noam, Launch Map notes on 11 reels: 'follow Noam Roz is one sentence', 'fix the if you love israel facts follow Noam Roz'): one clean sentence 'Follow Noam Roz for more Israel facts.' voiced in context by the reel clone, through the pronunciation gate (Noam, Roz). Installed as NEW files ref/follow_line_one.wav (+ _words.json) and ref/follow_line_one_chain.wav; the shared t4 take is not touched."
 }
