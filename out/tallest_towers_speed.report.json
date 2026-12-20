@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "tower_race",
  "hook": "*10* tallest towers.|Which rose *fastest?*",
- "duration": 54.93,
+ "duration": 55.8,
  "audio": {
   "lufs": -16.1,
   "true_peak": -2.0
@@ -63,8 +63,8 @@
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "Ten tallest towers on Earth. Which one rose the fastest?",
-    "score": 0.9,
+    "line": "Ten tallest towers in the world. Which one rose the fastest?",
+    "score": 0.909,
     "flag": "ok"
    },
    {
@@ -99,7 +99,7 @@
    },
    {
     "line": "So who's fastest? First, look at this. Fifty-seven floors, in nineteen days.",
-    "score": 1.0,
+    "score": 0.923,
     "flag": "ok"
    },
    {
@@ -133,12 +133,12 @@
     "flag": "ok"
    },
    {
-    "line": "Which one would you climb?",
-    "score": 0.8,
+    "line": "So, which one would you climb?",
+    "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "Ten talus towers on earth. Which one rose the fastest? Here they are by height. From Beijing, 528 meters. All the way to Dubai. Burj Khalifa, 828 meters. But height is easy. How do you measure speed? Floors. Divided by build time from start to finish. And the order flips. One famous tower falls near the bottom. New York's One World Trade Center. 94 floors in eight years. About one floor a month. So who's fastest? First, look at this. 57 floors in 19 days. Mini Sky City? China 2015. Three floors a day. How? Blocks built in a factory then stacked like Lego. But it's not in the top 10, so which giant wins? Shanghai and Beijing come close. About one floor every 17 days. The winner is the tallest of all. Burj Khalifa? About one One floor every 13 days, and at its peak, a new floor every 3 days. Which one will you climb?",
+  "heard": "Ten Tylus Towers in the World. Which one rose the fastest? Here they are by height. From Beijing, 528 meters, all the way to Dubai. Burj Khalifa, 828 meters. But height is easy. How do you measure speed? Floors. Divided by build time. From start to finish. And the order flips. One famous tower falls near the bottom. New York's One World Trade Center. 94 floors in eight years. About one floor a month. So who's fastest? First, look at this. 57 floors, 19 days. Mini Sky City, China, 2015. 3 floors a day, how? Blocks built in a factory, then stacked like Lego. But it's not in the top 10, so which giant wins? Shanghai and Beijing come close. About 1 floor every 17 days. The winner is the tallest of all. Burj Khalifa, about 1 floor every 13 days. And at its peak, a new floor every three days. So which one would you climb?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -156,7 +156,7 @@
   "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 103.1,
+ "render_s": 86.2,
  "pron_gate": {
   "result": "pass",
   "n": 23,
@@ -166,7 +166,6 @@
    "china",
    "city",
    "dubai",
-   "earth",
    "new",
    "one",
    "three",

@@ -6,20 +6,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.55,
-   "words": 10,
+   "secs": 4.41,
+   "words": 11,
    "exact": true,
-   "text": "Ten tallest towers on Earth. Which one rose the fastest?",
+   "text": "Ten tallest towers in the world. Which one rose the fastest?",
    "gate": {
     "takes": 1,
     "spliced": [],
     "words": [
      {
-      "word": "Earth",
-      "slug": "earth",
-      "target_ipa": "ˈɜːθ",
-      "heard_ipa": "b ɚ s",
-      "score": 0.5,
+      "word": "world",
+      "slug": "world",
+      "target_ipa": "wˈɜːld",
+      "heard_ipa": "ə w ɚ l d",
+      "score": 0.775,
       "ok": true,
       "why": []
      },
@@ -27,7 +27,7 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n",
+      "heard_ipa": "w ʌ n ɹ",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -38,7 +38,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.69,
+   "secs": 5.57,
    "words": 11,
    "exact": true,
    "text": "Here they are, by height. From Beijing, five hundred twenty-eight meters,",
@@ -50,8 +50,8 @@
       "word": "Beijing",
       "slug": "beijing",
       "target_ipa": "beɪdʒˈɪŋ",
-      "heard_ipa": "b eɪ ʒ i n",
-      "score": 0.64,
+      "heard_ipa": "b eɪ dʒ ɪ ŋ",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -61,7 +61,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.88,
+   "secs": 5.39,
    "words": 11,
    "exact": true,
    "text": "all the way to Dubai. Burj Khalifa, eight hundred twenty-eight meters.",
@@ -73,7 +73,7 @@
       "word": "Dubai",
       "slug": "dubai",
       "target_ipa": "dˈuːbaɪ",
-      "heard_ipa": "d uː b aɪ",
+      "heard_ipa": "ə d uː b aɪ",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -82,7 +82,7 @@
       "word": "Khalifa",
       "slug": "khalifa",
       "target_ipa": "kəˈliːfə",
-      "heard_ipa": "ʃ k a l i f a",
+      "heard_ipa": "k a l iː f a",
       "score": 0.867,
       "ok": true,
       "why": []
@@ -93,7 +93,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 7.24,
+   "secs": 8.41,
    "words": 18,
    "exact": true,
    "text": "But height is easy. How do you measure speed? Floors, divided by build time, from start to finish."
@@ -101,7 +101,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.48,
+   "secs": 3.53,
    "words": 11,
    "exact": true,
    "text": "And the order flips. One famous tower falls near the bottom.",
@@ -113,7 +113,7 @@
       "word": "One",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n s",
+      "heard_ipa": "w ʌ n f",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -133,28 +133,31 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.71,
+   "secs": 6.08,
    "words": 16,
    "exact": true,
    "text": "New York's One World Trade Center. Ninety-four floors in eight years. About one floor a month.",
    "gate": {
-    "takes": 2,
+    "takes": 1,
     "spliced": [],
     "words": [
      {
       "word": "New",
       "slug": "new",
       "target_ipa": "nˈuː",
-      "heard_ipa": "i n o",
-      "score": 0.8,
+      "heard_ipa": "m i",
+      "score": 0.45,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.45 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "York",
       "slug": "york",
       "target_ipa": "jˈɔːɹk",
-      "heard_ipa": "j oː k s",
+      "heard_ipa": "n iː j oː k s w",
       "score": 0.65,
       "ok": true,
       "why": []
@@ -163,7 +166,7 @@
       "word": "One",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n w",
+      "heard_ipa": "w ʌ n",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -172,10 +175,13 @@
       "word": "World",
       "slug": "world",
       "target_ipa": "wˈɜːld",
-      "heard_ipa": "n w ɚ l t",
-      "score": 0.675,
+      "heard_ipa": "n ɹ oː t",
+      "score": 0.225,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.22 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "years",
@@ -201,7 +207,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.32,
+   "secs": 6.69,
    "words": 12,
    "exact": true,
    "text": "So who's fastest? First, look at this. Fifty-seven floors, in nineteen days."
@@ -209,7 +215,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.41,
+   "secs": 4.55,
    "words": 10,
    "exact": true,
    "text": "Mini Sky City, China, twenty fifteen. Three floors a day.",
@@ -221,8 +227,8 @@
       "word": "City",
       "slug": "city",
       "target_ipa": "sˈɪɾi",
-      "heard_ipa": "s ɪ ɾ i",
-      "score": 1.0,
+      "heard_ipa": "s i ɾ i",
+      "score": 0.9,
       "ok": true,
       "why": []
      },
@@ -230,8 +236,8 @@
       "word": "China",
       "slug": "china",
       "target_ipa": "tʃˈaɪnə",
-      "heard_ipa": "tʃ aɪ n ə t",
-      "score": 1.0,
+      "heard_ipa": "tʃ aɪ n ʌ",
+      "score": 0.92,
       "ok": true,
       "why": []
      },
@@ -250,7 +256,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.64,
+   "secs": 7.01,
    "words": 21,
    "exact": true,
    "text": "How? Blocks built in a factory, then stacked like Lego. But it's not in the top ten. So which giant wins?"
@@ -258,7 +264,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.37,
+   "secs": 5.76,
    "words": 11,
    "exact": true,
    "text": "Shanghai and Beijing come <<ˈ|k|l|oʊ|s>>. About one floor every seventeen days.",
@@ -270,8 +276,8 @@
       "word": "Beijing",
       "slug": "beijing",
       "target_ipa": "beɪdʒˈɪŋ",
-      "heard_ipa": "b eɪ dʒ ɪ ŋ k",
-      "score": 1.0,
+      "heard_ipa": "b eɪ dʒ eɪ m",
+      "score": 0.84,
       "ok": true,
       "why": []
      },
@@ -279,7 +285,7 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n s",
+      "heard_ipa": "w ʌ n",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -290,7 +296,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.94,
+   "secs": 6.46,
    "words": 15,
    "exact": true,
    "text": "The winner is the tallest of all. Burj Khalifa. About one floor every thirteen days.",
@@ -302,7 +308,7 @@
       "word": "Khalifa",
       "slug": "khalifa",
       "target_ipa": "kəˈliːfə",
-      "heard_ipa": "k a l i f a",
+      "heard_ipa": "ʃ k a l i f a",
       "score": 0.867,
       "ok": true,
       "why": []
@@ -311,7 +317,7 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n s",
+      "heard_ipa": "w ʌ n",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -322,7 +328,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.11,
+   "secs": 5.15,
    "words": 10,
    "exact": true,
    "text": "And at its peak? A new floor every three days.",
@@ -343,8 +349,8 @@
       "word": "three",
       "slug": "three",
       "target_ipa": "θɹˈiː",
-      "heard_ipa": "t ɹ iː n",
-      "score": 0.867,
+      "heard_ipa": "z θ ɹ iː d eɪ",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -354,10 +360,10 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.58,
-   "words": 5,
+   "secs": 1.39,
+   "words": 6,
    "exact": true,
-   "text": "Which one would you climb?",
+   "text": "So, which one would you climb?",
    "gate": {
     "takes": 1,
     "spliced": [],
@@ -366,8 +372,8 @@
       "word": "one",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w ʌ n w ɪ",
-      "score": 1.0,
+      "heard_ipa": "uː n w",
+      "score": 0.533,
       "ok": true,
       "why": []
      }
