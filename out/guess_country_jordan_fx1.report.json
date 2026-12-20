@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "scorecard_panel",
  "hook": "*100,000+,* no citizenship.|Guess the *country.*",
- "duration": 61.33,
+ "duration": 60.5,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/guess_country_jordan_fx1.mp4",
@@ -28,7 +28,7 @@
  ],
  "sources": [],
  "transcript": {
-  "score": 0.989,
+  "score": 0.983,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -58,7 +58,7 @@
    },
    {
     "line": "University? They pay foreigner prices. But here's the strange part.",
-    "score": 1.0,
+    "score": 0.9,
     "flag": "ok"
    },
    {
@@ -112,7 +112,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "100,000 plus. No citizenship. Guess the country. Then we run the same test on Israel. They are Palestinians from Gaza. They fled here in 1967. Almost 60 years later. Still no citizenship. Just a temporary passport. And it gets worse. Most government jobs. Off limits. Lawyer or engineer? They can't join the professional unions. University? They pay foreigner prices. But here's the strange part. Owning land was banned until 2018. And that's not even the biggest number. From 2004 to 2008, over 2,700 citizens of Palestinian origin lost their citizenship. So, which country is it? Not the one most people guess. This country is Jordan's. Most Palestinians there are citizens. These Gazans are not. Now, the same test for Arab citizens of Israel. Guess how many Knesset seats? In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on the Supreme Court and one in four doctors is Arab. Same five rows. Israel, five out of five. So guess the country.",
+  "heard": "100,000 plus. No citizenship. Guess the country. Then we run the same test on Israel. They are Palestinians from Gaza. They fled here in 1967. Almost 60 years later, still no citizenship. Just a temporary passport. And it gets worse. Most government jobs? Off limits. Lawyer or engineer. They can't join the professional unions. University? They pay 400 prices. But here's the strange part. Owning land was banned until 2018. And that's not even the biggest number. From 2004 to 2008, over 2,700 citizens of Palestinian origin lost their citizenship. So, which country is it? Not the one most people guess. This country is Jordan's. Most Palestinians there are our citizens. These Gazans are not. Now the same test for Arab citizens of Israel. Guess how many Knesset seats? In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on the Supreme Court. And one in four doctors is Arab. Same five rows. Israel. Five out of five. So, guess the country.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -125,18 +125,18 @@
   "igmask": "previews/guess_country_jordan_fx1_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 61.33,
+ "body_s": 60.51,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.0,
+  "true_peak": -1.7
  },
  "lint_warnings": [
   "no sources"
  ],
- "render_s": 263.5,
+ "render_s": 239.3,
  "pron_gate": {
   "result": "fail",
-  "n": 24,
+  "n": 25,
   "failed": [
    "Jordan (missing /r/)"
   ],
@@ -146,6 +146,7 @@
    "court",
    "gaza",
    "gazans",
+   "judge",
    "land",
    "muslim",
    "one",
