@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "journey",
  "hook": "*850* years.|From Jericho to *Babylon.*",
- "duration": 61.67,
+ "duration": 61.57,
  "audio": {
   "lufs": -16.2,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/bible_map_p2.mp4",
@@ -33,7 +33,7 @@
   }
  ],
  "transcript": {
-  "score": 0.982,
+  "score": 0.988,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -43,12 +43,12 @@
    },
    {
     "line": "Joshua. Where Part 1 ended, they cross the Jordan.",
-    "score": 1.0,
+    "score": 0.889,
     "flag": "ok"
    },
    {
     "line": "First stop? Jericho. The walls fall.",
-    "score": 0.833,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -58,7 +58,7 @@
    },
    {
     "line": "Judges. No king yet. Deborah sends the army to Mount Tabor.",
-    "score": 0.909,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -137,7 +137,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "850 years. From Jericho to Babylon, Joshua. Where part one ended, they cross the Jordan. First up, Jericho, the walls fall. The tabernacle settles at Shiloh, the judges. No king yet. Devra sends the army to Mount Tabor. Gideon picks just 300 men at the spring of Harod, and Samson. He brings down a Philistine temple in Gaza, Samuel. A shepherd from Bethlehem is anointed. He beats Goliath in the Valley of Elah, king in Hebron. Then he takes Jerusalem and makes it his capital, his kings. His son Solomon builds the temple. But after Solomon, the kingdom splits in two. Israel in the north. Judah in the south. Assyria takes the north and carries it away. Then Babylon burns Jerusalem and the temple. Judah goes into exile. In Babylon, today I rock. Wait, Iraq? That's where part one began in the city of Ur. Which of these places have you been to? Part one is on my profile. Part three is tomorrow. Four books, one land. That's...",
+  "heard": "850 years. From Jericho to Babylon. Joshua. Where part one ended, they cross the Jordans. First stop? Jericho. The walls fall. The tabernacle settles at Shiloh. Judges. No king yet. Deborah sends the army to Mount Tabor. Gideon picks just 300 men at the spring of Harod. And Samson? He brings down a Philistine temple in Gaza. Samuel. A shepherd from Bethlehem is anointed. Dated. He beats Goliath in the Valley of Elah. King in Hebron. Then he takes Jerusalem. and makes it his capital. Kings. His son Solomon builds the temple. But after Solomon, the kingdom splits in two. Israel in the north. Judah in the south. Assyria takes the north and carries it away. Then Babylon burns Jerusalem and the temple. Judah goes into exile. In Babylon, today Iraq. Wait, Iraq? That's where part one began. In the city of Ur. Which of these places have you been to? Part one is on my profile. Part three is tomorrow. Four books. One land. That's.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -152,7 +152,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.2,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "stops": [
   null,
@@ -175,11 +175,13 @@
   null
  ],
  "lint_warnings": [],
- "render_s": 193.5,
+ "render_s": 207.2,
  "pron_gate": {
-  "result": "pass",
-  "n": 44,
-  "failed": [],
+  "result": "fail",
+  "n": 45,
+  "failed": [
+   "Jordan (missing /r/)"
+  ],
   "unknown": [
    "babylon",
    "bethlehem",
