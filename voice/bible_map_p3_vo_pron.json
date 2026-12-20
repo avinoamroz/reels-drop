@@ -29,19 +29,28 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.97,
+   "secs": 4.32,
    "words": 12,
    "exact": true,
-   "text": "Psalms. By the rivers of Babylon, they sit and weep for Zion.",
+   "text": "<<ˈ|s|ɑ|m|z>>. By the rivers of Babylon, they sit and weep for Zion.",
    "gate": {
     "takes": 1,
     "spliced": [],
     "words": [
      {
+      "word": "Psalms",
+      "slug": "psalms",
+      "target_ipa": "ˈsɑmz",
+      "heard_ipa": "s ɑː m z",
+      "score": 1.0,
+      "ok": true,
+      "why": []
+     },
+     {
       "word": "Babylon",
       "slug": "babylon",
       "target_ipa": "bˈæbɪlən",
-      "heard_ipa": "b aː b ə l ɑː n",
+      "heard_ipa": "v b aː b ə l aː n",
       "score": 0.786,
       "ok": true,
       "why": []
@@ -50,8 +59,8 @@
       "word": "Zion",
       "slug": "zion",
       "target_ipa": "zˈaɪən",
-      "heard_ipa": "z aɪ ɑː n",
-      "score": 0.92,
+      "heard_ipa": "ɚ z aɪ ɔ n",
+      "score": 0.86,
       "ok": true,
       "why": []
      }
@@ -61,7 +70,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.28,
+   "secs": 2.65,
    "words": 8,
    "exact": true,
    "text": "How do you sing, so far from home?"
@@ -69,28 +78,33 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.67,
+   "secs": 3.14,
    "words": 9,
    "exact": true,
    "text": "Daniel. A young exile rises at the king's court.",
    "gate": {
-    "takes": 2,
-    "spliced": [],
+    "takes": 5,
+    "spliced": [
+     "daniel"
+    ],
     "words": [
      {
       "word": "Daniel",
       "slug": "daniel",
       "target_ipa": "ˈdænjəl",
-      "heard_ipa": "d ɛ n j o",
-      "score": 0.65,
+      "heard_ipa": "t e n o",
+      "score": 0.417,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.42 < 0.6",
+       "golden clip spliced in"
+      ]
      },
      {
       "word": "king",
       "slug": "king",
       "target_ipa": "kˈɪŋ",
-      "heard_ipa": "k ɪ ŋ z k",
+      "heard_ipa": "ɐ k ɪ ŋ z k",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -99,7 +113,7 @@
       "word": "court",
       "slug": "court",
       "target_ipa": "kˈɔːɹt",
-      "heard_ipa": "k oː t",
+      "heard_ipa": "k oʊ t",
       "score": 0.65,
       "ok": true,
       "why": []
@@ -110,7 +124,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.02,
+   "secs": 2.69,
    "words": 8,
    "exact": true,
    "text": "Then, a hand writes on the palace wall."
@@ -118,7 +132,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.69,
+   "secs": 4.09,
    "words": 9,
    "exact": true,
    "text": "That same night, Babylon falls, and Persia takes over.",
@@ -130,7 +144,7 @@
       "word": "Babylon",
       "slug": "babylon",
       "target_ipa": "bˈæbɪlən",
-      "heard_ipa": "b aː b ə l ɑ n f",
+      "heard_ipa": "b aː b ə l ɑ n",
       "score": 0.786,
       "ok": true,
       "why": []
@@ -150,7 +164,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.83,
+   "secs": 4.32,
    "words": 10,
    "exact": true,
    "text": "Ezra. King Cyrus says: go home, and rebuild the Temple.",
@@ -191,7 +205,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.62,
+   "secs": 3.07,
    "words": 8,
    "exact": true,
    "text": "But not everyone goes. Many stay in Persia.",
@@ -214,12 +228,12 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.53,
+   "secs": 5.67,
    "words": 11,
    "exact": true,
    "text": "Esther. In Shushan, today Iran, a Jewish queen saves her people.",
    "gate": {
-    "takes": 2,
+    "takes": 1,
     "spliced": [],
     "words": [
      {
@@ -235,8 +249,8 @@
       "word": "Shushan",
       "slug": "shushan",
       "target_ipa": "ʃˈʌʃən",
-      "heard_ipa": "n ʃ uː ɕ ə n",
-      "score": 0.66,
+      "heard_ipa": "ʃ uː ʃ ə n",
+      "score": 0.86,
       "ok": true,
       "why": []
      },
@@ -244,8 +258,8 @@
       "word": "Iran",
       "slug": "iran",
       "target_ipa": "ɪˈrɑn",
-      "heard_ipa": "ɹ ɑː n",
-      "score": 0.75,
+      "heard_ipa": "ɪ ɹ ɑː n",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -255,7 +269,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.72,
+   "secs": 3.48,
    "words": 8,
    "exact": true,
    "text": "And back in Jerusalem? The Second Temple stands.",
@@ -267,8 +281,8 @@
       "word": "Jerusalem",
       "slug": "jerusalem",
       "target_ipa": "dʒɚɹˈuːsələm",
-      "heard_ipa": "n dʒ ɪ ɹ uː s ʌ l ə m",
-      "score": 0.79,
+      "heard_ipa": "n dʒ ɪ ɹ uː s ə l ə m",
+      "score": 0.83,
       "ok": true,
       "why": []
      },
@@ -276,7 +290,7 @@
       "word": "Second",
       "slug": "second",
       "target_ipa": "sˈɛkənd",
-      "heard_ipa": "s ɛ k ə n t aɪ",
+      "heard_ipa": "s ɛ k ə n t æ",
       "score": 0.933,
       "ok": true,
       "why": []
@@ -285,7 +299,7 @@
       "word": "Temple",
       "slug": "temple",
       "target_ipa": "tˈɛmpəl",
-      "heard_ipa": "t ɛ m p ə s",
+      "heard_ipa": "t ɛ m p ə z",
       "score": 0.833,
       "ok": true,
       "why": []
@@ -296,7 +310,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.11,
+   "secs": 2.97,
    "words": 10,
    "exact": true,
    "text": "Ezra the scribe comes up from Babylon, with the Torah.",
@@ -308,8 +322,8 @@
       "word": "Babylon",
       "slug": "babylon",
       "target_ipa": "bˈæbɪlən",
-      "heard_ipa": "n b aː b ə l ɔ n",
-      "score": 0.743,
+      "heard_ipa": "b æ b ɪ l ɑː n",
+      "score": 0.943,
       "ok": true,
       "why": []
      },
@@ -317,8 +331,8 @@
       "word": "Torah",
       "slug": "torah",
       "target_ipa": "tˈɔːɹə",
-      "heard_ipa": "ə t oː ɹ",
-      "score": 0.65,
+      "heard_ipa": "t oː ɹ ɐ",
+      "score": 0.8,
       "ok": true,
       "why": []
      }
@@ -328,7 +342,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.76,
+   "secs": 4.69,
    "words": 12,
    "exact": true,
    "text": "Nehemiah leaves the Persian court, and rebuilds the walls. In fifty two days.",
@@ -340,8 +354,8 @@
       "word": "Persian",
       "slug": "persian",
       "target_ipa": "pˈɜːʒən",
-      "heard_ipa": "p ɚ ʒ ɪ ŋ k",
-      "score": 0.6,
+      "heard_ipa": "p ɚ z ə n k",
+      "score": 0.62,
       "ok": true,
       "why": []
      },
@@ -349,7 +363,7 @@
       "word": "court",
       "slug": "court",
       "target_ipa": "kˈɔːɹt",
-      "heard_ipa": "ŋ k oː t",
+      "heard_ipa": "k oʊ t",
       "score": 0.65,
       "ok": true,
       "why": []
@@ -360,7 +374,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.74,
+   "secs": 3.81,
    "words": 12,
    "exact": true,
    "text": "And the last words of the Hebrew Bible? Let him go up.",
@@ -372,8 +386,8 @@
       "word": "Bible",
       "slug": "bible",
       "target_ipa": "bˈaɪbəl",
-      "heard_ipa": "b aɪ b ʊ",
-      "score": 0.717,
+      "heard_ipa": "b aɪ m ə",
+      "score": 0.667,
       "ok": true,
       "why": []
      }
@@ -383,7 +397,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.18,
+   "secs": 5.9,
    "words": 22,
    "exact": true,
    "text": "Send this to someone who's <<ˈ|r|ɛ|d>> it, but never seen it on a map. Parts one and two are on my profile."
@@ -391,7 +405,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.11,
+   "secs": 3.85,
    "words": 5,
    "exact": true,
    "text": "Three parts. One journey. After",
@@ -403,8 +417,8 @@
       "word": "Three",
       "slug": "three",
       "target_ipa": "θɹˈiː",
-      "heard_ipa": "θ ɹ iː p",
-      "score": 1.0,
+      "heard_ipa": "ð ɹ iː p",
+      "score": 0.867,
       "ok": true,
       "why": []
      },
@@ -412,7 +426,7 @@
       "word": "One",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w a5 n ts.",
+      "heard_ipa": "w a5 n tɕ i.5",
       "score": 0.567,
       "ok": true,
       "why": []
