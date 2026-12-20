@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "tower_race",
  "hook": "*10* tallest towers.|Which rose *fastest?*",
- "duration": 57.6,
+ "duration": 57.07,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -1.9
+  "lufs": -16.1,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/tallest_towers_speed.mp4",
@@ -59,7 +59,7 @@
   }
  ],
  "transcript": {
-  "score": 0.988,
+  "score": 1.0,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -88,12 +88,12 @@
     "flag": "ok"
    },
    {
-    "line": "And the order flips. One famous tower falls near the bottom.",
-    "score": 0.909,
+    "line": "And now the ranking changes. One famous tower falls near the bottom.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "New York's One World Trade Center. Ninety-four floors in eight years. About one floor a month.",
+    "line": "Take New York's One World Trade Center. Ninety-four floors in eight years. About one floor a month.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -113,8 +113,8 @@
     "flag": "ok"
    },
    {
-    "line": "But it's not in the top ten. So which giant wins?",
-    "score": 0.909,
+    "line": "But it's not in the top ten. So which giant is fastest?",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -138,35 +138,29 @@
     "flag": "ok"
    }
   ],
-  "heard": "The 10 tallest towers in the world. Which one rose the fastest? Here they are by height. From Beijing, 528 meters all the way to Dubai. Burj Khalifa, 828 meters. But height is easy. How do you measure speed? Floors. Divided by build time, from start to finish. And the older flips. One famous tower falls near the bottom. New York's One World Trade Center. 94 floors in 8 years. About one floor a month. So who's fastest? First, look at this. 57 floors in 19 days. Mini Sky City, China, 2015. 3 floors a day. How? Blocks built in a factory, then stacked like Lego. But it's not in the top 10, so which giant wings? Shanghai and Beijing. Come close. About 1 floor every 17 days. The winner is the tallest of all, Burj Khalifa. About 1 floor every 13 days. And at its peak? A new floor every 3 days. So, which one would you climb?",
+  "heard": "The 10 tallest towers in the world. Which one rose the fastest? Here they are by height. From Beijing, 528 meters, all the way to Dubai. Burj Khalifa, 828 meters. But height is easy. How do you measure speed? Floors divided by build time from start to finish. And now the ranking changes. One famous tower falls near the bottom. Take New York's One World Trade Center. 94 floors in eight years. About one floor a month. So who's fastest? First, look at this. 57 floors in 19 days. Mini Sky City, China, 2015, three floors a day, how? Blocks built in a factory, then stacked like Lego, but it's not in the top 10, so which giant is fastest? Shanghai and Beijing come close. About one floor every 17 days. The winner is the tallest of all, Burj Khalifa. About one floor every 13 days. And at its peak, a new floor every three days. So, which one would you climb?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 18.75 s: value \"679\" overlaps value \"632\"",
-   "OVERLAP t 18.75 s: value \"541\" overlaps value \"530\"",
-   "OVERLAP t 18.75 s: value \"530\" overlaps value \"528\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/tallest_towers_speed.layout.json",
   "igmask": "previews/tallest_towers_speed_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -1.9
+  "lufs": -16.1,
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 142.4,
+ "render_s": 109.6,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 23,
-  "failed": [
-   "New (score 0.00 < 0.5)"
-  ],
+  "failed": [],
   "unknown": [
    "beijing",
    "china",
