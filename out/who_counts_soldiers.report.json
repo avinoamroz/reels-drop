@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "scorecard_panel",
  "hook": "Every war counts *soldiers.*|Except *1.*",
- "duration": 66.23,
+ "duration": 66.03,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -1.6
  },
  "outputs": {
   "mp4": "out/who_counts_soldiers.mp4",
@@ -34,7 +34,7 @@
    "until": "L2-0.2"
   },
   {
-   "label": "Mediazona, BBC Russian, named dead, 18 Dec",
+   "label": "Mediazona, BBC Russian",
    "year": 2026,
    "at": "L2",
    "until": "L3-0.2"
@@ -95,7 +95,7 @@
   }
  ],
  "transcript": {
-  "score": 0.965,
+  "score": 0.963,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -144,7 +144,7 @@
     "flag": "MISS"
    },
    {
-    "line": "Every count splits them. Now Gaza.",
+    "line": "Now Gaza.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -164,7 +164,7 @@
     "flag": "ok"
    },
    {
-    "line": "They count children. They count women. They count the elderly.",
+    "line": "They count children, women, the elderly.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -184,41 +184,32 @@
     "flag": "ok"
    }
   ],
-  "heard": "Every war counts soldiers, except one. Ukraine, 55,000 soldiers killed, almost 17,000 civilians. Russia hides its losses. Reporters still named over 300,000 soldiers. Afghanistan, 120,000 soldiers and fighters, 47,000 civilians. Iraq flips it, almost 40,000 fighters, over 112,000 civilians. Syria, 343,000 fighters, 164,000 civilians. The smallest one? The Falklands? 904 soldiers. 3 civilians. In Israel? In 2006? 119 soldiers. 44 civilians. Since October 7, 1318 in uniform. 1029 civilians. Every count splits them. Now Gaza. The Health Ministry. Run by Hamas. 74,808 dead. Fighters? Not reported. Israel's estimate. Over 24,000 fighters. They count children. They count women. They count the elderly. Why don't they count fighters? Send this to the next person who asks, every war counts soldiers, except one.",
+  "heard": "Every war counts soldiers, except one. Ukraine, 55,000 soldiers killed, almost 17,000 civilians. Russia hides its losses. Reporters still named over 300,000 soldiers. Afghanistan, 120,000 soldiers and fighters, 47,000 civilians. Iraq flips it. Almost 40,000 fighters, over 112,000 civilians. Syria, 343,000 fighters, 164,000 civilians. The smallest one? The Falklands, 904 soldiers, 3 civilians. And Israel? In 2006, 119 soldiers, 44 civilians. Since October 7th, 1318 in uniform, 1029 civilians. Now Gaza. The health ministry run by Hamas, 74,808 dead. Fighters? Not reported. Israel's estimate? Over 24,000 fighters. They count children, women, the elderly. Why don't they count fighters? Send this to the next person who asks, every war counts soldiers, except one.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 9.50 to 12.00 s: source \"Mediazona, BBC Russian, named dead, 18 Dec, 2026\" overlaps subtitle \"Reporters still named over 300,000 soldiers.\"",
-   "OVERLAP t 63.25 s: row label \"Afghanistan\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: row label \"Iraq\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: row label \"Syria\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: cell \"120,783\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: cell \"39,900\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: cell \"343,344\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: cell \"47,245\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: cell \"112,017+\" overlaps end card \"Send this to the next person who asks.\"",
-   "OVERLAP t 63.25 s: cell \"164,223\" overlaps end card \"Send this to the next person who asks.\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/who_counts_soldiers.layout.json",
   "igmask": "previews/who_counts_soldiers_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 66.24,
+ "body_s": 66.04,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -1.6
  },
  "lint_warnings": [],
- "render_s": 181.5,
+ "render_s": 238.6,
  "pron_gate": {
-  "result": "pass",
+  "result": "fail",
   "n": 14,
-  "failed": [],
+  "failed": [
+   "war (score 0.20 < 0.5)"
+  ],
   "unknown": [
    "falklands",
    "gaza",
