@@ -23,6 +23,10 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   chips    [{at, until, text, x, y}]
   mini     {at, until, build: [a, b], floors, days, split: [a, b], x, w}   modular tower scene
   big      [{at, until, y, dec, steps: [{at, from, value, sub}]}]   number card, the number rolls at each step
+  race     {clock: [[anchor, month], ...], label: "MONTH", y, size}   live construction race (mode key "race", first mode):
+           every tower climbs at vals.fpm floors per month to vals.fl floors, height = vals.h * built / fl, live rank by
+           current height (glides), crane while building, chequered flag when finished, crown + gold on the leader,
+           value = floors built (green when finished), the clock line in yellow
   hook_y   default 390; hook_scale default 0.9; title_y default 360; unit_y default 492
 """
 import os, sys, math
@@ -92,6 +96,9 @@ def run(S):
     TW = D["towers"]; n = len(TW)
     MO = [dict(m, t0=(A(m["at"]) if k else -1e9), d=float(m.get("dur", 1.6))) for k, m in enumerate(D["modes"])]
     for m in MO:
+        if m["key"] == "race":
+            m["vals"] = np.array([float(tw_["vals"]["h"]) for tw_ in TW]); m["top"] = float(m.get("top") or m["vals"].max())
+            m["rank"] = np.arange(n, dtype=float); continue
         vals = [tw_["vals"].get(m["key"]) for tw_ in TW]
         m["vals"] = np.array([np.nan if v is None else float(v) for v in vals])
         m["top"] = float(m.get("top") or np.nanmax(m["vals"]))
@@ -110,17 +117,42 @@ def run(S):
     cards = screen_cards(S, T); CH = sub_chunks(T, S.get("subs_replace")); hook_img = hook_make(S); HY = zy(D, "hook_y", 300, 390)
     TY, UY = D.get("title_y", 360), D.get("unit_y", 492); keyi = {tw_["key"]: i for i, tw_ in enumerate(TW)}
 
+    RC = D.get("race") or {}
+    RCK = [(A(a), float(mv)) for a, mv in RC.get("clock", [])]
+    FL = np.array([float(tw_["vals"].get("fl", 1)) for tw_ in TW]); FPM = np.array([float(tw_["vals"].get("fpm", 1)) for tw_ in TW])
+    HM = np.array([float(tw_["vals"]["h"]) for tw_ in TW])
+
+    def month(t):
+        if not RCK: return 0.0
+        return float(np.interp(t, [a for a, _ in RCK], [v for _, v in RCK]))
+
+    def race_at(t):
+        """-> built floors, height fraction of top, rank (live, by current height, leader left)"""
+        mo = month(t); built = np.minimum(FL, FPM * mo); hm = HM * built / FL
+        def rk(tt):
+            b_ = np.minimum(FL, FPM * month(tt)); h_ = HM * b_ / FL + 1e-6 * HM * FPM / FL
+            o = np.argsort(-h_, kind="stable"); r = np.empty(n); r[o] = np.arange(n); return r
+        r = np.mean([rk(t - d_) for d_ in (0.0, 0.1, 0.2, 0.3, 0.4, 0.5)], axis=0)
+        return built, hm, r
+
+    def mode_at(m, t):
+        """(vals for height, top, rank, labels) of a mode at time t"""
+        if m["key"] == "race":
+            built, hm, r = race_at(t); return hm, m["top"], r, np.floor(built + 1e-6)
+        return m["vals"], m["top"], m["rank"], m["vals"]
+
     def state(t):
         """-> per tower (x, h_px, value, mode for the label, label alpha factor), unit text + alpha"""
         k = max(i for i, m in enumerate(MO) if t >= m["t0"])
         cur = MO[k]; prev = MO[k - 1] if k else cur
         r_ = min(1.0, max(0.0, (t - cur["t0"]) / cur["d"])) if k else 1.0; u = ease(r_)
         xs, hs, vs, lm, la = [], [], [], [], []
+        pv, pt, pr, pl = mode_at(prev, t); cvv, ct, cr, cl = mode_at(cur, t)
         for i in range(n):
-            xa = x0 + pitch * (prev["rank"][i] + 0.5); xb = x0 + pitch * (cur["rank"][i] + 0.5)
-            ha = HMAX * np.nan_to_num(prev["vals"][i]) / prev["top"]; hb = HMAX * np.nan_to_num(cur["vals"][i]) / cur["top"]
+            xa = x0 + pitch * (pr[i] + 0.5); xb = x0 + pitch * (cr[i] + 0.5)
+            ha = HMAX * np.nan_to_num(pv[i]) / pt; hb = HMAX * np.nan_to_num(cvv[i]) / ct
             xs.append(xa + (xb - xa) * u); hs.append(ha + (hb - ha) * u)
-            vs.append(cur["vals"][i] if u >= 0.5 else prev["vals"][i]); lm.append(cur if u >= 0.5 else prev)
+            vs.append(cl[i] if u >= 0.5 else pl[i]); lm.append(cur if u >= 0.5 else prev)
             la.append(1.0 if r_ >= 1 or not k else (max(0.0, 1 - r_ / 0.08) if r_ < 0.5 else max(0.0, (r_ - 0.92) / 0.08)))
         ua = 1.0 if (not k or u >= 1) else abs(2 * u - 1)
         return xs, hs, vs, lm, la, (cur if u >= 0.5 else prev), ua
@@ -140,6 +172,29 @@ def run(S):
                 hl = None
                 for s in SP:
                     if s["t0"] <= t <= s["t1"] and TW[i]["key"] in s["keys"]: hl = s.get("col", "gold")
+                racing = um["key"] == "race" and ua >= 0.99
+                if racing:
+                    bf = min(FL[i], FPM[i] * month(t)); done = bf >= FL[i] - 1e-6
+                    lead = i == int(np.argmax(HM * np.minimum(FL, FPM * month(t)) / FL)) and month(t) > 0.5
+                    if lead and not hl: hl = "gold"
+                    if not done: tower(cv, xs[i], BASE, HMAX * HM[i] / MO[0]["top"], HW, TW[i]["shape"], 0.16 * ca)   # ghost of the finished tower
+                    tower(cv, xs[i], BASE, max(2.0, hs[i]), HW, TW[i]["shape"], ca, hl, crane=0.0 if done else 1.0)
+                    WG.flag(cv, TW[i]["flag"], xs[i], BASE + 34, 46, ca)
+                    tp = BASE - max(2.0, hs[i])
+                    if done:       # finish flag: chequered pennant on a pole at the top
+                        px_ = xs[i] + 4; cv.line([(px_, tp - 4), (px_, tp - 92)], WHITE, 2.5, ca)
+                        for qy in range(3):
+                            for qx in range(4):
+                                cv.c.rectangle(px_ + qx * 7, tp - 92 + qy * 7, 7, 7); cv.col("#FFFFFF" if (qx + qy) % 2 == 0 else "#101010", ca); cv.c.fill()
+                    if lead:       # leader crown
+                        cy_ = tp - (110 if done else 72); cxx = xs[i]
+                        cv.c.new_path(); cv.c.move_to(cxx - 20, cy_ + 10); cv.c.line_to(cxx - 20, cy_ - 8); cv.c.line_to(cxx - 10, cy_ + 2)
+                        cv.c.line_to(cxx, cy_ - 14); cv.c.line_to(cxx + 10, cy_ + 2); cv.c.line_to(cxx + 20, cy_ - 8); cv.c.line_to(cxx + 20, cy_ + 10)
+                        cv.c.close_path(); cv.col(YEL, ca); cv.c.fill()
+                    with LAY.role("value"):
+                        pa = max(0.0, 1 - 6 * abs((xs[i] - x0) / pitch - 0.5 - round((xs[i] - x0) / pitch - 0.5)))   # fades while passing another tower
+                        cv.text(f"{int(math.floor(bf + 1e-6))}", xs[i], tp - 30, 40, GREEN if done else (YEL if lead else WHITE), ca * pa, maxw=pitch + 4, minsz=36)
+                    continue
                 tower(cv, xs[i], BASE, hs[i] * g, HW, TW[i]["shape"], ca, hl, crane=(seg(t, rstart[i] - 0.2, rstart[i]) * (1 - seg(t, rstart[i] + each * 0.85, rstart[i] + each))) if rstart[i] - 0.2 <= t <= rstart[i] + each else 0.0)
                 WG.flag(cv, TW[i]["flag"], xs[i], BASE + 34, 46, ca * min(1, g * 3))
                 if not np.isnan(vs[i]) and t >= rstart[i] + each * 0.5:
@@ -148,6 +203,9 @@ def run(S):
                     with LAY.role("value"):
                         cv.text(txt, xs[i], BASE - hs[i] * g - 30, 40, YEL if hl == "gold" else WHITE, ca * la[i] * min(1, g * 2),
                                 maxw=pitch + 4, minsz=36)
+            if um["key"] == "race" and RCK:
+                with LAY.role("clock"):
+                    cv.text(f"{RC.get('label', 'MONTH')} {int(math.floor(month(t) + 1e-6))}", CX, RC.get("y", 590), RC.get("size", 76), YEL, ca * ua, maxw=700)
             with LAY.role("unit"):
                 HO.mono(cv, um.get("unit", ""), CX, UY, 38, "#9FD8F0", ca * ua * seg(t, T.E(0) + 0.45, T.E(0) + 0.8), track=2.5)
         for c in CHP:

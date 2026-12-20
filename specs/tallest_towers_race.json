@@ -1,0 +1,366 @@
+{
+ "id": "tallest_towers_race",
+ "account": "noamroz__",
+ "template": "tower_race",
+ "hook": "*10* towers.|Who builds *fastest?*",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.04,
+  "gap": 0.06,
+  "maxpause": 0.15,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Ten giant": "10 giant",
+  "Month sixty": "Month 60",
+  "a hundred and nine": "109",
+  "Month seventy-two": "Month 72",
+  "a hundred sixty-three": "163",
+  "ninety-six months": "96 months",
+  "a hundred and twenty": "120",
+  "Fifty-seven floors": "57 floors",
+  "nineteen days": "19 days",
+  "Three floors": "3 floors",
+  "ten tallest": "10 tallest",
+  "thirteen days": "13 days",
+  "three days": "3 days"
+ },
+ "lines": [
+  {
+   "say": "Ten giant towers. One race. Who builds the fastest?",
+   "gap": 0.1
+  },
+  {
+   "say": "Same start line. Each one climbs at its real speed, from the record books.",
+   "screen": "Same start line. *Real* speeds.",
+   "at": "L0e+0.55"
+  },
+  {
+   "say": "Dubai's Burj Khalifa takes the lead. But keep your eye on Beijing.",
+   "screen": "Watch *Beijing*"
+  },
+  {
+   "say": "Month sixty. The Beijing tower finishes first!",
+   "screen": "Month 60: Beijing *finishes first*"
+  },
+  {
+   "say": "So is it the fastest? Watch. One by one, they pass it.",
+   "screen": "Is it the *fastest?*"
+  },
+  {
+   "say": "Month seventy-two. Burj Khalifa tops out at a hundred sixty-three floors. Shanghai, Seoul and two more finish with it.",
+   "screen": "Month 72: *Burj Khalifa* tops out"
+  },
+  {
+   "say": "The slow lane? New York needs ninety-six months. Mecca's Clock Tower, a hundred and twenty.",
+   "screen": "New York 96. Mecca *120.*"
+  },
+  {
+   "say": "Then a wildcard crashes the race.",
+   "screen": "A *wildcard* crashes in"
+  },
+  {
+   "say": "Mini Sky City, China. Fifty-seven floors in nineteen days.",
+   "screen": "*57 floors* in *19 days*"
+  },
+  {
+   "say": "How? Factory blocks, stacked like Lego. Three floors a day.",
+   "screen": "Factory blocks: *3 floors* a day"
+  },
+  {
+   "say": "But it's no giant. So among the ten tallest, who really built fastest?",
+   "screen": "Among the giants, who's *fastest?*"
+  },
+  {
+   "say": "Rank them by floors per month, and the tallest wins. Burj Khalifa.",
+   "screen": "The tallest is the *fastest*"
+  },
+  {
+   "say": "About one floor every thirteen days.",
+   "screen": "*1 floor* every *13 days*"
+  },
+  {
+   "say": "And at its peak? A new floor every three days.",
+   "screen": "At its peak: every *3 days*"
+  },
+  {
+   "say": "So, which one would you climb?",
+   "screen": "Which one would *you* climb?"
+  }
+ ],
+ "data": {
+  "towers": [
+   {
+    "key": "burj",
+    "name": "Burj Khalifa",
+    "flag": "AE",
+    "shape": "burj",
+    "vals": {
+     "h": 828,
+     "fpm": 2.2639,
+     "fl": 163
+    }
+   },
+   {
+    "key": "merdeka",
+    "name": "Merdeka 118",
+    "flag": "MY",
+    "shape": "merdeka",
+    "vals": {
+     "h": 679,
+     "fpm": 1.0926,
+     "fl": 118
+    }
+   },
+   {
+    "key": "shanghai",
+    "name": "Shanghai Tower",
+    "flag": "CN",
+    "shape": "shanghai",
+    "vals": {
+     "h": 632,
+     "fpm": 1.7778,
+     "fl": 128
+    }
+   },
+   {
+    "key": "clock",
+    "name": "Makkah Royal Clock Tower",
+    "flag": "SA",
+    "shape": "clock",
+    "vals": {
+     "h": 601,
+     "fpm": 1.0,
+     "fl": 120
+    }
+   },
+   {
+    "key": "pingan",
+    "name": "Ping An Finance Center",
+    "flag": "CN",
+    "shape": "pingan",
+    "vals": {
+     "h": 599,
+     "fpm": 1.369,
+     "fl": 115
+    }
+   },
+   {
+    "key": "lotte",
+    "name": "Lotte World Tower",
+    "flag": "KR",
+    "shape": "lotte",
+    "vals": {
+     "h": 554,
+     "fpm": 1.7083,
+     "fl": 123
+    }
+   },
+   {
+    "key": "owtc",
+    "name": "One World Trade Center",
+    "flag": "US",
+    "shape": "owtc",
+    "vals": {
+     "h": 541,
+     "fpm": 0.9792,
+     "fl": 94
+    }
+   },
+   {
+    "key": "gz",
+    "name": "Guangzhou CTF Finance Centre",
+    "flag": "CN",
+    "shape": "gz",
+    "vals": {
+     "h": 530,
+     "fpm": 1.5417,
+     "fl": 111
+    }
+   },
+   {
+    "key": "tianjin",
+    "name": "Tianjin CTF Finance Centre",
+    "flag": "CN",
+    "shape": "tianjin",
+    "vals": {
+     "h": 530,
+     "fpm": 1.3472,
+     "fl": 97
+    }
+   },
+   {
+    "key": "citic",
+    "name": "CITIC Tower",
+    "flag": "CN",
+    "shape": "citic",
+    "vals": {
+     "h": 528,
+     "fpm": 1.8167,
+     "fl": 109
+    }
+   }
+  ],
+  "tail": 0.9,
+  "top_y": 680,
+  "hook_y": 400,
+  "hook_scale": 1.0,
+  "race": {
+   "clock": [
+    [
+     "L0+0.3",
+     0
+    ],
+    [
+     "L3:sixty",
+     60
+    ],
+    [
+     "L5:seventy",
+     72
+    ],
+    [
+     "L6:ninety",
+     96
+    ],
+    [
+     "L6:hundred",
+     120
+    ]
+   ],
+   "label": "MONTH",
+   "y": 590,
+   "size": 76
+  },
+  "rise": {
+   "from": 1.0,
+   "at": -10,
+   "until": -5,
+   "each": 1.0
+  },
+  "modes": [
+   {
+    "key": "race",
+    "unit": "FLOORS BUILT",
+    "dec": 0
+   },
+   {
+    "at": "L11:Rank",
+    "key": "fpm",
+    "dur": 1.8,
+    "unit": "FLOORS BUILT PER MONTH",
+    "dec": 1
+   },
+   {
+    "at": "L14:one",
+    "key": "race",
+    "dur": 1.0,
+    "unit": "FLOORS BUILT",
+    "dec": 0
+   }
+  ],
+  "spots": [
+   {
+    "at": "L3:finishes",
+    "until": "L4e",
+    "keys": [
+     "citic"
+    ],
+    "col": "sky"
+   },
+   {
+    "at": "L11:Burj",
+    "until": "L14:one",
+    "keys": [
+     "burj"
+    ],
+    "col": "gold"
+   }
+  ],
+  "mini": {
+   "at": "L7:wildcard",
+   "until": "L10:no",
+   "build": [
+    "L8:Fifty",
+    "L8e"
+   ],
+   "split": [
+    "L9",
+    "L9e"
+   ],
+   "floors": 57,
+   "days": 19,
+   "w": 220,
+   "top_y": 740
+  },
+  "big": [
+   {
+    "at": "L12",
+    "until": "L14:one",
+    "y": 880,
+    "steps": [
+     {
+      "at": "L12",
+      "from": 31,
+      "value": 13,
+      "sub": "days per floor, start to finish",
+      "roll": 1.2
+     },
+     {
+      "at": "L13:peak",
+      "from": 13,
+      "value": 3,
+      "sub": "days per floor at its peak",
+      "roll": 0.9
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "CTBUH: real floors and build years",
+   "year": 2026,
+   "at": "L1",
+   "until": "L7:wildcard"
+  },
+  {
+   "label": "Broad Group, via Mingtiandi",
+   "year": 2015,
+   "at": "L7:wildcard",
+   "until": "L10:no"
+  },
+  {
+   "label": "CTBUH Skyscraper Center",
+   "year": 2026,
+   "at": "L10:no",
+   "until": "L13"
+  },
+  {
+   "label": "Arabian Business, Burj floor cycle",
+   "year": 2007,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/towers/skyline_cover.jpg",
+  "focus": [
+   0.5,
+   0.6
+  ],
+  "line1": "10 towers. One race.",
+  "line2": "WHO BUILDS FASTEST?",
+  "sub": "CTBUH 2026 · REAL BUILD SPEEDS"
+ },
+ "hashtags": [
+  "#Skyscrapers",
+  "#BurjKhalifa",
+  "#Architecture"
+ ]
+}
