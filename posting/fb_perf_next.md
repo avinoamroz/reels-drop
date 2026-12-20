@@ -86,3 +86,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 19 Dec 09:50: posted Express 18056946287685308 (3 levels of learning English) as FB 1745035807183748 (verified). Nothing skipped.
 19 Dec 12:39: posted advocacy 18120656686788362 (how each faith spread, Some colonizers) as FB 1175499121504042 (verified). Nothing skipped.
 20 Dec 09:39: posted Express 17864279976648605 (A jack of all trades) as FB 1735513228315992 (verified). Nothing skipped.
+20 Dec 12:40: posted advocacy 18090273959179634 (how we mess up our thinking, Hebrew) as FB 1736426397990913 (verified). Nothing skipped.
