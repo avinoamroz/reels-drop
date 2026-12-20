@@ -1,0 +1,643 @@
+{
+ "id": "who_counts_soldiers",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "Every war counts *soldiers.*|Except *1.*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.1,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "two thousand six": "2006",
+  "Hamas": "HAMAS"
+ },
+ "lines": [
+  {
+   "say": "Every war counts soldiers. Except one.",
+   "gap": 0.4
+  },
+  {
+   "say": "Ukraine: 55,000 soldiers killed. Almost 17,000 civilians."
+  },
+  {
+   "say": "Russia hides its losses. Reporters still named over 300,000 soldiers."
+  },
+  {
+   "say": "Afghanistan: 120,000 soldiers and fighters. 47,000 civilians."
+  },
+  {
+   "say": "Iraq flips it: almost 40,000 fighters, over 112,000 civilians."
+  },
+  {
+   "say": "Syria: 343,000 fighters. 164,000 civilians."
+  },
+  {
+   "say": "The smallest one? The Falklands: 904 soldiers. Three civilians."
+  },
+  {
+   "say": "And Israel? In two thousand six: 119 soldiers. 44 civilians."
+  },
+  {
+   "say": "Since October seventh: 1,318 in uniform. 1,029 civilians."
+  },
+  {
+   "say": "Every count splits them. Now Gaza.",
+   "gap": 0.25
+  },
+  {
+   "say": "The health ministry, run by HAMAS: 74,808 dead."
+  },
+  {
+   "say": "Fighters? Not reported.",
+   "gap": 0.2
+  },
+  {
+   "say": "Israel's estimate: over 24,000 fighters."
+  },
+  {
+   "say": "They count children. They count women. They count the elderly."
+  },
+  {
+   "say": "Why don't they count fighters?",
+   "gap": 0.35
+  },
+  {
+   "say": "Send this to the next person who asks.",
+   "gap": 0.2
+  },
+  {
+   "say": "Every war counts soldiers. Except one."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "WAR",
+   "year": 2026
+  },
+  "title": {
+   "text": "Soldiers vs *civilians:* who counts?",
+   "at": "L1",
+   "until": "L14"
+  },
+  "titles": [
+   {
+    "at": "L14",
+    "until": "L15-0.1",
+    "text": "Why don't they count *fighters?*"
+   }
+  ],
+  "cam0": [
+   42,
+   40,
+   75,
+   560
+  ],
+  "hook_lit": [
+   "UKR",
+   "RUS",
+   "AFG",
+   "IRQ",
+   "SYR",
+   "LBN"
+  ],
+  "hook_y": 470,
+  "score": false,
+  "legend": "",
+  "row0": 822,
+  "rowh": 58,
+  "label_sz": 42,
+  "cell_sz": 48,
+  "head_sz": 40,
+  "head_y": 752,
+  "rows": [
+   {
+    "label": "Ukraine",
+    "at": 0.85,
+    "glow": [
+     [
+      "L1",
+      "L3-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Afghanistan",
+    "at": 0.95,
+    "glow": [
+     [
+      "L3",
+      "L4-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Iraq",
+    "at": 1.05,
+    "glow": [
+     [
+      "L4",
+      "L5-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Syria",
+    "at": 1.15,
+    "glow": [
+     [
+      "L5",
+      "L6-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Falklands",
+    "at": 1.25,
+    "glow": [
+     [
+      "L6",
+      "L7-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Israel 2006",
+    "at": 1.35,
+    "glow": [
+     [
+      "L7",
+      "L8-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Israel 2023+",
+    "at": 1.45,
+    "glow": [
+     [
+      "L8",
+      "L9-0.1"
+     ]
+    ]
+   },
+   {
+    "label": "Gaza",
+    "at": 1.55,
+    "glow": [
+     [
+      "L9:now",
+      "L16-0.3",
+      "G"
+     ]
+    ]
+   }
+  ],
+  "countries": {
+   "SOL": {
+    "name": "SOLDIERS",
+    "flags": [],
+    "col": "S",
+    "cells": [
+     {
+      "txt": "55,000",
+      "at": "L1:55",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "txt": "120,783",
+      "at": "L3:120",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "txt": "39,900",
+      "at": "L4:almost",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "txt": "343,344",
+      "at": "L5:343",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "txt": "904",
+      "at": "L6:904",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "txt": "119",
+      "at": "L7:119",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "txt": "1,318",
+      "at": "L8:1318",
+      "col": "S",
+      "sz": 48
+     },
+     {
+      "hide": true,
+      "at": "L10:74"
+     }
+    ]
+   },
+   "CIV": {
+    "name": "CIVILIANS",
+    "flags": [],
+    "col": "Y",
+    "cells": [
+     {
+      "txt": "16,874+",
+      "at": "L1:almost",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "txt": "47,245",
+      "at": "L3:47",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "txt": "112,017+",
+      "at": "L4:over",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "txt": "164,223",
+      "at": "L5:164",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "txt": "3",
+      "at": "L6:three",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "txt": "44",
+      "at": "L7:44",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "txt": "1,029",
+      "at": "L8:1029",
+      "col": "Y",
+      "sz": 48
+     },
+     {
+      "hide": true,
+      "at": "L10:74"
+     }
+    ]
+   }
+  },
+  "steps": [
+   {
+    "at": 0.7,
+    "cols": [
+     "SOL",
+     "CIV"
+    ],
+    "chips": [],
+    "lit": [],
+    "cam": [
+     40,
+     40,
+     62,
+     560
+    ]
+   }
+  ],
+  "spans": [
+   {
+    "row": 7,
+    "at": "L10:74",
+    "until": "L11:not",
+    "txt": "74,808 · ONE TOTAL",
+    "col": "W",
+    "sz": 46,
+    "pill": "N"
+   },
+   {
+    "row": 7,
+    "at": "L11:not",
+    "txt": "FIGHTERS: NOT REPORTED",
+    "col": "W",
+    "sz": 40,
+    "pill": "R"
+   }
+  ],
+  "map_lit": [
+   {
+    "at": "L1",
+    "until": "L3-0.2",
+    "codes": [
+     "UKR"
+    ],
+    "flags": {
+     "UKR": "UA"
+    }
+   },
+   {
+    "at": "L2",
+    "until": "L3-0.2",
+    "codes": [
+     "RUS"
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L4-0.2",
+    "codes": [
+     "AFG"
+    ],
+    "flags": {
+     "AFG": "AF"
+    }
+   },
+   {
+    "at": "L4",
+    "until": "L5-0.2",
+    "codes": [
+     "IRQ"
+    ],
+    "flags": {
+     "IRQ": "IQ"
+    }
+   },
+   {
+    "at": "L5",
+    "until": "L6-0.2",
+    "codes": [
+     "SYR"
+    ],
+    "flags": {
+     "SYR": "SY"
+    }
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.2",
+    "codes": [
+     "FLK",
+     "ARG"
+    ]
+   },
+   {
+    "at": "L7",
+    "until": "L9-0.2",
+    "codes": [
+     "ISR",
+     "LBN"
+    ],
+    "flags": {
+     "ISR": "IL"
+    }
+   }
+  ],
+  "cams": [
+   {
+    "at": "L1-0.3",
+    "view": [
+     32,
+     49,
+     32,
+     545
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L2-0.3",
+    "view": [
+     52,
+     55,
+     80,
+     545
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L3-0.3",
+    "view": [
+     66,
+     34,
+     30,
+     545
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.3",
+    "view": [
+     44,
+     33,
+     22,
+     545
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L5-0.3",
+    "view": [
+     38.5,
+     35,
+     16,
+     545
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L6-0.4",
+    "view": [
+     -60,
+     -51.8,
+     18,
+     545
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L7-0.4",
+    "view": [
+     35.6,
+     33,
+     9,
+     545
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L8-0.3",
+    "view": [
+     35,
+     31.6,
+     7,
+     545
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L9:now-0.2",
+    "view": [
+     34.4,
+     31.45,
+     2.6,
+     545
+    ],
+    "dur": 1.2
+   }
+  ],
+  "facts": [
+   {
+    "at": "L2",
+    "until": "L3-0.3",
+    "src": "MEDIAZONA + BBC · 18 DEC 2026",
+    "text": "*300,131* Russian soldiers, named one by one",
+    "y": 425
+   },
+   {
+    "at": "L11",
+    "until": "L12-0.3",
+    "src": "GAZA MOH (HAMAS-RUN) · 2 DEC 2026",
+    "text": "*74,808* dead, one total. Fighters: *not reported*",
+    "y": 425
+   },
+   {
+    "at": "L12",
+    "until": "L13-0.3",
+    "src": "IDF ESTIMATE · OCT 2026",
+    "text": "*24,000+* fighters killed in Gaza",
+    "y": 425
+   },
+   {
+    "at": "L13",
+    "until": "L14-0.1",
+    "src": "SAME MINISTRY · OCT 2026",
+    "text": "*21,976* children. *11,301* women. *5,405* elderly.",
+    "y": 425
+   }
+  ],
+  "panel_hide": [
+   [
+    "L15-0.1",
+    "L16-0.25"
+   ]
+  ],
+  "cards": [
+   {
+    "at": "L15",
+    "until": "L16-0.2",
+    "kind": "text",
+    "lines": [
+     "Send this to the",
+     "*next person* who asks."
+    ]
+   }
+  ],
+  "loop_at": "L16",
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Zelensky, Feb 2026 · UN OHCHR, Aug 2026",
+   "year": 2026,
+   "at": "L1",
+   "until": "L2-0.2"
+  },
+  {
+   "label": "Mediazona, BBC Russian, named dead, 18 Dec",
+   "year": 2026,
+   "at": "L2",
+   "until": "L3-0.2"
+  },
+  {
+   "label": "Costs of War, Brown University",
+   "year": 2021,
+   "at": "L3",
+   "until": "L4-0.2"
+  },
+  {
+   "label": "Iraq Body Count, 2003 to 2013",
+   "year": 2013,
+   "at": "L4",
+   "until": "L5-0.2"
+  },
+  {
+   "label": "Syrian Observatory (SOHR)",
+   "year": 2024,
+   "at": "L5",
+   "until": "L6-0.2"
+  },
+  {
+   "label": "Imperial War Museums",
+   "year": 1982,
+   "at": "L6",
+   "until": "L7-0.2"
+  },
+  {
+   "label": "IDF",
+   "year": 2006,
+   "at": "L7",
+   "until": "L8-0.2"
+  },
+  {
+   "label": "Defense Ministry, National Insurance, Oct",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9-0.2"
+  },
+  {
+   "label": "Gaza MoH (HAMAS-run), UN OCHA, 2 Dec",
+   "year": 2026,
+   "at": "L10",
+   "until": "L12-0.2"
+  },
+  {
+   "label": "IDF via Times of Israel, 7 Oct",
+   "year": 2026,
+   "at": "L12",
+   "until": "L13-0.2"
+  },
+  {
+   "label": "Gaza MoH via UN OCHA, identified dead",
+   "year": 2026,
+   "at": "L13",
+   "until": "L14-0.1"
+  }
+ ],
+ "caption_en": "Send this to the next person who asks.\n\nEvery war counts soldiers. Except one.\n\nWhoever counts the dead splits them: soldiers and fighters on one side, civilians on the other.\n\n1. Ukraine: 55,000 soldiers (Zelensky, Feb 2026), at least 16,874 civilians (UN, Aug 2026). Russia hides its losses; journalists named 300,131 Russian soldiers (18 Dec 2026).\n2. Afghanistan 2001 to 2021: 120,783 soldiers and fighters, 47,245 civilians.\n3. Iraq 2003 to 2013: 39,900 combatants, 112,017+ civilians.\n4. Syria 2011 to 2024: 343,344 fighters, 164,223 civilians.\n5. Falklands 1982: 904 soldiers, 3 civilians.\n6. Israel 2006: 119 soldiers, 44 civilians.\n7. Israel since 7 Oct 2023: 1,318 in uniform, 1,029 civilians.\n\nBtw, I check one claim about Israel at a time. Follow @noamroz__ so you always have the facts ready 🤍\n\n8. Gaza: the HAMAS-run health ministry gives one total, 74,808 dead (2 Dec 2026). It lists children, women and the elderly. Not fighters. Israel's estimate: over 24,000.\n\nWhy don't they count fighters?",
+ "caption_he": "שלחו את זה למי שישאל אתכם בפעם הבאה.\n\nכל מלחמה סופרת חיילים. חוץ מאחת. בעזה, משרד הבריאות של חמאס מפרסם מספר אחד: 74,808 הרוגים. הוא סופר ילדים, נשים וקשישים, אבל לא מחבלים. לפי צה\"ל: יותר מ-24,000.\n\nעקבו אחרי @noamroz__ לעוד עובדות על ישראל 🤍",
+ "caption_sources": "Sources: Zelensky to France 2 (Feb 2026); UN HRMMU (Aug 2026); Mediazona and BBC Russian (18 Dec 2026); Costs of War, Brown University (2021); Iraq Body Count (2013); Syrian Observatory for Human Rights (2024); Imperial War Museums; IDF (2006 war); Israel Defense Ministry and National Insurance (Oct 2026); Gaza MoH (HAMAS-run) via UN OCHA (2 Dec 2026); IDF via Times of Israel (7 Oct 2026).\nCover: Arlington wreaths, Wikimedia Commons, public domain. AI voice.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#facts"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/wcs_arlington.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Every war counts soldiers.",
+  "line2": "EXCEPT ONE",
+  "sub": "8 COUNTS · SOLDIERS VS CIVILIANS · 2026"
+ }
+}

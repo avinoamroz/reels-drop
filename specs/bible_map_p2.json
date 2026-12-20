@@ -1,0 +1,685 @@
+{
+ "id": "bible_map_p2",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*850* years.|From Jericho to *Babylon.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.15,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Part two": "Part 2",
+  "Part three": "Part 3"
+ },
+ "lines": [
+  {
+   "say": "850 years. From Jericho to Babylon.",
+   "gap": 0.2
+  },
+  {
+   "say": "Joshua. Where Part 1 ended, they cross the Jordan.",
+   "sub_he": "יהושע. איפה שחלק 1 נגמר,|הם חוצים את הירדן."
+  },
+  {
+   "say": "First stop? Jericho. The walls fall.",
+   "sub_he": "התחנה הראשונה? יריחו. החומות נופלות."
+  },
+  {
+   "say": "The Tabernacle settles at Shiloh.",
+   "sub_he": "המשכן מתיישב בשילה."
+  },
+  {
+   "say": "Judges. No king yet. Deborah sends the army to Mount Tabor.",
+   "sub_he": "שופטים. עוד אין מלך.|דבורה שולחת את הצבא להר תבור."
+  },
+  {
+   "say": "Gideon picks just 300 men, at the spring of Harod.",
+   "sub_he": "גדעון בוחר רק 300 לוחמים,|ליד עין חרוד."
+  },
+  {
+   "say": "And Samson? He brings down a Philistine temple in Gaza.",
+   "sub_he": "ושמשון? הוא מפיל|את מקדש הפלשתים בעזה."
+  },
+  {
+   "say": "Samuel. A shepherd from Bethlehem is anointed: David.",
+   "sub_he": "שמואל. רועה צאן מבית לחם נמשח: דוד."
+  },
+  {
+   "say": "He beats Goliath in the Valley of Elah.",
+   "sub_he": "הוא מנצח את גוליית בעמק האלה."
+  },
+  {
+   "say": "King in Hebron. Then he takes Jerusalem, and makes it his capital.",
+   "sub_he": "מלך בחברון. ואז כובש את ירושלים,|והופך אותה לבירה."
+  },
+  {
+   "say": "Kings. His son Solomon builds the Temple.",
+   "sub_he": "מלכים. בנו שלמה בונה את בית המקדש."
+  },
+  {
+   "say": "But after Solomon? The kingdom splits in two.",
+   "sub_he": "אבל אחרי שלמה?|הממלכה מתפצלת לשתיים."
+  },
+  {
+   "say": "Israel in the north. Judah in the south.",
+   "sub_he": "ישראל בצפון. יהודה בדרום."
+  },
+  {
+   "say": "Assyria takes the north, and carries it away.",
+   "sub_he": "אשור כובשת את הצפון,|ומגלה אותו."
+  },
+  {
+   "say": "Then Babylon burns Jerusalem, and the Temple.",
+   "sub_he": "ואז בבל שורפת את ירושלים,|ואת בית המקדש."
+  },
+  {
+   "say": "Judah goes into exile, in Babylon, today Iraq.",
+   "sub_he": "יהודה יוצאת לגלות בבבל,|היום עיראק."
+  },
+  {
+   "say": "Wait. Iraq? That's where Part 1 began. In Ur.",
+   "sub_he": "רגע. עיראק? שם התחיל חלק 1. באור כשדים."
+  },
+  {
+   "say": "Which of these places have you been to?",
+   "screen": "Which of these places *have you been to?*",
+   "screen_he": "באיזה מהמקומות האלה הייתם?"
+  },
+  {
+   "say": "Part 1 is on my profile. Part 3 is tomorrow.",
+   "screen": "*Part 1* on my profile. *Part 3* tomorrow",
+   "screen_he": "חלק 1 בפרופיל שלי. חלק 3 מחר"
+  },
+  {
+   "say": "Four books. One land. That's",
+   "gap": 0.1,
+   "sub_he": "ארבעה ספרים. ארץ אחת."
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.62,
+   31.8,
+   92
+  ],
+  "hook_y": 800,
+  "progress": {
+   "steps": [
+    [
+     "TORAH",
+     "תורה"
+    ],
+    [
+     "PROPHETS",
+     "נביאים"
+    ],
+    [
+     "WRITINGS",
+     "כתובים"
+    ]
+   ],
+   "xs": [
+    120,
+    490,
+    880
+   ],
+   "lit": 1,
+   "part": 2,
+   "of": 3,
+   "he": "חלק 2 מתוך 3",
+   "show": [
+    [
+     0,
+     "L1:joshua"
+    ],
+    [
+     "L18",
+     "L18e+0.3"
+    ]
+   ],
+   "next_at": "L18"
+  },
+  "note": {
+   "text": "Traditional dating",
+   "he": "לפי המסורת",
+   "at": "L1:jordan",
+   "until": "L17"
+  },
+  "books": [
+   {
+    "at": "L1:joshua",
+    "en": "JOSHUA",
+    "he": "יהושע"
+   },
+   {
+    "at": "L4",
+    "en": "JUDGES",
+    "he": "שופטים"
+   },
+   {
+    "at": "L7",
+    "en": "SAMUEL",
+    "he": "שמואל"
+   },
+   {
+    "at": "L10",
+    "en": "KINGS",
+    "he": "מלכים"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:jordan",
+    "year": -1272,
+    "he": "שנת ב'תפ\"ח",
+    "label": "c. 1272 BCE"
+   },
+   {
+    "at": "L3:shiloh",
+    "year": -1258,
+    "he": "שנת ב'תק\"ב",
+    "label": "c. 1258 BCE"
+   },
+   {
+    "at": "L9:hebron",
+    "year": -876,
+    "he": "שנת ב'תתפ\"ד",
+    "label": "c. 876 BCE"
+   },
+   {
+    "at": "L10:temple",
+    "year": -832,
+    "he": "שנת ב'תתקכ\"ח",
+    "label": "c. 832 BCE"
+   },
+   {
+    "at": "L11:two",
+    "year": -796,
+    "he": "שנת ב'תתקס\"ד",
+    "label": "c. 796 BCE"
+   },
+   {
+    "at": "L13:away",
+    "year": -555,
+    "he": "שנת ג'ר\"ה",
+    "label": "c. 555 BCE"
+   },
+   {
+    "at": "L14:jerusalem",
+    "year": -422,
+    "he": "שנת ג'של\"ח",
+    "label": "c. 422 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:jordan",
+    "fly": "L1:they",
+    "from": [
+     35.725,
+     31.768
+    ],
+    "lon": 35.55,
+    "lat": 31.84,
+    "cam": [
+     35.5,
+     31.85,
+     118
+    ],
+    "place": "JORDAN RIVER|near Jericho",
+    "icon": "🌊",
+    "ref": "Joshua 3:16 to 17",
+    "ref_he": "יהושע ג, טז"
+   },
+   {
+    "at": "L2:jericho",
+    "fly": "L2:first",
+    "lon": 35.444,
+    "lat": 31.871,
+    "cam": [
+     35.4,
+     31.85,
+     125
+    ],
+    "place": "JERICHO",
+    "icon": "🎺",
+    "ref": "Joshua 6:20",
+    "ref_he": "יהושע ו, כ"
+   },
+   {
+    "at": "L3:shiloh",
+    "fly": "L3:the",
+    "lon": 35.29,
+    "lat": 32.055,
+    "via": [
+     [
+      35.38,
+      31.95
+     ]
+    ],
+    "cam": [
+     35.3,
+     32.0,
+     120
+    ],
+    "place": "SHILOH",
+    "icon": "⛺",
+    "ref": "Joshua 18:1",
+    "ref_he": "יהושע יח, א"
+   },
+   {
+    "at": "L4:tabor",
+    "fly": "L4:deborah",
+    "lon": 35.39,
+    "lat": 32.687,
+    "via": [
+     [
+      35.32,
+      32.35
+     ]
+    ],
+    "cam": [
+     35.35,
+     32.6,
+     110
+    ],
+    "place": "MOUNT TABOR",
+    "icon": "⛰",
+    "ref": "Judges 4:6, 4:14",
+    "ref_he": "שופטים ד, ו"
+   },
+   {
+    "at": "L5:harod",
+    "fly": "L5:gideon",
+    "lon": 35.37,
+    "lat": 32.55,
+    "cam": [
+     35.35,
+     32.55,
+     120
+    ],
+    "place": "SPRING OF HAROD",
+    "icon": "💧",
+    "ref": "Judges 7:1, 7:7",
+    "ref_he": "שופטים ז, א"
+   },
+   {
+    "at": "L6:gaza",
+    "fly": "L6:he",
+    "lon": 34.46,
+    "lat": 31.5,
+    "via": [
+     [
+      35.0,
+      32.2
+     ],
+     [
+      34.7,
+      31.8
+     ]
+    ],
+    "cam": [
+     34.7,
+     31.6,
+     105
+    ],
+    "place": "GAZA|Philistine city",
+    "skip_labels": [
+     "GAZA"
+    ],
+    "icon": "🏛",
+    "ref": "Judges 16:30",
+    "ref_he": "שופטים טז, ל"
+   },
+   {
+    "at": "L7:bethlehem",
+    "fly": "L7:samuel",
+    "lon": 35.2,
+    "lat": 31.705,
+    "via": [
+     [
+      34.8,
+      31.6
+     ]
+    ],
+    "cam": [
+     35.05,
+     31.68,
+     118
+    ],
+    "place": "BETHLEHEM",
+    "icon": "🐑",
+    "ref": "1 Samuel 16:13",
+    "ref_he": "שמואל א טז, יג"
+   },
+   {
+    "at": "L8:elah",
+    "fly": "L8:he",
+    "lon": 34.96,
+    "lat": 31.69,
+    "cam": [
+     35.0,
+     31.68,
+     125
+    ],
+    "place": "VALLEY OF ELAH",
+    "icon": "🪨",
+    "ref": "1 Samuel 17:2, 17:50",
+    "ref_he": "שמואל א יז, נ"
+   },
+   {
+    "at": "L9:hebron",
+    "fly": "L9:king",
+    "lon": 35.11,
+    "lat": 31.53,
+    "cam": [
+     35.08,
+     31.58,
+     120
+    ],
+    "place": "HEBRON",
+    "icon": "👑",
+    "ref": "2 Samuel 2:4",
+    "ref_he": "שמואל ב ב, ד"
+   },
+   {
+    "at": "L9:jerusalem",
+    "fly": "L9:then",
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.15,
+     31.72,
+     120
+    ],
+    "place": "JERUSALEM|David's capital",
+    "icon": "🏰",
+    "ref": "2 Samuel 5:5 to 9",
+    "ref_he": "שמואל ב ה, ט"
+   },
+   {
+    "at": "L10:temple",
+    "fly": "L10:kings",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.2,
+     31.75,
+     135
+    ],
+    "place": "JERUSALEM|the First Temple",
+    "icon": "🕍",
+    "ref": "1 Kings 6:1",
+    "ref_he": "מלכים א ו, א"
+   },
+   {
+    "at": "L11:two",
+    "fly": "L11:but",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.2,
+     31.95,
+     85
+    ],
+    "place": "THE KINGDOM|splits in two",
+    "icon": "💔",
+    "ref": "1 Kings 12:16 to 20",
+    "ref_he": "מלכים א יב, טז",
+    "branches": [
+     [
+      [
+       35.235,
+       31.778
+      ],
+      [
+       35.25,
+       32.0
+      ],
+      [
+       35.19,
+       32.28
+      ],
+      [
+       35.3,
+       32.7
+      ],
+      [
+       35.5,
+       33.1
+      ]
+     ],
+     [
+      [
+       35.235,
+       31.778
+      ],
+      [
+       35.11,
+       31.53
+      ],
+      [
+       34.84,
+       31.245
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L12:north",
+    "fly": "L12:israel",
+    "lon": 35.19,
+    "lat": 32.28,
+    "cam": [
+     35.2,
+     32.2,
+     110
+    ],
+    "place": "KINGDOM OF ISRAEL|capital: Samaria",
+    "icon": "👑",
+    "ref": "1 Kings 16:24",
+    "ref_he": "מלכים א טז, כד"
+   },
+   {
+    "at": "L12:south",
+    "fly": "L12:judah",
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.2,
+     31.8,
+     110
+    ],
+    "place": "KINGDOM OF JUDAH|capital: Jerusalem",
+    "icon": "👑",
+    "ref": "1 Kings 12:21",
+    "ref_he": "מלכים א יב, כא"
+   },
+   {
+    "at": "L13:away",
+    "fly": "L13:assyria",
+    "from": [
+     35.19,
+     32.28
+    ],
+    "lon": 43.15,
+    "lat": 36.36,
+    "via": [
+     [
+      35.8,
+      33.0
+     ],
+     [
+      36.4,
+      34.0
+     ],
+     [
+      37.2,
+      35.2
+     ],
+     [
+      38.5,
+      36.3
+     ],
+     [
+      40.0,
+      36.6
+     ],
+     [
+      41.8,
+      36.5
+     ]
+    ],
+    "cam": [
+     40.5,
+     34.8,
+     55
+    ],
+    "place": "ASSYRIA|today Iraq",
+    "icon": "⛓",
+    "ref": "2 Kings 17:6",
+    "ref_he": "מלכים ב יז, ו"
+   },
+   {
+    "at": "L14:jerusalem",
+    "fly": "L14:then",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.2,
+     31.75,
+     125
+    ],
+    "place": "JERUSALEM|the Temple burns",
+    "icon": "🔥",
+    "ref": "2 Kings 25:9",
+    "ref_he": "מלכים ב כה, ט"
+   },
+   {
+    "at": "L15:babylon",
+    "fly": "L15:judah",
+    "lon": 44.42,
+    "lat": 32.54,
+    "via": [
+     [
+      35.6,
+      32.6
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      36.55,
+      34.45
+     ],
+     [
+      37.8,
+      35.6
+     ],
+     [
+      39.0,
+      35.9
+     ],
+     [
+      40.14,
+      35.33
+     ],
+     [
+      41.95,
+      34.35
+     ],
+     [
+      43.3,
+      33.42
+     ]
+    ],
+    "cam": [
+     40.5,
+     33.4,
+     52
+    ],
+    "place": "BABYLON|today Iraq",
+    "icon": "⛓",
+    "ref": "2 Kings 25:11",
+    "ref_he": "מלכים ב כה, יא"
+   },
+   {
+    "at": "L16:ur",
+    "fly": "L16:iraq",
+    "lon": 46.1,
+    "lat": 30.96,
+    "via": [
+     [
+      45.3,
+      31.8
+     ]
+    ],
+    "cam": [
+     45.2,
+     31.7,
+     75
+    ],
+    "place": "UR|where Part 1 began",
+    "icon": "⭐",
+    "ref": "Genesis 11:31",
+    "ref_he": "בראשית יא, לא"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L19-0.3",
+    "cam": [
+     35.62,
+     31.8,
+     92
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L18",
+   "L19e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Hebrew Bible; dates: traditional Jewish chronology (Seder Olam)",
+   "year": "c. 160 CE"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bB_vc_babylon.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "850 years. One land.",
+  "line2": "JERICHO TO BABYLON",
+  "sub": "PART 2 OF 3 · JOSHUA TO KINGS",
+  "credit": "Babylon ruins near the Ishtar Gate. Library of Congress, public domain"
+ },
+ "caption_en": "Been to any of these places? Tell me in the comments.\n\nThe Tanakh on one map, Part 2 of 3: the Prophets, Joshua to Kings. 850 years by the traditional Jewish dating:\n\n1. Joshua: across the Jordan (Joshua 3), Jericho's walls fall (Joshua 6), the Tabernacle at Shiloh (Joshua 18).\n2. Judges: Deborah and Mount Tabor (Judges 4), Gideon's 300 at the spring of Harod (Judges 7), Samson in Philistine Gaza (Judges 16).\n3. Samuel: David anointed in Bethlehem (1 Samuel 16), Goliath in the Valley of Elah (1 Samuel 17), king in Hebron, then Jerusalem his capital (2 Samuel 2, 5).\n\nBtw, I'm walking the whole Tanakh on a map. Part 1 (the Torah) is on my profile. Follow @noamroz__ so you see Part 3 tomorrow 🤍\n\n4. Kings: Solomon builds the Temple (1 Kings 6). The kingdom splits: Israel in the north, Judah in the south (1 Kings 12). Assyria exiles the north (2 Kings 17). Babylon burns Jerusalem and the Temple and exiles Judah (2 Kings 25).\n5. Babylon is in today's Iraq, about 230 km from Ur, where Part 1 began.\n\nTraditional dates: c. 1272 BCE (Jordan crossing) to c. 422 BCE (the Temple burns). Historians date the monarchy differently: David c. 1000 BCE, the split c. 930, Samaria falls 722, Jerusalem burns 587/586 BCE.",
+ "caption_he": "באיזה מהמקומות האלה הייתם? ספרו לי בתגובות.\n\nהתנ\"ך על מפה אחת, חלק 2 מתוך 3: נביאים ראשונים. מהירדן ויריחו, דרך שילה, הר תבור ועין חרוד, דוד בבית לחם ובעמק האלה, ירושלים ובית המקדש, פיצול הממלכה, גלות אשור, ועד חורבן הבית וגלות בבל. חלק 1 בפרופיל, חלק 3 מחר.\n\nעקבו אחרי @noamroz__ כדי לא לפספס 🤍",
+ "caption_sources": "Sources: Hebrew Bible, verses as listed above. Dates: traditional Jewish chronology (Seder Olam); historians' dates as noted.\nCover: Babylon ruins near the Ishtar Gate, Library of Congress (matpc), public domain, Wikimedia Commons. Made with AI tools.",
+ "hashtags": [
+  "#Tanakh",
+  "#Bible",
+  "#Israel"
+ ]
+}

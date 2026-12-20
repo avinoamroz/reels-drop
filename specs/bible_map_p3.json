@@ -1,0 +1,637 @@
+{
+ "id": "bible_map_p3",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*70* years in exile.|Then *home.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.15,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Parts one and two": "Parts 1 and 2"
+ },
+ "lines": [
+  {
+   "say": "70 years in exile. Then home.",
+   "gap": 0.2
+  },
+  {
+   "say": "Psalms. By the rivers of Babylon, they sit and weep for Zion.",
+   "sub_he": "תהילים. על נהרות בבל,|שם ישבו וגם בכו בזכרם את ציון."
+  },
+  {
+   "say": "How do you sing, so far from home?",
+   "sub_he": "איך שרים, כל כך רחוק מהבית?"
+  },
+  {
+   "say": "Daniel. A young exile rises at the king's court.",
+   "sub_he": "דניאל. גולה צעיר עולה לגדולה|בחצר המלך."
+  },
+  {
+   "say": "Then, a hand writes on the palace wall.",
+   "sub_he": "ואז, יד כותבת על קיר הארמון."
+  },
+  {
+   "say": "That same night, Babylon falls. Persia rules now.",
+   "sub_he": "באותו לילה בבל נופלת.|עכשיו פרס שולטת."
+  },
+  {
+   "say": "Ezra. King Cyrus says: go home, and rebuild the Temple.",
+   "sub_he": "עזרא. כורש המלך אומר:|חזרו הביתה, ובנו את המקדש."
+  },
+  {
+   "say": "But not everyone goes. Many stay in Persia.",
+   "sub_he": "אבל לא כולם חוזרים.|רבים נשארים בפרס."
+  },
+  {
+   "say": "Esther. In Shushan, today Iran, a Jewish queen saves her people.",
+   "sub_he": "אסתר. בשושן, היום איראן,|מלכה יהודייה מצילה את עמה."
+  },
+  {
+   "say": "And back in Jerusalem? The Second Temple stands.",
+   "sub_he": "ובירושלים?|בית המקדש השני עומד."
+  },
+  {
+   "say": "Ezra the scribe comes up from Babylon, with the Torah.",
+   "sub_he": "עזרא הסופר עולה מבבל,|עם התורה."
+  },
+  {
+   "say": "Nehemiah leaves the Persian court, and rebuilds the walls. In 52 days.",
+   "sub_he": "נחמיה עוזב את חצר פרס,|ובונה את החומות. ב-52 יום."
+  },
+  {
+   "say": "And the last words of the Hebrew Bible? Let him go up.",
+   "sub_he": "והמילים האחרונות בתנ\"ך כולו? ויעל."
+  },
+  {
+   "say": "Send this to someone who's read it, but never seen it on a map.",
+   "screen": "Read it, never *seen it*? *Send this*",
+   "screen_he": "שלחו למי שקרא, אבל לא ראה על מפה"
+  },
+  {
+   "say": "Parts 1 and 2 are on my profile.",
+   "screen": "*Parts 1 and 2* on my profile",
+   "screen_he": "חלקים 1 ו-2 בפרופיל שלי"
+  },
+  {
+   "say": "Three parts. One journey. After",
+   "gap": 0.1,
+   "sub_he": "שלושה חלקים. מסע אחד."
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   39.8,
+   32.6,
+   52
+  ],
+  "hook_y": 800,
+  "progress": {
+   "steps": [
+    [
+     "TORAH",
+     "תורה"
+    ],
+    [
+     "PROPHETS",
+     "נביאים"
+    ],
+    [
+     "WRITINGS",
+     "כתובים"
+    ]
+   ],
+   "xs": [
+    120,
+    490,
+    880
+   ],
+   "lit": 2,
+   "part": 3,
+   "of": 3,
+   "he": "חלק 3 מתוך 3",
+   "show": [
+    [
+     0,
+     "L1:psalms"
+    ],
+    [
+     "L14",
+     "L14e+0.3"
+    ]
+   ]
+  },
+  "note": {
+   "text": "Traditional dating",
+   "he": "לפי המסורת",
+   "at": "L1:babylon",
+   "until": "L13"
+  },
+  "years_until": "L11",
+  "books": [
+   {
+    "at": "L1:psalms",
+    "en": "PSALMS",
+    "he": "תהילים"
+   },
+   {
+    "at": "L3",
+    "en": "DANIEL",
+    "he": "דניאל"
+   },
+   {
+    "at": "L6",
+    "en": "EZRA",
+    "he": "עזרא"
+   },
+   {
+    "at": "L8",
+    "en": "ESTHER",
+    "he": "אסתר"
+   },
+   {
+    "at": "L9",
+    "en": "EZRA",
+    "he": "עזרא"
+   },
+   {
+    "at": "L11",
+    "en": "NEHEMIAH",
+    "he": "נחמיה"
+   },
+   {
+    "at": "L12",
+    "en": "CHRONICLES",
+    "he": "דברי הימים"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:babylon",
+    "year": -422,
+    "he": "שנת ג'של\"ח",
+    "label": "c. 422 BCE"
+   },
+   {
+    "at": "L5:persia",
+    "year": -371,
+    "he": "שנת ג'שפ\"ט",
+    "label": "c. 371 BCE"
+   },
+   {
+    "at": "L6:cyrus",
+    "year": -370,
+    "he": "שנת ג'ש\"צ",
+    "label": "c. 370 BCE"
+   },
+   {
+    "at": "L8:shushan",
+    "year": -355,
+    "he": "שנת ג'ת\"ה",
+    "label": "c. 355 BCE"
+   },
+   {
+    "at": "L9:stands",
+    "year": -348,
+    "he": "שנת ג'תי\"ב",
+    "label": "c. 348 BCE"
+   },
+   {
+    "at": "L10:torah",
+    "year": -347,
+    "he": "שנת ג'תי\"ג",
+    "label": "c. 347 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:babylon",
+    "fly": "L1:psalms",
+    "from": [
+     35.235,
+     31.778
+    ],
+    "lon": 44.42,
+    "lat": 32.54,
+    "via": [
+     [
+      35.6,
+      32.6
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      36.55,
+      34.45
+     ],
+     [
+      37.8,
+      35.6
+     ],
+     [
+      39.0,
+      35.9
+     ],
+     [
+      40.14,
+      35.33
+     ],
+     [
+      41.95,
+      34.35
+     ],
+     [
+      43.3,
+      33.42
+     ]
+    ],
+    "cam": [
+     40.5,
+     33.4,
+     52
+    ],
+    "place": "BABYLON|today Iraq",
+    "icon": "🎶",
+    "ref": "Psalms 137:1",
+    "ref_he": "תהילים קלז, א"
+   },
+   {
+    "at": "L2:sing",
+    "nopath": true,
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     44.2,
+     32.6,
+     110
+    ],
+    "place": "BABYLON|today Iraq",
+    "icon": "🪕",
+    "ref": "Psalms 137:4",
+    "ref_he": "תהילים קלז, ד"
+   },
+   {
+    "at": "L3:court",
+    "fly": "L3:daniel",
+    "nopath": true,
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     44.3,
+     32.6,
+     130
+    ],
+    "place": "BABYLON|the king's court",
+    "icon": "👑",
+    "ref": "Daniel 1:3 to 6, 2:48",
+    "ref_he": "דניאל ב, מח"
+   },
+   {
+    "at": "L4:wall",
+    "nopath": true,
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     44.35,
+     32.58,
+     150
+    ],
+    "place": "BABYLON|the palace wall",
+    "icon": "✋",
+    "ref": "Daniel 5:5",
+    "ref_he": "דניאל ה, ה"
+   },
+   {
+    "at": "L5:persia",
+    "fly": "L5:babylon",
+    "nopath": true,
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     46.2,
+     32.4,
+     70
+    ],
+    "place": "BABYLON|falls to Persia",
+    "icon": "🏳",
+    "ref": "Daniel 5:30 to 6:1",
+    "ref_he": "דניאל ה, ל",
+    "branches": [
+     [
+      [
+       48.25,
+       32.19
+      ],
+      [
+       47.2,
+       32.3
+      ],
+      [
+       46.0,
+       32.45
+      ],
+      [
+       44.42,
+       32.54
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L6:cyrus",
+    "nopath": true,
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     44.3,
+     32.6,
+     120
+    ],
+    "place": "BABYLON|Cyrus' decree",
+    "icon": "📜",
+    "ref": "Ezra 1:1 to 3",
+    "ref_he": "עזרא א, א"
+   },
+   {
+    "at": "L7:persia",
+    "fly": "L7:many",
+    "lon": 48.25,
+    "lat": 32.19,
+    "via": [
+     [
+      46.3,
+      32.35
+     ]
+    ],
+    "cam": [
+     46.8,
+     32.3,
+     75
+    ],
+    "place": "PERSIA|today Iran",
+    "icon": "🏠",
+    "ref": "Ezra 1:4, Esther 3:8",
+    "ref_he": "אסתר ג, ח"
+   },
+   {
+    "at": "L8:shushan",
+    "nopath": true,
+    "lon": 48.25,
+    "lat": 32.19,
+    "cam": [
+     48.1,
+     32.2,
+     120
+    ],
+    "place": "SHUSHAN|today Iran",
+    "icon": "👸",
+    "ref": "Esther 1:2, 8:3 to 8",
+    "ref_he": "אסתר ח, ג"
+   },
+   {
+    "at": "L9:stands",
+    "fly": "L9:and",
+    "from": [
+     48.25,
+     32.19
+    ],
+    "lon": 35.235,
+    "lat": 31.778,
+    "via": [
+     [
+      46.3,
+      32.35
+     ],
+     [
+      44.42,
+      32.54
+     ],
+     [
+      43.3,
+      33.42
+     ],
+     [
+      41.95,
+      34.35
+     ],
+     [
+      40.14,
+      35.33
+     ],
+     [
+      38.6,
+      35.8
+     ],
+     [
+      37.4,
+      35.0
+     ],
+     [
+      36.55,
+      34.45
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      35.6,
+      32.6
+     ]
+    ],
+    "cam": [
+     35.2,
+     31.75,
+     120
+    ],
+    "place": "JERUSALEM|the Second Temple",
+    "icon": "🕍",
+    "ref": "Ezra 6:15",
+    "ref_he": "עזרא ו, טו"
+   },
+   {
+    "at": "L10:torah",
+    "fly": "L10:ezra",
+    "from": [
+     44.42,
+     32.54
+    ],
+    "lon": 35.235,
+    "lat": 31.778,
+    "via": [
+     [
+      43.3,
+      33.42
+     ],
+     [
+      41.95,
+      34.35
+     ],
+     [
+      40.14,
+      35.33
+     ],
+     [
+      38.6,
+      35.8
+     ],
+     [
+      37.4,
+      35.0
+     ],
+     [
+      36.55,
+      34.45
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      35.6,
+      32.6
+     ]
+    ],
+    "cam": [
+     38.8,
+     33.6,
+     50
+    ],
+    "place": "JERUSALEM|Ezra arrives",
+    "icon": "📜",
+    "ref": "Ezra 7:6 to 9",
+    "ref_he": "עזרא ז, ו"
+   },
+   {
+    "at": "L11:walls",
+    "fly": "L11:nehemiah",
+    "from": [
+     48.25,
+     32.19
+    ],
+    "lon": 35.235,
+    "lat": 31.778,
+    "via": [
+     [
+      46.3,
+      32.35
+     ],
+     [
+      44.42,
+      32.54
+     ],
+     [
+      43.3,
+      33.42
+     ],
+     [
+      41.95,
+      34.35
+     ],
+     [
+      40.14,
+      35.33
+     ],
+     [
+      38.6,
+      35.8
+     ],
+     [
+      37.4,
+      35.0
+     ],
+     [
+      36.55,
+      34.45
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      35.6,
+      32.6
+     ]
+    ],
+    "cam": [
+     35.2,
+     31.75,
+     125
+    ],
+    "place": "JERUSALEM|the walls",
+    "icon": "🧱",
+    "ref": "Nehemiah 2:5, 6:15",
+    "ref_he": "נחמיה ו, טו"
+   },
+   {
+    "at": "L12:up",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     40.0,
+     32.4,
+     46
+    ],
+    "place": "JERUSALEM",
+    "icon": "⛰",
+    "ref": "2 Chronicles 36:23",
+    "ref_he": "דברי הימים ב לו, כג"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L15-0.3",
+    "cam": [
+     39.8,
+     32.6,
+     52
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L14",
+   "L15e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Hebrew Bible; dates: traditional Jewish chronology (Seder Olam)",
+   "year": "c. 160 CE"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/as_jlm.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "70 years in exile.",
+  "line2": "THEN HOME",
+  "sub": "PART 3 OF 3 · BABYLON TO JERUSALEM",
+  "credit": "Jerusalem Old City walls. Pudelek, CC BY-SA 4.0"
+ },
+ "caption_en": "Send this to someone who's read it but never seen it on a map.\n\nThe Tanakh on one map, Part 3 of 3: the Writings. 70 years in exile, then home (Jeremiah 29:10), by the traditional Jewish dating:\n\n1. Psalms: by the rivers of Babylon, today Iraq, they sat and wept for Zion (Psalms 137).\n2. Daniel: an exile at the Babylonian court (Daniel 1, 2). The writing on the wall; that night Babylon falls and Persia takes over (Daniel 5, 6).\n3. Ezra: Cyrus of Persia lets the Jews go home and rebuild the Temple (Ezra 1). Many stay.\n\nBtw, that's the whole Tanakh walked on a map in 3 parts. Parts 1 and 2 are on my profile. Follow @noamroz__ for the next journey 🤍\n\n4. Esther: in Shushan, today Iran, a Jewish queen saves her people (Esther 1, 8).\n5. Back in Jerusalem the Second Temple stands (Ezra 6). Ezra the scribe comes up from Babylon with the Torah (Ezra 7). Nehemiah leaves the Persian court and rebuilds the walls in 52 days (Nehemiah 2, 6).\n6. The last words of the Tanakh: \"let him go up\" (2 Chronicles 36:23).\n\nTraditional dates: the Temple burns c. 422 BCE, Babylon falls c. 371, the Second Temple stands c. 348. Historians date the Persian period earlier: Jerusalem burns 587/586 BCE, Babylon falls 539, the Second Temple 516/515, Nehemiah c. 445 BCE.",
+ "caption_he": "שלחו את זה למי שקרא, אבל אף פעם לא ראה את זה על מפה.\n\nהתנ\"ך על מפה אחת, חלק 3 מתוך 3: כתובים. על נהרות בבל, דניאל בחצר המלך, הכתובת על הקיר, הצהרת כורש, אסתר בשושן, בית המקדש השני, עזרא ונחמיה בונים את החומות, ועד המילים האחרונות בתנ\"ך: \"ויעל\". חלקים 1 ו-2 בפרופיל.\n\nעקבו אחרי @noamroz__ למסע הבא 🤍",
+ "caption_sources": "Sources: Hebrew Bible, verses as listed above, plus Jeremiah 29:10. Dates: traditional Jewish chronology (Seder Olam); historians' dates as noted.\nCover: Jerusalem Old City walls, Pudelek, CC BY-SA 4.0, Wikimedia Commons. Made with AI tools.",
+ "hashtags": [
+  "#Tanakh",
+  "#Bible",
+  "#Israel"
+ ]
+}
