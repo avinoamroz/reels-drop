@@ -85,3 +85,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 18 Dec 12:47: posted advocacy 18123657289776524 (presenting your unit, Hebrew sketch) as FB 2072127703457027 (verified). Skipped 18041292092814684 (colonizer near duplicate) and 17926332978433418 (3,000 years near duplicate).
 19 Dec 09:50: posted Express 18056946287685308 (3 levels of learning English) as FB 1745035807183748 (verified). Nothing skipped.
 19 Dec 12:39: posted advocacy 18120656686788362 (how each faith spread, Some colonizers) as FB 1175499121504042 (verified). Nothing skipped.
+20 Dec 09:39: posted Express 17864279976648605 (A jack of all trades) as FB 1735513228315992 (verified). Nothing skipped.
