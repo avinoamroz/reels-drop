@@ -205,7 +205,7 @@ def run(S):
                                 maxw=pitch + 4, minsz=36)
             if um["key"] == "race" and RCK:
                 with LAY.role("clock"):
-                    cv.text(f"{RC.get('label', 'MONTH')} {int(math.floor(month(t) + 1e-6))}", CX, RC.get("y", 590), RC.get("size", 76), YEL, ca * ua, maxw=700)
+                    cv.text(f"{RC.get('label', 'MONTH')} {int(math.floor(month(t) + 1e-6))}", CX, RC.get("y", 590), RC.get("size", 76), YEL, ca * ua * max(0.0, 1 - 2.5 * mini_a), maxw=700)
             with LAY.role("unit"):
                 HO.mono(cv, um.get("unit", ""), CX, UY, 38, "#9FD8F0", ca * ua * seg(t, T.E(0) + 0.45, T.E(0) + 0.8), track=2.5)
         for c in CHP:
