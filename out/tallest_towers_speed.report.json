@@ -1,0 +1,181 @@
+{
+ "id": "tallest_towers_speed",
+ "account": "noamroz__",
+ "template": "tower_race",
+ "hook": "*10* tallest towers.|Which rose *fastest?*",
+ "duration": 54.93,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/tallest_towers_speed.mp4",
+  "cover": "covers/tallest_towers_speed_cover.jpg",
+  "preview": "previews/tallest_towers_speed_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/tallest_towers_speed_0.jpg",
+  "1": "out/frames/tallest_towers_speed_1.jpg",
+  "3": "out/frames/tallest_towers_speed_3.jpg",
+  "last": "out/frames/tallest_towers_speed_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Skyscrapers",
+  "#BurjKhalifa",
+  "#Architecture"
+ ],
+ "sources": [
+  {
+   "label": "CTBUH Skyscraper Center",
+   "year": 2026,
+   "at": "L1",
+   "until": "L4"
+  },
+  {
+   "label": "CTBUH: floors ÷ months built",
+   "year": 2026,
+   "at": "L4",
+   "until": "L7:look"
+  },
+  {
+   "label": "Broad Group, via Mingtiandi",
+   "year": 2015,
+   "at": "L7:look",
+   "until": "L10"
+  },
+  {
+   "label": "CTBUH Skyscraper Center",
+   "year": 2026,
+   "at": "L10",
+   "until": "L13"
+  },
+  {
+   "label": "Arabian Business, Burj floor cycle",
+   "year": 2007,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "transcript": {
+  "score": 0.988,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Ten tallest towers on Earth. Which one rose the fastest?",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Here they are, by height. From Beijing, five hundred twenty-eight meters,",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "all the way to Dubai. Burj Khalifa, eight hundred twenty-eight meters.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But height is easy. How do you measure speed?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Floors, divided by build time, from start to finish.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And the order flips. One famous tower falls near the bottom.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "New York's One World Trade Center. Ninety-four floors in eight years. About one floor a month.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So who's fastest? First, look at this. Fifty-seven floors, in nineteen days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Mini Sky City, China, twenty fifteen. Three floors a day.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "How? Blocks built in a factory, then stacked like Lego.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "But it's not in the top ten. So which giant wins?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Shanghai and Beijing come close. About one floor every seventeen days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The winner is the tallest of all. Burj Khalifa. About one floor every thirteen days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And at its peak? A new floor every three days.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Which one would you climb?",
+    "score": 0.8,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Ten talus towers on earth. Which one rose the fastest? Here they are by height. From Beijing, 528 meters. All the way to Dubai. Burj Khalifa, 828 meters. But height is easy. How do you measure speed? Floors. Divided by build time from start to finish. And the order flips. One famous tower falls near the bottom. New York's One World Trade Center. 94 floors in eight years. About one floor a month. So who's fastest? First, look at this. 57 floors in 19 days. Mini Sky City? China 2015. Three floors a day. How? Blocks built in a factory then stacked like Lego. But it's not in the top 10, so which giant wins? Shanghai and Beijing come close. About one floor every 17 days. The winner is the tallest of all. Burj Khalifa? About one One floor every 13 days, and at its peak, a new floor every 3 days. Which one will you climb?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/tallest_towers_speed.layout.json",
+  "igmask": "previews/tallest_towers_speed_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 103.1,
+ "pron_gate": {
+  "result": "pass",
+  "n": 23,
+  "failed": [],
+  "unknown": [
+   "beijing",
+   "china",
+   "city",
+   "dubai",
+   "earth",
+   "new",
+   "one",
+   "three",
+   "tower",
+   "world",
+   "years",
+   "york"
+  ],
+  "sheet": "out/tallest_towers_speed.pron.mp3",
+  "vocalised": []
+ }
+}
