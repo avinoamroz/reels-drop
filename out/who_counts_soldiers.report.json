@@ -1,6 +1,236 @@
 {
-  "id": "who_counts_soldiers",
-  "status": "FAILED",
-  "run": "50668480897",
-  "log": "ds, 13 run(s), pronunciation pass) voice/who_counts_soldiers_vo.wav\n[19:19:32] voice: cached voice (script unchanged)\n[19:19:45] layout pass: pool failed, sequential: 'flag'\nmultiprocessing.pool.RemoteTraceback: \n\"\"\"\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py\", line 125, in worker\n    result = (True, func(*args, **kwds))\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py\", line 48, in mapstar\n    return list(map(*args))\n           ^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 620, in _lay_one\n    try: _LF[0](t)\n         ^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/scorecard_panel.py\", line 305, in frame\n    fl = CO[c].get(\"flags\") or [CO[c][\"flag\"]]\n                                ~~~~~^^^^^^^^\nKeyError: 'flag'\n\"\"\"\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 637, in layout_pass\n    with mp.get_context(\"fork\").Pool(os.cpu_count()) as P: items = P.map(_lay_one, ts, chunksize=4)\n                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py\", line 367, in map\n    return self._map_async(func, iterable, mapstar, chunksize).get()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/multiprocessing/pool.py\", line 774, in get\n    raise self._value\nKeyError: 'flag'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/reels-drop/reels-drop/templates/render.py\", line 49, in <module>\n    main()\n  File \"/home/runner/work/reels-drop/reels-drop/templates/render.py\", line 34, in main\n    extra = mod.run(S) or {}\n            ^^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/scorecard_panel.py\", line 446, in run\n    encode(frame, END, f\"{work}/mix.m4a\", final, loop=True)\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 661, in encode\n    layout_pass(frame, dur)\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 639, in layout_pass\n    log(\"layout pass: pool failed, sequential:\", str(e)[:120]); items = [_lay_one(t) for t in ts]\n                                                                         ^^^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/core/common.py\", line 620, in _lay_one\n    try: _LF[0](t)\n         ^^^^^^^^^\n  File \"/home/runner/work/reels-drop/reels-drop/templates/scorecard_panel.py\", line 305, in frame\n    fl = CO[c].get(\"flags\") or [CO[c][\"flag\"]]\n                                ~~~~~^^^^^^^^\nKeyError: 'flag'\n"
+ "id": "who_counts_soldiers",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "Every war counts *soldiers.*|Except *1.*",
+ "duration": 66.23,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/who_counts_soldiers.mp4",
+  "cover": "covers/who_counts_soldiers_cover.jpg",
+  "preview": "previews/who_counts_soldiers_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/who_counts_soldiers_0.jpg",
+  "1": "out/frames/who_counts_soldiers_1.jpg",
+  "3": "out/frames/who_counts_soldiers_3.jpg",
+  "last": "out/frames/who_counts_soldiers_last.jpg"
+ },
+ "caption_en": "Send this to the next person who asks.\n\nEvery war counts soldiers. Except one.\n\nWhoever counts the dead splits them: soldiers and fighters on one side, civilians on the other.\n\n1. Ukraine: 55,000 soldiers (Zelensky, Feb 2026), at least 16,874 civilians (UN, Aug 2026). Russia hides its losses; journalists named 300,131 Russian soldiers (18 Dec 2026).\n2. Afghanistan 2001 to 2021: 120,783 soldiers and fighters, 47,245 civilians.\n3. Iraq 2003 to 2013: 39,900 combatants, 112,017+ civilians.\n4. Syria 2011 to 2024: 343,344 fighters, 164,223 civilians.\n5. Falklands 1982: 904 soldiers, 3 civilians.\n6. Israel 2006: 119 soldiers, 44 civilians.\n7. Israel since 7 Oct 2023: 1,318 in uniform, 1,029 civilians.\n\nBtw, I check one claim about Israel at a time. Follow @noamroz__ so you always have the facts ready 🤍\n\n8. Gaza: the HAMAS-run health ministry gives one total, 74,808 dead (2 Dec 2026). It lists children, women and the elderly. Not fighters. Israel's estimate: over 24,000.\n\nWhy don't they count fighters?",
+ "caption_he": "שלחו את זה למי שישאל אתכם בפעם הבאה.\n\nכל מלחמה סופרת חיילים. חוץ מאחת. בעזה, משרד הבריאות של חמאס מפרסם מספר אחד: 74,808 הרוגים. הוא סופר ילדים, נשים וקשישים, אבל לא מחבלים. לפי צה\"ל: יותר מ-24,000.\n\nעקבו אחרי @noamroz__ לעוד עובדות על ישראל 🤍",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#facts"
+ ],
+ "sources": [
+  {
+   "label": "Zelensky, Feb 2026 · UN OHCHR, Aug 2026",
+   "year": 2026,
+   "at": "L1",
+   "until": "L2-0.2"
+  },
+  {
+   "label": "Mediazona, BBC Russian, named dead, 18 Dec",
+   "year": 2026,
+   "at": "L2",
+   "until": "L3-0.2"
+  },
+  {
+   "label": "Costs of War, Brown University",
+   "year": 2021,
+   "at": "L3",
+   "until": "L4-0.2"
+  },
+  {
+   "label": "Iraq Body Count, 2003 to 2013",
+   "year": 2013,
+   "at": "L4",
+   "until": "L5-0.2"
+  },
+  {
+   "label": "Syrian Observatory (SOHR)",
+   "year": 2024,
+   "at": "L5",
+   "until": "L6-0.2"
+  },
+  {
+   "label": "Imperial War Museums",
+   "year": 1982,
+   "at": "L6",
+   "until": "L7-0.2"
+  },
+  {
+   "label": "IDF",
+   "year": 2006,
+   "at": "L7",
+   "until": "L8-0.2"
+  },
+  {
+   "label": "Defense Ministry, National Insurance, Oct",
+   "year": 2026,
+   "at": "L8",
+   "until": "L9-0.2"
+  },
+  {
+   "label": "Gaza MoH (HAMAS-run), UN OCHA, 2 Dec",
+   "year": 2026,
+   "at": "L10",
+   "until": "L12-0.2"
+  },
+  {
+   "label": "IDF via Times of Israel, 7 Oct",
+   "year": 2026,
+   "at": "L12",
+   "until": "L13-0.2"
+  },
+  {
+   "label": "Gaza MoH via UN OCHA, identified dead",
+   "year": 2026,
+   "at": "L13",
+   "until": "L14-0.1"
+  }
+ ],
+ "transcript": {
+  "score": 0.965,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Every war counts soldiers. Except one.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Ukraine: 55,000 soldiers killed. Almost 17,000 civilians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Russia hides its losses. Reporters still named over 300,000 soldiers.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Afghanistan: 120,000 soldiers and fighters. 47,000 civilians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iraq flips it: almost 40,000 fighters, over 112,000 civilians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Syria: 343,000 fighters. 164,000 civilians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The smallest one? The Falklands: 904 soldiers. Three civilians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And Israel? In two thousand six: 119 soldiers. 44 civilians.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Since October seventh: 1,318 in uniform. 1,029 civilians.",
+    "score": 0.647,
+    "flag": "MISS"
+   },
+   {
+    "line": "Every count splits them. Now Gaza.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The health ministry, run by HAMAS: 74,808 dead.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Fighters? Not reported.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel's estimate: over 24,000 fighters.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "They count children. They count women. They count the elderly.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Why don't they count fighters?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Send this to the next person who asks.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every war counts soldiers. Except one.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Every war counts soldiers, except one. Ukraine, 55,000 soldiers killed, almost 17,000 civilians. Russia hides its losses. Reporters still named over 300,000 soldiers. Afghanistan, 120,000 soldiers and fighters, 47,000 civilians. Iraq flips it, almost 40,000 fighters, over 112,000 civilians. Syria, 343,000 fighters, 164,000 civilians. The smallest one? The Falklands? 904 soldiers. 3 civilians. In Israel? In 2006? 119 soldiers. 44 civilians. Since October 7, 1318 in uniform. 1029 civilians. Every count splits them. Now Gaza. The Health Ministry. Run by Hamas. 74,808 dead. Fighters? Not reported. Israel's estimate. Over 24,000 fighters. They count children. They count women. They count the elderly. Why don't they count fighters? Send this to the next person who asks, every war counts soldiers, except one.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": true,
+  "violations": [
+   "OVERLAP t 9.50 to 12.00 s: source \"Mediazona, BBC Russian, named dead, 18 Dec, 2026\" overlaps subtitle \"Reporters still named over 300,000 soldiers.\"",
+   "OVERLAP t 63.25 s: row label \"Afghanistan\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: row label \"Iraq\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: row label \"Syria\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: cell \"120,783\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: cell \"39,900\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: cell \"343,344\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: cell \"47,245\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: cell \"112,017+\" overlaps end card \"Send this to the next person who asks.\"",
+   "OVERLAP t 63.25 s: cell \"164,223\" overlaps end card \"Send this to the next person who asks.\""
+  ],
+  "warnings": [],
+  "file": "out/who_counts_soldiers.layout.json",
+  "igmask": "previews/who_counts_soldiers_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 66.24,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "lint_warnings": [],
+ "render_s": 181.5,
+ "pron_gate": {
+  "result": "pass",
+  "n": 14,
+  "failed": [],
+  "unknown": [
+   "falklands",
+   "gaza",
+   "one",
+   "russia",
+   "syria",
+   "three",
+   "two",
+   "ukraine",
+   "war"
+  ],
+  "sheet": "out/who_counts_soldiers.pron.mp3",
+  "vocalised": []
+ }
 }
