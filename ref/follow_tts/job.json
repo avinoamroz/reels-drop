@@ -1,23 +1,18 @@
 {
- "follow": "If you love Israeli facts, follow Noam Roz for more.",
+ "follow": "Follow Noam Roz for more Israel facts.",
  "ref": "voice/gaza_who_blocks_vo.wav",
- "tag": "roz2_",
+ "tag": "one_",
  "gate": true,
  "stop_on_pass": true,
- "max_gap": 0.3,
- "install": {"raw": "ref/follow_line_tts_t4.wav", "chain": "ref/follow_line_tts_chain.wav", "tempo": 1.1},
+ "max_gap": 0.25,
+ "install": {"raw": "ref/follow_line_one.wav", "chain": "ref/follow_line_one_chain.wav", "tempo": 1.1},
  "takes": [
-  {"name": "roz_ph_1", "before": "Both borders are closed. Only one gets the cameras.", "after": "Send this to the next person who asks."},
-  {"name": "roz_ph_2", "before": "That is the part nobody tells you.", "after": "Heard a claim about Israel? Comment debunk."},
-  {"name": "roz_ph_3", "before": "Now you know the facts.", "after": "Send this to the next person who asks."},
-  {"name": "roz_ph_4", "before": "Both borders are closed. Only one gets the cameras.", "after": "Heard a claim about Israel? Comment debunk."},
-  {"name": "roz_rose_5", "before": "Both borders are closed. Only one gets the cameras.", "after": "Send this to the next person who asks.",
-   "follow_tts": "If you love Israeli facts, follow <<n|oʊ|ˈ|ɑ|m>> Rose for more."},
-  {"name": "roz_rose_6", "before": "That is the part nobody tells you.", "after": "Heard a claim about Israel? Comment debunk.",
-   "follow_tts": "If you love Israeli facts, follow <<n|oʊ|ˈ|ɑ|m>> Rose for more."},
-  {"name": "roz_rose_7", "before": "Now you know the facts.", "after": "Send this to the next person who asks.",
-   "follow_tts": "If you love Israeli facts, follow <<n|oʊ|ˈ|ɑ|m>> Rose for more."},
-  {"name": "roz_ph_8", "before": "Now you know the facts.", "after": "Heard a claim about Israel? Comment debunk."}
+  {"name": "one_1", "before": "Could this happen in your country? Tell me below.", "after": "So here's the headline nobody shares."},
+  {"name": "one_2", "before": "No country is all green. What counts is what it does next.", "after": "So, which one would you invest in?"},
+  {"name": "one_3", "before": "Now you know the facts.", "after": "Send this to the next person who asks."},
+  {"name": "one_4", "before": "That is the part nobody tells you.", "after": "Until then, nine in ten of us leave by plane."},
+  {"name": "one_5", "before": "Could this happen in your country? Tell me below.", "after": "Send this to the next person who asks."},
+  {"name": "one_6", "before": "Now you know the facts.", "after": "So here's the headline nobody shares."}
  ],
- "_note": "18 Dec (Noam): the shared follow line was heard 'Noam Raz'. Roz rhymes with rose /roʊz/. Re-voiced through the pronunciation gate (phoneme check on Noam and Roz, raw and house-chained); the first passing take replaces ref/follow_line_tts_t4.wav (+ _words.json) and ref/follow_line_tts_chain.wav. Takes 5 to 7 send the plain respelling 'Rose' to Cartesia as a fallback."
+ "_note": "20 Dec (Noam, Launch Map notes on 11 reels: 'follow Noam Roz is one sentence', 'fix the if you love israel facts follow Noam Roz'): one clean sentence 'Follow Noam Roz for more Israel facts.' voiced in context by the reel clone, through the pronunciation gate (Noam, Roz). Installed as NEW files ref/follow_line_one.wav (+ _words.json) and ref/follow_line_one_chain.wav; the shared t4 take is not touched."
 }
