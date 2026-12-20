@@ -1,0 +1,338 @@
+{
+ "id": "swot_nations_fx1",
+ "account": "noamroz__",
+ "template": "swot",
+ "hook": "*7* countries.|One business *test.*",
+ "duration": 62.47,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/swot_nations_fx1.mp4",
+  "cover": "covers/swot_nations_fx1_cover.jpg",
+  "preview": "previews/swot_nations_fx1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/swot_nations_fx1_0.jpg",
+  "1": "out/frames/swot_nations_fx1_1.jpg",
+  "3": "out/frames/swot_nations_fx1_3.jpg",
+  "last": "out/frames/swot_nations_fx1_last.jpg"
+ },
+ "caption_en": "Every country has a red box. Which one would you invest in?\n\nA SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) is what companies run before a big decision. Here it is for 7 countries, one item per box:\n\n🇮🇱 Israel: R&D at 6.8% of GDP, highest in the OECD (OECD MSTI, 2024 data) | cost of living | Abraham Accords (2020) | Iran's proxies\n🇸🇦 Saudi Arabia: 2nd largest proven oil reserves (OPEC) | a budget that leans on oil | Vision 2030 | cheap oil\n🇪🇬 Egypt: the Suez Canal | heavy debt, IMF programme | record tourism | Houthi attacks cut canal income from $10.25B (2023) to $4.0B (2024) (Suez Canal Authority)\n🇮🇷 Iran: 2nd largest gas reserves (Energy Institute) | inflation above 50% (Statistical Centre of Iran, 2026) | a young, educated population | a regime facing unrest\n🇷🇺 Russia: energy and the largest nuclear arsenal (FAS, 2025) | a commodity economy | Arctic sea routes | the cost of war and sanctions\n🇨🇳 China: about 30% of world manufacturing (UNIDO) | a shrinking population (NBS) | the lead in EVs and solar (IEA) | trade wars\n🇺🇸 US: innovation and the dollar (IMF COFER) | $40 trillion of debt (US Treasury, Aug 2026) | the lead in AI (Stanford AI Index) | polarisation (Pew)\n\nNo country is all green. What counts is what it does next.\n\nPhotos (Wikimedia Commons): PikiWiki Israel (CC BY 2.5); B.alotaby (CC BY-SA 4.0); Aah-Yeah (CC BY 2.0); Salehi1990mohsen (CC BY-SA 4.0); Vyacheslav Argenberg (CC BY 4.0); King of Hearts (CC BY-SA 4.0); USCapitol (public domain). AI voice.",
+ "caption_he": "ניתוח SWOT ל־7 מדינות, פריט אחד בכל משבצת: חוזקה, חולשה, הזדמנות, איום.\nישראל: מו\"פ 6.8% מהתוצר, הגבוה ב־OECD | יוקר המחיה | הסכמי אברהם | שלוחי איראן.\nאף מדינה לא ירוקה לגמרי. מה שקובע זה מה היא עושה עם זה. במי הייתם משקיעים?",
+ "hashtags": [
+  "#Israel",
+  "#geopolitics",
+  "#economy"
+ ],
+ "sources": [
+  {
+   "label": "OECD MSTI (R&D, 2024 data); OECD Economic Survey of Israel",
+   "year": 2026,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "OPEC Statistical Bulletin; Saudi Ministry of Finance",
+   "year": 2025,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Suez Canal Authority (2023 vs 2024); IMF; Egypt tourism ministry",
+   "year": 2025,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Energy Institute; Statistical Centre of Iran",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "FAS nuclear forces; IMF; World Bank",
+   "year": 2025,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "UNIDO; China NBS; IEA",
+   "year": 2025,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "US Treasury; IMF COFER; Stanford AI Index; Pew",
+   "year": 2026,
+   "at": "L7",
+   "until": "L8"
+  }
+ ],
+ "transcript": {
+  "score": 0.952,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Seven countries. One business test.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel. Strength: R and D, six point eight percent of GDP. Weakness: cost of living. Opportunity: Abraham Accords. Threat: Iran's proxies.",
+    "score": 0.952,
+    "flag": "ok"
+   },
+   {
+    "line": "Saudi Arabia: second biggest oil reserves, a budget hooked on oil, Vision twenty thirty, and cheap oil.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt: the Suez Canal, heavy debt, record tourism, and Houthi attacks that cut canal income sixty percent.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Iran: huge gas reserves, over fifty percent inflation, young educated people, and a regime facing unrest.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Russia: energy and the top nuclear arsenal, a commodity economy, Arctic sea routes, and the bill for war.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "China: thirty percent of world manufacturing, a shrinking population, the lead in electric cars and solar, and trade wars.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The U.S.: innovation and the dollar, forty trillion dollars of debt, the lead in A.I., and deep polarisation.",
+    "score": 0.7,
+    "flag": "MISS"
+   },
+   {
+    "line": "Every grid has a red box.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "No country is all green. What counts is what it does next.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Follow Noam Roz for more Israel facts.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which one would you invest in?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Seven countries. One business test. Israel. Strength. R&D 6.8% of GDP. Weakness. Cost of living. Opportunity. Abraham Accords. Threat. Iran's proxies. Saudi Arabia. Second biggest oil reserves. A budget hooked on oil. Vision 2030 and cheap oil. Egypt. The Suez Canal. Heavy debt. Record tourism and Houthi attacks that cut canal income 60%. Iran. Huge gas reserves. Over 50% inflation, young educated people, and a regime facing unrest. Russia. Energy and the top nuclear arsenal. A commodity economy, Arctic sea routes, and the bill for war. China. 30% of world manufacturing, a shrinking population, the lead in electric cars and solar and trade wars. The US. Innovation and the dollar. $40 trillion of debt, the lead in AI and deep polarization. Every grid has a red box. No country is all green. What counts is what it does next. Follow Noam Rose for more Israel Facts. So, which one would you invest in?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "fail",
+  "enforced": false,
+  "violations": [
+   "OUTSIDE t 0.00 s: hook \"hook\" (box x 77 to 1002, y 302 to 493) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 0.25 to 2.50 s: hook \"hook\" (box x 47 to 1032, y 296 to 499) crosses the left edge 60, right edge 920, IG buttons",
+   "OUTSIDE t 0.25 to 1.00 s: subtitle \"Seven countries.\" (box x 324 to 756, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 1.00 to 50.75 s: text \"STRENGTH\" (box x 55 to 277, y 676 to 707) crosses the left edge 60",
+   "OUTSIDE t 1.00 to 50.75 s: text \"OPPORTUNITY\" (box x 55 to 351, y 1084 to 1115) crosses the left edge 60",
+   "OUTSIDE t 1.50 to 2.50 s: subtitle \"One business test.\" (box x 302 to 776, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 2.75 to 13.50 s: text \"Photo: Tel Aviv. PikiWiki Israel, CC BY 2.5\" (box x 52 to 767, y 175 to 210) crosses the left edge 60, top edge 250, IG header",
+   "OUTSIDE t 2.75 to 13.50 s: text \"1 / 7\" (box x 945 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 2.75 to 4.00 s: subtitle \"Israel. Strength\" (box x 344 to 736, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 3.00 to 13.50 s: source \"Economic Survey of Israel, 2026\" (box x 247 to 834, y 1496 to 1533) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 3.75 s: text \"R&D 6.8% of\" (box x 50 to 508, y 794 to 854) crosses the left edge 60",
+   "OUTSIDE t 4.50 to 4.75 s: subtitle \"R&D\" (box x 488 to 594, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 5.00 to 6.50 s: subtitle \"six point eight percent of GDP.\" (box x 150 to 930, y 1591 to 1644) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 7.25 to 13.50 s: text \"High cost of\" (box x 587 to 1020, y 795 to 870) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 7.25 to 8.75 s: subtitle \"Weakness: cost of living.\" (box x 219 to 859, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 9.50 to 13.50 s: text \"Accords trade\" (box x 48 to 507, y 1291 to 1343) crosses the left edge 60",
+   "OUTSIDE t 9.50 to 11.50 s: subtitle \"Opportunity: Abraham Accords.\" (box x 129 to 950, y 1591 to 1644) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 11.75 to 13.50 s: text \"proxies\" (box x 660 to 946, y 1293 to 1373) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 11.75 to 13.50 s: subtitle \"Threat: Iran's proxies.\" (box x 261 to 818, y 1591 to 1643) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 13.75 to 19.25 s: text \"2 / 7\" (box x 937 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 13.75 to 14.50 s: subtitle \"Saudi Arabia\" (box x 376 to 703, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 14.00 to 19.25 s: text \"Photo: Riyadh. B.alotaby, CC BY-SA 4.0\" (box x 52 to 736, y 175 to 211) crosses the left edge 60, top edge 250, IG header",
+   "OUTSIDE t 14.00 to 19.00 s: source \"Ministry of Finance, 2025\" (box x 310 to 770, y 1496 to 1533) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 14.75 to 16.00 s: subtitle \"second biggest oil reserves\" (box x 188 to 892, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 16.25 to 17.25 s: subtitle \"a budget hooked on oil\" (box x 249 to 829, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 16.50 to 19.25 s: text \"hooked on oil\" (box x 584 to 1020, y 882 to 936) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 17.50 to 18.00 s: subtitle \"Vision 2030\" (box x 382 to 697, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 18.50 to 19.00 s: subtitle \"and cheap oil.\" (box x 364 to 716, y 1591 to 1643) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 18.75 to 19.25 s: text \"Cheap oil\" (box x 640 to 962, y 1249 to 1321) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 19.25 to 25.50 s: text \"3 / 7\" (box x 935 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OVERLAP t 19.25 s: text \"Saudi Arabia\" overlaps text \"Egypt\"",
+   "OVERLAP t 19.25 s: text \"2 / 7\" overlaps text \"3 / 7\"",
+   "OUTSIDE t 19.50 to 25.50 s: text \"Photo: Suez Canal. Aah-Yeah, CC BY 2.0\" (box x 52 to 756, y 177 to 210) crosses the left edge 60, top edge 250, IG header",
+   "OUTSIDE t 19.50 to 25.25 s: source \"IMF; Egypt tourism ministry, 2025\" (box x 236 to 846, y 1496 to 1534) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 19.50 to 21.25 s: subtitle \"Egypt: the Suez Canal\" (box x 260 to 820, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 20.50 s: text \"Suez Canal\" (box x 54 to 500, y 836 to 902) crosses the left edge 60",
+   "OUTSIDE t 21.50 to 25.50 s: text \"Heavy debt\" (box x 598 to 1010, y 841 to 914) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 21.50 to 22.00 s: subtitle \"heavy debt\" (box x 398 to 682, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 22.25 to 22.75 s: subtitle \"record tourism\" (box x 350 to 728, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 23.25 to 25.50 s: text \"Red Sea\" (box x 644 to 960, y 1196 to 1261) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 23.25 to 25.50 s: text \"attacks\" (box x 654 to 950, y 1293 to 1357) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 23.25 to 24.25 s: subtitle \"and Houthi attacks that cut canal\" (box x 112 to 966, y 1591 to 1633) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 24.50 to 25.50 s: subtitle \"income 60%.\" (box x 371 to 709, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 25.75 to 32.25 s: text \"Photo: Tehran. Salehi1990mohsen, CC BY-SA 4.0\" (box x 52 to 907, y 175 to 210) crosses the left edge 60, top edge 250, IG header",
+   "OUTSIDE t 25.75 to 32.25 s: text \"4 / 7\" (box x 934 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 25.75 to 27.75 s: subtitle \"Iran: huge gas reserves\" (box x 244 to 838, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 26.00 to 32.00 s: source \"Energy Institute; Statistical Centre of Iran, 2026\" (box x 110 to 970, y 1472 to 1510) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 26.50 s: text \"gas reserves\" (box x 43 to 513, y 901 to 960) crosses the left edge 60",
+   "OUTSIDE t 28.00 to 29.25 s: subtitle \"over fifty percent inflation\" (box x 204 to 874, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 29.00 to 32.25 s: text \"Sanctions,\" (box x 648 to 956, y 809 to 867) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 29.00 to 32.25 s: text \"50%+ inflation\" (box x 584 to 1019, y 880 to 929) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 29.75 to 30.50 s: subtitle \"young educated people\" (box x 237 to 842, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 30.75 to 32.25 s: subtitle \"and a regime facing unrest.\" (box x 190 to 888, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 31.00 to 32.25 s: text \"Isolation,\" (box x 643 to 962, y 1205 to 1274) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 31.00 to 32.25 s: text \"war, unrest\" (box x 598 to 1004, y 1298 to 1361) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 32.50 to 38.25 s: text \"Photo: Moscow. Vyacheslav Argenberg, CC BY 4.0\" (box x 52 to 933, y 177 to 211) crosses the left edge 60, right edge 920, IG buttons, top edge 250, IG header",
+   "OUTSIDE t 32.50 to 38.25 s: text \"5 / 7\" (box x 936 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 32.50 to 38.00 s: source \"FAS nuclear forces; IMF; World Bank, 2025\" (box x 151 to 930, y 1472 to 1508) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 32.50 to 34.00 s: subtitle \"Russia: energy and the top nuclear\" (box x 98 to 984, y 1591 to 1644) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 34.25 to 36.00 s: subtitle \"arsenal, a commodity economy\" (box x 136 to 944, y 1591 to 1644) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 35.75 to 38.25 s: text \"Commodity\" (box x 595 to 1011, y 797 to 870) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 35.75 to 38.25 s: text \"economy\" (box x 638 to 968, y 899 to 956) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 36.25 to 36.75 s: subtitle \"Arctic sea routes\" (box x 320 to 760, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 37.25 to 38.00 s: subtitle \"and the bill for war.\" (box x 295 to 784, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 37.50 to 38.25 s: text \"War costs,\" (box x 614 to 986, y 1207 to 1274) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 37.50 to 38.25 s: text \"sanctions\" (box x 632 to 972, y 1291 to 1348) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 38.25 to 44.50 s: text \"6 / 7\" (box x 935 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OVERLAP t 38.25 s: text \"Russia\" overlaps text \"China\"",
+   "OVERLAP t 38.25 s: text \"5 / 7\" overlaps text \"6 / 7\"",
+   "OUTSIDE t 38.50 to 44.50 s: text \"Photo: Shanghai. King of Hearts, CC BY-SA 4.0\" (box x 52 to 865, y 175 to 211) crosses the left edge 60, top edge 250, IG header",
+   "OUTSIDE t 38.50 to 44.25 s: source \"UNIDO; China NBS; IEA, 2025\" (box x 274 to 807, y 1472 to 1508) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 38.50 to 40.25 s: subtitle \"China: 30% of world manufacturing\" (box x 79 to 1000, y 1591 to 1644) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 39.00 s: text \"30% of world\" (box x 54 to 500, y 801 to 856) crosses the left edge 60",
+   "OUTSIDE t 39.00 s: text \"manufacturing\" (box x 30 to 524, y 882 to 951) crosses the left edge 60",
+   "OUTSIDE t 40.50 to 41.50 s: subtitle \"a shrinking population\" (box x 254 to 824, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 40.75 to 44.50 s: text \"Shrinking\" (box x 635 to 968, y 798 to 870) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 40.75 to 44.50 s: text \"population\" (box x 617 to 986, y 883 to 955) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 41.75 to 42.75 s: subtitle \"the lead in electric cars and\" (box x 188 to 890, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 43.25 to 44.25 s: subtitle \"solar, and trade wars.\" (box x 264 to 814, y 1591 to 1641) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 43.75 to 44.50 s: text \"Trade wars\" (box x 600 to 1004, y 1248 to 1306) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 44.50 to 50.75 s: text \"7 / 7\" (box x 937 to 1025, y 533 to 572) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 44.50 to 44.75 s: subtitle \"The U.S.\" (box x 433 to 646, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OVERLAP t 44.50 s: text \"China\" overlaps text \"United States\"",
+   "OVERLAP t 44.50 s: text \"6 / 7\" overlaps text \"7 / 7\"",
+   "OUTSIDE t 44.75 to 50.50 s: text \"Photo: US Capitol. USCapitol, public domain\" (box x 52 to 804, y 175 to 210) crosses the left edge 60, top edge 250, IG header",
+   "OUTSIDE t 44.75 to 50.50 s: source \"Stanford AI Index; Pew, 2026\" (box x 276 to 804, y 1496 to 1532) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 45.25 to 46.50 s: subtitle \"innovation and the dollar\" (box x 222 to 860, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 46.75 to 48.25 s: subtitle \"$40 trillion of debt\" (box x 300 to 780, y 1585 to 1638) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 47.00 to 50.50 s: text \"$40 trillion\" (box x 611 to 991, y 790 to 863) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 48.50 to 49.00 s: subtitle \"the lead in AI\" (box x 374 to 703, y 1591 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 49.50 to 50.50 s: subtitle \"and deep polarisation.\" (box x 256 to 823, y 1591 to 1643) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 49.75 to 50.50 s: text \"Political\" (box x 666 to 938, y 1206 to 1263) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 49.75 to 50.50 s: text \"polarisation\" (box x 598 to 1006, y 1291 to 1363) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 50.75 to 52.50 s: subtitle \"Every grid has a red box.\" (box x 229 to 852, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 51.00 to 59.75 s: text \"Cheap oil\" (box x 846 to 1007, y 455 to 491) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 51.00 to 59.75 s: text \"Peace deals\" (box x 49 to 256, y 456 to 485) crosses the left edge 60",
+   "OUTSIDE t 51.00 to 59.75 s: text \"Oil budget\" (box x 838 to 1017, y 347 to 383) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 51.25 to 59.75 s: text \"Inflation\" (box x 857 to 997, y 649 to 677) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 51.25 to 59.75 s: text \"Unrest\" (box x 870 to 986, y 758 to 787) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 51.50 to 59.75 s: text \"Ageing\" (box x 865 to 988, y 951 to 987) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 51.50 to 59.75 s: text \"Tariffs\" (box x 869 to 984, y 1060 to 1089) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 52.75 to 54.50 s: subtitle \"No country is all green.\" (box x 248 to 833, y 1591 to 1644) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 53.00 to 59.75 s: end card \"No country is all green. What counts is what it does next.\" (box x 108 to 974, y 856 to 983) crosses the right edge 920, IG buttons",
+   "OVERLAP t 53.00 to 59.75 s: text \"Russia\" overlaps end card \"No country is all green. What counts is what it does next.\"",
+   "OVERLAP t 53.00 to 59.75 s: text \"Energy\" overlaps end card \"No country is all green. What counts is what it does next.\"",
+   "OVERLAP t 53.00 to 59.75 s: text \"Commodities\" overlaps end card \"No country is all green. What counts is what it does next.\"",
+   "OVERLAP t 53.00 to 59.75 s: text \"China\" overlaps end card \"No country is all green. What counts is what it does next.\"",
+   "OVERLAP t 53.00 to 59.75 s: text \"Factories\" overlaps end card \"No country is all green. What counts is what it does next.\"",
+   "OVERLAP t 53.00 to 59.75 s: text \"Ageing\" overlaps end card \"No country is all green. What counts is what it does next.\"",
+   "OUTSIDE t 53.75 to 59.75 s: end card \"Send this to someone who invests\" (box x 69 to 1012, y 1107 to 1152) crosses the right edge 920, IG buttons",
+   "OUTSIDE t 55.25 to 56.25 s: subtitle \"What counts is what it does\" (box x 182 to 897, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 56.50 to 57.00 s: subtitle \"next.\" (box x 478 to 602, y 1595 to 1632) crosses the bottom edge 1500, IG caption",
+   "OUTSIDE t 57.25 to 58.75 s: subtitle \"Follow Noam Roz for more Israel\" (box x 124 to 956, y 1591 to 1633) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 57.50 to 59.50 s: title \"Follow @noamroz__ for more Israel facts\" (box x 58 to 1024, y 1460 to 1599) crosses the left edge 60, right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OVERLAP t 57.50 to 58.75 s: title \"Follow @noamroz__ for more Israel facts\" overlaps subtitle \"Follow Noam Roz for more Israel\"",
+   "OUTSIDE t 59.25 to 59.75 s: subtitle \"facts.\" (box x 466 to 612, y 1591 to 1633) crosses the bottom edge 1500, IG caption",
+   "OVERLAP t 59.25 to 59.50 s: title \"Follow @noamroz__ for more Israel facts\" overlaps subtitle \"facts.\"",
+   "OUTSIDE t 60.00 to 61.25 s: subtitle \"So, which one would you invest\" (box x 134 to 946, y 1591 to 1644) crosses the right edge 920, IG buttons, bottom edge 1500, IG caption",
+   "OUTSIDE t 61.75 to 62.00 s: subtitle \"in?\" (box x 502 to 578, y 1591 to 1632) crosses the bottom edge 1500, IG caption"
+  ],
+  "warnings": [],
+  "file": "out/swot_nations_fx1.layout.json",
+  "igmask": "previews/swot_nations_fx1_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "templates/photos/swot_nations/sw_telaviv.jpg",
+   "credit": "Tel Aviv. PikiWiki Israel, CC BY 2.5"
+  },
+  {
+   "file": "templates/photos/swot_nations/sw_riyadh.jpg",
+   "credit": "Riyadh. B.alotaby, CC BY-SA 4.0"
+  },
+  {
+   "file": "templates/photos/swot_nations/sw_suez.jpg",
+   "credit": "Suez Canal. Aah-Yeah, CC BY 2.0"
+  },
+  {
+   "file": "templates/photos/swot_nations/sw_tehran.jpg",
+   "credit": "Tehran. Salehi1990mohsen, CC BY-SA 4.0"
+  },
+  {
+   "file": "templates/photos/swot_nations/sw_kremlin.jpg",
+   "credit": "Moscow. Vyacheslav Argenberg, CC BY 4.0"
+  },
+  {
+   "file": "templates/photos/swot_nations/sw_shanghai.jpg",
+   "credit": "Shanghai. King of Hearts, CC BY-SA 4.0"
+  },
+  {
+   "file": "templates/photos/swot_nations/sw_capitol.jpg",
+   "credit": "US Capitol. USCapitol, public domain"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 87.5,
+ "pron_gate": {
+  "result": "pass",
+  "n": 26,
+  "failed": [],
+  "unknown": [
+   "a_i",
+   "abraham",
+   "accords",
+   "arabia",
+   "arctic",
+   "canal",
+   "china",
+   "country",
+   "d",
+   "egypt",
+   "green",
+   "houthi",
+   "one",
+   "russia",
+   "saudi",
+   "second",
+   "suez",
+   "thirty",
+   "u_s",
+   "vision",
+   "war",
+   "world"
+  ],
+  "sheet": "out/swot_nations_fx1.pron.mp3",
+  "vocalised": []
+ }
+}
