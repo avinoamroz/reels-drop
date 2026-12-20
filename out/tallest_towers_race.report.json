@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "tower_race",
  "hook": "*10* towers.|Who builds *fastest?*",
- "duration": 57.97,
+ "duration": 56.67,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -2.0
+  "lufs": -16.1,
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/tallest_towers_race.mp4",
@@ -31,12 +31,12 @@
    "label": "CTBUH: real floors and build years",
    "year": 2026,
    "at": "L1",
-   "until": "L7:wildcard"
+   "until": "L7:surprise"
   },
   {
    "label": "Broad Group, via Mingtiandi",
    "year": 2015,
-   "at": "L7:wildcard",
+   "at": "L7:surprise",
    "until": "L10:no"
   },
   {
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.982,
+  "score": 1.0,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -82,18 +82,18 @@
     "flag": "ok"
    },
    {
-    "line": "Month seventy-two. Burj Khalifa tops out at a hundred sixty-three floors. Shanghai, Seoul and two more finish with it.",
-    "score": 0.952,
+    "line": "Month seventy-two. Burj Khalifa tops out at one hundred sixty-three floors. Shanghai and Seoul finish the same month.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "The slow lane? New York needs ninety-six months. Mecca's Clock Tower, a hundred and twenty.",
-    "score": 0.938,
+    "line": "The slow lane? New York needs ninety-six months. Mecca's Clock Tower, one hundred and twenty.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Then a wildcard crashes the race.",
-    "score": 0.833,
+    "line": "Then a surprise crashes the race.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -132,36 +132,29 @@
     "flag": "ok"
    }
   ],
-  "heard": "Ten giant towers. One race. Who builds the fastest? Same start line. Each one climbs at its real speed, from the record books. Dubai's Burj Khalifa takes the lead, but keep your eye on Beijing. Month 60. The Beijing Tower finishes first. So is it the fastest? Watch. One by one, they pass it. Month 72. Burj Khalifa tops out at 163 floors. Shanghai, Seoul, and two more finish with it. the slow lane. New York needs 96 months. Mecca's clock tower, 120. Then a wild card crashes the race. Mini Sky City, China, 57 floors in 19 days. How? Factory blocks stacked like Lego, 3 floors a day. But it's no giant. So among the 10 tallest, who really built fastest? Rank them by floors per month. And the tallest wins. Burj Khalifa. About one floor every 13 days. And at At its peak, a new floor every three days. So, which one would you climb?",
+  "heard": "Ten giant towers. One race. Who builds the fastest? Same start line. Each one climbs at its real speed from the record books. Dubai's Burj Khalifa takes the lead. But keep your eye on Beijing. Month 60. The Beijing Tower finishes first. So is it the fastest? Watch. One by one, they pass it. Month 72. Burj Khalifa tops out at 163 floors. Shanghai and Seoul finish the same money. The slow lane? New York needs 96 months. Mecca's clock tower? 120. Then a surprise crashes the race. Mini Sky City? China. 57 floors in 19 days. How? Factory blocks stacked like Lego. Three floors a day. But it's no giant. So among the 10 tallest, who really built fastest? Rank them by floors per month and the tallest wins. Burj Khalifa. About one floor every 13 days. And at At its peak, a new floor every three days. So, which one would you climb?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"DAY\"",
-   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"FLOORS\"",
-   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"19\"",
-   "OVERLAP t 42.00 s: clock \"MONTH 120\" overlaps counter \"57\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/tallest_towers_race.layout.json",
   "igmask": "previews/tallest_towers_race_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -2.0
+  "lufs": -16.1,
+  "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 111.1,
+ "render_s": 116.4,
  "pron_gate": {
-  "result": "fail",
-  "n": 28,
-  "failed": [
-   "two (score 0.00 < 0.5)"
-  ],
+  "result": "pass",
+  "n": 29,
+  "failed": [],
   "unknown": [
    "beijing",
    "burj",
@@ -175,7 +168,6 @@
    "seoul",
    "three",
    "tower",
-   "two",
    "york"
   ],
   "sheet": "out/tallest_towers_race.pron.mp3",
