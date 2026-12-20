@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "photo_story",
  "hook": "Israel at Iran's rate: *180* hangings?",
- "duration": 72.1,
+ "duration": 66.1,
  "audio": {
   "lufs": -16.0,
   "true_peak": -1.9
@@ -160,7 +160,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "What if Israel acted like Iran's regime? Iran's regime has been on the U.S. terror sponsor list since 1984. Let's do the math, per person. In 2025, Iran executed at least 1,639 people. At Israel's size, that's about 180 a year. Israel's real number. 2. Since 1948. One was Nazi Holocaust organizer Adolf Eichmann. In January 2026, Iran's own government admitted 3,117 protests deaths. At Israel's size, over 300. In 2023, hundreds of thousands of Israelis protested for months. Nobody was shot. The opposition sits in the Knesset land. Israel gave back Sinai almost three times its size. It left Lebanon in 2000 and Gaza in 2005, moving out over 8,000 of its own citizens. Israel makes mistakes and its wars cost real lives. But regimes like Iran's don't give land back and can't be voted out. Restraint, strength, or weakness? Tell me below. Follow Noam Rose for more Israel Facts. Now picture Israel at Iran's rate.",
+  "heard": "What if Israel acted like Iran's regime? Iran's regime has been on the U.S. terror sponsor list since 1984. Let's do the math, per person. In 2025, Iran executed at least 1,639 people. At Israel's size, that's about 180 a year. Israel's real number. Two, since 1948. One was Nazi Holocaust organizer Adolf Eichmann. In January 2026, Iran's own government admitted 3,117 protests deaths, and Israel's size over 300. In 2023, hundreds of thousands of Israelis protested for months. Nobody was shot. The opposition sits in the Knesset, land? Israel gave back Sinai almost three times its size. It left Lebanon in 2000, and Gaza in 2005 moving out over 8,000 of its own citizens. Israel makes mistakes, and its wars cost real lives. But regimes like Iran's don't give land back and can't be voted out. Restraint, strength, or weakness. Tell me below. Follow Noam Rose for more Israel facts. Now picture Israel at Iran's rate.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -168,10 +168,15 @@
   "result": "fail",
   "enforced": true,
   "violations": [
-   "OVERLAP t 16.50 to 18.75 s: photo credit \"Photo: Tehran at night. Babak Farrokhi, CC BY 2.0\" overlaps math card \"≈ 180 a year\"",
-   "OVERLAP t 55.75 s: board \"1,639 hanged\" overlaps photo credit \"Photo: Protest in Tehran, 2022. Darafsh, CC BY-SA 4.0\"",
-   "OVERLAP t 59.25 to 62.25 s: board \"Protesters killed\" overlaps photo credit \"Photo: Protest in Tehran, 2022. Darafsh, CC BY-SA 4.0\"",
-   "OVERLAP t 61.00 to 62.25 s: board \"Opposition votes\" overlaps photo credit \"Photo: Protest in Tehran, 2022. Darafsh, CC BY-SA 4.0\""
+   "OVERLAP t 15.25 to 16.75 s: photo credit \"Photo: Tehran at night. Babak Farrokhi, CC BY 2.0\" overlaps math card \"≈ 180 a year\"",
+   "OVERLAP t 50.50 s: board \"REGIME\" overlaps board \"1,639 hanged\"",
+   "OVERLAP t 50.75 s: board \"ISRAEL\" overlaps board \"2 since 1948\"",
+   "OVERLAP t 53.75 s: board \"REGIME\" overlaps board \"Protesters killed\"",
+   "OVERLAP t 54.00 to 57.00 s: board \"Protesters killed\" overlaps photo credit \"Photo: Protest in Tehran, 2022. Darafsh, CC BY-SA 4.0\"",
+   "OVERLAP t 55.75 s: board \"2 since 1948\" overlaps board \"Opposition votes\"",
+   "OVERLAP t 56.00 to 57.00 s: board \"Opposition votes\" overlaps photo credit \"Photo: Protest in Tehran, 2022. Darafsh, CC BY-SA 4.0\"",
+   "OVERLAP t 56.25 s: board \"Protesters killed\" overlaps board \"No land returned\"",
+   "OVERLAP t 56.25 s: board \"No land returned\" overlaps photo credit \"Photo: Protest in Tehran, 2022. Darafsh, CC BY-SA 4.0\""
   ],
   "warnings": [],
   "file": "out/terror_state_if_fx1.layout.json",
@@ -221,13 +226,11 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 166.6,
+ "render_s": 206.5,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 22,
-  "failed": [
-   "Iran (score 0.53 < 0.6)"
-  ],
+  "failed": [],
   "unknown": [
    "adolf",
    "can_t",
