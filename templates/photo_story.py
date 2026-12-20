@@ -10,6 +10,8 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
            file: repo path. Shows from `at` until the next photo's `at` (or `until`). kb: Ken Burns from (cx0, cy0) at zoom
            z0 to (cx1, cy1) at z1 over the photo's window (centre as 0..1 of the image, zoom 1 = cover crop). dim: 0..1
            extra darkening (default 0.25). gray: true = desaturate (for the "blockade" irony beats).
+           fit: "contain" (20 Dec 2026, Noam: "zoom out on animals"): the WHOLE photo, full width, centred at fy (default
+           880), over a blurred, darkened cover of itself; kb zoom then scales the photo (1 = full width).
   cut      crossfade seconds between photos (default 0.25; 0 = hard cut)
   big      [{at, until, value, from, prefix, suffix, dec, sub, y}]          counting number card (yellow)
   stamp    [{at, until, text, color: red|green|yellow, y, angle, size}]     rubber stamp that slams on
@@ -64,6 +66,16 @@ def _wrapped(cv, txt, cy, a, sz, maxw):
         cv.rich(parts, CXS(), y0 + i * lh, sz, a, maxw + (0 if SAFE["on"] else 60))
 
 
+def _contain(im, bg, cx, cy, z, fy):
+    """whole photo at width W*z (centre cx, cy of the image at screen x 540, y fy) over its blurred cover bg"""
+    h, w = im.shape[:2]; s = W / w * max(0.5, z)
+    M = np.array([[s, 0, W / 2 - cx * w * s], [0, s, fy - cy * h * s]], np.float32)
+    fg = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0)).astype(np.float32)
+    m = cv2.warpAffine(np.ones((h, w), np.float32), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+    m = cv2.GaussianBlur(m, (0, 0), 1.2)[..., None]
+    return fg * m + bg * (1 - m)
+
+
 def run(S):
     D = S["data"]; work = workdir(S)
     SF = use_safe(S); CX = CXS()           # safe layout (14 Dec 2026): text inside x 60 to 920, y 250 to 1500 (core/base.py SAFE)
@@ -71,6 +83,8 @@ def run(S):
     P = []
     for k, p in enumerate(D["photos"]):
         P.append(dict(p, t0=A(p["at"]), im=_load(p["file"], p.get("gray", False))))
+        if p.get("fit") == "contain":       # blurred, darkened cover of the same photo behind the whole photo
+            P[-1]["bgc"] = cv2.GaussianBlur(_kb(P[-1]["im"], 0.5, 0.5, 1.0), (0, 0), 28) * 0.55
     for k, p in enumerate(P):
         p["t1"] = A(p["until"]) if p.get("until") else (P[k + 1]["t0"] if k + 1 < len(P) else T.END)
     XF = float(D.get("cut", 0.25))
@@ -91,7 +105,10 @@ def run(S):
     def photo_layer(p, t):
         kb = p.get("kb") or [0.5, 0.5, 1.0, 0.5, 0.5, 1.12]
         u = ease((t - p["t0"]) / max(0.5, p["t1"] - p["t0"] + XF))
-        img = _kb(p["im"], kb[0] + (kb[3] - kb[0]) * u, kb[1] + (kb[4] - kb[1]) * u, kb[2] + (kb[5] - kb[2]) * u)
+        if p.get("fit") == "contain":
+            img = _contain(p["im"], p["bgc"], kb[0] + (kb[3] - kb[0]) * u, kb[1] + (kb[4] - kb[1]) * u, kb[2] + (kb[5] - kb[2]) * u, p.get("fy", 880))
+        else:
+            img = _kb(p["im"], kb[0] + (kb[3] - kb[0]) * u, kb[1] + (kb[4] - kb[1]) * u, kb[2] + (kb[5] - kb[2]) * u)
         dim = p.get("dim", 0.25)
         return img * (1 - dim) * VIG + NAVY * dim * 0.35
 

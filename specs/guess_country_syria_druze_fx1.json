@@ -1,0 +1,373 @@
+{
+ "id": "guess_country_syria_druze_fx1",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "Over *1,700* killed.|Guess the *country.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.0,
+  "gap": 0.1,
+  "maxpause": 0.14,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "seventeen hundred": "1,700",
+  "Seventeen hundred": "1,700",
+  "two hundred thousand": "200,000",
+  "twenty twenty-five": "2025",
+  "twenty seventeen": "2017",
+  "twenty twenty-one": "2021"
+ },
+ "lines": [
+  {
+   "say": "Over seventeen hundred killed. Guess the country. Then see how Israel treats the same minority.",
+   "gap": 0.12,
+   "he": "1,700+ הרוגים. נחשו איזו מדינה."
+  },
+  {
+   "say": "A religious minority lives in its own province in the south.",
+   "he": "מיעוט דתי, במחוז משלו בדרום."
+  },
+  {
+   "say": "One July, government forces moved in. What they did next shocked the U.N.",
+   "he": "ביולי אחד, כוחות הממשלה נכנסו."
+  },
+  {
+   "say": "Men were separated from women and children, and executed.",
+   "he": "גברים הופרדו והוצאו להורג."
+  },
+  {
+   "say": "Then armed tribes joined the attacks. And the numbers kept climbing.",
+   "he": "אחר כך הצטרפו שבטים חמושים."
+  },
+  {
+   "say": "Nearly two hundred thousand people fled their homes.",
+   "he": "כמעט 200,000 ברחו מהבתים."
+  },
+  {
+   "say": "A U.N. inquiry says some acts may be crimes against humanity.",
+   "he": "האו\"ם: אולי פשעים נגד האנושות."
+  },
+  {
+   "say": "So, which country is it? Most people get it wrong.",
+   "he": "אז איזו מדינה זו?"
+  },
+  {
+   "say": "This country is Syria. Sweida, July twenty twenty-five. The minority: the Druze.",
+   "gap": 0.12,
+   "he": "זו סוריה. סווידא, 2025. הדרוזים."
+  },
+  {
+   "say": "Now, Druze citizens of Israel. Guess how high they rise.",
+   "he": "עכשיו, הדרוזים אזרחי ישראל."
+  },
+  {
+   "say": "A Druze officer rose to major general in the Israeli army.",
+   "he": "קצין דרוזי הגיע לדרגת אלוף."
+  },
+  {
+   "say": "Druze ministers have served in Israel's government.",
+   "he": "שרים דרוזים כיהנו בממשלת ישראל."
+  },
+  {
+   "say": "And Druze lawmakers have served in the Knesset for decades. Same minority. Opposite story.",
+   "he": "דרוזים בכנסת כבר עשרות שנים."
+  },
+  {
+   "follow": true,
+   "he": "אוהבים עובדות על ישראל? עקבו אחרי נועם רז",
+   "say": "Follow Noam Roz for more Israel facts.",
+   "wav": "ref/follow_line_one.wav",
+   "screen": "Follow *@noamroz__* for more Israel facts"
+  },
+  {
+   "say": "So, guess the country.",
+   "he": "אז, נחשו איזו מדינה."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "GUESS",
+   "year": 2026
+  },
+  "title": {
+   "text": "Guess the *country*"
+  },
+  "titles": [
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "This is *Syria*"
+   },
+   {
+    "at": "L9",
+    "until": "L13",
+    "text": "Druze citizens of *Israel*"
+   }
+  ],
+  "cam0": [
+   35.9,
+   32.4,
+   11.5,
+   560
+  ],
+  "score": false,
+  "legend": "",
+  "row0": 862,
+  "rowh": 82,
+  "label_sz": 46,
+  "cell_sz": 56,
+  "head_sz": 44,
+  "countries": {
+   "Q": {
+    "name": "Country ?",
+    "flags": [
+     ""
+    ],
+    "short": "?"
+   },
+   "SYR": {
+    "name": "Syria",
+    "flag": "SY",
+    "short": "SYR",
+    "cells": [
+     {
+      "txt": "1,700+",
+      "col": "R"
+     },
+     {
+      "v": "N",
+      "badge": "YES"
+     },
+     {
+      "txt": "~200,000",
+      "col": "Y",
+      "sz": 50
+     },
+     {
+      "v": "N",
+      "badge": "CRIMES VS HUMANITY?"
+     }
+    ]
+   },
+   "ISR": {
+    "name": "Israel",
+    "flag": "IL",
+    "short": "ISR",
+    "cells": [
+     "Y",
+     "Y",
+     "Y"
+    ]
+   }
+  },
+  "steps": [
+   {
+    "at": "L1",
+    "cols": [
+     "Q"
+    ],
+    "rows": [
+     {
+      "label": "Killed",
+      "at": "L1"
+     },
+     {
+      "label": "Executions",
+      "at": "L3:executed"
+     },
+     {
+      "label": "Displaced",
+      "at": "L5:fled"
+     },
+     {
+      "label": "UN finding",
+      "at": "L6:crimes"
+     }
+    ],
+    "cells": {
+     "Q": [
+      {
+       "txt": "1,700+",
+       "col": "R",
+       "at": "L1+0.3"
+      },
+      {
+       "v": "N",
+       "badge": "YES",
+       "at": "L3:executed"
+      },
+      {
+       "txt": "~200,000",
+       "col": "Y",
+       "at": "L5:fled",
+       "sz": 50
+      },
+      {
+       "v": "N",
+       "badge": "CRIMES VS HUMANITY?",
+       "at": "L6:crimes"
+      }
+     ]
+    },
+    "cam": [
+     35.9,
+     32.4,
+     11.5,
+     560
+    ],
+    "chips": [],
+    "lit": [],
+    "hl": "Q"
+   },
+   {
+    "at": "L8",
+    "cols": [
+     "SYR"
+    ],
+    "rows": [
+     "Killed",
+     "Executions",
+     "Displaced",
+     "UN finding"
+    ],
+    "fill": {
+     "SYR": "L8:syria"
+    },
+    "hl": "SYR",
+    "chips": [
+     "SYR"
+    ],
+    "cam": [
+     36.6,
+     32.7,
+     6.5,
+     560
+    ]
+   },
+   {
+    "at": "L9",
+    "cols": [
+     "ISR"
+    ],
+    "rows": [
+     {
+      "label": "Druze general",
+      "at": "L10:general"
+     },
+     {
+      "label": "Druze minister",
+      "at": "L11:ministers"
+     },
+     {
+      "label": "Druze lawmaker",
+      "at": "L12:lawmakers"
+     }
+    ],
+    "cells": {
+     "ISR": [
+      {
+       "v": "Y",
+       "at": "L10:general"
+      },
+      {
+       "v": "Y",
+       "at": "L11:ministers"
+      },
+      {
+       "v": "Y",
+       "at": "L12:lawmakers"
+      }
+     ]
+    },
+    "fill": {
+     "ISR": "L9:israel"
+    },
+    "hl": "ISR",
+    "chips": [
+     "ISR"
+    ],
+    "cam_codes": [
+     "ISR"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L2",
+    "until": "L5",
+    "src": "UN COMMISSION OF INQUIRY · 2026",
+    "text": "Men separated, then *executed*"
+   },
+   {
+    "at": "L5",
+    "until": "L8",
+    "src": "UN COMMISSION OF INQUIRY · 2026",
+    "text": "*1,700+* killed, *~200,000* displaced"
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "src": "IDF · 2021",
+    "text": "Maj. Gen. *Ghassan Alian,* Druze"
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "ISRAELI GOVERNMENT · 2017, 2021",
+    "text": "Ministers *Ayoob Kara* and *Hamad Amar*"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "src": "KNESSET RECORDS",
+    "text": "MKs *Ayoob Kara* (1999) and *Hamad Amar* (2009)"
+   }
+  ],
+  "loop_at": "L14",
+  "tail": 0.35,
+  "labels": [
+   {
+    "at": "L8:sweida",
+    "until": "L9",
+    "text": "Sweida",
+    "lon": 36.57,
+    "lat": 32.71,
+    "dx": 120,
+    "dy": -70,
+    "lead": true
+   }
+  ],
+  "panel_hide": [
+   [
+    "L13-0.6",
+    "L14"
+   ]
+  ],
+  "cards": [
+   {
+    "at": "L13",
+    "until": "L14",
+    "kind": "follow"
+   }
+  ]
+ },
+ "hashtags": [
+  "#Israel",
+  "#Druze",
+  "#Syria"
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 12.0,
+  "line1": "A minority. One July.",
+  "line2": "GUESS THE COUNTRY",
+  "sub": "5 CLUES · 1 COUNTRY · 1 TWIST"
+ },
+ "parent": "guess_country_syria_druze",
+ "_rehook": "Re-hook rule 19 Dec: main loop (the country + how Israel treats the same minority) opened in line 0, closed at the end of line 12; small loops at lines 2, 4, 7, 9; line gaps max 0.12 s, maxpause 0.14; follow line is the one-sentence take."
+}
