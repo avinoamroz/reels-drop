@@ -1,0 +1,561 @@
+{
+ "id": "muslims_freest_v2_fx1",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*11* countries.|Where are Muslims *freest?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.07,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "twenty twenty-six": "2026",
+  "two thousand six": "2006"
+ },
+ "lines": [
+  {
+   "say": "11 countries. Where are Muslims freest?",
+   "gap": 0.15,
+   "he": "11 מדינות. איפה המוסלמים הכי חופשיים?"
+  },
+  {
+   "say": "Seven questions. Same test for every government.",
+   "he": "7 שאלות. אותו מבחן לכל ממשלה."
+  },
+  {
+   "say": "Can you vote? Can anyone run? Is the country rated free?",
+   "he": "אפשר להצביע? כל אחד יכול לרוץ? מדורגת חופשית?"
+  },
+  {
+   "say": "Is gay sex legal? Are gay couples recognised? Can you leave your religion? Can women travel alone?",
+   "he": "הומואים, עזיבת הדת, ונשים שנוסעות לבד."
+  },
+  {
+   "say": "Turkey: four. But it's rated not free. Lebanon: two.",
+   "he": "טורקיה: 4, אבל מדורגת לא חופשית. לבנון: 2."
+  },
+  {
+   "say": "Jordan: two. Egypt: one.",
+   "he": "ירדן: 2. מצרים: 1."
+  },
+  {
+   "say": "Iraq: one. Gay sex there can mean up to 15 years in prison.",
+   "he": "עיראק: 1. הומו? עד 15 שנות מאסר."
+  },
+  {
+   "say": "Saudi Arabia: zero. Leaving Islam can mean death.",
+   "he": "סעודיה: 0. עזיבת האסלאם עלולה להוביל למוות."
+  },
+  {
+   "say": "Iran: zero. The UAE: one. Qatar and Yemen: zero.",
+   "he": "איראן: 0. האמירויות: 1. קטאר ותימן: 0."
+  },
+  {
+   "say": "One country left. Muslims there are a minority.",
+   "he": "נשארה מדינה אחת. שם המוסלמים הם מיעוט."
+  },
+  {
+   "say": "Israel. Seven out of seven.",
+   "he": "ישראל. 7 מתוך 7."
+  },
+  {
+   "say": "In twenty twenty-six, Arab parties won 19 of 120 Knesset seats.",
+   "he": "ב-2026 מפלגות ערביות זכו ב-19 מתוך 120 מושבים."
+  },
+  {
+   "say": "And a Muslim judge, Khaled Kabub, sits on its Supreme Court.",
+   "he": "ושופט מוסלמי, חאלד כבוב, יושב בבית המשפט העליון."
+  },
+  {
+   "say": "Not on this chart: Gaza, and Judea and Samaria, also called the West Bank.",
+   "he": "לא בטבלה: עזה, ויהודה ושומרון (הגדה המערבית)."
+  },
+  {
+   "say": "Their own leaders have held no parliamentary election since two thousand six.",
+   "he": "ההנהגה שלהם לא ערכה בחירות לפרלמנט מאז 2006."
+  },
+  {
+   "say": "Heard a claim about Israel? Comment DEBUNK. Got an idea? Comment IDEA.",
+   "he": "טענה על ישראל? כתבו DEBUNK. רעיון? כתבו IDEA."
+  },
+  {
+   "follow": true,
+   "he": "אוהבים עובדות על ישראל? עקבו אחרי נועם רז"
+  },
+  {
+   "say": "So, where are Muslims freest?",
+   "he": "אז איפה המוסלמים הכי חופשיים?"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "FREEDOM",
+   "year": 2026
+  },
+  "title": {
+   "text": "Where are Muslims *most free?*"
+  },
+  "cam0": [
+   42.5,
+   28.5,
+   46,
+   620
+  ],
+  "hook_lit": [
+   "TUR",
+   "LBN",
+   "JOR",
+   "EGY",
+   "IRQ",
+   "SAU",
+   "IRN",
+   "ARE",
+   "QAT",
+   "YEM"
+  ],
+  "hook_y": 980,
+  "rows": [
+   {
+    "label": "Parliament vote",
+    "at": "L2:vote"
+   },
+   {
+    "label": "Anyone can run",
+    "at": "L2:anyone"
+   },
+   {
+    "label": "Rated free",
+    "at": "L2:rated"
+   },
+   {
+    "label": "Gay sex legal",
+    "at": "L3:gay"
+   },
+   {
+    "label": "Gay couples",
+    "at": "L3:couples"
+   },
+   {
+    "label": "Leave religion",
+    "at": "L3:leave"
+   },
+   {
+    "label": "Women travel",
+    "at": "L3:women"
+   }
+  ],
+  "countries": {
+   "ISR": {
+    "name": "Israel",
+    "flag": "IL",
+    "short": "ISR",
+    "cells": [
+     "Y",
+     "Y",
+     "Y",
+     "Y",
+     "Y",
+     "Y",
+     "Y"
+    ]
+   },
+   "TUR": {
+    "name": "Turkey",
+    "flag": "TR",
+    "short": "TUR",
+    "cells": [
+     "Y",
+     "P",
+     "N",
+     "Y",
+     "N",
+     "Y",
+     "Y"
+    ]
+   },
+   "LBN": {
+    "name": "Lebanon",
+    "flag": "LB",
+    "short": "LBN",
+    "cells": [
+     "P",
+     "P",
+     "P",
+     "P",
+     "N",
+     "Y",
+     "Y"
+    ]
+   },
+   "JOR": {
+    "name": "Jordan",
+    "flag": "JO",
+    "short": "JOR",
+    "cells": [
+     "P",
+     "Y",
+     "P",
+     "Y",
+     "N",
+     "P",
+     "P"
+    ]
+   },
+   "EGY": {
+    "name": "Egypt",
+    "flag": "EG",
+    "short": "EGY",
+    "cells": [
+     "P",
+     "N",
+     "N",
+     "N",
+     "N",
+     "P",
+     "Y"
+    ]
+   },
+   "IRQ": {
+    "name": "Iraq",
+    "flag": "IQ",
+    "short": "IRQ",
+    "cells": [
+     "Y",
+     "P",
+     "N",
+     {
+      "v": "N",
+      "badge": "15 YRS"
+     },
+     "N",
+     "P",
+     "P"
+    ]
+   },
+   "SAU": {
+    "name": "Saudi Arabia",
+    "flag": "SA",
+    "short": "SAU",
+    "cells": [
+     "N",
+     "N",
+     "N",
+     {
+      "v": "N",
+      "badge": "DEATH"
+     },
+     "N",
+     {
+      "v": "N",
+      "badge": "DEATH"
+     },
+     "P"
+    ]
+   },
+   "IRN": {
+    "name": "Iran",
+    "flag": "IR",
+    "short": "IRN",
+    "cells": [
+     "P",
+     "N",
+     "N",
+     {
+      "v": "N",
+      "badge": "DEATH"
+     },
+     "N",
+     {
+      "v": "N",
+      "badge": "DEATH"
+     },
+     "N"
+    ]
+   },
+   "ARE": {
+    "name": "UAE",
+    "flag": "AE",
+    "short": "UAE",
+    "cells": [
+     "P",
+     "N",
+     "N",
+     "N",
+     "N",
+     "N",
+     "Y"
+    ]
+   },
+   "QAT": {
+    "name": "Qatar",
+    "flag": "QA",
+    "short": "QAT",
+    "cells": [
+     "N",
+     "N",
+     "N",
+     "N",
+     "N",
+     "N",
+     "N"
+    ]
+   },
+   "YEM": {
+    "name": "Yemen",
+    "flag": "YE",
+    "short": "YEM",
+    "cells": [
+     "N",
+     "N",
+     "N",
+     {
+      "v": "N",
+      "badge": "DEATH"
+     },
+     "N",
+     {
+      "v": "N",
+      "badge": "DEATH"
+     },
+     "N"
+    ]
+   }
+  },
+  "steps": [
+   {
+    "at": "L4",
+    "cols": [
+     "TUR",
+     "LBN"
+    ],
+    "fill": {
+     "TUR": "L4:turkey",
+     "LBN": "L4:lebanon"
+    }
+   },
+   {
+    "at": "L5",
+    "cols": [
+     "JOR",
+     "EGY"
+    ],
+    "fill": {
+     "JOR": "L5:jordan",
+     "EGY": "L5:egypt"
+    }
+   },
+   {
+    "at": "L6",
+    "cols": [
+     "IRQ",
+     "SAU"
+    ],
+    "fill": {
+     "IRQ": "L6:iraq",
+     "SAU": "L7:saudi"
+    }
+   },
+   {
+    "at": "L8",
+    "cols": [
+     "IRN",
+     "ARE"
+    ],
+    "fill": {
+     "IRN": "L8:iran",
+     "ARE": "L8:uae"
+    },
+    "until": "L8:qatar-0.2"
+   },
+   {
+    "at": "L8:qatar-0.2",
+    "cols": [
+     "QAT",
+     "YEM"
+    ],
+    "fill": {
+     "QAT": "L8:qatar",
+     "YEM": "L8:yemen"
+    }
+   },
+   {
+    "at": "L9",
+    "cols": [
+     "ISR",
+     "TUR",
+     "LBN",
+     "JOR"
+    ],
+    "fill": {
+     "ISR": "L10:israel",
+     "TUR": "L9",
+     "LBN": "L9",
+     "JOR": "L9"
+    },
+    "hl": "ISR",
+    "mystery": "ISR",
+    "cam_codes": [
+     "ISR"
+    ],
+    "chips": [
+     "ISR"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "ELECTIONS COMMITTEE · 2026",
+    "text": "Arab parties won *19* of 120 Knesset seats",
+    "photo": "photos/jl_il_knesset.jpg",
+    "credit": "Clema12, CC BY-SA 4.0"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "src": "JUDICIARY OF ISRAEL · 2022",
+    "text": "A Muslim judge on Israel's *Supreme Court*",
+    "photo": "photos/npz_court.jpg",
+    "credit": "Fallaner, CC BY-SA 4.0"
+   },
+   {
+    "at": "L13+0.6",
+    "until": "L15",
+    "y": 1030,
+    "src": "PALESTINIAN ELECTIONS COMMISSION",
+    "text": "Last parliamentary election: *2006*"
+   }
+  ],
+  "panel_hide": [
+   [
+    "L13",
+    "L17"
+   ]
+  ],
+  "cams": [
+   {
+    "at": "L13",
+    "view": [
+     35.25,
+     31.45,
+     7.2,
+     820
+    ],
+    "dur": 1.3
+   }
+  ],
+  "labels": [
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Mediterranean|Sea",
+    "lon": 33.9,
+    "lat": 32.5
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.55
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Syria",
+    "lon": 36.75,
+    "lat": 32.95
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 30.95
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Judea and Samaria|(West Bank)",
+    "lon": 35.25,
+    "lat": 31.95,
+    "dx": 250,
+    "dy": -10,
+    "lead": true
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Gaza",
+    "lon": 34.38,
+    "lat": 31.42,
+    "dx": -150,
+    "dy": 0,
+    "lead": true
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Jordan",
+    "lon": 36.6,
+    "lat": 30.9
+   },
+   {
+    "at": "L13+1.1",
+    "until": "L15",
+    "text": "Egypt",
+    "lon": 33.4,
+    "lat": 30.55
+   }
+  ],
+  "cards": [
+   {
+    "at": "L15",
+    "until": "L16",
+    "kind": "debunk"
+   },
+   {
+    "at": "L16",
+    "until": "L17",
+    "kind": "follow"
+   }
+  ],
+  "loop_at": "L17",
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Freedom House 2026, ILGA, HRW, national laws",
+   "year": 2026,
+   "at": "L2",
+   "until": "L11"
+  }
+ ],
+ "caption_en": "Send this to the next person who asks.\n\nWhere are Muslims freest in the Middle East? 7 questions, 11 countries, the same test for every government.\n\n1. Turkey 4/7, but Freedom House rates it Not Free.\n2. Lebanon 2, Jordan 2, Egypt 1, Iraq 1 (gay sex: up to 15 years in prison since 2024), UAE 1.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n3. Saudi Arabia, Iran, Qatar and Yemen: 0. In Saudi Arabia, Iran and Yemen, leaving Islam can carry the death penalty.\n4. Israel, where Muslims are a minority: 7 out of 7. In 2026 Arab parties won 19 of 120 Knesset seats, and Justice Khaled Kabub, a Muslim, sits on the Supreme Court.\n\nNot on this chart: Gaza and Judea and Samaria (West Bank). Freedom House rates them separately, and their own leaders have held no parliamentary election since 2006.\n\nAmber = partly (no point). Freedom House 2026 scores exclude the territories.\n\nComment DEBUNK with a claim, or IDEA with your idea, and I'll try to make a video about it 🤍\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\nאיפה המוסלמים הכי חופשיים במזרח התיכון? 7 שאלות, 11 מדינות, אותו מבחן לכל ממשלה. טורקיה 4, לבנון וירדן 2, מצרים, עיראק והאמירויות 1, סעודיה, איראן, קטאר ותימן 0. ישראל, שבה המוסלמים מיעוט: 7 מתוך 7. ב-2026 מפלגות ערביות זכו ב-19 מתוך 120 מושבים, והשופט חאלד כבוב, מוסלמי, יושב בבית המשפט העליון. לא בטבלה: עזה ויהודה ושומרון (הגדה המערבית); ההנהגה שלהם לא ערכה בחירות לפרלמנט מאז 2006.\n\nכתבו DEBUNK עם טענה שצריך להפריך, או IDEA עם רעיון, ואנסה להכין על זה סרטון",
+ "hashtags": [
+  "#Israel",
+  "#MiddleEast",
+  "#Freedom"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bh_shiraz.jpg",
+  "focus": [
+   0.42,
+   0.45
+  ],
+  "line1": "Where are Muslims",
+  "line2": "MOST FREE?",
+  "sub": "7 QUESTIONS · 11 COUNTRIES · 1 SCORECARD",
+  "credit": "Nasir al-Mulk Mosque, Shiraz. Laurens R. Krol, CC BY 4.0"
+ },
+ "parent": "muslims_freest_v2"
+}
