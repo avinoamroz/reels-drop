@@ -44,6 +44,15 @@ Tale-of-the-tape mode (16 Dec 2026, david_goliath_since): numbers instead of tic
                anchor: [lon, lat]}  header shows all flags; chips point at anchor
   titles       [{at, until, text}]                             title lines that replace `title` while they show
   score: false (no SCORE line, no x/n), legend: "" (none), row0 / rowh / label_sz / cell_sz: panel row geometry
+Two column board mode (18 Dec 2026, who_counts_soldiers): rows are places, columns are measures.
+  countries[X] {name, flags: [] (no flag: the head name sits at head_y, default 757), col: "S"|"Y"|"G"|"W"|hex, cells}
+  head_sz      column head size (default 38)
+  cells        {"hide": true, "at": anchor} draws nothing (the row is covered by a span)
+  rows[i].glow [[at, until], [at, until, "G"]]   the row glows sky (or gold) in that window
+  spans        [{row, at, until, txt, col, sz, pill: "R"|"N"|"Y"|"G"}]   one text across all columns of a row
+  map_lit      [{at, until, codes: [ISO3 ...], flags: {ISO3: "UA"}}]     countries lit (flags: lifted with their flag;
+               "ISR" with any flag lifts the whole land of Israel with its flag) in that window
+  cards        kind "text": {lines: ["Send this to the", "*next person* who asks."]}   a plain end card (*x* yellow)
 Map style: holo (always). Map rules: whole land of Israel, Judea and Samaria (West Bank) and Gaza a slightly different
 shade, Green Line green, labels >= 40 px. Never "Palestine" as a country.
 """
@@ -113,7 +122,10 @@ def run(S):
     keys = [(0.0, 1.6, K0b)]
 
     # ---------------------------------------------------------------- steps
-    CO = D["countries"]; ROWS = [dict(r, t=A(r["at"])) for r in D.get("rows", [])]; NR = len(ROWS)
+    CO = D["countries"]; ROWS = [dict(r, t=A(r["at"]), _glow=[(A(g[0]), A(g[1]), g[2] if len(g) > 2 else "S") for g in r.get("glow", [])])
+                                 for r in D.get("rows", [])]; NR = len(ROWS)
+    SPANS = [dict(x, t0=A(x["at"]), t1=A(x.get("until"), A(D.get("loop_at"), END))) for x in D.get("spans", [])]
+    LITW = [dict(x, t0=A(x["at"]), t1=A(x.get("until"), END)) for x in D.get("map_lit", [])]
     STEPS = []
     raw = D.get("steps", [])
     for k, st in enumerate(raw):
@@ -216,6 +228,16 @@ def run(S):
                     u = seg(t, ft, ft + 0.6) * on
                     if m == "ISR": isr = max(isr, u)
                     elif mflag(c, m): lift[m] = max(lift.get(m, 0), u); flags[m] = mflag(c, m)
+        for lw_ in LITW:
+            on = win(t, lw_["t0"] - 0.2, lw_["t1"], 0.4, 0.4)
+            if on <= 0.01: continue
+            for c in lw_["codes"]:
+                fc = (lw_.get("flags") or {}).get(c)
+                if c == "ISR":
+                    if fc: isr = max(isr, on)
+                    continue
+                lit[c] = max(lit.get(c, 0), on)
+                if fc: lift[c] = max(lift.get(c, 0), on); flags[c] = fc
         img, M = R.render(R.MR.view(*(lambda v: (v[0], v[1], math.exp(v[2]), v[3], v[4]))(cam_at(t))), H, t, lit, lift, flags, isr)
         base = img.astype(np.float32) * VIG * 0.92
         hide = max([win(t, a, b, 0.35, 0.35) for a, b in HIDE] or [0.0])
@@ -275,7 +297,13 @@ def run(S):
                 if j % 2 == 0: cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, "#FFFFFF", 0.035 * a_)
                 act = win(t, r["t"] - 0.1, r["t"] + 1.1, 0.15, 0.4) if t < (STEPS[0]["t0"] if STEPS else END) else 0.0
                 if act > 0.01: cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, SKY, 0.22 * act * pa)
-                cv.rrect(PX0 + 22, y - 18, 5, 36, 2.5, SKY, a_)
+                for g0, g1, gc in r["_glow"]:
+                    ga = win(t, g0 - 0.1, g1, 0.2, 0.3) * a_
+                    if ga > 0.01:
+                        gcol = GOLD if gc == "G" else SKY
+                        cv.rrect(PX0 + 14, y - ROWH / 2 + 3, PX1 - PX0 - 28, ROWH - 6, 12, gcol, (0.16 if gc == "G" else 0.24) * ga,
+                                 stroke=gcol if gc == "G" else None, lw=2.5, sa=0.9 * ga)
+                cv.rrect(PX0 + 22, y - 18, 5, 36, 2.5, GOLD if any(win(t, g0 - 0.1, g1, 0.2, 0.3) > 0.5 and gc == "G" for g0, g1, gc in r["_glow"]) else SKY, a_)
                 with LAY.role("row label"): cv.text(r["label"], PX0 + 40, y, LSZ, WHITE, a_, align="l", maxw=LABW - 60, minsz=36)
             for st in (STEPS if ANY_SROWS else []):
                 on = win(t, st["t0"], st["t1"], 0.3, 0.25) * pa
@@ -302,11 +330,14 @@ def run(S):
                     act = gold or (n <= 3 and t >= st["fillt"][c] - 0.15)
                     if gold: cv.rrect(x - cw / 2 + 6, PY0 + 12, cw - 12, PY1 - PY0 - 24, 22, GOLD, 0.12 * on, stroke=GOLD, lw=3, sa=0.9 * on)
                     elif act: cv.rrect(x - cw / 2 + 8, PY0 + 12, cw - 16, PY1 - PY0 - 24, 22, None, 0, stroke=SKY, lw=2.5, sa=0.7 * on)
-                    fl = CO[c].get("flags") or [CO[c]["flag"]]
-                    fs = min(54, (cw - 18) / (len(fl) * 1.32))
-                    for q, fcode in enumerate(fl): WG.flag(cv, fcode, x + (q - (len(fl) - 1) / 2) * fs * 1.32, HEAD_FLAG_Y, fs, on)
+                    fl = CO[c]["flags"] if CO[c].get("flags") is not None else [CO[c]["flag"]]
+                    if fl:
+                        fs = min(54, (cw - 18) / (len(fl) * 1.32))
+                        for q, fcode in enumerate(fl): WG.flag(cv, fcode, x + (q - (len(fl) - 1) / 2) * fs * 1.32, HEAD_FLAG_Y, fs, on)
+                    hy_ = HEAD_NAME_Y if fl else D.get("head_y", (HEAD_FLAG_Y + HEAD_NAME_Y) / 2)
+                    hc_ = GOLD if gold else (RCOL.get(CO[c].get("col"), CO[c].get("col")) or WHITE)
                     with LAY.role("column head"):
-                        if n <= 3: cv.text(CO[c]["name"], x, HEAD_NAME_Y, 38, GOLD if gold else WHITE, on, maxw=cw - 16, minsz=36)
+                        if n <= 3: cv.text(CO[c]["name"], x, hy_, D.get("head_sz", 38), hc_, on, maxw=cw - 16, minsz=36)
                         else: HO.mono(cv, CO[c].get("short", c), x, HEAD_NAME_Y, 36, GOLD if gold else WHITE, on, 2, maxw=cw - 12)
                     NRs = nrows(st)
                     if myst:
@@ -316,6 +347,7 @@ def run(S):
                         if t < tp: continue
                         y = ROW0 + j * ROWH; ca = on * seg(t, tp, tp + 0.12); s_ = WG.pop_s(t, tp)
                         raw_ = cellv(st, c, j); v, badge = cell(c, j, st)
+                        if isinstance(raw_, dict) and raw_.get("hide"): continue
                         if isinstance(raw_, dict) and raw_.get("txt"):
                             with LAY.role("cell"):
                                 sz_ = raw_.get("sz", CSZ) * (0.85 + 0.15 * min(1.0, s_))
@@ -334,6 +366,18 @@ def run(S):
                     if t >= st["fillt"][c] and SCORE_ON:
                         sc = score(st, c, t); ya = ROW0 + NR * ROWH - ROWH / 2 + 34
                         with LAY.role("score"): cv.text(f"{sc}/{NRs}", x, ya, 50, GOLD if gold else WHITE, on, maxw=cw - 10)
+        for sp in SPANS:
+            sa = pa * win(t, sp["t0"], sp["t1"], 0.12, 0.25)
+            if sa <= 0.01: continue
+            y = ROW0 + sp["row"] * ROWH; x0, x1 = PX0 + LABW + 6, PX1 - 18; cx_ = (x0 + x1) / 2; s_ = WG.pop_s(t, sp["t0"])
+            sz_ = sp.get("sz", CSZ) * (0.85 + 0.15 * min(1.0, s_))
+            pc = {"R": ("#7A2430", "#FF7B86"), "N": ("#3A4A66", None), "Y": ("#7A5A18", "#F2C14E"), "G": ("#5A4A12", GOLD)}.get(sp.get("pill"))
+            if pc:
+                bw = min(x1 - x0, cv.tw(sp["txt"], sz_) + 44)
+                cv.rrect(cx_ - bw / 2, y - ROWH / 2 + 5, bw, ROWH - 10, 12, pc[0], 0.95 * sa, stroke=pc[1], lw=2, sa=sa if pc[1] else 0)
+            with LAY.role("cell"):
+                cv.text(sp["txt"], cx_, y, sz_, RCOL.get(sp.get("col", "W"), sp.get("col", WHITE)), sa, maxw=x1 - x0 - 30, minsz=36,
+                        shadow=not pc)
         # ------------------------------------------------ fact chips
         for f in FACTS:
             fa = win(t, f["t0"] - 0.1, f["t1"], 0.3, 0.3)
@@ -378,6 +422,11 @@ def run(S):
                     cv.text(cd.get("q", q_), CX, 790, 58, WHITE, ca, maxw=800)
                     cv.text("Comment", CX, 880, 52, "#C9D6EA", ca, bold=False, maxw=800)
                     cv.text(kw_, CX, 1010, 130, YEL, ca, maxw=800)
+                elif cd["kind"] == "text":
+                    ls_ = cd.get("lines", []); hh_ = 120 + 86 * len(ls_)
+                    cv.rrect(PX0, 930 - hh_ / 2, PX1 - PX0, hh_, 36, "#06122B", 0.94 * ca, stroke=GOLD, lw=3, sa=0.9 * ca)
+                    with LAY.group():
+                        for k, l_ in enumerate(ls_): _rich(cv, l_, CX, 930 + (k - (len(ls_) - 1) / 2) * 86, cd.get("sz", 64), ca, hl=YEL, maxw=780)
                 else:
                     cv.rrect(PX0 + 40, 780, PX1 - PX0 - 80, 300, 36, "#06122B", 0.94 * ca, stroke=SKY, lw=3, sa=0.9 * ca)
                     cv.text("Like Israel facts?", CX, 860, 62, WHITE, ca, maxw=740)
@@ -439,6 +488,7 @@ def run(S):
             if st["fillt"][c] > st["t0"] + 0.05 or c == st.get("mystery") or STEPS.index(st) == 0:
                 ev += [(pop_t(st, c, j), "tick", -30) for j in range(nrows(st))]
         if st.get("hl"): ev.append((max(pop_t(st, st["hl"], j) for j in range(nrows(st))) + 0.1 if nrows(st) else st["fillt"][st["hl"]], "ding", -24))
+    ev += [(sp["t0"], "pop", -26) for sp in SPANS]
     ev += [(f["t0"], "pop", -26) for f in FACTS] + [(c["t0"], "pop", -26) for c in CARDS] + [(r["t"], "tick", -32) for r in ROWS]
     if os.environ.get("TPL_SNAPS"): return snaps(frame, work)
     aud = build_mix(S, T, work, ev)
