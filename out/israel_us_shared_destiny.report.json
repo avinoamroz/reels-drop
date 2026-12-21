@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "cine_timeline",
  "hook": "*5* Israel secrets|hiding in *America*",
- "duration": 60.07,
+ "duration": 61.03,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "outputs": {
   "mp4": "out/israel_us_shared_destiny.mp4",
@@ -70,7 +70,7 @@
   }
  ],
  "transcript": {
-  "score": 0.96,
+  "score": 0.954,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -80,11 +80,11 @@
    },
    {
     "line": "Number five. Yale's seal has two Hebrew words on it. Urim and Thummim.",
-    "score": 0.923,
+    "score": 0.846,
     "flag": "ok"
    },
    {
-    "line": "From the high priest's breastplate, in the book of Exodus. They're still there today.",
+    "line": "From the high priest's breastplate, in the book of Exodus. They are still there today.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -95,7 +95,7 @@
    },
    {
     "line": "Pharaoh, drowning in the Red Sea. Jefferson wanted the children of Israel in the wilderness.",
-    "score": 0.933,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -105,7 +105,7 @@
    },
    {
     "line": "Number three. Nineteen forty-eight. Israel is born.",
-    "score": 1.0,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -139,19 +139,14 @@
     "flag": "ok"
    }
   ],
-  "heard": "5 Israel's Secrets Hiding in America. The biggest one hangs on its most famous spell. 5. Yale's seal has two Hebrew words on it, Urim and Thummim. From the high priest's breastplate in the Book of Exodus, they're still there today. 4. Wilder. 1776. Franklin wanted Moses on America's seal, Vero, drowning in the Red Sea. Jefferson wanted the children of Israel in the wilderness. Congress picked an eagle, but Moses didn't go away. Number 3. 1948. Israel is born. 11 minutes later, President Truman recognizes it, the first leader in the world. Number 2 is inside Congress. 23 lawgivers circle the House chamber. 22 are carved in profile, and every one of them looks at one face, Moses. If you love Israeli facts, follow Noam Rose for more. Number 1. Philadelphia, 1753. Cast into this bell is a line from Leviticus. In 1835, the people fighting slavery read that line and named it the Liberty Bell. The lying, proclaimed liberty throughout all the land, unto all the inhabitants thereof.",
+  "heard": "5 Israel's Secrets Hiding in America The biggest one hangs on its most famous bell. 5. Yale's seal has two Hebrew words on it, yoreem and thummim. From the high priest's breastplate in the book of Exodus, they are still there today. 4. Wilder 1776 Franklin wanted Moses on America's seal, Pharaoh, drowning in the Red Sea. Jefferson wanted the children of Israel in the wilderness. Congress picked an eagle, but Moses didn't go away. 3. 1948 Israel is born Eleven minutes later, President Truman recognizes it, the first leader in the world. Number two is inside Congress. Twenty-three lawgivers circle the House chamber. Twenty-two are carved in profile, and every one of them looks at one face, Moses. If you love Israeli facts, follow Noam Rose for more. Number one. Philadelphia, 1753. Cast into this bell is a line from Leviticus. In 1835, the people fighting slavery read that line and named it the Liberty Bell. the line, proclaim liberty throughout all the land and to all the inhabitants thereof.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 4.25 to 4.50 s: text \"Philadelphia\" overlaps hook \"hook\"",
-   "OUTSIDE t 22.75 to 25.25 s: text \"Photo: US House of Representatives, public domain\" (box x 48 to 932, y 1175 to 1210) crosses the left edge 60, right edge 920, IG buttons",
-   "OUTSIDE t 32.75 to 38.00 s: text \"Photo: US House of Representatives, public domain\" (box x 48 to 932, y 1175 to 1210) crosses the left edge 60, right edge 920, IG buttons",
-   "OVERLAP t 45.50 to 50.25 s: text \"1753\" overlaps text \"Like Israel facts? Follow @noamroz__\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/israel_us_shared_destiny.layout.json",
   "igmask": "previews/israel_us_shared_destiny_igmask.jpg"
@@ -159,7 +154,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.0,
-  "true_peak": -2.0
+  "true_peak": -2.1
  },
  "photos": [
   {
@@ -188,7 +183,7 @@
   },
   {
    "file": "photos/usd_houseb2.jpg",
-   "credit": "US House of Representatives, public domain"
+   "credit": "US House, public domain"
   },
   {
    "file": "photos/hic_decl.jpg",
@@ -200,11 +195,11 @@
   },
   {
    "file": "photos/usd_houseb2.jpg",
-   "credit": "US House of Representatives, public domain"
+   "credit": "US House, public domain"
   },
   {
    "file": "photos/usd_moses3.jpg",
-   "credit": "Architect of the Capitol, public domain"
+   "credit": "Architect of the Capitol, PD"
   },
   {
    "file": "photos/usd_bell.jpg",
@@ -220,13 +215,11 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 302.3,
+ "render_s": 226.9,
  "pron_gate": {
-  "result": "fail",
-  "n": 37,
-  "failed": [
-   "They're (score 0.15 < 0.5)"
-  ],
+  "result": "pass",
+  "n": 36,
+  "failed": [],
   "unknown": [
    "an",
    "bell",
@@ -244,7 +237,6 @@
    "president",
    "red",
    "sea",
-   "they_re",
    "three",
    "thummim",
    "truman",
