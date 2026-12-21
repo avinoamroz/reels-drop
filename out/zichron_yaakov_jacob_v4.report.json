@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "cine_timeline",
  "hook": "Named after *Jacob.*|Which one?",
- "duration": 55.63,
+ "duration": 61.37,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -2.1
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/zichron_yaakov_jacob_v4.mp4",
@@ -71,7 +71,7 @@
   }
  ],
  "transcript": {
-  "score": 0.968,
+  "score": 0.963,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -110,8 +110,8 @@
     "flag": "ok"
    },
    {
-    "line": "In Haran, he works seven years to marry Rachel. And wakes up married to her sister, Leah.",
-    "score": 0.941,
+    "line": "In Haran, he works seven years to marry Rachel. And wakes up married to Leah, her sister.",
+    "score": 0.882,
     "flag": "ok"
    },
    {
@@ -155,7 +155,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "This town is named after Jacob, which one? Zeyron Yaakov. In 1883, Baron Edmund the Rothschild named it after his father James. His Hebrew name? Yaakov. But the first Jacob is the reason this whole country has its name. He's born holding his twin brothers heel. In Hebrew, Yaakov comes from heel. Later, he buys his brother Esau's birthright for a bowl of lentil stew. Then he runs north of Jerusalem at Bethel. He dreams of a ladder reaching heaven. In Heron, he works seven years to marry Rachel, and wakes up married to her sister Leah. so he works seven more. Heading home at the Jabbok River, he wrestles a stranger all night at dawn a new name. Thy name shall be called no more Jacob, but Israel. His 12 sons become the 12 tribes, the children of Israel. So Israel is Jacob's name, and the children of Israel are literally his children. And this town is growing, and right now there's a raffle. Win an agricultural plot of 250 square metros here. Comment Jacob and I'll send you the details.",
+  "heard": "This town is named after Jacob. Which one? Zihron Yaakov. In 1883, Baron Edmund the Rothschild named it after his father, James. His Hebrew name? Yaakov. But the first Jacob is the reason this whole country has its name. He's born holding his twin brothers heel. In Hebrew, Yaakov comes from heel. Later, he buys his brother Esau's birthright for a bowl of lentil stew. Then he runs. North of Jerusalem, at Bethel, he dreams of a ladder reaching heaven. In Heron, he works seven years to marry Rachel, and wakes up Mary to Leah, her sister. So he works seven more. Heading home at the Jabbok River, he wrestles a stranger all night at dawn, a new name. Thy name shall be called No More Jacob, but Israel. His twelve sons become the twelve tribes, the children of Israel. So Israel is Jacob's name, and the children of Israel are, literally, his children. And this town is growing. And right now, there's a raffle. Win an agricultural plot of 250 square meters here. Comment Jacob, and I'll send you the details.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -170,7 +170,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.0,
-  "true_peak": -2.1
+  "true_peak": -1.9
  },
  "photos": [
   {
@@ -209,14 +209,11 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 218.1,
+ "render_s": 230.0,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 30,
-  "failed": [
-   "Bethel (score 0.32 < 0.6)",
-   "Leah (score 0.40 < 0.6; missing /l/)"
-  ],
+  "failed": [],
   "unknown": [
    "an",
    "baron",
