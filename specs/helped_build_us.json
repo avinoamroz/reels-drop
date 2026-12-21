@@ -1,0 +1,376 @@
+{
+ "id": "helped_build_us",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "Who wrote Washington's|*1790* line?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.07,
+  "maxpause": 0.14
+ },
+ "subs_replace": {
+  "seventeen ninety": "1790",
+  "seventeen eighty-one": "1781",
+  "eighteen eighty-three": "1883",
+  "nineteen oh three": "1903",
+  "eighteen seventy-three": "1873",
+  "two hundred thousand dollars": "$200,000",
+  "I.B.M. P.C.": "IBM PC",
+  "I.B.M.": "IBM",
+  "P.C.?": "PC?"
+ },
+ "lines": [
+  {
+   "say": "Who wrote Washington's seventeen ninety line on freedom? Not Washington.",
+   "gap": 0.1
+  },
+  {
+   "say": "To find out who, start with the war that made America.",
+   "screen": "*1781:* paying for a revolution"
+  },
+  {
+   "say": "Haym Salomon, a Jewish immigrant from Poland, became a broker for the Revolution's Office of Finance.",
+   "screen": "Haym Salomon: *broker* to the Office of Finance"
+  },
+  {
+   "say": "He sold about two hundred thousand dollars in war bills. But the next one, you've read a thousand times.",
+   "screen": "Haym Salomon: *broker* to the Office of Finance"
+  },
+  {
+   "say": "Give me your tired, your poor. Written by Emma Lazarus, a Jewish poet from New York, in eighteen eighty-three.",
+   "screen": "Emma Lazarus, *1883*"
+  },
+  {
+   "say": "In nineteen oh three, her words went onto a plaque inside the Statue of Liberty.",
+   "screen": "*1903:* on the Statue of Liberty"
+  },
+  {
+   "say": "And what does America wear every day? Blue jeans.",
+   "screen": "America's *uniform?*"
+  },
+  {
+   "say": "Patented in eighteen seventy-three by two Jewish immigrants, Levi Strauss and Jacob Davis.",
+   "screen": "Patent *139,121*, 20 May 1873"
+  },
+  {
+   "say": "Now, Israel itself. The chip inside the first I.B.M. P.C.? Reworked in Haifa.",
+   "screen": "First IBM PC chip: *reworked in Haifa*"
+  },
+  {
+   "say": "And Waze, the app Google bought for about a billion dollars? Built in Israel.",
+   "screen": "Waze: *built in Israel*"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, back to seventeen ninety. Washington writes to a synagogue in Newport.",
+   "screen": "*1790:* Newport, Rhode Island"
+  },
+  {
+   "say": "A government which gives to bigotry no sanction, to persecution no assistance."
+  },
+  {
+   "say": "But one day earlier, the synagogue's own letter used those words. Its warden, Moses Seixas, wrote them first."
+  },
+  {
+   "say": "Washington quoted him.",
+   "screen": "Washington *quoted him.*"
+  }
+ ],
+ "data": {
+  "cut": 0.25,
+  "hook_y": 900,
+  "title_y": 300,
+  "photos": [
+   {
+    "file": "templates/photos/helped_build_us/wash.jpg",
+    "at": 0.0,
+    "credit": "George Washington, Gilbert Stuart, public domain",
+    "kb": [
+     0.5,
+     0.3,
+     1.0,
+     0.5,
+     0.28,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/indep.jpg",
+    "at": "L1",
+    "credit": "Independence Hall: Mys 721tx, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/salomon.jpg",
+    "at": "L2",
+    "credit": "Haym Salomon: National Archives, public domain",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.38,
+     1.12
+    ],
+    "gray": true
+   },
+   {
+    "file": "templates/photos/helped_build_us/liberty.jpg",
+    "at": "L3:But",
+    "credit": "Statue of Liberty: William Warby, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.52,
+     0.3,
+     1.25
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/plaque.jpg",
+    "at": "L4:Written",
+    "credit": "The New Colossus plaque: NPS, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.08
+    ],
+    "fit": "contain"
+   },
+   {
+    "file": "templates/photos/helped_build_us/liberty.jpg",
+    "at": "L5:inside",
+    "credit": "Statue of Liberty: William Warby, CC BY 2.0",
+    "kb": [
+     0.52,
+     0.4,
+     1.3,
+     0.52,
+     0.45,
+     1.1
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/jeans.jpg",
+    "at": "L6",
+    "credit": "Levi Strauss & Co. advertisement, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.4,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/ibmpc.jpg",
+    "at": "L8",
+    "credit": "IBM PC 5150: Wikimedia Commons, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.06
+    ],
+    "fit": "contain"
+   },
+   {
+    "file": "templates/photos/helped_build_us/intel.jpg",
+    "at": "L8:Reworked",
+    "credit": "Intel, Haifa: xiquinhosilva, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/waze.jpg",
+    "at": "L9",
+    "credit": "Shixart1985, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/touro.jpg",
+    "at": "L11",
+    "credit": "Touro Synagogue: Swampyank, CC BY-SA 3.0",
+    "kb": [
+     0.6,
+     0.5,
+     1.0,
+     0.62,
+     0.5,
+     1.15
+    ]
+   },
+   {
+    "file": "templates/photos/helped_build_us/touro2.jpg",
+    "at": "L13",
+    "credit": "Touro Synagogue: dbking, CC BY 2.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "dim": 0.45
+   },
+   {
+    "file": "templates/photos/helped_build_us/wash.jpg",
+    "at": "L14",
+    "credit": "George Washington, Gilbert Stuart, public domain",
+    "kb": [
+     0.5,
+     0.28,
+     1.15,
+     0.5,
+     0.3,
+     1.0
+    ]
+   }
+  ],
+  "big": [
+   {
+    "at": "L3:two",
+    "until": "L3:But",
+    "value": 200000,
+    "from": 0,
+    "prefix": "$",
+    "sub": "war bills sold, 1781 to 1782",
+    "y": 1000
+   }
+  ],
+  "quote": [
+   {
+    "at": "L4",
+    "until": "L4:Written",
+    "text": "Give me your *tired,* your *poor*",
+    "who": "Emma Lazarus, The New Colossus, 1883",
+    "y": 900
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "text": "to bigotry *no sanction,* to persecution *no assistance*",
+    "who": "George Washington, 18 August 1790",
+    "y": 900
+   },
+   {
+    "at": "L13:Its",
+    "until": "L14",
+    "text": "to bigotry gives *no sanction,* to persecution *no assistance*",
+    "who": "Moses Seixas, 17 August 1790",
+    "y": 900
+   }
+  ],
+  "stamp": [
+   {
+    "at": "L7:Patented",
+    "until": "L8-0.1",
+    "text": "PATENT 1873",
+    "color": "yellow",
+    "y": 1050,
+    "angle": -6
+   },
+   {
+    "at": "L13:first",
+    "until": "END-0.6",
+    "text": "1 DAY EARLIER",
+    "color": "red",
+    "y": 1180,
+    "angle": 5
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Journal of the American Revolution",
+   "year": 2013,
+   "at": "L1",
+   "until": "L4"
+  },
+  {
+   "label": "National Park Service, The New Colossus",
+   "year": 1883,
+   "at": "L4",
+   "until": "L6"
+  },
+  {
+   "label": "Levi Strauss & Co., US patent 139,121",
+   "year": 1873,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "IEEE Spectrum, Chip Hall of Fame",
+   "year": 2017,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "Times of Israel",
+   "year": 2013,
+   "at": "L9",
+   "until": "L10"
+  },
+  {
+   "label": "Founders Online, National Archives",
+   "year": 1790,
+   "at": "L11"
+  }
+ ],
+ "caption_en": "Send this to the next person who asks what Israel and the Jews ever gave America.\n\nWho wrote George Washington's most quoted line on religious freedom? \"A government which gives to bigotry no sanction, to persecution no assistance\" (Washington to the Hebrew Congregation in Newport, 18 August 1790). One day earlier, the congregation's own address to him, written by its warden Moses Seixas, praised \"a Government, which to bigotry gives no sanction, to persecution no assistance.\" Washington quoted him.\n\nOn the way:\n1. Haym Salomon, a Jewish immigrant from Poland, was a broker for Robert Morris's Office of Finance and sold about $200,000 in bills of exchange in 1781 to 1782 (Journal of the American Revolution). The story that he lent millions to Congress is a myth.\n2. \"Give me your tired, your poor\": Emma Lazarus, The New Colossus, 1883. The plaque went into the Statue of Liberty's pedestal in 1903 (National Park Service).\n3. Blue jeans: US patent 139,121, 20 May 1873, to Levi Strauss and Jacob Davis, two Jewish immigrants (Levi Strauss & Co.).\n\nFollow @noamroz__ for the facts behind the headlines 🤍\n\n4. The Intel 8088 in the first IBM PC was reworked in Haifa, where engineers Rafi Retter and Dany Star gave it an 8 bit bus (IEEE Spectrum, Chip Hall of Fame).\n5. Waze, built in Israel, was bought by Google in 2013 for about $1 billion (Times of Israel).\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל מה ישראל והיהודים נתנו לאמריקה.\n\nמי כתב את המשפט המפורסם של ג'ורג' וושינגטון על חופש הדת? \"ממשלה שלא נותנת לקנאות שום היתר, ולרדיפה שום סיוע\" (1790). יום קודם, המכתב של בית הכנסת בניופורט, שכתב משה סיישס, השתמש באותן מילים. וושינגטון ציטט אותו. בדרך: חיים סלומון, מתווך של משרד האוצר של המהפכה; אמה לזרוס, \"תנו לי את העייפים, את העניים\" על פסל החירות; הג'ינס של ליוויי שטראוס וג'ייקוב דייוויס (1873); השבב של מחשב ה-IBM הראשון שעובד מחדש בחיפה; ו-Waze הישראלית.\n\nSources: Founders Online, National Archives (Washington to the Hebrew Congregation in Newport, 18 Aug 1790, and Moses Seixas's address, 17 Aug 1790). Journal of the American Revolution, \"Financial Hero?\" (2013). National Park Service, The New Colossus. Levi Strauss & Co., patent 139,121 (1873). IEEE Spectrum, Chip Hall of Fame: Intel 8088. Times of Israel (Waze, 2013).\nPhotos, Wikimedia Commons: Gilbert Stuart, public domain; Independence Hall, Mys 721tx, CC BY-SA 3.0; Haym Salomon bust, National Archives, public domain; Statue of Liberty, William Warby, CC BY 2.0; New Colossus plaque, NPS, public domain; Levi Strauss & Co. ad, public domain; IBM PC 5150, CC BY-SA 3.0; Intel Haifa, xiquinhosilva, CC BY 2.0; Shixart1985, CC BY 2.0; Touro Synagogue, Swampyank, CC BY-SA 3.0, and dbking, CC BY 2.0.",
+ "hashtags": [
+  "#Israel",
+  "#America",
+  "#History"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/helped_build_us/wash.jpg",
+  "focus": [
+   0.5,
+   0.3
+  ],
+  "line1": "Who wrote Washington's",
+  "line2": "1790 LINE?",
+  "sub": "SALOMON · LAZARUS · LEVI'S · HAIFA · WAZE",
+  "t": 1.0,
+  "credit": "George Washington, Gilbert Stuart, public domain"
+ }
+}
