@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "photo_story",
  "hook": "Who wrote Washington's|*1790* line?",
- "duration": 63.47,
+ "duration": 64.13,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/helped_build_us.mp4",
@@ -64,7 +64,7 @@
   }
  ],
  "transcript": {
-  "score": 0.952,
+  "score": 0.984,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -108,9 +108,9 @@
     "flag": "ok"
    },
    {
-    "line": "Now, Israel itself. The chip inside the first I.B.M. P.C.? Reworked in Haifa.",
-    "score": 0.688,
-    "flag": "MISS"
+    "line": "Now, Israel itself. The chip in IBM's first personal computer? Reworked in Haifa.",
+    "score": 1.0,
+    "flag": "ok"
    },
    {
     "line": "And Waze, the app Google bought for about a billion dollars? Built in Israel.",
@@ -129,7 +129,7 @@
    },
    {
     "line": "But one day earlier, the synagogue's own letter used those words. Its warden, Moses Seixas, wrote them first.",
-    "score": 0.889,
+    "score": 0.944,
     "flag": "ok"
    },
    {
@@ -138,25 +138,22 @@
     "flag": "ok"
    }
   ],
-  "heard": "Who wrote Washington's 1790 line on freedom, not Washington? To find out who, start with the war that made America. Haim Salomon, a Jewish immigrant from Poland, became a broker for the revolution's office of finance. He sold about $200,000 in war bills, but the next one you've read a thousand times. Give me your tired, your poor. Written by Emma Lazarus, a Jewish poet from New York in 1883. In 1903, her words went onto a plaque inside the Statue of Liberty. And what does America wear every day? Blue jeans. patented in 1873 by two Jewish immigrants, Levi Strauss and Jacob Davis. Now Israel itself, the chip inside the first IBM PC, reworked in Haifa. And Waze, the app Google bought for about a billion dollars, built in Israel. If you love Israeli facts, follow Noam Rose for more. So back to 1790, Washington writes to a synagogue in Newport, a government which gives to bigotry no sanction, to persecution no assistance. But one day earlier, a synagogue's own letter used those words. Its warden Moses Satius wrote them first. Washington quoted him.",
+  "heard": "Who wrote Washington's 1790 line on freedom, not Washington? To find out who, start with the war that made America. Haim Salomon, a Jewish immigrant from Poland, became a broker for the revolution's office of finance. He sold about $200,000 in war bills. But the next one, you've read a thousand times. Give me your tired, your poor. Written by Emma Lazarus, a Jewish poet from New York in 1883. In 1903, her words went onto a plaque inside the Statue of Liberty. And what does America wear every day? Blue jeans, patented in 1873 by two Jewish immigrants, Levi Strauss and Jacob Davis. Now, Israel itself. The chip in IBM's first personal computer, reworked in Haifa. And Waze, the app Google bought for about a billion dollars, built in Israel. If you love Israeli facts, follow Noam Rose for more. So back to 1790, Washington writes to a synagogue in Newport, a government which gives to bigotry, no sanction, to persecution, no assistance. But one day earlier, the synagogue's own letter used those words. Its warden, Moses Satius, wrote them first. Washington quoted him.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 61.00 to 61.50 s: photo credit \"Photo: Touro Synagogue: dbking, CC BY 2.0\" overlaps stamp \"1 DAY EARLIER\"",
-   "OVERLAP t 62.00 to 62.50 s: photo credit \"Photo: George Washington, Gilbert Stuart, public domain\" overlaps stamp \"1 DAY EARLIER\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/helped_build_us.layout.json",
   "igmask": "previews/helped_build_us_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "photos": [
   {
@@ -213,10 +210,10 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 152.5,
+ "render_s": 158.4,
  "pron_gate": {
   "result": "pass",
-  "n": 38,
+  "n": 37,
   "failed": [],
   "unknown": [
    "davis",
@@ -224,7 +221,7 @@
    "finance",
    "google",
    "haifa",
-   "i_b_m",
+   "ibm",
    "jacob",
    "lazarus",
    "levi",
@@ -235,7 +232,6 @@
    "newport",
    "office",
    "one",
-   "p_c",
    "poland",
    "revolution",
    "salomon",
