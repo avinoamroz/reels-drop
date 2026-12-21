@@ -2,95 +2,486 @@
  "id": "israel_germany_story",
  "account": "noamroz__",
  "template": "cine_timeline",
- "hook": "*80* years later:|Israel shields *Germany.*",
- "music": {"bed": "doc_piano", "lufs": -16, "bed_lufs": -26, "duck_db": 14},
- "voice": {"tempo": 1.04, "gap": 0.08, "maxpause": 0.15, "lead": 0.0},
+ "hook": "*80* years later:|Israel guards|*Germany*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.04,
+  "gap": 0.08,
+  "maxpause": 0.15,
+  "lead": 0.0
+ },
  "subs_replace": {
-  "Eighty": "80", "eighty": "80", "Nineteen forty-five": "1945", "nineteen fifty-two": "1952",
-  "Nineteen sixty": "1960", "nineteen sixty-five": "1965", "twenty twenty-three": "2023", "twenty twenty-five": "2025",
-  "sixty-one": "61", "fifty": "50", "thirteen": "13", "six million": "6 million", "three billion": "3 billion"
+  "Eighty": "80",
+  "eighty": "80",
+  "Nineteen forty-five": "1945",
+  "nineteen fifty-two": "1952",
+  "Nineteen sixty": "1960",
+  "nineteen sixty-five": "1965",
+  "twenty twenty-three": "2023",
+  "twenty twenty-five": "2025",
+  "sixty-one": "61",
+  "fifty": "50",
+  "thirteen": "13",
+  "six million": "6 million",
+  "three billion": "3 billion"
  },
  "lines": [
-  {"say": "Eighty years after the Holocaust, an Israeli shield protects Germany. How did we get here?"},
-  {"say": "Israel and Germany. Nineteen forty-five: Nazi Germany has murdered six million Jews."},
-  {"say": "Seven years later, Germany offers to pay. And Israel almost says no."},
-  {"say": "Crowds riot outside the Knesset. The vote: sixty-one to fifty."},
-  {"say": "September nineteen fifty-two, in Luxembourg: three billion marks, signed by Adenauer and Sharett."},
-  {"say": "But money is not friendship. No embassies, for thirteen more years."},
-  {"say": "Nineteen sixty: Ben-Gurion and Adenauer finally meet, in New York."},
-  {"say": "May nineteen sixty-five: ambassadors, at last."},
-  {"say": "Now the twist. In twenty twenty-three, Germany needs a shield against ballistic missiles."},
-  {"say": "It buys Arrow 3, from Israel. Israel's biggest defence export ever."},
-  {"say": "December twenty twenty-five, near Berlin: Arrow 3 goes live."},
-  {"say": "Israel's ambassador, Ron Prosor, put it this way: my family, who fled Germany on the eve of the Holocaust, could never have foreseen this.", "screen": "\"Could never have *foreseen this*\""},
-  {"follow": true},
-  {"say": "From the darkest chapter, to a shield for Germany, in eighty years.", "gap": 0.05}
+  {
+   "say": "Eighty years after the Holocaust, an Israeli shield protects Germany. How did we get here?"
+  },
+  {
+   "say": "Israel and Germany. Nineteen forty-five: Nazi Germany has murdered six million Jews."
+  },
+  {
+   "say": "Seven years later, Germany offers to pay. And Israel almost says no."
+  },
+  {
+   "say": "Crowds riot outside the Knesset. The vote: sixty-one to fifty."
+  },
+  {
+   "say": "September nineteen fifty-two, in Luxembourg: three billion marks, signed by Adenauer and Sharett."
+  },
+  {
+   "say": "But money is not friendship. No embassies, for thirteen more years."
+  },
+  {
+   "say": "Nineteen sixty: Ben-Gurion and Adenauer finally meet, in New York."
+  },
+  {
+   "say": "May nineteen sixty-five: ambassadors, at last."
+  },
+  {
+   "say": "Now the twist. In twenty twenty-three, Germany needs a shield against ballistic missiles."
+  },
+  {
+   "say": "It buys Arrow 3, from Israel. Israel's biggest defence export ever."
+  },
+  {
+   "say": "December twenty twenty-five, near Berlin: Arrow 3 goes live."
+  },
+  {
+   "say": "Israel's ambassador, Ron Prosor, put it this way: my family, who fled Germany on the eve of the Holocaust, could never have foreseen this.",
+   "screen": "\"Could never have *foreseen this*\" Ron Prosor"
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "From the darkest chapter, to a shield for Germany, in eighty years.",
+   "gap": 0.05
+  }
  ],
  "data": {
-  "span": [1945, 2025],
-  "span_labels": ["1945", "2025"],
-  "year_xy": [70, 372],
+  "span": [
+   1945,
+   2025
+  ],
+  "span_labels": [
+   "1945",
+   "2025"
+  ],
+  "year_xy": [
+   70,
+   372
+  ],
   "subs_y": 1405,
   "subs_size": 104,
   "scrub_y": 1252,
   "label_min_k": 20,
-  "tail": 0.35,
+  "tail": 0.5,
   "years": [
-   {"at": 0, "year": 2025},
-   {"at": "L1:nineteen", "year": 1945},
-   {"at": "L2:seven", "year": 1952},
-   {"at": "L6", "year": 1960},
-   {"at": "L7", "year": 1965},
-   {"at": "L8:twenty", "year": 2023},
-   {"at": "L10", "year": 2025}
+   {
+    "at": 0,
+    "year": 2025
+   },
+   {
+    "at": "L1:nineteen",
+    "year": 1945
+   },
+   {
+    "at": "L2:seven",
+    "year": 1952
+   },
+   {
+    "at": "L6",
+    "year": 1960
+   },
+   {
+    "at": "L7",
+    "year": 1965
+   },
+   {
+    "at": "L8:twenty",
+    "year": 2023
+   },
+   {
+    "at": "L10",
+    "year": 2025
+   }
   ],
   "states": [
-   {"at": 0, "fills": {"DEU": "sky", "isr49": "blue"}},
-   {"at": "L1:nineteen", "fills": {"DEU": "grey"}, "fade": 0.6},
-   {"at": "L7:ambassadors", "fills": {"DEU": "blue3"}, "fade": 0.8},
-   {"at": "L10", "fills": {"DEU": "sky"}, "fade": 0.8}
+   {
+    "at": 0,
+    "fills": {
+     "DEU": "sky",
+     "isr49": "blue"
+    }
+   },
+   {
+    "at": "L1:nineteen",
+    "fills": {
+     "DEU": "grey"
+    },
+    "fade": 0.6
+   },
+   {
+    "at": "L7:ambassadors",
+    "fills": {
+     "DEU": "blue3"
+    },
+    "fade": 0.8
+   },
+   {
+    "at": "L10",
+    "fills": {
+     "DEU": "sky"
+    },
+    "fade": 0.8
+   }
   ],
   "labels": [
-   {"text": "GERMANY", "lon": 10.4, "lat": 51.0},
-   {"text": "ISRAEL", "lon": 31.2, "lat": 31.6, "size": 36},
-   {"text": "FRANCE", "lon": 2.4, "lat": 46.6, "size": 36},
-   {"text": "POLAND", "lon": 19.3, "lat": 52.1, "size": 36}
+   {
+    "text": "GERMANY",
+    "lon": 10.4,
+    "lat": 51.0
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.3,
+    "lat": 52.1,
+    "size": 36
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 31.0,
+    "lat": 31.4,
+    "size": 36
+   }
   ],
   "marks": [
-   {"at": "L3", "until": "L4", "lon": 35.2, "lat": 31.78, "text": "Knesset", "side": "l"},
-   {"at": "L4", "until": "L5", "lon": 6.13, "lat": 49.61, "text": "Luxembourg", "side": "l"},
-   {"at": "L6", "until": "L7", "lon": -73.97, "lat": 40.76, "text": "New York", "side": "r"},
-   {"at": "L7", "until": "L8", "lon": 7.1, "lat": 50.73, "text": "Bonn", "side": "l"},
-   {"at": "L7", "until": "L8", "lon": 34.78, "lat": 32.08, "text": "Tel Aviv", "side": "l"},
-   {"at": "L10", "until": "L11", "lon": 13.14, "lat": 51.77, "text": "Holzdorf", "side": "r"}
+   {
+    "at": "L3",
+    "until": "L4",
+    "lon": 35.2,
+    "lat": 31.78,
+    "text": "Knesset",
+    "side": "l"
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "lon": 6.13,
+    "lat": 49.61,
+    "text": "Luxembourg",
+    "side": "l"
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "lon": -73.97,
+    "lat": 40.76,
+    "text": "New York",
+    "side": "r"
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "lon": 7.1,
+    "lat": 50.73,
+    "text": "Bonn",
+    "side": "l"
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "lon": 34.78,
+    "lat": 32.08,
+    "text": "Tel Aviv",
+    "side": "r"
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "lon": 13.14,
+    "lat": 51.77,
+    "text": "Holzdorf",
+    "side": "r"
+   }
   ],
   "beats": [
-   {"kind": "map", "cam0": [23.0, 40.0, 34], "cam1": [21.0, 41.5, 44]},
-   {"at": "L1:six", "kind": "photo", "file": "photos/ig_yadvashem.jpg", "credit": "Yad Vashem Hall of Names: David Shankbone, CC BY-SA 3.0", "kb": [0.5, 0.5, 1.0, 0.5, 0.45, 1.15], "dim": 0.25},
-   {"at": "L2", "kind": "map", "cam0": [21.0, 41.5, 40], "cam1": [21.0, 41.5, 46]},
-   {"at": "L3", "kind": "photo", "file": "photos/ig_begin52.jpg", "credit": "Protest against the reparations, Tel Aviv, 1952: Hans Pinn, public domain", "kb": [0.45, 0.5, 1.0, 0.5, 0.45, 1.15], "gray": true},
-   {"at": "L4", "kind": "map", "cam0": [8.0, 50.2, 170], "cam1": [6.8, 49.9, 230]},
-   {"at": "L5", "kind": "map", "cam0": [21.0, 41.5, 46], "cam1": [21.0, 41.5, 40]},
-   {"at": "L6", "kind": "map", "cam0": [-25.0, 44.0, 15], "cam1": [-35.0, 43.0, 19]},
-   {"at": "L7", "kind": "map", "cam0": [21.0, 41.5, 40], "cam1": [21.0, 41.5, 46]},
-   {"at": "L8", "kind": "map", "cam0": [11.0, 51.0, 85], "cam1": [11.5, 51.3, 110]},
-   {"at": "L9", "kind": "photo", "file": "photos/isl_arrow.jpg", "credit": "Arrow 3 test launch: US Missile Defense Agency, public domain", "kb": [0.55, 0.6, 1.0, 0.55, 0.55, 1.2]},
-   {"at": "L10", "kind": "map", "cam0": [12.8, 51.6, 200], "cam1": [13.1, 51.75, 260]},
-   {"at": "L11", "kind": "photo", "file": "photos/ig_brandenburg.jpg", "credit": "Brandenburg Gate, Berlin: Aleph, CC BY-SA 2.5", "kb": [0.5, 0.4, 1.0, 0.5, 0.38, 1.15], "dim": 0.3},
-   {"at": "L12", "kind": "map", "cam0": [21.0, 41.5, 46], "cam1": [23.0, 40.0, 34]},
-   {"at": "L13", "kind": "map", "cam0": [23.0, 40.0, 34], "cam1": [23.0, 40.0, 34]}
-  ]
+   {
+    "kind": "map",
+    "cam0": [
+     25.0,
+     39.5,
+     28
+    ],
+    "cam1": [
+     24.0,
+     40.0,
+     33
+    ]
+   },
+   {
+    "at": "L1:six",
+    "kind": "photo",
+    "file": "photos/ig_yadvashem.jpg",
+    "credit": "Yad Vashem: D. Shankbone, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ],
+    "dim": 0.25
+   },
+   {
+    "at": "L2",
+    "kind": "map",
+    "cam0": [
+     24.0,
+     40.0,
+     28
+    ],
+    "cam1": [
+     23.5,
+     40.2,
+     31
+    ]
+   },
+   {
+    "at": "L3",
+    "kind": "photo",
+    "file": "photos/ig_begin52.jpg",
+    "credit": "Tel Aviv, 1952: Hans Pinn, PD",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ],
+    "gray": true
+   },
+   {
+    "at": "L4",
+    "kind": "map",
+    "cam0": [
+     8.5,
+     50.3,
+     120
+    ],
+    "cam1": [
+     7.5,
+     50.0,
+     150
+    ]
+   },
+   {
+    "at": "L5",
+    "kind": "map",
+    "cam0": [
+     24.0,
+     40.0,
+     28
+    ],
+    "cam1": [
+     23.5,
+     40.2,
+     31
+    ]
+   },
+   {
+    "at": "L6",
+    "kind": "map",
+    "cam0": [
+     -25.0,
+     44.0,
+     15
+    ],
+    "cam1": [
+     -35.0,
+     43.0,
+     19
+    ]
+   },
+   {
+    "at": "L7",
+    "kind": "map",
+    "cam0": [
+     24.0,
+     40.0,
+     28
+    ],
+    "cam1": [
+     23.5,
+     40.2,
+     31
+    ]
+   },
+   {
+    "at": "L8",
+    "kind": "map",
+    "cam0": [
+     11.0,
+     51.0,
+     60
+    ],
+    "cam1": [
+     11.5,
+     51.2,
+     72
+    ]
+   },
+   {
+    "at": "L9",
+    "kind": "photo",
+    "file": "photos/isl_arrow.jpg",
+    "credit": "Arrow 3: US MDA, PD",
+    "kb": [
+     0.55,
+     0.6,
+     1.0,
+     0.55,
+     0.55,
+     1.2
+    ]
+   },
+   {
+    "at": "L10",
+    "kind": "map",
+    "cam0": [
+     12.0,
+     51.4,
+     75
+    ],
+    "cam1": [
+     12.8,
+     51.6,
+     92
+    ]
+   },
+   {
+    "at": "L11",
+    "kind": "photo",
+    "file": "photos/ig_brandenburg.jpg",
+    "credit": "Berlin: Aleph, CC BY-SA 2.5",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.38,
+     1.15
+    ],
+    "dim": 0.3
+   },
+   {
+    "at": "L12",
+    "kind": "map",
+    "cam0": [
+     23.5,
+     40.2,
+     31
+    ],
+    "cam1": [
+     25.0,
+     39.5,
+     28
+    ]
+   },
+   {
+    "at": "L13",
+    "kind": "map",
+    "cam0": [
+     25.0,
+     39.5,
+     28
+    ],
+    "cam1": [
+     24.0,
+     40.0,
+     33
+    ]
+   }
+  ],
+  "safe": true,
+  "credit_y": 1190,
+  "hook_y": 860
  },
  "sources": [
-  {"label": "Yad Vashem", "year": 1945, "at": "L1", "until": "L2"},
-  {"label": "Knesset vote, 9 January", "year": 1952, "at": "L2", "until": "L4"},
-  {"label": "Luxembourg Agreement, UN Treaty Series", "year": 1952, "at": "L4", "until": "L5"},
-  {"label": "German Federal Government; KAS", "year": 1965, "at": "L6", "until": "L8"},
-  {"label": "Israel Ministry of Defense", "year": 2023, "at": "L8", "until": "L10"},
-  {"label": "Israel MoD; Breaking Defense, 3 Dec", "year": 2025, "at": "L10", "until": "L12"}
+  {
+   "label": "Yad Vashem",
+   "year": 1945,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Knesset, 9 Jan",
+   "year": 1952,
+   "at": "L2",
+   "until": "L4"
+  },
+  {
+   "label": "Luxembourg Agreement",
+   "year": 1952,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "KAS; German government",
+   "year": 1965,
+   "at": "L6",
+   "until": "L8"
+  },
+  {
+   "label": "Israel MoD",
+   "year": 2023,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "Israel MoD, 3 Dec",
+   "year": 2025,
+   "at": "L10",
+   "until": "L11"
+  }
  ],
- "caption_en": "80 years after the Holocaust, an Israeli shield protects Germany. 🇮🇱🇩🇪\n\nIsrael and Germany, from the worst to partners:\n\n1. 1945: Nazi Germany has murdered six million Jews.\n2. 1952: West Germany offers reparations. Israel almost says no: crowds riot outside the Knesset, and the vote passes 61 to 50.\n3. 10 September 1952, Luxembourg: Konrad Adenauer and Moshe Sharett sign the agreement, 3 billion marks for Israel.\n4. 1960: Ben-Gurion and Adenauer meet for the first time, in New York. May 1965: full diplomatic relations.\n5. 2023: Germany buys Israel's Arrow 3 missile defence, Israel's biggest defence export ever.\n6. 3 December 2025, near Berlin: Arrow 3 goes live to protect Germany.\n\n\"My family, who fled Germany on the eve of the Holocaust, could never have foreseen this.\" Ron Prosor, Israel's ambassador to Germany, 2025.\n\nFollow @noamroz__ for the story of Israel and the world.\nSend this to a friend in Germany, and follow @noamroz__ 🤍\n\nSources: Yad Vashem; Knesset vote of 9 January 1952; Reparations (Luxembourg) Agreement, 10 Sept 1952, UN Treaty Series; Konrad Adenauer Foundation (Waldorf Astoria meeting, 14 March 1960); German Federal Government (diplomatic relations, 12 May 1965); Israel Ministry of Defense (Arrow 3 handover, 3 Dec 2025); Breaking Defense, 3 Dec 2025.\nPhotos (Wikimedia Commons): David Shankbone (CC BY-SA 3.0); Hans Pinn (public domain); US Missile Defense Agency (public domain); Aleph (CC BY-SA 2.5). Map: Natural Earth. AI voice.",
+ "caption_en": "80 years after the Holocaust, an Israeli shield guards Germany. 🇮🇱🇩🇪\n\nIsrael and Germany, from the worst to partners:\n\n1. 1945: Nazi Germany has murdered six million Jews.\n2. 1952: West Germany offers reparations. Israel almost says no: crowds riot outside the Knesset, and the vote passes 61 to 50.\n3. 10 September 1952, Luxembourg: Konrad Adenauer and Moshe Sharett sign the agreement, 3 billion marks for Israel.\n4. 1960: Ben-Gurion and Adenauer meet for the first time, in New York. May 1965: full diplomatic relations.\n5. 2023: Germany buys Israel's Arrow 3 missile defence, Israel's biggest defence export ever.\n6. 3 December 2025, near Berlin: Arrow 3 goes live to protect Germany.\n\n\"My family, who fled Germany on the eve of the Holocaust, could never have foreseen this.\" Ron Prosor, Israel's ambassador to Germany, 2025.\n\nFollow @noamroz__ for the story of Israel and the world.\nSend this to a friend in Germany, and follow @noamroz__ 🤍\n\nSources: Yad Vashem; Knesset vote of 9 January 1952; Reparations (Luxembourg) Agreement, 10 Sept 1952, UN Treaty Series; Konrad Adenauer Foundation (Waldorf Astoria meeting, 14 March 1960); German Federal Government (diplomatic relations, 12 May 1965); Israel Ministry of Defense (Arrow 3 handover, 3 Dec 2025); Breaking Defense, 3 Dec 2025.\nPhotos (Wikimedia Commons): David Shankbone (CC BY-SA 3.0); Hans Pinn (public domain); US Missile Defense Agency (public domain); Aleph (CC BY-SA 2.5). Map: Natural Earth. AI voice.",
  "caption_he": "80 שנה אחרי השואה, מגן ישראלי שומר על גרמניה. 🇮🇱🇩🇪\n\n1945: גרמניה הנאצית רצחה שישה מיליון יהודים.\n1952: גרמניה מציעה פיצויים. ישראל כמעט אומרת לא: הפגנות סוערות מול הכנסת, וההצבעה עוברת 61 מול 50.\n10 בספטמבר 1952, לוקסמבורג: אדנאואר ושרת חותמים, 3 מיליארד מארק לישראל.\n1960: בן גוריון ואדנאואר נפגשים לראשונה בניו יורק. מאי 1965: יחסים דיפלומטיים מלאים.\n2023: גרמניה קונה את חץ 3, עסקת הייצוא הביטחוני הגדולה בתולדות ישראל.\n3 בדצמבר 2025, ליד ברלין: חץ 3 מבצעי ומגן על גרמניה.\n\n\"המשפחה שלי, שברחה מגרמניה ערב השואה, לא יכלה לדמיין את זה.\" רון פרוסור, שגריר ישראל בגרמניה.\n\nשלחו את זה לחבר בגרמניה.",
- "hashtags": ["#Israel", "#Germany", "#History"],
- "cover": {"style": "v2", "photo": "photos/ig_brandenburg.jpg", "focus": [0.5, 0.4], "line1": "80 years later:", "line2": "ISRAEL SHIELDS GERMANY", "sub": "1945 · 1952 · 1965 · 2025", "credit": "Brandenburg Gate, Aleph, CC BY-SA 2.5"}
+ "hashtags": [
+  "#Israel",
+  "#Germany",
+  "#History"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/ig_brandenburg.jpg",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "line1": "80 years later:",
+  "line2": "ISRAEL GUARDS GERMANY",
+  "sub": "1945 · 1952 · 1965 · 2025",
+  "credit": "Brandenburg Gate, Aleph, CC BY-SA 2.5"
+ }
 }
