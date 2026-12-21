@@ -3,9 +3,9 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*3,000* years.|*One* word.",
- "duration": 71.4,
+ "duration": 65.93,
  "audio": {
-  "lufs": -16.0,
+  "lufs": -16.1,
   "true_peak": -2.0
  },
  "outputs": {
@@ -85,7 +85,7 @@
   }
  ],
  "transcript": {
-  "score": 0.978,
+  "score": 0.989,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -109,12 +109,12 @@
     "flag": "ok"
    },
    {
-    "line": "The Vedas were chanted by heart for centuries before being written.",
-    "score": 1.0,
+    "line": "The Vedas were chanted by heart for centuries, then written down.",
+    "score": 0.909,
     "flag": "ok"
    },
    {
-    "line": "Hebrew's first alphabet looked like this. Today, it looks like this.",
+    "line": "Hebrew's first alphabet looked like this. Today, this.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -124,22 +124,22 @@
     "flag": "ok"
    },
    {
-    "line": "Sanskrit today: about twenty-five thousand native speakers. Its descendant, Hindi? Over five hundred million.",
+    "line": "Sanskrit: about twenty-five thousand native speakers. Its descendant, Hindi? Over five hundred million.",
     "score": 1.0,
     "flag": "ok"
    },
    {
     "line": "Hebrew? Ben-Yehuda raised his son in Hebrew only. Today, over nine million speak it.",
-    "score": 0.867,
-    "flag": "ok"
-   },
-   {
-    "line": "Now guess how far apart they became free.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "India, nineteen forty-seven. Israel, nineteen forty-eight. Both free of British rule, nine months apart.",
+    "line": "Now guess how far apart they broke free from Britain.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "India, nineteen forty-seven. Israel, nineteen forty-eight. Nine months apart.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -164,17 +164,17 @@
     "flag": "ok"
    },
    {
-    "line": "So, the word? Hindu prayers often end: Om Shanti, Shanti, Shanti. Jewish prayers: Shalom.",
-    "score": 0.929,
+    "line": "So, the word? Hindu prayers often end: Om Shanti, Shanti, Shanti.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Both mean peace. The same wish, for three thousand years.",
+    "line": "Jewish prayers? Shalom. Both mean peace. The same wish, for three thousand years.",
     "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "3,000 years, one word, Hindu and Jewish prayers both close with it, India and Israel. How alike, faith. Hinduism and Judaism, both over 3,000 years old, and their prayers are older than their alphabets. The Vedas were chanted by heart for centuries before being written. Hebrew's first alphabet looked like this. Today, it looks like this. The twist? Both became languages of prayer. Only one came back. Sanskrit today? About 25,000 native speakers. Its descendant, Hindi? Over 500 million. Hebrew? Ben Yehuda raised his son in Hebrew only. Today, over 9 million speaking. Now, guess how far apart they became free? India, 1947. Israel, 1948. Both free of British rule, 9 months apart. And here's what almost nobody knows. By tradition, Jews reached India 2,000 years ago and lived free of persecution. Today, over 100,000 Israelis have Indian roots. Even the holidays rhyme, Diwali, Hanukkah, two festivals of light. So the word? Hindu prayers often end. Home shanti, shanti, shanti. Jewish prayers, shalom. Both mean peace. The same wish for 3,000 years.",
+  "heard": "3,000 years. One word. Hindu and Jewish prayers both close with it. India and Israel. How alike. Faith. Hinduism and Judaism. Both over 3,000 years old. And their prayers are older than their alphabets. Vedas were chanted by heart for centuries, then written down. Hebrew's first alphabet looked like this. Today. This. The twist. Both became languages of prayer. Only one came back. Sanskrit. About 25,000 native speakers. Its descendant? Hindi? Over 500 million. Hebrew? Ben-Yehuda raised his son in Hebrew only. Today, over 9 million speak it. Now guess how far apart they broke free from Britain. India, 1947. Israel, 1948. Nine months apart. And here's what almost nobody knows. By tradition, Jews reached India 2,000 years ago and lived free of persecution. Today, over 100,000 Israelis have Indian roots. Even the holidays rhyme. Diwali, Hanukkah. Two festivals of light. So the word. Hindu prayers often end, om shanti, shanti, shanti. Jewish prayers. Shalom. Both mean peace, the same wish for 3,000 years.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -183,29 +183,26 @@
   "enforced": true,
   "violations": [],
   "warnings": [
-   "map label \"Israel\" kept off screen at t 4.75 to 6.50 s (its y 520 to 530 is outside the main visual zone 540 to 1260): move the camera or the label",
-   "map label \"Mumbai\" kept off screen at t 46.50 to 52.50 s (its y 553 to 553 is outside the main visual zone 540 to 1260): move the camera or the label"
+   "map label \"Mumbai\" kept off screen at t 42.75 to 47.75 s (its y 542 to 546 is outside the main visual zone 540 to 1260): move the camera or the label"
   ],
   "file": "out/india_israel_ancient.layout.json",
   "igmask": "previews/india_israel_ancient_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 71.41,
+ "body_s": 65.94,
  "opener": null,
  "mix": {
   "lufs": -16.1,
   "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 220.8,
+ "render_s": 238.0,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 26,
-  "failed": [
-   "Shalom (score 0.54 < 0.6; missing /ʃ/; ending not /m/)"
-  ],
+  "failed": [],
   "unknown": [
-   "british",
+   "britain",
    "india",
    "judaism",
    "old",
