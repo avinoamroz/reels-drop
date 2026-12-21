@@ -87,3 +87,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 19 Dec 12:39: posted advocacy 18120656686788362 (how each faith spread, Some colonizers) as FB 1175499121504042 (verified). Nothing skipped.
 20 Dec 09:39: posted Express 17864279976648605 (A jack of all trades) as FB 1735513228315992 (verified). Nothing skipped.
 20 Dec 12:40: posted advocacy 18090273959179634 (how we mess up our thinking, Hebrew) as FB 1736426397990913 (verified). Nothing skipped.
+21 Dec 09:40: posted Express 18050019484645916 (no caption, May 2024 reel) as FB 4462441764065959 (verified). Nothing skipped. Note: the verify list run 4696bf22 ended with status warning, OutOfSpaceError in a datastore:AddRecord module (data store at its 1024 KiB limit); the list result itself was fine. Not inspected (data store off limits).
