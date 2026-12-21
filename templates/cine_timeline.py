@@ -31,6 +31,10 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
   scrub_y  timeline y (default 1650); label_min_k: map labels hidden below this zoom (default 250)
   cut      crossfade seconds between beats (default 0.22)
   end      (spec top level) {at, until, balance, cta, y}: balance as shadowed text (no panel); cta optional pill
+  safe     true (21 Dec 2026, opt-in): safe layout. Text centres on x 490 inside x 60 to 920 (hook, karaoke, credit, cards,
+           CTA pill), the scrubber runs x 80 to 900, map labels and marks that would leave x 60 to 920 / y 540 to 1260 are
+           not drawn, the source line fits x 70 to 910 (two lines if it must), the layout check is enforced. Suggested
+           with it: year_xy [70, 372], subs_y 1405, subs_size 104, scrub_y 1252, credit_y 1190. Specs without it unchanged.
 """
 import os, sys, math, re, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core"))
@@ -129,6 +133,7 @@ class DarkMap:
 
 def run(S):
     D = S["data"]; work = workdir(S)
+    SF = use_safe(S) if D.get("safe") else False; CX = CXS(); MW = 860 if SF else 1000
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     XF = float(D.get("cut", 0.22))
     # ---------------------------------------------------------------- beats
@@ -182,10 +187,13 @@ def run(S):
         WD[j][2] = min(nxt - 0.01, max(WD[j][2], WD[j][1] + 0.18) + 0.25) if nxt > WD[j][1] else WD[j][2]
     # ---------------------------------------------------------------- cards (screen lines), hook, end
     cards = [c for c in screen_cards(S, T) if c[1] > T.E(0) - 0.05]
-    hook_img = HK.make(S["_hook"]); HY = D.get("hook_y", 860)
+    hook_img = hook_make(S) if SF else HK.make(S["_hook"]); HY = D.get("hook_y", 860)
     E = S.get("end") or {}; END_AT = A(E.get("at"), T.S(len(T.L) - 2)) if E else None
     SUBY, SUBS = D.get("subs_y", 1180), D.get("subs_size", 132)
     YX, YY = D.get("year_xy", [64, 250]); YS = D.get("year_size", 112); SCY = D.get("scrub_y", 1650)
+    CRY = D.get("credit_y", SCY - 70)
+    def inbox(x0, y0, x1, y1):                                    # safe layout: drop map text that would leave the box
+        return (not SF) or (x0 >= 62 and x1 <= 918 and y0 >= 540 and y1 <= 1260)
 
     def beat_img(b, t):
         if b.get("kind", "map") == "photo":
@@ -216,16 +224,20 @@ def run(S):
                 x, y = geo2px(M, l["lon"], l["lat"])
                 if la > 0.01 and -100 < x < W + 100 and 0 < y < H:
                     txt = " ".join(l["text"].upper())               # letter spaced
+                    hw = cv.tw(txt, l.get("size", 38), False) / 2 + 4
+                    if not inbox(x - hw, y - 24, x + hw, y + 24): continue
                     cv.text(txt, x, y, l.get("size", 38), LABEL, 0.9 * la, bold=False, shadow=False, maxw=600, minsz=36)
             for m in MK:
                 ma = win(t, m["t0"], m["t1"], 0.25, 0.25)
                 if ma > 0.01:
-                    x, y = geo2px(M, m["lon"], m["lat"]); cv.circ(x, y, 9, WHITE, ma)
-                    side = m.get("side", "r"); cv.text(m["text"], x + (22 if side == "r" else -22), y, 40, WHITE, ma, bold=True,
+                    x, y = geo2px(M, m["lon"], m["lat"])
+                    side = m.get("side", "r"); tw_ = cv.tw(m["text"], 40, True) + 30
+                    if not inbox(x - (tw_ if side != "r" else 12), y - 28, x + (tw_ if side == "r" else 12), y + 28): continue
+                    cv.circ(x, y, 9, WHITE, ma); cv.text(m["text"], x + (22 if side == "r" else -22), y, 40, WHITE, ma, bold=True,
                                                        align="l" if side == "r" else "r", maxw=520, minsz=36)
         if b.get("kind") == "photo" and b.get("credit"):          # tiny credit
             ca = win(t, b["t0"], b["t1"], 0.2, 0.2)
-            cv.text("Photo: " + b["credit"], 540, SCY - 70, 36, "#B8BEC8", 0.8 * ca, bold=False, maxw=1000, minsz=36)
+            cv.text("Photo: " + b["credit"], CX, CRY, 36, "#B8BEC8", 0.8 * ca, bold=False, maxw=MW, minsz=36)
         # year label + mark
         cv.text("ISRAEL FACTS", YX, YY - 92, 36, "#C9CED6", 0.75, bold=True, align="l", shadow=True, maxw=500)
         y, y0, u, yv = year_at(t)
@@ -238,9 +250,15 @@ def run(S):
             t0 = A(s_.get("at"), T.S(min(1, len(T.L) - 1))); t1 = A(s_.get("until"), T.END - 0.6); sa = win(t, t0, t1, 0.25, 0.25)
             if sa > 0.01:
                 lab = f"{s_['label']}, {s_['year']}" if s_.get("year") and str(s_["year"]) not in s_["label"] else s_["label"]
-                cv.text("Source: " + lab, YX, YY + 92, 36, "#C9CED6", 0.85 * sa, bold=False, align="l", maxw=950, minsz=36)
+                if SF and cv.tw("Source: " + lab, 36, False) > 910 - YX:      # safe layout: wrap onto two lines
+                    ws_ = ("Source: " + lab).split(); k_ = len(ws_)
+                    while k_ > 1 and cv.tw(" ".join(ws_[:k_]), 36, False) > 910 - YX: k_ -= 1
+                    cv.text(" ".join(ws_[:k_]), YX, YY + 92, 36, "#C9CED6", 0.85 * sa, bold=False, align="l", maxw=910 - YX, minsz=36)
+                    cv.text(" ".join(ws_[k_:]), YX, YY + 136, 36, "#C9CED6", 0.85 * sa, bold=False, align="l", maxw=910 - YX, minsz=36)
+                else:
+                    cv.text("Source: " + lab, YX, YY + 92, 36, "#C9CED6", 0.85 * sa, bold=False, align="l", maxw=(910 - YX) if SF else 950, minsz=36)
         # timeline scrubber
-        x0, x1 = 90, 990; p = 0.0 if not y else min(1, max(0, (yv - span[0]) / max(1e-6, span[1] - span[0])))
+        x0, x1 = (80, 900) if SF else (90, 990); p = 0.0 if not y else min(1, max(0, (yv - span[0]) / max(1e-6, span[1] - span[0])))
         cv.line([(x0, SCY), (x1, SCY)], WHITE, 3, 0.35)
         cv.line([(x0, SCY), (x0 + (x1 - x0) * p + 0.01, SCY)], WHITE, 4, 0.9)
         cv.circ(x0 + (x1 - x0) * p, SCY, 22, WHITE, 0.18); cv.circ(x0 + (x1 - x0) * p, SCY, 12, WHITE, 1.0)
@@ -256,7 +274,7 @@ def run(S):
                 if E.get("balance"): WG.title(cv, E["balance"], E.get("y", 820), ea, 66)
                 if E.get("cta"):
                     ca = ea * seg(t, END_AT + 0.6, END_AT + 1.0); tw = min(940, cv.tw(E["cta"].replace("*", ""), 58) + 90)
-                    cv.rrect(540 - tw / 2, E.get("y", 820) + 130, tw, 112, 56, SKY, ca); WG.title(cv, E["cta"], E.get("y", 820) + 186, ca, 58)
+                    tw = min(MW - 20, tw); cv.rrect(CX - tw / 2, E.get("y", 820) + 130, tw, 112, 56, SKY, ca); WG.title(cv, E["cta"], E.get("y", 820) + 186, ca, 58)
         out = paste_hook(cv.out().astype(np.float32), hook_img, t, T.E(0), HY, 1.0)
         # karaoke: one big word at a time, soft shadow
         c2 = Canvas(out)
@@ -266,11 +284,11 @@ def run(S):
             if a_ - 0.03 <= t < b_ and w:
                 pop = 1.0 + 0.08 * (1 - eout((t - a_ + 0.03) / 0.09)); sz = SUBS * pop
                 cv_ = c2; cv_.face(True); s2 = sz
-                while cv_.tw(w, s2) > 1000 and s2 > 60: s2 -= 4
+                while cv_.tw(w, s2) > MW and s2 > 60: s2 -= 4
                 for dx, dy, al in ((0, 8, 0.28), (0, 4, 0.35), (3, 3, 0.45)):
                     cv_.col("#000000", al); cv_.c.set_font_size(s2); e = cv_.c.text_extents(w)
-                    cv_.c.move_to(540 - e.x_advance / 2 + dx, SUBY + s2 * 0.35 + dy); cv_.c.show_text(w)
-                cv_.text(w, 540, SUBY, s2, WHITE, 1.0, bold=True, maxw=1000, shadow=False, minsz=60)
+                    cv_.c.move_to(CX - e.x_advance / 2 + dx, SUBY + s2 * 0.35 + dy); cv_.c.show_text(w)
+                cv_.text(w, CX, SUBY, s2, WHITE, 1.0, bold=True, maxw=MW, shadow=False, minsz=60)
                 break
         return np.clip(c2.out(), 0, 255).astype(np.uint8)
 
