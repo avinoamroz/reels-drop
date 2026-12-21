@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "cine_timeline",
  "hook": "This town is named|after *Jacob?*",
- "duration": 66.37,
+ "duration": 63.53,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -2.1
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/zichron_yaakov_name.mp4",
@@ -19,7 +19,7 @@
   "3": "out/frames/zichron_yaakov_name_3.jpg",
   "last": "out/frames/zichron_yaakov_name_last.jpg"
  },
- "caption_en": "This town is named after Jacob. But which Jacob? 👇\n\n1882: about 100 Jewish pioneers from Romania settle on the Carmel ridge, at a place called Zamarin. Rocky soil and malaria drive many families away within a year.\n1883: Baron Edmond de Rothschild takes the village under his patronage and renames it Zichron Yaakov, \"Memory of Jacob\", after his father, James (Yaakov) Mayer de Rothschild.\n1892: a winery opens, its huge cellars carved into the hill.\n\nBtw, I tell the stories behind Israel's places and names. Follow @noamroz__ for the next one 🤍\n\nWorld War One: Sarah Aaronsohn and her brothers run NILI, a Jewish spy ring for Britain, out of Zichron.\n1934: the Baron dies in Paris. 1954: as his will asked, he and his wife Adelaide are reburied at Ramat HaNadiv, on a Carmel hill near the town.\n\nAnd the name goes back further. In Genesis, Jacob wrestles all night and gets a new name: \"Thy name shall be called no more Jacob, but Israel\" (Genesis 32:28).\nZichron Yaakov: Memory of Jacob. And Jacob's other name? Israel.\n\nSend this to someone who loves Zichron.\nJoin us: follow @noamroz__ and share.",
+ "caption_en": "This town is named after Jacob. But which Jacob? 👇\n\n1882: about 100 Jewish pioneers from Romania settle on the Carmel ridge, at a place called Zamarin. Rocky soil and malaria drive many families away within a year.\n1883: Baron Edmond de Rothschild takes the village under his patronage and renames it Zichron Yaakov, \"Memory of Jacob\", after his father, James (Yaakov) Mayer de Rothschild.\n1892: a winery opens, its huge cellars carved into the hill.\n\nBtw, I tell the stories behind Israel's places and names. Follow @noamroz__ for the next one 🤍\n\nDuring World War One, under Ottoman rule, Sarah Aaronsohn and her brothers run NILI, a Jewish spy ring for Britain, out of Zichron.\n1934: the Baron dies in Paris. 1954: as his will asked, he and his wife Adelaide are reburied at Ramat HaNadiv, on a Carmel hill near the town.\n\nAnd the name goes back further. In Genesis, Jacob wrestles all night and gets a new name: \"Thy name shall be called no more Jacob, but Israel\" (Genesis 32:28).\nZichron Yaakov: Memory of Jacob. And Jacob's other name? Israel.\n\nSend this to someone who loves Zichron.\nJoin us: follow @noamroz__ and share.",
  "caption_he": "העיירה הזאת נקראת על שם יעקב. אבל איזה יעקב?\n1882: כ-100 חלוצים יהודים מרומניה עולים לרכס הכרמל, למקום שנקרא זמארין. אדמה סלעית ומלריה, ומשפחות רבות עוזבות בתוך שנה.\n1883: הברון אדמונד דה רוטשילד לוקח את המושבה תחת חסותו וקורא לה זכרון יעקב, על שם אביו, ג'יימס (יעקב) מאיר רוטשילד.\n1892: נפתח יקב, עם מרתפים ענקיים שנחצבו בגבעה.\nבמלחמת העולם הראשונה שרה אהרונסון ואחיה מפעילים מכאן את ניל\"י, רשת ריגול יהודית למען בריטניה.\n1934: הברון נפטר בפריז. 1954: לפי צוואתו, הוא ורעייתו אדלייד נטמנים מחדש ברמת הנדיב.\nוהשם הולך אחורה עוד יותר: \"לא יעקב יאמר עוד שמך, כי אם ישראל\" (בראשית ל\"ב, כ\"ט).\nזכרון יעקב. והשם השני של יעקב? ישראל.\n\nעקבו אחרי @noamroz__ לעוד סיפורים על ישראל.",
  "hashtags": [
   "#Israel",
@@ -77,7 +77,7 @@
   }
  ],
  "transcript": {
-  "score": 0.935,
+  "score": 0.949,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -87,7 +87,7 @@
    },
    {
     "line": "Zichron Yaakov. Memory of Jacob. But which Jacob?",
-    "score": 0.875,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -101,7 +101,7 @@
     "flag": "ok"
    },
    {
-    "line": "Rocky soil. Malaria. Families pack up and leave.",
+    "line": "Rocky soil. Malaria. Families leave.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -112,7 +112,7 @@
    },
    {
     "line": "Eighteen eighty-three. Baron Edmond de Rothschild takes over, and gives it a new name.",
-    "score": 0.933,
+    "score": 0.867,
     "flag": "ok"
    },
    {
@@ -121,17 +121,17 @@
     "flag": "ok"
    },
    {
-    "line": "But the wildest story here is a spy story.",
+    "line": "And then, a spy story.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "In World War One, Sarah Aaronsohn and her brothers run NILI, a spy ring for Britain.",
-    "score": 0.625,
+    "line": "Under Ottoman rule, Sarah Aaronsohn and her brothers run NILI, a spy ring for Britain.",
+    "score": 0.667,
     "flag": "MISS"
    },
    {
-    "line": "The Baron dies in Paris in nineteen thirty-four. But in his will, he asks to rest here.",
+    "line": "The Baron dies in Paris in nineteen thirty-four. But his will asks to rest here.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -142,8 +142,8 @@
    },
    {
     "line": "So, which Jacob? The Baron's father, James Mayer de Rothschild. His Hebrew name: Yaakov.",
-    "score": 0.786,
-    "flag": "MISS"
+    "score": 0.857,
+    "flag": "ok"
    },
    {
     "line": "But the name goes back further. In Genesis, Jacob wrestles all night, and gets a new name.",
@@ -152,7 +152,7 @@
    },
    {
     "line": "Zichron Yaakov. Memory of Jacob. And Jacob's other name? Israel.",
-    "score": 0.9,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -161,7 +161,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "This town is named after Jacob, Zihron Yaakov, memory of Jacob, but which Jacob? 1882, a hundred Jewish pioneers from Romania settle on the Carmel Ridge. The place is called Zamarin, and within a year, it almost dies. Rocky soil, malaria, families pack up and leave. Then, help comes from Paris. 1883, Baron Edmund de Rothschild takes over and gives it a new name. He builds a winery with huge cellars carved into the hill. But the wildest story here is a spy story. In World War I, Sarah Aronson and her brothers run nearly, aspiring for Britain. The Baron dies in Paris in 1934, but in his will, he asks to rest here, 1954. He and his wife are reburied on a hill near the town. So, which Jacob? The Baron's father, James Meyer, Duroth's child, his Hebrew name, Yaakov. But the name goes back further. In Genesis, Jacob wrestles all night and gets a new name, Zihron Yaakov. memory of Jacob, and Jacob's other name, Israel. If you love Israeli facts, follow Noam Rose for more. So yes, this town is named after Jacob.",
+  "heard": "This town is named after Jacob, Zichron Yaakov, memory of Jacob, but which Jacob? 1882, a hundred Jewish pioneers from Romania settle on the Carmel Ridge. The place is called Zamarin, and within a year it almost dies. Rocky soil, malaria, families leave. Then help comes from Paris. 1883, Baron Edmund, the Rothschild takes over and gives it a new name. He builds a winery with huge cellars carved into the hill, and then a spy story. Under Ottoman rule, Sarah Aronson and her brothers run nearly, aspiring for Britain. The Baron dies in Paris in 1934, but his will asks to rest here, 1954. He and his wife are reburied on a hill near the town, so which Jacob? The Baron's father, James Meyer de Rothschild, is Hebrew name Yaakov. But the name goes back further. In Genesis, Jacob wrestles all night and gets a new name. Zeyron Yaakov, memory of Jacob, and Jacob's other name? Israel. If you love Israeli facts, follow Noam Rose for more. So yes, this town is named after Jacob.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -176,7 +176,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.0,
-  "true_peak": -2.1
+  "true_peak": -2.0
  },
  "photos": [
   {
@@ -223,13 +223,11 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 165.2,
+ "render_s": 209.5,
  "pron_gate": {
-  "result": "fail",
-  "n": 37,
-  "failed": [
-   "War (score 0.20 < 0.5)"
-  ],
+  "result": "pass",
+  "n": 35,
+  "failed": [],
   "unknown": [
    "baron",
    "britain",
@@ -238,13 +236,11 @@
    "jacob",
    "james",
    "new",
-   "one",
+   "ottoman",
    "paris",
    "reburied",
    "romania",
-   "sarah",
-   "war",
-   "world"
+   "sarah"
   ],
   "sheet": "out/zichron_yaakov_name.pron.mp3",
   "vocalised": []
