@@ -1,0 +1,558 @@
+{
+ "id": "zichron_yaakov_jacob_v4",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "Named after *Jacob.*|Which one?",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "lead": 0.0,
+  "maxpause": 0.14
+ },
+ "subs_replace": {
+  "Eighteen eighty-three": "1883",
+  "eighteen eighty-three": "1883",
+  "two hundred and fifty square metres": "250 m²",
+  "Jacob,": "JACOB"
+ },
+ "lines": [
+  {
+   "say": "This town is named after Jacob. Which one?",
+   "gap": 0.12
+  },
+  {
+   "say": "Zichron Yaakov. In eighteen eighty-three, Baron Edmond de Rothschild named it after his father, James."
+  },
+  {
+   "say": "His Hebrew name? Yaakov."
+  },
+  {
+   "say": "But the first Jacob is the reason this whole country has its name."
+  },
+  {
+   "say": "He's born holding his twin brother's heel. In Hebrew, Yaakov comes from heel.",
+   "screen": "“His hand took hold on *Esau's heel*”",
+   "at": "L4",
+   "screen_y": 600,
+   "until": "L5"
+  },
+  {
+   "say": "Later, he buys his brother Esau's birthright, for a bowl of lentil stew."
+  },
+  {
+   "say": "Then he runs. North of Jerusalem, at Bethel, he dreams of a ladder reaching heaven.",
+   "screen": "A ladder that *reached to heaven*",
+   "at": "L6:dreams",
+   "screen_y": 600,
+   "until": "L7"
+  },
+  {
+   "say": "In Haran, he works seven years to marry Rachel. And wakes up married to her sister, Leah."
+  },
+  {
+   "say": "So he works seven more."
+  },
+  {
+   "say": "Heading home, at the Jabbok river, he wrestles a stranger all night. At dawn, a new name."
+  },
+  {
+   "say": "Thy name shall be called no more Jacob, but Israel.",
+   "screen": "“No more *Jacob,* but *Israel*”",
+   "screen_y": 600,
+   "until": "L11"
+  },
+  {
+   "say": "His twelve sons become the twelve tribes. The children of Israel."
+  },
+  {
+   "say": "So Israel is Jacob's name. And the children of Israel are, literally, his children.",
+   "screen": "Israel = *Jacob's name*",
+   "at": "L12:literally",
+   "screen_y": 600,
+   "until": "L13"
+  },
+  {
+   "say": "And this town is growing.",
+   "screen": "Zichron Yaakov is *growing*",
+   "screen_y": 600,
+   "until": "L14"
+  },
+  {
+   "say": "And right now, there's a raffle: win an agricultural plot of two hundred and fifty square metres here.",
+   "screen": "WIN A *250 m²* FARM PLOT IN ZICHRON YAAKOV",
+   "screen_y": 600,
+   "until": "L15"
+  },
+  {
+   "say": "Comment Jacob, and I'll send you the details.",
+   "screen": "Comment *JACOB*",
+   "screen_y": 640,
+   "screen_size": 120
+  }
+ ],
+ "data": {
+  "safe": true,
+  "span": [
+   25,
+   35
+  ],
+  "span_labels": [
+   "GENESIS 25",
+   "35"
+  ],
+  "years": [
+   {
+    "at": 0,
+    "year": 25,
+    "label": "1883"
+   },
+   {
+    "at": "L3",
+    "year": 25,
+    "label": "GENESIS"
+   },
+   {
+    "at": "L4",
+    "year": 25,
+    "label": "GEN 25"
+   },
+   {
+    "at": "L6",
+    "year": 28,
+    "label": "GEN 28"
+   },
+   {
+    "at": "L7",
+    "year": 29,
+    "label": "GEN 29"
+   },
+   {
+    "at": "L9",
+    "year": 32,
+    "label": "GEN 32"
+   },
+   {
+    "at": "L11",
+    "year": 35,
+    "label": "GEN 35"
+   },
+   {
+    "at": "L13",
+    "year": 35,
+    "label": "TODAY"
+   }
+  ],
+  "beats": [
+   {
+    "kind": "map",
+    "cam0": [
+     35.05,
+     31.55,
+     200
+    ],
+    "cam1": [
+     34.97,
+     32.45,
+     430
+    ]
+   },
+   {
+    "at": "L1",
+    "kind": "photo",
+    "file": "photos/zy_ohel1898.jpg",
+    "credit": "Matson Collection, LOC, public domain",
+    "gray": true,
+    "kb": [
+     0.24,
+     0.5,
+     1.0,
+     0.25,
+     0.48,
+     1.12
+    ]
+   },
+   {
+    "at": "L1:father",
+    "kind": "photo",
+    "file": "photos/zy_james.jpg",
+    "credit": "Hippolyte Flandrin, public domain",
+    "kb": [
+     0.5,
+     0.32,
+     1.0,
+     0.5,
+     0.3,
+     1.12
+    ]
+   },
+   {
+    "at": "L3",
+    "kind": "map",
+    "cam0": [
+     34.97,
+     32.5,
+     600
+    ],
+    "cam1": [
+     35.1,
+     31.8,
+     230
+    ]
+   },
+   {
+    "at": "L4",
+    "kind": "photo",
+    "file": "photos/jb_birth.jpg",
+    "credit": "Cornelis Cort, 1563, public domain",
+    "gray": true,
+    "kb": [
+     0.45,
+     0.62,
+     1.0,
+     0.5,
+     0.62,
+     1.15
+    ]
+   },
+   {
+    "at": "L5",
+    "kind": "photo",
+    "file": "photos/jb_birth.jpg",
+    "credit": "Cornelis Cort, 1563, public domain",
+    "gray": true,
+    "kb": [
+     0.8,
+     0.55,
+     1.1,
+     0.75,
+     0.55,
+     1.25
+    ]
+   },
+   {
+    "at": "L6",
+    "kind": "map",
+    "cam0": [
+     35.2,
+     31.85,
+     560
+    ],
+    "cam1": [
+     35.23,
+     31.92,
+     760
+    ]
+   },
+   {
+    "at": "L6:dreams",
+    "kind": "photo",
+    "file": "photos/jb_blake.jpg",
+    "credit": "William Blake, c. 1805, public domain"
+   },
+   {
+    "at": "L7",
+    "kind": "map",
+    "cam0": [
+     36.4,
+     33.6,
+     140
+    ],
+    "cam1": [
+     37.4,
+     34.4,
+     125
+    ]
+   },
+   {
+    "at": "L7:Leah",
+    "kind": "photo",
+    "file": "photos/jb_solimena.jpg",
+    "credit": "Francesco Solimena, public domain"
+   },
+   {
+    "at": "L9",
+    "kind": "map",
+    "cam0": [
+     35.5,
+     32.1,
+     520
+    ],
+    "cam1": [
+     35.62,
+     32.17,
+     700
+    ]
+   },
+   {
+    "at": "L9:wrestles",
+    "kind": "photo",
+    "file": "photos/zy_wrestle.jpg",
+    "credit": "Rembrandt, c. 1659, public domain",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.38,
+     1.1
+    ]
+   },
+   {
+    "at": "L10",
+    "kind": "photo",
+    "file": "photos/zy_wrestle.jpg",
+    "credit": "Rembrandt, c. 1659, public domain",
+    "kb": [
+     0.45,
+     0.25,
+     1.2,
+     0.45,
+     0.22,
+     1.35
+    ]
+   },
+   {
+    "at": "L11",
+    "kind": "map",
+    "cam0": [
+     35.1,
+     31.8,
+     230
+    ],
+    "cam1": [
+     35.05,
+     31.6,
+     205
+    ]
+   },
+   {
+    "at": "L14",
+    "kind": "map",
+    "cam0": [
+     34.99,
+     32.35,
+     420
+    ],
+    "cam1": [
+     34.955,
+     32.55,
+     680
+    ]
+   },
+   {
+    "at": "L15",
+    "kind": "map",
+    "cam0": [
+     34.955,
+     32.55,
+     680
+    ],
+    "cam1": [
+     34.97,
+     32.3,
+     300
+    ]
+   }
+  ],
+  "states": [
+   {
+    "at": 0,
+    "fills": {
+     "isr49": "blue",
+     "terr": "#4A77A3"
+    }
+   },
+   {
+    "at": "L12:Israel",
+    "fills": {
+     "isr49": "sky",
+     "terr": "#3E89BC"
+    },
+    "fade": 0.5
+   },
+   {
+    "at": "L14",
+    "fills": {
+     "isr49": "blue",
+     "terr": "#4A77A3"
+    },
+    "fade": 0.6
+   }
+  ],
+  "labels": [
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.4,
+    "at": "L3",
+    "until": "L4"
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.0,
+    "lat": 31.0,
+    "at": "L3",
+    "until": "L4"
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.8,
+    "lat": 33.4,
+    "at": "L7",
+    "until": "L7:Leah"
+   },
+   {
+    "text": "TURKEY",
+    "lon": 36.6,
+    "lat": 37.6,
+    "at": "L7",
+    "until": "L7:Leah"
+   }
+  ],
+  "marks": [
+   {
+    "at": "L0+0.6",
+    "until": "L1",
+    "lon": 34.951,
+    "lat": 32.571,
+    "text": "Zichron Yaakov",
+    "side": "r"
+   },
+   {
+    "at": "L6",
+    "until": "L6:dreams",
+    "lon": 35.235,
+    "lat": 31.93,
+    "text": "Bethel",
+    "side": "r"
+   },
+   {
+    "at": "L6",
+    "until": "L6:dreams",
+    "lon": 35.214,
+    "lat": 31.778,
+    "text": "Jerusalem",
+    "side": "l"
+   },
+   {
+    "at": "L7",
+    "until": "L7:Leah",
+    "lon": 39.03,
+    "lat": 36.865,
+    "text": "Haran",
+    "side": "r"
+   },
+   {
+    "at": "L9",
+    "until": "L9:wrestles",
+    "lon": 35.67,
+    "lat": 32.18,
+    "text": "Jabbok river",
+    "side": "r"
+   },
+   {
+    "at": "L14",
+    "until": "END",
+    "lon": 34.951,
+    "lat": 32.571,
+    "text": "Zichron Yaakov",
+    "side": "r"
+   }
+  ],
+  "notes": [
+   {
+    "text": "In collab with @winmyland",
+    "at": "L13",
+    "until": "END",
+    "y": 1110,
+    "size": 40
+   },
+   {
+    "text": "Paid partnership · raffle terms by WinMyLand",
+    "at": "L13",
+    "until": "END",
+    "y": 1160,
+    "size": 36
+   }
+  ],
+  "year_xy": [
+   70,
+   372
+  ],
+  "credit_y": 1190,
+  "subs_y": 1405,
+  "subs_size": 104,
+  "scrub_y": 1252,
+  "hook_y": 620,
+  "tail": 0.5
+ },
+ "sources": [
+  {
+   "label": "Zichron Yaakov heritage site; Ramat Hanadiv",
+   "year": 2024,
+   "at": "L1",
+   "until": "L3"
+  },
+  {
+   "label": "Genesis 25:26, King James Bible",
+   "year": 1611,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "Genesis 25:34, King James Bible",
+   "year": 1611,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Genesis 28:12 to 19, King James Bible",
+   "year": 1611,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Genesis 29:20 to 30, King James Bible",
+   "year": 1611,
+   "at": "L7",
+   "until": "L9"
+  },
+  {
+   "label": "Genesis 32:22 to 28, King James Bible",
+   "year": 1611,
+   "at": "L9",
+   "until": "L11"
+  },
+  {
+   "label": "Genesis 35:22; 49:28, King James Bible",
+   "year": 1611,
+   "at": "L11",
+   "until": "L13"
+  }
+ ],
+ "is_ai_generated": true,
+ "hashtags": [
+  "#Israel",
+  "#Bible",
+  "#ZichronYaakov"
+ ],
+ "caption_en": "This town is named after Jacob. Which one? 👇\n\nZichron Yaakov (\"Memory of Jacob\") was founded in 1882 by Jewish pioneers from Romania. In 1883 Baron Edmond de Rothschild named it after his father, James (Yaakov) Mayer de Rothschild.\n\nBut the first Jacob is the reason the whole country has its name:\n1. He's born holding his twin's heel: \"his hand took hold on Esau's heel; and his name was called Jacob\" (Genesis 25:26). Yaakov comes from akev, heel.\n2. He buys Esau's birthright for \"bread and pottage of lentiles\" (Genesis 25:34).\n3. At Bethel, north of Jerusalem, he dreams of \"a ladder set up on the earth, and the top of it reached to heaven\" (Genesis 28:12).\n\nBtw, I tell the stories behind Israel's names. Follow @noamroz__ for the next one 🤍\n\n4. In Haran he works 7 years for Rachel, wakes up married to Leah, and works 7 more (Genesis 29).\n5. At the Jabbok river he wrestles all night, and gets a new name: \"Thy name shall be called no more Jacob, but Israel\" (Genesis 32:28).\n6. His 12 sons become \"the twelve tribes of Israel\" (Genesis 49:28).\n\nSo Israel is Jacob's name, and the children of Israel are, literally, his children.\n\nZichron Yaakov is growing. And right now there's a raffle: win a 250 m² agricultural plot in Zichron Yaakov.\nComment JACOB for the details and I'll send them to you.\n\nPaid partnership with @winmyland. The raffle is run by WinMyLand, on their terms; tickets and terms are theirs.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "העיירה הזאת נקראת על שם יעקב. אבל איזה יעקב?\nזכרון יעקב נוסדה ב-1882 על ידי חלוצים יהודים מרומניה. ב-1883 הברון אדמונד דה רוטשילד קרא לה על שם אביו, ג'יימס (יעקב) מאיר רוטשילד.\nאבל יעקב הראשון הוא הסיבה שלכל המדינה יש את השם שלה: נולד כשידו אוחזת בעקב עשו (בראשית כ\"ה, כ\"ו), קנה את הבכורה בנזיד עדשים, חלם על סולם מוצב ארצה וראשו מגיע השמימה בבית אל, עבד שבע שנים על רחל וקיבל את לאה, ועוד שבע. במעבר יבוק נאבק כל הלילה וקיבל שם חדש: \"לא יעקב יאמר עוד שמך, כי אם ישראל\" (בראשית ל\"ב, כ\"ט). שנים עשר בניו הם שנים עשר שבטי ישראל.\nאז ישראל הוא השם של יעקב, ובני ישראל הם, פשוטו כמשמעו, הילדים שלו.\n\nזכרון יעקב גדלה. ועכשיו יש הגרלה: זכו בחלקה חקלאית של 250 מ\"ר בזכרון יעקב.\nכתבו JACOB בתגובות ואשלח לכם את הפרטים.\nשיתוף פעולה בתשלום עם @winmyland. ההגרלה מתנהלת על ידי WinMyLand ולפי התנאים שלהם.\nעקבו אחרי @noamroz__.",
+ "caption_tail": "Sources: King James Bible (1611): Genesis 25:26, 25:34, 28:12 to 19, 29:20 to 30, 32:22 to 28, 35:22, 49:28; Brown-Driver-Briggs Hebrew lexicon (Ya'akov, akev); Zichron Yaakov 1882 heritage site; Ramat Hanadiv, Baron Edmond de Rothschild.\nArt, Wikimedia Commons: Ohel Ya'akov Synagogue, Zikhron Ya'akov, Matson Collection, Library of Congress, public domain; James de Rothschild, Hippolyte Flandrin, c. 1850, public domain; The Birth of Jacob and Esau, Cornelis Cort after Frans Floris, 1563, public domain; Jacob's Ladder, William Blake, c. 1805, public domain; Jacob and Rachel, Francesco Solimena, public domain; Jacob Wrestling with the Angel, Rembrandt, c. 1659, public domain.\nMade with AI tools.",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/zy_wrestle.jpg",
+  "focus": [
+   0.5,
+   0.35
+  ],
+  "line1": "This town is named after",
+  "line2": "WHICH JACOB?",
+  "sub": "ZICHRON YAAKOV · GENESIS · ISRAEL",
+  "credit": "Rembrandt, Jacob Wrestling with the Angel, public domain"
+ }
+}
