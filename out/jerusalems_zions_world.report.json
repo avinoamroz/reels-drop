@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "How many *Jerusalems?*|At least *10*",
- "duration": 64.47,
+ "duration": 63.63,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -1.7
  },
  "outputs": {
   "mp4": "out/jerusalems_zions_world.mp4",
@@ -64,7 +64,7 @@
   }
  ],
  "transcript": {
-  "score": 0.971,
+  "score": 0.988,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -98,12 +98,12 @@
     "flag": "ok"
    },
    {
-    "line": "Then a hamlet in England, and a district in the Czech Republic. Ten.",
+    "line": "A hamlet in England, and a district in the Czech Republic. Ten.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "Only six in America? One artist counted twenty there.",
+    "line": "Only six in America? One artist counted twenty.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -153,12 +153,12 @@
     "flag": "ok"
    },
    {
-    "line": "Dozens of Jerusalems, Zions and Salems. But only one is the capital of Israel: Jerusalem.",
-    "score": 0.8,
+    "line": "Dozens of towns named Jerusalem, Zion and Salem. But only one is the capital of Israel: Jerusalem.",
+    "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "How many Jerusalem's are there? At least 10. One you know. The other 9? 6 are in America. Jerusalem, Ohio, Jerusalem, New York, Arkansas, Maryland, Michigan, Rhode Island. But the strangest one is in New Zealand. A village there is called Hiruhurama. That's Jerusalem in Maori, then a hamlet in England, and a district in the Czech Republic. 10. Only 6 in America. One artist counted 20 there. Is there one near you? Tell me in the comments. Now Zion, the Bible's other name for Jerusalem. Guess how many? Zion, Illinois, Zion, Pennsylvania, Alabama, Arkansas, Maryland, Missouri, New Jersey, Oklahoma, South Carolina, West Virginia, Wisconsin, 11. Plus one on Nevis, in the Caribbean. Add six Mount Zions, from Georgia to Ontario, 18. And the oldest name of all, Salem, Psalm 76. In Salem also is his tabernacle, and his dwelling place in Zion. America has at least 21 towns called Salem. One is Oregon's capital. Dozens of Jerusalem's, Zion's and Salem's, but only one is the capital of Israel, Jerusalem.",
+  "heard": "How many Jerusalem's are there? At least 10. One you know. The other nine? Six are in America. Jerusalem, Ohio. Jerusalem, New York. Arkansas, Maryland. Michigan, Rhode Island. But the strangest one is in New Zealand. A village there is called Hiraharama. That's Jerusalem, in Maori. A hamlet in England. And a district in the Czech Republic. 10, only six in America. One artist counted 20. Is there one near you? Tell me in the comments. Now Zion, the Bible's other name for Jerusalem. Guess how many? Zion, Illinois. Zion, Pennsylvania. Alabama, Arkansas, Maryland, Missouri. New Jersey, Oklahoma, South Carolina, West Virginia, Wisconsin. 11. Plus one on Nevis in the Caribbean. Add 6 Mount Zions from Georgia to Ontario. 18. And the oldest name of all, Salem. Psalm 76. In Salem also is his tabernacle and his dwelling place in Zion. America has at least 21 towns called Salem. One is Oregon's capital. Dozens of towns named Jerusalem, Zion, and Salem, but only one is the capital of Israel, Jerusalem.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -166,21 +166,23 @@
   "result": "pass",
   "enforced": true,
   "violations": [],
-  "warnings": [],
+  "warnings": [
+   "map label \"England\" kept off screen at t 17.75 to 17.75 s (its y 340 to 340 is outside the main visual zone 540 to 1260): move the camera or the label"
+  ],
   "file": "out/jerusalems_zions_world.layout.json",
   "igmask": "previews/jerusalems_zions_world_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 64.45,
+ "body_s": 63.62,
  "opener": null,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.0
+  "true_peak": -1.7
  },
  "lint_warnings": [
   "source without year: GEONAMES · US TOWNS OF 500+"
  ],
- "render_s": 114.7,
+ "render_s": 136.1,
  "pron_gate": {
   "result": "pass",
   "n": 60,
@@ -212,7 +214,6 @@
    "republic",
    "rhode",
    "salem",
-   "salems",
    "south",
    "tabernacle",
    "virginia",
