@@ -31,6 +31,7 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
   scrub_y  timeline y (default 1650); label_min_k: map labels hidden below this zoom (default 250)
   cut      crossfade seconds between beats (default 0.22)
   end      (spec top level) {at, until, balance, cta, y}: balance as shadowed text (no panel); cta optional pill
+  notes    [{text, at, until, y, size}]  small plain shadowed lines (default y 1120, size 40), e.g. a partnership disclosure
   safe     true (21 Dec 2026, opt-in): safe layout. Text centres on x 490 inside x 60 to 920 (hook, karaoke, credit, cards,
            CTA pill), the scrubber runs x 80 to 900, map labels and marks that would leave x 60 to 920 / y 540 to 1260 are
            not drawn, the source line fits x 70 to 910 (two lines if it must), the layout check is enforced. Suggested
@@ -268,6 +269,9 @@ def run(S):
         for txt, t0, t1, yy, ss in cards:
             a = win(t, t0 - 0.1, t1, 0.25, 0.25)
             if a > 0.01: WG.title(cv, txt.replace("|", " "), yy or 560, a, ss or 76)
+        for n_ in D.get("notes", []):                              # small plain lines (e.g. partnership disclosure)
+            na = win(t, A(n_.get("at"), 0.0) - 0.1, A(n_.get("until"), T.END - 0.5), 0.25, 0.25)
+            if na > 0.01: WG.title(cv, n_["text"], n_.get("y", 1120), na, n_.get("size", 40))
         if E and END_AT is not None:
             ea = win(t, END_AT - 0.1, A(E.get("until"), T.END - 0.5), 0.35, 0.3)
             if ea > 0.01:
