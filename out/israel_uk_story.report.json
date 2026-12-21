@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "photo_story",
  "hook": "*1* chemist.|*67* words.",
- "duration": 69.3,
+ "duration": 65.13,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/israel_uk_story.mp4",
@@ -37,39 +37,39 @@
    "label": "Weizmann Institute; McGill OSS",
    "year": 1915,
    "at": "L5",
-   "until": "L8"
+   "until": "L7"
   },
   {
    "label": "Balfour Declaration",
    "year": 1917,
-   "at": "L8",
-   "until": "L9"
+   "at": "L7",
+   "until": "L8"
   },
   {
    "label": "British White Paper, Cmd. 6019",
    "year": 1939,
-   "at": "L10",
-   "until": "L11"
+   "at": "L9",
+   "until": "L10"
   },
   {
    "label": "Knesset, first president",
    "year": 1949,
-   "at": "L12",
-   "until": "L13"
+   "at": "L11",
+   "until": "L12"
   },
   {
    "label": "UK Dept for Business and Trade",
    "year": 2026,
-   "at": "L13",
-   "until": "L14"
+   "at": "L12",
+   "until": "L13"
   }
  ],
  "transcript": {
-  "score": 0.971,
+  "score": 0.985,
   "model": "faster-whisper small.en",
   "lines": [
    {
-    "line": "One chemist. Sixty-seven words. That's how Britain and Israel got tied together.",
+    "line": "One chemist. Sixty-seven words. Britain and Israel, tied together for good.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -85,7 +85,7 @@
    },
    {
     "line": "The chemist: Mister Balfour, supposing I were to offer you Paris instead of London, would you take it?",
-    "score": 0.944,
+    "score": 0.889,
     "flag": "ok"
    },
    {
@@ -94,13 +94,8 @@
     "flag": "ok"
    },
    {
-    "line": "Ten years later, Britain is at war, and running out of acetone.",
+    "line": "Ten years later, Britain is at war, and short of acetone, needed for the cordite in its shells.",
     "score": 1.0,
-    "flag": "ok"
-   },
-   {
-    "line": "No acetone, no cordite, the powder that fires its shells.",
-    "score": 0.9,
     "flag": "ok"
    },
    {
@@ -109,8 +104,8 @@
     "flag": "ok"
    },
    {
-    "line": "November second, nineteen seventeen. Balfour, now foreign secretary, signs sixty-seven words: a national home for the Jewish people.",
-    "score": 0.842,
+    "line": "In nineteen seventeen, Balfour, now foreign secretary, signs sixty-seven words: a national home for the Jewish people.",
+    "score": 0.944,
     "flag": "ok"
    },
    {
@@ -119,7 +114,7 @@
     "flag": "ok"
    },
    {
-    "line": "In nineteen thirty-nine, with Europe's Jews in danger, Britain caps Jewish immigration at seventy-five thousand, over five years.",
+    "line": "In nineteen thirty-nine, as war nears, Britain caps Jewish immigration at seventy-five thousand, over five years.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -130,7 +125,7 @@
    },
    {
     "line": "And the chemist? Weizmann becomes Israel's first president.",
-    "score": 0.875,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -149,7 +144,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "One chemist, 67 words. That's how Britain and Israel got tied together. 1906, Manchester. A young Jewish chemist meets Arthur Balfour, a former Prime Minister. Balfour asks, why turn down a Jewish home in East Africa? The chemist, Mr Balfour, supposing I were to offer you Paris instead of London, would you take it? Balfour, but we have London, the chemist, but we had Jerusalem when London was a marsh. Ten years later, Britain is at war and running out of acetone. No acetone, no chordite, the powder that fires its shells. The chemist Weizmann has bacteria that turn corn into acetone. Britain puts them to work. November 2, 1917. Ball 4, now Foreign Secretary, signed 67 words, a national home for the Jewish people. But here's the hard part. Britain rules the land for 30 years. In 1939, with Europe's Jews in danger, Britain caps Jewish immigration at 75,000 over five years. In 1948, the British leave, and Israel is born. And the chemist, Wiseman, becomes Israel's first president. Today, Britain and Israel trade almost 6 billion pounds a year. Send this to a friend in Britain, from a lab in Manchester to 67 words.",
+  "heard": "One chemist, 67 words. Britain and Israel, tied together for good. 1906. Manchester. A young Jewish chemist meets Arthur Balfour, a former prime minister. Balfour asks, why turn down a Jewish home in East Africa? A chemist? Mr Balfour, supposing I were to offer you Paris instead of London, would you take it? Balfour. But we have London, the chemist. But we had Jerusalem when London was a marsh. Ten years later, Britain is at war and short of acetone needed for the cordite in its shells. The chemist, Weizmann, has bacteria that turn corn into acetone. Britain puts them to work. In 1917, Balfour, now Foreign Secretary, signed 67 words, a national home for the Jewish people. But here's the hard part. Britain rules the land for 30 years. In 1939, as war nears, Britain caps Jewish immigration at 75,000 over 5 years. In 1948, the British leave and Israel is born. chemist, Wiseman becomes Israel's first president. Today, Britain and Israel trade almost 6 billion pounds a year. Send this to a friend in Britain. From a lab in Manchester to 67 words.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -164,7 +159,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -1.9
  },
  "photos": [
   {
@@ -225,7 +220,7 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 229.9,
+ "render_s": 153.3,
  "pron_gate": {
   "result": "pass",
   "n": 40,
@@ -247,7 +242,6 @@
    "paris",
    "part",
    "president",
-   "second",
    "sixty_seven",
    "thirty",
    "war",
