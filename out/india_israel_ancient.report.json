@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*3,000* years.|*One* word.",
- "duration": 64.9,
+ "duration": 66.43,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -1.9
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/india_israel_ancient.mp4",
@@ -85,7 +85,7 @@
   }
  ],
  "transcript": {
-  "score": 0.989,
+  "score": 0.983,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -95,7 +95,7 @@
    },
    {
     "line": "India and Israel. How alike?",
-    "score": 0.8,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -125,7 +125,7 @@
    },
    {
     "line": "Sanskrit: about twenty-five thousand native speakers. Its descendant, Hindi? Over five hundred million.",
-    "score": 1.0,
+    "score": 0.929,
     "flag": "ok"
    },
    {
@@ -165,7 +165,7 @@
    },
    {
     "line": "So, the word? Hindu prayers often end: Om Shanti, Shanti, Shanti.",
-    "score": 1.0,
+    "score": 0.909,
     "flag": "ok"
    },
    {
@@ -174,7 +174,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "3,000 years. One word. Hindu and Jewish prayers both close with it. India and Israel. How like faith. Hinduism and Judaism. Both over 3,000 years old, and their prayers are older than their alphabets. The Vedas were chanted by heart for centuries, then written down. Hebrew's first alphabet looked like this. Today, this. The twist. Both became languages of prayer. Only one came back. Sanskrit. About 25,000 native speakers. Its descendant, Hindi. Over 500 million. Hebrew? Ben Yehuda raised his son in Hebrew only. Today, over 9 million speak it. How far apart did they break free from Britain? India, 1947. Israel, 1948. Nine months apart. And here's what almost nobody knows. By tradition, Jews reached India 2,000 years ago and lived free of persecution. Today, over 100,000 Israelis have Indian roots. Even the holidays rhyme, Diwali Hanukkah. Two festivals of light, so the word, Hindu prayers often end, Om Shanti, Shanti, Shanti. Jewish prayers, Shalom, both mean peace, the same wish for 3,000 years.",
+  "heard": "3,000 years. One word. Hindu and Jewish prayers both close with it. India and Israel. How alike. Faith. Hinduism and Judaism both over 3,000 years old, and their prayers are older than their alphabets. The Vedas were chanted by heart for centuries, then written down. Hebrew's first alphabet looked like this. Today, this. The twist. Both became languages of prayer. Only one came back. Sanskrit? About 25,000 native speakers. It's descendant, Hindi. Over 500 million, Hebrew. Ben-Yehuda raised his son in Hebrew only. Today, over 9 million speak it. How far apart did they break free from Britain? India, 1947. Israel, 1948. Nine months apart. And here's what almost nobody knows. By tradition, Jews reached India 2,000 years ago and lived free of persecution. Today, over 100,000 Israelis have Indian roots. Even the holidays rhyme, Diwali, Hanukkah, two festivals of light, so the word. Hindu prayers often end on shanti, shanti, shanti. Jewish prayers. Shalom. Both mean peace. The same wish for 3,000 years.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -187,20 +187,18 @@
   "igmask": "previews/india_israel_ancient_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 64.91,
+ "body_s": 66.44,
  "opener": null,
  "mix": {
   "lufs": -16.1,
-  "true_peak": -1.9
+  "true_peak": -2.0
  },
  "lint_warnings": [],
- "render_s": 213.6,
+ "render_s": 131.7,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 26,
-  "failed": [
-   "Shalom (score 0.30 < 0.6; missing /ʃ/; ending not /m/)"
-  ],
+  "failed": [],
   "unknown": [
    "britain",
    "india",
