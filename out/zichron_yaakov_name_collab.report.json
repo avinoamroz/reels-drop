@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "cine_timeline",
  "hook": "This town is named|after *Jacob?*",
- "duration": 62.1,
+ "duration": 63.73,
  "audio": {
-  "lufs": -16.0,
-  "true_peak": -1.6
+  "lufs": -15.9,
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/zichron_yaakov_name_collab.mp4",
@@ -77,7 +77,7 @@
   }
  ],
  "transcript": {
-  "score": 0.941,
+  "score": 0.942,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -87,8 +87,8 @@
    },
    {
     "line": "Zichron Yaakov. Memory of Jacob. But which Jacob?",
-    "score": 0.75,
-    "flag": "MISS"
+    "score": 0.875,
+    "flag": "ok"
    },
    {
     "line": "Eighteen eighty-two. A hundred Jewish pioneers from Romania settle on the Carmel ridge.",
@@ -126,13 +126,13 @@
     "flag": "ok"
    },
    {
-    "line": "Under Ottoman rule, Sarah Aaronsohn and her brothers run NILI, a spy ring for Britain.",
-    "score": 0.667,
-    "flag": "MISS"
+    "line": "Under Ottoman rule, Sarah Aaronsohn and her brothers run NILI, a secret spy ring for Britain.",
+    "score": 0.875,
+    "flag": "ok"
    },
    {
     "line": "The Baron dies in Paris in nineteen thirty-four. But his will asks to rest here.",
-    "score": 1.0,
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -157,8 +157,8 @@
    },
    {
     "line": "Want a piece of Zichron Yaakov? The link is in my story.",
-    "score": 0.917,
-    "flag": "ok"
+    "score": 0.75,
+    "flag": "MISS"
    },
    {
     "line": "So yes, this town is named after Jacob.",
@@ -166,7 +166,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "This town is named after Jacob, Zihron, Yakov, memory of Jacob. But which Jacob? 1882. A hundred Jewish pioneers from Romania settle on the Carmel Ridge. The place is called Zamarin, and within a year, it almost dies. Rocky soil. Malaria. Families leave. Then help comes from Paris. 1883. Baron Edmund de Rothschild takes over and gives it a new name. He builds a winery, with huge cellars carved into the hill. And then, a spy story. Under Ottoman rule, Sarah Aronson and her brothers run nearly, aspiring for Britain. The Baron dies in Paris in 1934, but his will asks to rest here. In 1954, he and his wife are reburied on a hill near the town. So which Jacob? The Baron's father, James Meyer de Rothschild, his Hebrew name, Yaakov. But the name goes back further. In Genesis, Jacob wrestles all night and gets a new name. Zeyron Yaakov, memory of Jacob, and Jacob's other name, Israel. Want a piece of Zihron Yaakov? The link is in my story. So yes, this town is named after Jacob.",
+  "heard": "This town is named after Jacob, Zihron Yaakov, memory of Jacob. But which Jacob? 1882. A hundred Jewish pioneers from Romania settle on the Carmel Ridge. The place is called Zamarin, and within a year, it almost dies. Rocky soil. Malaria. Families leave. Then, help comes from Paris. 1883. Baron Edmund de Rothschild takes over and gives it a new name. He builds a winery with huge cellars carved into the hill, and then a spy story. Under Ottoman rule, Sarah Aronson and her brothers run melee, a secret spy ring for Britain. The Baron dies in Paris in 1934, but his will asks to arrest him. 1954. He and his wife are reburied on a hill near the town. So, which Jacob? The Baron's father, James Meyer de Rothschild. His Hebrew name, Yaakov. But the name goes back further. In Genesis, Jacob wrestles all night and gets a new name. Zeyron Yaakov. Memory of Jacob. And Jacob's other name? Israel. One piece is Zivron Yaakov. The link is in my story. So yes, this town is named after Jacob.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -180,8 +180,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.0,
-  "true_peak": -1.6
+  "lufs": -15.9,
+  "true_peak": -2.2
  },
  "photos": [
   {
@@ -228,7 +228,7 @@
  "lint_warnings": [
   "hook has no number"
  ],
- "render_s": 249.3,
+ "render_s": 257.1,
  "pron_gate": {
   "result": "pass",
   "n": 37,
