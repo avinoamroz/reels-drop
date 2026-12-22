@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "Genocide?|Population grew *5x*",
- "duration": 46.2,
+ "duration": 47.27,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.6
+  "lufs": -16.2,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/genocide_population_v1.mp4",
@@ -83,7 +83,7 @@
   }
  ],
  "transcript": {
-  "score": 0.993,
+  "score": 0.985,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -123,12 +123,12 @@
    },
    {
     "line": "Cambodia: one in five people, dead in under four years.",
-    "score": 1.0,
+    "score": 0.8,
     "flag": "ok"
    },
    {
-    "line": "Rwanda's Tutsi: three in four, killed in a hundred days.",
-    "score": 0.9,
+    "line": "Rwanda's Tutsi: three in four, killed in one hundred days.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -157,7 +157,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Genocide? The population grew five times. The word has followed Israel since 1982. Now it's at the world court. So let's count. Judea and Samaria. The West Bank. Plus Gaza. 1967. About one million people. 2025, five and a half million. Now watch what genocide really does to a population. Jews in Europe? Nine and a half million. By 1950, three and a half. Cambodia? One in five people. Dead in under four years. Rwanda's Tutsi, 3 in 4, killed in 100 days, and Gaza. In this war, its population fell about 10%, says the Palestinian Statistics Bureau. But with Judea and Samaria, the total still grew. Real genocide drives the line down. This line went up five times. Send this to the next person who says genocide.",
+  "heard": "Genocide. The population grew five times. The word has followed Israel since 1982. Now, it's at the world court. So let's count. Judea and Samaria. The West Bank, plus Gaza. 1967. About one million people. 2025. Five and a half million. Now, watch what genocide really does to a population. Jews in Europe. Nine and a half million. By 1950. Three and a half. Cambodia won five people, dead in under four years. Rwanda's Tutsi, three in four, killed in 100 days, and Gaza in this war. Its population fell about 10%, says the Palestinian Statistics Bureau. But with Judea and Samaria, the total still grew. Real genocide drives the line down. This line went up five times. Send this to the next person who says genocide.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -165,25 +165,23 @@
   "result": "fail",
   "enforced": true,
   "violations": [
-   "OUTSIDE t 0.00 to 46.00 s: brand \"ISRAEL FACTS · NOAM ROZ · POPULATION 2026\" (box x 29 to 951, y 262 to 290) crosses the left edge 60, right edge 920, IG buttons",
-   "OUTSIDE t 3.00 to 7.00 s: fact source \"UN GENERAL ASSEMBLY · RES. 37/123 D · 1982\" (box x 92 to 1036, y 592 to 620) crosses the right edge 920, IG buttons",
-   "OUTSIDE t 5.75 to 7.00 s: fact source \"ICJ · SOUTH AFRICA V. ISRAEL · DEC 2023\" (box x 92 to 969, y 822 to 850) crosses the right edge 920, IG buttons"
+   "OVERLAP t 32.50 s: map label \"Gaza\" overlaps title \"Genocide? Count the people.\""
   ],
   "warnings": [],
   "file": "out/genocide_population_v1.layout.json",
   "igmask": "previews/genocide_population_v1_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 46.19,
+ "body_s": 47.28,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.6
+  "lufs": -16.2,
+  "true_peak": -1.9
  },
  "lint_warnings": [],
- "render_s": 176.5,
+ "render_s": 104.4,
  "pron_gate": {
   "result": "pass",
-  "n": 22,
+  "n": 23,
   "failed": [],
   "unknown": [
    "bank",
