@@ -27,10 +27,11 @@
   },
   {
    "say": "Hint: more people live there than anywhere else on Earth. India.",
-   "screen": "More people than *anywhere* on Earth"
+   "screen": "More people than *anywhere* on Earth",
+   "at": "L1:there"
   },
   {
-   "say": "By tradition, Jews reached Kerala about two thousand years ago.",
+   "say": "By tradition, the first Jews reached Kerala about two thousand years ago.",
    "screen": "Jews in India: *2,000* years"
   },
   {
@@ -54,7 +55,7 @@
    "screen": "What almost *nobody* knows"
   },
   {
-   "say": "In Kochi stands a synagogue built in fifteen sixty-eight. It's still in use.",
+   "say": "In Kochi, there's a synagogue built in fifteen sixty-eight. It's still in use.",
    "screen": "Kochi, *1568*"
   },
   {
@@ -104,10 +105,10 @@
    {
     "at": 0.05,
     "view": [
-     64.0,
-     23.0,
-     62.0,
-     760
+     78.0,
+     21.0,
+     40.0,
+     800
     ],
     "dur": 1.4
    },
@@ -143,6 +144,13 @@
    }
   ],
   "highlight": [
+   {
+    "at": 0.1,
+    "until": "L1:india-0.3",
+    "code": "IND",
+    "color": "#45A4DD",
+    "alpha": 0.5
+   },
    {
     "at": "L1:india-0.3",
     "until": "END",
@@ -207,6 +215,41 @@
    }
   ],
   "pins": [
+   {
+    "at": 0.2,
+    "until": "L1:india",
+    "lon": 76.26,
+    "lat": 9.97,
+    "color": "yellow"
+   },
+   {
+    "at": 0.42,
+    "until": "L1:india",
+    "lon": 73.0,
+    "lat": 17.6,
+    "color": "yellow"
+   },
+   {
+    "at": 0.64,
+    "until": "L1:india",
+    "lon": 72.88,
+    "lat": 19.08,
+    "color": "yellow"
+   },
+   {
+    "at": 0.86,
+    "until": "L1:india",
+    "lon": 88.36,
+    "lat": 22.57,
+    "color": "yellow"
+   },
+   {
+    "at": 1.08,
+    "until": "L1:india",
+    "lon": 93.9,
+    "lat": 24.8,
+    "color": "yellow"
+   },
    {
     "at": "L2:kerala",
     "until": "L7-0.1",
@@ -278,30 +321,6 @@
   ],
   "counter": [
    {
-    "label": "Years of Jewish life here",
-    "at": 0,
-    "until": "L1-0.05",
-    "y": 1080,
-    "steps": [
-     {
-      "at": 0.0,
-      "value": 0
-     },
-     {
-      "at": 0.15,
-      "value": 700
-     },
-     {
-      "at": 0.6,
-      "value": 1400
-     },
-     {
-      "at": 1.05,
-      "value": 2000
-     }
-    ]
-   },
-   {
     "label": "Jews of Indian origin in Israel",
     "at": "L13:over",
     "until": "L13e+0.3",
@@ -321,7 +340,7 @@
     "file": "templates/photos/india_jews_2000_years/ijf_cochinjews.jpg",
     "at": "L2:about",
     "until": "L2e+0.1",
-    "credit": "Cochin Jews, c. 1900: Jewish Encyclopedia, public domain",
+    "credit": "Cochin Jews, c. 1900: public domain",
     "kb": [
      0.5,
      0.45,
@@ -336,7 +355,7 @@
     "file": "templates/photos/india_jews_2000_years/ijf_jewtown.jpg",
     "at": "L8:synagogue-0.2",
     "until": "L9e+0.1",
-    "credit": "Paradesi Synagogue tower, Kochi: Shyamal, CC BY-SA 3.0",
+    "credit": "Jew Town, Kochi: Shyamal, CC BY-SA 3.0",
     "kb": [
      0.25,
      0.45,
@@ -352,16 +371,16 @@
    {
     "at": "L12",
     "until": "L12e+0.4",
-    "text": "\"More than *2,000 years*|without any fear of|*persecution* or discrimination.\"",
-    "y": 820,
-    "size": 62
+    "text": "\"More than *2,000 years*|without any fear|of *persecution*|or discrimination.\"",
+    "y": 800,
+    "size": 60
    },
    {
     "at": "L12+0.6",
     "until": "L12e+0.4",
-    "text": "Kobbi Shoshani, Israel's Consul General, Mumbai",
-    "y": 1130,
-    "size": 40
+    "text": "Kobbi Shoshani|Israel's Consul General, Mumbai",
+    "y": 1140,
+    "size": 44
    },
    {
     "at": "L14",
@@ -386,13 +405,13 @@
    "until": "L6"
   },
   {
-   "label": "Israel Govt decision on Bnei Menashe, The Week",
+   "label": "Israel Govt decision, The Week",
    "year": 2025,
    "at": "L6",
    "until": "L7"
   },
   {
-   "label": "Beit Hatfutsot; Fernandes, The Last Jews of Kerala",
+   "label": "Beit Hatfutsot; E. Fernandes",
    "year": 2008,
    "at": "L8",
    "until": "L10"
@@ -429,7 +448,7 @@
   ],
   "line1": "Jews in India",
   "line2": "2,000 YEARS",
-  "sub": "4 COMMUNITIES · 1568 SYNAGOGUE · NO PERSECUTION",
+  "sub": "4 COMMUNITIES · 1568 · NO PERSECUTION",
   "credit": "Jew Town, Kochi: Shyamal, CC BY-SA 3.0"
  }
 }
