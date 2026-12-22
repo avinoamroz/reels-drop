@@ -1,0 +1,1033 @@
+{
+ "id": "india_israel_farms",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*35* farms.|*One* friendship.",
+ "music": {
+  "bed": "warm",
+  "lufs": -16,
+  "duck_db": 12
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.06,
+  "maxpause": 0.15,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Thirty-five": "35",
+  "thirty-five": "35",
+  "two thousand eight": "2008",
+  "twelve": "12",
+  "twenty-five million": "25 million",
+  "a hundred and twenty thousand": "120,000",
+  "thirty-seven percent": "37%"
+ },
+ "lines": [
+  {
+   "say": "Thirty-five farms. One friendship.",
+   "gap": 0.05
+  },
+  {
+   "say": "India and Israel built them together. So how did one become thirty-five?",
+   "screen": "How did *one* become *35?*"
+  },
+  {
+   "say": "It began in two thousand eight, with one centre in Haryana.",
+   "screen": "*2008:* one centre"
+  },
+  {
+   "say": "Then it started to grow.",
+   "screen": "Then it started to *grow*"
+  },
+  {
+   "say": "Mangoes in Maharashtra. Citrus in Mizoram. Date palms in Rajasthan."
+  },
+  {
+   "say": "Today: thirty-five centres of excellence, across twelve states.",
+   "screen": "*35* centres. *12* states."
+  },
+  {
+   "say": "So what happens inside one?",
+   "screen": "What happens *inside?*"
+  },
+  {
+   "say": "Israeli drip irrigation: water, drop by drop, right to the root.",
+   "screen": "Drip: *drop by drop*"
+  },
+  {
+   "say": "Over twenty-five million vegetable seedlings, every year."
+  },
+  {
+   "say": "And about a hundred and twenty thousand farmers trained, every year."
+  },
+  {
+   "say": "But did it actually work?",
+   "screen": "Did it *work?*"
+  },
+  {
+   "say": "In Haryana, where it all began, fruit and vegetable yields rose thirty-seven percent."
+  },
+  {
+   "say": "One centre became thirty-five. That's what friendship grows.",
+   "screen": "*35* farms. *One* friendship."
+  },
+  {
+   "say": "Is there a centre in your state? Tell me below."
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "hook_y": 600,
+  "cam0": [
+   80.0,
+   23.0,
+   40.0
+  ],
+  "tail": 0.35,
+  "brand": {
+   "text": "Israel Facts · Noam Roz",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L13",
+     "END"
+    ]
+   ]
+  },
+  "cams": [
+   {
+    "at": 0.05,
+    "view": [
+     80.0,
+     22.0,
+     32.0,
+     800
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L1:together",
+    "view": [
+     62.0,
+     25.0,
+     62.0,
+     760
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L2-0.2",
+    "view": [
+     80.0,
+     22.0,
+     31.0,
+     800
+    ],
+    "dur": 1.2
+   }
+  ],
+  "highlight": [
+   {
+    "at": 0.2,
+    "until": "END",
+    "code": "IND",
+    "color": "#45A4DD",
+    "alpha": 0.45
+   },
+   {
+    "at": "L1:israel-0.2",
+    "until": "L2",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.9
+   }
+  ],
+  "names": [
+   {
+    "at": "L2:haryana",
+    "until": "L3:grow",
+    "text": "Gharaunda, Haryana",
+    "lon": 76.97,
+    "lat": 29.54,
+    "size": 44,
+    "dy": -60
+   },
+   {
+    "at": "L4:maharashtra",
+    "until": "L5-0.1",
+    "text": "Maharashtra",
+    "lon": 73.19,
+    "lat": 17.76,
+    "size": 44,
+    "dy": 70
+   },
+   {
+    "at": "L4:mizoram",
+    "until": "L5-0.1",
+    "text": "Mizoram",
+    "lon": 92.73,
+    "lat": 22.88,
+    "size": 44,
+    "dy": 70
+   },
+   {
+    "at": "L4:rajasthan",
+    "until": "L5-0.1",
+    "text": "Rajasthan",
+    "lon": 70.91,
+    "lat": 26.92,
+    "size": 44,
+    "dy": 70
+   }
+  ],
+  "icons": [
+   {
+    "at": "L4:mangoes",
+    "until": "L5-0.1",
+    "lon": 73.19,
+    "lat": 17.76,
+    "emo": "🥭",
+    "size": 84
+   },
+   {
+    "at": "L4:citrus",
+    "until": "L5-0.1",
+    "lon": 92.0,
+    "lat": 22.88,
+    "emo": "🍊",
+    "size": 84
+   },
+   {
+    "at": "L4:date",
+    "until": "L5-0.1",
+    "lon": 70.91,
+    "lat": 26.92,
+    "emo": "🌴",
+    "size": 84
+   }
+  ],
+  "dots": [
+   {
+    "at": 0.1,
+    "until": "L1:together",
+    "lon": 76.97,
+    "lat": 29.54,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.145,
+    "until": "L1:together",
+    "lon": 74.85,
+    "lat": 29.6,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.19,
+    "until": "L1:together",
+    "lon": 77.05,
+    "lat": 30.0,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.235,
+    "until": "L1:together",
+    "lon": 76.85,
+    "lat": 29.92,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.28,
+    "until": "L1:together",
+    "lon": 76.13,
+    "lat": 28.79,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.325,
+    "until": "L1:together",
+    "lon": 70.55,
+    "lat": 21.05,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.37,
+    "until": "L1:together",
+    "lon": 73.03,
+    "lat": 23.6,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.415,
+    "until": "L1:together",
+    "lon": 69.78,
+    "lat": 23.2,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.46,
+    "until": "L1:together",
+    "lon": 75.0,
+    "lat": 15.46,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.505,
+    "until": "L1:together",
+    "lon": 75.7,
+    "lat": 16.18,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.55,
+    "until": "L1:together",
+    "lon": 78.13,
+    "lat": 13.14,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.595,
+    "until": "L1:together",
+    "lon": 73.19,
+    "lat": 17.76,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.64,
+    "until": "L1:together",
+    "lon": 79.09,
+    "lat": 21.15,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.685,
+    "until": "L1:together",
+    "lon": 74.65,
+    "lat": 19.39,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.73,
+    "until": "L1:together",
+    "lon": 75.34,
+    "lat": 19.88,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.775,
+    "until": "L1:together",
+    "lon": 75.91,
+    "lat": 31.53,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.82,
+    "until": "L1:together",
+    "lon": 75.5,
+    "lat": 31.44,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.865,
+    "until": "L1:together",
+    "lon": 74.95,
+    "lat": 30.21,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.91,
+    "until": "L1:together",
+    "lon": 75.86,
+    "lat": 25.18,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 0.955,
+    "until": "L1:together",
+    "lon": 76.05,
+    "lat": 26.85,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.0,
+    "until": "L1:together",
+    "lon": 70.91,
+    "lat": 26.92,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.045,
+    "until": "L1:together",
+    "lon": 77.79,
+    "lat": 12.58,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.09,
+    "until": "L1:together",
+    "lon": 77.9,
+    "lat": 10.4,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.135,
+    "until": "L1:together",
+    "lon": 92.73,
+    "lat": 22.88,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.18,
+    "until": "L1:together",
+    "lon": 79.92,
+    "lat": 27.05,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.225,
+    "until": "L1:together",
+    "lon": 82.73,
+    "lat": 26.8,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.27,
+    "until": "L1:together",
+    "lon": 78.34,
+    "lat": 12.75,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.315,
+    "until": "L1:together",
+    "lon": 85.4,
+    "lat": 25.25,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.36,
+    "until": "L1:together",
+    "lon": 85.21,
+    "lat": 25.69,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.405,
+    "until": "L1:together",
+    "lon": 78.45,
+    "lat": 17.51,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.45,
+    "until": "L1:together",
+    "lon": 88.39,
+    "lat": 22.9,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.495,
+    "until": "L1:together",
+    "lon": 76.93,
+    "lat": 31.71,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": 1.54,
+    "until": "L1:together",
+    "lon": 76.66,
+    "lat": 28.61,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L2:haryana",
+    "until": "END",
+    "lon": 76.97,
+    "lat": 29.54,
+    "n": 1,
+    "r": 13,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.00",
+    "until": "END",
+    "lon": 74.85,
+    "lat": 29.6,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.12",
+    "until": "END",
+    "lon": 77.05,
+    "lat": 30.0,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.24",
+    "until": "END",
+    "lon": 76.85,
+    "lat": 29.92,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.36",
+    "until": "END",
+    "lon": 76.13,
+    "lat": 28.79,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.48",
+    "until": "END",
+    "lon": 70.55,
+    "lat": 21.05,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.60",
+    "until": "END",
+    "lon": 73.03,
+    "lat": 23.6,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.72",
+    "until": "END",
+    "lon": 69.78,
+    "lat": 23.2,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.84",
+    "until": "END",
+    "lon": 75.0,
+    "lat": 15.46,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+0.96",
+    "until": "END",
+    "lon": 75.7,
+    "lat": 16.18,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.08",
+    "until": "END",
+    "lon": 78.13,
+    "lat": 13.14,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.20",
+    "until": "END",
+    "lon": 73.19,
+    "lat": 17.76,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.32",
+    "until": "END",
+    "lon": 79.09,
+    "lat": 21.15,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.44",
+    "until": "END",
+    "lon": 74.65,
+    "lat": 19.39,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.56",
+    "until": "END",
+    "lon": 75.34,
+    "lat": 19.88,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.68",
+    "until": "END",
+    "lon": 75.91,
+    "lat": 31.53,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.80",
+    "until": "END",
+    "lon": 75.5,
+    "lat": 31.44,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+1.92",
+    "until": "END",
+    "lon": 74.95,
+    "lat": 30.21,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.04",
+    "until": "END",
+    "lon": 75.86,
+    "lat": 25.18,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.16",
+    "until": "END",
+    "lon": 76.05,
+    "lat": 26.85,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.28",
+    "until": "END",
+    "lon": 70.91,
+    "lat": 26.92,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.40",
+    "until": "END",
+    "lon": 77.79,
+    "lat": 12.58,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.52",
+    "until": "END",
+    "lon": 77.9,
+    "lat": 10.4,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.64",
+    "until": "END",
+    "lon": 92.73,
+    "lat": 22.88,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.76",
+    "until": "END",
+    "lon": 79.92,
+    "lat": 27.05,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+2.88",
+    "until": "END",
+    "lon": 82.73,
+    "lat": 26.8,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.00",
+    "until": "END",
+    "lon": 78.34,
+    "lat": 12.75,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.12",
+    "until": "END",
+    "lon": 85.4,
+    "lat": 25.25,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.24",
+    "until": "END",
+    "lon": 85.21,
+    "lat": 25.69,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.36",
+    "until": "END",
+    "lon": 78.45,
+    "lat": 17.51,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.48",
+    "until": "END",
+    "lon": 88.39,
+    "lat": 22.9,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.60",
+    "until": "END",
+    "lon": 76.93,
+    "lat": 31.71,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   },
+   {
+    "at": "L3:grow+3.72",
+    "until": "END",
+    "lon": 76.66,
+    "lat": 28.61,
+    "n": 1,
+    "r": 11,
+    "color": "yellow",
+    "fill": 0.01
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/india_israel_farms/ifa_polyhouse.jpg",
+    "at": "L6:inside-0.3",
+    "until": "L7:israeli",
+    "credit": "Polyhouses, Himachal Pradesh: Harvinder Chandigarh, CC BY-SA 4.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.45,
+     0.55,
+     1.15
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/india_israel_farms/mw_drip.jpg",
+    "at": "L7:israeli",
+    "until": "L7e+0.1",
+    "credit": "Drip irrigation, Israel: Juandev, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.6,
+     1.2
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/india_israel_farms/ifa_farmer.jpg",
+    "at": "L9",
+    "until": "L10",
+    "credit": "Vegetable field, Goa: Kshama.nar, CC BY-SA 3.0",
+    "kb": [
+     0.45,
+     0.6,
+     1.0,
+     0.45,
+     0.6,
+     1.15
+    ],
+    "dim": 0.35
+   }
+  ],
+  "big": [
+   {
+    "at": "L8:twenty",
+    "until": "L8e+0.3",
+    "value": 25,
+    "from": 0,
+    "suffix": " million",
+    "sub": "vegetable seedlings a year"
+   },
+   {
+    "at": "L11:rose",
+    "until": "L11e+0.4",
+    "value": 37,
+    "from": 0,
+    "prefix": "+",
+    "suffix": "%",
+    "sub": "Haryana yields, 2010 to 2024"
+   }
+  ],
+  "counter": [
+   {
+    "label": "Farmers trained, every year",
+    "at": "L9:about",
+    "until": "L9e+0.3",
+    "y": 1080,
+    "steps": [
+     {
+      "at": "L9:hundred",
+      "value": 120000,
+      "text": "1.2 lakh",
+      "src": "120,000 farmers"
+     }
+    ]
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L13",
+    "until": "END",
+    "text": "Is there a centre|*in your state?*",
+    "y": 1000,
+    "size": 64
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "MEA India brief, Feb; The Pioneer, Jul",
+   "year": 2026,
+   "at": 0,
+   "until": "L2"
+  },
+  {
+   "label": "The Pioneer, 24 Jul",
+   "year": 2026,
+   "at": "L2",
+   "until": "L4"
+  },
+  {
+   "label": "Embassy of Israel in India: list of centres",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "MEA India brief, Feb; The Pioneer, Jul",
+   "year": 2026,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "Drip irrigation: Netafim, Israel",
+   "year": 1965,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "The Pioneer, 24 Jul",
+   "year": 2026,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "Indian Express, Haryana horticulture data",
+   "year": 2025,
+   "at": "L11",
+   "until": "L12"
+  }
+ ],
+ "caption_en": "35 farms. One friendship. 🇮🇳🇮🇱🌱\n\nThe Indo-Israel Agriculture Project began in 2008 with one Centre of Excellence at Gharaunda, Haryana. Indian states build and run the centres, Israel (MASHAV) brings the know-how: drip irrigation, fertigation, protected cultivation, new orchards.\n\n• Today: 35 centres of excellence across 12 states (43 approved)\n• Mangoes in Maharashtra, citrus in Mizoram, date palms in Rajasthan, vegetables, flowers, beekeeping\n• Over 25 million vegetable seedlings a year\n• About 1.2 lakh (120,000) farmers trained every year\n• In Haryana, where it began, fruit and vegetable yields rose 37% (12.07 to 16.56 t/ha, 2010 to 2024)\n\nIs there a centre in your state? Tell me below 👇\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "35 חוות. חברות אחת. פרויקט החקלאות הודו ישראל התחיל ב־2008 עם מרכז מצוינות אחד בהריאנה. היום יש 35 מרכזים ב־12 מדינות בהודו: מנגו, הדרים, תמרים וירקות, טפטוף ישראלי, יותר מ־25 מיליון שתילי ירקות בשנה וכ־120,000 חקלאים שעוברים הכשרה כל שנה. בהריאנה היבולים עלו ב־37%.\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.\n\nSources: India Ministry of External Affairs, India-Israel bilateral brief, Feb 2026 (43 centres approved, 35 functional). The Pioneer, \"India and Israel cross new agricultural milestone\", 24 Jul 2026 (35 centres, 12 states, 2008 start, 25 million seedlings, 1.2 lakh farmers). Embassy of Israel in India, Centres of Excellence list (accessed Dec 2026). The Indian Express via FreshPlaza, 18 Apr 2025 (Haryana yields 2010 to 2024). Netafim, drip irrigation, 1965.\nPhotos, Wikimedia Commons: polyhouses, Solan, Himachal Pradesh, Harvinder Chandigarh, CC BY-SA 4.0; drip irrigation, Rishpon, Israel, Juandev, CC BY-SA 3.0; vegetable field, Aldona, Goa, Kshama.nar, CC BY-SA 3.0. Map dots: 33 centres with published locations.",
+ "hashtags": [
+  "#India",
+  "#Israel",
+  "#IndiaIsrael",
+  "#Agriculture",
+  "#DripIrrigation",
+  "#Farming"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/india_israel_farms/ifa_polyhouse.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "India and Israel",
+  "line2": "35 FARMS",
+  "sub": "12 STATES · 25M SEEDLINGS A YEAR · SINCE 2008",
+  "credit": "Polyhouses, Himachal Pradesh: Harvinder Chandigarh, CC BY-SA 4.0"
+ }
+}

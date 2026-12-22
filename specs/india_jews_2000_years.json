@@ -1,0 +1,435 @@
+{
+ "id": "india_jews_2000_years",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "*2,000* years.|*No* antisemitism?",
+ "music": {
+  "bed": "warm",
+  "lufs": -16,
+  "duck_db": 12
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.06,
+  "maxpause": 0.15,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Two thousand": "2,000",
+  "two thousand": "2,000",
+  "fifteen sixty-eight": "1568",
+  "a hundred thousand": "100,000"
+ },
+ "lines": [
+  {
+   "say": "Two thousand years. No antisemitism. Where?",
+   "gap": 0.05
+  },
+  {
+   "say": "Hint: more people live there than anywhere else on Earth. India.",
+   "screen": "More people than *anywhere* on Earth"
+  },
+  {
+   "say": "By tradition, Jews reached Kerala about two thousand years ago.",
+   "screen": "Jews in India: *2,000* years"
+  },
+  {
+   "say": "But they weren't the only ones.",
+   "screen": "Not the *only* ones"
+  },
+  {
+   "say": "The Bene Israel, on the Konkan coast.",
+   "screen": "*Bene Israel*"
+  },
+  {
+   "say": "Baghdadi Jews, in Mumbai and Kolkata.",
+   "screen": "*Baghdadi* Jews"
+  },
+  {
+   "say": "And the Bnei Menashe, in the northeast.",
+   "screen": "*Bnei Menashe*"
+  },
+  {
+   "say": "Now, the part almost nobody knows.",
+   "screen": "What almost *nobody* knows"
+  },
+  {
+   "say": "In Kochi stands a synagogue built in fifteen sixty-eight. It's still in use.",
+   "screen": "Kochi, *1568*"
+  },
+  {
+   "say": "The oldest active synagogue in the whole Commonwealth.",
+   "screen": "Oldest *active* synagogue in the Commonwealth"
+  },
+  {
+   "say": "So, was there really no persecution?",
+   "screen": "Really *no* persecution?"
+  },
+  {
+   "say": "Israel's consul general in Mumbai put it plainly."
+  },
+  {
+   "say": "Jews have lived in India for more than two thousand years, without any fear of persecution or discrimination."
+  },
+  {
+   "say": "And today? Over a hundred thousand Jews of Indian origin live in Israel."
+  },
+  {
+   "say": "Send this to an Indian friend, and ask them:"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "hook_y": 600,
+  "cam0": [
+   62.0,
+   24.0,
+   70.0
+  ],
+  "tail": 0.35,
+  "brand": {
+   "text": "Israel Facts · Noam Roz",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L14",
+     "END"
+    ]
+   ]
+  },
+  "cams": [
+   {
+    "at": 0.05,
+    "view": [
+     64.0,
+     23.0,
+     62.0,
+     760
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L1:india-0.6",
+    "view": [
+     81.0,
+     20.5,
+     31.0,
+     800
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L13-0.2",
+    "view": [
+     58.0,
+     24.0,
+     58.0,
+     760
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L14",
+    "view": [
+     62.0,
+     24.0,
+     70.0,
+     760
+    ],
+    "dur": 1.2
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L1:india-0.3",
+    "until": "END",
+    "code": "IND",
+    "flag": "IN",
+    "alpha": 0.9
+   },
+   {
+    "at": "L13",
+    "until": "END",
+    "code": "ISR",
+    "flag": "IL",
+    "alpha": 0.9
+   }
+  ],
+  "names": [
+   {
+    "at": "L2:kerala",
+    "until": "L7-0.1",
+    "text": "Kochi, Kerala",
+    "lon": 76.26,
+    "lat": 9.97,
+    "size": 44,
+    "dy": -58
+   },
+   {
+    "at": "L4:konkan",
+    "until": "L5-0.1",
+    "text": "Konkan coast",
+    "lon": 73.0,
+    "lat": 17.6,
+    "size": 44,
+    "dx": -40,
+    "dy": -58
+   },
+   {
+    "at": "L5:mumbai",
+    "until": "L7-0.1",
+    "text": "Mumbai",
+    "lon": 72.88,
+    "lat": 19.08,
+    "size": 44,
+    "dy": -58
+   },
+   {
+    "at": "L5:kolkata",
+    "until": "L7-0.1",
+    "text": "Kolkata",
+    "lon": 88.36,
+    "lat": 22.57,
+    "size": 44,
+    "dy": -58
+   },
+   {
+    "at": "L6:northeast",
+    "until": "L7-0.1",
+    "text": "Manipur, Mizoram",
+    "lon": 93.3,
+    "lat": 24.3,
+    "size": 44,
+    "dy": -58
+   }
+  ],
+  "pins": [
+   {
+    "at": "L2:kerala",
+    "until": "L7-0.1",
+    "lon": 76.26,
+    "lat": 9.97,
+    "color": "yellow"
+   },
+   {
+    "at": "L4:konkan",
+    "until": "L5-0.1",
+    "lon": 73.0,
+    "lat": 17.6,
+    "color": "yellow"
+   },
+   {
+    "at": "L5:mumbai",
+    "until": "L7-0.1",
+    "lon": 72.88,
+    "lat": 19.08,
+    "color": "yellow"
+   },
+   {
+    "at": "L5:kolkata",
+    "until": "L7-0.1",
+    "lon": 88.36,
+    "lat": 22.57,
+    "color": "yellow"
+   },
+   {
+    "at": "L6:northeast",
+    "until": "L7-0.1",
+    "lon": 93.9,
+    "lat": 24.8,
+    "color": "yellow"
+   },
+   {
+    "at": "L6:northeast+0.2",
+    "until": "L7-0.1",
+    "lon": 92.72,
+    "lat": 23.73,
+    "color": "yellow"
+   }
+  ],
+  "routes": [
+   {
+    "at": "L13",
+    "until": "L13e+0.2",
+    "path": [
+     [
+      72.88,
+      19.08
+     ],
+     [
+      58.0,
+      24.0
+     ],
+     [
+      45.0,
+      27.0
+     ],
+     [
+      34.8,
+      32.08
+     ]
+    ],
+    "kind": "flow",
+    "draw": 1.0
+   }
+  ],
+  "counter": [
+   {
+    "label": "Years of Jewish life here",
+    "at": 0,
+    "until": "L1-0.05",
+    "y": 1080,
+    "steps": [
+     {
+      "at": 0.0,
+      "value": 0
+     },
+     {
+      "at": 0.15,
+      "value": 700
+     },
+     {
+      "at": 0.6,
+      "value": 1400
+     },
+     {
+      "at": 1.05,
+      "value": 2000
+     }
+    ]
+   },
+   {
+    "label": "Jews of Indian origin in Israel",
+    "at": "L13:over",
+    "until": "L13e+0.3",
+    "y": 1080,
+    "steps": [
+     {
+      "at": "L13:hundred",
+      "value": 100000,
+      "text": "100,000+",
+      "src": "MEA India, Feb 2026"
+     }
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/india_jews_2000_years/ijf_cochinjews.jpg",
+    "at": "L2:about",
+    "until": "L2e+0.1",
+    "credit": "Cochin Jews, c. 1900: Jewish Encyclopedia, public domain",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/india_jews_2000_years/ijf_jewtown.jpg",
+    "at": "L8:synagogue-0.2",
+    "until": "L9e+0.1",
+    "credit": "Paradesi Synagogue tower, Kochi: Shyamal, CC BY-SA 3.0",
+    "kb": [
+     0.25,
+     0.45,
+     1.15,
+     0.3,
+     0.45,
+     1.3
+    ],
+    "dim": 0.3
+   }
+  ],
+  "overlays": [
+   {
+    "at": "L12",
+    "until": "L12e+0.4",
+    "text": "\"More than *2,000 years*|without any fear of|*persecution* or discrimination.\"",
+    "y": 820,
+    "size": 62
+   },
+   {
+    "at": "L12+0.6",
+    "until": "L12e+0.4",
+    "text": "Kobbi Shoshani, Israel's Consul General, Mumbai",
+    "y": 1130,
+    "size": 40
+   },
+   {
+    "at": "L14",
+    "until": "END",
+    "text": "Send this to an *Indian friend.*",
+    "y": 1000,
+    "size": 60
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "UN World Population Prospects",
+   "year": 2024,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Minority Rights Group: Jews of India",
+   "year": 2018,
+   "at": "L2",
+   "until": "L6"
+  },
+  {
+   "label": "Israel Govt decision on Bnei Menashe, The Week",
+   "year": 2025,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Beit Hatfutsot; Fernandes, The Last Jews of Kerala",
+   "year": 2008,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "K. Shoshani to ANI, The Tribune, 28 Jan",
+   "year": 2025,
+   "at": "L11",
+   "until": "L13"
+  },
+  {
+   "label": "Ministry of External Affairs, India, Feb",
+   "year": 2026,
+   "at": "L13",
+   "until": "L14"
+  }
+ ],
+ "caption_en": "2,000 years. No antisemitism? 🇮🇳🇮🇱\n\nBy tradition, Jews reached Kerala about 2,000 years ago, after the destruction of the Second Temple. They weren't the only ones:\n• Cochin Jews, in Kochi, Kerala\n• Bene Israel, on the Konkan coast\n• Baghdadi Jews, in Mumbai and Kolkata (from the early 1800s)\n• Bnei Menashe, in Manipur and Mizoram\n\nIn Kochi, the Paradesi Synagogue was built in 1568 and is still in use: the oldest active synagogue in the Commonwealth.\n\nIsrael's Consul General in Mumbai, Kobbi Shoshani (Jan 2025): \"Jews have lived in India for more than 2,000 years without any fear of persecution or discrimination.\"\nIsrael's Ambassador Reuven Azar (Nov 2024): \"There has never been in India any sign of anti-semitism.\"\n\nToday over 100,000 Jews of Indian origin live in Israel.\n\nSend this to an Indian friend, and ask them: where? 🤍\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "אלפיים שנה בלי אנטישמיות? לפי המסורת, יהודים הגיעו לקרלה שבהודו לפני כאלפיים שנה. אחריהם בני ישראל בחוף קונקן, היהודים הבגדדים במומבאי ובכלכותה, ובני מנשה בצפון מזרח הודו. בית הכנסת פרדסי בקוצ'ין נבנה ב־1568 ופעיל עד היום. היום חיים בישראל יותר מ־100,000 יהודים ממוצא הודי.\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.\n\nSources: Minority Rights Group, World Directory of Minorities: Jews of India (2018). UN World Population Prospects 2024. Government of Israel decision on the Bnei Menashe, via The Week (Nov 2025). Paradesi Synagogue: Beit Hatfutsot database; Edna Fernandes, The Last Jews of Kerala (2008). Kobbi Shoshani to ANI, The Tribune, 28 Jan 2025. Reuven Azar to ANI, ThePrint, 8 Nov 2024. India Ministry of External Affairs, India-Israel bilateral brief, Feb 2026.\nPhotos, Wikimedia Commons: Cochin Jews c. 1900, Jewish Encyclopedia, public domain; Jew Town, Kochi, Shyamal, CC BY-SA 3.0.",
+ "hashtags": [
+  "#India",
+  "#Israel",
+  "#IndiaIsrael",
+  "#IndianJews",
+  "#Kochi",
+  "#JewishHistory"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/india_jews_2000_years/ijf_jewtown.jpg",
+  "focus": [
+   0.25,
+   0.4
+  ],
+  "line1": "Jews in India",
+  "line2": "2,000 YEARS",
+  "sub": "4 COMMUNITIES · 1568 SYNAGOGUE · NO PERSECUTION",
+  "credit": "Jew Town, Kochi: Shyamal, CC BY-SA 3.0"
+ }
+}
