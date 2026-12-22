@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "map_counter",
  "hook": "*2,000* years.|*No* antisemitism?",
- "duration": 43.97,
+ "duration": 45.63,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -2.2
  },
  "outputs": {
   "mp4": "out/india_jews_2000_years.mp4",
@@ -43,13 +43,13 @@
    "until": "L6"
   },
   {
-   "label": "Israel Govt decision on Bnei Menashe, The Week",
+   "label": "Israel Govt decision, The Week",
    "year": 2025,
    "at": "L6",
    "until": "L7"
   },
   {
-   "label": "Beit Hatfutsot; Fernandes, The Last Jews of Kerala",
+   "label": "Beit Hatfutsot; E. Fernandes",
    "year": 2008,
    "at": "L8",
    "until": "L10"
@@ -68,7 +68,7 @@
   }
  ],
  "transcript": {
-  "score": 0.948,
+  "score": 0.971,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -82,7 +82,7 @@
     "flag": "ok"
    },
    {
-    "line": "By tradition, Jews reached Kerala about two thousand years ago.",
+    "line": "By tradition, the first Jews reached Kerala about two thousand years ago.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -112,8 +112,8 @@
     "flag": "ok"
    },
    {
-    "line": "In Kochi stands a synagogue built in fifteen sixty-eight. It's still in use.",
-    "score": 0.857,
+    "line": "In Kochi, there's a synagogue built in fifteen sixty-eight. It's still in use.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -138,7 +138,7 @@
    },
    {
     "line": "And today? Over a hundred thousand Jews of Indian origin live in Israel.",
-    "score": 0.923,
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -147,36 +147,31 @@
     "flag": "ok"
    }
   ],
-  "heard": "2,000 years, no anti-Semitism. Where? Hint, more people live there than anywhere else on earth, India. By tradition, Jews reached Kerala about 2,000 years ago. But they weren't the only ones. The Bini Israel on the Konkan coast, Baghdadi Jews in Mumbai and Kolkata, and the Binai Manasha in the northeast. Now, the part almost nobody knows. In Kochi stanza synagogue built in 1568, it's still in use. The oldest active synagogue in the whole commonwealth. So was there really no persecution? Israel's consul general in Mumbai put it plainly. Jews have lived in India for more than 2,000 years without any fear of persecution or discrimination. And today, over 100,000 Jews of Indian origin live in Israel. Send this to an Indian friend and ask them.",
+  "heard": "2,000 years. No anti-Semitism. Where? Hint. More people live there than anywhere else on earth. India. By tradition, the first Jews reached Kerala about 2,000 years ago. But they weren't the only ones. The Bini Israel on the Konkan coast. Baghdadi Jews in Mumbai and Kolkata, and the B'nai Manasha in the northeast. Now, the part almost nobody knows. In Kochi, there's a synagogue built in 1568. It's still in use. The oldest active synagogue in the whole commonwealth. So, was there really no persecution? Israel's consul general in Mumbai put it plainly. Jews have lived in India for more than 2,000 years without any fear of persecution or discrimination. And today, over a hundred thousand Jews of Indian origin live in Israel. Send this to an Indian friend and ask them.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OVERLAP t 3.00 s: title \"More people than anywhere on Earth\" overlaps hook \"hook\"",
-   "OVERLAP t 32.25 to 37.75 s: overlay \"without any fear of\" overlaps overlay \"persecution or discrimination.\"\""
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/india_jews_2000_years.layout.json",
   "igmask": "previews/india_jews_2000_years_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 43.98,
+ "body_s": 45.64,
  "opener": null,
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -2.0
+  "lufs": -16.0,
+  "true_peak": -2.2
  },
  "lint_warnings": [],
- "render_s": 101.3,
+ "render_s": 135.7,
  "pron_gate": {
-  "result": "fail",
+  "result": "pass",
   "n": 25,
-  "failed": [
-   "years (score 0.40 < 0.5)"
-  ],
+  "failed": [],
   "unknown": [
    "an",
    "baghdadi",
