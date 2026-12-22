@@ -18,6 +18,10 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   clock     {steps: [{at, year}], x, y, size, label}   the year, linear between steps
   series    {name: [[year, value], ...]}      linear between points (0 before the first point unless "hold0")
   total     {series, label, x, y, size, lsize, fmt: "int" | "k" | "M" | "M1", prefix, suffix, at, until}
+  totals    [total, ...]  one total per beat, each in its own at/until window (22 Dec 2026), extra keys: col (number colour),
+            maxw, delta: true (green "+445%" / red "-63%" with a triangle under the number, change since the series' first
+            point or since delta_from: year), delta_dec, delta_size. compare rows also take color (bar), tcol (value
+            colour); bars are clamped at vmax; compare val_w
   bars      {x0, x1, y0, rowh, at, until, title, vmax, rows: [{label, series | value, color, hl, fmt, at, year, vmax}]}
             value ticks with the clock (series) or counts up at its `at` (value)
   dots      {unit, unit_y, items: [{year | at, lon, lat, n, r, col, label, ldx, ldy, lsize, ls}]}
@@ -200,6 +204,7 @@ def run(S):
     T_IN = T.E(0) + 0.25
     TOT = D.get("total"); BARS = D.get("bars")
     if TOT: TOT = dict(TOT, t0=A(TOT.get("at"), T_IN), t1=A(TOT.get("until"), END))
+    TOTL = ([TOT] if TOT else []) + [dict(x, t0=A(x.get("at"), T_IN), t1=A(x.get("until"), END)) for x in D.get("totals", [])]
     if BARS:
         BARS = dict(BARS, t0=A(BARS.get("at"), T_IN), t1=A(BARS.get("until"), END))
         for r in BARS["rows"]: r["_at"] = AT(r, "at", BARS["t0"]) if (r.get("at") is not None or r.get("year") is not None) else BARS["t0"]
@@ -369,16 +374,28 @@ def run(S):
                 with LAY.role("clock"):
                     if CLK.get("label", "YEAR"): HO.mono(cv, CLK.get("label", "YEAR"), kx, ky - CLK.get("size", 120) * 0.62 - 8, 36, "#9FD8F0", ka, 3, maxw=PW - 40)
                     cv.text(str(yi), kx, ky, CLK.get("size", 120), YEL, ka, maxw=PW - 40)
-            # running total
-            if TOT:
-                ta = pc * win(t, TOT["t0"] - 0.1, TOT["t1"], 0.3, 0.3)
+            # running total (+ optional "totals": one per beat, each in its own at/until window)
+            for TT in TOTL:
+                ta = pc * win(t, TT["t0"] - 0.1, TT["t1"], 0.3, 0.3)
                 if ta > 0.01:
-                    v = sv(TOT["series"], yr); ty = TOT.get("y", PY0 + 330); tx = TOT.get("x", PCX)
+                    v = sv(TT["series"], yr); ty = TT.get("y", PY0 + 330); tx = TT.get("x", PCX); tmw = TT.get("maxw", PW - 40)
                     with LAY.role("total"):
                         with LAY.group():
-                            for k, ln in enumerate(TOT.get("label", "").split("|")):
-                                HO.mono(cv, ln, tx, ty - TOT.get("size", 96) * 0.62 - 12 - (len(TOT.get("label", "").split("|")) - 1 - k) * 42, 36, "#9FD8F0", ta, 2, maxw=PW - 40)
-                        cv.text(fmtv(v, TOT.get("fmt", "int"), TOT.get("prefix", ""), TOT.get("suffix", ""), TOT.get("dec")), tx, ty, TOT.get("size", 96), WHITE, ta, maxw=PW - 40, minsz=48)
+                            for k, ln in enumerate(TT.get("label", "").split("|")):
+                                HO.mono(cv, ln, tx, ty - TT.get("size", 96) * 0.62 - 12 - (len(TT.get("label", "").split("|")) - 1 - k) * 42, 36, "#9FD8F0", ta, 2, maxw=tmw)
+                        cv.text(fmtv(v, TT.get("fmt", "int"), TT.get("prefix", ""), TT.get("suffix", ""), TT.get("dec")), tx, ty, TT.get("size", 96), TT.get("col", WHITE), ta, maxw=tmw, minsz=48)
+                    if TT.get("delta"):         # change since the series' first point (or since delta_from): green up, red down
+                        b_ = sv(TT["series"], float(TT["delta_from"])) if TT.get("delta_from") is not None else SER[TT["series"]][0][1]
+                        d_ = (v / b_ - 1) * 100 if b_ else 0.0; dd = TT.get("delta_dec", 0)
+                        if abs(d_) >= 0.5 * 10 ** -dd:
+                            up_ = d_ >= 0; dc = "#22C55E" if up_ else "#EF4444"; dsz = TT.get("delta_size", 56)
+                            dtx = ("+" if up_ else "-") + f"{abs(d_):,.{dd}f}%"; dy_ = ty + TT.get("size", 96) * 0.5 + dsz * 0.75
+                            s_ = dsz * 0.3; wtx = cv.tw(dtx, dsz); x_ = tx - (wtx + s_ * 3) / 2
+                            c = cv.c; c.new_path()
+                            if up_: c.move_to(x_, dy_ + s_ * 0.8); c.line_to(x_ + 2 * s_, dy_ + s_ * 0.8); c.line_to(x_ + s_, dy_ - s_ * 0.9)
+                            else: c.move_to(x_, dy_ - s_ * 0.8); c.line_to(x_ + 2 * s_, dy_ - s_ * 0.8); c.line_to(x_ + s_, dy_ + s_ * 0.9)
+                            c.close_path(); cv.col(dc, ta); c.fill()
+                            with LAY.role("total delta"): cv.text(dtx, x_ + s_ * 3, dy_, dsz, dc, ta, align="l", maxw=tmw, minsz=40)
             # live bars
             if BARS:
                 ba = pc * win(t, BARS["t0"] - 0.1, BARS["t1"], 0.35, 0.3)
@@ -442,14 +459,14 @@ def run(S):
                 lx = bx0 + 34
                 if r.get("flag"): WG.flag(cv, r["flag"], lx + 26, y, 52, ra); lx += 66
                 with LAY.role("compare label"): cv.text(r["label"], lx, y, 44, GOLD if hl else WHITE, ra, align="l", maxw=c_.get("lab_w", 300) - (66 if r.get("flag") else 0), minsz=36)
-                gx0 = bx0 + c_.get("lab_w", 300) + 60; gx1 = bx1 - 150; v = float(r["value"]) * eout((t - r["_at"]) / 0.9)
+                gx0 = bx0 + c_.get("lab_w", 300) + 60; gx1 = bx1 - (c_["val_w"] + 50 if c_.get("val_w") else 150); v = float(r["value"]) * eout((t - r["_at"]) / 0.9)
                 if r.get("nodata"):
                     with LAY.role("compare value"):
                         cv.rrect(gx0, y - 22, 160, 44, 10, "#3A4A66", ra); cv.text("NO DATA", gx0 + 80, y, 36, "#D5DEEC", ra, bold=False, shadow=False, maxw=150, minsz=36)
                     continue
-                cv.rrect(gx0, y - 16, max(16, (gx1 - gx0) * v / vmax), 32, 16, GOLD if hl else SKY, 0.95 * ra)
+                cv.rrect(gx0, y - 16, max(16, (gx1 - gx0) * min(1.0, v / vmax)), 32, 16, r.get("color") or (GOLD if hl else SKY), 0.95 * ra)
                 with LAY.role("compare value"):
-                    cv.text(r.get("txt") or fmtv(v, r.get("fmt", "int")), bx1 - 30, y, 44, YEL, ra, align="r", maxw=140, minsz=36)
+                    cv.text(r.get("txt") or fmtv(v, r.get("fmt", "int")), bx1 - 30, y, 44, r.get("tcol", YEL), ra, align="r", maxw=c_.get("val_w", 140), minsz=36)
         # ------------------------------------------------ fact chips
         for f in FACTS:
             fa = win(t, f["t0"] - 0.1, f["t1"], 0.3, 0.3)

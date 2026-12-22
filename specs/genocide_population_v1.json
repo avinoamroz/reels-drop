@@ -1,0 +1,945 @@
+{
+ "id": "genocide_population_v1",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "Genocide?|Population grew *5x*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.07,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "five times": "5 times",
+  "nineteen eighty-two": "1982",
+  "Nineteen sixty-seven": "1967",
+  "one million": "1 million",
+  "Twenty twenty-five": "2025",
+  "five and a half million": "5.5 million",
+  "nine and a half million": "9.5 million",
+  "nineteen fifty": "1950",
+  "three and a half": "3.5 million",
+  "one in five": "1 in 5",
+  "under four years": "under 4 years",
+  "three in four": "3 in 4",
+  "a hundred days": "100 days",
+  "ten percent": "10%"
+ },
+ "lines": [
+  {
+   "say": "Genocide? The population grew five times.",
+   "gap": 0.12
+  },
+  {
+   "say": "The word has followed Israel since nineteen eighty-two. Now it's at the world court."
+  },
+  {
+   "say": "So let's count. Judea and Samaria, the West Bank, plus Gaza."
+  },
+  {
+   "say": "Nineteen sixty-seven: about one million people."
+  },
+  {
+   "say": "Twenty twenty-five: five and a half million."
+  },
+  {
+   "say": "Now watch what genocide really does to a population."
+  },
+  {
+   "say": "Jews in Europe: nine and a half million. By nineteen fifty: three and a half."
+  },
+  {
+   "say": "Cambodia: one in five people, dead in under four years."
+  },
+  {
+   "say": "Rwanda's Tutsi: three in four, killed in a hundred days."
+  },
+  {
+   "say": "And Gaza, in this war?"
+  },
+  {
+   "say": "Its population fell about ten percent, says the Palestinian statistics bureau."
+  },
+  {
+   "say": "But with Judea and Samaria, the total still grew."
+  },
+  {
+   "say": "Real genocide drives the line down. This line went up, five times."
+  },
+  {
+   "say": "Send this to the next person who says genocide."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "POPULATION",
+   "year": 2026
+  },
+  "title": {
+   "text": "Genocide? *Count* the people."
+  },
+  "hook_y": 410,
+  "cam0": [
+   35.0,
+   31.75,
+   3.4,
+   800,
+   470
+  ],
+  "cams": [
+   {
+    "at": "L5:what",
+    "view": [
+     18.0,
+     50.5,
+     34,
+     760,
+     490
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L7-0.2",
+    "view": [
+     104.9,
+     12.6,
+     12,
+     760,
+     490
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L8-0.2",
+    "view": [
+     29.9,
+     -1.95,
+     5,
+     760,
+     490
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L9-0.1",
+    "view": [
+     34.75,
+     31.55,
+     2.6,
+     800,
+     470
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L11",
+    "view": [
+     35.0,
+     31.75,
+     3.4,
+     800,
+     470
+    ],
+    "dur": 1.0
+   }
+  ],
+  "panel": [
+   60,
+   1010,
+   920,
+   1262
+  ],
+  "panel_hide": [
+   [
+    "L1-0.05",
+    "L2-0.1"
+   ],
+   [
+    "L12-0.1",
+    "END"
+   ]
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1967
+    },
+    {
+     "at": "L0e",
+     "year": 2025.99
+    },
+    {
+     "at": "L2",
+     "year": 2025.99
+    },
+    {
+     "at": "L2+0.15",
+     "year": 1967
+    },
+    {
+     "at": "L3:people",
+     "year": 1967
+    },
+    {
+     "at": "L4:five",
+     "year": 2025.99
+    },
+    {
+     "at": "L5:what",
+     "year": 2025.99
+    },
+    {
+     "at": "L5:what+0.05",
+     "year": 1933
+    },
+    {
+     "at": "L6:million",
+     "year": 1933
+    },
+    {
+     "at": "L6:three",
+     "year": 1950
+    },
+    {
+     "at": "L7-0.05",
+     "year": 1950
+    },
+    {
+     "at": "L7",
+     "year": 1975
+    },
+    {
+     "at": "L7:people",
+     "year": 1975
+    },
+    {
+     "at": "L7e",
+     "year": 1979
+    },
+    {
+     "at": "L8-0.05",
+     "year": 1979
+    },
+    {
+     "at": "L8",
+     "year": 1994.26
+    },
+    {
+     "at": "L8:three",
+     "year": 1994.26
+    },
+    {
+     "at": "L8e",
+     "year": 1994.54
+    },
+    {
+     "at": "L9-0.05",
+     "year": 1994.54
+    },
+    {
+     "at": "L9",
+     "year": 2023.75
+    },
+    {
+     "at": "L10:fell",
+     "year": 2023.75
+    },
+    {
+     "at": "L10e",
+     "year": 2025.99
+    },
+    {
+     "at": "L11-0.05",
+     "year": 2025.99
+    },
+    {
+     "at": "L11",
+     "year": 2023.5
+    },
+    {
+     "at": "L11:total",
+     "year": 2023.5
+    },
+    {
+     "at": "L11e",
+     "year": 2025.99
+    }
+   ],
+   "x": 200,
+   "y": 1140,
+   "size": 84,
+   "at": -0.3
+  },
+  "series": {
+   "pal": [
+    [
+     1967,
+     1020755
+    ],
+    [
+     1997,
+     2895683
+    ],
+    [
+     2007,
+     3767126
+    ],
+    [
+     2017,
+     4781248
+    ],
+    [
+     2023.5,
+     5480000
+    ],
+    [
+     2025.99,
+     5560000
+    ]
+   ],
+   "wb": [
+    [
+     1967,
+     664494
+    ],
+    [
+     1997,
+     1873476
+    ],
+    [
+     2007,
+     2350583
+    ],
+    [
+     2017,
+     2881957
+    ],
+    [
+     2023.5,
+     3250000
+    ],
+    [
+     2025.99,
+     3430000
+    ]
+   ],
+   "gz": [
+    [
+     1967,
+     356261
+    ],
+    [
+     1997,
+     1022207
+    ],
+    [
+     2007,
+     1416543
+    ],
+    [
+     2017,
+     1899291
+    ],
+    [
+     2023.5,
+     2230000
+    ],
+    [
+     2025.99,
+     2130000
+    ]
+   ],
+   "eu": [
+    [
+     1933,
+     9500000
+    ],
+    [
+     1950,
+     3500000
+    ]
+   ],
+   "kh": [
+    [
+     1975,
+     100
+    ],
+    [
+     1979,
+     79
+    ]
+   ],
+   "rw": [
+    [
+     1994.26,
+     100
+    ],
+    [
+     1994.54,
+     25
+    ]
+   ],
+   "gzpct": [
+    [
+     2023.75,
+     100
+    ],
+    [
+     2025.99,
+     89.4
+    ]
+   ]
+  },
+  "totals": [
+   {
+    "series": "pal",
+    "at": -0.3,
+    "until": "L1-0.05",
+    "label": "JUDEA & SAMARIA|(WEST BANK) + GAZA",
+    "x": 650,
+    "y": 1140,
+    "size": 80,
+    "fmt": "M",
+    "maxw": 560,
+    "delta": true
+   },
+   {
+    "series": "pal",
+    "at": "L2",
+    "until": "L5:what",
+    "label": "JUDEA & SAMARIA|(WEST BANK) + GAZA",
+    "x": 650,
+    "y": 1140,
+    "size": 80,
+    "fmt": "M",
+    "maxw": 560,
+    "delta": true
+   },
+   {
+    "series": "eu",
+    "at": "L5:what+0.05",
+    "until": "L7-0.05",
+    "label": "JEWS IN EUROPE",
+    "x": 650,
+    "y": 1120,
+    "size": 80,
+    "fmt": "M1",
+    "maxw": 560,
+    "delta": true
+   },
+   {
+    "series": "kh",
+    "at": "L7",
+    "until": "L8-0.05",
+    "label": "CAMBODIA, PEOPLE LEFT",
+    "x": 650,
+    "y": 1120,
+    "size": 80,
+    "fmt": "pct",
+    "maxw": 560,
+    "delta": true
+   },
+   {
+    "series": "rw",
+    "at": "L8",
+    "until": "L9-0.05",
+    "label": "RWANDA'S TUTSI, LEFT",
+    "x": 650,
+    "y": 1120,
+    "size": 80,
+    "fmt": "pct",
+    "maxw": 560,
+    "delta": true
+   },
+   {
+    "series": "gzpct",
+    "at": "L9",
+    "until": "L11-0.05",
+    "label": "GAZA, VS PRE-WAR|ESTIMATE",
+    "x": 650,
+    "y": 1140,
+    "size": 80,
+    "fmt": "pct",
+    "maxw": 560,
+    "delta": true,
+    "delta_dec": 1
+   },
+   {
+    "series": "pal",
+    "at": "L11",
+    "until": "L12-0.1",
+    "label": "JUDEA & SAMARIA|(WEST BANK) + GAZA",
+    "x": 650,
+    "y": 1140,
+    "size": 80,
+    "fmt": "M",
+    "maxw": 560,
+    "delta": true,
+    "delta_from": 2023.5,
+    "delta_dec": 1
+   }
+  ],
+  "rains": [
+   {
+    "series": "wb",
+    "per": 25000,
+    "unit": "1 dot = 25,000 people",
+    "unit_y": 1232,
+    "r": 4,
+    "col": "#FFD93D",
+    "seed": 3,
+    "points": [
+     [
+      35.27,
+      32.3,
+      3,
+      0.16
+     ],
+     [
+      35.2,
+      32.0,
+      3,
+      0.16
+     ],
+     [
+      35.12,
+      31.6,
+      3,
+      0.14
+     ],
+     [
+      35.23,
+      31.8,
+      1,
+      0.05
+     ]
+    ]
+   },
+   {
+    "series": "gz",
+    "per": 25000,
+    "r": 4,
+    "col": "#FFD93D",
+    "seed": 4,
+    "points": [
+     [
+      34.47,
+      31.51,
+      1,
+      0.035
+     ],
+     [
+      34.41,
+      31.44,
+      1,
+      0.035
+     ],
+     [
+      34.34,
+      31.36,
+      1,
+      0.035
+     ],
+     [
+      34.28,
+      31.3,
+      1,
+      0.03
+     ]
+    ]
+   },
+   {
+    "series": "eu",
+    "per": 25000,
+    "r": 5,
+    "col": "#FFD93D",
+    "seed": 5,
+    "points": [
+     [
+      21.0,
+      52.2,
+      3000,
+      2.6
+     ],
+     [
+      30.5,
+      50.4,
+      1800,
+      3.0
+     ],
+     [
+      27.5,
+      53.9,
+      400,
+      1.6
+     ],
+     [
+      37.6,
+      55.7,
+      300,
+      1.8
+     ],
+     [
+      26.1,
+      46.0,
+      757,
+      1.8
+     ],
+     [
+      10.5,
+      51.2,
+      525,
+      2.0
+     ],
+     [
+      19.0,
+      47.5,
+      445,
+      1.0
+     ],
+     [
+      16.5,
+      49.2,
+      357,
+      1.4
+     ],
+     [
+      -1.5,
+      52.5,
+      300,
+      1.5
+     ],
+     [
+      2.3,
+      47.5,
+      250,
+      2.0
+     ],
+     [
+      16.4,
+      48.2,
+      191,
+      0.5
+     ],
+     [
+      24.0,
+      55.2,
+      155,
+      1.0
+     ],
+     [
+      5.0,
+      52.2,
+      157,
+      0.6
+     ],
+     [
+      24.6,
+      56.9,
+      95,
+      0.8
+     ],
+     [
+      22.9,
+      40.6,
+      73,
+      1.0
+     ],
+     [
+      12.5,
+      42.5,
+      48,
+      1.5
+     ],
+     [
+      4.4,
+      50.8,
+      60,
+      0.5
+     ],
+     [
+      20.4,
+      44.8,
+      68,
+      1.2
+     ],
+     [
+      25.0,
+      42.7,
+      48,
+      1.0
+     ]
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.62,
+    "lat": 32.2,
+    "size": 40,
+    "at": "L2",
+    "until": "L5:what",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.62,
+    "lat": 32.08,
+    "size": 40,
+    "at": "L2",
+    "until": "L5:what",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.05,
+    "lat": 31.42,
+    "size": 40,
+    "at": "L2",
+    "until": "L5:what",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "Cambodia",
+    "lon": 104.9,
+    "lat": 14.6,
+    "size": 44,
+    "at": "L7+0.6",
+    "until": "L8-0.2",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "Rwanda",
+    "lon": 29.9,
+    "lat": -0.95,
+    "size": 44,
+    "at": "L8+0.6",
+    "until": "L9-0.2",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "Gaza",
+    "lon": 34.0,
+    "lat": 31.42,
+    "size": 40,
+    "at": "L9+0.6",
+    "until": "L12",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "Judea and Samaria",
+    "lon": 35.62,
+    "lat": 32.2,
+    "size": 40,
+    "at": "L11+0.6",
+    "until": "L12",
+    "col": "#FFFFFF"
+   },
+   {
+    "text": "(West Bank)",
+    "lon": 35.62,
+    "lat": 32.08,
+    "size": 40,
+    "at": "L11+0.6",
+    "until": "L12",
+    "col": "#FFFFFF"
+   }
+  ],
+  "captions": [
+   {
+    "at": "L2",
+    "until": "L5:what",
+    "text": "1967 to 2025"
+   },
+   {
+    "at": "L5:what+0.1",
+    "until": "L7-0.05",
+    "text": "The Holocaust, 1933 to 1950"
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.05",
+    "text": "Cambodia, 1975 to 1979"
+   },
+   {
+    "at": "L8",
+    "until": "L9-0.05",
+    "text": "Rwanda, 1994"
+   },
+   {
+    "at": "L9",
+    "until": "L11-0.05",
+    "text": "Gaza, this war"
+   },
+   {
+    "at": "L11",
+    "until": "L12-0.1",
+    "text": "2023 to 2025, all together"
+   }
+  ],
+  "facts": [
+   {
+    "at": "L1",
+    "until": "L2-0.1",
+    "y": 560,
+    "src": "UN GENERAL ASSEMBLY · RES. 37/123 D · 1982",
+    "text": "On Sabra and Shatila: \"an act of *genocide*\""
+   },
+   {
+    "at": "L1:now",
+    "until": "L2-0.1",
+    "y": 790,
+    "src": "ICJ · SOUTH AFRICA V. ISRAEL · DEC 2023",
+    "text": "A *genocide* case at the world court"
+   }
+  ],
+  "compare": [
+   {
+    "at": "L12",
+    "until": "L13-0.05",
+    "title": "Population *change*",
+    "box": [
+     60,
+     600,
+     920,
+     1200
+    ],
+    "vmax": 100,
+    "lab_w": 390,
+    "val_w": 130,
+    "rows": [
+     {
+      "label": "Rwanda's Tutsi",
+      "value": 75,
+      "txt": "-75%",
+      "color": "#EF4444",
+      "tcol": "#EF4444"
+     },
+     {
+      "label": "Jews in Europe",
+      "value": 63,
+      "txt": "-63%",
+      "color": "#EF4444",
+      "tcol": "#EF4444"
+     },
+     {
+      "label": "Cambodia",
+      "value": 21,
+      "txt": "-21%",
+      "color": "#EF4444",
+      "tcol": "#EF4444"
+     },
+     {
+      "label": "Gaza, this war",
+      "value": 10.6,
+      "txt": "-10.6%",
+      "color": "#EF4444",
+      "tcol": "#EF4444"
+     },
+     {
+      "label": "Judea, Samaria + Gaza",
+      "value": 445,
+      "txt": "+445%",
+      "color": "#22C55E",
+      "tcol": "#22C55E",
+      "hl": true,
+      "at": "L12:this"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "at": "L13",
+    "until": "L13e-0.3",
+    "kind": "share",
+    "l1": "Send this to the next",
+    "l2": "person who says genocide."
+   }
+  ],
+  "loop_at": "L13e-0.3",
+  "tail": 0.6
+ },
+ "sources": [
+  {
+   "label": "Israel CBS census 1967; PCBS end 2025",
+   "year": 2025,
+   "at": 0,
+   "until": "L1-0.05"
+  },
+  {
+   "label": "UN GA Res. 37/123 D; ICJ case filed",
+   "year": 2023,
+   "at": "L1",
+   "until": "L2-0.05"
+  },
+  {
+   "label": "Israel CBS 1967; PCBS censuses, estimates",
+   "year": 2025,
+   "at": "L2",
+   "until": "L5:what"
+  },
+  {
+   "label": "USHMM: Jews in Europe, 1933 and 1950",
+   "year": 1950,
+   "at": "L5:what+0.1",
+   "until": "L7-0.05"
+  },
+  {
+   "label": "Yale Cambodian Genocide Program",
+   "year": 1979,
+   "at": "L7",
+   "until": "L8-0.05"
+  },
+  {
+   "label": "Human Rights Watch report",
+   "year": 1999,
+   "at": "L8",
+   "until": "L9-0.05"
+  },
+  {
+   "label": "PCBS, Gaza vs pre-war estimates",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11-0.05"
+  },
+  {
+   "label": "PCBS, mid 2023 and end 2025",
+   "year": 2025,
+   "at": "L11",
+   "until": "L12-0.05"
+  },
+  {
+   "label": "CBS 1967; USHMM; Yale; HRW; PCBS",
+   "year": 2025,
+   "at": "L12",
+   "until": "L13-0.05"
+  }
+ ],
+ "caption_en": "Genocide? The population grew 5x. 📈\n\nJudea and Samaria (West Bank) + Gaza: about 1.02 million people in 1967 (Israeli census, incl. East Jerusalem). 5.56 million at the end of 2025 (PCBS, the Palestinian statistics bureau).\n\nNow compare real genocides:\n• Jews in Europe: 9.5 million in 1933, 3.5 million in 1950 (USHMM). Two in three were murdered.\n• Cambodia, 1975 to 1979: about 1.7 million dead, 21% of the country (Yale Cambodian Genocide Program).\n• Rwanda, 1994: three quarters of the Tutsi killed in 100 days (Human Rights Watch).\n\nGaza in this war: PCBS says its population fell 10.6% vs pre-war estimates (end 2025). Together with Judea and Samaria, the total still grew: 5.48M (mid 2023) to 5.56M (end 2025).\n\nReal genocide drives the line down. This line went up.\n\nSend this to the next person who says genocide.\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "רצח עם? האוכלוסייה גדלה פי 5.\nיהודה ושומרון (הגדה המערבית) ועזה: כמיליון איש ב־1967, 5.56 מיליון בסוף 2025 (הלשכה הפלסטינית לסטטיסטיקה).\nברצח עם אמיתי הקו יורד: יהודי אירופה ירדו מ־9.5 מיליון ל־3.5 מיליון. בקמבודיה מתו 21% מהאוכלוסייה. ברואנדה נרצחו שלושה רבעים מהטוטסים ב־100 יום.\nעזה במלחמה הזו: ירידה של 10.6% לעומת ההערכות שלפני המלחמה. יחד עם יהודה ושומרון, הסך הכל עדיין עלה.\nשלחו את זה למי שאומר רצח עם.\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.",
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#facts"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/sv3_gaza2.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Genocide?",
+  "line2": "POPULATION 5X",
+  "sub": "JUDEA & SAMARIA + GAZA · 1967 TO 2025",
+  "credit": "Gaza port. Mahmoud Navash, CC BY-SA 4.0"
+ }
+}
