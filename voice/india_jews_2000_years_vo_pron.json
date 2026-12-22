@@ -8,7 +8,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.9,
+   "secs": 3.53,
    "words": 6,
    "exact": true,
    "text": "Two thousand years. No antisemitism. Where?",
@@ -20,7 +20,7 @@
       "word": "Two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t uː",
+      "heard_ipa": "t uː θ",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -29,10 +29,13 @@
       "word": "years",
       "slug": "years",
       "target_ipa": "jˈɪɹz",
-      "heard_ipa": "n j iː z",
-      "score": 0.65,
+      "heard_ipa": "n iː z",
+      "score": 0.4,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.40 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      }
     ]
    }
@@ -40,7 +43,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.9,
+   "secs": 4.46,
    "words": 11,
    "exact": true,
    "text": "Hint: more people <<ˈ|l|ɪ|v>> there than anywhere else on Earth. India.",
@@ -52,13 +55,10 @@
       "word": "Earth",
       "slug": "earth",
       "target_ipa": "ˈɜːθ",
-      "heard_ipa": "aɪ s",
-      "score": 0.3,
+      "heard_ipa": "ɚ",
+      "score": 0.5,
       "ok": true,
-      "why": [
-       "score 0.30 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
-      ]
+      "why": []
      },
      {
       "word": "India",
@@ -75,7 +75,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.55,
+   "secs": 4.18,
    "words": 12,
    "exact": true,
    "text": "By tradition, the first Jews reached Kerala about two thousand years ago.",
@@ -96,7 +96,7 @@
       "word": "two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t uː",
+      "heard_ipa": "t uː ð",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -105,8 +105,8 @@
       "word": "years",
       "slug": "years",
       "target_ipa": "jˈɪɹz",
-      "heard_ipa": "n j ɪ ɹ z æ",
-      "score": 1.0,
+      "heard_ipa": "ɪ n j ɪ z ɪ k",
+      "score": 0.75,
       "ok": true,
       "why": []
      }
@@ -116,7 +116,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 1.49,
+   "secs": 1.58,
    "words": 6,
    "exact": true,
    "text": "But they weren't the only ones."
@@ -124,20 +124,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.74,
+   "secs": 3.2,
    "words": 7,
    "exact": true,
-   "text": "The Bene Israel, on the Konkan coast.",
+   "text": "The <<ˈ|b|ɛ|n|eɪ>> Israel, on the Konkan coast.",
    "gate": {
-    "takes": 2,
+    "takes": 1,
     "spliced": [],
     "words": [
      {
       "word": "Bene",
       "slug": "bene",
-      "target_ipa": "ˈbɛnɛ",
-      "heard_ipa": "b iː n i e",
-      "score": 0.65,
+      "target_ipa": "ˈbɛneɪ",
+      "heard_ipa": "b ɛ n i",
+      "score": 0.9,
       "ok": true,
       "why": []
      },
@@ -145,8 +145,8 @@
       "word": "Konkan",
       "slug": "konkan",
       "target_ipa": "ˈkoʊŋkən",
-      "heard_ipa": "k ɑː ŋ k ɪ n k",
-      "score": 0.767,
+      "heard_ipa": "k ɑː n k ɪ n k",
+      "score": 0.7,
       "ok": true,
       "why": []
      }
@@ -156,20 +156,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 3.16,
+   "secs": 3.44,
    "words": 6,
    "exact": true,
    "text": "Baghdadi Jews, in Mumbai and Kolkata.",
    "gate": {
-    "takes": 2,
+    "takes": 1,
     "spliced": [],
     "words": [
      {
       "word": "Baghdadi",
       "slug": "baghdadi",
       "target_ipa": "bæɡˈdɑdi",
-      "heard_ipa": "b a ɡ d a r i dʒ",
-      "score": 0.743,
+      "heard_ipa": "b aː k d aː d i n",
+      "score": 0.829,
       "ok": true,
       "why": []
      },
@@ -177,10 +177,13 @@
       "word": "Mumbai",
       "slug": "mumbai",
       "target_ipa": "mʊmˈbaɪ",
-      "heard_ipa": "n v ʌ m b aɪ",
-      "score": 0.717,
+      "heard_ipa": "b u b aɪ",
+      "score": 0.6,
       "ok": true,
-      "why": []
+      "why": [
+       "missing /m/",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      },
      {
       "word": "Kolkata",
@@ -197,20 +200,20 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.83,
+   "secs": 2.55,
    "words": 7,
    "exact": true,
    "text": "And the Bnei Menashe, in the northeast.",
    "gate": {
-    "takes": 1,
+    "takes": 3,
     "spliced": [],
     "words": [
      {
       "word": "Bnei",
       "slug": "bnei",
       "target_ipa": "bneɪ",
-      "heard_ipa": "b ə n iː m",
-      "score": 0.567,
+      "heard_ipa": "b i n e m",
+      "score": 0.7,
       "ok": true,
       "why": []
      },
@@ -218,8 +221,8 @@
       "word": "Menashe",
       "slug": "menashe",
       "target_ipa": "mənɑʃɛ",
-      "heard_ipa": "m ə n aː ʃ ɐ",
-      "score": 0.817,
+      "heard_ipa": "eː m ə n aː ʃ eɪ",
+      "score": 0.867,
       "ok": true,
       "why": []
      }
@@ -229,7 +232,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.51,
+   "secs": 2.83,
    "words": 6,
    "exact": true,
    "text": "Now, the part almost nobody knows.",
@@ -241,8 +244,8 @@
       "word": "part",
       "slug": "part",
       "target_ipa": "pˈɑːɹt",
-      "heard_ipa": "p ɚ aɪ",
-      "score": 0.65,
+      "heard_ipa": "p ɑː ɾ t",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -252,7 +255,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.64,
+   "secs": 6.08,
    "words": 13,
    "exact": true,
    "text": "In Kochi, there's a synagogue built in fifteen sixty-eight. It's still in <<ˈ|j|uː|s>>.",
@@ -273,8 +276,8 @@
       "word": "synagogue",
       "slug": "synagogue",
       "target_ipa": "sˈɪnɐɡˌɑːɡ",
-      "heard_ipa": "s ɪ n ɪ ŋ ɡ a d b",
-      "score": 0.614,
+      "heard_ipa": "ə s ɪ n ə ɡ ɑː ɡ",
+      "score": 0.943,
       "ok": true,
       "why": []
      }
@@ -284,7 +287,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.83,
+   "secs": 3.53,
    "words": 8,
    "exact": true,
    "text": "The oldest active synagogue in the whole Commonwealth.",
@@ -296,7 +299,7 @@
       "word": "synagogue",
       "slug": "synagogue",
       "target_ipa": "sˈɪnɐɡˌɑːɡ",
-      "heard_ipa": "f s ɪ n ə ɡ ɑː ɡ",
+      "heard_ipa": "s ɪ n ə ɡ ɑː ɡ ɪ",
       "score": 0.943,
       "ok": true,
       "why": []
@@ -305,8 +308,8 @@
       "word": "Commonwealth",
       "slug": "commonwealth",
       "target_ipa": "kˈɑːmənwˌɛlθ",
-      "heard_ipa": "k ɑː m ə n w ɛ l θ",
-      "score": 1.0,
+      "heard_ipa": "k ʌ m ə n w ɛ l s",
+      "score": 0.844,
       "ok": true,
       "why": []
      }
@@ -316,7 +319,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.93,
+   "secs": 3.16,
    "words": 6,
    "exact": true,
    "text": "So, was there really no persecution?"
@@ -324,7 +327,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.79,
+   "secs": 3.62,
    "words": 8,
    "exact": true,
    "text": "Israel's consul general in Mumbai put it plainly.",
@@ -336,8 +339,8 @@
       "word": "general",
       "slug": "general",
       "target_ipa": "dʒˈɛnɚɹəl",
-      "heard_ipa": "dʒ ɛ n ɹ oʊ",
-      "score": 0.537,
+      "heard_ipa": "dʒ ɛ n ɚ ɹ ə",
+      "score": 0.875,
       "ok": true,
       "why": []
      },
@@ -345,8 +348,8 @@
       "word": "Mumbai",
       "slug": "mumbai",
       "target_ipa": "mʊmˈbaɪ",
-      "heard_ipa": "m ʌ m b aɪ",
-      "score": 0.883,
+      "heard_ipa": "n ʌ m b aɪ",
+      "score": 0.817,
       "ok": true,
       "why": []
      }
@@ -356,7 +359,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.22,
+   "secs": 6.27,
    "words": 18,
    "exact": true,
    "text": "Jews have lived in India for more than two thousand years, without any fear of persecution or discrimination.",
@@ -368,7 +371,7 @@
       "word": "India",
       "slug": "india",
       "target_ipa": "ˈɪndiə",
-      "heard_ipa": "n ɪ n d iː ə",
+      "heard_ipa": "n ɪ n d iː ə f",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -377,8 +380,8 @@
       "word": "two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t i.5 t",
-      "score": 0.65,
+      "heard_ipa": "t uː t",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -386,10 +389,13 @@
       "word": "years",
       "slug": "years",
       "target_ipa": "jˈɪɹz",
-      "heard_ipa": "n j ɪ z",
-      "score": 0.75,
+      "heard_ipa": "n iː z",
+      "score": 0.4,
       "ok": true,
-      "why": []
+      "why": [
+       "score 0.40 < 0.5",
+       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
+      ]
      }
     ]
    }
@@ -397,7 +403,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.92,
+   "secs": 4.46,
    "words": 13,
    "exact": true,
    "text": "And today? Over a hundred thousand Jews of Indian origin <<ˈ|l|ɪ|v>> in Israel."
@@ -405,7 +411,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.6,
+   "secs": 2.69,
    "words": 9,
    "exact": true,
    "text": "Send this to an Indian friend, and ask them:",
@@ -417,8 +423,8 @@
       "word": "an",
       "slug": "an",
       "target_ipa": "ˈæn",
-      "heard_ipa": "uː n",
-      "score": 0.65,
+      "heard_ipa": "n",
+      "score": 0.5,
       "ok": true,
       "why": []
      }
