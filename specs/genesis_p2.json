@@ -10,9 +10,9 @@
   "duck_db": 14
  },
  "voice": {
-  "tempo": 1.05,
+  "tempo": 1.07,
   "gap": 0.16,
-  "maxpause": 0.25,
+  "maxpause": 0.2,
   "lead": 0.0
  },
  "part": 2,
@@ -33,9 +33,12 @@
  },
  "pron": {
   "lex": {
-   "herzl": "ˈ|h|ɛ|r|t|s|ə|l",
+   "herzl": "ˈ|h|ɛ|r|t|s|ɛ|l",
    "safed": "ˈ|s|ɑ|f|ɛ|d"
   }
+ },
+ "pron_gate": {
+  "takes": 8
  },
  "lines": [
   {
@@ -46,10 +49,10 @@
    "say": "Part one ended at the Jordan. Here's part two of three."
   },
   {
-   "say": "One thousand B.C.E.: David makes Jerusalem his capital. Solomon builds the Temple."
+   "say": "One thousand B.C.E.: King David's capital, Jerusalem. Solomon builds the Temple."
   },
   {
-   "say": "Myth? A stone at Tel Dan says: House of David."
+   "say": "Just a myth? A stone at Tel Dan says: House of David."
   },
   {
    "say": "The kingdom splits in two."
@@ -58,10 +61,10 @@
    "say": "Five eighty six B.C.E.: Babylon burns the Temple."
   },
   {
-   "say": "By the rivers of Babylon, they weep. Then Persia sends them home."
+   "say": "By the rivers of Babylon, they weep. Persia sends them home."
   },
   {
-   "say": "A Second Temple rises. Until Rome. The year seventy: it burns too."
+   "say": "A Second Temple rises, until Rome burns it too."
   },
   {
    "say": "After one more revolt, Rome renames Judea: Syria Palaestina. Sound familiar?"
@@ -73,7 +76,7 @@
    "say": "Tiberias: the Jerusalem Talmud. Safed: the code of Jewish law."
   },
   {
-   "say": "Eighteen ninety seven. Herzl writes: at Basel I founded the Jewish State. He gives it fifty years."
+   "say": "Eighteen ninety seven. Herzl, in his diary: at Basel I founded the Jewish State. He gives it fifty years."
   },
   {
    "say": "Nineteen seventeen. Britain backs a national home for the Jewish people."
@@ -167,7 +170,7 @@
     "year": -516
    },
    {
-    "at": "L7:year",
+    "at": "L7:rome",
     "year": 70
    },
    {
@@ -380,7 +383,7 @@
    },
    {
     "at": "L6:home",
-    "fly": "L6:then",
+    "fly": "L6:persia",
     "lon": 35.23,
     "lat": 31.78,
     "via": [
@@ -436,7 +439,7 @@
     "icon_hold": 1.0
    },
    {
-    "at": "L7:year",
+    "at": "L7:burns",
     "fly": "L7:until",
     "nopath": true,
     "lon": 35.236,
