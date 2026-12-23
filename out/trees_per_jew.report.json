@@ -3,7 +3,7 @@
  "account": "noamroz__",
  "template": "live_counter",
  "hook": "Over *30* trees|for every *Jew?*",
- "duration": 46.03,
+ "duration": 46.4,
  "audio": {
   "lufs": -16.0,
   "true_peak": -2.1
@@ -65,7 +65,7 @@
   }
  ],
  "transcript": {
-  "score": 0.986,
+  "score": 0.993,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -89,8 +89,8 @@
     "flag": "ok"
    },
    {
-    "line": "By the early seventies: over forty times more forest.",
-    "score": 0.889,
+    "line": "Seventy years later: over forty times more forest.",
+    "score": 1.0,
     "flag": "ok"
    },
    {
@@ -99,8 +99,8 @@
     "flag": "ok"
    },
    {
-    "line": "Yatir, on the edge of the desert. Over four million trees.",
-    "score": 0.909,
+    "line": "The Yatir Forest, on the edge of the desert. Over four million trees.",
+    "score": 0.923,
     "flag": "ok"
    },
    {
@@ -134,42 +134,41 @@
     "flag": "ok"
    }
   ],
-  "heard": "Over 30 trees for every Jew? Let's count! 1901, the Jewish National Fund is founded. Back then, the whole country had just 14 square kilometers of forest. So they plant, by hand, hill after hill. By the early 70s, over 40 times more forest. But the strangest forest grows where it barely rains. Yet here, on the edge of the desert, over 4 million trees, trees in a desert need water. So Israel reuses nearly 90% of its treated sewage, and most of its tap water now comes from the sea. 14 square kilometers of forest became over 1200. One of the few countries with more trees than a century ago. Now the math. 250 million trees, under 8 million Jews. That's over 30 trees for every Jew. How many did your family plant?",
+  "heard": "Over 30 trees for every Jew? Let's count. 1901, the Jewish National Fund is founded. Back then, the whole country had just 14 square kilometers of forest. So they plant. By hand, hill after hill. 70 years later, over 40 times more forest. But the strangest forest grows where it barely rains. The Yathir forest on the edge of the desert. Over 4 million trees. Trees in a desert need water. So Israel reuses nearly 90% of its treated sewage. and most of its tap water now comes from the sea. 14 square kilometers of forest became over 1200, one of the few countries with more trees than a century ago. Now the math. 250 million trees, under 8 million Jews. That's over 30 trees for every Jew. How many did your family plant?",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
  "layout": {
-  "result": "fail",
+  "result": "pass",
   "enforced": true,
-  "violations": [
-   "OUTSIDE t 2.25 to 38.50 s: legend \"1 dot = 10 km² of forest\" (box x 551 to 949, y 1223 to 1253) crosses the right edge 920, IG buttons",
-   "OUTSIDE t 41.75 to 44.25 s: legend \"1 dot = 10 km² of forest\" (box x 551 to 949, y 1223 to 1253) crosses the right edge 920, IG buttons"
-  ],
+  "violations": [],
   "warnings": [],
   "file": "out/trees_per_jew.layout.json",
   "igmask": "previews/trees_per_jew_igmask.jpg"
  },
  "voice": "cached voice (script unchanged)",
- "body_s": 46.04,
+ "body_s": 46.41,
  "mix": {
-  "lufs": -16.1,
+  "lufs": -16.0,
   "true_peak": -2.1
  },
  "lint_warnings": [],
- "render_s": 167.7,
+ "render_s": 132.7,
  "pron_gate": {
   "result": "pass",
-  "n": 11,
+  "n": 17,
   "failed": [],
   "unknown": [
    "country",
+   "forest",
    "fund",
    "national",
    "one",
    "reuses",
    "sea",
    "thirty",
-   "two"
+   "two",
+   "years"
   ],
   "sheet": "out/trees_per_jew.pron.mp3",
   "vocalised": []
