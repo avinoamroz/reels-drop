@@ -92,3 +92,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 22 Dec 09:49: posted Express 18059774938776926 (Karin testimonial, Express community) as FB 1117747407983864 (verified). Nothing skipped.
 22 Dec 12:50: posted advocacy 18134076670666782 (Israelis and coffee, drinks rankings) as FB 1107679198975365 (verified). Skipped 18150459868573240 (UN condemnations near duplicate) and 18107357822575419 (3,000 years near duplicate). Verify list run again ended with the data store OutOfSpaceError warning; list result was fine.
 23 Dec 09:49: posted Express 18075235643361804 (just a different English) as FB 1925302472170801 (verified). Nothing skipped.
+23 Dec 12:52: posted advocacy 18288583900289207 (where Muslims are most free, Part 2) as FB 1862561971660631 (verified). Skipped 18507653836097644 (colonizer near duplicate). Verify list run again ended with the data store OutOfSpaceError warning; list result was fine.
