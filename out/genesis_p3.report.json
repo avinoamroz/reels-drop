@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "journey",
  "hook": "Born in *1948*.|Twice.",
- "duration": 64.3,
+ "duration": 66.47,
  "audio": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/genesis_p3.mp4",
@@ -33,7 +33,7 @@
   }
  ],
  "transcript": {
-  "score": 0.974,
+  "score": 0.98,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -87,8 +87,8 @@
     "flag": "ok"
    },
    {
-    "line": "Then, the twist: peace. With Egypt, then with Jordan.",
-    "score": 0.889,
+    "line": "Then, the twist: peace. With two Arab neighbours.",
+    "score": 0.875,
     "flag": "ok"
    },
    {
@@ -98,7 +98,7 @@
    },
    {
     "line": "Today: over ten million people. Google's biggest deal ever? Israel's Wiz: thirty two billion dollars.",
-    "score": 0.867,
+    "score": 0.933,
     "flag": "ok"
    },
    {
@@ -112,7 +112,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Born in 1948, twice. Part 3 of 3. First Abraham, Hebrew year 1948. Then Israel. It starts with a vote. November 1947. The UN votes for a Jewish state and an Arab state. 33 to 13. The Jews say yes. Arab leaders say no. May 14, 1948. Ben-Gurion declares the state of Israel. The next day, five Arab armies invade. Israel wins. But loses almost one in a hundred people. Then, the forgotten exodus. About 850,000 Jews forced out of Arab lands. 1967. In six days, Jerusalem is one city again. Then, the twist. Peace. With Egypt. Then with Jordan's. 2020. The Abraham Accords. Yes, named after the same Abraham. Today, over 10 million people. Google's biggest deal ever? Israel's Whiz. $32 billion. Comment 1 for part 1. If you love Israeli facts, follow Noam Rose for more. From Genesis to today, Abraham and Israel, both.",
+  "heard": "Born in 1948. Twice. Part 3 of 3. First Abraham. Hebrew year 1948. Then Israel. It starts with a vote. November 1947. The UN votes for a Jewish state and an Arab state. 33 to 13. The Jews say yes. Arab leaders say no. May 14, 1948. Ben Gurion declares the state of Israel. The next day, Five Arab armies invade. Israel wins, but loses almost one in a hundred people. Then the forgotten exodus. About 850,000 Jews forced out of Arab lands. 1967. In six days, Jerusalem is one city again. Then the twist. Peace. With two Arab neighbors. 2020. The Abraham Accords. Yes, named after the same Abraham. Today, over 10 million people. Google's biggest deal ever. Israel's Whiz. 32 billion dollars. Comment 1 for part 1. If you love Israeli facts, follow Noam Rose for more. From Genesis to today, Abraham and Israel. Both.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -126,8 +126,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.1,
-  "true_peak": -1.9
+  "lufs": -16.2,
+  "true_peak": -2.0
  },
  "stops": [
   "ABRAHAM",
@@ -146,20 +146,17 @@
   "$32 BILLION"
  ],
  "lint_warnings": [],
- "render_s": 299.6,
+ "render_s": 226.7,
  "pron_gate": {
-  "result": "fail",
-  "n": 32,
-  "failed": [
-   "Jordan (missing /r/)"
-  ],
+  "result": "pass",
+  "n": 31,
+  "failed": [],
   "unknown": [
    "abraham",
    "accords",
    "an",
    "ben",
    "city",
-   "egypt",
    "exodus",
    "genesis",
    "google",
