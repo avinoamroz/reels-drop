@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "journey",
  "hook": "Born in *1948*.|Twice.",
- "duration": 67.73,
+ "duration": 64.27,
  "audio": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/genesis_p3.mp4",
@@ -33,7 +33,7 @@
   }
  ],
  "transcript": {
-  "score": 0.97,
+  "score": 0.968,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -42,7 +42,7 @@
     "flag": "ok"
    },
    {
-    "line": "This is part three of three. First Abraham: the Hebrew year nineteen forty eight.",
+    "line": "Part three of three. First Abraham: Hebrew year nineteen forty eight.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -72,12 +72,12 @@
     "flag": "ok"
    },
    {
-    "line": "Israel wins, but loses almost one in a hundred of its people.",
-    "score": 1.0,
+    "line": "Israel wins, but loses almost one in a hundred people.",
+    "score": 0.9,
     "flag": "ok"
    },
    {
-    "line": "Then an exodus nobody talks about: around eight hundred fifty thousand Jews, forced out of Arab lands.",
+    "line": "Then, the forgotten exodus: about eight hundred fifty thousand Jews, forced out of Arab lands.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -87,8 +87,8 @@
     "flag": "ok"
    },
    {
-    "line": "And then, the twist: peace. Egypt, nineteen seventy nine. Jordan, nineteen ninety four.",
-    "score": 0.923,
+    "line": "Then, the twist: peace. Egypt, nineteen seventy nine. Then Jordan.",
+    "score": 0.9,
     "flag": "ok"
    },
    {
@@ -97,8 +97,8 @@
     "flag": "ok"
    },
    {
-    "line": "Today: over ten million people. And Google's biggest deal ever? An Israeli startup. Thirty two billion dollars.",
-    "score": 0.882,
+    "line": "Today: over ten million people. Google's biggest deal ever? Israel's Wiz: thirty two billion dollars.",
+    "score": 0.933,
     "flag": "ok"
    },
    {
@@ -112,7 +112,7 @@
     "flag": "ok"
    }
   ],
-  "heard": "Born in 1948. Twice. This is part 3 of 3. First Abraham. The Hebrew year 1948. Then Israel. It starts with a vote. November 1947. The UN votes for a Jewish state and an Arab state. 33-13. The Jews say yes. Arab leaders say no. May 14th 1948. Ben Gurion declares the state of Israel. The next day, five Arab armies invade. Israel wins. But loses almost one in a hundred of its people. Then in Exodus, nobody talks about around 850,000 Jews forced out of Arab lands. 1967. In six days, Jerusalem is one city again. And then, the twist. Peace. Egypt, 1979. Jordan's, 1994. 2020. The Abraham Accords. Yes, named after the same Abraham. Today, over 10 million people. And Google's biggest deal ever. And Israeli startup, $32 billion. comment one for part one if you love Israeli facts follow Noam Rose for more from Genesis to today Abraham and Israel both",
+  "heard": "Born in 1948. Twice. Part 3 of 3. First Abraham. Hebrew year 1948. Then Israel. It starts with a vote. November 1947. The UN votes for a Jewish state and an Arab state. 33-13. The Jews say yes. Arab leaders say no. May 14, 1948. Ben Gurion declares the state of Israel. The next day, 5 Arab armies invade. Israel wins. But loses almost 1 in 100 people. Then, the forgotten Exodus. About 850,000 Jews forced out of Arab lands. 1967. In six days, Jerusalem is one city again. Then, the twist. Peace. Egypt. 1979. Then, Jordan's. 2020. The Abraham Accords. Yes. Named after the same Abraham. Today. Over 10 million people. Google's biggest deal ever? Israel's Whiz. 32 billion dollars. Comment 1 for part 1. If you love Israeli facts, follow Noam Rose for more. From Genesis to today, Abraham and Israel, both.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -127,7 +127,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.1,
-  "true_peak": -2.1
+  "true_peak": -2.0
  },
  "stops": [
   "ABRAHAM",
@@ -146,10 +146,10 @@
   "$32 BILLION"
  ],
  "lint_warnings": [],
- "render_s": 371.8,
+ "render_s": 270.1,
  "pron_gate": {
   "result": "fail",
-  "n": 33,
+  "n": 32,
   "failed": [
    "Jordan (missing /r/)"
   ],
