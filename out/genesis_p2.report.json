@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "journey",
  "hook": "*2* Temples. *2* exiles.|One land.",
- "duration": 67.5,
+ "duration": 67.23,
  "audio": {
-  "lufs": -16.2,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -1.9
  },
  "outputs": {
   "mp4": "out/genesis_p2.mp4",
@@ -33,7 +33,7 @@
   }
  ],
  "transcript": {
-  "score": 0.924,
+  "score": 0.919,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -52,12 +52,12 @@
     "flag": "MISS"
    },
    {
-    "line": "Myth? A stone from Tel Dan says: House of David.",
-    "score": 0.8,
-    "flag": "ok"
+    "line": "Myth? A stone at Tel Dan says: House of David.",
+    "score": 0.7,
+    "flag": "MISS"
    },
    {
-    "line": "Then the kingdom splits in two.",
+    "line": "The kingdom splits in two.",
     "score": 1.0,
     "flag": "ok"
    },
@@ -73,22 +73,22 @@
    },
    {
     "line": "A Second Temple rises. Until Rome. The year seventy: it burns too.",
-    "score": 0.917,
-    "flag": "ok"
-   },
-   {
-    "line": "After another revolt, Rome renames Judea: Syria Palaestina. Sound familiar?",
-    "score": 0.9,
-    "flag": "ok"
-   },
-   {
-    "line": "The Jews scatter everywhere. But not all of them.",
     "score": 1.0,
     "flag": "ok"
    },
    {
-    "line": "In Tiberias, rabbis write the Jerusalem Talmud. In Safed, the code of Jewish law.",
-    "score": 0.857,
+    "line": "After one more revolt, Rome renames Judea: Syria Palaestina. Sound familiar?",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "Jews scatter everywhere. But not all of them.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Tiberias: the Jerusalem Talmud. Safed: the code of Jewish law.",
+    "score": 0.9,
     "flag": "ok"
    },
    {
@@ -102,8 +102,8 @@
     "flag": "ok"
    },
    {
-    "line": "Then the Holocaust: six million Jews murdered. And fifty years after Basel? It's nineteen forty seven.",
-    "score": 1.0,
+    "line": "The Holocaust: six million Jews murdered. Fifty years after Basel? Nineteen forty seven.",
+    "score": 0.923,
     "flag": "ok"
    },
    {
@@ -112,12 +112,12 @@
     "flag": "ok"
    },
    {
-    "line": "Three thousand years, and it still comes down to",
+    "line": "Three thousand years, and still:",
     "score": 1.0,
     "flag": "ok"
    }
   ],
-  "heard": "Two temples. Two exiles. One land. Part 1 ended at the Jordans. Here's part 2 of 3. 1000 BCE. David makes Jerusalem his capital. Solomon builds the temple. Myth? A stone from Teldan says, House of David. Then the kingdom splits in two. 586 BCE. Babylon burns the temple. By the rivers of Babylon they weep. Then Persia sends them home. A second temple Until Rome, the year 70, it burns too. After another revolt, Rome renames Judea, Syria-Palestina. Sound familiar? The Jews scatter everywhere, but not all of them. In Tiberius, rabbis write the Jerusalem Talmud, in Saft, the Code of Jewish Law. 1897, Herzl writes, at Basel I founded the Jewish state, he gives it 50 years. 1917, Britain backs a national home for the Jewish people. In the Holocaust, 6 million Jews murdered. And 50 years after Basel, it's 1947. Comment 3 for part 3. If you love Israeli facts, follow Noam Rose for more. 3,000 years and it still comes down to...",
+  "heard": "Two temples. Two exiles. One land. Part 1 ended at the Jordans. Here's part 2 of 3. 1000 BCE. David makes Jerusalem his capital. Solomon builds the temple. A stone at Teldan says, House of David. The kingdom splits in two. 586 BCE. Babylon burns the temple. By the rivers of Babylon they weep. Then Persia sends them home. A second temple rises until Rome, the year 70. It burns too. After one more revolt, Rome renames Judea, Syria-Palestina. Sound familiar? Jews scatter everywhere, but not all of them. Tiberius, the Jerusalem Talmud. Safed, the Code of Jewish Law. 1897. Herzl writes, At Basel I founded the Jewish state. He gives it 50 years. 1917. Britain backs a national home for the Jewish people. The Holocaust, 6 million Jews murdered. 50 years after Basil, 1947. Comment 3 for part 3. If you love Israeli facts, follow Noam Rose for more. 3,000 years, and still.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -131,8 +131,8 @@
  },
  "voice": "cached voice (script unchanged)",
  "mix": {
-  "lufs": -16.2,
-  "true_peak": -2.1
+  "lufs": -16.1,
+  "true_peak": -1.9
  },
  "stops": [
   "KING DAVID",
@@ -153,12 +153,12 @@
   "50 YEARS LATER"
  ],
  "lint_warnings": [],
- "render_s": 220.4,
+ "render_s": 275.4,
  "pron_gate": {
   "result": "fail",
-  "n": 54,
+  "n": 55,
   "failed": [
-   "Herzl (score 0.32 < 0.5; ending not /l/)"
+   "Herzl (score 0.37 < 0.5; ending not /l/)"
   ],
   "unknown": [
    "babylon",
