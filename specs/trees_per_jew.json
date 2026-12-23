@@ -1,0 +1,538 @@
+{
+ "id": "trees_per_jew",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "Over *30* trees|for every *Jew?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.08,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "thirty trees": "30 trees",
+  "Nineteen oh one": "1901",
+  "fourteen square kilometers": "14 km²",
+  "Fourteen square kilometers": "14 km²",
+  "forty times": "40 times",
+  "four million": "4 million",
+  "ninety percent": "90%",
+  "twelve hundred": "1,200",
+  "Two hundred fifty million": "250 million",
+  "eight million": "8 million"
+ },
+ "lines": [
+  {
+   "say": "Over thirty trees for every Jew?",
+   "gap": 0.12
+  },
+  {
+   "say": "Let's count. Nineteen oh one: the Jewish National Fund is founded."
+  },
+  {
+   "say": "Back then, the whole country had just fourteen square kilometers of forest."
+  },
+  {
+   "say": "So they plant. By hand, hill after hill."
+  },
+  {
+   "say": "By the early seventies: over forty times more forest."
+  },
+  {
+   "say": "But the strangest forest grows where it barely rains."
+  },
+  {
+   "say": "Yatir, on the edge of the desert. Over four million trees."
+  },
+  {
+   "say": "Trees in a desert need water. So Israel reuses nearly ninety percent of its treated sewage."
+  },
+  {
+   "say": "And most of its tap water now comes from the sea."
+  },
+  {
+   "say": "Fourteen square kilometers of forest became over twelve hundred."
+  },
+  {
+   "say": "One of the few countries with more trees than a century ago."
+  },
+  {
+   "say": "Now the math. Two hundred fifty million trees. Under eight million Jews."
+  },
+  {
+   "say": "That's over thirty trees for every Jew. How many did your family plant?"
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "TREES",
+   "year": 2026
+  },
+  "title": {
+   "text": "Trees per *Jew*"
+  },
+  "cam0": [
+   35.05,
+   31.42,
+   6.9,
+   890,
+   272
+  ],
+  "cams": [
+   {
+    "at": "L5-0.2",
+    "view": [
+     35.0,
+     31.45,
+     2.2,
+     900,
+     272
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L7",
+    "view": [
+     35.05,
+     31.42,
+     6.9,
+     890,
+     272
+    ],
+    "dur": 1.2
+   }
+  ],
+  "hook_y": 1130,
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1901
+    },
+    {
+     "at": "L3",
+     "year": 1901
+    },
+    {
+     "at": "L3e",
+     "year": 1942
+    },
+    {
+     "at": "L4",
+     "year": 1942
+    },
+    {
+     "at": "L4:forest",
+     "year": 1972
+    },
+    {
+     "at": "L5",
+     "year": 1972
+    },
+    {
+     "at": "L8e",
+     "year": 2019
+    },
+    {
+     "at": "L9",
+     "year": 2019
+    },
+    {
+     "at": "L9:over",
+     "year": 2026
+    },
+    {
+     "at": "L12",
+     "year": 2026
+    },
+    {
+     "at": "L12:every",
+     "year": 2026.99
+    }
+   ],
+   "y": 590,
+   "size": 110
+  },
+  "series": {
+   "forest": [
+    [
+     1901,
+     14
+    ],
+    [
+     1942,
+     35
+    ],
+    [
+     1972,
+     600
+    ],
+    [
+     2019,
+     1000
+    ],
+    [
+     2026,
+     1214
+    ]
+   ],
+   "green": [
+    [
+     1901,
+     0
+    ],
+    [
+     1942,
+     0.03
+    ],
+    [
+     1972,
+     0.5
+    ],
+    [
+     2019,
+     0.82
+    ],
+    [
+     2026,
+     1.0
+    ]
+   ],
+   "perjew": [
+    [
+     2026,
+     0
+    ],
+    [
+     2026.99,
+     30
+    ]
+   ]
+  },
+  "hold0": true,
+  "totals": [
+   {
+    "series": "forest",
+    "at": "L1",
+    "until": "L11-0.1",
+    "label": "PLANTED FOREST|KM²",
+    "y": 800,
+    "size": 92,
+    "fmt": "int"
+   },
+   {
+    "series": "perjew",
+    "at": "L12",
+    "until": "END",
+    "label": "TREES|PER JEW",
+    "y": 860,
+    "size": 150,
+    "fmt": "int",
+    "suffix": "+",
+    "col": "#FFD23F"
+   }
+  ],
+  "land": {
+   "series": "green",
+   "from": "#8C6B3E",
+   "to": "#2E9E5B"
+  },
+  "rain": {
+   "series": "forest",
+   "per": 10,
+   "unit": "1 dot = 10 km² of forest",
+   "unit_y": 1240,
+   "r": 4.0,
+   "col": "#7CE38B",
+   "seed": 7,
+   "points": [
+    [
+     34.93,
+     31.88,
+     2.0,
+     0.06
+    ],
+    [
+     35.12,
+     31.77,
+     3.0,
+     0.1
+    ],
+    [
+     35.03,
+     32.71,
+     2.0,
+     0.08
+    ],
+    [
+     35.28,
+     32.7,
+     1.5,
+     0.09
+    ],
+    [
+     35.48,
+     32.98,
+     2.0,
+     0.1
+    ],
+    [
+     35.38,
+     32.48,
+     1.2,
+     0.07
+    ],
+    [
+     35.05,
+     32.55,
+     1.5,
+     0.08
+    ],
+    [
+     34.97,
+     31.65,
+     2.2,
+     0.1
+    ],
+    [
+     34.86,
+     31.38,
+     1.4,
+     0.07
+    ],
+    [
+     35.04,
+     31.35,
+     2.4,
+     0.08
+    ],
+    [
+     34.5,
+     31.42,
+     1.0,
+     0.08
+    ]
+   ],
+   "teaser": [
+    0.2,
+    "L1-0.2"
+   ]
+  },
+  "labels": [
+   {
+    "text": "Yatir",
+    "lon": 35.04,
+    "lat": 31.35,
+    "dx": 0,
+    "dy": -60,
+    "size": 44,
+    "at": "L5:strangest",
+    "until": "L6+0.2",
+    "col": "#FFFFFF"
+   }
+  ],
+  "label_x1": 480,
+  "captions": [
+   {
+    "at": "L1",
+    "until": "L3",
+    "text": "1901: KKL-JNF founded"
+   },
+   {
+    "at": "L3",
+    "until": "L5",
+    "text": "Planted by hand"
+   },
+   {
+    "at": "L5",
+    "until": "L7",
+    "text": "The desert's edge"
+   },
+   {
+    "at": "L7",
+    "until": "L9",
+    "text": "Water for the trees"
+   },
+   {
+    "at": "L9",
+    "until": "L11",
+    "text": "Today"
+   },
+   {
+    "at": "L11",
+    "until": "L12:how",
+    "text": "The math"
+   }
+  ],
+  "photos": [
+   {
+    "at": "L3",
+    "until": "L3e+0.2",
+    "src": "photos/bh_afforest.jpg",
+    "credit": "Matson Collection, LOC",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "box": [
+     60,
+     600,
+     460,
+     1080
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L6e",
+    "src": "photos/bh_yatir1.jpg",
+    "credit": "Deror_avi, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "box": [
+     60,
+     600,
+     460,
+     1080
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "at": "L7:so",
+    "until": "L8-0.05",
+    "y": 1000,
+    "src": "US EPA · ISRAEL WATER REUSE · 2023",
+    "text": "Treated wastewater reused: *nearly 90%*"
+   },
+   {
+    "at": "L8",
+    "until": "L9-0.05",
+    "y": 1000,
+    "src": "FRENCH TREASURY · 2024 DATA",
+    "text": "Household water desalinated: *about 75%*"
+   },
+   {
+    "at": "L10",
+    "until": "L11-0.05",
+    "y": 1000,
+    "src": "KKL-JNF · FOREST FACTS · 2026",
+    "text": "One of the few countries with *more trees* than a century ago"
+   }
+  ],
+  "compare": [
+   {
+    "at": "L11:two",
+    "until": "L12-0.05",
+    "title": "The *math*",
+    "box": [
+     60,
+     620,
+     920,
+     1180
+    ],
+    "vmax": 250,
+    "lab_w": 330,
+    "val_w": 200,
+    "rows": [
+     {
+      "label": "Trees planted",
+      "value": 250,
+      "txt": "250M+",
+      "color": "#2E9E5B",
+      "tcol": "#7CE38B",
+      "at": "L11:two"
+     },
+     {
+      "label": "Jews in Israel",
+      "value": 8,
+      "txt": "Under 8M",
+      "color": "#45A4DD",
+      "tcol": "#FFD23F",
+      "at": "L11:under"
+     }
+    ]
+   }
+  ],
+  "panel_hide": [
+   [
+    -1,
+    "L1+0.15"
+   ]
+  ],
+  "cards": [
+   {
+    "at": "L12:how",
+    "until": "L12e-0.2",
+    "kind": "ask",
+    "q": "How many trees did your family plant?"
+   }
+  ],
+  "loop_at": "L12e-0.2",
+  "tail": 0.5
+ },
+ "sources": [
+  {
+   "label": "KKL-JNF, Forest facts and figures",
+   "year": 2026,
+   "at": "L1",
+   "until": "L5"
+  },
+  {
+   "label": "Yale e360 (Yatir: 4 million trees)",
+   "year": 2019,
+   "at": "L5",
+   "until": "L7"
+  },
+  {
+   "label": "US EPA, Israel's water reuse",
+   "year": 2023,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "DG Trésor (French Treasury)",
+   "year": 2025,
+   "at": "L8",
+   "until": "L9"
+  },
+  {
+   "label": "KKL-JNF, Forest facts and figures",
+   "year": 2026,
+   "at": "L9",
+   "until": "L11"
+  },
+  {
+   "label": "JNF-USA (trees); Israel CBS, Sep",
+   "year": 2026,
+   "at": "L11",
+   "until": "END"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bh_yatir2.jpg",
+  "focus": [
+   0.5,
+   0.42
+  ],
+  "line1": "How many trees per Jew?",
+  "line2": "30+ TREES EACH",
+  "sub": "1901 TO 2026 · KKL-JNF · ISRAEL CBS",
+  "credit": "Yatir Forest. Okedem, CC BY-SA 3.0"
+ },
+ "hashtags": [
+  "#Israel",
+  "#trees",
+  "#TuBishvat"
+ ],
+ "caption_en": "Over 30 trees for every Jew? 🌳\n\n1901: the Jewish National Fund (KKL-JNF) is founded. The whole country has about 1,400 hectares (14 km²) of forest.\n1942: 35 km² of planted forest. Early 1970s: about 600 km², over 40 times more.\nYatir, on the edge of the desert: over 4 million trees on about 250 mm of rain a year.\nWater for the trees: nearly 90% of Israel's treated wastewater is reused for irrigation, and about 75% of household water is desalinated seawater.\nToday: over 300,000 acres planted, more than 1,200 km². KKL-JNF says Israel is one of the few countries with more trees today than a century ago.\n\nThe math: 250 million+ trees ÷ under 8 million Jews = over 30 trees for every Jew.\n\nHow many trees did your family plant? Tell me below 👇\nSend this to the next person who asks.\n\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "יותר מ־30 עצים לכל יהודי? 🌳\nב־1901 נוסדה קרן קיימת לישראל. בכל הארץ היו אז כ־14 קמ\"ר של יער. היום: יותר מ־1,200 קמ\"ר של יער נטוע, ויותר מ־4 מיליון עצים ביער יתיר, בשולי המדבר. כמעט 90% מהשפכים המטוהרים חוזרים להשקיה, וכ־75% ממי הבית מותפלים. 250 מיליון עצים, פחות מ־8 מיליון יהודים: יותר מ־30 עצים לכל יהודי.\nכמה עצים המשפחה שלכם נטעה? ספרו לי 👇\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.",
+ "caption_sources": "Sources: KKL-JNF, Forest facts and figures (1901: 1,400 ha; 1942: 3,500 ha; early 1970s: ~60,000 ha; 2019: 100,000+ ha; over 300,000 acres; \"one of the few countries in the world that has more trees today than it did a century ago\"). Yale e360, 2019 (Yatir). US EPA, From Water Stressed to Water Secure, 2023. DG Trésor, 2025 (2024 data). JNF-USA (250 million trees since 1901). Israel CBS, 9 Sep 2026 (7.83 million Jews and others; Jews alone are fewer).\n1 dot = 10 km² of planted forest; years between KKL-JNF milestones drawn as straight lines.\nPhotos, Wikimedia Commons: KKL afforestation 1930s, Matson Collection, LOC, PD; Yatir Forest, Deror_avi, CC BY-SA 4.0; cover: Yatir Forest, Okedem, CC BY-SA 3.0. AI voice (Noam's cloned voice)."
+}
