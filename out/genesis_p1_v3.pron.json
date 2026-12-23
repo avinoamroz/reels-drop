@@ -1,0 +1,79 @@
+{
+ "id": "genesis_p1_v3",
+ "gate": "gate1",
+ "model": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+ "result": "pass",
+ "n": 3,
+ "failed": [],
+ "unknown": [
+  "part",
+  "two"
+ ],
+ "auto_added": [],
+ "words": [
+  {
+   "word": "two",
+   "slug": "two",
+   "line": 10,
+   "t0": 47.638,
+   "t1": 47.85,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "tˈuː",
+   "heard_ipa": "t t uː f",
+   "heard_seg": "tu",
+   "score": 1.0,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Part",
+   "slug": "part",
+   "line": 10,
+   "t0": 47.964,
+   "t1": 48.19,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "pˈɑːɹt",
+   "heard_ipa": "ɚ p aɪ t",
+   "heard_seg": "paɪt",
+   "score": 0.65,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "two",
+   "slug": "two",
+   "line": 10,
+   "t0": 48.19,
+   "t1": 48.459,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "tˈuː",
+   "heard_ipa": "t uː",
+   "heard_seg": "tu",
+   "score": 1.0,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  }
+ ],
+ "sheet": "out/genesis_p1_v3.pron.mp3",
+ "howto": "Internal QA: out/<id>.pron.mp3 strings every risky word (beep between). Fix a word: templates/PRONUNCIATION.md",
+ "sheet_order": [
+  "two",
+  "Part"
+ ],
+ "vocalised": []
+}
