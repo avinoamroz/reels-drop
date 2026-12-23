@@ -17,11 +17,6 @@
  },
  "part": 3,
  "hook": "Born in *1948*.|Twice.",
- "pron": {
-  "lex": {
-   "jordan": "ˈ|dʒ|ɔ|ɹ|d|ə|n"
-  }
- },
  "pron_gate": {
   "takes": 8
  },
@@ -76,7 +71,8 @@
    "say": "Nineteen sixty seven. In six days, Jerusalem is one city again."
   },
   {
-   "say": "Then, the twist: peace. With Egypt, then with Jordan."
+   "say": "Then, the twist: peace. With two Arab neighbours.",
+   "gap": 0.35
   },
   {
    "say": "Twenty twenty: the Abraham Accords. Yes, named after the same Abraham."
@@ -159,11 +155,11 @@
     "year": 1967
    },
    {
-    "at": "L10:egypt",
+    "at": "L10:twist",
     "year": 1979
    },
    {
-    "at": "L10:jordan",
+    "at": "L10:arab",
     "year": 1994
    },
    {
@@ -534,8 +530,8 @@
     "icon_hold": 1.0
    },
    {
-    "at": "L10:egypt",
-    "fly": "L10:peace",
+    "at": "L10:twist",
+    "fly": "L10-0.25",
     "lon": 31.24,
     "lat": 30.04,
     "cam": [
@@ -552,8 +548,8 @@
     "icon_hold": 1.0
    },
    {
-    "at": "L10:jordan",
-    "fly": "L10:then#2-0.1",
+    "at": "L10:arab",
+    "fly": "L10:with-0.1",
     "lon": 35.93,
     "lat": 31.95,
     "via": [
