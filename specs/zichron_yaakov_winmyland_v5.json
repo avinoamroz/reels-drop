@@ -1,0 +1,370 @@
+{
+ "id": "zichron_yaakov_winmyland_v5",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "A piece of Israel|for *€26?*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.1,
+  "lead": 0.0,
+  "maxpause": 0.14
+ },
+ "subs_replace": {
+  "Win my land israel dot com": "winmylandisrael.com",
+  "Win my land": "WinMyLand",
+  "two hundred and fifty square metre": "250 m²",
+  "Twenty-six euros": "€26",
+  "One thousand eight hundred": "1,800",
+  "a hundred and fifty": "150",
+  "eighteen eighty-two": "1882",
+  "eighteen ninety-two": "1892",
+  "Ten percent": "10%",
+  "Noam ten": "NOAM10"
+ },
+ "lines": [
+  {
+   "say": "A piece of Israel for twenty-six euros?",
+   "gap": 0.12
+  },
+  {
+   "say": "This is Zichron Yaakov. The southern end of Mount Carmel, looking out over the Mediterranean."
+  },
+  {
+   "say": "Founded in eighteen eighty-two. Baron Edmond de Rothschild named it after his father, James. In Hebrew, Yaakov.",
+   "screen": "Named after his father: *Yaakov*",
+   "at": "L2:father",
+   "screen_y": 600,
+   "until": "L3"
+  },
+  {
+   "say": "In eighteen ninety-two, he opened a winery here. Its cellars are still in use.",
+   "screen": "Wine cellars since *1892*",
+   "at": "L3:winery",
+   "screen_y": 600,
+   "until": "L4"
+  },
+  {
+   "say": "Win my land is raffling a two hundred and fifty square metre agricultural plot here.",
+   "screen": "A *250 m²* agricultural plot",
+   "at": "L4:raffling",
+   "screen_y": 600,
+   "until": "L5"
+  },
+  {
+   "say": "Twenty-six euros a ticket. One thousand eight hundred tickets.",
+   "screen": "*€26* a ticket, *1,800* tickets",
+   "screen_y": 600,
+   "until": "L6"
+  },
+  {
+   "say": "Win my land says fewer than a hundred and fifty are left.",
+   "screen": "WinMyLand says: fewer than *150* left",
+   "screen_y": 600,
+   "until": "L7"
+  },
+  {
+   "say": "Win my land israel dot com. Ten percent off, with code Noam ten.",
+   "screen": "winmylandisrael.com|10% off: *NOAM10*",
+   "screen_y": 600,
+   "screen_size": 72
+  }
+ ],
+ "data": {
+  "safe": true,
+  "span": [
+   1882,
+   2026
+  ],
+  "span_labels": [
+   "1882",
+   "TODAY"
+  ],
+  "years": [
+   {
+    "at": 0,
+    "year": 2026,
+    "label": "TODAY"
+   },
+   {
+    "at": "L2",
+    "year": 1882
+   },
+   {
+    "at": "L3",
+    "year": 1892
+   },
+   {
+    "at": "L4",
+    "year": 2026,
+    "label": "TODAY"
+   }
+  ],
+  "beats": [
+   {
+    "kind": "map",
+    "cam0": [
+     35.05,
+     31.55,
+     200
+    ],
+    "cam1": [
+     34.97,
+     32.45,
+     430
+    ]
+   },
+   {
+    "at": "L1",
+    "kind": "map",
+    "cam0": [
+     34.97,
+     32.5,
+     560
+    ],
+    "cam1": [
+     34.955,
+     32.565,
+     820
+    ]
+   },
+   {
+    "at": "L2",
+    "kind": "photo",
+    "file": "photos/zy_edmond_p.jpg",
+    "credit": "French School, c. 1900, public domain",
+    "kb": [
+     0.5,
+     0.38,
+     1.0,
+     0.5,
+     0.34,
+     1.12
+    ]
+   },
+   {
+    "at": "L2:father",
+    "kind": "photo",
+    "file": "photos/zy_james.jpg",
+    "credit": "Hippolyte Flandrin, public domain",
+    "kb": [
+     0.5,
+     0.32,
+     1.0,
+     0.5,
+     0.3,
+     1.12
+    ]
+   },
+   {
+    "at": "L3",
+    "kind": "map",
+    "cam0": [
+     34.955,
+     32.575,
+     950
+    ],
+    "cam1": [
+     34.95,
+     32.57,
+     1150
+    ]
+   },
+   {
+    "slot": "CLIENT_PHOTO_A",
+    "at": "L4",
+    "kind": "photo",
+    "file": "photos/zy_gardens2023.jpg",
+    "credit": "Michal Freiman, PikiWiki Israel, CC BY 2.5",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.5,
+     0.48,
+     1.12
+    ]
+   },
+   {
+    "slot": "CLIENT_PHOTO_B",
+    "at": "L5",
+    "kind": "photo",
+    "file": "photos/zy_gardens2023.jpg",
+    "credit": "Michal Freiman, PikiWiki Israel, CC BY 2.5",
+    "kb": [
+     0.72,
+     0.55,
+     1.25,
+     0.68,
+     0.52,
+     1.4
+    ]
+   },
+   {
+    "slot": "CLIENT_PHOTO_C (optional: map now)",
+    "at": "L6",
+    "kind": "map",
+    "cam0": [
+     34.955,
+     32.56,
+     820
+    ],
+    "cam1": [
+     34.96,
+     32.5,
+     600
+    ]
+   },
+   {
+    "at": "L7",
+    "kind": "map",
+    "cam0": [
+     34.97,
+     32.45,
+     430
+    ],
+    "cam1": [
+     35.05,
+     31.55,
+     200
+    ]
+   }
+  ],
+  "states": [
+   {
+    "at": 0,
+    "fills": {
+     "isr49": "blue",
+     "terr": "#4A77A3"
+    }
+   }
+  ],
+  "labels": [
+   {
+    "text": "CARMEL",
+    "lon": 35.06,
+    "lat": 32.7,
+    "at": "L1",
+    "until": "L2"
+   },
+   {
+    "text": "MEDITERRANEAN",
+    "lon": 34.8,
+    "lat": 32.45,
+    "at": "L1:Mediterranean",
+    "until": "L2"
+   }
+  ],
+  "marks": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "lon": 34.951,
+    "lat": 32.571,
+    "text": "Zichron Yaakov",
+    "side": "r"
+   },
+   {
+    "at": "L3",
+    "until": "L4",
+    "lon": 34.951,
+    "lat": 32.571,
+    "text": "Winery, 1892",
+    "side": "r"
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "lon": 34.951,
+    "lat": 32.571,
+    "text": "Zichron Yaakov",
+    "side": "r"
+   }
+  ],
+  "year_xy": [
+   70,
+   372
+  ],
+  "credit_y": 1190,
+  "subs_y": 1405,
+  "subs_size": 104,
+  "scrub_y": 1252,
+  "hook_y": 860,
+  "tail": 0.5,
+  "notes": [
+   {
+    "text": "Paid partnership with @winmyland",
+    "at": "L4",
+    "until": "END",
+    "y": 1110,
+    "size": 40
+   },
+   {
+    "text": "per WinMyLand, 24 Dec",
+    "at": "L6",
+    "until": "L7",
+    "y": 1160,
+    "size": 36
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Jewish Agency; Culture Trip",
+   "year": "accessed 2026",
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Jewish Agency; Jewish Virtual Library",
+   "year": "accessed 2026",
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Jewish Virtual Library; Carmel Winery",
+   "year": "accessed 2026",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "WinMyLand raffle terms",
+   "year": "24 Dec 2026",
+   "at": "L4",
+   "until": "L6"
+  }
+ ],
+ "is_ai_generated": true,
+ "paid_partnership": {
+  "partner": "@winmyland",
+  "ig_label_required": true,
+  "note": "Turn ON Instagram's 'Paid partnership' label (tag @winmyland) at posting. Not posted until Noam approves and WinMyLand validates."
+ },
+ "hashtags": [
+  "#ad",
+  "#Israel",
+  "#ZichronYaakov"
+ ],
+ "photo_slots": {
+  "_how": "Client photos: put files at photos/wml_1.jpg, photos/wml_2.jpg (and optional wml_3.jpg). In data.beats change the beat whose 'slot' is CLIENT_PHOTO_A / CLIENT_PHOTO_B: set 'file' and 'credit' ('WinMyLand'), reset 'kb' to [0.5,0.5,1.0,0.5,0.48,1.1]. For CLIENT_PHOTO_C replace the map beat with {kind: photo, file, credit, kb}; then move note 'per WinMyLand, 24 Dec' to y 1150 is not needed (credit sits at 1190). Cover: cover.photo + cover.credit + cover.focus. Then push the spec: CI re-renders with the cached voice.",
+  "CLIENT_PHOTO_A": "line L4 (raffle line), about 15 to 19 s",
+  "CLIENT_PHOTO_B": "line L5 (ticket price), about 19 to 22 s",
+  "CLIENT_PHOTO_C": "line L6 (fewer than 150), about 22 to 25 s, map now",
+  "COVER": "cover.photo"
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/zy_gardens2023.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "A piece of Israel",
+  "line2": "FOR €26?",
+  "sub": "ZICHRON YAAKOV · 1882 · WINMYLAND",
+  "credit": "Benefactors Gardens, Zichron Yaakov, Michal Freiman, PikiWiki Israel, CC BY 2.5"
+ }
+}
