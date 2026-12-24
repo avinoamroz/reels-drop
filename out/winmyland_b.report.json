@@ -1,6 +1,120 @@
 {
-  "id": "winmyland_b",
-  "status": "FAILED",
-  "run": "51585068089",
-  "log": ""
+ "id": "winmyland_b",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "Is this|*Tuscany?*",
+ "duration": 22.97,
+ "audio": {
+  "lufs": -15.8,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/winmyland_b.mp4",
+  "cover": "covers/winmyland_b_cover.jpg",
+  "preview": "previews/winmyland_b_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/winmyland_b_0.jpg",
+  "1": "out/frames/winmyland_b_1.jpg",
+  "3": "out/frames/winmyland_b_3.jpg",
+  "last": "out/frames/winmyland_b_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#ad",
+  "#Israel",
+  "#ZichronYaakov"
+ ],
+ "sources": [
+  {
+   "label": "winmylandisrael.com",
+   "year": "24 Dec 2026",
+   "at": "L4",
+   "until": "L6"
+  }
+ ],
+ "transcript": {
+  "score": 0.875,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Is this Tuscany?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Stone streets. Palm trees. A garden full of roses. And the sea, just down the hill.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "No. This is Israel. Zichron Yaakov.",
+    "score": 0.667,
+    "flag": "MISS"
+   },
+   {
+    "line": "And for twenty-six euros, you can win a piece of land here.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land is raffling a two hundred and fifty square metre agricultural plot.",
+    "score": 0.786,
+    "flag": "MISS"
+   },
+   {
+    "line": "One thousand eight hundred tickets.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
+    "score": 0.733,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "Is this Tuscany? Stone streets, palm trees, a garden full of roses, and the sea just down the hill. No, this is Israel, Zihron Ya'Kov. And for 26 euros, you can win a piece of land here. Win My Land is raffling 250 square metro agricultural plots, 1,800 tickets. Go to winmylandisrael.com, 10% off, with code NOAM10.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/winmyland_b.layout.json",
+  "igmask": "previews/winmyland_b_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -15.8,
+  "true_peak": -2.2
+ },
+ "photos": [
+  {
+   "file": "photos/zy_aerial2017.jpg",
+   "credit": "Zeev Stein, 2017, CC BY 2.5"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 98.9,
+ "pron_gate": {
+  "result": "pass",
+  "n": 14,
+  "failed": [],
+  "unknown": [
+   "land",
+   "one",
+   "raffling",
+   "sea",
+   "tuscany",
+   "twenty_six",
+   "two"
+  ],
+  "sheet": "out/winmyland_b.pron.mp3",
+  "vocalised": []
+ }
 }
