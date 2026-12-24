@@ -8,13 +8,13 @@
   "lufs": -16
  },
  "voice": {
-  "tempo": 1.1,
+  "tempo": 1.13,
   "gap": 0.1,
   "lead": 0.0,
   "maxpause": 0.14
  },
  "subs_replace": {
-  "Win my land israel dot com": "winmylandisrael.com",
+  "win my land israel dot com": "winmylandisrael.com",
   "Win my land": "WinMyLand",
   "two hundred and fifty square metre": "250 m²",
   "Twenty-six euros": "€26",
@@ -31,45 +31,45 @@
    "gap": 0.12
   },
   {
-   "say": "This is Zichron Yaakov. The southern end of Mount Carmel, looking out over the Mediterranean."
+   "say": "Zichron Yaakov. The southern end of Mount Carmel, overlooking the Mediterranean."
   },
   {
    "say": "Founded in eighteen eighty-two. Baron Edmond de Rothschild named it after his father, James. In Hebrew, Yaakov.",
    "screen": "Named after his father: *Yaakov*",
    "at": "L2:father",
-   "screen_y": 600,
+   "screen_y": 660,
    "until": "L3"
   },
   {
    "say": "In eighteen ninety-two, he opened a winery here. Its cellars are still in use.",
    "screen": "Wine cellars since *1892*",
    "at": "L3:winery",
-   "screen_y": 600,
+   "screen_y": 660,
    "until": "L4"
   },
   {
    "say": "Win my land is raffling a two hundred and fifty square metre agricultural plot here.",
    "screen": "A *250 m²* agricultural plot",
    "at": "L4:raffling",
-   "screen_y": 600,
+   "screen_y": 660,
    "until": "L5"
   },
   {
    "say": "Twenty-six euros a ticket. One thousand eight hundred tickets.",
    "screen": "*€26* a ticket, *1,800* tickets",
-   "screen_y": 600,
+   "screen_y": 660,
    "until": "L6"
   },
   {
    "say": "Win my land says fewer than a hundred and fifty are left.",
    "screen": "WinMyLand says: fewer than *150* left",
-   "screen_y": 600,
+   "screen_y": 660,
    "until": "L7"
   },
   {
-   "say": "Win my land israel dot com. Ten percent off, with code Noam ten.",
+   "say": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
    "screen": "winmylandisrael.com|10% off: *NOAM10*",
-   "screen_y": 600,
+   "screen_y": 660,
    "screen_size": 72
   }
  ],
@@ -126,8 +126,8 @@
      560
     ],
     "cam1": [
-     34.955,
-     32.565,
+     34.91,
+     32.56,
      820
     ]
    },
@@ -253,8 +253,9 @@
    {
     "text": "MEDITERRANEAN",
     "lon": 34.8,
-    "lat": 32.45,
-    "at": "L1:Mediterranean",
+    "lat": 32.47,
+    "size": 36,
+    "at": "L1:overlooking",
     "until": "L2"
    }
   ],
@@ -314,19 +315,19 @@
  "sources": [
   {
    "label": "Jewish Agency; Culture Trip",
-   "year": "accessed 2026",
+   "year": 2026,
    "at": "L1",
    "until": "L2"
   },
   {
    "label": "Jewish Agency; Jewish Virtual Library",
-   "year": "accessed 2026",
+   "year": 2026,
    "at": "L2",
    "until": "L3"
   },
   {
    "label": "Jewish Virtual Library; Carmel Winery",
-   "year": "accessed 2026",
+   "year": 2026,
    "at": "L3",
    "until": "L4"
   },
