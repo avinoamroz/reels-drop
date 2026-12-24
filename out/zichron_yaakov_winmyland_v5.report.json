@@ -3,10 +3,10 @@
  "account": "noamroz__",
  "template": "cine_timeline",
  "hook": "A piece of Israel|for *€26?*",
- "duration": 32.47,
+ "duration": 31.3,
  "audio": {
   "lufs": -16.0,
-  "true_peak": -2.2
+  "true_peak": -2.0
  },
  "outputs": {
   "mp4": "out/zichron_yaakov_winmyland_v5.mp4",
@@ -29,19 +29,19 @@
  "sources": [
   {
    "label": "Jewish Agency; Culture Trip",
-   "year": "accessed 2026",
+   "year": 2026,
    "at": "L1",
    "until": "L2"
   },
   {
    "label": "Jewish Agency; Jewish Virtual Library",
-   "year": "accessed 2026",
+   "year": 2026,
    "at": "L2",
    "until": "L3"
   },
   {
    "label": "Jewish Virtual Library; Carmel Winery",
-   "year": "accessed 2026",
+   "year": 2026,
    "at": "L3",
    "until": "L4"
   },
@@ -53,7 +53,7 @@
   }
  ],
  "transcript": {
-  "score": 0.887,
+  "score": 0.875,
   "model": "faster-whisper small.en",
   "lines": [
    {
@@ -62,8 +62,8 @@
     "flag": "ok"
    },
    {
-    "line": "This is Zichron Yaakov. The southern end of Mount Carmel, looking out over the Mediterranean.",
-    "score": 0.867,
+    "line": "Zichron Yaakov. The southern end of Mount Carmel, overlooking the Mediterranean.",
+    "score": 0.909,
     "flag": "ok"
    },
    {
@@ -92,12 +92,12 @@
     "flag": "ok"
    },
    {
-    "line": "Win my land israel dot com. Ten percent off, with code Noam ten.",
-    "score": 0.692,
+    "line": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
+    "score": 0.6,
     "flag": "MISS"
    }
   ],
-  "heard": "A piece of Israel for 26 Euros? This is Zihron Akov, the southern end of Mount Carmel, looking out over the Mediterranean. Founded in 1882, Baron Edmund de Rothschild named it after his father James, in Hebrew Yaakov. In 1892 he opened a winery here. Its sellers are still in use. When My Land is raffling a 250 square metro agricultural plot here. 26 Euros a ticket, 1,800 tickets. When My Land says fewer than 150 are left. mylandisrael.com, 10% off with code NOM10.",
+  "heard": "A piece of Israel for 26 euros, Zihron Yaakov. The southern end of Mount Carmel, overlooking the Mediterranean. Founded in 1882, Baron Edmund de Rothschild named it after his father, James, in Hebrew, Yaakov. In 1892, he opened a winery here. Its sellers are still in use. When My Land is raffling a 250 square metro agricultural plot here. 26 euros a ticket, 1,800 tickets. When My Land says fewer than 150 are left, go to winmylandisrael.com. 10% off with code nome10.",
   "expected": "spec lines"
  },
  "status": "rendered, not posted",
@@ -112,7 +112,7 @@
  "voice": "cached voice (script unchanged)",
  "mix": {
   "lufs": -16.0,
-  "true_peak": -2.2
+  "true_peak": -2.0
  },
  "photos": [
   {
@@ -133,10 +133,10 @@
   }
  ],
  "lint_warnings": [],
- "render_s": 71.3,
+ "render_s": 94.2,
  "pron_gate": {
   "result": "pass",
-  "n": 19,
+  "n": 22,
   "failed": [],
   "unknown": [
    "baron",

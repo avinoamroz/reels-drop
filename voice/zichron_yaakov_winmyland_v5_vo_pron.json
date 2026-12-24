@@ -6,18 +6,33 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.93,
+   "secs": 2.55,
    "words": 7,
    "exact": true,
-   "text": "A piece of Israel for twenty-six euros?"
+   "text": "A piece of Israel for twenty-six euros?",
+   "gate": {
+    "takes": 1,
+    "spliced": [],
+    "words": [
+     {
+      "word": "twenty-six",
+      "slug": "twenty_six",
+      "target_ipa": "twˈɛntisˈɪks",
+      "heard_ipa": "t w æ n i s ɪ k s j ɚ",
+      "score": 0.86,
+      "ok": true,
+      "why": []
+     }
+    ]
+   }
   },
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.95,
-   "words": 15,
+   "secs": 4.8,
+   "words": 11,
    "exact": true,
-   "text": "This is <<z|ɪ|h|ˈ|r|oʊ|n>> <<j|ɑ|ɑ|ˈ|k|oʊ|v>>. The southern end of Mount Carmel, looking out over the Mediterranean.",
+   "text": "<<z|ɪ|h|ˈ|r|oʊ|n>> <<j|ɑ|ɑ|ˈ|k|oʊ|v>>. The southern end of Mount Carmel, overlooking the Mediterranean.",
    "gate": {
     "takes": 5,
     "spliced": [
@@ -28,11 +43,11 @@
       "word": "Zichron",
       "slug": "zichron",
       "target_ipa": "zɪχˈroʊn",
-      "heard_ipa": "z iː h ɚ ɹ oː n j",
-      "score": 0.567,
+      "heard_ipa": "z iː f ɹ onɡ5 n j",
+      "score": 0.767,
       "ok": true,
       "why": [
-       "score 0.57 < 0.6",
+       "missing /[χhkx]/",
        "golden clip spliced in"
       ]
      },
@@ -40,8 +55,8 @@
       "word": "Yaakov",
       "slug": "yaakov",
       "target_ipa": "jɑɑˈkoʊv",
-      "heard_ipa": "n j a k oː v",
-      "score": 0.767,
+      "heard_ipa": "n j a k oː f",
+      "score": 0.7,
       "ok": true,
       "why": []
      },
@@ -49,8 +64,8 @@
       "word": "Mount",
       "slug": "mount",
       "target_ipa": "mˈaʊnt",
-      "heard_ipa": "m aʊ n t k",
-      "score": 1.0,
+      "heard_ipa": "m a n k",
+      "score": 0.6,
       "ok": true,
       "why": []
      },
@@ -58,19 +73,16 @@
       "word": "Carmel",
       "slug": "carmel",
       "target_ipa": "kˈɑːɹməl",
-      "heard_ipa": "k ɔ m o",
-      "score": 0.433,
+      "heard_ipa": "k ɑː ɹ m oː",
+      "score": 0.717,
       "ok": true,
-      "why": [
-       "score 0.43 < 0.5",
-       "phonemes off, but ASR heard the word (unknown word: Noam to check by ear)"
-      ]
+      "why": []
      },
      {
       "word": "Mediterranean",
       "slug": "mediterranean",
       "target_ipa": "mˌɛdɪɾɪɹˈeɪniən",
-      "heard_ipa": "ə m ɛ d ɪ t ɚ ɹ eɪ n iː ə n",
+      "heard_ipa": "ə m ɛ d ɪ t ɚ ɹ eɪ n i ə n",
       "score": 0.783,
       "ok": true,
       "why": []
@@ -81,19 +93,19 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 6.46,
+   "secs": 8.03,
    "words": 17,
    "exact": true,
    "text": "Founded in eighteen eighty-two. Baron <<ˈ|ɛ|d|m|ə|n|d>> de <<ˈ|r|ɔ|θ|s|tʃ|aɪ|l|d>> named it after his father, James. In Hebrew, <<j|ɑ|ɑ|ˈ|k|oʊ|v>>.",
    "gate": {
-    "takes": 3,
+    "takes": 1,
     "spliced": [],
     "words": [
      {
       "word": "Baron",
       "slug": "baron",
       "target_ipa": "bˈæɹən",
-      "heard_ipa": "b ɛ ɹ ə n ɛ",
+      "heard_ipa": "b ɛ ɹ ə n",
       "score": 0.92,
       "ok": true,
       "why": []
@@ -102,7 +114,7 @@
       "word": "Edmond",
       "slug": "edmond",
       "target_ipa": "ˈɛdmənd",
-      "heard_ipa": "ɛ d m ə n d ɚ",
+      "heard_ipa": "n ɛ d m ə n d",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -111,8 +123,8 @@
       "word": "Rothschild",
       "slug": "rothschild",
       "target_ipa": "ˈrɔθstʃaɪld",
-      "heard_ipa": "ə ɹ ɔ θ ʃ aɪ l d n",
-      "score": 0.844,
+      "heard_ipa": "ə ɹ ɑː θ tʃ aɪ l d",
+      "score": 0.811,
       "ok": true,
       "why": []
      },
@@ -129,7 +141,7 @@
       "word": "Yaakov",
       "slug": "yaakov",
       "target_ipa": "jɑɑˈkoʊv",
-      "heard_ipa": "j a k oː f",
+      "heard_ipa": "j aː k oː f",
       "score": 0.7,
       "ok": true,
       "why": []
@@ -140,7 +152,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.78,
+   "secs": 4.41,
    "words": 14,
    "exact": true,
    "text": "In eighteen ninety-two, he opened a winery here. Its cellars are still in <<ˈ|j|uː|s>>."
@@ -148,7 +160,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.92,
+   "secs": 4.5,
    "words": 15,
    "exact": true,
    "text": "Win my land is raffling a two hundred and fifty square metre agricultural plot here.",
@@ -157,10 +169,19 @@
     "spliced": [],
     "words": [
      {
+      "word": "Win",
+      "slug": "win_my_land",
+      "target_ipa": "wˈɪn",
+      "heard_ipa": "w i n m",
+      "score": 0.867,
+      "ok": true,
+      "why": []
+     },
+     {
       "word": "land",
       "slug": "land",
       "target_ipa": "lˈænd",
-      "heard_ipa": "l æ n d ɪ",
+      "heard_ipa": "l æ n d ɪ z",
       "score": 1.0,
       "ok": true,
       "why": []
@@ -169,8 +190,8 @@
       "word": "raffling",
       "slug": "raffling",
       "target_ipa": "ɹˈæflɪŋ",
-      "heard_ipa": "ɹ æ f ə l ɪ ŋ ɪ",
-      "score": 0.85,
+      "heard_ipa": "ɹ æ f l ɪ ŋ ə",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -178,8 +199,8 @@
       "word": "two",
       "slug": "two",
       "target_ipa": "tˈuː",
-      "heard_ipa": "t uː",
-      "score": 1.0,
+      "heard_ipa": "tʃ uː h a",
+      "score": 0.5,
       "ok": true,
       "why": []
      }
@@ -189,7 +210,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 4.41,
+   "secs": 3.67,
    "words": 9,
    "exact": true,
    "text": "Twenty-six euros a ticket. One thousand eight hundred tickets.",
@@ -201,8 +222,8 @@
       "word": "Twenty-six",
       "slug": "twenty_six",
       "target_ipa": "twˈɛntisˈɪks",
-      "heard_ipa": "t w ɛ n t i s ɪ k s j",
-      "score": 1.0,
+      "heard_ipa": "t w æ n t i s ɪ k s j",
+      "score": 0.96,
       "ok": true,
       "why": []
      },
@@ -210,7 +231,7 @@
       "word": "One",
       "slug": "one",
       "target_ipa": "wˈʌn",
-      "heard_ipa": "w a n t a",
+      "heard_ipa": "w a n t",
       "score": 0.867,
       "ok": true,
       "why": []
@@ -221,7 +242,7 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 2.74,
+   "secs": 4.46,
    "words": 12,
    "exact": true,
    "text": "Win my land says fewer than a hundred and fifty are left.",
@@ -230,11 +251,20 @@
     "spliced": [],
     "words": [
      {
+      "word": "Win",
+      "slug": "win_my_land",
+      "target_ipa": "wˈɪn",
+      "heard_ipa": "w i n m",
+      "score": 0.867,
+      "ok": true,
+      "why": []
+     },
+     {
       "word": "land",
       "slug": "land",
       "target_ipa": "lˈænd",
-      "heard_ipa": "l ɪ n",
-      "score": 0.65,
+      "heard_ipa": "l æ n d s",
+      "score": 1.0,
       "ok": true,
       "why": []
      }
@@ -244,20 +274,29 @@
   {
    "lang": "en",
    "voice": "cd06f613-0c92-4347-9b94-b34cb4a0239f",
-   "secs": 5.06,
-   "words": 13,
+   "secs": 5.71,
+   "words": 15,
    "exact": true,
-   "text": "Win my land israel dot com. Ten percent off, with code Noam ten.",
+   "text": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
    "gate": {
-    "takes": 1,
+    "takes": 4,
     "spliced": [],
     "words": [
+     {
+      "word": "win",
+      "slug": "win_my_land",
+      "target_ipa": "wˈɪn",
+      "heard_ipa": "w ɪ n m",
+      "score": 1.0,
+      "ok": true,
+      "why": []
+     },
      {
       "word": "land",
       "slug": "land",
       "target_ipa": "lˈænd",
-      "heard_ipa": "æ n d ɪ",
-      "score": 0.75,
+      "heard_ipa": "aɪ l æ n d ɪ",
+      "score": 1.0,
       "ok": true,
       "why": []
      },
@@ -265,7 +304,7 @@
       "word": "Noam",
       "slug": "noam",
       "target_ipa": "noʊˈɑm",
-      "heard_ipa": "n oː m d",
+      "heard_ipa": "n oː m t",
       "score": 0.75,
       "ok": true,
       "why": []
