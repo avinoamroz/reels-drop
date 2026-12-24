@@ -1,0 +1,121 @@
+{
+ "id": "winmyland_c",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "This was a hill|of *rocks*",
+ "duration": 27.43,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/winmyland_c.mp4",
+  "cover": "covers/winmyland_c_cover.jpg",
+  "preview": "previews/winmyland_c_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/winmyland_c_0.jpg",
+  "1": "out/frames/winmyland_c_1.jpg",
+  "3": "out/frames/winmyland_c_3.jpg",
+  "last": "out/frames/winmyland_c_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#ad",
+  "#Israel",
+  "#ZichronYaakov"
+ ],
+ "sources": [
+  {
+   "label": "winmylandisrael.com",
+   "year": "24 Dec 2026",
+   "at": "L4",
+   "until": "L6"
+  }
+ ],
+ "transcript": {
+  "score": 0.936,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "In eighteen eighty-two, this was a hill of rocks.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jewish families came here from Romania. The work was so hard, many of them left.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Then Baron Rothschild stepped in. They planted vineyards. They built a winery. They built a synagogue.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now look at it. Zichron Yaakov.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "And for twenty-six euros, you can win a piece of land here.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land is raffling a two hundred and fifty square metre agricultural plot. One thousand eight hundred tickets.",
+    "score": 0.947,
+    "flag": "ok"
+   },
+   {
+    "line": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
+    "score": 0.733,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "In 1882, this was a hill of rocks. Jewish families came here from Romania. The work was so hard, many of them left. Then Baron Rothschild stepped in. They planted vineyards. They built a winery. They built a synagogue. Now look at it. Zihon Yaakov. And for 26 euros, you can win a piece of land here. Win My Land is raffling a 250 square metro agricultural plot. 1,800 tickets. Go to winmylandisrael.com. 10% off with Code Noam 10.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/winmyland_c.layout.json",
+  "igmask": "previews/winmyland_c_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "photos/zy_aerial2017.jpg",
+   "credit": "Zeev Stein, 2017, CC BY 2.5"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 115.4,
+ "pron_gate": {
+  "result": "pass",
+  "n": 16,
+  "failed": [],
+  "unknown": [
+   "baron",
+   "land",
+   "one",
+   "raffling",
+   "romania",
+   "synagogue",
+   "twenty_six",
+   "two"
+  ],
+  "sheet": "out/winmyland_c.pron.mp3",
+  "vocalised": []
+ }
+}
