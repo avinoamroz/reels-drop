@@ -1,0 +1,156 @@
+{
+ "id": "zichron_yaakov_winmyland_v5",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "A piece of Israel|for *€26?*",
+ "duration": 32.47,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/zichron_yaakov_winmyland_v5.mp4",
+  "cover": "covers/zichron_yaakov_winmyland_v5_cover.jpg",
+  "preview": "previews/zichron_yaakov_winmyland_v5_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/zichron_yaakov_winmyland_v5_0.jpg",
+  "1": "out/frames/zichron_yaakov_winmyland_v5_1.jpg",
+  "3": "out/frames/zichron_yaakov_winmyland_v5_3.jpg",
+  "last": "out/frames/zichron_yaakov_winmyland_v5_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#ad",
+  "#Israel",
+  "#ZichronYaakov"
+ ],
+ "sources": [
+  {
+   "label": "Jewish Agency; Culture Trip",
+   "year": "accessed 2026",
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Jewish Agency; Jewish Virtual Library",
+   "year": "accessed 2026",
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Jewish Virtual Library; Carmel Winery",
+   "year": "accessed 2026",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "WinMyLand raffle terms",
+   "year": "24 Dec 2026",
+   "at": "L4",
+   "until": "L6"
+  }
+ ],
+ "transcript": {
+  "score": 0.887,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "A piece of Israel for twenty-six euros?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This is Zichron Yaakov. The southern end of Mount Carmel, looking out over the Mediterranean.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Founded in eighteen eighty-two. Baron Edmond de Rothschild named it after his father, James. In Hebrew, Yaakov.",
+    "score": 0.944,
+    "flag": "ok"
+   },
+   {
+    "line": "In eighteen ninety-two, he opened a winery here. Its cellars are still in use.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land is raffling a two hundred and fifty square metre agricultural plot here.",
+    "score": 0.867,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty-six euros a ticket. One thousand eight hundred tickets.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land says fewer than a hundred and fifty are left.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land israel dot com. Ten percent off, with code Noam ten.",
+    "score": 0.692,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "A piece of Israel for 26 Euros? This is Zihron Akov, the southern end of Mount Carmel, looking out over the Mediterranean. Founded in 1882, Baron Edmund de Rothschild named it after his father James, in Hebrew Yaakov. In 1892 he opened a winery here. Its sellers are still in use. When My Land is raffling a 250 square metro agricultural plot here. 26 Euros a ticket, 1,800 tickets. When My Land says fewer than 150 are left. mylandisrael.com, 10% off with code NOM10.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/zichron_yaakov_winmyland_v5.layout.json",
+  "igmask": "previews/zichron_yaakov_winmyland_v5_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "photos": [
+  {
+   "file": "photos/zy_edmond_p.jpg",
+   "credit": "French School, c. 1900, public domain"
+  },
+  {
+   "file": "photos/zy_james.jpg",
+   "credit": "Hippolyte Flandrin, public domain"
+  },
+  {
+   "file": "photos/zy_gardens2023.jpg",
+   "credit": "Michal Freiman, PikiWiki Israel, CC BY 2.5"
+  },
+  {
+   "file": "photos/zy_gardens2023.jpg",
+   "credit": "Michal Freiman, PikiWiki Israel, CC BY 2.5"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 71.3,
+ "pron_gate": {
+  "result": "pass",
+  "n": 19,
+  "failed": [],
+  "unknown": [
+   "baron",
+   "carmel",
+   "james",
+   "land",
+   "mediterranean",
+   "mount",
+   "one",
+   "raffling",
+   "twenty_six",
+   "two"
+  ],
+  "sheet": "out/zichron_yaakov_winmyland_v5.pron.mp3",
+  "vocalised": []
+ }
+}
