@@ -96,3 +96,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 24 Dec 09:54: posted Express 17983651514777903 (what doors would you choose this year) as FB 2605820233236803 (verified). Nothing skipped.
 24 Dec 12:53: posted advocacy 18122960374775286 (spices, Hebrew) as FB 1235213118935259 (verified). Nothing skipped.
 25 Dec 09:54: posted Express 17910809934474622 (How do you say I am Jewish) as FB 2995089520864199 (verified). Nothing skipped. Verify list run again ended with the data store OutOfSpaceError warning; list result was fine.
+25 Dec 12:53: posted advocacy 18107410592528489 (political murder, who goes to jail) as FB 1478469070534252 (verified). Skipped 17988723158887001 (Arabia 1,400 years, colonization near duplicate). Guard and verify list runs again ended with the data store OutOfSpaceError warning; list results were fine.
