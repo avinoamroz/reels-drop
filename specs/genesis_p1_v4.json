@@ -1,0 +1,503 @@
+{
+ "id": "genesis_p1_v4",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*4,000* years.|One family. One land.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.05,
+  "gap": 0.16,
+  "maxpause": 0.25,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Four thousand": "4,000",
+  "nineteen forty eight": "1948",
+  "Comment two for Part two.": "Comment 2 for Part 2."
+ },
+ "lines": [
+  {
+   "say": "Four thousand years. One family. One land.",
+   "gap": 0.22,
+   "wav": "voice/genesis_p1_v3_keep_L0.wav",
+   "wav_db": -0.8
+  },
+  {
+   "say": "According to the Bible, after the flood, Noah's Ark rests on the mountains of Ararat.",
+   "wav": "voice/genesis_p1_v3_keep_L1.wav",
+   "wav_db": 2.9
+  },
+  {
+   "say": "Ten generations later, in Ur, Abraham is born. The Hebrew year: nineteen forty eight.",
+   "wav": "voice/genesis_p1_v3_keep_L2.wav",
+   "wav_db": -0.8
+  },
+  {
+   "say": "Then Babel: a tower to the sky, and the languages split.",
+   "wav": "voice/genesis_p1_v3_keep_L3.wav",
+   "wav_db": 1.6
+  },
+  {
+   "say": "God sends Abraham to Canaan: to your offspring I will give this land.",
+   "wav": "voice/genesis_p1_v3_keep_L4.wav",
+   "wav_db": -0.1
+  },
+  {
+   "say": "A famine sends him down to Egypt, and back.",
+   "wav": "voice/genesis_p1_v3_keep_L5.wav",
+   "wav_db": -2.4
+  },
+  {
+   "say": "Two generations later, his grandson Jacob wrestles all night, and wins a new name: Israel. It means: he who struggles with God.",
+   "wav": "voice/genesis_p1_v3_keep_L6.wav",
+   "wav_db": -0.1
+  },
+  {
+   "say": "Famine again. His son Joseph already runs Egypt's grain, so the family moves there. Later, they become slaves.",
+   "wav": "voice/genesis_p1_v3_keep_L7.wav",
+   "wav_db": -2.0
+  },
+  {
+   "say": "Then Moses. Ten plagues. The sea splits, and they walk out free.",
+   "wav": "voice/genesis_p1_v3_keep_L8.wav",
+   "wav_db": -3.0
+  },
+  {
+   "say": "Forty years in the wilderness. Then Joshua leads them across the Jordan, into the Promised Land.",
+   "wav": "voice/genesis_p1_v3_keep_L9.wav",
+   "wav_db": -0.7
+  },
+  {
+   "say": "Comment two for Part two.",
+   "screen": "Comment *2* for Part 2",
+   "screen_he": "כתבו 2 בתגובות ואשלח לכם את חלק 2",
+   "gap": 0.6,
+   "until": "L10e+1.4"
+  },
+  {
+   "say": "From Genesis to today, the whole journey takes",
+   "gap": 0.1,
+   "wav": "voice/genesis_p1_v3_keep_L12.wav",
+   "wav_db": 1.1
+  }
+ ],
+ "data": {
+  "cam0": [
+   39.2,
+   33.2,
+   52
+  ],
+  "hook_y": 800,
+  "progress": {
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "PROMISED LAND",
+     "הארץ המובטחת"
+    ],
+    [
+     "1948",
+     "1948"
+    ],
+    [
+     "TODAY",
+     "היום"
+    ]
+   ],
+   "lit": 1,
+   "part": 1,
+   "of": 3,
+   "he": "חלק 1 מתוך 3",
+   "show": [
+    [
+     0,
+     "L1:according"
+    ],
+    [
+     "L10",
+     "L10e+0.3"
+    ]
+   ],
+   "next_at": "L10"
+  },
+  "note": {
+   "text": "According to the Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L1:according",
+   "until": "L10"
+  },
+  "years": [
+   {
+    "at": "L1:noah's",
+    "year": -2105,
+    "he": "שנת א'תרנ\"ו"
+   },
+   {
+    "at": "L2:abraham",
+    "year": -1813,
+    "he": "שנת א'תתקמ\"ח"
+   },
+   {
+    "at": "L3:babel",
+    "year": -1765,
+    "he": "שנת א'תתקצ\"ו"
+   },
+   {
+    "at": "L4:canaan",
+    "year": -1738,
+    "he": "שנת ב'כ\"ג"
+   },
+   {
+    "at": "L6:name",
+    "year": -1556,
+    "he": "שנת ב'ר\"ה"
+   },
+   {
+    "at": "L7:egypt",
+    "year": -1523,
+    "he": "שנת ב'רל\"ח"
+   },
+   {
+    "at": "L8:moses",
+    "year": -1313,
+    "he": "שנת ב'תמ\"ח"
+   },
+   {
+    "at": "L9:promised",
+    "year": -1273,
+    "he": "שנת ב'תפ\"ח"
+   }
+  ],
+  "banners": [
+   {
+    "at": "L6",
+    "until": "L6:jacob",
+    "text": "Two generations later",
+    "he": "שני דורות אחר כך"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:noah's",
+    "fly": "L1",
+    "lon": 44.3,
+    "lat": 39.7,
+    "cam": [
+     44.1,
+     38.9,
+     70
+    ],
+    "title": "NOAH",
+    "he": "נח",
+    "icon": "🌈",
+    "cap": "The Ark comes to rest",
+    "cap_he": "התיבה נחה על הרי אררט",
+    "ref": "Genesis 8:4",
+    "ref_he": "בראשית ח, ד"
+   },
+   {
+    "at": "L2:ur",
+    "fly": "L2",
+    "lon": 46.1,
+    "lat": 30.96,
+    "via": [
+     [
+      44.9,
+      36.2
+     ],
+     [
+      45.3,
+      33.2
+     ]
+    ],
+    "cam": [
+     45.2,
+     31.6,
+     72
+    ],
+    "title": "ABRAHAM",
+    "he": "אברהם",
+    "icon": "⭐",
+    "cap": "Abraham is born, Hebrew year 1948",
+    "cap_he": "אברם נולד בשנת 1948 לבריאה",
+    "ref": "Genesis 11:26",
+    "ref_he": "בראשית יא, כו"
+   },
+   {
+    "at": "L3:babel",
+    "fly": "L3",
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     44.2,
+     32.9,
+     82
+    ],
+    "title": "BABYLON",
+    "he": "בבל",
+    "icon": "🧱",
+    "cap": "The Tower of Babel",
+    "cap_he": "מגדל בבל",
+    "ref": "Genesis 11:9",
+    "ref_he": "בראשית יא, ט"
+   },
+   {
+    "at": "L4:canaan",
+    "fly": "L4",
+    "lon": 35.28,
+    "lat": 32.21,
+    "via": [
+     [
+      41.0,
+      35.2
+     ],
+     [
+      39.03,
+      36.87
+     ],
+     [
+      36.3,
+      33.5
+     ]
+    ],
+    "cam": [
+     35.9,
+     32.4,
+     88
+    ],
+    "title": "CANAAN",
+    "he": "כנען",
+    "icon": "🏞",
+    "cap": "This land to your offspring",
+    "cap_he": "לזרעך אתן את הארץ הזאת",
+    "ref": "Genesis 12:7",
+    "ref_he": "בראשית יב, ז",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L5:egypt",
+    "fly": "L5",
+    "lon": 31.55,
+    "lat": 30.75,
+    "via": [
+     [
+      34.9,
+      31.3
+     ],
+     [
+      33.6,
+      31.0
+     ]
+    ],
+    "cam": [
+     33.0,
+     30.8,
+     92
+    ],
+    "title": "EGYPT",
+    "he": "מצרים",
+    "icon": "🌾",
+    "cap": "Famine: to Egypt and back",
+    "cap_he": "רעב: למצרים ובחזרה",
+    "ref": "Genesis 12:10",
+    "ref_he": "בראשית יב, י",
+    "skip_labels": [
+     "EGYPT"
+    ],
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L5:back+0.3",
+    "fly": "L5:back-0.4",
+    "silent": true,
+    "cam": null,
+    "lon": 35.22,
+    "lat": 31.93,
+    "via": [
+     [
+      33.4,
+      31.05
+     ],
+     [
+      34.8,
+      31.25
+     ]
+    ]
+   },
+   {
+    "at": "L6:name",
+    "fly": "L6:jacob",
+    "lon": 35.68,
+    "lat": 32.19,
+    "via": [
+     [
+      35.45,
+      32.02
+     ]
+    ],
+    "cam": [
+     35.6,
+     32.5,
+     92
+    ],
+    "title": "ISRAEL",
+    "he": "ישראל",
+    "icon": "⛺",
+    "cap": "Jacob is renamed Israel",
+    "cap_he": "יעקב נקרא ישראל",
+    "ref": "Genesis 32:29",
+    "ref_he": "בראשית לב, כט",
+    "skip_labels": [
+     "ISRAEL"
+    ],
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L7:egypt",
+    "fly": "L7:his",
+    "lon": 31.85,
+    "lat": 30.7,
+    "via": [
+     [
+      35.1,
+      31.53
+     ],
+     [
+      34.79,
+      31.25
+     ],
+     [
+      33.3,
+      30.9
+     ]
+    ],
+    "cam": [
+     33.0,
+     30.8,
+     92
+    ],
+    "title": "GOSHEN",
+    "he": "גושן",
+    "icon": "⛓",
+    "cap": "Down to Egypt, and slavery",
+    "cap_he": "ירידה למצרים, ושעבוד",
+    "ref": "Genesis 46, Exodus 1",
+    "ref_he": "בראשית מו, שמות א",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L8:moses",
+    "fly": "L8",
+    "lon": 32.55,
+    "lat": 29.95,
+    "via": [
+     [
+      32.2,
+      30.5
+     ]
+    ],
+    "cam": [
+     33.1,
+     30.1,
+     105
+    ],
+    "title": "MOSES",
+    "he": "משה",
+    "icon": "🌊",
+    "cap": "The Exodus: the sea splits",
+    "cap_he": "יציאת מצרים: הים נבקע",
+    "ref": "Exodus 14:21",
+    "ref_he": "שמות יד, כא",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L9:joshua",
+    "fly": "L9:wilderness-0.3",
+    "lon": 35.45,
+    "lat": 31.86,
+    "via": [
+     [
+      33.2,
+      29.2
+     ],
+     [
+      33.97,
+      28.54
+     ],
+     [
+      34.42,
+      30.65
+     ],
+     [
+      35.55,
+      30.4
+     ],
+     [
+      35.73,
+      31.3
+     ],
+     [
+      35.73,
+      31.77
+     ]
+    ],
+    "cam": [
+     35.05,
+     32.0,
+     100
+    ],
+    "title": "PROMISED LAND",
+    "he": "הארץ המובטחת",
+    "icon": "🍇",
+    "cap": "Into the Promised Land",
+    "cap_he": "אל הארץ המובטחת",
+    "ref": "Joshua 3:17",
+    "ref_he": "יהושע ג, יז",
+    "icon_hold": 1.0
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11-0.2",
+    "cam": [
+     39.2,
+     33.2,
+     52
+    ],
+    "dur": 2.2
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e+0.4"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Hebrew Bible (Genesis, Exodus, Joshua); dates: traditional Jewish count (Seder Olam)",
+   "year": "c. 160 CE"
+  }
+ ],
+ "cover": {
+  "t": 30.0,
+  "text": "*4,000* years.|One family.",
+  "label": "History of Israel, Part 1 of 3"
+ },
+ "caption_en": "History of Israel since Genesis, Part 1 (of 3). Follow the journey 👇\n\nComment 2 and I'll send you Part 2 🤍\n\nAccording to the Bible, with the dates of the traditional Jewish count:\n1. Noah's Ark comes to rest on the mountains of Ararat (Genesis 8:4). Hebrew year 1656, 2105 BCE.\n2. Ten generations later, Abraham is born in Ur, in the Hebrew year 1948 (1813 BCE) (Genesis 11:26 to 31).\n\nBtw, I tell Israel's story one chapter at a time, from Genesis to today. Follow @noamroz__ so you don't miss Part 2 🤍\n\n3. The Tower of Babel, and the languages split (Genesis 11:9).\n4. In Canaan God tells Abraham: \"To your offspring I will give this land\" (Genesis 12:7).\n5. A famine sends him to Egypt, and back (Genesis 12:10, 13:1).\n6. His grandson Jacob wrestles all night and is renamed Israel: he who struggles with God (Genesis 32:29; 32:28 in most English Bibles).\n7. Famine again: Joseph already runs Egypt's grain, so Jacob's family moves there, and is later enslaved (Genesis 41 to 46, Exodus 1).\n8. Moses, ten plagues, and the Exodus: the sea splits (Exodus 7 to 12, 14:21).\n9. Forty years in the wilderness, then Joshua leads them across the Jordan into the Promised Land (Joshua 3:17), 1273 BCE.\n\nThese are the Bible's own dates, not archaeology: historians date and debate these events differently.\n\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "היסטוריה של ישראל מבראשית ועד היום, חלק 1 מתוך 3.\n\nכתבו 2 בתגובות ואשלח לכם את חלק 2.\n\nלפי התנ\"ך ולפי המניין המסורתי: התיבה נחה על הרי אררט, אברם נולד באור כשדים בשנת 1948 לבריאה, מגדל בבל, \"לזרעך אתן את הארץ הזאת\", רעב וירידה למצרים ובחזרה, יעקב נקרא ישראל, שעבוד מצרים, קריעת ים סוף, והכניסה לארץ המובטחת.\n\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.",
+ "caption_sources": "Sources: Hebrew Bible (Genesis 8, 11, 12, 13, 32, 41 to 46; Exodus 1, 7 to 12, 14; Joshua 3). Dates: traditional Jewish chronology (Seder Olam) as listed by Chabad.org and Ohr Somayach.\nMade with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Bible",
+  "#JewishHistory"
+ ],
+ "_note": "genesis_p1_v4 (25 Dec 2026): genesis_p1_v3 with ONLY the end changed (Noam 24 Dec: one call to action only). Removed the follow line (spoken 'follow Noam Roz' + its card); the comment CTA card holds 1.4 s past the spoken CTA (line gap 0.6 s) into the loop line. Same voice takes: voice/genesis_p1_v4_vo.* is a copy of voice/genesis_p1_v3_vo.* (TTS script unchanged). Other lines keep voice/genesis_p1_v3_keep_L*.wav."
+}

@@ -1,0 +1,788 @@
+{
+ "id": "genesis_p2_v2",
+ "account": "noamroz__",
+ "template": "journey",
+ "series": "genesis",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.07,
+  "gap": 0.16,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "part": 2,
+ "hook": "*2* Temples. *2* exiles.|One land.",
+ "subs_replace": {
+  "part one ended": "Part 1 ended",
+  "part two of three": "Part 2 of 3",
+  "One thousand B.C.E.": "1000 BCE",
+  "Five eighty six B.C.E.": "586 BCE",
+  "year seventy": "year 70",
+  "Eighteen ninety seven": "1897",
+  "fifty years": "50 years",
+  "Nineteen seventeen": "1917",
+  "six million": "6 million",
+  "Nineteen forty seven": "1947",
+  "three for part three": "3 for Part 3",
+  "Three thousand years": "3,000 years"
+ },
+ "pron": {
+  "lex": {
+   "herzl": "ˈ|h|ɛ|r|t|s|ɛ|l",
+   "safed": "ˈ|s|ɑ|f|ɛ|d"
+  }
+ },
+ "pron_gate": {
+  "takes": 8
+ },
+ "lines": [
+  {
+   "say": "Two Temples. Two exiles. One land.",
+   "gap": 0.22
+  },
+  {
+   "say": "Part one ended at the Jordan. Here's part two of three."
+  },
+  {
+   "say": "One thousand B.C.E.: King David's capital, Jerusalem. Solomon builds the Temple."
+  },
+  {
+   "say": "Just a myth? A stone at Tel Dan says: House of David."
+  },
+  {
+   "say": "The kingdom splits in two."
+  },
+  {
+   "say": "Five eighty six B.C.E.: Babylon burns the Temple."
+  },
+  {
+   "say": "By the rivers of Babylon, they weep. Persia sends them home."
+  },
+  {
+   "say": "A Second Temple rises, until Rome burns it too."
+  },
+  {
+   "say": "After one more revolt, Rome renames Judea: Syria Palaestina. Sound familiar?"
+  },
+  {
+   "say": "Jews scatter everywhere. But not all of them."
+  },
+  {
+   "say": "Tiberias: the Jerusalem Talmud. Safed: the code of Jewish law."
+  },
+  {
+   "say": "Eighteen ninety seven. Herzl, in his diary: at Basel I founded the Jewish State. He gives it fifty years."
+  },
+  {
+   "say": "Nineteen seventeen. Britain backs a national home for the Jewish people."
+  },
+  {
+   "say": "The Holocaust: six million Jews murdered. Fifty years after Basel? Nineteen forty seven."
+  },
+  {
+   "say": "Comment three for part three.",
+   "screen": "Comment *3* for Part 3",
+   "screen_he": "כתבו 3 בתגובות ואשלח לכם את חלק 3",
+   "gap": 0.6,
+   "until": "L14e+1.4"
+  },
+  {
+   "say": "Three thousand years, and still:",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.3,
+   31.9,
+   62.0
+  ],
+  "hook_y": 800,
+  "progress": {
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "PROMISED LAND",
+     "הארץ המובטחת"
+    ],
+    [
+     "1948",
+     "1948"
+    ],
+    [
+     "TODAY",
+     "היום"
+    ]
+   ],
+   "lit": 2,
+   "part": 2,
+   "of": 3,
+   "he": "חלק 2 מתוך 3",
+   "show": [
+    [
+     0,
+     "L2"
+    ],
+    [
+     "L14",
+     "L14e+0.3"
+    ]
+   ],
+   "next_at": "L14"
+  },
+  "note": {
+   "text": "According to the Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L2",
+   "until": "L3"
+  },
+  "years": [
+   {
+    "at": "L2:thousand",
+    "year": -1000,
+    "label": "c. 1000 BCE"
+   },
+   {
+    "at": "L4:splits",
+    "year": -930,
+    "label": "c. 930 BCE"
+   },
+   {
+    "at": "L5:babylon",
+    "year": -586
+   },
+   {
+    "at": "L6:persia",
+    "year": -538
+   },
+   {
+    "at": "L7:second",
+    "year": -516
+   },
+   {
+    "at": "L7:rome",
+    "year": 70
+   },
+   {
+    "at": "L8:renames",
+    "year": 135,
+    "label": "c. 135 CE"
+   },
+   {
+    "at": "L10:tiberias",
+    "year": 400,
+    "label": "c. 400 CE"
+   },
+   {
+    "at": "L10:safed",
+    "year": 1563
+   },
+   {
+    "at": "L11:herzl",
+    "year": 1897
+   },
+   {
+    "at": "L12:britain",
+    "year": 1917
+   },
+   {
+    "at": "L13:nineteen",
+    "year": 1947
+   }
+  ],
+  "banners": [
+   {
+    "at": "L11:gives-0.25",
+    "until": "L11e+0.25",
+    "text": "He gives it 50 years",
+    "he": "הוא נותן לזה 50 שנה"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L13:holocaust-0.2",
+    "until": "L13:fifty-0.05",
+    "title": "6,000,000",
+    "he": "שישה מיליון",
+    "lines": [
+     {
+      "text": "Jews murdered in the Holocaust",
+      "he": "יהודים נרצחו בשואה",
+      "size": 64
+     }
+    ],
+    "src": "Yad Vashem"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L2:david",
+    "fly": "L2",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.25,
+     31.85,
+     120
+    ],
+    "title": "KING DAVID",
+    "he": "דוד המלך",
+    "icon": "👑",
+    "cap": "Jerusalem becomes the capital",
+    "cap_he": "ירושלים נהיית הבירה",
+    "ref": "2 Samuel 5:7",
+    "ref_he": "שמואל ב ה, ז",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L2:solomon",
+    "fly": "L2:solomon-0.7",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.25,
+     31.8,
+     140
+    ],
+    "title": "SOLOMON",
+    "he": "שלמה המלך",
+    "icon": "🏛",
+    "cap": "The First Temple is built",
+    "cap_he": "בית המקדש הראשון נבנה",
+    "ref": "1 Kings 6:1",
+    "ref_he": "מלכים א ו, א",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L3:tel",
+    "fly": "L3",
+    "lon": 35.652,
+    "lat": 33.249,
+    "cam": [
+     35.5,
+     32.95,
+     105
+    ],
+    "title": "TEL DAN",
+    "he": "תל דן",
+    "icon": "🪨",
+    "cap": "\"House of David\", carved in stone",
+    "cap_he": "\"בית דוד\" חקוק באבן",
+    "ref": "Tel Dan Stele, 9th c. BCE",
+    "ref_he": "אסטלת תל דן",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L4:splits",
+    "fly": "L4",
+    "lon": 35.2,
+    "lat": 32.02,
+    "cam": [
+     35.2,
+     31.95,
+     95
+    ],
+    "title": "TWO KINGDOMS",
+    "he": "שתי ממלכות",
+    "icon": "✂️",
+    "branches": [
+     [
+      [
+       35.2,
+       32.02
+      ],
+      [
+       35.19,
+       32.28
+      ]
+     ],
+     [
+      [
+       35.2,
+       32.02
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ]
+    ],
+    "cap": "Israel in the north, Judah in the south",
+    "cap_he": "ישראל בצפון, יהודה בדרום",
+    "ref": "1 Kings 12",
+    "ref_he": "מלכים א יב",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L5:babylon",
+    "fly": "L5",
+    "lon": 44.42,
+    "lat": 32.54,
+    "via": [
+     [
+      36.3,
+      33.5
+     ],
+     [
+      39.0,
+      36.0
+     ],
+     [
+      41.0,
+      35.2
+     ],
+     [
+      43.3,
+      33.4
+     ]
+    ],
+    "cam": [
+     44.2,
+     32.9,
+     82
+    ],
+    "title": "BABYLON",
+    "he": "בבל",
+    "icon": "🔥",
+    "cap": "The First Temple burns. Exile.",
+    "cap_he": "חורבן בית ראשון וגלות בבל",
+    "ref": "2 Kings 25:9",
+    "ref_he": "מלכים ב כה, ט",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L6:rivers",
+    "fly": "L6",
+    "nopath": true,
+    "lon": 44.43,
+    "lat": 32.53,
+    "cam": [
+     44.3,
+     32.7,
+     100
+    ],
+    "title": "EXILE",
+    "he": "גלות בבל",
+    "icon": "🕯",
+    "cap": "\"By the rivers of Babylon... we wept\"",
+    "cap_he": "\"על נהרות בבל... גם בכינו\"",
+    "ref": "Psalm 137:1",
+    "ref_he": "תהלים קלז, א",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L6:home",
+    "fly": "L6:persia",
+    "lon": 35.23,
+    "lat": 31.78,
+    "via": [
+     [
+      43.3,
+      33.4
+     ],
+     [
+      41.0,
+      35.2
+     ],
+     [
+      39.0,
+      36.0
+     ],
+     [
+      36.3,
+      33.5
+     ]
+    ],
+    "cam": [
+     35.3,
+     31.85,
+     110
+    ],
+    "title": "RETURN",
+    "he": "שיבת ציון",
+    "icon": "🏠",
+    "cap": "Persia lets the Jews go home",
+    "cap_he": "כורש מתיר לשוב לציון",
+    "ref": "Ezra 1:3",
+    "ref_he": "עזרא א, ג",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L7:second",
+    "fly": "L7-0.2",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.25,
+     31.8,
+     140
+    ],
+    "title": "SECOND TEMPLE",
+    "he": "בית המקדש השני",
+    "icon": "🏛",
+    "cap": "The Second Temple rises",
+    "cap_he": "בית המקדש השני נבנה",
+    "ref": "Ezra 6:15",
+    "ref_he": "עזרא ו, טו",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L7:burns",
+    "fly": "L7:until",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.777,
+    "cam": [
+     35.24,
+     31.78,
+     170
+    ],
+    "title": "ROME",
+    "he": "רומא",
+    "icon": "🔥",
+    "cap": "Rome burns the Second Temple",
+    "cap_he": "חורבן בית שני",
+    "ref": "Josephus, The Jewish War, c. 75 CE",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L8:renames",
+    "fly": "L8",
+    "nopath": true,
+    "lon": 35.1,
+    "lat": 31.65,
+    "cam": [
+     35.0,
+     31.7,
+     85
+    ],
+    "title": "SYRIA PALAESTINA",
+    "title_size": 96,
+    "he": "סוריה פלסטינה",
+    "icon": "🗺",
+    "cap": "Emperor Hadrian renames Judea",
+    "cap_he": "הקיסר אדריאנוס משנה את שם יהודה",
+    "ref": "Britannica: Hadrian, c. 135 CE",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L9:scatter",
+    "fly": "L9",
+    "nopath": true,
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     22.0,
+     38.0,
+     22
+    ],
+    "branches": [
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       28.0,
+       34.5
+      ],
+      [
+       18.5,
+       37.5
+      ],
+      [
+       12.5,
+       41.9
+      ]
+     ],
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       25.0,
+       33.6
+      ],
+      [
+       10.0,
+       37.6
+      ],
+      [
+       -3.7,
+       40.4
+      ]
+     ],
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       25.0,
+       32.6
+      ],
+      [
+       10.0,
+       34.6
+      ],
+      [
+       -5.0,
+       34.0
+      ]
+     ],
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       38.5,
+       34.4
+      ],
+      [
+       44.4,
+       33.3
+      ]
+     ],
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       32.0,
+       38.0
+      ],
+      [
+       26.0,
+       46.0
+      ],
+      [
+       21.0,
+       52.2
+      ]
+     ],
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       38.5,
+       25.0
+      ],
+      [
+       44.2,
+       15.4
+      ]
+     ],
+     [
+      [
+       35.2,
+       31.8
+      ],
+      [
+       29.9,
+       31.2
+      ]
+     ]
+    ],
+    "title": "DIASPORA",
+    "he": "התפוצות",
+    "icon": "🌍",
+    "cap": "Jews scatter across the world",
+    "cap_he": "היהודים מתפזרים בעולם",
+    "ref": "Britannica: Diaspora",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L10:tiberias",
+    "fly": "L9:not",
+    "lon": 35.53,
+    "lat": 32.79,
+    "via": [
+     [
+      35.4,
+      32.3
+     ]
+    ],
+    "cam": [
+     35.45,
+     32.78,
+     150
+    ],
+    "title": "TIBERIAS",
+    "he": "טבריה",
+    "icon": "📜",
+    "cap": "The Jerusalem Talmud is written",
+    "cap_he": "התלמוד הירושלמי נכתב בטבריה",
+    "ref": "Britannica: Talmud, c. 400 CE",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L10:safed",
+    "fly": "L10:safed-0.8",
+    "lon": 35.496,
+    "lat": 32.965,
+    "cam": [
+     35.45,
+     32.92,
+     160
+    ],
+    "title": "SAFED",
+    "he": "צפת",
+    "icon": "📖",
+    "cap": "The code of Jewish law, 1563",
+    "cap_he": "השולחן ערוך נכתב בצפת",
+    "ref": "Britannica: Joseph Karo",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L11:herzl",
+    "fly": "L11",
+    "lon": 7.59,
+    "lat": 47.56,
+    "via": [
+     [
+      33.0,
+      34.5
+     ],
+     [
+      25.0,
+      38.5
+     ],
+     [
+      15.0,
+      44.0
+     ]
+    ],
+    "cam": [
+     9.0,
+     46.3,
+     62
+    ],
+    "title": "HERZL",
+    "he": "הרצל",
+    "icon": "✡️",
+    "place": "BASEL",
+    "cap": "\"At Basel I founded the Jewish State\"",
+    "cap_he": "\"בבזל ייסדתי את מדינת היהודים\"",
+    "ref": "Herzl's diary, 3 Sep 1897",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L12:britain",
+    "fly": "L12",
+    "lon": -0.13,
+    "lat": 51.51,
+    "via": [
+     [
+      4.5,
+      49.5
+     ]
+    ],
+    "cam": [
+     2.0,
+     49.8,
+     62
+    ],
+    "title": "BALFOUR",
+    "he": "הצהרת בלפור",
+    "icon": "📜",
+    "place": "LONDON",
+    "cap": "\"a national home for the Jewish people\"",
+    "cap_he": "\"בית לאומי לעם היהודי\"",
+    "ref": "Balfour Declaration, 2 Nov 1917",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L13:nineteen",
+    "fly": "L13:fifty",
+    "lon": 34.95,
+    "lat": 31.9,
+    "via": [
+     [
+      10.0,
+      46.0
+     ],
+     [
+      22.0,
+      40.0
+     ],
+     [
+      30.0,
+      35.0
+     ]
+    ],
+    "cam": [
+     35.1,
+     31.7,
+     72
+    ],
+    "title": "50 YEARS LATER",
+    "title_size": 100,
+    "he": "חמישים שנה אחרי",
+    "icon": "⏳",
+    "cap": "1947: fifty years after Basel",
+    "cap_he": "1947: חמישים שנה אחרי הקונגרס בבזל",
+    "ref": "Herzl's diary, 1897",
+    "icon_hold": 1.0
+   }
+  ],
+  "end_cams": [
+   {
+    "at": 0.3,
+    "cam": [
+     35.25,
+     31.82,
+     82
+    ],
+    "dur": 2.4
+   },
+   {
+    "at": "L15-0.2",
+    "cam": [
+     35.3,
+     31.9,
+     62.0
+    ],
+    "dur": 2.2
+   }
+  ],
+  "path_fade": [
+   "L15",
+   "L15e+0.4"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Hebrew Bible; Tel Dan Stele; Josephus; Britannica; Herzl's diary; Balfour Declaration; Yad Vashem",
+   "year": "1917"
+  }
+ ],
+ "cover": {
+  "t": 18.0,
+  "text": "*2* Temples.|*2* exiles.",
+  "label": "History of Israel, Part 2 of 3"
+ },
+ "caption_en": "History of Israel since Genesis, Part 2 of 3: from King David to the eve of 1948 👇\n\nComment 3 and I'll send you Part 3 🤍\n\n1. Around 1000 BCE, David makes Jerusalem his capital (2 Samuel 5:7) and Solomon builds the First Temple (1 Kings 6:1).\n2. Myth? The Tel Dan Stele (9th century BCE, found in 1993) names the \"House of David\".\n3. The kingdom splits: Israel in the north, Judah in the south (1 Kings 12).\n4. 586 BCE: Babylon burns the Temple (2 Kings 25:9). \"By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion\" (Psalm 137:1).\n5. 538 BCE: Persia's King Cyrus lets the Jews go home (Ezra 1:3). The Second Temple is finished in 516 BCE (Ezra 6:15).\n6. 70 CE: Rome burns the Second Temple (Josephus, The Jewish War).\n7. After the Bar Kokhba revolt (132 to 135 CE), Emperor Hadrian renames Judea \"Syria Palaestina\".\n\nBtw, I tell Israel's story one chapter at a time, from Genesis to today 🤍\n\n8. Jews never fully left: the Jerusalem Talmud is written in Tiberias (about 400 CE), and in Safed Joseph Karo completes the Shulchan Aruch (1563). Jerusalem, Hebron, Safed and Tiberias keep Jewish communities for centuries.\n9. 1897: after the First Zionist Congress, Herzl writes in his diary: \"At Basel I founded the Jewish State... certainly in fifty, everyone will know it.\"\n10. 1917: the Balfour Declaration backs \"a national home for the Jewish people\".\n11. The Holocaust: six million Jews murdered.\n12. And 1947 is fifty years after Basel.\n\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "היסטוריה של ישראל מבראשית, חלק 2 מתוך 3: מדוד המלך ועד ערב 1948.\n\nכתבו 3 בתגובות ואשלח לכם את חלק 3.\n\nירושלים בירה, שני בתי מקדש ושתי גלויות, \"סוריה פלסטינה\" של רומא, טבריה וצפת, הרצל בבזל (1897), הצהרת בלפור (1917), השואה, ו-1947: בדיוק 50 שנה אחרי בזל.\n\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.",
+ "caption_sources": "Sources: Hebrew Bible, KJV. Tel Dan Stele (Israel Museum). Josephus, The Jewish War. Britannica (Hadrian, Talmud, Joseph Karo, Diaspora). Herzl's diary, 3 Sep 1897. Balfour Declaration, 1917. Yad Vashem. From King David on, dates are historians' dates.\nMade with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#Jerusalem"
+ ],
+ "_note": "genesis_p2_v2 (25 Dec 2026): genesis_p2 with ONLY the end changed (Noam 24 Dec: one call to action only). Removed the follow line (spoken 'follow Noam Roz' + its card); the comment CTA card holds 1.4 s past the spoken CTA (line gap 0.6 s) into the loop line. Same voice takes: voice/genesis_p2_v2_vo.* is a copy of voice/genesis_p2_vo.* (TTS script unchanged)."
+}
