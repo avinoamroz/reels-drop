@@ -9,6 +9,7 @@ name: spec-render
 # Templates and the spec format: templates/README.md
 on:
   push:
+    branches: [main]          # project branches render locally: this job commits to main
     paths: ['specs/*.json']
   workflow_dispatch:
     inputs:

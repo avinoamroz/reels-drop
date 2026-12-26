@@ -1,0 +1,26 @@
+name: branch-pick
+# Commons photos for a project branch (photos/pick.txt, tools/fetch/commons_pick.py); commits to the SAME branch, never to main.
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['photos/pick.txt']
+permissions:
+  contents: write
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /photos/pick.txt
+            /photos/jd_*
+            /tools/fetch/
+      - run: pip install -q pillow requests && python3 tools/fetch/commons_pick.py
+      - run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add --sparse photos/jd_*; git commit -q -m "Photos [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
