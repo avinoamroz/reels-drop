@@ -12,6 +12,6 @@ o=[]
 for d in sys.argv[2:]:
     with cf.ThreadPoolExecutor(9) as ex:q=list(ex.map(rd,[(J[d][r],b) for r in('037','038','039') for b in('B2','B3','B4')]))
     B=np.stack([np.max([q[i*3+k] for i in range(3)],0) for k in range(3)],-1).astype(np.float32);v=(B>0).all(-1)
-    lo=np.array([np.percentile(B[...,k][v][::53],.2) for k in range(3)])
+    lo=np.array([5900.,5200,4900])  # fixed black point, so every size gets the same colours
     im=np.clip((B-lo)/15000,0,1)**.62;im[~v]=0;np.save(f'nat_{d}_{R}.npy',(im*255).astype(np.uint8));o.append((im*255).astype(np.uint8));print(d,v.mean(),lo)
 if R>=200:cv2.imwrite('look.jpg',np.hstack(o))
