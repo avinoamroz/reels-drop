@@ -1,0 +1,40 @@
+# Like transcribe.yml, but checks out only the listed audio (the full checkout of this repo takes over 10 minutes).
+# One heygen/ file name per line in heygen/sparse_transcribe.txt; writes heygen/<name>.words.json
+name: sparse-transcribe
+on:
+  push:
+    paths: ['heygen/sparse_transcribe.txt']
+permissions:
+  contents: write
+jobs:
+  tx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /heygen/sparse_transcribe.txt
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q faster-whisper==1.0.3 requests
+      - run: |
+          sed 's#^#/heygen/#' heygen/sparse_transcribe.txt | git sparse-checkout add --stdin
+          cat > /tmp/tx.py <<'P'
+          import json
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small.en", device="cpu", compute_type="int8")
+          for n in open("heygen/sparse_transcribe.txt").read().split():
+              s, _ = m.transcribe("heygen/" + n, word_timestamps=True, language="en")
+              w = [{"w": x.word.strip(), "s": round(x.start, 2), "e": round(x.end, 2)} for g in s for x in g.words]
+              json.dump(w, open("heygen/" + n.rsplit(".", 1)[0] + ".words.json", "w"), indent=0)
+          P
+          python /tmp/tx.py
+      - run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add --sparse heygen/*.words.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Word timestamps [skip ci]"
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep 6; done; exit 1
