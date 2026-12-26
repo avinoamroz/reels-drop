@@ -20,13 +20,14 @@ jobs:
             /specs/
             /voices/
             /voice/golden/
+            /voice/scrolls_found_vo*
             /ref/follow_line_tts_t4*
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - name: Tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libcairo2-dev pkg-config libsndfile1 espeak-ng > /dev/null
-          pip install -q --retries 5 pycairo numpy scipy pillow python-bidi soundfile opencv-python-headless requests num2words faster-whisper==1.2.1
+          pip install -q --retries 5 pycairo numpy scipy pillow python-bidi soundfile opencv-python-headless requests num2words faster-whisper==1.2.1 "av<15"
           pip install -q --retries 5 torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q --retries 5 transformers==4.44.2 phonemizer
       - name: Voice
@@ -37,13 +38,16 @@ jobs:
           python - <<'P'
           from faster_whisper import WhisperModel
           m=WhisperModel("small.en",compute_type="int8")
-          for i in open("voices/ids.txt").read().split():
-              s,_=m.transcribe(f"voice/{i}_vo.wav"); open(f"voices/{i}.asr.txt","w").write("\n".join(x.text.strip() for x in s))
+          import glob,os
+          for f in glob.glob("voice/*_vo.wav"):
+              i=os.path.basename(f)[:-7]
+              s,_=m.transcribe(f); open(f"voices/{i}.asr.txt","w").write("\n".join(x.text.strip() for x in s))
           P
       - name: Commit to this branch
         if: always()
         run: |
           git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
           for id in $(cat voices/ids.txt); do git add --sparse -f voice/${id}_vo* voices/$id.* 2>/dev/null || true; done
+          git add --sparse -f voices/*.txt || true
           git -c gc.auto=0 commit -q -m "Narration [skip ci]" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
