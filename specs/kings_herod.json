@@ -1,0 +1,524 @@
+{
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.15,
+  "maxpause": 0.28,
+  "lead": 0.0
+ },
+ "id": "kings_herod",
+ "hook": "Great builder.|*Terrible* dad.",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/kg_masada.jpg",
+  "focus": [
+   0.42,
+   0.5
+  ],
+  "line1": "Great builder. Terrible dad.",
+  "line2": "KING HEROD",
+  "sub": "KINGS OF ISRAEL",
+  "credit": "Samir Smier, Pexels"
+ },
+ "subs_replace": {
+  "two thousand years": "2,000 years",
+  "two thousand and seven": "2007"
+ },
+ "lines": [
+  {
+   "say": "Great builder. Terrible dad.",
+   "gap": 0.2
+  },
+  {
+   "say": "This is Herod. Rome made him king of Judea, about two thousand years ago.",
+   "sub_he": "זה הורדוס. רומא הפכה אותו|למלך יהודה, לפני כ-2,000 שנה."
+  },
+  {
+   "say": "First, the builder. At Caesarea he builds a giant harbor in the open sea, and names the city after his boss, Caesar.",
+   "sub_he": "קודם כל, הבנאי. בקיסריה הוא בונה נמל ענק|בלב ים, וקורא לעיר על שם הבוס: קיסר."
+  },
+  {
+   "say": "At Masada, a palace hanging off a cliff.",
+   "sub_he": "במצדה: ארמון שתלוי על צוק."
+  },
+  {
+   "say": "And in Jerusalem, he doubles the size of the Temple Mount. You know one piece of it: the Western Wall.",
+   "sub_he": "ובירושלים הוא מכפיל את שטח הר הבית.|חלק אחד ממנו אתם מכירים: הכותל המערבי."
+  },
+  {
+   "say": "Now, the dad. Herod thinks everyone wants his throne.",
+   "sub_he": "ועכשיו, האבא. הורדוס בטוח|שכולם רוצים את הכיסא שלו."
+  },
+  {
+   "say": "He executes his wife, Mariamne. Then her two sons. And then, days before he dies, a third son.",
+   "sub_he": "הוא מוציא להורג את אשתו, מרים.|אחר כך את שני הבנים שלה.|וימים לפני מותו, בן שלישי."
+  },
+  {
+   "say": "He even gives one last order: when I die, kill the leaders of the country, so that everybody cries.",
+   "sub_he": "ויש גם פקודה אחרונה: כשאמות,|תהרגו את מנהיגי הארץ, כדי שכולם יבכו."
+  },
+  {
+   "say": "Nobody did it.",
+   "sub_he": "אף אחד לא ביצע אותה."
+  },
+  {
+   "say": "He was buried at Herodium, in a palace he built inside a hill.",
+   "sub_he": "הוא נקבר בהרודיון,|בארמון שבנה בתוך גבעה."
+  },
+  {
+   "say": "In two thousand and seven, archaeologists found what is probably his tomb. The coffin was smashed to pieces.",
+   "sub_he": "ב-2007 מצאו ארכיאולוגים|את מה שהוא כנראה הקבר שלו.|הארון היה מנופץ לרסיסים."
+  },
+  {
+   "say": "Comment Solomon, for the king who built the first Temple.",
+   "screen": "Comment *SOLOMON*",
+   "screen_he": "ואשלח לכם את הסיפור של שלמה המלך"
+  },
+  {
+   "say": "So, how do you remember a king like that?",
+   "sub_he": "אז איך זוכרים מלך כזה?"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.2,
+   31.9,
+   300
+  ],
+  "hook_y": 800,
+  "books": [
+   {
+    "at": "L1:herod",
+    "until": "L1e",
+    "en": "KING HEROD",
+    "he": "המלך הורדוס"
+   },
+   {
+    "at": "L2",
+    "until": "L2:caesarea",
+    "en": "THE BUILDER",
+    "he": "הבנאי"
+   },
+   {
+    "at": "L2:caesarea",
+    "until": "L2e",
+    "en": "CAESAREA",
+    "he": "קיסריה"
+   },
+   {
+    "at": "L3",
+    "until": "L3e",
+    "en": "MASADA",
+    "he": "מצדה"
+   },
+   {
+    "at": "L4:doubles",
+    "until": "L4:you",
+    "en": "x2",
+    "he": "פי שניים",
+    "size": 130
+   },
+   {
+    "at": "L4:western",
+    "until": "L4e+0.1",
+    "en": "WESTERN WALL",
+    "he": "הכותל המערבי",
+    "size": 100
+   },
+   {
+    "at": "L5",
+    "until": "L5e",
+    "en": "THE DAD",
+    "he": "האבא"
+   },
+   {
+    "at": "L7",
+    "until": "L7e+0.1",
+    "en": "THE LAST ORDER",
+    "he": "הפקודה האחרונה",
+    "size": 100
+   },
+   {
+    "at": "L9:herodium",
+    "until": "L9e",
+    "en": "HERODIUM",
+    "he": "הרודיון"
+   },
+   {
+    "at": "L10:tomb",
+    "until": "L10e",
+    "en": "SMASHED",
+    "he": "מנופץ"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:rome",
+    "year": -40,
+    "he": "",
+    "label": "40 BCE"
+   },
+   {
+    "at": "L2:harbor",
+    "year": -22,
+    "he": "",
+    "label": "from c. 22 BCE"
+   },
+   {
+    "at": "L4",
+    "year": -20,
+    "he": "",
+    "label": "from c. 20 BCE"
+   },
+   {
+    "at": "L6:executes",
+    "year": -29,
+    "he": "",
+    "label": "29 BCE"
+   },
+   {
+    "at": "L6:sons",
+    "year": -7,
+    "he": "",
+    "label": "7 BCE"
+   },
+   {
+    "at": "L6:days",
+    "year": -4,
+    "he": "",
+    "label": "4 BCE"
+   },
+   {
+    "at": "L10",
+    "year": 2007,
+    "he": "",
+    "label": "2007"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:rome",
+    "fly": "L1",
+    "lon": 12.49,
+    "lat": 41.89,
+    "cam": [
+     23.0,
+     37.5,
+     26
+    ],
+    "place": "ROME",
+    "icon": "🏛️",
+    "ref": "Josephus, Antiquities 14",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L1:judea",
+    "fly": "L1:king",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     34.9,
+     32.0,
+     150
+    ],
+    "place": "JUDEA",
+    "icon": "👑",
+    "via": [
+     [
+      19,
+      37
+     ],
+     [
+      27,
+      34.5
+     ],
+     [
+      32.5,
+      33.2
+     ]
+    ],
+    "from": [
+     12.49,
+     41.89
+    ],
+    "ref": "Josephus, Antiquities 14",
+    "ref_he": "יוסף בן מתתיהו"
+   },
+   {
+    "at": "L2:caesarea",
+    "fly": "L2",
+    "lon": 34.891,
+    "lat": 32.5,
+    "cam": [
+     34.95,
+     32.4,
+     420
+    ],
+    "place": "CAESAREA",
+    "icon": "⚓",
+    "ref": "Josephus, Antiquities 15",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L3:masada",
+    "fly": "L3-0.3",
+    "lon": 35.3536,
+    "lat": 31.3156,
+    "cam": [
+     35.25,
+     31.45,
+     440
+    ],
+    "place": "MASADA",
+    "icon": "🏰",
+    "ref": "Josephus, Jewish War 7",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L4:jerusalem",
+    "fly": "L4-0.2",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.77,
+     700
+    ],
+    "place": "JERUSALEM",
+    "icon": "🏛️",
+    "ref": "Josephus, Jewish War 1",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.2",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.78,
+     560
+    ],
+    "place": "JERUSALEM",
+    "icon": "👑",
+    "ref": "Josephus, Antiquities 15 to 17",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L7",
+    "fly": "L7-0.2",
+    "lon": 35.444,
+    "lat": 31.855,
+    "cam": [
+     35.32,
+     31.8,
+     520
+    ],
+    "place": "JERICHO",
+    "icon": "📜",
+    "ref": "Josephus, Antiquities 17",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L9:herodium",
+    "fly": "L9",
+    "lon": 35.2414,
+    "lat": 31.6658,
+    "cam": [
+     35.25,
+     31.72,
+     600
+    ],
+    "place": "HERODIUM",
+    "icon": "⛰️",
+    "ref": "Josephus, Antiquities 17",
+    "ref_he": "יוסף בן מתתיהו",
+    "nopath": true
+   },
+   {
+    "at": "L10",
+    "fly": "L10-0.1",
+    "lon": 35.2414,
+    "lat": 31.6658,
+    "cam": [
+     35.25,
+     31.7,
+     700
+    ],
+    "place": "HERODIUM",
+    "icon": null,
+    "ref": "Ehud Netzer, 2007",
+    "ref_he": "אהוד נצר",
+    "nopath": true
+   }
+  ],
+  "cards": [
+   {
+    "at": "L6",
+    "until": "L7",
+    "title": "THE FAMILY",
+    "he": "המשפחה",
+    "title_size": 92,
+    "y": 430,
+    "src": "Josephus, Antiquities 15 to 17",
+    "src_he": "יוסף בן מתתיהו",
+    "lines": [
+     {
+      "text": "Wife: *executed*",
+      "size": 62,
+      "delay": 0.3,
+      "he": "האישה: הוצאה להורג"
+     },
+     {
+      "text": "Two sons: *executed*",
+      "size": 62,
+      "delay": 2.4,
+      "he": "שני בנים: הוצאו להורג"
+     },
+     {
+      "text": "Third son: *executed*",
+      "size": 62,
+      "delay": 4.4,
+      "he": "בן שלישי: הוצא להורג"
+     }
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/kg_masada.jpg",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "credit": "Photo: Samir Smier, Pexels",
+    "at": -1,
+    "until": "L1:rome-0.1"
+   },
+   {
+    "file": "photos/w2k_aq4.jpg",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "credit": "Photo: Mark87, Public domain",
+    "at": "L2:names",
+    "until": "L2e+0.1"
+   },
+   {
+    "file": "photos/kg_masada.jpg",
+    "focus": [
+     0.36,
+     0.5
+    ],
+    "zoom": [
+     1.15,
+     1.5
+    ],
+    "credit": "Photo: Samir Smier, Pexels",
+    "at": "L3:palace",
+    "until": "L3e+0.1"
+   },
+   {
+    "file": "photos/n8_han_model.jpg",
+    "focus": [
+     0.6,
+     0.68
+    ],
+    "zoom": [
+     1.45,
+     1.65
+    ],
+    "credit": "Photo: Oren Rozen, CC BY-SA 4.0",
+    "at": "L4:doubles",
+    "until": "L4:you"
+   },
+   {
+    "file": "photos/wfs_wall.jpg",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "credit": "Photo: Sheepdog85, CC BY-SA 3.0 de",
+    "at": "L4:you",
+    "until": "L4e+0.1"
+   },
+   {
+    "file": "photos/kg_masada.jpg",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "credit": "Photo: Samir Smier, Pexels",
+    "at": "L12:remember",
+    "until": "END+3"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11-0.2",
+    "cam": [
+     35.236,
+     31.773,
+     480
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L12-0.1",
+    "cam": [
+     35.2,
+     31.9,
+     300
+    ],
+    "dur": 1.4
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Josephus, Antiquities 14 to 17; Jewish War 1, 7",
+   "year": "1st century CE"
+  },
+  {
+   "label": "Ehud Netzer, Hebrew University, Herodium tomb",
+   "year": "2007"
+  }
+ ]
+}

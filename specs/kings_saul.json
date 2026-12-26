@@ -1,0 +1,436 @@
+{
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.15,
+  "maxpause": 0.28,
+  "lead": 0.0
+ },
+ "id": "kings_saul",
+ "hook": "Israel's first|king *hid.*",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/am_jezreel.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Israel's first king",
+  "line2": "HID.",
+  "sub": "KINGS OF ISRAEL",
+  "credit": "Joe Freeman, CC BY-SA 2.5"
+ },
+ "subs_replace": {},
+ "lines": [
+  {
+   "say": "Israel's first king hid.",
+   "gap": 0.2
+  },
+  {
+   "say": "The Bible says it starts with lost donkeys. Young Saul goes out to find them, and meets a prophet, who tells him: you will be king.",
+   "sub_he": "לפי התנ\"ך זה מתחיל באתונות שאבדו.|שאול הצעיר יוצא לחפש אותן, ופוגש נביא|שאומר לו: אתה תהיה מלך."
+  },
+  {
+   "say": "On the big day, they call his name. Nothing. They find him hiding behind the baggage.",
+   "sub_he": "ביום הגדול קוראים בשמו. שום דבר.|מוצאים אותו מתחבא מאחורי הציוד."
+  },
+  {
+   "say": "Then a city across the Jordan begs for help: Jabesh. Saul raises an army, and saves it. Now, he's a king.",
+   "sub_he": "ואז עיר מעבר לירדן מבקשת עזרה: יבש.|שאול מגייס צבא ומציל אותה.|עכשיו הוא מלך."
+  },
+  {
+   "say": "He spends years fighting the Philistines. And getting jealous of one young man: David.",
+   "sub_he": "שנים הוא נלחם בפלשתים.|ומקנא בצעיר אחד: דוד."
+  },
+  {
+   "say": "Before his last battle, he's so scared that he goes to a witch, at Endor.",
+   "sub_he": "לפני הקרב האחרון הוא כל כך מפחד,|שהוא הולך לבעלת אוב, בעין דור."
+  },
+  {
+   "say": "The next day, on Mount Gilboa, he falls, with three of his sons.",
+   "sub_he": "למחרת, בהר הגלבוע,|הוא נופל, ואיתו שלושה מבניו."
+  },
+  {
+   "say": "The Philistines hang his body on the wall of Beth Shean.",
+   "sub_he": "הפלשתים תולים את גופתו|על חומת בית שאן."
+  },
+  {
+   "say": "And who comes to get him? The men of Jabesh. The first city he ever saved.",
+   "sub_he": "ומי בא לקחת אותו? אנשי יבש.|העיר הראשונה שהוא הציל."
+  },
+  {
+   "say": "They walk all night, take him down, and bury him.",
+   "sub_he": "הם הולכים כל הלילה,|מורידים אותו, וקוברים אותו."
+  },
+  {
+   "say": "Nobody has found Saul's name on a stone. But the hill of Beth Shean is still there. You can climb it today.",
+   "sub_he": "אף אחד לא מצא אבן עם השם של שאול.|אבל התל של בית שאן עדיין שם.|אפשר לעלות עליו גם היום."
+  },
+  {
+   "say": "Comment David, for the man who took his place.",
+   "screen": "Comment *DAVID*",
+   "screen_he": "ואשלח לכם את הסיפור של דוד המלך"
+  },
+  {
+   "say": "Not bad, for a man who hid.",
+   "sub_he": "לא רע, למי שהתחבא."
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.35,
+   32.2,
+   300
+  ],
+  "hook_y": 800,
+  "note": {
+   "text": "From the Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L1:starts",
+   "until": "L9e"
+  },
+  "books": [
+   {
+    "at": "L1:starts",
+    "until": "L1:meets",
+    "en": "LOST DONKEYS",
+    "he": "האתונות שאבדו",
+    "size": 112
+   },
+   {
+    "at": "L1:will",
+    "until": "L1e",
+    "en": "\"YOU WILL BE KING\"",
+    "he": "אתה תהיה מלך",
+    "size": 84
+   },
+   {
+    "at": "L2:nothing",
+    "until": "L2e",
+    "en": "WHERE IS HE?",
+    "he": "איפה הוא?",
+    "size": 112
+   },
+   {
+    "at": "L3:saves",
+    "until": "L3e",
+    "en": "NOW A KING",
+    "he": "עכשיו הוא מלך",
+    "size": 112
+   },
+   {
+    "at": "L4:jealous",
+    "until": "L4e",
+    "en": "JEALOUS",
+    "he": "מקנא"
+   },
+   {
+    "at": "L5:witch",
+    "until": "L5e",
+    "en": "THE WITCH",
+    "he": "בעלת האוב"
+   },
+   {
+    "at": "L6:falls",
+    "until": "L6e",
+    "en": "THE LAST BATTLE",
+    "he": "הקרב האחרון",
+    "size": 96
+   },
+   {
+    "at": "L8:men",
+    "until": "L8e",
+    "en": "JABESH",
+    "he": "יבש"
+   },
+   {
+    "at": "L9",
+    "until": "L9e",
+    "en": "ALL NIGHT",
+    "he": "כל הלילה"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:starts",
+    "year": -1030,
+    "he": "",
+    "label": "c. 1030 BCE"
+   },
+   {
+    "at": "L6",
+    "year": -1010,
+    "he": "",
+    "label": "c. 1010 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:starts",
+    "fly": "L1",
+    "lon": 35.231,
+    "lat": 31.823,
+    "cam": [
+     35.15,
+     31.9,
+     500
+    ],
+    "place": "GIBEAH|his home town",
+    "icon": "🫏",
+    "ref": "1 Samuel 9:3",
+    "ref_he": "שמואל א ט, ג",
+    "nopath": true
+   },
+   {
+    "at": "L2:nothing",
+    "fly": "L2",
+    "lon": 35.216,
+    "lat": 31.885,
+    "cam": [
+     35.2,
+     31.95,
+     560
+    ],
+    "place": "MIZPAH",
+    "icon": "🎒",
+    "ref": "1 Samuel 10:22",
+    "ref_he": "שמואל א י, כב",
+    "nopath": true
+   },
+   {
+    "at": "L3:jabesh",
+    "fly": "L3:city",
+    "lon": 35.68,
+    "lat": 32.4,
+    "cam": [
+     35.42,
+     32.25,
+     330
+    ],
+    "place": "JABESH|today in Jordan",
+    "icon": "🆘",
+    "from": [
+     35.231,
+     31.823
+    ],
+    "ref": "1 Samuel 11",
+    "ref_he": "שמואל א יא"
+   },
+   {
+    "at": "L4:philistines",
+    "fly": "L4",
+    "lon": 34.847,
+    "lat": 31.7,
+    "cam": [
+     35.0,
+     31.8,
+     380
+    ],
+    "place": "PHILISTINES|along the coast",
+    "icon": "⚔️",
+    "labels": false,
+    "ref": "1 Samuel 14:52, 18:8 to 9",
+    "ref_he": "שמואל א יד, נב",
+    "nopath": true
+   },
+   {
+    "at": "L5:witch",
+    "fly": "L5",
+    "lon": 35.38,
+    "lat": 32.63,
+    "cam": [
+     35.38,
+     32.5,
+     520
+    ],
+    "place": "ENDOR",
+    "icon": "🔮",
+    "labels": false,
+    "ref": "1 Samuel 28:7",
+    "ref_he": "שמואל א כח, ז",
+    "nopath": true
+   },
+   {
+    "at": "L6:mount",
+    "fly": "L6",
+    "lon": 35.42,
+    "lat": 32.44,
+    "cam": [
+     35.42,
+     32.45,
+     560
+    ],
+    "place": "MOUNT GILBOA",
+    "icon": "⚔️",
+    "ref": "1 Samuel 31:1 to 6",
+    "ref_he": "שמואל א לא, א",
+    "nopath": true
+   },
+   {
+    "at": "L7:wall",
+    "fly": "L7",
+    "lon": 35.503,
+    "lat": 32.504,
+    "cam": [
+     35.48,
+     32.47,
+     640
+    ],
+    "place": "BETH SHEAN",
+    "icon": "🧱",
+    "ref": "1 Samuel 31:10",
+    "ref_he": "שמואל א לא, י",
+    "nopath": true
+   },
+   {
+    "at": "L8:men",
+    "fly": "L8",
+    "lon": 35.68,
+    "lat": 32.4,
+    "cam": [
+     35.56,
+     32.43,
+     620
+    ],
+    "place": "JABESH|today in Jordan",
+    "icon": "❤️",
+    "ref": "1 Samuel 31:11",
+    "ref_he": "שמואל א לא, יא",
+    "nopath": true
+   },
+   {
+    "at": "L9:down",
+    "fly": "L9",
+    "lon": 35.503,
+    "lat": 32.504,
+    "cam": [
+     35.56,
+     32.44,
+     680
+    ],
+    "place": "BETH SHEAN",
+    "icon": "🌙",
+    "from": [
+     35.68,
+     32.4
+    ],
+    "ref": "1 Samuel 31:12 to 13",
+    "ref_he": "שמואל א לא, יב"
+   },
+   {
+    "at": "L10:but",
+    "fly": "L10:stone",
+    "lon": 35.503,
+    "lat": 32.504,
+    "cam": [
+     35.45,
+     32.45,
+     500
+    ],
+    "place": "BETH SHEAN",
+    "icon": null,
+    "ref": "The view from the hill",
+    "ref_he": "הנוף מהתל",
+    "nopath": true
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/am_jezreel.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "credit": "Photo: Joe Freeman, CC BY-SA 2.5",
+    "at": -1,
+    "until": "L1:starts-0.1"
+   },
+   {
+    "file": "photos/am_jezreel.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": [
+     1.15,
+     1.3
+    ],
+    "credit": "Photo: Joe Freeman, CC BY-SA 2.5",
+    "at": "L6:falls",
+    "until": "L6e+0.1"
+   },
+   {
+    "file": "photos/kg_shean.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "credit": "Photo: Bcrawford92, Public domain",
+    "at": "L10:but",
+    "until": "L10e+0.1"
+   },
+   {
+    "file": "photos/am_jezreel.jpg",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "credit": "Photo: Joe Freeman, CC BY-SA 2.5",
+    "at": "L12:man",
+    "until": "END+3"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11-0.2",
+    "cam": [
+     35.35,
+     32.2,
+     420
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L12-0.1",
+    "cam": [
+     35.35,
+     32.2,
+     300
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "1 Samuel 9 to 31",
+   "year": "Hebrew Bible"
+  }
+ ]
+}

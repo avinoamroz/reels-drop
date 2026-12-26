@@ -1,0 +1,532 @@
+{
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.15,
+  "maxpause": 0.28,
+  "lead": 0.0
+ },
+ "id": "kings_solomon",
+ "hook": "Who took|*Solomon's gold?*",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/kg_karnak.jpg",
+  "focus": [
+   0.42,
+   0.5
+  ],
+  "line1": "Who took",
+  "line2": "SOLOMON'S GOLD?",
+  "sub": "KINGS OF ISRAEL",
+  "credit": "Olaf Tausch, CC BY 3.0"
+ },
+ "subs_replace": {
+  "Solomon six hundred and sixty": "Solomon 666",
+  "six talents": "talents",
+  "twenty tons": "20 tons",
+  "Five years": "5 years"
+ },
+ "lines": [
+  {
+   "say": "Who took Solomon's gold?",
+   "gap": 0.2
+  },
+  {
+   "say": "The Bible says one year brought King Solomon six hundred and sixty six talents of gold. That's more than twenty tons.",
+   "sub_he": "בתנ\"ך כתוב ששלמה המלך קיבל|בשנה אחת 666 כיכר זהב.|יותר מ-20 טון."
+  },
+  {
+   "say": "He covers the Temple in Jerusalem with gold. And he hangs golden shields in his palace.",
+   "sub_he": "הוא מצפה את בית המקדש בזהב.|ובארמון שלו תולה מגיני זהב."
+  },
+  {
+   "say": "He builds up three cities: Hazor, Megiddo and Gezer.",
+   "sub_he": "הוא בונה שלוש ערים:|חצור, מגידו וגזר."
+  },
+  {
+   "say": "Then he dies. And his kingdom splits in two.",
+   "sub_he": "ואז הוא מת.|והממלכה מתפצלת לשתיים."
+  },
+  {
+   "say": "Five years later, an army comes up from Egypt, led by a pharaoh. Shishak.",
+   "sub_he": "חמש שנים אחר כך עולה צבא ממצרים,|ובראשו פרעה: שישק."
+  },
+  {
+   "say": "He takes the Temple's treasures. He takes the golden shields. The Bible says: he took everything.",
+   "sub_he": "הוא לוקח את אוצרות המקדש.|הוא לוקח את מגיני הזהב.|\"ואת הכל לקח\"."
+  },
+  {
+   "say": "So Solomon's son hangs up new shields. Made of bronze.",
+   "sub_he": "אז הבן של שלמה תולה מגינים חדשים.|מנחושת."
+  },
+  {
+   "say": "Did it happen? In Egypt, on a temple wall at Karnak, a pharaoh lists the towns he hit.",
+   "sub_he": "זה באמת קרה? במצרים, על קיר מקדש בכרנך,|פרעה רשם את הערים שתקף."
+  },
+  {
+   "say": "Megiddo is there. Jerusalem isn't, at least in the part that survived.",
+   "sub_he": "מגידו שם. ירושלים לא,|לפחות לא בחלק ששרד."
+  },
+  {
+   "say": "And nobody has ever found a stone from his time with Solomon's name.",
+   "sub_he": "ואף אחד עוד לא מצא אבן מאותה תקופה|עם השם של שלמה."
+  },
+  {
+   "say": "Comment Hezekiah, for a king his own enemy wrote about.",
+   "screen": "Comment *HEZEKIAH*",
+   "screen_he": "ואשלח לכם את הסיפור של המלך חזקיהו"
+  },
+  {
+   "say": "And if you find twenty tons of gold, call me.",
+   "sub_he": "ואם מצאתם 20 טון זהב, תתקשרו."
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.2,
+   31.9,
+   300
+  ],
+  "hook_y": 800,
+  "note": {
+   "text": "From the Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L1:king",
+   "until": "L7e"
+  },
+  "books": [
+   {
+    "at": "L1:king",
+    "until": "L1:more",
+    "en": "KING SOLOMON",
+    "he": "שלמה המלך",
+    "size": 112
+   },
+   {
+    "at": "L1:more",
+    "until": "L1e",
+    "en": "20+ TONS",
+    "he": "יותר מ-20 טון"
+   },
+   {
+    "at": "L2",
+    "until": "L2e",
+    "en": "GOLD ON GOLD",
+    "he": "זהב על זהב",
+    "size": 112
+   },
+   {
+    "at": "L3",
+    "until": "L3e",
+    "en": "THREE CITIES",
+    "he": "שלוש ערים",
+    "size": 112
+   },
+   {
+    "at": "L4:splits",
+    "until": "L4e+0.1",
+    "en": "SPLIT IN TWO",
+    "he": "מתפצלת לשתיים",
+    "size": 112
+   },
+   {
+    "at": "L5:pharaoh",
+    "until": "L5e",
+    "en": "SHISHAK",
+    "he": "שישק"
+   },
+   {
+    "at": "L6:everything",
+    "until": "L6e+0.1",
+    "en": "EVERYTHING",
+    "he": "הכל"
+   },
+   {
+    "at": "L7:bronze",
+    "until": "L7e+0.1",
+    "en": "BRONZE",
+    "he": "נחושת"
+   },
+   {
+    "at": "L8:karnak",
+    "until": "L9e",
+    "en": "THE EVIDENCE",
+    "he": "העדות",
+    "size": 112
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:king",
+    "year": -950,
+    "he": "",
+    "label": "c. 950 BCE"
+   },
+   {
+    "at": "L5",
+    "year": -926,
+    "he": "",
+    "label": "c. 926 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:king",
+    "fly": "L1",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.78,
+     560
+    ],
+    "place": "JERUSALEM",
+    "icon": "👑",
+    "ref": "1 Kings 10:14",
+    "ref_he": "מלכים א י, יד",
+    "nopath": true
+   },
+   {
+    "at": "L2:temple",
+    "fly": "L2-0.1",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.77,
+     760
+    ],
+    "place": "JERUSALEM",
+    "icon": "🏛️",
+    "ref": "1 Kings 6:21, 10:16 to 17",
+    "ref_he": "מלכים א ו, כא",
+    "nopath": true
+   },
+   {
+    "at": "L3:hazor",
+    "fly": "L3",
+    "lon": 35.568,
+    "lat": 33.017,
+    "cam": [
+     35.3,
+     32.6,
+     300
+    ],
+    "place": "HAZOR",
+    "icon": "🏰",
+    "ref": "1 Kings 9:15",
+    "ref_he": "מלכים א ט, טו",
+    "nopath": true
+   },
+   {
+    "at": "L3:megiddo",
+    "fly": "L3:hazor+0.35",
+    "lon": 35.184,
+    "lat": 32.585,
+    "cam": [
+     35.2,
+     32.45,
+     320
+    ],
+    "place": "MEGIDDO",
+    "icon": "🏰",
+    "from": [
+     35.568,
+     33.017
+    ],
+    "ref": "1 Kings 9:15",
+    "ref_he": "מלכים א ט, טו"
+   },
+   {
+    "at": "L3:gezer",
+    "fly": "L3:megiddo+0.3",
+    "lon": 34.919,
+    "lat": 31.859,
+    "cam": [
+     35.1,
+     32.2,
+     320
+    ],
+    "place": "GEZER",
+    "icon": "🏰",
+    "from": [
+     35.184,
+     32.585
+    ],
+    "ref": "1 Kings 9:15",
+    "ref_he": "מלכים א ט, טו"
+   },
+   {
+    "at": "L4:splits",
+    "fly": "L4",
+    "lon": 35.2,
+    "lat": 31.95,
+    "cam": [
+     35.15,
+     32.0,
+     330
+    ],
+    "place": null,
+    "icon": null,
+    "labels": false,
+    "ref": "1 Kings 12",
+    "ref_he": "מלכים א יב",
+    "nopath": true
+   },
+   {
+    "at": "L5:egypt",
+    "fly": "L5",
+    "lon": 31.88,
+    "lat": 30.98,
+    "cam": [
+     33.4,
+     31.2,
+     190
+    ],
+    "place": "EGYPT",
+    "icon": "⚔️",
+    "ref": "1 Kings 14:25",
+    "ref_he": "מלכים א יד, כה",
+    "nopath": true
+   },
+   {
+    "at": "L6",
+    "fly": "L5e-0.5",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.1,
+     31.75,
+     460
+    ],
+    "place": "JERUSALEM",
+    "icon": "⚔️",
+    "via": [
+     [
+      32.6,
+      31.0
+     ],
+     [
+      33.8,
+      31.13
+     ],
+     [
+      34.45,
+      31.45
+     ]
+    ],
+    "from": [
+     31.88,
+     30.98
+    ],
+    "ref": "1 Kings 14:26",
+    "ref_he": "מלכים א יד, כו"
+   },
+   {
+    "at": "L7",
+    "fly": "L7-0.2",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.77,
+     700
+    ],
+    "place": "JERUSALEM",
+    "icon": "🛡️",
+    "ref": "1 Kings 14:27",
+    "ref_he": "מלכים א יד, כז",
+    "nopath": true
+   },
+   {
+    "at": "L8:egypt",
+    "fly": "L8",
+    "lon": 32.657,
+    "lat": 25.719,
+    "cam": [
+     33.6,
+     28.6,
+     84
+    ],
+    "place": "KARNAK|Luxor, Egypt",
+    "icon": "🪨",
+    "ref": "Karnak, Shoshenq I",
+    "ref_he": "כרנך, שושנק הראשון",
+    "nopath": true
+   },
+   {
+    "at": "L9:megiddo",
+    "fly": "L9",
+    "lon": 35.184,
+    "lat": 32.585,
+    "cam": [
+     35.2,
+     32.3,
+     330
+    ],
+    "place": "MEGIDDO",
+    "icon": "✅",
+    "ref": "Karnak list",
+    "ref_he": "רשימת כרנך",
+    "nopath": true
+   },
+   {
+    "at": "L9:jerusalem",
+    "fly": "L9:there",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.2,
+     31.9,
+     440
+    ],
+    "place": "JERUSALEM",
+    "icon": "❓",
+    "ref": "Karnak list",
+    "ref_he": "רשימת כרנך",
+    "nopath": true
+   },
+   {
+    "at": "L10",
+    "fly": "L10-0.1",
+    "lon": 35.184,
+    "lat": 32.585,
+    "cam": [
+     35.2,
+     32.4,
+     420
+    ],
+    "place": "MEGIDDO",
+    "icon": null,
+    "ref": "Ancient gate, Megiddo",
+    "ref_he": "שער עתיק, מגידו",
+    "nopath": true
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/am_megiddo.jpg",
+    "focus": [
+     0.52,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "credit": "Photo: AVRAM GRAICER, CC BY-SA 3.0",
+    "at": "L3:megiddo",
+    "until": "L3:gezer-0.15"
+   },
+   {
+    "file": "photos/am_gate.jpg",
+    "focus": [
+     0.72,
+     0.74
+    ],
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "credit": "Photo: Golf Bravo, CC BY-SA 3.0",
+    "at": "L10",
+    "until": "L10e+0.1"
+   },
+   {
+    "file": "photos/kg_karnak.jpg",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "credit": "Photo: Olaf Tausch, CC BY 3.0",
+    "at": -1,
+    "until": "L1:king-0.1"
+   },
+   {
+    "file": "photos/kg_karnak.jpg",
+    "focus": [
+     0.16,
+     0.64
+    ],
+    "zoom": [
+     1.6,
+     2.0
+    ],
+    "credit": "Photo: Olaf Tausch, CC BY 3.0",
+    "at": "L8:karnak",
+    "until": "L9e+0.1",
+    "marks": [
+     [
+      0.006,
+      0.562,
+      0.306,
+      0.728,
+      "L8:lists"
+     ]
+    ]
+   },
+   {
+    "file": "photos/kg_karnak.jpg",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "credit": "Photo: Olaf Tausch, CC BY 3.0",
+    "at": "L12:gold",
+    "until": "END+3"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11-0.2",
+    "cam": [
+     35.236,
+     31.773,
+     480
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L12-0.1",
+    "cam": [
+     35.2,
+     31.9,
+     300
+    ],
+    "dur": 1.4
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "1 Kings 6, 9, 10, 12, 14",
+   "year": "Hebrew Bible"
+  },
+  {
+   "label": "Bubastite Portal, Karnak (Shoshenq I)",
+   "year": "c. 925 BCE"
+  }
+ ]
+}
