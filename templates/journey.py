@@ -43,8 +43,12 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   photos    [{at, until, file, credit, focus: [x, y], zoom: [z0, z1], marks: [[x0, y0, x1, y1, at], ...], dim}]  full-bleed real photo over
             the map (slow zoom; focus = the photo point, 0 to 1, kept at the middle of the picture band; zoom 1 = covers the
             screen). The map, pins and labels hide under it, titles, captions and subtitles stay. marks: gold boxes in photo
-            fractions, drawn from their anchor. credit: small line at y 1318
+            fractions, drawn from their anchor. credit: small line at y 1298
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
+  dots      [{at, until, n, poly: [[lon, lat], ...], seed, hit: [t0, t1], keep: [lon, lat], label, label_he, label_xy}]
+            n places spread inside poly (seeded, evenly spaced: an illustration, say so on screen); each turns from sky to red
+            in turn between the hit anchors (no hit: all red). keep: one gold place that never turns. label counts the red ones
+            when it contains {n}
 """
 import os, sys, math, re
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core"))
@@ -370,6 +374,19 @@ def run(S):
         if im is None: raise SystemExit(f"photo missing: {p['file']}")
         PH.append(dict(p, im=im, t0=A(p["at"]), t1=A(p["until"]), marks=[(m[:4], A(m[4])) for m in p.get("marks", [])]))
 
+    DOTS = []
+    for d in D.get("dots", []):
+        poly = np.array(d["poly"], np.float32); rng = np.random.default_rng(d.get("seed", 3)); pts = []; gap = float(d.get("gap", 0.05))
+        while len(pts) < int(d["n"]):
+            for _ in range(4000):
+                q = (float(rng.uniform(poly[:, 0].min(), poly[:, 0].max())), float(rng.uniform(poly[:, 1].min(), poly[:, 1].max())))
+                if cv2.pointPolygonTest(poly, q, False) < 0: continue
+                if all(math.hypot((q[0] - x) * 0.85, q[1] - y) > gap for x, y in pts + [tuple(d["keep"])] * bool(d.get("keep"))): pts.append(q)
+                if len(pts) == int(d["n"]): break
+            gap *= 0.93
+        pts.sort(key=lambda q: (q[0] - q[1] * 0.6))                # the wave rolls in from the coast
+        DOTS.append(dict(d, pts=pts, t0=A(d["at"]), t1=A(d["until"]), h=[A(x) for x in d["hit"]] if d.get("hit") else None))
+
     def photo_mat(p, t):
         ih, iw = p["im"].shape[:2]; fx, fy = p.get("focus", [0.5, 0.5]); z0, z1 = p.get("zoom", [1.0, 1.08])
         u = max(0.0, min(1.0, (t - p["t0"] + 0.3) / max(0.1, p["t1"] - p["t0"] + 0.6)))
@@ -529,7 +546,7 @@ def run(S):
                 X0, Y0 = Mp[0, 0] * x0 * iw + Mp[0, 2], Mp[1, 1] * y0 * ih + Mp[1, 2]
                 cv.rrect(X0, Y0, Mp[0, 0] * (x1 - x0) * iw, Mp[1, 1] * (y1 - y0) * ih, 14, GOLD, 0.14 * ma, stroke=GOLD, lw=6, sa=ma)
             if p.get("credit"):
-                with LAY.role("credit"): cv.text(p["credit"], CXS(), 1318, 36, "#E6EAF0", 0.85 * a * (1 - endk), maxw=840, shadow=True, minsz=36)
+                with LAY.role("credit"): cv.text(p["credit"], CXS(), 1298, 36, "#E6EAF0", 0.85 * a * (1 - endk), maxw=840, shadow=True, minsz=36)
         pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk) * (1 - pha)
         # ---------------- paths (gold, glowing), drawn in order
         for s in ST:
@@ -545,6 +562,23 @@ def run(S):
                 if u < 1:
                     hx, hy = pts[-1]
                     cv.circ(hx, hy, 26, GOLD, 0.18 * pfa); cv.circ(hx, hy, 12, "#FFF3D0", 0.95 * pfa)
+        for d in DOTS:
+            a = (1.0 if t < d["t1"] - 0.3 and d["t0"] <= 0 else win(t, d["t0"], d["t1"], 0.3, 0.3)) * (1 - dimk) * (1 - pha) * (1 - 0.6 * endk)
+            if a <= 0.01: continue
+            red = 0
+            for j, (lo, la) in enumerate(d["pts"]):
+                x, y = geo2px(M, lo, la); rr = max(7.0, min(15.0, cam[2] / 48))
+                th = d["h"][0] + (d["h"][1] - d["h"][0]) * j / len(d["pts"]) if d["h"] else -9
+                on = t >= th; red += on
+                if on and t - th < 0.5: cv.circ(x, y, rr + 34 * (t - th) / 0.5, "#FF5A4E", 0.45 * a * (1 - (t - th) / 0.5))
+                cv.circ(x, y, rr * 1.9, "#FF5A4E" if on else SKY, 0.20 * a); cv.circ(x, y, rr, "#FF5A4E" if on else SKY, a, stroke="#FFFFFF", lw=1.5)
+            if d.get("keep"):
+                x, y = geo2px(M, *d["keep"]); pr = (t * 0.7) % 1.0
+                cv.circ(x, y, 30 + 40 * pr, GOLD, 0.30 * a * (1 - pr)); cv.circ(x, y, 34, GOLD, 0.25 * a); cv.circ(x, y, 19, GOLD, a, stroke="#FFFFFF", lw=3)
+            if d.get("label"):
+                with LAY.role("dots label"):
+                    lx, ly = d.get("label_xy", [CXS(), 1180])
+                    cv.text(d["label"].replace("{n}", str(red)), lx, ly, d.get("label_size", 40), "#E6EAF0", a, maxw=840, shadow=True, minsz=36)
         # ---------------- pins + icons
         cur = stop_at(t)
         for s in ST:
