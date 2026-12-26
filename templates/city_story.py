@@ -11,6 +11,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
                     the camera eases from the first view to the second; light = buildings within r metres of `origin` glow
                     shapes: [{pts | ref, color, at, a, fill, label, label_at: [lon, lat]}]   pins: [{lon, lat, label, at, dx, dy}]
                     line: {pts, color, at, label}   drawn on from the first point to the last
+  dry      true = stream beds are drawn as land, not as rivers (Jerusalem)
   origin   [lon, lat]   where the growth starts
   polys    {name: [[lon, lat], ...]}   shared outlines (shapes use "ref")
   dial     [{at, year, text, from}]   year = number or text ("586 BCE"); text = the short line under it
@@ -30,13 +31,15 @@ HE_Y, SUB_Y = 1467, 1385
 
 class CityMap:
     """street raster at 3 scales; recoloured to the navy brand look, plus a warm 'lit buildings' layer revealed by radius"""
-    def __init__(s, path, origin):
+    def __init__(s, path, origin, dry=False):
         p = os.path.join(REPO, path); m = json.load(open(f"{p}/meta.json"))
         s.S, s.Wl, s.N, s.E = m["bbox"]; s.mpp = m["mpp"]; s.mlat, s.mlon = m["m_lat"], m["m_lon"]
         g = cv2.imread(f"{p}/ground.png"); h = cv2.imread(f"{p}/height.png", cv2.IMREAD_UNCHANGED).astype(np.float32) / 10
         s.ph, s.pw = g.shape[:2]
         hsv = cv2.cvtColor(g, cv2.COLOR_BGR2HSV); green = (hsv[..., 0] > 40) & (hsv[..., 0] < 80) & (hsv[..., 1] > 70)
         g[green] = (g[green] * 0.22 + np.array([58, 52, 22]) * 0.78).astype(np.uint8)
+        if dry:                       # wadis are dry most of the year: no bright blue rivers
+            blue = (hsv[..., 0] > 95) & (hsv[..., 0] < 112) & (hsv[..., 2] > 130); g[blue] = (58, 52, 22)
         bld = h > 0.5; g[bld] = (98, 68, 46)
         lit = np.zeros_like(g); k = np.clip(0.55 + h / 60, 0.55, 1.0)[bld][:, None]
         lit[bld] = (np.array([92, 190, 255]) * k).astype(np.uint8)
@@ -69,7 +72,7 @@ class CityMap:
 def run(S):
     D = S["data"]; work = workdir(S); use_safe(S); CX = CXS()
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.1)); A = T.at
-    CM_ = CityMap(D["city"], D["origin"]) if D.get("city") else None
+    CM_ = CityMap(D["city"], D["origin"], D.get("dry", False)) if D.get("city") else None
     SC = [dict(s_, t0=A(s_["at"])) for s_ in D["scenes"]]
     for k, s_ in enumerate(SC):
         s_["t1"] = SC[k + 1]["t0"] if k + 1 < len(SC) else T.END
@@ -95,7 +98,7 @@ def run(S):
             return np.clip(im * (1 - s_.get("dim", 0.12)) * VIG, 0, 255).astype(np.uint8), None
         v = s_["map"]; ue = ease(min(1.0, u * s_.get("cam_speed", 1.15))); M = CM_.view(lerp_view(v[0], v[-1], ue))
         l0, l1 = s_.get("light", [0, 0]); base = CM_.draw(M, l0 + (l1 - l0) * ease(min(1.0, u * 1.25)))
-        return np.clip(base * VIG, 0, 255).astype(np.uint8), M
+        return np.clip(base * (1 - s_.get("dim", 0.0)) * VIG, 0, 255).astype(np.uint8), M
 
     def overlay_map(cv, s_, M, t, al):
         def P(ll): x, y = CM_.px(*ll); q = M @ np.array([x, y, 1]); return float(q[0]), float(q[1])
