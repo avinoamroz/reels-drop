@@ -1,0 +1,17 @@
+name: hebwords-photos
+on:
+  push:
+    paths: ['hebwords/list.txt', 'hebwords/fetch.py']
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: 'blob:none', sparse-checkout: hebwords}
+      - run: pip install -q pillow requests && python hebwords/fetch.py
+      - run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add --sparse hebwords && git commit -qm "Hebrew words photos [skip ci]" && git pull -q --rebase && git push -q
