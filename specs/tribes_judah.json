@@ -1,0 +1,481 @@
+{
+ "id": "tribes_judah",
+ "template": "tribes",
+ "account": "noamroz__",
+ "hook": "Why are *Jews*|called *Jews?*",
+ "voice": {
+  "file": "voice/tribes_judah_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.1,
+  "gap": 0.13,
+  "maxpause": 0.2
+ },
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 11
+ },
+ "lines": [
+  {
+   "say": "Why are Jews called Jews?"
+  },
+  {
+   "say": "Because of one man. Judah.",
+   "sub_he": "בגלל אדם אחד. יהודה."
+  },
+  {
+   "say": "In Hebrew, Yehuda.",
+   "sub_he": "בעברית: יהודה."
+  },
+  {
+   "say": "Jacob's fourth son.",
+   "sub_he": "הבן הרביעי של יעקב."
+  },
+  {
+   "say": "His tribe settled here, in the south.",
+   "sub_he": "השבט שלו התיישב כאן, בדרום."
+  },
+  {
+   "say": "Hebron, Bethlehem, the desert by the Dead Sea.",
+   "sub_he": "חברון, בית לחם,|המדבר ליד ים המלח."
+  },
+  {
+   "say": "Then a shepherd from Bethlehem became king.",
+   "sub_he": "ואז רועה צאן מבית לחם|הפך למלך."
+  },
+  {
+   "say": "David.",
+   "sub_he": "דוד."
+  },
+  {
+   "say": "And after his son Solomon, the kingdom split in two.",
+   "sub_he": "ואחרי בנו שלמה,|הממלכה התפצלה לשתיים."
+  },
+  {
+   "say": "Israel in the north. Judah in the south.",
+   "sub_he": "ישראל בצפון.|יהודה בדרום."
+  },
+  {
+   "say": "The north fell to Assyria.",
+   "sub_he": "הצפון נפל לאשור."
+  },
+  {
+   "say": "And Judah? Almost.",
+   "sub_he": "ויהודה? כמעט."
+  },
+  {
+   "say": "This Assyrian king boasts that he locked Hezekiah of Judah in Jerusalem, like a bird in a cage.",
+   "sub_he": "מלך אשור מתפאר|שהוא כלא את חזקיהו מלך יהודה|בירושלים, כמו ציפור בכלוב."
+  },
+  {
+   "say": "But he never says he took the city.",
+   "sub_he": "אבל הוא לא כותב שכבש את העיר."
+  },
+  {
+   "say": "Then the empires changed, and the name stayed.",
+   "sub_he": "האימפריות התחלפו,|והשם נשאר."
+  },
+  {
+   "say": "Under Persia, Yehud.",
+   "sub_he": "תחת פרס: יהוד."
+  },
+  {
+   "say": "Under Greece and Rome, Judea.",
+   "sub_he": "תחת יוון ורומא: יהודה."
+  },
+  {
+   "say": "Rome even put it on a coin.",
+   "sub_he": "רומא אפילו שמה את זה על מטבע."
+  },
+  {
+   "say": "Judaea Capta. Judea, captured.",
+   "sub_he": "יודאה קפטה.|יהודה נכבשה."
+  },
+  {
+   "say": "That empire is gone. The name isn't.",
+   "sub_he": "האימפריה הזאת איננה.|השם נשאר."
+  },
+  {
+   "say": "Yehuda. Judea. Jew.",
+   "sub_he": "יהודה. יהודי."
+  },
+  {
+   "say": "And the shepherd who became king?",
+   "sub_he": "והרועה שהפך למלך?"
+  },
+  {
+   "say": "Comment David, and I'll send you the story.",
+   "sub_he": "כתבו DAVID בתגובות|ואשלח לכם את הסיפור."
+  },
+  {
+   "say": "Now, ask a friend.",
+   "sub_he": "עכשיו תשאלו חבר."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Taylor Prism, British Museum",
+   "year": "701 BCE",
+   "at": "END-0.01"
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "at": 0,
+    "kind": "photo",
+    "bright": true,
+    "photo": "photos/wfs_wall.jpg",
+    "fx": 0.35,
+    "z0": 1.02,
+    "z1": 1.12
+   },
+   {
+    "at": "L1",
+    "kind": "tree",
+    "bg": "purple",
+    "father": "Jacob",
+    "sons": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "on": [
+     3
+    ],
+    "a1": "L1:Judah",
+    "tag": "Judah",
+    "titles": [
+     {
+      "title": "One man?",
+      "he": "אדם אחד?",
+      "size": 126
+     },
+     {
+      "at": "L1:Judah",
+      "title": "*Judah*",
+      "he": "יהודה",
+      "size": 150
+     },
+     {
+      "at": "L2",
+      "title": "*Yehuda*",
+      "he": "יהודה",
+      "size": 150
+     },
+     {
+      "at": "L3",
+      "title": "Son number *4*",
+      "he": "הבן הרביעי",
+      "size": 112
+     }
+    ],
+    "src": "Genesis 29:35"
+   },
+   {
+    "at": "L4",
+    "kind": "map",
+    "cam": [
+     35.05,
+     31.42,
+     430
+    ],
+    "lit": [
+     [
+      "JUDAH",
+      "L4:here"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.1,
+      "lat": 31.53,
+      "text": "Hebron",
+      "at": "L5",
+      "dx": -120,
+      "dy": 0
+     },
+     {
+      "lon": 35.2,
+      "lat": 31.705,
+      "text": "Bethlehem",
+      "at": "L5:Bethlehem"
+     },
+     {
+      "lon": 35.5,
+      "lat": 31.45,
+      "text": "Dead Sea",
+      "at": "L5:Dead",
+      "dx": 80,
+      "dy": 74
+     }
+    ],
+    "title": "*JUDAH*",
+    "he": "שבט יהודה",
+    "size": 150,
+    "src": "Joshua 15, approximate borders"
+   },
+   {
+    "at": "L6",
+    "kind": "photo",
+    "photo": "photos/mcr_nativity.jpg",
+    "fx": 0.6,
+    "titles": [
+     {
+      "title": "Bethlehem",
+      "he": "בית לחם",
+      "size": 126
+     },
+     {
+      "at": "L7",
+      "title": "King *David*",
+      "he": "דוד המלך",
+      "size": 130
+     }
+    ],
+    "credit": "Berthold Werner, public domain"
+   },
+   {
+    "at": "L8",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "kingdom": true,
+    "a1": "L8:split",
+    "a2": "L9:Judah",
+    "titles": [
+     {
+      "title": "One kingdom",
+      "he": "ממלכה אחת",
+      "size": 112
+     },
+     {
+      "at": "L8:split",
+      "title": "Split in *two*",
+      "he": "התפצלה לשתיים",
+      "size": 116
+     }
+    ],
+    "src": "1 Kings 12, approximate borders"
+   },
+   {
+    "at": "L10",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     304
+    ],
+    "kingdom": true,
+    "a1": -5,
+    "a2": -5,
+    "a3": "L10:fell",
+    "titles": [
+     {
+      "title": "722 BCE",
+      "he": "722 לפני הספירה",
+      "size": 126
+     },
+     {
+      "at": "L11",
+      "title": "And *Judah?*",
+      "he": "ויהודה?",
+      "size": 126
+     }
+    ],
+    "src": "2 Kings 17, approximate borders"
+   },
+   {
+    "at": "L12",
+    "kind": "photo",
+    "photo": "photos/am_lachish.jpg",
+    "fx": 0.4,
+    "z0": 1.05,
+    "z1": 1.2,
+    "title": "701 BCE",
+    "he": "701 לפני הספירה",
+    "size": 126,
+    "src": "Relief from his palace. Photo: Osama S. M. Amin, CC BY-SA 4.0"
+   },
+   {
+    "at": "L12:Hezekiah",
+    "kind": "photo",
+    "photo": "photos/as_jlm.jpg",
+    "z0": 1.0,
+    "z1": 1.25,
+    "titles": [
+     {
+      "title": "Locked in?",
+      "he": "נעול בפנים?",
+      "size": 120
+     },
+     {
+      "at": "L12:bird",
+      "title": "Bird in a *cage*",
+      "he": "ציפור בכלוב",
+      "size": 104
+     },
+     {
+      "at": "L13",
+      "title": "Not taken?",
+      "he": "לא נכבשה?",
+      "size": 120
+     }
+    ],
+    "src": "Taylor Prism, British Museum. Photo: Pudelek, CC BY-SA 4.0"
+   },
+   {
+    "at": "L14",
+    "kind": "words",
+    "bg": "teal",
+    "gap": 200,
+    "y": 880,
+    "rows": [
+     {
+      "who": "Hebrew",
+      "w": "Yehuda",
+      "at": "L14"
+     },
+     {
+      "who": "Persia",
+      "w": "Yehud",
+      "at": "L15:Yehud"
+     },
+     {
+      "who": "Rome",
+      "w": "Judea",
+      "at": "L16:Judea"
+     }
+    ],
+    "title": "The name *stayed*",
+    "he": "השם נשאר",
+    "size": 96
+   },
+   {
+    "at": "L17",
+    "kind": "coin",
+    "bg": "red",
+    "photo": "photos/trb_capta.jpg",
+    "titles": [
+     {
+      "title": "On a *coin*",
+      "he": "על מטבע",
+      "size": 120
+     },
+     {
+      "at": "L18",
+      "title": "Judea, captured",
+      "he": "יהודה נכבשה",
+      "size": 100
+     }
+    ],
+    "src": "Vespasian, about 71 CE. Photo: CNG, CC BY-SA 2.5"
+   },
+   {
+    "at": "L19",
+    "kind": "photo",
+    "photo": "photos/am_titus1.jpg",
+    "fx": 0.4,
+    "titles": [
+     {
+      "title": "That empire?",
+      "he": "האימפריה?",
+      "size": 112
+     },
+     {
+      "at": "L19:name",
+      "title": "The name *isn't*",
+      "he": "השם נשאר",
+      "size": 108
+     }
+    ],
+    "credit": "Steerpike, public domain (replica)"
+   },
+   {
+    "at": "L20",
+    "kind": "words",
+    "bg": "blue",
+    "gap": 205,
+    "y": 890,
+    "rows": [
+     {
+      "w": "Yehuda",
+      "at": "L20",
+      "size": 170
+     },
+     {
+      "w": "Judea",
+      "at": "L20:Judea",
+      "size": 170
+     },
+     {
+      "w": "Jew",
+      "at": "L20:Jew",
+      "size": 210
+     }
+    ],
+    "title": "One name",
+    "he": "שם אחד",
+    "size": 112,
+    "src": "Etymonline: Jew"
+   },
+   {
+    "at": "L21",
+    "kind": "cta",
+    "bg": "purple",
+    "word": "DAVID",
+    "title": "The shepherd king",
+    "he": "הרועה שהפך למלך",
+    "size": 92
+   },
+   {
+    "at": "L23",
+    "kind": "photo",
+    "bright": true,
+    "photo": "photos/wfs_wall.jpg",
+    "fx": 0.35,
+    "z0": 1.12,
+    "z1": 1.02
+   }
+  ],
+  "tail": 0.45,
+  "hook_y": 800
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/wfs_wall.jpg",
+  "focus": [
+   0.35,
+   0.5
+  ],
+  "line1": "Why are Jews",
+  "line2": "CALLED JEWS?",
+  "sub": "ONE NAME, 3,000 YEARS"
+ },
+ "subs_replace": {
+  "twelve sons": "12 sons",
+  "eighteen seventy-three": "1873",
+  "forty-eight": "48",
+  "Four thousand": "4,000",
+  "One in eighty-five": "1 in 85",
+  "two hundred and fifteen": "215",
+  "thirty percent": "30%",
+  "three thousand two hundred": "3,200",
+  "two thousand six hundred": "2,600",
+  "three thousand": "3,000"
+ }
+}

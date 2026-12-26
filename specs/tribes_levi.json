@@ -1,0 +1,457 @@
+{
+ "id": "tribes_levi",
+ "template": "tribes",
+ "account": "noamroz__",
+ "hook": "*Levi's* jeans.|Named after a *tribe?*",
+ "voice": {
+  "file": "voice/tribes_levi_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.1,
+  "gap": 0.13,
+  "maxpause": 0.2
+ },
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 11
+ },
+ "lines": [
+  {
+   "say": "Levi's jeans. Named after a tribe?"
+  },
+  {
+   "say": "Not exactly. They're named after a man.",
+   "sub_he": "לא בדיוק.|הם נקראים על שם אדם."
+  },
+  {
+   "say": "A Jewish immigrant from Bavaria, born Loeb Strauss.",
+   "sub_he": "מהגר יהודי מבוואריה,|שנולד בשם לב שטראוס."
+  },
+  {
+   "say": "In America, he became Levi.",
+   "sub_he": "באמריקה הוא הפך ללוי."
+  },
+  {
+   "say": "And in eighteen seventy-three, he and a tailor named Jacob patented pants with metal rivets.",
+   "sub_he": "ב-1873, הוא וחייט בשם ג'ייקוב|רשמו פטנט על מכנסיים|עם מסמרות מתכת."
+  },
+  {
+   "say": "Jacob and Levi. Sound familiar?",
+   "sub_he": "יעקב ולוי. נשמע מוכר?"
+  },
+  {
+   "say": "In the Bible, Levi is Jacob's son.",
+   "sub_he": "בתנ\"ך, לוי הוא הבן של יעקב."
+  },
+  {
+   "say": "And his children became a tribe.",
+   "sub_he": "והצאצאים שלו הפכו לשבט."
+  },
+  {
+   "say": "When the land was divided, every tribe got a piece.",
+   "sub_he": "כשחילקו את הארץ,|כל שבט קיבל חלק."
+  },
+  {
+   "say": "Except this one.",
+   "sub_he": "חוץ מאחד."
+  },
+  {
+   "say": "Levi got forty-eight towns instead, spread across all the others.",
+   "sub_he": "לוי קיבל במקום זה 48 ערים,|מפוזרות בין כל השאר."
+  },
+  {
+   "say": "So what was their job? The Temple.",
+   "sub_he": "אז מה היה התפקיד שלהם?|בית המקדש."
+  },
+  {
+   "say": "They guarded the gates, and they were the band.",
+   "sub_he": "הם שמרו על השערים,|והם היו התזמורת."
+  },
+  {
+   "say": "Four thousand musicians, says the Book of Chronicles.",
+   "sub_he": "4,000 נגנים,|לפי ספר דברי הימים."
+  },
+  {
+   "say": "The Temple is gone. But the name?",
+   "sub_he": "המקדש איננו. אבל השם?"
+  },
+  {
+   "say": "One in eighty-five Israeli Jews is called Levi.",
+   "sub_he": "אחד מכל 85 יהודים בישראל|נקרא לוי."
+  },
+  {
+   "say": "And in synagogue, a Levite is still called up second to the Torah.",
+   "sub_he": "ובבית הכנסת, לוי עדיין עולה|שני לתורה."
+  },
+  {
+   "say": "So who goes first?",
+   "sub_he": "אז מי ראשון?"
+  },
+  {
+   "say": "Comment Cohen, and I'll send you the story.",
+   "sub_he": "כתבו COHEN בתגובות|ואשלח לכם את הסיפור."
+  },
+  {
+   "say": "Now, what are you wearing?",
+   "sub_he": "אז מה אתם לובשים?"
+  }
+ ],
+ "sources": [
+  {
+   "label": "US patent 139,121",
+   "year": "1873",
+   "at": "END-0.01"
+  },
+  {
+   "label": "Joshua 21, 1 Chronicles 23",
+   "year": "Bible",
+   "at": "END-0.01"
+  },
+  {
+   "label": "Israel CBS",
+   "year": "2017",
+   "at": "END-0.01"
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "at": 0,
+    "kind": "photo",
+    "bright": true,
+    "photo": "photos/htj_jeans2.jpg",
+    "fx": 0.5,
+    "fy": 0.2,
+    "z0": 1.1,
+    "z1": 1.3
+   },
+   {
+    "at": "L1:They're",
+    "kind": "card",
+    "bg": "orange",
+    "photo": "photos/hbu_levib.jpg",
+    "title": "A man?",
+    "he": "אדם?",
+    "src": "Photo: public domain, before 1902"
+   },
+   {
+    "at": "L2",
+    "kind": "card",
+    "bg": "orange",
+    "photo": "photos/hbu_levib.jpg",
+    "titles": [
+     {
+      "title": "Loeb Strauss",
+      "he": "לב שטראוס",
+      "size": 116
+     },
+     {
+      "at": "L3",
+      "title": "*Levi* Strauss",
+      "he": "לוי שטראוס",
+      "size": 124
+     }
+    ],
+    "src": "German Historical Institute biography"
+   },
+   {
+    "at": "L4",
+    "kind": "pocket",
+    "bg": "gold",
+    "a1": "L4:patented",
+    "titles": [
+     {
+      "title": "*1873*",
+      "he": "הפטנט",
+      "size": 170
+     },
+     {
+      "at": "L4:patented",
+      "title": "Metal *rivets*",
+      "he": "מסמרות מתכת",
+      "size": 116
+     }
+    ],
+    "src": "US patent 139,121, 20 May 1873"
+   },
+   {
+    "at": "L5",
+    "kind": "words",
+    "bg": "purple",
+    "y": 880,
+    "gap": 230,
+    "rows": [
+     {
+      "w": "Jacob",
+      "at": "L5",
+      "size": 190
+     },
+     {
+      "w": "Levi",
+      "at": "L5:Levi",
+      "size": 190
+     }
+    ],
+    "title": "Sound familiar?",
+    "he": "נשמע מוכר?",
+    "size": 100
+   },
+   {
+    "at": "L6",
+    "kind": "tree",
+    "bg": "teal",
+    "father": "Jacob",
+    "sons": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "on": [
+     2
+    ],
+    "a1": "L6:Levi",
+    "tag": "Levi",
+    "title": "The *third* son",
+    "he": "הבן השלישי",
+    "size": 112,
+    "src": "Genesis 29:34"
+   },
+   {
+    "at": "L8",
+    "kind": "map",
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "names": true,
+    "lit": [
+     [
+      "ASHER",
+      "L8+0.00"
+     ],
+     [
+      "NAPHTALI",
+      "L8+0.15"
+     ],
+     [
+      "ZEBULUN",
+      "L8+0.30"
+     ],
+     [
+      "ISSACHAR",
+      "L8+0.45"
+     ],
+     [
+      "MANASSEH_W",
+      "L8+0.60"
+     ],
+     [
+      "MANASSEH_E",
+      "L8+0.75"
+     ],
+     [
+      "EPHRAIM",
+      "L8+0.90"
+     ],
+     [
+      "DAN",
+      "L8+1.05"
+     ],
+     [
+      "BENJAMIN",
+      "L8+1.20"
+     ],
+     [
+      "GAD",
+      "L8+1.35"
+     ],
+     [
+      "REUBEN",
+      "L8+1.50"
+     ],
+     [
+      "JUDAH",
+      "L8+1.65"
+     ],
+     [
+      "SIMEON",
+      "L8+1.80"
+     ]
+    ],
+    "title": "Every tribe got land",
+    "he": "כל שבט קיבל אדמה",
+    "size": 84,
+    "src": "Joshua 13 to 19, approximate borders"
+   },
+   {
+    "at": "L9",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     302
+    ],
+    "zero": true,
+    "a1": "L9",
+    "title": "Except *Levi*",
+    "he": "חוץ מלוי",
+    "size": 116,
+    "src": "Joshua 13:33"
+   },
+   {
+    "at": "L10",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     304
+    ],
+    "towns": true,
+    "a1": "L10:forty",
+    "a2": "L10:others",
+    "title": "*48* towns",
+    "he": "48 ערים",
+    "size": 130,
+    "src": "Joshua 21:41, approximate places"
+   },
+   {
+    "at": "L11",
+    "kind": "photo",
+    "photo": "photos/n8_han_model.jpg",
+    "fx": 0.45,
+    "fy": 0.5,
+    "z0": 1.0,
+    "z1": 1.15,
+    "titles": [
+     {
+      "title": "Their job?",
+      "he": "התפקיד שלהם?",
+      "size": 112
+     },
+     {
+      "at": "L11:Temple",
+      "title": "The *Temple*",
+      "he": "בית המקדש",
+      "size": 120
+     }
+    ],
+    "credit": "Oren Rozen, CC BY-SA 4.0"
+   },
+   {
+    "at": "L12:they#2",
+    "kind": "band",
+    "bg": "orange",
+    "titles": [
+     {
+      "title": "The *band*",
+      "he": "התזמורת",
+      "size": 130
+     },
+     {
+      "at": "L13",
+      "title": "*4,000* musicians",
+      "he": "4,000 נגנים",
+      "size": 108
+     }
+    ],
+    "src": "1 Chronicles 23:5"
+   },
+   {
+    "at": "L14",
+    "kind": "photo",
+    "photo": "photos/wfs_wall.jpg",
+    "fx": 0.4,
+    "title": "But the *name?*",
+    "he": "אבל השם?",
+    "size": 112,
+    "credit": "Sheepdog85, CC BY-SA 3.0 de"
+   },
+   {
+    "at": "L15",
+    "kind": "people",
+    "bg": "green",
+    "a1": "L15:Jews",
+    "title": "*1 in 85*",
+    "he": "אחד מכל 85",
+    "size": 150,
+    "src": "Israel Central Bureau of Statistics, 2017 data"
+   },
+   {
+    "at": "L16",
+    "kind": "ranks",
+    "bg": "blue",
+    "a1": "L16:second",
+    "a2": "L17",
+    "titles": [
+     {
+      "title": "Called to the Torah",
+      "he": "עולים לתורה",
+      "size": 88
+     },
+     {
+      "at": "L17",
+      "title": "Who goes *first?*",
+      "he": "מי ראשון?",
+      "size": 108
+     }
+    ]
+   },
+   {
+    "at": "L18",
+    "kind": "cta",
+    "bg": "purple",
+    "word": "COHEN",
+    "title": "Who goes *first?*",
+    "he": "מי ראשון?",
+    "size": 108
+   },
+   {
+    "at": "L19",
+    "kind": "photo",
+    "bright": true,
+    "photo": "photos/htj_jeans2.jpg",
+    "fx": 0.5,
+    "fy": 0.2,
+    "z0": 1.2,
+    "z1": 1.1
+   }
+  ],
+  "tail": 0.5,
+  "hook_y": 800
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/htj_jeans2.jpg",
+  "focus": [
+   0.5,
+   0.15
+  ],
+  "line1": "Is this name",
+  "line2": "3,000 YEARS OLD?",
+  "sub": "JACOB, LEVI AND A PAIR OF PANTS"
+ },
+ "subs_replace": {
+  "twelve sons": "12 sons",
+  "eighteen seventy-three": "1873",
+  "forty-eight": "48",
+  "Four thousand": "4,000",
+  "One in eighty-five": "1 in 85",
+  "two hundred and fifteen": "215",
+  "thirty percent": "30%",
+  "three thousand two hundred": "3,200",
+  "two thousand six hundred": "2,600",
+  "three thousand": "3,000"
+ }
+}

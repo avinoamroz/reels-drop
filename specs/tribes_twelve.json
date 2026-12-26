@@ -1,0 +1,668 @@
+{
+ "id": "tribes_twelve",
+ "template": "tribes",
+ "account": "noamroz__",
+ "hook": "*12 tribes.*|What's there *today?*",
+ "voice": {
+  "file": "voice/tribes_twelve_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.1,
+  "gap": 0.13,
+  "maxpause": 0.2
+ },
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 11
+ },
+ "lines": [
+  {
+   "say": "Twelve tribes. What's there today?"
+  },
+  {
+   "say": "Live in Tel Aviv?",
+   "sub_he": "גרים בתל אביב?"
+  },
+  {
+   "say": "You're in the tribe of Dan.",
+   "sub_he": "אתם בשבט דן."
+  },
+  {
+   "say": "Israelis still call the area Gush Dan.",
+   "sub_he": "הישראלים עדיין קוראים לאזור|גוש דן."
+  },
+  {
+   "say": "Jerusalem? That's Benjamin.",
+   "sub_he": "ירושלים?|זה בנימין."
+  },
+  {
+   "say": "Beersheba is Simeon.",
+   "sub_he": "באר שבע היא שמעון."
+  },
+  {
+   "say": "Hebron and Bethlehem? Judah.",
+   "sub_he": "חברון ובית לחם? יהודה."
+  },
+  {
+   "say": "But the tribes didn't stop at the Jordan River.",
+   "sub_he": "אבל השבטים לא עצרו בנהר הירדן."
+  },
+  {
+   "say": "Reuben and Gad settled across it, in today's Jordan.",
+   "sub_he": "ראובן וגד התיישבו מעבר לו,|בירדן של היום."
+  },
+  {
+   "say": "And half of Manasseh got the Golan.",
+   "sub_he": "וחצי משבט מנשה קיבל את הגולן."
+  },
+  {
+   "say": "The other half? Here, in Samaria, next to Ephraim.",
+   "sub_he": "והחצי השני?|כאן, בשומרון, ליד אפרים."
+  },
+  {
+   "say": "Up north, Issachar got the Jezreel Valley.",
+   "sub_he": "בצפון, יששכר קיבל את עמק יזרעאל."
+  },
+  {
+   "say": "Zebulun, the hills around Nazareth.",
+   "sub_he": "זבולון: ההרים סביב נצרת."
+  },
+  {
+   "say": "Asher, the coast near Acre.",
+   "sub_he": "אשר: החוף ליד עכו."
+  },
+  {
+   "say": "And Naphtali, the Sea of Galilee.",
+   "sub_he": "ונפתלי: הכינרת."
+  },
+  {
+   "say": "Now count again.",
+   "sub_he": "עכשיו תספרו שוב."
+  },
+  {
+   "say": "Jacob had twelve sons, but two names are missing.",
+   "sub_he": "ליעקב היו 12 בנים,|אבל שני שמות חסרים."
+  },
+  {
+   "say": "Joseph is here, through his two sons, Ephraim and Manasseh.",
+   "sub_he": "יוסף כאן, דרך שני בניו,|אפרים ומנשה."
+  },
+  {
+   "say": "But one tribe got no land at all.",
+   "sub_he": "אבל שבט אחד לא קיבל אדמה בכלל."
+  },
+  {
+   "say": "Levi.",
+   "sub_he": "לוי."
+  },
+  {
+   "say": "So where did they live?",
+   "sub_he": "אז איפה הם גרו?"
+  },
+  {
+   "say": "Comment Levi, and I'll send you the story.",
+   "sub_he": "כתבו LEVI בתגובות|ואשלח לכם את הסיפור."
+  },
+  {
+   "say": "One small land.",
+   "sub_he": "ארץ אחת קטנה."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Joshua 13 to 19",
+   "year": "Bible",
+   "at": "END-0.01"
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "at": 0,
+    "kind": "map",
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "all": true,
+    "modern": false,
+    "wave": true
+   },
+   {
+    "at": "L1",
+    "kind": "photo",
+    "photo": "photos/cs_tlv3.jpg",
+    "fx": 0.62,
+    "title": "TEL AVIV",
+    "he": "תל אביב",
+    "credit": "Suicasmo, CC BY-SA 4.0"
+   },
+   {
+    "at": "L2",
+    "kind": "map",
+    "reset": true,
+    "cut": true,
+    "cam": [
+     34.98,
+     32.02,
+     560
+    ],
+    "lit": [
+     [
+      "DAN",
+      "L2:tribe"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 34.78,
+      "lat": 32.08,
+      "text": "Tel Aviv",
+      "at": "L2",
+      "dx": 60
+     }
+    ],
+    "title": "DAN",
+    "he": "שבט דן",
+    "col": "#7CCBFF",
+    "counter": true,
+    "src": "Joshua 19:40 to 46, approximate borders"
+   },
+   {
+    "at": "L4",
+    "kind": "photo",
+    "photo": "photos/as_jlm.jpg",
+    "title": "JERUSALEM",
+    "he": "ירושלים",
+    "credit": "Pudelek, CC BY-SA 4.0"
+   },
+   {
+    "at": "L4:That's",
+    "kind": "map",
+    "cam": [
+     35.2,
+     31.86,
+     640
+    ],
+    "lit": [
+     [
+      "BENJAMIN",
+      "L4:Benjamin"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.235,
+      "lat": 31.777,
+      "text": "Jerusalem",
+      "at": "L4:That's",
+      "dy": 74
+     }
+    ],
+    "title": "BENJAMIN",
+    "he": "שבט בנימין",
+    "col": "#FF9A9E",
+    "counter": true,
+    "src": "Joshua 18:11 to 28, approximate borders"
+   },
+   {
+    "at": "L5",
+    "kind": "map",
+    "cam": [
+     34.9,
+     31.35,
+     520
+    ],
+    "lit": [
+     [
+      "SIMEON",
+      "L5:Simeon"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 34.79,
+      "lat": 31.25,
+      "text": "Beersheba",
+      "at": "L5"
+     }
+    ],
+    "title": "SIMEON",
+    "he": "שבט שמעון",
+    "col": "#D9A2FF",
+    "counter": true,
+    "src": "Joshua 19:1 to 9, approximate borders"
+   },
+   {
+    "at": "L6",
+    "kind": "map",
+    "cam": [
+     35.05,
+     31.5,
+     520
+    ],
+    "lit": [
+     [
+      "JUDAH",
+      "L6:Judah"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.1,
+      "lat": 31.53,
+      "text": "Hebron",
+      "at": "L6",
+      "dy": 74
+     },
+     {
+      "lon": 35.2,
+      "lat": 31.705,
+      "text": "Bethlehem",
+      "at": "L6:Bethlehem",
+      "dx": 20
+     }
+    ],
+    "title": "JUDAH",
+    "he": "שבט יהודה",
+    "col": "#FFD45C",
+    "counter": true,
+    "src": "Joshua 15, approximate borders"
+   },
+   {
+    "at": "L7",
+    "kind": "map",
+    "cam": [
+     35.6,
+     31.9,
+     430
+    ],
+    "lit": [],
+    "title": "The Jordan River",
+    "he": "נהר הירדן",
+    "size": 100,
+    "counter": true
+   },
+   {
+    "at": "L8",
+    "kind": "map",
+    "cam": [
+     35.75,
+     31.9,
+     430
+    ],
+    "lit": [
+     [
+      "REUBEN",
+      "L8"
+     ],
+     [
+      "GAD",
+      "L8:Gad"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.79,
+      "lat": 31.72,
+      "text": "Reuben",
+      "at": "L8",
+      "dx": 70,
+      "dy": 0
+     },
+     {
+      "lon": 35.8,
+      "lat": 32.12,
+      "text": "Gad",
+      "at": "L8:Gad",
+      "dx": 0
+     }
+    ],
+    "title": "REUBEN + GAD",
+    "he": "ראובן וגד",
+    "col": "#9DB8FF",
+    "size": 100,
+    "counter": true,
+    "src": "Joshua 13:15 to 28, approximate borders"
+   },
+   {
+    "at": "L9",
+    "kind": "photo",
+    "photo": "photos/gl_gamla.jpg",
+    "fx": 0.45,
+    "title": "THE GOLAN",
+    "he": "הגולן",
+    "credit": "Davidbena, CC BY-SA 4.0"
+   },
+   {
+    "at": "L9:Manasseh",
+    "kind": "map",
+    "cam": [
+     35.75,
+     32.65,
+     430
+    ],
+    "lit": [
+     [
+      "MANASSEH_E",
+      "L9:Manasseh"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.8,
+      "lat": 32.95,
+      "text": "The Golan",
+      "at": "L9:Golan"
+     }
+    ],
+    "title": "MANASSEH",
+    "he": "חצי שבט מנשה",
+    "col": "#FFB27D",
+    "counter": true,
+    "src": "Joshua 13:29 to 31, approximate borders"
+   },
+   {
+    "at": "L10:Here",
+    "kind": "map",
+    "cam": [
+     35.2,
+     32.2,
+     470
+    ],
+    "lit": [
+     [
+      "MANASSEH_W",
+      "L10:Here"
+     ],
+     [
+      "EPHRAIM",
+      "L10:Ephraim"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.28,
+      "lat": 32.33,
+      "text": "Samaria",
+      "at": "L10:Samaria"
+     }
+    ],
+    "titles": [
+     {
+      "title": "MANASSEH",
+      "he": "חצי שבט מנשה",
+      "col": "#FFB27D"
+     },
+     {
+      "at": "L10:next",
+      "title": "EPHRAIM",
+      "he": "שבט אפרים",
+      "col": "#86E8AE"
+     }
+    ],
+    "counter": true,
+    "src": "Joshua 16 and 17, approximate borders"
+   },
+   {
+    "at": "L11",
+    "kind": "photo",
+    "photo": "photos/am_jezreel.jpg",
+    "title": "JEZREEL VALLEY",
+    "he": "עמק יזרעאל",
+    "size": 88,
+    "credit": "Joe Freeman, CC BY-SA 2.5"
+   },
+   {
+    "at": "L11:got",
+    "kind": "map",
+    "cam": [
+     35.35,
+     32.62,
+     680
+    ],
+    "lit": [
+     [
+      "ISSACHAR",
+      "L11:got"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.33,
+      "lat": 32.58,
+      "text": "Jezreel Valley",
+      "at": "L11:got",
+      "dy": 74
+     }
+    ],
+    "title": "ISSACHAR",
+    "he": "שבט יששכר",
+    "col": "#BDB3FF",
+    "counter": true,
+    "src": "Joshua 19:17 to 23, approximate borders"
+   },
+   {
+    "at": "L12",
+    "kind": "map",
+    "cam": [
+     35.3,
+     32.72,
+     700
+    ],
+    "lit": [
+     [
+      "ZEBULUN",
+      "L12"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.3,
+      "lat": 32.7,
+      "text": "Nazareth",
+      "at": "L12"
+     }
+    ],
+    "title": "ZEBULUN",
+    "he": "שבט זבולון",
+    "col": "#FF9BD2",
+    "counter": true,
+    "src": "Joshua 19:10 to 16, approximate borders"
+   },
+   {
+    "at": "L13",
+    "kind": "map",
+    "cam": [
+     35.2,
+     32.92,
+     620
+    ],
+    "lit": [
+     [
+      "ASHER",
+      "L13"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.08,
+      "lat": 32.93,
+      "text": "Acre",
+      "at": "L13:coast",
+      "dx": -70
+     }
+    ],
+    "title": "ASHER",
+    "he": "שבט אשר",
+    "col": "#C6F59A",
+    "counter": true,
+    "src": "Joshua 19:24 to 31, approximate borders"
+   },
+   {
+    "at": "L14",
+    "kind": "map",
+    "cam": [
+     35.35,
+     32.92,
+     620
+    ],
+    "lit": [
+     [
+      "NAPHTALI",
+      "L14:Naphtali"
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 35.585,
+      "lat": 32.8,
+      "text": "Sea of Galilee",
+      "at": "L14:Sea",
+      "dy": 80
+     }
+    ],
+    "title": "NAPHTALI",
+    "he": "שבט נפתלי",
+    "col": "#7FF0DF",
+    "counter": true,
+    "src": "Joshua 19:32 to 39, approximate borders"
+   },
+   {
+    "at": "L15",
+    "kind": "map",
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "names": true,
+    "title": "Count *again*",
+    "he": "ספרו שוב",
+    "size": 112,
+    "src": "Joshua 13 to 19, approximate borders"
+   },
+   {
+    "at": "L16",
+    "kind": "tree",
+    "bg": "purple",
+    "father": "Jacob",
+    "sons": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "on": [
+     2,
+     10
+    ],
+    "a1": "L16:two",
+    "title": "12 sons",
+    "he": "12 בנים",
+    "src": "Genesis 35:22 to 26"
+   },
+   {
+    "at": "L17",
+    "kind": "tree",
+    "bg": "teal",
+    "father": "Joseph",
+    "sons": [
+     "Ephraim",
+     "Manasseh"
+    ],
+    "on": [
+     0,
+     1
+    ],
+    "a1": "L17:two",
+    "title": "JOSEPH",
+    "he": "יוסף",
+    "src": "Genesis 48:5"
+   },
+   {
+    "at": "L18",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "names": true,
+    "title": "No land at all?",
+    "he": "בלי אדמה בכלל?",
+    "size": 104,
+    "src": "Joshua 13:33"
+   },
+   {
+    "at": "L19",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     302
+    ],
+    "zero": true,
+    "a1": "L19",
+    "title": "LEVI",
+    "he": "שבט לוי",
+    "col": "#FFCD50",
+    "size": 150,
+    "src": "Joshua 13:33"
+   },
+   {
+    "at": "L21",
+    "kind": "cta",
+    "bg": "blue",
+    "word": "LEVI",
+    "title": "Where did they live?",
+    "he": "איפה הם גרו?",
+    "size": 88
+   },
+   {
+    "at": "L22",
+    "kind": "map",
+    "cut": true,
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "modern": false,
+    "wave": true
+   }
+  ],
+  "tail": 0.45,
+  "hook_y": 640
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/as_jlm.jpg",
+  "line1": "Which tribe",
+  "line2": "LIVED HERE?",
+  "sub": "12 TRIBES, ONE MAP"
+ },
+ "subs_replace": {
+  "twelve sons": "12 sons",
+  "eighteen seventy-three": "1873",
+  "forty-eight": "48",
+  "Four thousand": "4,000",
+  "One in eighty-five": "1 in 85",
+  "two hundred and fifteen": "215",
+  "thirty percent": "30%",
+  "three thousand two hundred": "3,200",
+  "two thousand six hundred": "2,600",
+  "three thousand": "3,000"
+ }
+}

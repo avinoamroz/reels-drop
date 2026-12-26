@@ -1,0 +1,351 @@
+{
+ "id": "tribes_cohen",
+ "template": "tribes",
+ "account": "noamroz__",
+ "hook": "*Cohen.* A name?|Or a *job?*",
+ "voice": {
+  "file": "voice/tribes_cohen_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.1,
+  "gap": 0.13,
+  "maxpause": 0.2
+ },
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 11
+ },
+ "lines": [
+  {
+   "say": "Cohen. Is it a name? Or a job?"
+  },
+  {
+   "say": "In Hebrew, Kohen means priest.",
+   "sub_he": "בעברית, כהן זה תפקיד."
+  },
+  {
+   "say": "The first one was Aaron, the brother of Moses.",
+   "sub_he": "הראשון היה אהרן,|אחיו של משה."
+  },
+  {
+   "say": "So it's not a tribe. It's one family, inside the tribe of Levi.",
+   "sub_he": "אז זה לא שבט.|זו משפחה אחת, בתוך שבט לוי."
+  },
+  {
+   "say": "And the job goes from father to son.",
+   "sub_he": "והתפקיד עובר מאב לבן."
+  },
+  {
+   "say": "For three thousand years? Can you even check that?",
+   "sub_he": "במשך 3,000 שנה?|אפשר בכלל לבדוק את זה?"
+  },
+  {
+   "say": "Scientists did.",
+   "sub_he": "מדענים בדקו."
+  },
+  {
+   "say": "They tested the DNA of two hundred and fifteen Jewish priests.",
+   "sub_he": "הם בדקו DNA|של 215 כוהנים."
+  },
+  {
+   "say": "Almost thirty percent share one male line.",
+   "sub_he": "כמעט 30%|חולקים שושלת גברית אחת."
+  },
+  {
+   "say": "It likely goes back to one man, about three thousand two hundred years ago, in the Near East.",
+   "sub_he": "היא כנראה מובילה לאדם אחד,|לפני כ-3,200 שנה,|במזרח הקרוב."
+  },
+  {
+   "say": "The rest come from other lines.",
+   "sub_he": "השאר מגיעים משושלות אחרות."
+  },
+  {
+   "say": "But here's what they all share. A blessing.",
+   "sub_he": "אבל דבר אחד משותף לכולם.|ברכה."
+  },
+  {
+   "say": "These words were found in Jerusalem, on silver, about two thousand six hundred years old.",
+   "sub_he": "המילים האלה נמצאו בירושלים,|על כסף, בנות כ-2,600 שנה."
+  },
+  {
+   "say": "Priests still say them today, with their hands like this.",
+   "sub_he": "כוהנים אומרים אותן גם היום,|עם הידיים ככה."
+  },
+  {
+   "say": "Seen it before?",
+   "sub_he": "ראיתם את זה פעם?"
+  },
+  {
+   "say": "Leonard Nimoy saw it as a boy, in a synagogue in Boston.",
+   "sub_he": "לאונרד נימוי ראה את זה כילד,|בבית כנסת בבוסטון."
+  },
+  {
+   "say": "And he gave it to Spock.",
+   "sub_he": "ונתן את זה לספוק."
+  },
+  {
+   "say": "But Jews aren't named after the priests.",
+   "sub_he": "אבל היהודים לא נקראים|על שם הכוהנים."
+  },
+  {
+   "say": "They're named after another tribe.",
+   "sub_he": "הם נקראים על שם שבט אחר."
+  },
+  {
+   "say": "Comment Judah, and I'll send you the story.",
+   "sub_he": "כתבו JUDAH בתגובות|ואשלח לכם את הסיפור."
+  },
+  {
+   "say": "So, your friend Cohen.",
+   "sub_he": "אז, החבר שלכם כהן."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hammer et al., Human Genetics",
+   "year": "2009",
+   "at": "END-0.01"
+  }
+ ],
+ "data": {
+  "scenes": [
+   {
+    "at": 0,
+    "kind": "badge",
+    "bg": "blue",
+    "name": "Cohen",
+    "y": 985
+   },
+   {
+    "at": "L1",
+    "kind": "badge",
+    "bg": "blue",
+    "name": "",
+    "name_he": "כהן",
+    "name2": "= priest",
+    "a1": "L1:Kohen",
+    "a2": "L1:priest",
+    "top": "In Hebrew",
+    "title": "*Kohen*",
+    "size": 140,
+    "y": 900
+   },
+   {
+    "at": "L2",
+    "kind": "tree",
+    "bg": "teal",
+    "father": "Levi's family",
+    "sons": [
+     "Moses",
+     "Aaron"
+    ],
+    "on": [
+     1
+    ],
+    "a1": "L2:Aaron",
+    "title": "The first Kohen",
+    "he": "הכהן הראשון",
+    "size": 100,
+    "src": "Exodus 28:1"
+   },
+   {
+    "at": "L3",
+    "kind": "nested",
+    "bg": "purple",
+    "a1": "L3:one",
+    "title": "Not a tribe",
+    "he": "לא שבט",
+    "size": 120
+   },
+   {
+    "at": "L4",
+    "kind": "chain",
+    "bg": "orange",
+    "title": "Father to son",
+    "he": "מאב לבן",
+    "size": 112
+   },
+   {
+    "at": "L5",
+    "kind": "dna",
+    "bg": "night",
+    "titles": [
+     {
+      "title": "*3,000* years?",
+      "he": "3,000 שנה?",
+      "size": 118
+     },
+     {
+      "at": "L6",
+      "title": "Scientists did",
+      "he": "מדענים בדקו",
+      "size": 112
+     }
+    ]
+   },
+   {
+    "at": "L7",
+    "kind": "dots",
+    "bg": "green",
+    "a1": "L8:thirty",
+    "a2": "L9:back",
+    "a3": "L10",
+    "titles": [
+     {
+      "title": "*215* priests",
+      "he": "215 כוהנים",
+      "size": 120
+     },
+     {
+      "at": "L8",
+      "title": "Almost *30%*",
+      "he": "כמעט 30%",
+      "size": 126
+     },
+     {
+      "at": "L9:one",
+      "title": "One man?",
+      "he": "אדם אחד?",
+      "size": 126
+     },
+     {
+      "at": "L9:three",
+      "title": "*3,200* years ago",
+      "he": "לפני כ-3,200 שנה",
+      "size": 104
+     },
+     {
+      "at": "L10",
+      "title": "Other lines too",
+      "he": "גם שושלות אחרות",
+      "size": 104
+     }
+    ],
+    "src": "Hammer et al., Human Genetics, 2009"
+   },
+   {
+    "at": "L11",
+    "kind": "photo",
+    "photo": "photos/wfs_wall.jpg",
+    "fx": 0.4,
+    "titles": [
+     {
+      "title": "All of them?",
+      "he": "כולם?",
+      "size": 112
+     },
+     {
+      "at": "L11:blessing",
+      "title": "A *blessing*",
+      "he": "ברכה",
+      "size": 124
+     }
+    ],
+    "credit": "Sheepdog85, CC BY-SA 3.0 de"
+   },
+   {
+    "at": "L12",
+    "kind": "card",
+    "bg": "red",
+    "photo": "photos/trb_ketef.jpg",
+    "title": "*2,600* years old",
+    "he": "בת 2,600 שנה",
+    "size": 104,
+    "src": "Ketef Hinnom. Image: Tamar Hayardeni"
+   },
+   {
+    "at": "L13",
+    "kind": "hands",
+    "bg": "gold",
+    "titles": [
+     {
+      "title": "Like *this*",
+      "he": "ככה",
+      "size": 124
+     },
+     {
+      "at": "L14",
+      "title": "Seen it before?",
+      "he": "ראיתם פעם?",
+      "size": 100
+     }
+    ],
+    "src": "Numbers 6:24 to 26"
+   },
+   {
+    "at": "L15",
+    "kind": "stars",
+    "bg": "night",
+    "titles": [
+     {
+      "title": "Leonard Nimoy",
+      "he": "לאונרד נימוי",
+      "size": 108
+     },
+     {
+      "at": "L16",
+      "title": "*Spock*",
+      "he": "ספוק",
+      "size": 150
+     }
+    ],
+    "src": "Leonard Nimoy interview, StarTrek.com"
+   },
+   {
+    "at": "L17",
+    "kind": "map",
+    "cam": [
+     35.25,
+     32.1,
+     300
+    ],
+    "all": true,
+    "title": "Another *tribe?*",
+    "he": "שבט אחר?",
+    "size": 112,
+    "src": "Joshua 13 to 19, approximate borders"
+   },
+   {
+    "at": "L19",
+    "kind": "cta",
+    "bg": "red",
+    "word": "JUDAH",
+    "title": "Which tribe?",
+    "he": "איזה שבט?",
+    "size": 112
+   },
+   {
+    "at": "L20",
+    "kind": "badge",
+    "bg": "blue",
+    "name": "Cohen",
+    "y": 985
+   }
+  ],
+  "tail": 0.45,
+  "hook_y": 440
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/n8_han_model.jpg",
+  "focus": [
+   0.45,
+   0.5
+  ],
+  "line1": "Your friend Cohen",
+  "line2": "IS A PRIEST?",
+  "sub": "ONE NAME, 3,200 YEARS OF DNA"
+ },
+ "subs_replace": {
+  "twelve sons": "12 sons",
+  "eighteen seventy-three": "1873",
+  "forty-eight": "48",
+  "Four thousand": "4,000",
+  "One in eighty-five": "1 in 85",
+  "two hundred and fifteen": "215",
+  "thirty percent": "30%",
+  "three thousand two hundred": "3,200",
+  "two thousand six hundred": "2,600",
+  "three thousand": "3,000"
+ }
+}
