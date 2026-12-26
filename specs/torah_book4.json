@@ -1,0 +1,532 @@
+{
+ "id": "torah_book4",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "An *11 day* walk.|40 years.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/torah_book4_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.14,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Comment five": "Comment 5",
+  "Part five": "Part 5",
+  "six hundred and three thousand": "603,550",
+  "five hundred and fifty men": "men",
+  "Twelve spies": "12 spies"
+ },
+ "lines": [
+  {
+   "say": "An eleven day walk. Forty years.",
+   "gap": 0.15
+  },
+  {
+   "say": "It opens with a count: six hundred and three thousand, five hundred and fifty men of fighting age.",
+   "sub_he": "הספר נפתח בספירה:|603,550 גברים בגיל צבא."
+  },
+  {
+   "say": "They leave Sinai, and reach Kadesh Barnea, the edge of the land.",
+   "sub_he": "הם יוצאים מסיני ומגיעים|לקדש ברנע, על סף הארץ."
+  },
+  {
+   "say": "Twelve spies. Forty days. One cluster of grapes, so big that two men carry it.",
+   "sub_he": "12 מרגלים. 40 יום.|אשכול ענבים אחד, כל כך גדול|ששניים סוחבים אותו."
+  },
+  {
+   "say": "Ten say: we looked like grasshoppers. Two say: we can do it.",
+   "sub_he": "עשרה אומרים: היינו כחגבים.|שניים אומרים: אנחנו יכולים."
+  },
+  {
+   "say": "The people believe the ten. The price: a year for every day. Forty years.",
+   "sub_he": "העם מאמין לעשרה.|המחיר: שנה על כל יום. ארבעים שנה."
+  },
+  {
+   "say": "Moses hits a rock for water, and loses his ticket in.",
+   "sub_he": "משה מכה בסלע כדי להוציא מים,|ומאבד את הכרטיס שלו לארץ."
+  },
+  {
+   "say": "Edom says: you're not passing. So they go all the way around.",
+   "sub_he": "אדום אומרת: לא תעברו.|אז הם מקיפים את כולה."
+  },
+  {
+   "say": "A king hires a prophet to curse them. On the way, his donkey talks back.",
+   "sub_he": "מלך שוכר נביא שיקלל אותם.|בדרך, האתון שלו עונה לו."
+  },
+  {
+   "say": "Out comes a blessing: how beautiful are your tents, Jacob.",
+   "sub_he": "ויוצאת ברכה:|מה טובו אוהליך יעקב."
+  },
+  {
+   "say": "Forty years later, they stand across from Jericho.",
+   "sub_he": "אחרי ארבעים שנה|הם עומדים מול יריחו."
+  },
+  {
+   "say": "Does Moses get in? Comment five for Part five: Deuteronomy.",
+   "screen": "Does Moses get in? *Comment 5* for *Part 5*",
+   "screen_he": "משה ייכנס? כתבו 5 לחלק 5: דברים"
+  },
+  {
+   "say": "So how long is the road from Sinai?",
+   "sub_he": "אז כמה ארוכה הדרך מסיני?",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   34.4,
+   30.2,
+   62
+  ],
+  "hook_y": 800,
+  "progress": {
+   "word": "BOOK",
+   "part": 4,
+   "of": 5,
+   "he": "ספר 4 מתוך 5",
+   "lit": 3,
+   "lit_only": true,
+   "xs": [
+    80,
+    240,
+    390,
+    520,
+    880
+   ],
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "EXODUS",
+     "שמות"
+    ],
+    [
+     "LEVITICUS",
+     "ויקרא"
+    ],
+    [
+     "NUMBERS",
+     "במדבר"
+    ],
+    [
+     "DEUTERONOMY",
+     "דברים"
+    ]
+   ],
+   "show": [
+    [
+     0,
+     "L1-0.2"
+    ],
+    [
+     "L11",
+     "L11e+0.3"
+    ]
+   ],
+   "next_at": "L11:comment"
+  },
+  "note": {
+   "text": "Traditional dates",
+   "he": null,
+   "at": "L1:count",
+   "until": "L11"
+  },
+  "books": [
+   {
+    "at": "L1",
+    "en": "NUMBERS",
+    "he": "במדבר"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:count",
+    "year": -1311,
+    "he": "שנת ב'תמ\"ט",
+    "label": "c. 1311 BCE"
+   },
+   {
+    "at": "L5:forty",
+    "year": -1272,
+    "he": "שנת ב'תפ\"ח",
+    "label": "c. 1272 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:count",
+    "fly": "L1",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.9,
+     100
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "👥",
+    "ref": "Numbers 1:46",
+    "ref_he": "במדבר א, מו",
+    "nopath": true
+   },
+   {
+    "at": "L2:kadesh",
+    "fly": "L2",
+    "lon": 34.42,
+    "lat": 30.65,
+    "cam": [
+     34.4,
+     29.9,
+     92
+    ],
+    "place": "KADESH BARNEA",
+    "icon": "🚶",
+    "ref": "Numbers 10:11, 13:26",
+    "ref_he": "במדבר י, יא",
+    "via": [
+     [
+      34.35,
+      28.95
+     ],
+     [
+      34.6,
+      29.5
+     ],
+     [
+      34.5,
+      30.1
+     ]
+    ],
+    "from": [
+     33.97,
+     28.54
+    ]
+   },
+   {
+    "at": "L3:forty",
+    "fly": "L3",
+    "lon": 35.09,
+    "lat": 31.56,
+    "cam": [
+     34.9,
+     31.3,
+     100
+    ],
+    "place": "VALLEY OF ESHKOL|near Hebron",
+    "icon": "🍇",
+    "ref": "Numbers 13:23 to 25",
+    "ref_he": "במדבר יג, כג",
+    "via": [
+     [
+      34.8,
+      31.0
+     ]
+    ],
+    "from": [
+     34.42,
+     30.65
+    ]
+   },
+   {
+    "at": "L4:ten",
+    "fly": "L3e",
+    "lon": 34.42,
+    "lat": 30.65,
+    "cam": [
+     34.5,
+     30.7,
+     108
+    ],
+    "place": "KADESH BARNEA",
+    "icon": "🦗",
+    "ref": "Numbers 13:30 to 33",
+    "ref_he": "במדבר יג, לג",
+    "nopath": true
+   },
+   {
+    "at": "L5:year",
+    "fly": "L5",
+    "lon": 34.42,
+    "lat": 30.65,
+    "cam": [
+     34.0,
+     29.95,
+     122
+    ],
+    "place": "THE DESERT|40 years",
+    "icon": "⏳",
+    "ref": "Numbers 14:34",
+    "ref_he": "במדבר יד, לד",
+    "branches": [
+     [
+      [
+       34.42,
+       30.65
+      ],
+      [
+       34.0,
+       30.2
+      ],
+      [
+       33.6,
+       30.4
+      ],
+      [
+       33.3,
+       30.0
+      ],
+      [
+       33.8,
+       29.7
+      ],
+      [
+       34.3,
+       29.9
+      ],
+      [
+       34.5,
+       29.4
+      ],
+      [
+       34.1,
+       29.1
+      ],
+      [
+       33.7,
+       29.4
+      ],
+      [
+       34.0,
+       29.9
+      ],
+      [
+       34.6,
+       30.2
+      ],
+      [
+       34.42,
+       30.65
+      ]
+     ]
+    ],
+    "branch_until": "L6e",
+    "nopath": true
+   },
+   {
+    "at": "L6:moses+0.1",
+    "fly": "L5e",
+    "lon": 34.42,
+    "lat": 30.65,
+    "cam": [
+     34.4,
+     30.5,
+     120
+    ],
+    "place": "KADESH",
+    "icon": "💧",
+    "ref": "Numbers 20:11, 20:12",
+    "ref_he": "במדבר כ, יא",
+    "nopath": true
+   },
+   {
+    "at": "L7:around",
+    "fly": "L7:so",
+    "lon": 35.8,
+    "lat": 31.3,
+    "cam": [
+     35.4,
+     30.5,
+     96
+    ],
+    "place": "AROUND EDOM|today Jordan",
+    "icon": "⛔",
+    "ref": "Numbers 20:18, 21:4",
+    "ref_he": "במדבר כ, יח",
+    "via": [
+     [
+      35.0,
+      30.25
+     ],
+     [
+      35.0,
+      29.6
+     ],
+     [
+      35.6,
+      29.75
+     ],
+     [
+      36.1,
+      30.3
+     ],
+     [
+      36.15,
+      30.9
+     ]
+    ],
+    "from": [
+     34.42,
+     30.65
+    ]
+   },
+   {
+    "at": "L8:king",
+    "fly": "L7e",
+    "lon": 35.75,
+    "lat": 31.75,
+    "cam": [
+     35.7,
+     31.6,
+     122
+    ],
+    "place": "MOAB|today Jordan",
+    "icon": "👑",
+    "ref": "Numbers 22",
+    "ref_he": "במדבר כב",
+    "via": [],
+    "from": [
+     35.8,
+     31.3
+    ]
+   },
+   {
+    "at": "L9:how-0.1",
+    "fly": "L8e",
+    "lon": 35.7,
+    "lat": 31.8,
+    "cam": [
+     35.6,
+     31.75,
+     140
+    ],
+    "place": "MOAB|today Jordan",
+    "icon": "⛺",
+    "ref": "Numbers 24:5",
+    "ref_he": "במדבר כד, ה",
+    "nopath": true
+   },
+   {
+    "at": "L10:they",
+    "fly": "L9e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.5,
+     31.8,
+     158
+    ],
+    "place": "PLAINS OF MOAB|across from Jericho",
+    "icon": "👀",
+    "ref": "Numbers 22:1",
+    "ref_he": "במדבר כב, א",
+    "nopath": true
+   }
+  ],
+  "photos": [
+   {
+    "at": "L3:cluster",
+    "until": "L3e+0.1",
+    "src": "templates/photos/torah_book4/grapes.jpg",
+    "label": "The spies return, by Gustave Doré",
+    "he": "המרגלים חוזרים, גוסטב דורה",
+    "credit": "Gustave Doré, public domain, Wikimedia",
+    "focus": [
+     0.42,
+     0.5
+    ]
+   },
+   {
+    "at": "L5:forty+0.9",
+    "until": "L5e+0.1",
+    "src": "templates/photos/torah_book4/zin.jpg",
+    "label": "The Negev desert, Israel",
+    "he": "מדבר הנגב",
+    "credit": "Godot13, CC BY-SA 4.0, Wikimedia"
+   },
+   {
+    "at": "L7:edom",
+    "until": "L7:so",
+    "src": "templates/photos/torah_book4/petra.jpg",
+    "label": "Petra, in the land of Edom",
+    "he": "פטרה, בארץ אדום",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia"
+   },
+   {
+    "at": "L8:donkey-0.3",
+    "until": "L8e+0.1",
+    "src": "templates/photos/torah_book4/balaam.jpg",
+    "label": "Balaam's donkey, by Rembrandt, 1626",
+    "he": "האתון של בלעם, רמברנדט, 1626",
+    "credit": "Rembrandt, public domain, Wikimedia",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "at": "L10:across",
+    "until": "L10e+0.1",
+    "src": "templates/photos/torah_book4/jericho.jpg",
+    "label": "The ancient tower of Jericho",
+    "he": "המגדל העתיק ביריחו",
+    "credit": "Reinhard Dietrich, public domain, Wikimedia"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11",
+    "cam": [
+     34.4,
+     30.2,
+     62
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L11e",
+   "L12+0.6"
+  ]
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/torah_book4/zin.jpg",
+  "line1": "An 11 day walk",
+  "line2": "40 YEARS",
+  "sub": "BOOK 4 OF 5"
+ },
+ "sources": [
+  {
+   "label": "Numbers, Hebrew Bible",
+   "year": "chapters 1 to 36"
+  },
+  {
+   "label": "Deuteronomy 1:2, 1:3",
+   "year": "11 days, 40 years"
+  },
+  {
+   "label": "Seder Olam, traditional chronology",
+   "year": "2nd century CE"
+  }
+ ],
+ "caption_en": "Eleven days from Mount Sinai to the edge of the land. It took them forty years.\n\nAll of Numbers on one map: 12 spies, one giant cluster of grapes, a donkey that talks back, and the long way around.\n\nThey finally stand across from Jericho. Does Moses get in?\n\nComment 5 for Part 5 of the Torah\n\nBook 4 of 5.",
+ "caption_he": "הליכה של 11 יום לקחה להם 40 שנה. כל ספר במדבר על מפה אחת: 12 מרגלים, אשכול אחד ענק, אתון שמדברת, והדרך הארוכה מסביב.\nעכשיו הם עומדים מול יריחו. משה ייכנס?\nכתבו 5 בתגובות ונשלח לכם את חלק 5: דברים.\n\nThe desert route is an illustration: most of the camps in the Bible have no agreed place. Mount Sinai is shown at its traditional site.\n\nDates: traditional Jewish chronology.\nPhotos: Spies: Gustave Doré, public domain; Negev: Godot13, CC BY-SA 4.0; Petra: Vyacheslav Argenberg, CC BY 4.0; Balaam: Rembrandt, public domain; Jericho: Reinhard Dietrich, public domain (via Wikimedia Commons).",
+ "hashtags": [
+  "#Torah",
+  "#Numbers",
+  "#Israel"
+ ]
+}

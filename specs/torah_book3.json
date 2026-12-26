@@ -1,0 +1,428 @@
+{
+ "id": "torah_book3",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*27* chapters.|Zero steps.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/torah_book3_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.14,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Comment four": "Comment 4",
+  "Part four": "Part 4",
+  "twenty-five": "25",
+  "Proclaim liberty": "\"Proclaim liberty",
+  "the land.": "the land.\""
+ },
+ "lines": [
+  {
+   "say": "Twenty-seven chapters. Zero steps.",
+   "gap": 0.15
+  },
+  {
+   "say": "Leviticus never moves. The whole book happens here, at Mount Sinai.",
+   "sub_he": "ספר ויקרא לא זז.|כל הספר קורה כאן, בהר סיני."
+  },
+  {
+   "say": "So zoom in: a tent, in the middle of the camp.",
+   "sub_he": "אז בואו נתקרב:|אוהל, באמצע המחנה."
+  },
+  {
+   "say": "One day a year, one man walks into the innermost room: Yom Kippur.",
+   "sub_he": "יום אחד בשנה, אדם אחד נכנס|לחדר הכי פנימי: יום כיפור."
+  },
+  {
+   "say": "Two goats. One is sent into the desert with everyone's sins.",
+   "sub_he": "שני שעירים. אחד נשלח למדבר|עם החטאים של כולם."
+  },
+  {
+   "say": "That's where English got the word scapegoat.",
+   "sub_he": "מכאן הגיעה לאנגלית המילה|scapegoat, שעיר לעזאזל."
+  },
+  {
+   "say": "Kosher animals? Here.",
+   "sub_he": "אילו חיות כשרות? כאן."
+  },
+  {
+   "say": "Passover, Yom Kippur, Sukkot? One list, here.",
+   "sub_he": "פסח, יום כיפור, סוכות?|רשימה אחת, כאן."
+  },
+  {
+   "say": "And near the middle: love your neighbor as yourself.",
+   "sub_he": "ואיפשהו באמצע:|ואהבת לרעך כמוך."
+  },
+  {
+   "say": "Now watch a book that never moves cross the ocean.",
+   "sub_he": "ועכשיו תראו איך ספר שלא זז|חוצה אוקיינוס."
+  },
+  {
+   "say": "Philadelphia. The Liberty Bell. Proclaim liberty throughout all the land. Leviticus, chapter twenty-five.",
+   "sub_he": "פילדלפיה. פעמון החירות.|\"וקראתם דרור בארץ\".|ויקרא, פרק כ\"ה."
+  },
+  {
+   "say": "But the people still have to walk. Comment four for Part four: Numbers.",
+   "screen": "They still have to walk. *Comment 4* for *Part 4*",
+   "screen_he": "עוד לא הגיעו. כתבו 4 לחלק 4: במדבר"
+  },
+  {
+   "say": "The book that travelled the furthest:",
+   "sub_he": "הספר שהגיע הכי רחוק:",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   33.9,
+   29.6,
+   48
+  ],
+  "hook_y": 800,
+  "progress": {
+   "word": "BOOK",
+   "part": 3,
+   "of": 5,
+   "he": "ספר 3 מתוך 5",
+   "lit": 2,
+   "lit_only": true,
+   "xs": [
+    80,
+    280,
+    480,
+    680,
+    880
+   ],
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "EXODUS",
+     "שמות"
+    ],
+    [
+     "LEVITICUS",
+     "ויקרא"
+    ],
+    [
+     "NUMBERS",
+     "במדבר"
+    ],
+    [
+     "DEUTERONOMY",
+     "דברים"
+    ]
+   ],
+   "show": [
+    [
+     0,
+     "L1-0.2"
+    ],
+    [
+     "L11",
+     "L11e+0.3"
+    ]
+   ],
+   "next_at": "L11:comment"
+  },
+  "note": {
+   "text": "Traditional dates",
+   "he": null,
+   "at": "L1:whole",
+   "until": "L9"
+  },
+  "books": [
+   {
+    "at": "L1",
+    "en": "LEVITICUS",
+    "he": "ויקרא"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:whole",
+    "year": -1311,
+    "he": "שנת ב'תמ\"ט",
+    "label": "c. 1311 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:whole",
+    "fly": "L1",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.9,
+     72
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "⛰",
+    "ref": "Leviticus 27:34",
+    "ref_he": "ויקרא כז, לד",
+    "nopath": true
+   },
+   {
+    "at": "L2:tent",
+    "fly": "L2",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.95,
+     28.6,
+     150
+    ],
+    "place": "THE TENT",
+    "icon": "⛺",
+    "ref": "Leviticus 1:1",
+    "ref_he": "ויקרא א, א",
+    "nopath": true
+   },
+   {
+    "at": "L3:one",
+    "fly": "L2e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.95,
+     28.6,
+     185
+    ],
+    "place": "THE INNER ROOM",
+    "icon": "🚪",
+    "ref": "Leviticus 16",
+    "ref_he": "ויקרא טז",
+    "nopath": true
+   },
+   {
+    "at": "L4:one",
+    "fly": "L4",
+    "lon": 34.55,
+    "lat": 29.25,
+    "cam": [
+     34.2,
+     28.9,
+     130
+    ],
+    "place": "THE DESERT",
+    "icon": "🐐",
+    "ref": "Leviticus 16:21, 16:22",
+    "ref_he": "ויקרא טז, כא",
+    "via": [
+     [
+      34.2,
+      28.8
+     ]
+    ],
+    "from": [
+     33.97,
+     28.54
+    ]
+   },
+   {
+    "at": "L6:kosher",
+    "fly": "L5e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.95,
+     28.6,
+     120
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "🐄",
+    "ref": "Leviticus 11",
+    "ref_he": "ויקרא יא",
+    "nopath": true
+   },
+   {
+    "at": "L7:passover",
+    "fly": "L6e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.95,
+     28.6,
+     138
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "📅",
+    "ref": "Leviticus 23",
+    "ref_he": "ויקרא כג",
+    "nopath": true
+   },
+   {
+    "at": "L8:love-0.1",
+    "fly": "L7e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.95,
+     28.6,
+     160
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "❤️",
+    "ref": "Leviticus 19:18",
+    "ref_he": "ויקרא יט, יח",
+    "nopath": true
+   },
+   {
+    "at": "L9:ocean+0.1",
+    "fly": "L9",
+    "lon": -75.15,
+    "lat": 39.95,
+    "cam": [
+     -25.0,
+     37.0,
+     9.0
+    ],
+    "place": "PHILADELPHIA|United States",
+    "icon": "🔔",
+    "ref": "Leviticus 25:10",
+    "ref_he": "ויקרא כה, י",
+    "labels": false,
+    "via": [
+     [
+      30,
+      33.2
+     ],
+     [
+      18,
+      36.2
+     ],
+     [
+      2,
+      37.6
+     ],
+     [
+      -6,
+      36.2
+     ],
+     [
+      -25,
+      41
+     ],
+     [
+      -50,
+      42.5
+     ]
+    ],
+    "from": [
+     33.97,
+     28.54
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "at": "L2:tent+0.2",
+    "until": "L2e+0.1",
+    "src": "templates/photos/torah_book3/tabernacle.jpg",
+    "label": "Model of the Tabernacle, Timna",
+    "he": "דגם המשכן, תמנע",
+    "credit": "Ruk7, CC BY-SA 3.0, Wikimedia"
+   },
+   {
+    "at": "L4:sent+0.35",
+    "until": "L5e+0.1",
+    "src": "templates/photos/torah_book3/goat.jpg",
+    "label": "The Scapegoat, W. Holman Hunt, 1854",
+    "he": "השעיר לעזאזל, הולמן האנט, 1854",
+    "credit": "W. Holman Hunt, public domain, Wikimedia",
+    "contain": true,
+    "zoom": 1.35
+   },
+   {
+    "at": "L7:passover+0.2",
+    "until": "L7e+0.1",
+    "src": "templates/photos/torah_book3/seder.jpg",
+    "label": "A Passover Seder plate",
+    "he": "קערת סדר פסח",
+    "credit": "shalom gurewicz, CC BY 2.0, Wikimedia",
+    "contain": true,
+    "zoom": 1.0
+   },
+   {
+    "at": "L10:the",
+    "until": "L10e+0.1",
+    "src": "templates/photos/torah_book3/bell.jpg",
+    "label": "The Liberty Bell, Philadelphia",
+    "he": "פעמון החירות, פילדלפיה",
+    "credit": "National Park Service, public domain",
+    "contain": true,
+    "zoom": 1.45,
+    "focus": [
+     0.42,
+     0.5
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11",
+    "cam": [
+     33.9,
+     29.6,
+     48
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L11e",
+   "L12+0.6"
+  ],
+  "years_until": "L9"
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/torah_book3/bell.jpg",
+  "line1": "27 chapters",
+  "line2": "ZERO STEPS",
+  "sub": "BOOK 3 OF 5",
+  "focus": [
+   0.45,
+   0.5
+  ]
+ },
+ "sources": [
+  {
+   "label": "Leviticus, Hebrew Bible",
+   "year": "chapters 1 to 27"
+  },
+  {
+   "label": "Scapegoat: Online Etymology Dictionary",
+   "year": "Tyndale, 1530"
+  },
+  {
+   "label": "Liberty Bell inscription: National Park Service",
+   "year": "Lev. 25:10"
+  },
+  {
+   "label": "Seder Olam, traditional chronology",
+   "year": "2nd century CE"
+  }
+ ],
+ "caption_en": "Leviticus never moves. The whole book happens at the foot of one mountain.\n\nAnd still: Yom Kippur, the scapegoat, kosher, Passover, \"love your neighbor as yourself\", and the words on the Liberty Bell in Philadelphia. All from here.\n\nComment 4 for Part 4 of the Torah\n\nBook 3 of 5.",
+ "caption_he": "27 פרקים, אפס צעדים: כל ספר ויקרא קורה במקום אחד, בהר סיני.\nומשם יצאו יום כיפור, השעיר לעזאזל, הכשרות, \"ואהבת לרעך כמוך\", וגם המילים שעל פעמון החירות בפילדלפיה.\nכתבו 4 בתגובות ונשלח לכם את חלק 4: במדבר.\n\nMount Sinai is shown at its traditional site.\n\nDates: traditional Jewish chronology.\nPhotos: Tabernacle model: Ruk7, CC BY-SA 3.0; The Scapegoat: W. Holman Hunt, public domain; Seder plate: shalom gurewicz, CC BY 2.0; Liberty Bell: National Park Service, public domain (via Wikimedia Commons).",
+ "hashtags": [
+  "#Torah",
+  "#Leviticus",
+  "#Israel"
+ ]
+}

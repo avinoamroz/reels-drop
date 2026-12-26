@@ -1,0 +1,594 @@
+{
+ "id": "torah_book2",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "All of *Exodus*|on one map.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/torah_book2_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.14,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Comment three": "Comment 3",
+  "Part three": "Part 3"
+ },
+ "lines": [
+  {
+   "say": "All of Exodus, on one map.",
+   "gap": 0.15
+  },
+  {
+   "say": "It starts with slaves in Egypt. It ends with a cloud over a tent.",
+   "sub_he": "הוא מתחיל בעבדים במצרים.|ונגמר בענן מעל אוהל."
+  },
+  {
+   "say": "Pharaoh gives an order: every newborn boy goes into the Nile.",
+   "sub_he": "פרעה פוקד:|כל בן שנולד, ליאור."
+  },
+  {
+   "say": "One floats. Pharaoh's own daughter pulls him out: Moses.",
+   "sub_he": "אחד צף. דווקא הבת של פרעה|מוציאה אותו: משה."
+  },
+  {
+   "say": "He grows up, kills an Egyptian who is beating a Hebrew, and runs, to Midian.",
+   "sub_he": "הוא גדל, הורג מצרי שמכה עברי,|ובורח למדיין."
+  },
+  {
+   "say": "A bush burns, and doesn't burn up. God says: go back.",
+   "sub_he": "סנה בוער ולא נשרף.|אלוהים אומר: תחזור."
+  },
+  {
+   "say": "Ten plagues later, Pharaoh says: get out.",
+   "sub_he": "אחרי עשר מכות פרעה אומר: צאו."
+  },
+  {
+   "say": "And the bones? Moses carries them with him.",
+   "sub_he": "והעצמות? משה לוקח אותן איתו."
+  },
+  {
+   "say": "The short road to Canaan runs along the coast. They don't take it. Why? They'll see war, and turn back.",
+   "sub_he": "הדרך הקצרה לכנען עוברת ליד החוף.|הם לא הולכים בה.|למה? הם יראו מלחמה ויחזרו."
+  },
+  {
+   "say": "The sea splits. Where exactly? Still debated.",
+   "sub_he": "הים נקרע. איפה בדיוק?|עד היום מתווכחים."
+  },
+  {
+   "say": "Bread falls from the sky.",
+   "sub_he": "לחם יורד מהשמיים."
+  },
+  {
+   "say": "Mount Sinai: ten commandments.",
+   "sub_he": "הר סיני: עשרת הדיברות."
+  },
+  {
+   "say": "Forty days later? A golden calf.",
+   "sub_he": "ארבעים יום אחר כך? עגל זהב."
+  },
+  {
+   "say": "Moses smashes the tablets, then climbs again for new ones.",
+   "sub_he": "משה שובר את הלוחות,|ואז עולה שוב להביא חדשים."
+  },
+  {
+   "say": "They build a tent for God. A cloud fills it. Nobody can walk in, not even Moses.",
+   "sub_he": "הם בונים אוהל לאלוהים. ענן ממלא אותו.|אף אחד לא יכול להיכנס, אפילו לא משה."
+  },
+  {
+   "say": "So how do you get in? Comment three for Part three: Leviticus.",
+   "screen": "How do you get in? *Comment 3* for *Part 3*",
+   "screen_he": "אז איך נכנסים? כתבו 3 לחלק 3: ויקרא"
+  },
+  {
+   "say": "From the Nile to Sinai:",
+   "sub_he": "מהיאור ועד סיני:",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   33.6,
+   30.2,
+   62
+  ],
+  "hook_y": 800,
+  "progress": {
+   "word": "BOOK",
+   "part": 2,
+   "of": 5,
+   "he": "ספר 2 מתוך 5",
+   "lit": 1,
+   "lit_only": true,
+   "xs": [
+    80,
+    280,
+    480,
+    680,
+    880
+   ],
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "EXODUS",
+     "שמות"
+    ],
+    [
+     "LEVITICUS",
+     "ויקרא"
+    ],
+    [
+     "NUMBERS",
+     "במדבר"
+    ],
+    [
+     "DEUTERONOMY",
+     "דברים"
+    ]
+   ],
+   "show": [
+    [
+     0,
+     "L1:ends-0.2"
+    ],
+    [
+     "L15",
+     "L15e+0.3"
+    ]
+   ],
+   "next_at": "L15:comment"
+  },
+  "note": {
+   "text": "Traditional dates",
+   "he": null,
+   "at": "L3:one",
+   "until": "L15"
+  },
+  "books": [
+   {
+    "at": "L1:ends",
+    "en": "EXODUS",
+    "he": "שמות"
+   }
+  ],
+  "years": [
+   {
+    "at": "L3:one",
+    "year": -1392,
+    "he": "שנת ב'שס\"ח",
+    "label": "c. 1392 BCE"
+   },
+   {
+    "at": "L6:ten",
+    "year": -1312,
+    "he": "שנת ב'תמ\"ח",
+    "label": "c. 1312 BCE"
+   },
+   {
+    "at": "L14:they",
+    "year": -1311,
+    "he": "שנת ב'תמ\"ט",
+    "label": "c. 1311 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L2:pharaoh+0.1",
+    "fly": "L1e-0.1",
+    "lon": 31.9,
+    "lat": 30.6,
+    "cam": [
+     32.3,
+     30.4,
+     96
+    ],
+    "place": "GOSHEN|in Egypt",
+    "icon": "👑",
+    "ref": "Exodus 1:22",
+    "ref_he": "שמות א, כב",
+    "nopath": true
+   },
+   {
+    "at": "L3:one",
+    "fly": "L2e-0.1",
+    "lon": 31.25,
+    "lat": 30.0,
+    "cam": [
+     31.7,
+     30.3,
+     118
+    ],
+    "place": "THE NILE",
+    "icon": "🧺",
+    "ref": "Exodus 2:3 to 10",
+    "ref_he": "שמות ב, ג",
+    "nopath": true
+   },
+   {
+    "at": "L4:midian",
+    "fly": "L4:runs-0.2",
+    "lon": 35.1,
+    "lat": 28.4,
+    "cam": [
+     33.6,
+     29.4,
+     84
+    ],
+    "place": "MIDIAN|today Saudi Arabia",
+    "icon": "🏃",
+    "ref": "Exodus 2:11 to 15",
+    "ref_he": "שמות ב, טו",
+    "via": [
+     [
+      32.5,
+      30.0
+     ],
+     [
+      33.4,
+      29.75
+     ],
+     [
+      34.6,
+      29.6
+     ],
+     [
+      35.05,
+      29.2
+     ]
+    ],
+    "from": [
+     31.7,
+     30.4
+    ]
+   },
+   {
+    "at": "L5:bush",
+    "fly": "L5+0.05",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.9,
+     104
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "🔥",
+    "ref": "Exodus 3:2 to 10",
+    "ref_he": "שמות ג, ב",
+    "via": [
+     [
+      34.9,
+      29.3
+     ],
+     [
+      34.5,
+      29.1
+     ]
+    ],
+    "from": [
+     35.1,
+     28.4
+    ]
+   },
+   {
+    "at": "L6:pharaoh",
+    "fly": "L6",
+    "lon": 31.83,
+    "lat": 30.8,
+    "cam": [
+     32.4,
+     30.2,
+     96
+    ],
+    "place": "EGYPT",
+    "icon": "👑",
+    "ref": "Exodus 12:31",
+    "ref_he": "שמות יב, לא",
+    "skip_labels": [
+     "EGYPT"
+    ],
+    "via": [
+     [
+      33.3,
+      29.2
+     ],
+     [
+      32.7,
+      30.0
+     ]
+    ],
+    "from": [
+     33.97,
+     28.54
+    ]
+   },
+   {
+    "at": "L7:bones",
+    "fly": "L7",
+    "lon": 31.83,
+    "lat": 30.8,
+    "cam": [
+     32.2,
+     30.6,
+     122
+    ],
+    "place": "RAMESES",
+    "icon": "⚱",
+    "ref": "Exodus 13:19",
+    "ref_he": "שמות יג, יט",
+    "nopath": true
+   },
+   {
+    "at": "L8:short+0.2",
+    "fly": "L8",
+    "lon": 32.75,
+    "lat": 31.0,
+    "cam": [
+     33.4,
+     30.9,
+     104
+    ],
+    "place": "COAST ROAD|the short way",
+    "icon": "🚫",
+    "ref": "Exodus 13:17",
+    "ref_he": "שמות יג, יז",
+    "branches": [
+     [
+      [
+       31.83,
+       30.8
+      ],
+      [
+       32.5,
+       30.95
+      ],
+      [
+       33.2,
+       31.1
+      ],
+      [
+       33.8,
+       31.17
+      ],
+      [
+       34.25,
+       31.3
+      ],
+      [
+       34.5,
+       31.55
+      ]
+     ]
+    ],
+    "branch_until": "L8e",
+    "nopath": true
+   },
+   {
+    "at": "L9:sea",
+    "fly": "L9",
+    "lon": 32.6,
+    "lat": 29.75,
+    "cam": [
+     32.9,
+     29.9,
+     112
+    ],
+    "place": "THE SEA|exact place debated",
+    "icon": "🌊",
+    "ref": "Exodus 14:21",
+    "ref_he": "שמות יד, כא",
+    "via": [
+     [
+      32.1,
+      30.5
+     ],
+     [
+      32.35,
+      30.2
+     ]
+    ],
+    "from": [
+     31.83,
+     30.8
+    ]
+   },
+   {
+    "at": "L10:bread+0.1",
+    "fly": "L10",
+    "lon": 33.2,
+    "lat": 29.1,
+    "cam": [
+     33.3,
+     29.2,
+     112
+    ],
+    "place": "THE DESERT",
+    "icon": "🍞",
+    "ref": "Exodus 16:4",
+    "ref_he": "שמות טז, ד",
+    "via": [
+     [
+      32.8,
+      29.4
+     ]
+    ]
+   },
+   {
+    "at": "L11:sinai",
+    "fly": "L11",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.8,
+     118
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "⛰",
+    "ref": "Exodus 20",
+    "ref_he": "שמות כ",
+    "via": [
+     [
+      33.5,
+      28.85
+     ]
+    ]
+   },
+   {
+    "at": "L12:forty",
+    "fly": "L11e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.75,
+     134
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "🐄",
+    "ref": "Exodus 24:18, 32:4",
+    "ref_he": "שמות לב, ד",
+    "nopath": true
+   },
+   {
+    "at": "L13:moses+0.1",
+    "fly": "L12e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.75,
+     122
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "🪨",
+    "ref": "Exodus 32:19, 34:4",
+    "ref_he": "שמות לד, ד",
+    "nopath": true
+   },
+   {
+    "at": "L14:they",
+    "fly": "L13e",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     33.9,
+     28.75,
+     144
+    ],
+    "place": "MOUNT SINAI|traditional site",
+    "icon": "⛺",
+    "ref": "Exodus 40:34, 40:35",
+    "ref_he": "שמות מ, לד",
+    "nopath": true
+   }
+  ],
+  "photos": [
+   {
+    "at": "L1:slaves",
+    "until": "L1:ends-0.05",
+    "src": "templates/photos/torah_book2/bricks.jpg",
+    "label": "Brickmakers in ancient Egypt",
+    "he": "עושי לבנים במצרים העתיקה",
+    "credit": "The Met, tomb of Rekhmire, public domain",
+    "contain": true
+   },
+   {
+    "at": "L2:nile",
+    "until": "L2e+0.12",
+    "src": "templates/photos/torah_book2/nile.jpg",
+    "label": "The Nile, Egypt",
+    "he": "הנילוס, מצרים",
+    "credit": "Belmahdy, CC BY-SA 4.0, Wikimedia"
+   },
+   {
+    "at": "L11:ten",
+    "until": "L11e+0.1",
+    "src": "templates/photos/torah_book2/sinai.jpg",
+    "label": "Sunrise on Mount Sinai",
+    "he": "זריחה בהר סיני",
+    "credit": "Grand Parc Bordeaux, CC BY 2.0, Wikimedia",
+    "focus": [
+     0.35,
+     0.5
+    ]
+   },
+   {
+    "at": "L13:smashes",
+    "until": "L13:then+0.1",
+    "src": "templates/photos/torah_book2/tablets.jpg",
+    "label": "Moses, by Rembrandt, 1659",
+    "he": "משה, רמברנדט, 1659",
+    "credit": "Rembrandt, public domain, Wikimedia",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "at": "L14:cloud",
+    "until": "L14:nobody",
+    "src": "templates/photos/torah_book2/tabernacle.jpg",
+    "label": "Model of the Tabernacle, Timna",
+    "he": "דגם המשכן, תמנע",
+    "credit": "Ruk7, CC BY-SA 3.0, Wikimedia"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L15",
+    "cam": [
+     33.6,
+     30.2,
+     62
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L15e",
+   "L16+0.6"
+  ]
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/torah_book2/sinai.jpg",
+  "line1": "All of Exodus",
+  "line2": "ON ONE MAP",
+  "sub": "BOOK 2 OF 5",
+  "focus": [
+   0.35,
+   0.5
+  ]
+ },
+ "sources": [
+  {
+   "label": "Exodus, Hebrew Bible",
+   "year": "chapters 1 to 40"
+  },
+  {
+   "label": "Seder Olam, traditional chronology",
+   "year": "2nd century CE"
+  }
+ ],
+ "caption_en": "It starts with slaves in Egypt. It ends with a cloud over a tent.\n\nAll of Exodus on one map: the Nile, Midian, the sea and Mount Sinai. And the short road they never took.\n\nThey build a tent for God, and nobody can walk in. Not even Moses.\n\nComment 3 for Part 3 of the Torah\n\nBook 2 of 5.",
+ "caption_he": "כל ספר שמות על מפה אחת: מהיאור ועד הר סיני, והדרך הקצרה שהם לא הלכו בה.\nבסוף הם בונים אוהל לאלוהים, ואף אחד לא יכול להיכנס. אפילו לא משה.\nכתבו 3 בתגובות ונשלח לכם את חלק 3: ויקרא.\n\nThe route and the place of the sea crossing are debated. Mount Sinai is shown at its traditional site.\n\nDates: traditional Jewish chronology.\nPhotos: Brickmakers: The Met, tomb of Rekhmire, public domain; Nile: Belmahdy, CC BY-SA 4.0; Mount Sinai: Grand Parc Bordeaux, CC BY 2.0; Moses: Rembrandt, public domain; Tabernacle model: Ruk7, CC BY-SA 3.0 (via Wikimedia Commons).",
+ "hashtags": [
+  "#Torah",
+  "#Exodus",
+  "#Israel"
+ ]
+}

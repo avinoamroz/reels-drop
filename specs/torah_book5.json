@@ -1,0 +1,431 @@
+{
+ "id": "torah_book5",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*40 years.*|He never gets in.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/torah_book5_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.14,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Comment one": "Comment 1",
+  "Part one": "Part 1"
+ },
+ "lines": [
+  {
+   "say": "Forty years. He never gets in.",
+   "gap": 0.15
+  },
+  {
+   "say": "The plains of Moab, today Jordan. The land is right across the river.",
+   "sub_he": "ערבות מואב, היום ירדן.|הארץ ממש מעבר לנהר."
+  },
+  {
+   "say": "Moses has one job left: to say goodbye. Almost the whole book is him talking.",
+   "sub_he": "למשה נשאר רק דבר אחד: להיפרד.|כמעט כל הספר הוא מדבר."
+  },
+  {
+   "say": "He tells them the whole journey again.",
+   "sub_he": "הוא מספר להם את כל המסע מחדש."
+  },
+  {
+   "say": "Then six words that Jews still say every day: Shema Yisrael.",
+   "sub_he": "ואז שש מילים שיהודים אומרים|עד היום, כל יום: שמע ישראל."
+  },
+  {
+   "say": "A warning: when you have houses and full stomachs, don't forget.",
+   "sub_he": "אזהרה: כשיהיו לכם בתים|ובטן מלאה, אל תשכחו."
+  },
+  {
+   "say": "A rule: justice, justice you shall pursue.",
+   "sub_he": "וכלל: צדק צדק תרדוף."
+  },
+  {
+   "say": "And he begs: let me cross. The answer? Enough.",
+   "sub_he": "והוא מתחנן: תן לי לעבור.|התשובה? רב לך."
+  },
+  {
+   "say": "So he climbs Mount Nebo, and sees all of it.",
+   "sub_he": "אז הוא עולה להר נבו|ורואה את הכול."
+  },
+  {
+   "say": "He dies there. Nobody knows his grave, to this day.",
+   "sub_he": "הוא מת שם. אף אחד לא יודע|איפה הקבר שלו, עד היום."
+  },
+  {
+   "say": "And the Torah ends right there, outside the land.",
+   "sub_he": "והתורה נגמרת בדיוק שם,|מחוץ לארץ."
+  },
+  {
+   "say": "What do Jews do when they finish it? Start again. Comment one for Part one: Genesis.",
+   "screen": "They start again. *Comment 1* for *Part 1*",
+   "screen_he": "מהתחלה: כתבו 1 לחלק 1: בראשית"
+  },
+  {
+   "say": "Moses leads them for",
+   "sub_he": "משה מוביל אותם",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.2,
+   31.4,
+   72
+  ],
+  "hook_y": 800,
+  "progress": {
+   "word": "BOOK",
+   "part": 5,
+   "of": 5,
+   "he": "ספר 5 מתוך 5",
+   "lit": 4,
+   "lit_only": true,
+   "xs": [
+    80,
+    280,
+    480,
+    680,
+    880
+   ],
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "EXODUS",
+     "שמות"
+    ],
+    [
+     "LEVITICUS",
+     "ויקרא"
+    ],
+    [
+     "NUMBERS",
+     "במדבר"
+    ],
+    [
+     "DEUTERONOMY",
+     "דברים"
+    ]
+   ],
+   "show": [
+    [
+     0,
+     "L1-0.2"
+    ],
+    [
+     "L11",
+     "L11e+0.3"
+    ]
+   ]
+  },
+  "note": {
+   "text": "Traditional dates",
+   "he": null,
+   "at": "L1:plains",
+   "until": "L11"
+  },
+  "books": [
+   {
+    "at": "L1",
+    "en": "DEUTERONOMY",
+    "he": "דברים"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:plains",
+    "year": -1272,
+    "he": "שנת ב'תפ\"ח",
+    "label": "c. 1272 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:plains",
+    "fly": "L1",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.5,
+     31.75,
+     118
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "⛺",
+    "ref": "Deuteronomy 1:5",
+    "ref_he": "דברים א, ה",
+    "nopath": true
+   },
+   {
+    "at": "L2:one-0.1",
+    "fly": "L1e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.5,
+     31.75,
+     140
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "👋",
+    "ref": "Deuteronomy 1:1",
+    "ref_he": "דברים א, א",
+    "nopath": true
+   },
+   {
+    "at": "L3:journey",
+    "fly": "L2e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     34.0,
+     30.3,
+     76
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "📖",
+    "ref": "Deuteronomy 1 to 3",
+    "ref_he": "דברים א",
+    "via": [
+     [
+      32.6,
+      29.75
+     ],
+     [
+      33.2,
+      29.1
+     ],
+     [
+      33.97,
+      28.54
+     ],
+     [
+      34.5,
+      29.4
+     ],
+     [
+      34.42,
+      30.65
+     ],
+     [
+      35.0,
+      29.6
+     ],
+     [
+      36.1,
+      30.3
+     ],
+     [
+      36.1,
+      31.3
+     ]
+    ],
+    "from": [
+     31.83,
+     30.8
+    ]
+   },
+   {
+    "at": "L4:six",
+    "fly": "L3e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.5,
+     31.75,
+     126
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "🗣️",
+    "ref": "Deuteronomy 6:4",
+    "ref_he": "דברים ו, ד",
+    "nopath": true
+   },
+   {
+    "at": "L5:when",
+    "fly": "L4e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.3,
+     31.8,
+     132
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "🏠",
+    "ref": "Deuteronomy 8:12 to 14",
+    "ref_he": "דברים ח, יב",
+    "nopath": true
+   },
+   {
+    "at": "L6:justice",
+    "fly": "L5e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.4,
+     31.75,
+     146
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "⚖️",
+    "ref": "Deuteronomy 16:20",
+    "ref_he": "דברים טז, כ",
+    "nopath": true
+   },
+   {
+    "at": "L7:begs-0.1",
+    "fly": "L6e",
+    "lon": 35.63,
+    "lat": 31.83,
+    "cam": [
+     35.35,
+     31.8,
+     160
+    ],
+    "place": "PLAINS OF MOAB|today Jordan",
+    "icon": "🙏",
+    "ref": "Deuteronomy 3:25, 3:26",
+    "ref_he": "דברים ג, כה",
+    "nopath": true
+   },
+   {
+    "at": "L8:nebo",
+    "fly": "L8",
+    "lon": 35.73,
+    "lat": 31.77,
+    "cam": [
+     35.5,
+     31.75,
+     172
+    ],
+    "place": "MOUNT NEBO|today Jordan",
+    "icon": "⛰",
+    "ref": "Deuteronomy 34:1 to 4",
+    "ref_he": "דברים לד, א",
+    "via": [],
+    "from": [
+     35.63,
+     31.83
+    ]
+   },
+   {
+    "at": "L9:he",
+    "fly": "L8e",
+    "lon": 35.73,
+    "lat": 31.77,
+    "cam": [
+     35.55,
+     31.75,
+     150
+    ],
+    "place": "MOAB|grave unknown",
+    "icon": "❓",
+    "ref": "Deuteronomy 34:5, 34:6",
+    "ref_he": "דברים לד, ו",
+    "nopath": true
+   },
+   {
+    "at": "L10:ends",
+    "fly": "L9e",
+    "lon": 35.73,
+    "lat": 31.77,
+    "cam": [
+     35.2,
+     31.7,
+     104
+    ],
+    "place": "MOUNT NEBO|today Jordan",
+    "icon": "📜",
+    "ref": "Deuteronomy 34:12",
+    "ref_he": "דברים לד, יב",
+    "nopath": true
+   }
+  ],
+  "photos": [
+   {
+    "at": "L4:shema-0.35",
+    "until": "L4e+0.1",
+    "src": "templates/photos/torah_book5/shema.jpg",
+    "label": "A mezuzah: the Shema is inside",
+    "he": "מזוזה: בפנים כתוב שמע ישראל",
+    "credit": "Mezuzah Scrolls, CC BY-SA 3.0, Wikimedia",
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "at": "L8:sees-0.2",
+    "until": "L8e+0.15",
+    "src": "templates/photos/torah_book5/nebo.jpg",
+    "label": "Mount Nebo, Jordan",
+    "he": "הר נבו, ירדן",
+    "credit": "Berthold Werner, CC BY 3.0, Wikimedia"
+   },
+   {
+    "at": "L10-0.05",
+    "until": "L10:outside-0.1",
+    "src": "templates/photos/torah_book5/torah.jpg",
+    "label": "Reading the Torah",
+    "he": "קוראים בתורה",
+    "credit": "Roy Lindman, CC BY-SA 3.0, Wikimedia"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11",
+    "cam": [
+     35.2,
+     31.4,
+     72
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L11e",
+   "L12+0.6"
+  ]
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/torah_book5/nebo.jpg",
+  "line1": "40 years",
+  "line2": "HE NEVER GETS IN",
+  "sub": "BOOK 5 OF 5"
+ },
+ "sources": [
+  {
+   "label": "Deuteronomy, Hebrew Bible",
+   "year": "chapters 1 to 34"
+  },
+  {
+   "label": "Seder Olam, traditional chronology",
+   "year": "2nd century CE"
+  }
+ ],
+ "caption_en": "Moses leads them for 40 years, and he never gets in.\n\nAll of Deuteronomy, in one spot across the river from the land: six words Jews still say every day, one last request, and a grave nobody has found.\n\nWhat do Jews do when they finish the Torah? Start again.\n\nComment 1 for Part 1 of the Torah\n\nBook 5 of 5.",
+ "caption_he": "משה מוביל אותם 40 שנה, והוא לא נכנס לארץ.\nכל ספר דברים במקום אחד, מול הארץ: שמע ישראל, בקשה אחת אחרונה, וקבר שאף אחד לא מצא.\nומה עושים כשמסיימים את התורה? מתחילים מההתחלה.\nכתבו 1 בתגובות ונשלח לכם את חלק 1: בראשית.\n\nDates: traditional Jewish chronology.\nPhotos: Mezuzah: Mezuzah Scrolls, CC BY-SA 3.0; Mount Nebo: Berthold Werner, CC BY 3.0; Torah reading: Roy Lindman, CC BY-SA 3.0 (via Wikimedia Commons).",
+ "hashtags": [
+  "#Torah",
+  "#Deuteronomy",
+  "#Israel"
+ ]
+}
