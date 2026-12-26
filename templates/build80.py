@@ -241,7 +241,7 @@ def run(S):
         # ---- photo credit
         for p, a in act[-1:]:                                    # only the photo on top
             if p.get("credit") and a > 0.5:
-                with LAY.role("photo credit"): cv.text("Photo: " + p["credit"], CX, 1236, 36, "#D5DEEA", (a - 0.5) * 2 * (1 - ca), bold=False, maxw=850)
+                with LAY.role("photo credit"): cv.text(("" if p["credit"].startswith("Drawing") else "Photo: ") + p["credit"], CX, 1236, 36, "#D5DEEA", (a - 0.5) * 2 * (1 - ca), bold=False, maxw=850)
         for k in ST_:
             a = win(t, k["t0"], k["t1"], 0.0 if k["t0"] <= 0.01 else 0.15, 0.2)
             if a > 0.01: WG.emo(cv, k["emoji"], k["x"], k["y"] + 9 * math.sin(t * 5), k["size"] * (WG.pop_s(t, k["t0"]) if k["t0"] > 0.01 else 1), a)

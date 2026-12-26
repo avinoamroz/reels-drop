@@ -1,0 +1,543 @@
+{
+ "id": "build_money",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Israel's first money|didn't say *Israel*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/build_money_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.1,
+  "maxpause": 0.2,
+  "gap": 0.13
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "Nineteen forty eight": "1948",
+  "Nineteen eighty four": "1984",
+  "four hundred and forty five": "445",
+  "ten shekel": "10 shekel",
+  "fifty five": "55",
+  "Nineteen eighty five": "1985",
+  "three zeros": "3 zeros",
+  "twenty twenty five": "2025",
+  "two point six": "2.6",
+  "twenty twenty six": "2026",
+  "thirty years": "30 years"
+ },
+ "lines": [
+  {
+   "say": "Israel's first money didn't say Israel.",
+   "gap": 0.12
+  },
+  {
+   "say": "Because when it was ordered, there was no Israel yet.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nineteen forty eight. A bank in Tel Aviv orders cash from a printer in New York.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nobody knows what the new country will be called.",
+   "gap": 0.12
+  },
+  {
+   "say": "The printer even wants its own name kept off the notes.",
+   "gap": 0.12
+  },
+  {
+   "say": "In July, the money lands in secret. In August, people start paying with it.",
+   "gap": 0.12
+  },
+  {
+   "say": "The country grows. And then, so do the prices.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nineteen eighty four: up four hundred and forty five percent, in one year.",
+   "gap": 0.12
+  },
+  {
+   "say": "So a ten shekel falafel costs almost fifty five, a year later.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nineteen eighty five. The government freezes prices and wages. Then it cuts three zeros off the money.",
+   "gap": 0.12
+  },
+  {
+   "say": "And it works. In twenty twenty five, prices rise just two point six percent.",
+   "gap": 0.12
+  },
+  {
+   "say": "And in twenty twenty six, the shekel hits its strongest level against the dollar in more than thirty years.",
+   "gap": 0.12
+  },
+  {
+   "say": "But money can't turn on the lights. Comment Light, and I'll send you that story.",
+   "gap": 0.12
+  },
+  {
+   "say": "Today, every coin says Israel. But back then?",
+   "gap": 0.12
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bank of Israel; JTA, Aug 1948",
+   "at": 0.0,
+   "until": "L1e"
+  },
+  {
+   "label": "Bank of Israel",
+   "at": "L2",
+   "until": "L5e"
+  },
+  {
+   "label": "Bank of Israel",
+   "at": "L7",
+   "until": "L9e"
+  },
+  {
+   "label": "CBS, Globes",
+   "at": "L10:in",
+   "until": "L10e",
+   "year": 2026
+  },
+  {
+   "label": "JNS, Reuters, May",
+   "at": "L11",
+   "until": "L11e",
+   "year": 2026
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/b80_note1948.jpg",
+  "line1": "Israel's first money",
+  "line2": "HAD NO ISRAEL ON IT",
+  "sub": "BUILDING ISRAEL: MONEY",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "cam0": [
+   34.95,
+   32.02,
+   900
+  ],
+  "strip": {
+   "steps": [
+    "💧",
+    "💬",
+    "⚡",
+    "💰",
+    "🛡️"
+   ],
+   "lit": 3
+  },
+  "loop_at": "L13:but",
+  "hook_y": 455,
+  "hook_size": 112,
+  "cams": [
+   {
+    "at": "L5",
+    "cam": [
+     34.86,
+     32.02,
+     900
+    ],
+    "dur": 0.5
+   }
+  ],
+  "photos": [
+   {
+    "at": 0,
+    "until": "L1",
+    "src": "photos/b80_note1948.jpg",
+    "credit": "Drawing, not the real note",
+    "zoom": [
+     1.0,
+     1.08
+    ]
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "src": "photos/prb_post1948.jpg",
+    "credit": "The Palestine Post, 16 May 1948",
+    "crop": [
+     0,
+     0,
+     1,
+     0.72
+    ],
+    "fit": "portrait"
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "src": "photos/prb_bankq.jpg",
+    "credit": "The bank in Tel Aviv, Zoltan Kluger",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L5",
+    "src": "photos/b80_note1948.jpg",
+    "credit": "Drawing, not the real note",
+    "zoom": [
+     1.1,
+     1.25
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "src": "photos/fh_carmel1.jpg",
+    "credit": "Carmel Market, J. Láscar, CC BY 2.0"
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "src": "photos/fh_carmel1.jpg",
+    "credit": "Carmel Market, J. Láscar, CC BY 2.0",
+    "dim": 0.5
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "src": "photos/fh_carmel4.jpg",
+    "credit": "Rakoon, CC0",
+    "focus": [
+     0.35,
+     0.5
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "src": "photos/prb_bankq.jpg",
+    "credit": "The bank in Tel Aviv, Zoltan Kluger",
+    "dim": 0.45
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "src": "photos/fh_mahane.jpg",
+    "credit": "Mahane Yehuda, jkb, CC BY-SA 3.0",
+    "dim": 0.75
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "photos/pb_azrieli.jpg",
+    "credit": "Tel Aviv, J. McIntosh, CC BY 2.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "L13:but",
+    "src": "photos/fh_carmel4.jpg",
+    "credit": "Rakoon, CC0",
+    "focus": [
+     0.35,
+     0.5
+    ]
+   },
+   {
+    "at": "L13:but",
+    "until": "END+9",
+    "src": "photos/b80_note1948.jpg",
+    "credit": "Drawing, not the real note",
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      34.45,
+      32.35
+     ],
+     [
+      34.55,
+      32.22
+     ],
+     [
+      34.66,
+      32.12
+     ],
+     [
+      34.775,
+      32.07
+     ]
+    ],
+    "at": "L5",
+    "until": "L6",
+    "dur": 1.3,
+    "w": 11,
+    "speed": 200,
+    "col": "#FFC93C"
+   }
+  ],
+  "nodes": [
+   {
+    "lon": 34.775,
+    "lat": 32.07,
+    "at": "L5",
+    "until": "L6",
+    "label": "Tel Aviv",
+    "r": 16,
+    "dy": 70,
+    "size": 56
+   },
+   {
+    "lon": 34.6,
+    "lat": 32.2,
+    "at": "L5:lands",
+    "until": "L5:in#2",
+    "label": null,
+    "emoji": "📦",
+    "esize": 190
+   },
+   {
+    "lon": 34.9,
+    "lat": 32.17,
+    "at": "L5:people+0.00",
+    "until": "L6",
+    "label": null,
+    "emoji": "💵",
+    "esize": 130
+   },
+   {
+    "lon": 34.98,
+    "lat": 31.98,
+    "at": "L5:people+0.15",
+    "until": "L6",
+    "label": null,
+    "emoji": "💵",
+    "esize": 130
+   },
+   {
+    "lon": 34.82,
+    "lat": 31.88,
+    "at": "L5:people+0.30",
+    "until": "L6",
+    "label": null,
+    "emoji": "💵",
+    "esize": 130
+   },
+   {
+    "lon": 35.08,
+    "lat": 32.12,
+    "at": "L5:people+0.45",
+    "until": "L6",
+    "label": null,
+    "emoji": "💵",
+    "esize": 130
+   },
+   {
+    "lon": 34.7,
+    "lat": 31.72,
+    "at": "L5:people+0.60",
+    "until": "L6",
+    "label": null,
+    "emoji": "💵",
+    "esize": 130
+   }
+  ],
+  "stickers": [
+   {
+    "at": "L8:ten",
+    "until": "L9",
+    "emoji": "🧆",
+    "x": 490,
+    "y": 760,
+    "size": 250
+   },
+   {
+    "at": "L9:freezes",
+    "until": "L9:then",
+    "emoji": "🧊",
+    "x": 490,
+    "y": 800,
+    "size": 280
+   },
+   {
+    "at": "L4:kept",
+    "until": "L5",
+    "emoji": "🤫",
+    "x": 740,
+    "y": 1010,
+    "size": 230
+   }
+  ],
+  "heads": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "There was|*no Israel yet*",
+    "size": 112
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "text": "*1948*|Printed in New York",
+    "size": 180,
+    "size2": 78
+   },
+   {
+    "at": "L3",
+    "until": "L4",
+    "text": "A country with|*no name yet*",
+    "size": 106
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "text": "The printer:|*keep us out of it*",
+    "size": 100
+   },
+   {
+    "at": "L5",
+    "until": "L5:in#2",
+    "text": "*July 1948*|Lands in secret",
+    "size": 130,
+    "size2": 88
+   },
+   {
+    "at": "L5:in#2",
+    "until": "L6",
+    "text": "*August 1948*|People pay with it",
+    "size": 116,
+    "size2": 80
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "text": "Then the|*prices grow too*",
+    "size": 112
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "text": "*1984*",
+    "size": 200,
+    "y": 430
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "The same|*falafel*",
+    "size": 120
+   },
+   {
+    "at": "L9",
+    "until": "L9:then",
+    "text": "*1985*|Prices frozen",
+    "size": 190,
+    "size2": 96
+   },
+   {
+    "at": "L9:then",
+    "until": "L10",
+    "text": "Cut|*three zeros*",
+    "size": 130
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "text": "*It works*",
+    "size": 140,
+    "y": 430
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "text": "*2026*|Strongest in 30+ years",
+    "size": 180,
+    "size2": 74
+   },
+   {
+    "at": "L13",
+    "until": "L13:but",
+    "text": "Today: *ISRAEL*|on every coin",
+    "size": 104
+   }
+  ],
+  "bigs": [
+   {
+    "at": "L7:up",
+    "until": "L8",
+    "value": 445,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "prices in one year",
+    "dur": 1.2,
+    "size": 190,
+    "y": 900
+   },
+   {
+    "at": "L8:ten",
+    "until": "L9",
+    "value": 54.5,
+    "from": 10,
+    "fmt": "M1",
+    "prefix": "₪",
+    "label": "a year later",
+    "dur": 1.7,
+    "size": 180
+   },
+   {
+    "at": "L9:three",
+    "until": "L10",
+    "value": 1,
+    "from": 1000,
+    "label": "1,000 old = 1 new shekel",
+    "dur": 1.0,
+    "size": 190,
+    "y": 900
+   },
+   {
+    "at": "L10:two",
+    "until": "L11",
+    "value": 2.6,
+    "from": 2.6,
+    "fmt": "M1",
+    "prefix": "+",
+    "suffix": "%",
+    "label": "prices in 2025",
+    "dur": 0.1,
+    "size": 210
+   }
+  ],
+  "comment": {
+   "at": "L12",
+   "until": "L13",
+   "word": "LIGHT",
+   "word_at": "L12:comment",
+   "emoji": "⚡",
+   "tease": "Money can't *turn on the lights*"
+  }
+ }
+}

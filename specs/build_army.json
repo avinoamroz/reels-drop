@@ -1,0 +1,677 @@
+{
+ "id": "build_army",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Germany buys its|shield from *Israel*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/build_army_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.1,
+  "maxpause": 0.2,
+  "gap": 0.13
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "nineteen forty eight": "1948",
+  "twelve days": "12 days",
+  "May twenty ninth": "May 29",
+  "Two thousand eleven": "2011",
+  "Arrow three": "Arrow 3",
+  "twenty twenty five": "2025",
+  "Eighty years": "80 years"
+ },
+ "lines": [
+  {
+   "say": "Germany now buys its missile shield from Israel.",
+   "gap": 0.12
+  },
+  {
+   "say": "And Israel's first fighter planes? A German design.",
+   "gap": 0.12
+  },
+  {
+   "say": "May, nineteen forty eight. A country is born.",
+   "gap": 0.12
+  },
+  {
+   "say": "Its army becomes official twelve days later.",
+   "gap": 0.12
+  },
+  {
+   "say": "It needs planes. America and Britain won't sell.",
+   "gap": 0.12
+  },
+  {
+   "say": "So it buys from Czechoslovakia: a version of the Messerschmitt, the plane that fought for Nazi Germany.",
+   "gap": 0.12
+  },
+  {
+   "say": "They arrive in pieces, at night. Nobody test flies them.",
+   "gap": 0.12
+  },
+  {
+   "say": "May twenty ninth. Four planes take off, against an army column on its way to Tel Aviv.",
+   "gap": 0.12
+  },
+  {
+   "say": "One pilot doesn't come back. But the column stops.",
+   "gap": 0.12
+  },
+  {
+   "say": "Over the years, Israel starts building its own.",
+   "gap": 0.12
+  },
+  {
+   "say": "Two thousand eleven. Iron Dome stops its first rocket, over Ashkelon.",
+   "gap": 0.12
+  },
+  {
+   "say": "Then comes Arrow three. It stops missiles in space.",
+   "gap": 0.12
+  },
+  {
+   "say": "December, twenty twenty five. Near Berlin, Israel hands Arrow three to Germany.",
+   "gap": 0.12
+  },
+  {
+   "say": "Eighty years after the Holocaust.",
+   "gap": 0.12
+  },
+  {
+   "say": "But a shield costs money. Comment Money, and I'll send you that story.",
+   "gap": 0.12
+  },
+  {
+   "say": "So, who helps guard Germany's sky?",
+   "gap": 0.12
+  }
+ ],
+ "sources": [
+  {
+   "label": "Israel Ministry of Defense, Globes",
+   "at": 0.0,
+   "until": "L0e",
+   "year": 2025
+  },
+  {
+   "label": "Smithsonian Air & Space",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "IDF Archives",
+   "at": "L2",
+   "until": "L3e"
+  },
+  {
+   "label": "Smithsonian Air & Space",
+   "at": "L4",
+   "until": "L6e"
+  },
+  {
+   "label": "Times of Israel",
+   "at": "L7",
+   "until": "L8e",
+   "year": 2023
+  },
+  {
+   "label": "Center for Israel Education",
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "Israel Ministry of Defense",
+   "at": "L11",
+   "until": "L13e",
+   "year": 2025
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/ig_brandenburg.jpg",
+  "line1": "Who helps guard",
+  "line2": "GERMANY'S SKY?",
+  "sub": "BUILDING ISRAEL: THE ARMY",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "data": {
+  "cam0": [
+   24.5,
+   43.8,
+   26
+  ],
+  "strip": {
+   "steps": [
+    "💧",
+    "💬",
+    "⚡",
+    "💰",
+    "🛡️"
+   ],
+   "lit": 4
+  },
+  "loop_at": "L15e+0.05",
+  "hook_y": 455,
+  "hook_size": 112,
+  "cams": [
+   {
+    "at": "L6:nobody+0.2",
+    "cam": [
+     34.76,
+     31.94,
+     900
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L7",
+    "cam": [
+     34.72,
+     31.94,
+     960
+    ],
+    "dur": 0.8
+   },
+   {
+    "at": "L10",
+    "cam": [
+     34.6,
+     31.63,
+     1300
+    ],
+    "dur": 0.6
+   }
+  ],
+  "photos": [
+   {
+    "at": 0,
+    "until": "L1",
+    "src": "photos/ig_brandenburg.jpg",
+    "credit": "Berlin, Aleph, CC BY-SA 2.5",
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "src": "photos/n8_dec_bg.jpg",
+    "credit": "Rudi Weissenstein, 14 May 1948",
+    "focus": [
+     0.47,
+     0.5
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L4",
+    "src": "photos/dz_sold49.jpg",
+    "credit": "IDF soldier, Zoltan Kluger, CC BY-SA 3.0",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "dim": 0.72
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "src": "photos/gmw_iron.jpg",
+    "credit": "Iron Dome near Ashkelon, IDF, CC BY 2.0",
+    "focus": [
+     0.72,
+     0.5
+    ]
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "src": "photos/isl_arrow.jpg",
+    "credit": "Arrow 3 test, 2013, US MDA",
+    "crop": [
+     0.25,
+     0.52,
+     0.65,
+     1
+    ],
+    "fit": "portrait",
+    "zoom": [
+     1.0,
+     1.02
+    ]
+   },
+   {
+    "at": "L12",
+    "until": "L14",
+    "src": "photos/ig_brandenburg.jpg",
+    "credit": "Berlin, Aleph, CC BY-SA 2.5",
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "at": "L15",
+    "until": "END+9",
+    "src": "photos/ig_brandenburg.jpg",
+    "credit": "Berlin, Aleph, CC BY-SA 2.5",
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "stickers": [
+   {
+    "at": 0,
+    "until": "L1",
+    "emoji": "🛡️",
+    "x": 490,
+    "y": 1090,
+    "size": 250
+   },
+   {
+    "at": "L15",
+    "until": "END+9",
+    "emoji": "🛡️",
+    "x": 490,
+    "y": 1090,
+    "size": 250
+   },
+   {
+    "at": "L12:arrow",
+    "until": "L13",
+    "emoji": "🛡️",
+    "x": 490,
+    "y": 1070,
+    "size": 250
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      13.6,
+      50.35
+     ],
+     [
+      17.5,
+      46.5
+     ],
+     [
+      20.5,
+      42.0
+     ],
+     [
+      26,
+      36.5
+     ],
+     [
+      32,
+      33.2
+     ],
+     [
+      34.82,
+      31.9
+     ]
+    ],
+    "at": "L5",
+    "until": "L6:nobody+0.8",
+    "dur": 2.6,
+    "w": 10,
+    "speed": 160,
+    "col": "#FFC93C"
+   },
+   {
+    "pts": [
+     [
+      34.4,
+      31.45
+     ],
+     [
+      34.52,
+      31.6
+     ],
+     [
+      34.6,
+      31.7
+     ],
+     [
+      34.65,
+      31.755
+     ]
+    ],
+    "at": "L7:against",
+    "until": "L9",
+    "dur": 1.0,
+    "w": 15,
+    "speed": 130,
+    "col": "#FF5A4F"
+   },
+   {
+    "pts": [
+     [
+      34.82,
+      31.84
+     ],
+     [
+      34.78,
+      31.9
+     ],
+     [
+      34.7,
+      31.86
+     ],
+     [
+      34.665,
+      31.785
+     ]
+    ],
+    "at": "L7:four",
+    "until": "L9",
+    "dur": 1.2,
+    "w": 8,
+    "speed": 220
+   },
+   {
+    "pts": [
+     [
+      34.5,
+      31.54
+     ],
+     [
+      34.52,
+      31.62
+     ],
+     [
+      34.555,
+      31.66
+     ]
+    ],
+    "at": "L10:iron",
+    "until": "L11",
+    "dur": 0.7,
+    "w": 9,
+    "speed": 220,
+    "col": "#FF5A4F"
+   },
+   {
+    "pts": [
+     [
+      34.62,
+      31.62
+     ],
+     [
+      34.6,
+      31.66
+     ],
+     [
+      34.56,
+      31.665
+     ]
+    ],
+    "at": "L10:iron+0.1",
+    "until": "L11",
+    "dur": 0.6,
+    "w": 9,
+    "speed": 220
+   }
+  ],
+  "nodes": [
+   {
+    "lon": 13.4,
+    "lat": 52.5,
+    "at": "L1",
+    "until": "L5",
+    "label": "Germany",
+    "r": 16,
+    "dy": 62,
+    "dx": 0,
+    "size": 52
+   },
+   {
+    "lon": 35.0,
+    "lat": 31.5,
+    "at": "L1",
+    "until": "L6:nobody",
+    "label": "Israel",
+    "r": 16,
+    "dy": 66,
+    "dx": 0,
+    "size": 52
+   },
+   {
+    "lon": 13.6,
+    "lat": 50.35,
+    "at": "L5",
+    "until": "L6:nobody",
+    "label": "Czechoslovakia",
+    "r": 16,
+    "dy": -56,
+    "dx": 20,
+    "size": 50
+   },
+   {
+    "lon": 26,
+    "lat": 36.5,
+    "at": "L6",
+    "until": "L6:nobody+0.5",
+    "label": null,
+    "emoji": "🌙",
+    "esize": 150
+   },
+   {
+    "lon": 34.82,
+    "lat": 31.84,
+    "at": "L7",
+    "until": "L9",
+    "label": "Airfield",
+    "r": 14,
+    "dy": 0,
+    "dx": 30,
+    "align": "l",
+    "size": 46
+   },
+   {
+    "lon": 34.78,
+    "lat": 32.07,
+    "at": "L7:tel",
+    "until": "L9",
+    "label": "Tel Aviv",
+    "r": 14,
+    "dy": 0,
+    "dx": 30,
+    "align": "l",
+    "size": 50
+   },
+   {
+    "lon": 34.48,
+    "lat": 31.88,
+    "at": "L7:four+0.00",
+    "until": "L9",
+    "label": null,
+    "emoji": "✈️",
+    "esize": 105
+   },
+   {
+    "lon": 34.59,
+    "lat": 31.92,
+    "at": "L7:four+0.12",
+    "until": "L9",
+    "label": null,
+    "emoji": "✈️",
+    "esize": 105
+   },
+   {
+    "lon": 34.55,
+    "lat": 32.03,
+    "at": "L7:four+0.24",
+    "until": "L9",
+    "label": null,
+    "emoji": "✈️",
+    "esize": 105
+   },
+   {
+    "lon": 34.68,
+    "lat": 31.98,
+    "at": "L7:four+0.36",
+    "until": "L8:one",
+    "label": null,
+    "emoji": "✈️",
+    "esize": 105
+   },
+   {
+    "lon": 34.665,
+    "lat": 31.77,
+    "at": "L8:column",
+    "until": "L9",
+    "label": null,
+    "emoji": "🛑",
+    "esize": 130
+   },
+   {
+    "lon": 34.57,
+    "lat": 31.665,
+    "at": "L10:ashkelon",
+    "until": "L11",
+    "label": "Ashkelon",
+    "r": 14,
+    "dy": 70,
+    "dx": 90,
+    "size": 52
+   },
+   {
+    "lon": 34.557,
+    "lat": 31.68,
+    "at": "L10:stops",
+    "until": "L11",
+    "label": null,
+    "emoji": "💥",
+    "esize": 170
+   }
+  ],
+  "heads": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "Its first fighters:|*a German design*",
+    "size": 104
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "text": "*May 1948*|A country is born",
+    "size": 150,
+    "size2": 84
+   },
+   {
+    "at": "L3",
+    "until": "L4",
+    "text": "*12 days later*|An official army",
+    "size": 128,
+    "size2": 84
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "text": "US and UK:|*no planes for you*",
+    "size": 104
+   },
+   {
+    "at": "L5",
+    "until": "L6",
+    "text": "A version of the|*Messerschmitt*",
+    "size": 104
+   },
+   {
+    "at": "L6",
+    "until": "L6:nobody+0.5",
+    "text": "In pieces,|*at night*",
+    "size": 112
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "text": "*29 May 1948*|4 planes take off",
+    "size": 130,
+    "size2": 84
+   },
+   {
+    "at": "L8",
+    "until": "L8:but",
+    "text": "One pilot|*doesn't come back*",
+    "size": 104
+   },
+   {
+    "at": "L8:but",
+    "until": "L9",
+    "text": "The column|*stops*",
+    "size": 120
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "text": "Now, build|*our own*",
+    "size": 120
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "text": "*2011*|Iron Dome's first",
+    "size": 180,
+    "size2": 84
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "text": "*Arrow 3*|Stops missiles in space",
+    "size": 118,
+    "size2": 72
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "text": "*December 2025*|Handed to Germany",
+    "size": 108,
+    "size2": 80
+   },
+   {
+    "at": "L13",
+    "until": "L14",
+    "text": "*80 years*|after the Holocaust",
+    "size": 170,
+    "size2": 80
+   },
+   {
+    "at": "L15",
+    "until": "L15e+0.05",
+    "text": "Who guards|*Germany's sky?*",
+    "size": 112
+   }
+  ],
+  "comment": {
+   "at": "L14",
+   "until": "L15",
+   "word": "MONEY",
+   "word_at": "L14:comment#1",
+   "emoji": "💰",
+   "tease": "A shield *costs money*"
+  }
+ }
+}

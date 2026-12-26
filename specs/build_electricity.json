@@ -1,0 +1,773 @@
+{
+ "id": "build_electricity",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Israel lights up|*Jordan?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/build_electricity_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.1,
+  "maxpause": 0.2,
+  "gap": 0.13
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "Nineteen thirty two": "1932",
+  "nineteen forty eight": "1948",
+  "nineteen fifties": "1950s",
+  "nineteen sixty seven": "1967",
+  "two thousand nine": "2009",
+  "seventy percent": "70%"
+ },
+ "lines": [
+  {
+   "say": "Israel helps keep the lights on in Jordan.",
+   "gap": 0.12
+  },
+  {
+   "say": "But once, it was the other way around.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nineteen thirty two. A power plant opens on the Jordan River, on the Jordanian side, built to light up the land across the water.",
+   "gap": 0.12
+  },
+  {
+   "say": "Then, nineteen forty eight. War. The plant goes dark, for good.",
+   "gap": 0.12
+  },
+  {
+   "say": "The new country has no coal, and almost no oil.",
+   "gap": 0.12
+  },
+  {
+   "say": "In the nineteen fifties, heating water is banned, from ten in the morning to six in the evening.",
+   "gap": 0.12
+  },
+  {
+   "say": "So one engineer looks up. The sun is free.",
+   "gap": 0.12
+  },
+  {
+   "say": "By nineteen sixty seven, one home in twenty heats water on the roof. Today, it's most of them.",
+   "gap": 0.12
+  },
+  {
+   "say": "Then, two thousand nine. Deep under the sea: gas. Today it makes about seventy percent of Israel's electricity.",
+   "gap": 0.12
+  },
+  {
+   "say": "And it flows out, too. To Egypt. And to Jordan, where it makes about a third of the electricity.",
+   "gap": 0.12
+  },
+  {
+   "say": "But before the light, there had to be water. Comment Water, and I'll send it to you.",
+   "gap": 0.12
+  },
+  {
+   "say": "And that old power plant? Still there. In Jordan.",
+   "gap": 0.12
+  }
+ ],
+ "sources": [
+  {
+   "label": "BESA Center",
+   "at": 0.0,
+   "until": "L1e",
+   "year": 2026
+  },
+  {
+   "label": "Wikipedia: First Jordan Power House",
+   "at": "L2",
+   "until": "L3e"
+  },
+  {
+   "label": "Wikipedia: Solar power in Israel",
+   "at": "L5",
+   "until": "L7e"
+  },
+  {
+   "label": "BDO, Calcalist",
+   "at": "L8:today",
+   "until": "L8e",
+   "year": 2024
+  },
+  {
+   "label": "BESA Center",
+   "at": "L9",
+   "until": "L9e",
+   "year": 2026
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/pw_iss_coast.jpg",
+  "line1": "Who keeps the lights on",
+  "line2": "IN JORDAN?",
+  "sub": "BUILDING ISRAEL: ELECTRICITY",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "cam0": [
+   35.32,
+   32.52,
+   800
+  ],
+  "strip": {
+   "steps": [
+    "💧",
+    "💬",
+    "⚡",
+    "💰",
+    "🛡️"
+   ],
+   "lit": 2
+  },
+  "loop_at": "L11e+0.05",
+  "hook_y": 455,
+  "hook_size": 112,
+  "cams": [
+   {
+    "at": "L2:built",
+    "cam": [
+     35.2,
+     32.42,
+     700
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L3:the",
+    "cam": [
+     35.45,
+     32.62,
+     1100
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L7",
+    "cam": [
+     34.98,
+     32.02,
+     400
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L8",
+    "cam": [
+     34.72,
+     32.25,
+     520
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L8:today",
+    "cam": [
+     34.98,
+     31.98,
+     360
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L9:to",
+    "cam": [
+     34.7,
+     31.55,
+     360
+    ],
+    "dur": 0.9
+   },
+   {
+    "at": "L9:and#2",
+    "cam": [
+     35.32,
+     32.4,
+     620
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L11",
+    "cam": [
+     35.32,
+     32.52,
+     800
+    ],
+    "dur": 0.8
+   }
+  ],
+  "photos": [
+   {
+    "at": "L2",
+    "until": "L2:built",
+    "src": "photos/pw_naharayim.jpg",
+    "credit": "Power plant canal, American Colony",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "src": "photos/dz_sold49.jpg",
+    "credit": "Mobile power unit, Kluger, CC BY-SA 3.0",
+    "focus": [
+     0.55,
+     0.4
+    ],
+    "dim": 0.72
+   },
+   {
+    "at": "L5",
+    "until": "L6",
+    "src": "photos/hh_power2.jpg",
+    "credit": "Tel Aviv, IPPA, CC BY 4.0",
+    "dim": 0.62
+   },
+   {
+    "at": "L8:deep",
+    "until": "L8:today",
+    "src": "photos/pb_leviathan_rig.jpg",
+    "credit": "Leviathan rig, A. Bendavid, CC BY-SA 4.0",
+    "crop": [
+     0.3,
+     0,
+     1,
+     1
+    ],
+    "focus": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "src": "photos/cs_tlv3.jpg",
+    "credit": "Tel Aviv, Suicasmo, CC BY-SA 4.0",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  "stickers": [
+   {
+    "at": "L6:sun",
+    "until": "L7",
+    "emoji": "☀️",
+    "x": 490,
+    "y": 760,
+    "size": 330
+   },
+   {
+    "at": "L5:banned",
+    "until": "L6",
+    "emoji": "🚿",
+    "x": 490,
+    "y": 860,
+    "size": 260
+   },
+   {
+    "at": "L5:banned+0.25",
+    "until": "L6",
+    "emoji": "🚫",
+    "x": 490,
+    "y": 860,
+    "size": 400
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      34.74,
+      32.6
+     ],
+     [
+      34.92,
+      32.6
+     ],
+     [
+      35.2,
+      32.55
+     ],
+     [
+      35.5,
+      32.5
+     ],
+     [
+      35.86,
+      32.42
+     ]
+    ],
+    "at": 0,
+    "until": "L1",
+    "w": 15,
+    "speed": 230,
+    "col": "#FFC93C"
+   },
+   {
+    "pts": [
+     [
+      35.575,
+      32.64
+     ],
+     [
+      35.35,
+      32.6
+     ],
+     [
+      35.1,
+      32.52
+     ],
+     [
+      34.95,
+      32.35
+     ],
+     [
+      34.82,
+      32.1
+     ]
+    ],
+    "at": "L2:built",
+    "until": "L3:the",
+    "dur": 1.6,
+    "w": 14,
+    "speed": 200,
+    "col": "#FFC93C"
+   },
+   {
+    "pts": [
+     [
+      35.35,
+      32.6
+     ],
+     [
+      35.12,
+      32.72
+     ],
+     [
+      35.02,
+      32.8
+     ]
+    ],
+    "at": "L2:built+0.5",
+    "until": "L3:the",
+    "dur": 1.2,
+    "w": 11,
+    "speed": 200,
+    "col": "#FFC93C"
+   },
+   {
+    "pts": [
+     [
+      34.55,
+      31.66
+     ],
+     [
+      34.45,
+      31.52
+     ],
+     [
+      34.2,
+      31.36
+     ],
+     [
+      33.8,
+      31.2
+     ],
+     [
+      33.2,
+      31.05
+     ]
+    ],
+    "at": "L9:to",
+    "until": "L10",
+    "dur": 0.8,
+    "w": 14,
+    "speed": 200,
+    "col": "#FFC93C"
+   },
+   {
+    "pts": [
+     [
+      34.74,
+      32.6
+     ],
+     [
+      34.92,
+      32.6
+     ],
+     [
+      35.2,
+      32.55
+     ],
+     [
+      35.5,
+      32.5
+     ],
+     [
+      35.86,
+      32.42
+     ]
+    ],
+    "at": "L9:and#2",
+    "until": "L11e+0.05",
+    "dur": 1.0,
+    "w": 15,
+    "speed": 230,
+    "col": "#FFC93C"
+   }
+  ],
+  "nodes": [
+   {
+    "lon": 35.75,
+    "lat": 32.56,
+    "at": 0,
+    "until": "L1",
+    "label": "JORDAN",
+    "r": 0,
+    "dy": 0,
+    "size": 52
+   },
+   {
+    "lon": 34.95,
+    "lat": 32.72,
+    "at": 0,
+    "until": "L1",
+    "label": "ISRAEL",
+    "r": 0,
+    "dy": 0,
+    "dx": 40,
+    "size": 54
+   },
+   {
+    "lon": 35.575,
+    "lat": 32.64,
+    "at": "L1:other",
+    "until": "L2",
+    "label": "Power plant",
+    "r": 16,
+    "dy": -64,
+    "dx": 20,
+    "size": 48
+   },
+   {
+    "lon": 35.575,
+    "lat": 32.64,
+    "at": "L2:built",
+    "until": "L3:the",
+    "label": "Power plant",
+    "r": 16,
+    "dy": -64,
+    "dx": 0,
+    "size": 46
+   },
+   {
+    "lon": 35.575,
+    "lat": 32.64,
+    "at": "L3:the",
+    "until": "L4",
+    "label": null,
+    "emoji": "🏭",
+    "esize": 200
+   },
+   {
+    "lon": 34.42,
+    "lat": 32.15,
+    "at": "L8",
+    "until": "L8:deep",
+    "label": "Mediterranean|Sea",
+    "r": 0,
+    "dy": 0,
+    "dx": 0,
+    "size": 54
+   },
+   {
+    "lon": 33.95,
+    "lat": 31.02,
+    "at": "L9:egypt",
+    "until": "L9:and#2",
+    "label": "EGYPT",
+    "r": 0,
+    "dy": 0,
+    "size": 54,
+    "dx": 40
+   },
+   {
+    "lon": 35.8,
+    "lat": 32.62,
+    "at": "L9:jordan",
+    "until": "L10",
+    "label": "JORDAN",
+    "r": 0,
+    "dy": 0,
+    "size": 54
+   },
+   {
+    "lon": 35.575,
+    "lat": 32.64,
+    "at": "L11:plant",
+    "until": "L11e+0.05",
+    "label": "1932 plant",
+    "r": 16,
+    "dy": -70,
+    "dx": -20,
+    "size": 48
+   }
+  ],
+  "sea": {
+   "at": "L8",
+   "until": "L8:deep+0.3"
+  },
+  "dots": {
+   "steps": [
+    [
+     "L7",
+     0
+    ],
+    [
+     "L7:one",
+     0
+    ],
+    [
+     "L7:one+0.3",
+     5
+    ],
+    [
+     "L7:today",
+     5
+    ],
+    [
+     "L7:most+0.4",
+     90
+    ],
+    [
+     "L8",
+     90
+    ]
+   ],
+   "points": [
+    [
+     34.8,
+     32.07,
+     30,
+     0.055
+    ],
+    [
+     35.17,
+     31.8,
+     9,
+     0.018
+    ],
+    [
+     35.02,
+     32.78,
+     10,
+     0.03
+    ],
+    [
+     34.79,
+     31.25,
+     8,
+     0.03
+    ],
+    [
+     34.88,
+     32.3,
+     6,
+     0.04
+    ],
+    [
+     34.68,
+     31.8,
+     5,
+     0.02
+    ],
+    [
+     34.6,
+     31.67,
+     3,
+     0.012
+    ],
+    [
+     34.95,
+     32.52,
+     4,
+     0.03
+    ],
+    [
+     35.28,
+     32.7,
+     5,
+     0.04
+    ],
+    [
+     35.12,
+     32.98,
+     3,
+     0.02
+    ],
+    [
+     34.95,
+     29.6,
+     1,
+     0.005
+    ]
+   ],
+   "until": "L8"
+  },
+  "heads": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "It used to be|*the other way*",
+    "size": 112
+   },
+   {
+    "at": "L2",
+    "until": "L2:built",
+    "text": "*1932*|On the Jordan River",
+    "size": 170,
+    "size2": 78
+   },
+   {
+    "at": "L2:built",
+    "until": "L3",
+    "text": "Built to light|*this side*",
+    "size": 112
+   },
+   {
+    "at": "L3",
+    "until": "L3:the",
+    "text": "*1948*|War",
+    "size": 190,
+    "size2": 120
+   },
+   {
+    "at": "L3:the",
+    "until": "L4",
+    "text": "The plant|*goes dark*",
+    "size": 112
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "text": "No coal.|*Almost no oil.*",
+    "size": 112
+   },
+   {
+    "at": "L5",
+    "until": "L6",
+    "text": "*1950s*|No hot water, 10 to 6",
+    "size": 160,
+    "size2": 74
+   },
+   {
+    "at": "L6",
+    "until": "L6:sun",
+    "text": "One engineer|*looks up*",
+    "size": 112
+   },
+   {
+    "at": "L6:sun",
+    "until": "L7",
+    "text": "The sun|*is free*",
+    "size": 130
+   },
+   {
+    "at": "L7",
+    "until": "L7:today",
+    "text": "*1967*|1 home in 20",
+    "size": 170,
+    "size2": 88
+   },
+   {
+    "at": "L7:today",
+    "until": "L8",
+    "text": "*Today*|Most homes",
+    "size": 150,
+    "size2": 96
+   },
+   {
+    "at": "L8",
+    "until": "L8:deep",
+    "text": "*2009*",
+    "size": 190,
+    "y": 430
+   },
+   {
+    "at": "L8:deep",
+    "until": "L8:today",
+    "text": "Under the sea:|*gas*",
+    "size": 118
+   },
+   {
+    "at": "L8:today",
+    "until": "L9",
+    "text": "Gas keeps|*the lights on*",
+    "size": 112
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "text": "And it|*flows out, too*",
+    "size": 112
+   },
+   {
+    "at": "L11",
+    "until": "L11e+0.05",
+    "text": "The old plant?|*Still there.*",
+    "size": 112
+   }
+  ],
+  "bigs": [
+   {
+    "at": "L8:seventy",
+    "until": "L9",
+    "value": 71,
+    "from": 0,
+    "suffix": "%",
+    "label": "of Israel's electricity, 2024",
+    "dur": 0.8,
+    "size": 190
+   },
+   {
+    "at": "L9:third",
+    "until": "L10",
+    "value": 1,
+    "from": 1,
+    "prefix": "~",
+    "suffix": "/3",
+    "label": "of Jordan's electricity",
+    "dur": 0.1,
+    "size": 180
+   }
+  ],
+  "comment": {
+   "at": "L10",
+   "until": "L11",
+   "word": "WATER",
+   "word_at": "L10:comment",
+   "emoji": "💧",
+   "tease": "Before the light: *water*"
+  }
+ }
+}
