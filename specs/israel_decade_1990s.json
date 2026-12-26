@@ -2,10 +2,17 @@
  "id": "israel_decade_1990s",
  "hook": "Israel's whole *1990s*|on one map.",
  "subs_replace": {
-  "four and a half million": "4.5 million",
+  "nine, four and a half million": "4.5 million",
+  "end of nineteen ninety": "end of 1999",
+  "country of four and": "country of",
+  "a half million": "4.5 million",
+  "two hundred and eighty seven": "$287",
+  "million dollars": "million",
+  "Comment two thousand": "Comment 2000",
+  "for the two": "for the",
+  "thousands": "2000s",
   "thirty six": "36",
   "Fourteen thousand": "14,000",
-  "two hundred and eighty seven million dollars": "$287 million",
   "forty": "40",
   "turns fifty": "turns 50",
   "six million": "6 million",
@@ -16,8 +23,7 @@
   "Nineteen ninety five": "1995",
   "Nineteen ninety eight": "1998",
   "nineteen ninety nine": "1999",
-  "Nineteen ninety": "1990",
-  "two thousand for the two thousands": "2000 for the 2000s"
+  "Nineteen ninety": "1990"
  },
  "data": {
   "strip": {
@@ -337,6 +343,19 @@
     "ref": "4 Nov 1995"
    },
    {
+    "at": "L16:killer",
+    "fly": "L16-0.1",
+    "lon": 34.7806,
+    "lat": 32.0805,
+    "cam": [
+     34.9,
+     32.05,
+     150
+    ],
+    "nopath": true,
+    "ref": "Rabin's family, funeral, 6 Nov 1995"
+   },
+   {
     "at": "L18:israelis",
     "fly": "L17-0.2",
     "lon": 34.79,
@@ -369,6 +388,8 @@
     ],
     "place": "BIRMINGHAM",
     "icon": "🎤",
+    "icon_dx": -108,
+    "icon_dy": 20,
     "ref": "Eurovision, 9 May 1998"
    },
    {
@@ -416,15 +437,11 @@
     "at": -1,
     "until": 0.62,
     "file": "photos/dec_oslo.jpg",
-    "dim": 0.3,
-    "kb": [
-     0.5,
-     0.45,
-     1.04,
-     0.5,
-     0.45,
-     1.12
-    ]
+    "dim": 0.15,
+    "fit": true,
+    "z": 1.45,
+    "cx": 0.5,
+    "y0": 1230
    },
    {
     "at": 0.62,
@@ -432,12 +449,12 @@
     "file": "photos/dec_gulf_family2.jpg",
     "dim": 0.3,
     "kb": [
-     0.5,
-     0.45,
-     1.04,
-     0.5,
-     0.45,
-     1.12
+     0.3,
+     0.4,
+     1.0,
+     0.26,
+     0.4,
+     1.06
     ]
    },
    {
@@ -460,12 +477,12 @@
     "file": "photos/dec_arad.jpg",
     "dim": 0.3,
     "kb": [
-     0.5,
-     0.45,
-     1.04,
-     0.5,
-     0.45,
-     1.12
+     0.33,
+     0.4,
+     1.12,
+     0.34,
+     0.35,
+     1.2
     ]
    },
    {
@@ -486,7 +503,10 @@
     "at": "L4",
     "until": "L4e+0.05",
     "file": "photos/dec_gulf_family2.jpg",
-    "credit": "Government Press Office"
+    "credit": "Government Press Office",
+    "fit": true,
+    "z": 1.45,
+    "cx": 0.38
    },
    {
     "at": "L6:land",
@@ -508,25 +528,36 @@
     "file": "photos/sol_idf1.jpg",
     "credit": "IDF Archive",
     "kb": [
-     0.55,
-     0.3,
-     1.25,
-     0.72,
-     0.3,
-     1.4
+     0.78,
+     0.4,
+     1.04,
+     0.62,
+     0.4,
+     1.12
     ]
    },
    {
     "at": "L9",
     "until": "L9e+0.05",
     "file": "photos/dec_arad.jpg",
-    "credit": "Government Press Office"
+    "credit": "Government Press Office",
+    "kb": [
+     0.33,
+     0.4,
+     1.12,
+     0.34,
+     0.35,
+     1.24
+    ]
    },
    {
     "at": "L11",
     "until": "L11:hand+0.45",
     "file": "photos/dec_oslo.jpg",
-    "credit": "Vince Musi, White House"
+    "credit": "Vince Musi, White House",
+    "fit": true,
+    "z": 1.45,
+    "cx": 0.5
    },
    {
     "at": "L12:yes",
@@ -541,19 +572,22 @@
     "at": "L13:suicide",
     "until": "L13e+0.05",
     "file": "photos/dec_bus94.jpg",
-    "credit": "Dan Hadani Archive"
+    "credit": "Beni Birk, Hadani Archive"
    },
    {
     "at": "L16",
     "until": "L16e+0.05",
     "file": "photos/dec_rabin_funeral.jpg",
-    "credit": "Government Press Office"
+    "credit": "Government Press Office",
+    "fit": true,
+    "z": 1.45,
+    "cx": 0.45
    },
    {
     "at": "L19:wins",
     "until": "L19:and-0.05",
     "file": "photos/dec_dana09.jpg",
-    "credit": "Kruczynski"
+    "credit": "D. Kruczynski, 2009"
    }
   ],
   "map_style": "holo",
@@ -665,11 +699,11 @@
   },
   {
    "say": "That same year, Dana International wins Eurovision, and Israel turns fifty.",
-   "sub_he": "באותה שנה דנה אינטרנשיונל זוכה באירוויזיון,|וישראל חוגגת 50."
+   "sub_he": "באותה שנה,|דנה אינטרנשיונל זוכה באירוויזיון,|וישראל חוגגת 50."
   },
   {
    "say": "By the end of nineteen ninety nine, four and a half million people are over six million.",
-   "sub_he": "בסוף 1999, ארבעה וחצי מיליון|הם כבר יותר משישה מיליון."
+   "sub_he": "בסוף 1999,|ארבעה וחצי מיליון|הם כבר יותר משישה מיליון."
   },
   {
    "say": "Comment two thousand for the two thousands.",
@@ -709,7 +743,7 @@
  },
  "caption_en": "Comment 2000 for the 2000s\n\nThe whole 1990s in Israel, on one map:\n\n1990: the Soviet gates open. 956,319 immigrants arrive from 1990 to 1999, to a country of about 4.5 million.\n1991: Iraq fires about 40 missiles at Israel. Israel does not fire back. Four months later, Operation Solomon brings more than 14,000 Ethiopian Jews in 36 hours. One plane carries over 1,000 people.\n1992: Yael Arad wins silver in judo, Israel's first Olympic medal.\n1993: the Rabin and Arafat handshake at the White House.\n1994: peace with Jordan. The same year, an Israeli, Baruch Goldstein, murders 29 Palestinians at prayer in Hebron, and HAMAS suicide bombers attack buses. The Dizengoff bus bombing kills 22.\n1995: Prime Minister Yitzhak Rabin is murdered by an Israeli after a peace rally in Tel Aviv.\n1998: ICQ is sold to AOL for $287 million, Dana International wins Eurovision, and Israel turns 50.\n1999: more than 6 million people live here.\n\nWhich moment do you remember?\n\nFollow @noamroz__ for the next decade.",
  "caption_he": "כל שנות ה-90 בישראל, על מפה אחת: העלייה מברית המועצות, הטילים מעיראק, מבצע שלמה, המדליה האולימפית הראשונה, הסכמי אוסלו, השלום עם ירדן, הטבח בחברון ופיגועי ההתאבדות של חמאס, רצח רבין, ICQ ודנה אינטרנשיונל.\n\nכתבו 2000 בתגובות, ואשלח לכם את שנות ה-2000.",
- "caption_sources": "Sources: Israel CBS via Jewish Virtual Library; Israel Ministry of Foreign Affairs; Guinness World Records; AOL filing to the US SEC, June 1998.\nPhotos: Government Press Office of Israel, IDF Archive (CC BY-SA), Dan Hadani Archive, National Library of Israel (CC BY 4.0), Vince Musi / The White House, Dana International by Daniel Kruczynski (CC BY-SA 2.0, 2009). Made with AI tools.",
+ "caption_sources": "Sources: Israel CBS via Jewish Virtual Library; Israel Ministry of Foreign Affairs; Guinness World Records; AOL filing to the US SEC, June 1998.\nPhotos: Government Press Office of Israel, IDF Archive (CC BY-SA), Beni Birk, Dan Hadani Archive, National Library of Israel (CC BY), Vince Musi / The White House, Dana International by Daniel Kruczynski (CC BY-SA 2.0, 2009). Made with AI tools.",
  "hashtags": [
   "#Israel",
   "#IsraelHistory",

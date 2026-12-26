@@ -34,7 +34,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   years_until anchor where the year counter fades out (default: first end card)
   note      {text, he, at, until}  small gold pill top left (e.g. "According to the Bible" / "לפי התנ\"ך")
   progress  {steps: [[en, he], ...], lit: 1, part, of, he, show: [[at, until], ...], next_at}  series bar at the top
-  banners   [{at, until, text, he}]  time-jump ribbon in the map band ("Two generations later")
+  banners   [{at, until, text, he, size}]  time-jump ribbon in the map band ("Two generations later")
   cards     [{at, until, title, he, lines: [{text, he, size}], src}]  full-screen dated card over a dimmed map
   labels    [{text, lon, lat, kmin, kmax, prio}]  replaces the default modern labels ("|" = two lines)
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
@@ -711,9 +711,9 @@ def run(S):
             ba = win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3)
             if ba <= 0.01: continue
             with LAY.role("banner"):
-                ww = max(cv.tw(b["text"], 64), he_w(b.get("he", ""), 46) if b.get("he") else 0) + 90
+                bs = b.get("size", 64); ww = max(cv.tw(b["text"], bs), he_w(b.get("he", ""), 46) if b.get("he") else 0) + 90
                 cv.rrect(CXS() - ww / 2, 700, ww, 190, 30, "#0B1730", 0.86 * ba, stroke=GOLD, lw=3, sa=0.9 * ba)
-                cv.text(b["text"], CXS(), 760, 64, GOLD, ba, maxw=820)
+                cv.text(b["text"], CXS(), 760, bs, GOLD, ba, maxw=820)
                 if b.get("he"): hebrew(cv, b["he"], CXS(), 834, 46, (255, 255, 255), ba)
         # ---------------- full-screen dated cards (no imagery)
         for c in BIG:

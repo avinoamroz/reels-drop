@@ -5,7 +5,8 @@
   "eighteen": "18",
   "thirty people": "30 people",
   "about a thousand": "about 1,000",
-  "three thousand": "3,000",
+  "Israelis and three": "Israelis and",
+  "thousand Palestinians": "3,000 Palestinians",
   "four thousand": "4,000",
   "thirty four": "34",
   "Sixteen": "16",
@@ -396,6 +397,7 @@
    {
     "at": "L6:about",
     "until": "L6e",
+    "size": 46,
     "text": "1,000 Israelis, 3,000 Palestinians",
     "he": "כאלף ישראלים, כ-3,000 פלסטינים"
    }
@@ -416,7 +418,7 @@
     "at": -1,
     "until": 0.62,
     "file": "photos/dec_ramon.jpg",
-    "dim": 0.3,
+    "dim": 0.15,
     "kb": [
      0.5,
      0.45,
@@ -424,7 +426,10 @@
      0.5,
      0.45,
      1.12
-    ]
+    ],
+    "fit": true,
+    "z": 1.0,
+    "y0": 1330
    },
    {
     "at": 0.62,
@@ -432,12 +437,12 @@
     "file": "photos/dec_fridman1.jpg",
     "dim": 0.3,
     "kb": [
-     0.5,
-     0.45,
-     1.04,
-     0.5,
-     0.45,
-     1.12
+     0.62,
+     0.7,
+     1.6,
+     0.62,
+     0.72,
+     1.7
     ]
    },
    {
@@ -457,7 +462,7 @@
    {
     "at": 1.7,
     "until": 2.25,
-    "file": "photos/dec_kfar.jpg",
+    "file": "photos/dec_kfar2.jpg",
     "dim": 0.3,
     "kb": [
      0.5,
@@ -466,25 +471,43 @@
      0.5,
      0.45,
      1.12
-    ]
+    ],
+    "fit": true,
+    "z": 1.5,
+    "cx": 0.42
    },
    {
     "at": "L5:walks",
     "until": "L5e+0.05",
-    "file": "photos/dec_park1.jpg",
-    "credit": "IDF"
+    "file": "photos/dec_park3.jpg",
+    "credit": "IDF Spokesperson",
+    "fit": true,
+    "z": 1.55,
+    "cx": 0.4,
+    "y0": 800
    },
    {
     "at": "L8",
     "until": "L8e+0.05",
     "file": "photos/dec_ramon.jpg",
-    "credit": "NASA"
+    "credit": "NASA",
+    "fit": true,
+    "z": 1.0,
+    "y0": 1150
    },
    {
     "at": "L11",
     "until": "L12e+0.05",
     "file": "photos/dec_fridman1.jpg",
-    "credit": "Government Press Office"
+    "credit": "Government Press Office",
+    "kb": [
+     0.55,
+     0.3,
+     1.0,
+     0.62,
+     0.8,
+     1.9
+    ]
    },
    {
     "at": "L14:soldiers",
@@ -495,14 +518,25 @@
    {
     "at": "L17:almost",
     "until": "L17e+0.05",
-    "file": "photos/dec_kfar.jpg",
-    "credit": "PikiWiki Israel"
+    "file": "photos/dec_kfar2.jpg",
+    "credit": "PikiWiki Israel",
+    "fit": true,
+    "z": 1.5,
+    "cx": 0.42
    },
    {
     "at": "L20:hit",
     "until": "L20:and#2-0.05",
     "file": "photos/gmw_rockets.jpg",
-    "credit": "Oren Rosenfeld"
+    "credit": "Oren Rosenfeld",
+    "kb": [
+     0.86,
+     0.25,
+     1.15,
+     0.88,
+     0.2,
+     1.5
+    ]
    }
   ],
   "map_style": "holo",
@@ -558,7 +592,7 @@
   },
   {
    "say": "A HAMAS bomber walks into a hotel dinner, and kills thirty people.",
-   "sub_he": "מחבל חמאס נכנס לארוחת הסדר במלון,|ורוצח 30 איש."
+   "sub_he": "מחבל חמאס נכנס|לארוחת הסדר במלון,|ורוצח 30 איש."
   },
   {
    "say": "In under five years, about a thousand Israelis and three thousand Palestinians are killed.",
@@ -594,7 +628,7 @@
   },
   {
    "say": "Israel pulls all its soldiers and settlers out of Gaza. So what comes next?",
-   "sub_he": "ישראל מוציאה מעזה את כל החיילים והמתיישבים.|אז מה קורה אחר כך?"
+   "sub_he": "ישראל מוציאה מעזה|את כל החיילים והמתיישבים.|אז מה קורה אחר כך?"
   },
   {
    "say": "Two thousand and six.",
@@ -618,7 +652,7 @@
   },
   {
    "say": "The next year, rockets and mortars hit the south, and it ends in war.",
-   "sub_he": "שנה אחר כך רקטות ופצמ\"רים פוגעים בדרום,|וזה נגמר במלחמה."
+   "sub_he": "שנה אחר כך,|רקטות ופצמ\"רים פוגעים בדרום,|וזה נגמר במלחמה."
   },
   {
    "say": "And in that same decade? Israelis win five Nobel prizes.",
@@ -626,7 +660,7 @@
   },
   {
    "say": "The fifth, in two thousand and nine, goes to Ada Yonath, the first Israeli woman to win one.",
-   "sub_he": "החמישי, ב-2009, לעדה יונת,|הישראלית הראשונה שזוכה בנובל."
+   "sub_he": "החמישי,|ב-2009,|לעדה יונת,|הישראלית הראשונה שזוכה בנובל."
   },
   {
    "say": "Which moment did I miss?",
