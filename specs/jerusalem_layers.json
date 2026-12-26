@@ -2,7 +2,7 @@
  "id": "jerusalem_layers",
  "account": "noamroz__",
  "template": "strata",
- "hook": "What's *10 meters*|under Jerusalem?",
+ "hook": "What's *10* *meters*|under Jerusalem?",
  "music": {
   "bed": "journey",
   "lufs": -16,
@@ -88,7 +88,354 @@
   "Twenty-six hundred": "2,600",
   "twenty-seven hundred": "2,700"
  },
- "data": {},
+ "data": {
+  "dir": "templates/data/strata_jlm",
+  "note": "Illustration. Facts: Israel Antiquities Authority",
+  "layers": [
+   {
+    "img": "surface.jpg",
+    "focus": 0.5
+   },
+   {
+    "img": "quarter.jpg",
+    "focus": 0.47
+   },
+   {
+    "img": "ottoman.jpg",
+    "focus": 0.5
+   },
+   {
+    "img": "early.jpg",
+    "focus": 0.46
+   },
+   {
+    "img": "street.jpg",
+    "focus": 0.53
+   },
+   {
+    "img": "house.jpg",
+    "focus": 0.45
+   },
+   {
+    "img": "bedrock.jpg",
+    "focus": 0.47
+   }
+  ],
+  "cam": [
+   {
+    "at": 0,
+    "layer": 0
+   },
+   {
+    "at": "L1:hit-0.15",
+    "layer": 2.95,
+    "zoom": 0.35,
+    "zy": 0.1135,
+    "cx": 250,
+    "d": 0.55
+   },
+   {
+    "at": "L1:fall-0.1",
+    "layer": 0.35,
+    "d": 0.6
+   },
+   {
+    "at": "L2-0.25",
+    "layer": 1,
+    "d": 0.6
+   },
+   {
+    "at": "L3-0.15",
+    "layer": 2,
+    "d": 0.6
+   },
+   {
+    "at": "L4-0.15",
+    "layer": 3,
+    "d": 0.6
+   },
+   {
+    "at": "L5:generation",
+    "layer": 2,
+    "zoom": 0.36,
+    "cx": 250,
+    "d": 0.6
+   },
+   {
+    "at": "L6-0.2",
+    "layer": 4,
+    "d": 1.5
+   },
+   {
+    "at": "L8:lift-0.1",
+    "layer": 4.12,
+    "d": 0.8
+   },
+   {
+    "at": "L9-0.35",
+    "layer": 5,
+    "d": 0.8
+   },
+   {
+    "at": "L12-0.2",
+    "layer": 6,
+    "d": 0.8
+   },
+   {
+    "at": "L14:stand",
+    "layer": 0,
+    "d": 2.0
+   }
+  ],
+  "scan": [
+   {
+    "at": 0,
+    "layer": 0,
+    "to": 0.66
+   },
+   {
+    "at": "L2+0.35",
+    "layer": 1,
+    "d": 0.75
+   },
+   {
+    "at": "L3+0.45",
+    "layer": 2,
+    "d": 0.75
+   },
+   {
+    "at": "L4+0.4",
+    "layer": 3,
+    "d": 0.75
+   },
+   {
+    "at": "L6:feet-0.05",
+    "layer": 4,
+    "d": 0.75
+   },
+   {
+    "at": "L9+0.35",
+    "layer": 5,
+    "d": 0.75
+   },
+   {
+    "at": "L12+0.4",
+    "layer": 6,
+    "to": 1.0,
+    "d": 0.75
+   },
+   {
+    "at": "L14:look",
+    "layer": 0,
+    "to": 0.66,
+    "d": 1.0
+   }
+  ],
+  "photo": [
+   {
+    "at": "L1",
+    "until": "L1:hit",
+    "photo": "photos/bB_tc_wall.jpg",
+    "kb": [
+     0.42,
+     0.5,
+     1.0,
+     0.36,
+     0.55,
+     1.25
+    ],
+    "credit": "Photo: Gary Todd, CC0. Western Wall plaza, 2018"
+   }
+  ],
+  "macro": [
+   {
+    "at": "L7:scratched-0.1",
+    "until": "L8",
+    "img": "board.jpg",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.5,
+     1.15
+    ]
+   }
+  ],
+  "section": {
+   "at": "L1:hit+0.15",
+   "until": "L1:Let's+0.25",
+   "count": 15,
+   "unit": "layers",
+   "sub": "in one hole"
+  },
+  "title": [
+   {
+    "at": "L2",
+    "until": "L3-0.1",
+    "big": "1967",
+    "small": "The Moroccan Quarter"
+   },
+   {
+    "at": "L3:Ottomans",
+    "until": "L3:Middle-0.05",
+    "big": "The Ottomans",
+    "small": "from 1517",
+    "size": 110
+   },
+   {
+    "at": "L3:Middle",
+    "until": "L4-0.1",
+    "big": "Middle Ages",
+    "small": "vaults on top of vaults",
+    "size": 110
+   },
+   {
+    "at": "L4",
+    "until": "L5:generation",
+    "big": "The 700s",
+    "small": "An early Muslim house",
+    "size": 120
+   },
+   {
+    "at": "L6:almost",
+    "until": "L6:Roman-0.05",
+    "big": "Almost 6 meters",
+    "small": "down",
+    "size": 100
+   },
+   {
+    "at": "L6:Roman",
+    "until": "L7:scratched-0.1",
+    "big": "Roman street",
+    "small": "The main road, 2nd century",
+    "size": 110
+   },
+   {
+    "at": "L7:scratched",
+    "until": "L8",
+    "big": "Game boards",
+    "small": "scratched into the stones",
+    "size": 110
+   },
+   {
+    "at": "L8:lift",
+    "until": "L9-0.3",
+    "big": "Lift the stones",
+    "size": 110
+   },
+   {
+    "at": "L9:kingdom",
+    "until": "L10",
+    "big": "2,600 years old",
+    "small": "Kingdom of Judah",
+    "size": 106,
+    "from": 0,
+    "to": 2600
+   },
+   {
+    "at": "L10:tiny",
+    "until": "L11",
+    "big": "A lump of clay",
+    "small": "found in the dirt",
+    "size": 106
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "big": "The mayor",
+    "small": "of biblical Jerusalem",
+    "size": 120
+   },
+   {
+    "at": "L12",
+    "until": "L12:One",
+    "big": "10 meters",
+    "small": "Bedrock",
+    "size": 130
+   },
+   {
+    "at": "L12:One",
+    "until": "L13",
+    "big": "2,700 years",
+    "small": "in one hole",
+    "size": 130
+   }
+  ],
+  "labels": {
+   "at": "L5:generation",
+   "until": "L6-0.1",
+   "rows": [
+    [
+     3,
+     "The 700s"
+    ],
+    [
+     2,
+     "Middle Ages"
+    ],
+    [
+     1,
+     "Moroccan Quarter"
+    ]
+   ]
+  },
+  "dim": [
+   {
+    "at": "L6:eleven",
+    "until": "L7:scratched-0.1",
+    "layer": 4,
+    "y": 0.62,
+    "text": "11 m",
+    "x0": 290,
+    "x1": 910
+   }
+  ],
+  "person": {
+   "at": "L9:walls",
+   "until": "L10:tiny-0.2",
+   "layer": 5,
+   "x": 490,
+   "foot": 0.63,
+   "h": 300,
+   "text": "You"
+  },
+  "lift": {
+   "at": "L8:lift",
+   "layer": 4,
+   "y0": 0.575,
+   "y1": 0.655,
+   "h": 150
+  },
+  "seal": {
+   "at": "L10:tiny",
+   "until": "L12-0.1",
+   "he_at": "L10:Hebrew",
+   "he": "שר העיר",
+   "en_at": "L10:governor",
+   "en": "Governor of the city"
+  },
+  "depth": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    6,
+    10
+   ]
+  ],
+  "cta": {
+   "at": "L13:Want",
+   "until": "L14",
+   "word": "FORTRESS",
+   "sub": "Masada, cut open"
+  }
+ },
  "sources": [
   {
    "label": "Israel Antiquities Authority Reports 63",

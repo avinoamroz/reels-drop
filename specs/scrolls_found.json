@@ -83,7 +83,483 @@
   "Eleven caves": "11 caves",
   "nine hundred": "900"
  },
- "data": {},
+ "data": {
+  "dir": "templates/data/ink_scrolls",
+  "note": "Illustration",
+  "sheets": [
+   {
+    "at": 0,
+    "kind": "ink",
+    "img": "shepherd.jpg",
+    "drawn": true,
+    "z": [
+     0.45,
+     0.5,
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "at": "L1",
+    "kind": "photo",
+    "photo": "photos/nm_qumran.jpg",
+    "h": 700,
+    "credit": "Photo: James Emery, CC BY 2.0. Qumran"
+   },
+   {
+    "at": "L1:shepherd-0.1",
+    "kind": "ink",
+    "img": "shepherd.jpg",
+    "d": 0.8,
+    "z": [
+     0.75,
+     0.52,
+     1.35,
+     1.5
+    ]
+   },
+   {
+    "at": "L2",
+    "kind": "ink",
+    "img": "shepherd.jpg",
+    "drawn": true,
+    "cut": true,
+    "z": [
+     0.45,
+     0.5,
+     1.0,
+     1.12
+    ]
+   },
+   {
+    "at": "L2:something-0.1",
+    "kind": "ink",
+    "img": "jars.jpg",
+    "d": 0.45,
+    "top": 0.2,
+    "z": [
+     0.6,
+     0.65,
+     1.0,
+     1.18
+    ],
+    "shake": "L2:breaks"
+   },
+   {
+    "at": "L3-0.1",
+    "kind": "ink",
+    "img": "seven.jpg",
+    "d": 0.9,
+    "fit": [
+     0.5,
+     220,
+     425
+    ],
+    "z": [
+     0.45,
+     0.5,
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "at": "L4:Four-0.15",
+    "kind": "ink",
+    "img": "seven.jpg",
+    "crop": [
+     0.685,
+     0.935
+    ],
+    "place": 760,
+    "d": 0.5
+   },
+   {
+    "at": "L5-0.15",
+    "kind": "route",
+    "names": [
+     "Jerusalem",
+     "Bethlehem"
+    ],
+    "there": "L5:Bethlehem",
+    "back": "L5:comes"
+   },
+   {
+    "at": "L6-0.1",
+    "kind": "photo",
+    "photo": "photos/n8_par_queens.jpg",
+    "h": 600,
+    "kb": [
+     0.62,
+     0.5,
+     1.0,
+     0.66,
+     0.5,
+     1.08
+    ],
+    "credit": "UN, 29 Nov 1947. Public domain"
+   },
+   {
+    "at": "L6:Jewish-0.35",
+    "kind": "photo",
+    "photo": "photos/n8_par_jlm.jpg",
+    "h": 620,
+    "kb": [
+     0.4,
+     0.5,
+     1.0,
+     0.4,
+     0.5,
+     1.1
+    ],
+    "credit": "Jerusalem, 30 Nov 1947. M. M. Levin, NLI, CC BY 4.0"
+   },
+   {
+    "at": "L7",
+    "kind": "ink",
+    "img": "seven.jpg",
+    "crop": [
+     0.685,
+     0.935
+    ],
+    "place": 760,
+    "d": 0.5
+   },
+   {
+    "at": "L7:nineteen-0.2",
+    "kind": "ad",
+    "head": "The Wall Street Journal",
+    "circle": "L7:sale-0.35",
+    "lines": [
+     [
+      "Miscellaneous for Sale",
+      54
+     ],
+     [
+      "\"The Four Dead Sea Scrolls\"",
+      54
+     ],
+     [
+      "Biblical Manuscripts dating back to",
+      40
+     ],
+     [
+      "at least 200 BC are for sale.",
+      40
+     ],
+     [
+      "This would be an ideal gift ...",
+      40
+     ]
+    ],
+    "src": "Text of the ad, 1 June 1954. Redrawn"
+   },
+   {
+    "at": "L8-0.1",
+    "kind": "graph",
+    "v0": "$100",
+    "y0": 1947,
+    "y1": 1954,
+    "rise": "L8:quarter"
+   },
+   {
+    "at": "L9-0.1",
+    "kind": "long",
+    "strip": "photos/hn_isaiah.jpg",
+    "page": "photos/jd_isaiah53.jpg",
+    "zoom_at": "L9:thousand-0.5",
+    "dim": "7 meters",
+    "dim_at": "L9:Seven",
+    "credit": "Isaiah scroll. Ardon Bar Hama, public domain"
+   },
+   {
+    "at": "L10-0.1",
+    "kind": "ink",
+    "img": "cliffs.jpg",
+    "d": 0.7,
+    "fit": [
+     1.0,
+     0,
+     330
+    ],
+    "z": [
+     0.45,
+     0.5,
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "at": "L12-0.1",
+    "kind": "ink",
+    "img": "shepherd.jpg",
+    "d": 0.7,
+    "z": [
+     0.45,
+     0.5,
+     1.06,
+     1.0
+    ]
+   }
+  ],
+  "throw": [
+   {
+    "at": 0.12,
+    "d": 1.0,
+    "hold": 1,
+    "p0": [
+     0.765,
+     0.485
+    ],
+    "p1": [
+     0.175,
+     0.515
+    ],
+    "bend": 230
+   },
+   {
+    "at": "L2:throws",
+    "d": 0.85,
+    "hold": 1,
+    "p0": [
+     0.765,
+     0.485
+    ],
+    "p1": [
+     0.175,
+     0.515
+    ],
+    "bend": 230
+   }
+  ],
+  "marks": [
+   {
+    "at": "L3:seven-0.1",
+    "until": "L4:Four-0.2",
+    "step": 0.13,
+    "pts": [
+     [
+      0.359,
+      0.326
+     ],
+     [
+      0.444,
+      0.321
+     ],
+     [
+      0.534,
+      0.326
+     ],
+     [
+      0.274,
+      0.606
+     ],
+     [
+      0.369,
+      0.616
+     ],
+     [
+      0.454,
+      0.651
+     ],
+     [
+      0.584,
+      0.621
+     ]
+    ]
+   },
+   {
+    "at": "L10:Eleven-0.1",
+    "until": "L11-0.1",
+    "step": 0.08,
+    "glow": true,
+    "pts": [
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   }
+  ],
+  "title": [
+   {
+    "at": "L1+0.3",
+    "until": "L1:shepherd-0.2",
+    "big": "Around 1947",
+    "small": "above the Dead Sea",
+    "size": 110
+   },
+   {
+    "at": "L1:shepherd+0.3",
+    "until": "L2-0.1",
+    "big": "One lost animal",
+    "size": 100
+   },
+   {
+    "at": "L3:seven",
+    "until": "L4-0.1",
+    "big": "7 scrolls",
+    "small": "about 2,000 years old"
+   },
+   {
+    "at": "L4",
+    "until": "L4:Four-0.2",
+    "big": "Worth?",
+    "small": "What would you pay?"
+   },
+   {
+    "at": "L4:Four+0.3",
+    "until": "L5-0.2",
+    "big": "4 scrolls",
+    "small": "sold to an archbishop"
+   },
+   {
+    "at": "L5+0.2",
+    "until": "L5:takes",
+    "big": "Nov 29, 1947",
+    "small": "Professor Sukenik",
+    "size": 110
+   },
+   {
+    "at": "L5:takes",
+    "until": "L6-0.15",
+    "big": "The first scrolls",
+    "small": "come home by bus",
+    "size": 100
+   },
+   {
+    "at": "L6+0.25",
+    "until": "L6:Jewish-0.4",
+    "big": "Same day",
+    "small": "The UN votes",
+    "size": 110
+   },
+   {
+    "at": "L6:Jewish",
+    "until": "L7-0.1",
+    "big": "33 yes, 13 no",
+    "small": "A Jewish state",
+    "size": 110
+   },
+   {
+    "at": "L7+0.3",
+    "until": "L7:nineteen-0.25",
+    "big": "The other 4?",
+    "small": "Still out there"
+   },
+   {
+    "at": "L7:nineteen+0.1",
+    "until": "L8-0.15",
+    "big": "1954",
+    "small": "In the newspaper"
+   },
+   {
+    "at": "L8+0.2",
+    "until": "L8:quarter-0.05",
+    "big": "In secret",
+    "small": "Yigael Yadin, for Israel"
+   },
+   {
+    "at": "L9+0.3",
+    "until": "L9:thousand-0.5",
+    "big": "Isaiah",
+    "small": "The whole book"
+   },
+   {
+    "at": "L9:thousand-0.1",
+    "until": "L10-0.15",
+    "big": "1,000 years older",
+    "small": "than any Hebrew copy before",
+    "size": 96
+   }
+  ],
+  "count": [
+   {
+    "at": "L4:less",
+    "until": "L5-0.2",
+    "from": 0,
+    "to": 100,
+    "prefix": "Under $",
+    "y": 640,
+    "d": 0.6,
+    "size": 120,
+    "sub": "for all four"
+   },
+   {
+    "at": "L8:quarter",
+    "until": "L9-0.15",
+    "from": 100,
+    "to": 250000,
+    "prefix": "$",
+    "y": 390,
+    "d": 1.1
+   },
+   {
+    "at": "L10:Eleven",
+    "until": "L10:More",
+    "from": 1,
+    "to": 11,
+    "y": 365,
+    "d": 0.8,
+    "sub": "caves"
+   },
+   {
+    "at": "L10:More",
+    "until": "L11-0.1",
+    "from": 11,
+    "to": 900,
+    "suffix": "+",
+    "y": 365,
+    "d": 0.9,
+    "sub": "texts"
+   }
+  ],
+  "cta": {
+   "at": "L11:Want",
+   "until": "L12-0.1",
+   "word": "SCROLL",
+   "sub": "The one that never changed"
+  }
+ },
  "sources": [
   {
    "label": "Israel Antiquities Authority, deadseascrolls.org.il",
