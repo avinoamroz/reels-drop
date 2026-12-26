@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: photos
+  group: photos-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   photos:
