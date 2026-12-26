@@ -57,10 +57,9 @@ def commons_info(title):
 
 def commons_search(q, min_w=1200):
     """Commons file search (namespace 6, bitmaps) -> page url of the first JPEG at least min_w px wide"""
-    r = requests.get(API, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+    r = get(API, params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
                                   "gsrsearch": f"{q} filetype:bitmap", "gsrlimit": 12, "prop": "imageinfo",
-                                  "iiprop": "url|size|mime"}, headers=UA, timeout=60)
-    r.raise_for_status()
+                                  "iiprop": "url|size|mime"})
     pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
