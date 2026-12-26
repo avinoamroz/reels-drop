@@ -1,0 +1,375 @@
+{
+ "id": "temple_first",
+ "account": "noamroz__",
+ "template": "temple",
+ "hook": "Stones found:|*zero*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -25,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/temple_first_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.0,
+  "gap": 0.16,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "Nobody has ever found a single stone of this building.",
+   "he": "אף אחד לא מצא אפילו אבן אחת מהמבנה הזה."
+  },
+  {
+   "say": "Yet we know the size of its rooms.",
+   "he": "ובכל זאת, אנחנו יודעים את גודל החדרים."
+  },
+  {
+   "say": "They're written in the Bible, in the First Book of Kings.",
+   "he": "המידות כתובות בתנ\"ך, בספר מלכים א'."
+  },
+  {
+   "say": "Ninety feet long, thirty feet wide. It would fit on a basketball court.",
+   "he": "27 מטר אורך, 9 מטר רוחב.|הוא היה נכנס במגרש כדורסל."
+  },
+  {
+   "say": "Two bronze pillars guarded the door. They even had names: Jachin and Boaz.",
+   "he": "שני עמודי נחושת שמרו על הפתח.|היו להם אפילו שמות: יכין ובועז."
+  },
+  {
+   "say": "Inside, the walls were cedar, covered with gold.",
+   "he": "בפנים, קירות ארז מצופים זהב."
+  },
+  {
+   "say": "And at the very back, one room shaped like a perfect cube.",
+   "he": "ובקצה, חדר אחד בצורת קובייה מושלמת."
+  },
+  {
+   "say": "Inside it, the Ark of the Covenant. One man went in, one day a year.",
+   "he": "בתוכו, ארון הברית.|אדם אחד נכנס לשם, יום אחד בשנה."
+  },
+  {
+   "say": "Solomon's Temple took seven years to build. It stood for about four centuries. Then Babylon burned it.",
+   "he": "בנו את מקדש שלמה שבע שנים. הוא עמד כ-400 שנה.|ואז בבל שרפה אותו."
+  },
+  {
+   "say": "So why no stones? Because there has never been a real excavation on the Temple Mount.",
+   "he": "אז למה אין אבנים?|כי מעולם לא הייתה חפירה מסודרת בהר הבית."
+  },
+  {
+   "say": "But four miles away, at Motza, they dug up a temple from the same centuries, with a very similar plan.",
+   "he": "אבל 7 ק\"מ משם, במוצא, חפרו ומצאו מקדש|מאותן מאות שנים, עם תוכנית דומה מאוד."
+  },
+  {
+   "say": "Then the Jews came home, and built a second one.",
+   "he": "ואז היהודים חזרו הביתה, ובנו בית שני."
+  },
+  {
+   "say": "On that one, they wrote: cross this line, and you die.",
+   "he": "ועליו כתבו: מי שעובר את הקו הזה, ימות."
+  },
+  {
+   "say": "Want to see it? Comment second.",
+   "he": "רוצים לראות? כתבו SECOND בתגובות."
+  },
+  {
+   "say": "And the first one?",
+   "he": "והראשון?"
+  }
+ ],
+ "subs_replace": {
+  "Ninety feet": "90 feet",
+  "thirty feet": "30 feet",
+  "Comment second": "Comment SECOND"
+ },
+ "data": {
+  "tail": 0.12,
+  "shots": [
+   {
+    "at": 0,
+    "shot": "open",
+    "marks": {
+     "gone": "L0:single-0.2",
+     "yet": "L1"
+    },
+    "src": "3D reconstruction, based on 1 Kings 6 and 7"
+   },
+   {
+    "at": "L2-0.12",
+    "shot": "plan",
+    "marks": {
+     "court": "L3:basketball-0.5"
+    },
+    "src": "1 Kings 6:2 (60 x 20 cubits). NBA: 94 x 50 ft"
+   },
+   {
+    "at": "L4-0.12",
+    "shot": "pillars",
+    "marks": {
+     "up": "L4:guarded",
+     "pil": "L4+0.1"
+    },
+    "src": "3D reconstruction. 1 Kings 7:15 to 22"
+   },
+   {
+    "at": "L5-0.12",
+    "shot": "hall",
+    "src": "3D reconstruction. 1 Kings 6:15 to 22"
+   },
+   {
+    "at": "L6-0.12",
+    "shot": "cube",
+    "marks": {
+     "cube": "L6:shaped"
+    },
+    "src": "3D reconstruction. 1 Kings 6:20"
+   },
+   {
+    "at": "L7-0.12",
+    "shot": "ark",
+    "marks": {
+     "man": "L7:One-0.1"
+    },
+    "src": "3D reconstruction. 1 Kings 6:23, Leviticus 16"
+   },
+   {
+    "at": "L8-0.12",
+    "shot": "burn",
+    "marks": {
+     "stood": "L8:It",
+     "fire": "L8:Babylon"
+    },
+    "src": "3D reconstruction. 1 Kings 6:38, 2 Kings 25:9"
+   },
+   {
+    "at": "L9-0.12",
+    "photo": "photos/kg_cityd2.jpg",
+    "kb": [
+     0.52,
+     0.2,
+     1.25,
+     0.52,
+     0.2,
+     1.02
+    ],
+    "src": "Photo: Avram Graicer, CC BY-SA 3.0"
+   },
+   {
+    "at": "L10-0.12",
+    "photo": "photos/tm_motza.jpg",
+    "kb": [
+     0.42,
+     0.5,
+     1.0,
+     0.72,
+     0.5,
+     1.06
+    ],
+    "src": "Plans simplified. Natritmeyer, CC BY-SA 4.0"
+   },
+   {
+    "at": "L11-0.12",
+    "shot": "small",
+    "reel": "temple_second",
+    "src": "3D reconstruction. Ezra 3 to 6"
+   },
+   {
+    "photo": "photos/tm_warning.jpg",
+    "pad": 0.25,
+    "src": "Israel Museum. A. Zeigarnik, CC BY-SA 2.0",
+    "at": "L12-0.12",
+    "kb": [
+     0.46,
+     0.5,
+     1.0,
+     0.46,
+     0.53,
+     1.12
+    ]
+   },
+   {
+    "at": "L13-0.1",
+    "shot": "far",
+    "reel": "temple_second"
+   },
+   {
+    "at": "L14-0.12",
+    "shot": "loop",
+    "src": "3D reconstruction, based on 1 Kings 6 and 7"
+   }
+  ],
+  "labels": [
+   {
+    "at": "L3:Ninety",
+    "until": "L3:basketball",
+    "pts": [
+     "L0",
+     "L1"
+    ],
+    "text": "90 ft",
+    "off": [
+     -24,
+     18
+    ],
+    "dx": -95,
+    "dy": 50,
+    "size": 64
+   },
+   {
+    "at": "L3:thirty",
+    "until": "L3:basketball",
+    "pts": [
+     "W0",
+     "W1"
+    ],
+    "text": "30 ft",
+    "off": [
+     14,
+     20
+    ],
+    "dx": 40,
+    "dy": 72,
+    "size": 64
+   },
+   {
+    "at": "L4:Jachin-0.1",
+    "until": "L4e+0.15",
+    "pt": "J",
+    "text": "JACHIN",
+    "size": 58,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L4:Boaz-0.1",
+    "until": "L4e+0.15",
+    "pt": "B",
+    "text": "BOAZ",
+    "size": 58,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L6:perfect-0.1",
+    "until": "L6e+0.15",
+    "pts": [
+     "A0",
+     "A1"
+    ],
+    "text": "30 ft",
+    "dy": -52,
+    "size": 58
+   },
+   {
+    "at": "L6:cube-0.2",
+    "until": "L6e+0.15",
+    "pts": [
+     "A1",
+     "T1"
+    ],
+    "text": "30 ft",
+    "dx": -105,
+    "size": 58
+   },
+   {
+    "at": "L8:Babylon",
+    "until": "L8e+0.2",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "586 BCE",
+    "size": 96,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L9+0.3",
+    "until": "L9e",
+    "ph": [
+     0.62,
+     0.07
+    ],
+    "text": "The Temple Mount today",
+    "size": 56
+   },
+   {
+    "at": "L10+0.1",
+    "until": "L10:dug-0.2",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "Motza, 4 miles away",
+    "size": 72,
+    "color": "#FFD23F"
+   }
+  ],
+  "marksq": [
+   {
+    "at": "L12:cross",
+    "until": "L12e+0.25",
+    "box": [
+     0.17,
+     0.525,
+     0.67,
+     0.608
+    ]
+   }
+  ],
+  "plans": {
+   "at": "L10:temple-0.1",
+   "until": "L10e+0.15"
+  },
+  "cta": {
+   "at": "L13-0.05",
+   "until": "L14-0.1",
+   "word": "SECOND",
+   "sub": "for the Second Temple"
+  },
+  "sfx": [
+   {
+    "at": "L0:single",
+    "kind": "whoosh",
+    "db": -26
+   },
+   {
+    "at": "L4+0.6",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L4+0.9",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L8:Babylon",
+    "kind": "thud",
+    "db": -18
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "1 Kings 6 and 7",
+   "year": "Hebrew Bible"
+  },
+  {
+   "label": "Biblical Archaeology Society, Searching for the Temple of King Solomon",
+   "year": 2025
+  },
+  {
+   "label": "Times of Israel, Motza temple (Kisilevitz, Lipschits)",
+   "year": 2020
+  }
+ ],
+ "cover": {
+  "shot": "open/0000",
+  "dim": 0.85,
+  "y": 430,
+  "text": "Stones found:|*zero*",
+  "label": "The First Temple"
+ },
+ "caption_en": "Nobody has ever found a single stone of the First Temple. And yet we know the size of its rooms.\n\nThe measurements are in the Bible, in 1 Kings 6: 60 x 20 cubits, about 90 x 30 feet. It would fit on a basketball court.\n\nWhy no stones? There has never been a real archaeological excavation on the Temple Mount. But at Motza, about 4 miles away, archaeologists dug up a temple from the same centuries with a very similar plan.\n\nComment SECOND for the story of the Second Temple\n\nThe 3D pictures are a reconstruction, based on 1 Kings 6 and 7. The photos are real.\n\nSources: 1 Kings 6 and 7; 2 Kings 25; Biblical Archaeology Society; Times of Israel (the Motza temple, Kisilevitz and Lipschits).\nPhotos: Avram Graicer (CC BY-SA 3.0), Natritmeyer (CC BY-SA 4.0), Andrey Zeigarnik (CC BY-SA 2.0), Wikimedia Commons.",
+ "caption_he": "אף אחד לא מצא אפילו אבן אחת מבית המקדש הראשון. ובכל זאת, אנחנו יודעים מה היה גודל החדרים.\n\nהמידות כתובות בתנ\"ך, במלכים א' פרק ו': 60 על 20 אמה, בערך 27 על 9 מטר. הוא היה נכנס במגרש כדורסל.\n\nאז למה אין אבנים? כי מעולם לא הייתה חפירה ארכיאולוגית מסודרת בהר הבית. אבל במוצא, 7 ק\"מ משם, נחשף מקדש מאותן מאות שנים, עם תוכנית דומה מאוד.\n\nכתבו SECOND בתגובות ותקבלו את הסרטון על בית המקדש השני.\n\nההדמיות הן שחזור לפי ספר מלכים. התמונות אמיתיות.",
+ "hashtags": "#jerusalem #firsttemple #solomon #biblehistory #israel #archaeology"
+}

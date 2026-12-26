@@ -1,0 +1,393 @@
+{
+ "id": "temple_second",
+ "account": "noamroz__",
+ "template": "temple",
+ "hook": "Cross this line,|*you* *die*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -25,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/temple_second_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.0,
+  "gap": 0.16,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "Cross this line, and you die.",
+   "he": "מי שעובר את הקו הזה, ימות."
+  },
+  {
+   "say": "That's what this stone warned foreigners, two thousand years ago, at the Second Temple in Jerusalem.",
+   "he": "כך הזהירה האבן הזאת זרים, לפני 2,000 שנה,|בבית המקדש השני בירושלים."
+  },
+  {
+   "say": "It started small. The Jews came back from Babylon, and rebuilt what they could.",
+   "he": "זה התחיל בקטן.|היהודים חזרו מבבל, ובנו מה שיכלו."
+  },
+  {
+   "say": "Then came King Herod. He doubled the hill, into a platform the size of twenty soccer fields.",
+   "he": "ואז בא המלך הורדוס. הוא הכפיל את ההר,|לרחבה בגודל 20 מגרשי כדורגל."
+  },
+  {
+   "say": "He trained a thousand priests as builders, because only priests could build the holiest part.",
+   "he": "הוא הכשיר אלף כוהנים כבנאים,|כי רק כוהנים הורשו לבנות את החלק הקדוש."
+  },
+  {
+   "say": "And it rose fifteen stories, in white stone and gold.",
+   "he": "והוא התנשא לגובה 15 קומות, באבן לבנה ובזהב."
+  },
+  {
+   "say": "From far away, it looked like a mountain covered in snow.",
+   "he": "מרחוק הוא נראה כמו הר מכוסה שלג."
+  },
+  {
+   "say": "Now walk in. Everyone could stand in the outer court. Past the warning, only Jews. Then, only men. Then, only priests.",
+   "he": "עכשיו נכנסים. בחצר החיצונה כולם יכלו לעמוד.|אחרי האזהרה, רק יהודים.|אחר כך רק גברים. ואז רק כוהנים."
+  },
+  {
+   "say": "And the last room? One man, one day a year.",
+   "he": "והחדר האחרון? אדם אחד, יום אחד בשנה."
+  },
+  {
+   "say": "And what was inside? Nothing. It was empty.",
+   "he": "ומה היה בפנים? כלום. הוא היה ריק."
+  },
+  {
+   "say": "In the year seventy, Rome burned it down.",
+   "he": "בשנת 70 רומא שרפה אותו."
+  },
+  {
+   "say": "But this time, the stones are still here.",
+   "he": "אבל הפעם, האבנים עדיין כאן."
+  },
+  {
+   "say": "So what was supposed to be in that empty room? Comment first, and I'll show you.",
+   "he": "אז מה היה אמור להיות בחדר הריק?|כתבו FIRST בתגובות ואראה לכם."
+  },
+  {
+   "say": "But be careful.",
+   "he": "אבל תיזהרו."
+  }
+ ],
+ "subs_replace": {
+  "twenty soccer": "20 soccer",
+  "a thousand priests": "1,000 priests",
+  "fifteen stories": "15 stories",
+  "year seventy": "year 70",
+  "Comment first": "Comment FIRST"
+ },
+ "data": {
+  "tail": 0.12,
+  "shots": [
+   {
+    "photo": "photos/tm_warning.jpg",
+    "pad": 0.25,
+    "src": "Israel Museum. A. Zeigarnik, CC BY-SA 2.0",
+    "at": 0,
+    "kb": [
+     0.46,
+     0.5,
+     1.06,
+     0.46,
+     0.53,
+     1.14
+    ]
+   },
+   {
+    "at": "L1-0.12",
+    "shot": "fence",
+    "marks": {
+     "up": "L1:two-0.2"
+    },
+    "src": "3D reconstruction. Josephus, War 5.193"
+   },
+   {
+    "at": "L2-0.12",
+    "shot": "small",
+    "src": "3D reconstruction. Ezra 3 to 6"
+   },
+   {
+    "at": "L3-0.12",
+    "shot": "mount",
+    "marks": {
+     "dbl": "L3:doubled-0.1",
+     "fields": "L3:size-0.1"
+    },
+    "src": "About 36 acres. Before Herod: Middot 2:1"
+   },
+   {
+    "at": "L4-0.12",
+    "shot": "build",
+    "src": "3D reconstruction. Josephus, Antiquities 15.390"
+   },
+   {
+    "at": "L5-0.12",
+    "shot": "rise",
+    "marks": {
+     "fif": "L5:fifteen",
+     "gold": "L5:white"
+    },
+    "src": "3D reconstruction. Josephus, War 5.207"
+   },
+   {
+    "at": "L6-0.12",
+    "shot": "far",
+    "src": "3D reconstruction. Josephus, War 5.223"
+   },
+   {
+    "at": "L7-0.12",
+    "shot": "walk",
+    "marks": {
+     "out": "L7:Everyone",
+     "jew": "L7:Past",
+     "men": "L7:Then",
+     "pri": "L7:Then#2"
+    },
+    "src": "3D reconstruction. Josephus, Mishnah Middot"
+   },
+   {
+    "at": "L8-0.12",
+    "shot": "veil",
+    "src": "3D reconstruction. Leviticus 16, Josephus"
+   },
+   {
+    "at": "L9-0.12",
+    "shot": "empty",
+    "src": "Josephus, War 5.219: \"nothing at all\""
+   },
+   {
+    "at": "L10-0.12",
+    "shot": "burn",
+    "src": "3D reconstruction. Josephus, War 6"
+   },
+   {
+    "at": "L11-0.12",
+    "photo": "photos/tm_stones2.jpg",
+    "kb": [
+     0.5,
+     0.62,
+     1.3,
+     0.5,
+     0.55,
+     1.0
+    ],
+    "src": "Photo: David King, CC BY 2.0"
+   },
+   {
+    "at": "L12-0.12",
+    "shot": "ghost",
+    "marks": {
+     "sup": "L12:supposed-0.1"
+    },
+    "src": "3D reconstruction"
+   },
+   {
+    "photo": "photos/tm_warning.jpg",
+    "pad": 0.25,
+    "src": "Israel Museum. A. Zeigarnik, CC BY-SA 2.0",
+    "at": "L13-0.12",
+    "kb": [
+     0.46,
+     0.5,
+     1.0,
+     0.46,
+     0.5,
+     1.06
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "at": "L1+0.15",
+    "until": "L1:two-0.3",
+    "xy": [
+     490,
+     430
+    ],
+    "text": "It stood here, in a low fence",
+    "size": 54
+   },
+   {
+    "at": "L3:doubled",
+    "until": "L3:into",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "x2",
+    "size": 130,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L3:twenty-0.1",
+    "until": "L3e+0.15",
+    "xy": [
+     490,
+     345
+    ],
+    "text": "20 soccer fields",
+    "size": 84,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L5:fifteen",
+    "until": "L5:gold",
+    "pt": "top",
+    "text": "15 stories",
+    "dy": -62,
+    "size": 58,
+    "color": "#BFE6FF"
+   },
+   {
+    "at": "L7:Everyone",
+    "until": "L7:Past",
+    "pt": "out",
+    "text": "Everyone",
+    "size": 64,
+    "color": "#7FD4FF"
+   },
+   {
+    "at": "L7:only",
+    "until": "L7:Then-0.05",
+    "pt": "jew",
+    "text": "Only Jews",
+    "size": 64,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L7:only#2-0.1",
+    "until": "L7:Then#2-0.05",
+    "pt": "men",
+    "text": "Only men",
+    "size": 64,
+    "color": "#FFB04A"
+   },
+   {
+    "at": "L7:only#3-0.1",
+    "until": "L7e+0.15",
+    "pt": "pri",
+    "text": "Only priests",
+    "size": 64,
+    "color": "#FF8A80"
+   },
+   {
+    "at": "L9:Nothing-0.05",
+    "until": "L9e+0.1",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "Empty",
+    "size": 110,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L10:seventy-0.1",
+    "until": "L10e+0.15",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "70 CE",
+    "size": 110,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L11+0.4",
+    "until": "L11e+0.15",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "Jerusalem, today",
+    "size": 72
+   },
+   {
+    "at": "L12:supposed",
+    "until": "L12:Comment-0.15",
+    "xy": [
+     490,
+     480
+    ],
+    "text": "?",
+    "size": 170,
+    "color": "#FFD23F"
+   }
+  ],
+  "marksq": [
+   {
+    "at": -1,
+    "until": "L0e+0.1",
+    "box": [
+     0.17,
+     0.525,
+     0.67,
+     0.608
+    ],
+    "draw": 0.01
+   },
+   {
+    "at": "L13",
+    "until": "END+1",
+    "box": [
+     0.17,
+     0.525,
+     0.67,
+     0.608
+    ]
+   }
+  ],
+  "cta": {
+   "at": "L12:Comment-0.05",
+   "until": "L13-0.12",
+   "word": "FIRST",
+   "sub": "for the First Temple"
+  },
+  "sfx": [
+   {
+    "at": "L3:doubled",
+    "kind": "thud",
+    "db": -20
+   },
+   {
+    "at": "L9:Nothing",
+    "kind": "thud",
+    "db": -20
+   },
+   {
+    "at": "L10+0.1",
+    "kind": "thud",
+    "db": -18
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Josephus, Antiquities 15 and Jewish War 5",
+   "year": "1st century"
+  },
+  {
+   "label": "Mishnah, Middot",
+   "year": "c. 200"
+  },
+  {
+   "label": "Temple Warning inscription, Israel Museum",
+   "year": "1st century BCE/CE"
+  }
+ ],
+ "cover": {
+  "shot": "fence/0143",
+  "dim": 0.85,
+  "y": 430,
+  "text": "Cross this line,|*you* *die*",
+  "label": "The Second Temple"
+ },
+ "caption_en": "Cross this line, and you die. That is what this stone warned foreigners, about 2,000 years ago, at the Second Temple in Jerusalem.\n\nA piece of it is in the Israel Museum. The last line you can still read says \"death\".\n\nHerod doubled the Temple Mount into a platform of about 36 acres, roughly 20 soccer fields. Josephus says he trained a thousand priests as builders, and that from far away the Temple looked like a mountain covered in snow. And the holiest room? Josephus says there was nothing in it at all.\n\nComment FIRST for the story of the First Temple\n\nThe 3D pictures are a reconstruction, based on Josephus and the Mishnah. The photos are real.\n\nSources: Josephus, Antiquities 15 and Jewish War 5 and 6; Mishnah Middot; Israel Museum.\nPhotos: Andrey Zeigarnik (CC BY-SA 2.0), David King (CC BY 2.0), Wikimedia Commons.",
+ "caption_he": "מי שעובר את הקו הזה, ימות. כך הזהירה האבן הזאת זרים, לפני כ-2,000 שנה, בבית המקדש השני בירושלים.\n\nחלק ממנה נמצא היום במוזיאון ישראל. בשורה האחרונה שאפשר לקרוא כתוב \"מוות\".\n\nהורדוס הכפיל את הר הבית לרחבה של כ-144 דונם, בערך 20 מגרשי כדורגל. יוסף בן מתתיהו מספר שהוא הכשיר אלף כוהנים כבנאים, ושמרחוק המקדש נראה כמו הר מכוסה שלג. ומה היה בחדר הקדוש ביותר? לדבריו, שום דבר.\n\nכתבו FIRST בתגובות ותקבלו את הסרטון על בית המקדש הראשון.\n\nההדמיות הן שחזור לפי יוסף בן מתתיהו והמשנה. התמונות אמיתיות.",
+ "hashtags": "#jerusalem #secondtemple #herod #biblehistory #israel #archaeology"
+}
