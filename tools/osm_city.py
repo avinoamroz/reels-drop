@@ -29,7 +29,7 @@ def load_features():
     """Geofabrik extract -> osmium bbox cut -> GeoJSON seq -> Overpass-like elements (ways with geometry, relations with rings)"""
     import subprocess
     if not os.path.exists("/tmp/src.osm.pbf"):
-        subprocess.run(["curl", "-sSL", "--fail", "--retry", "4", "-o", "/tmp/src.osm.pbf", PBF], check=True)
+        subprocess.run(["curl", "-sSL", "--fail", "--retry", "8", "--retry-all-errors", "--retry-delay", "20", "-o", "/tmp/src.osm.pbf", PBF], check=True)
     subprocess.run(["osmium", "extract", "-b", f"{Wl},{S},{E},{N}", "--strategy", "smart", "-O", "-o", "/tmp/cut.osm.pbf", "/tmp/src.osm.pbf"], check=True)
     subprocess.run(["osmium", "export", "-O", "-f", "geojsonseq", "-x", "print_record_separator=false", "-a", "type,id",
                     "-o", "/tmp/cut.geojsonseq", "/tmp/cut.osm.pbf"], check=True)
