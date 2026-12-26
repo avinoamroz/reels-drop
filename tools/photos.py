@@ -85,7 +85,9 @@ def get(url, params=None):
 def main():
     os.makedirs("photos", exist_ok=True)
     lines = [l.split(None, 1) for l in open("photos/list.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
-    for parts in lines:
+    t0 = time.time()
+    for parts in reversed(lines):          # newest first: old failures at the top of the list must not hold up new requests
+        if time.time() - t0 > 13 * 60: print("time is up, the rest waits for the next run"); break   # leaves time to commit
         if len(parts) != 2:
             continue
         name, url = parts[0], parts[1].strip()
