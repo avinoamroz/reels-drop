@@ -23,7 +23,7 @@ for l in open("hebwords/list.txt", encoding="utf-8"):
     n, q, *m = l.split("|")
     try:
         if q[0] == "?":
-            for i, p in enumerate(pages(generator="search", gsrnamespace=6, gsrlimit=int(m[0]), gsrsearch=q[1:] + " filetype:bitmap")): 
+            for i, p in enumerate(pages(generator="search", gsrnamespace=6, gsrlimit=int(m[0]), gsrsearch=q[1:])): 
                 if not os.path.exists(f"hebwords/{n}{i}.jpg"): save(f"{n}{i}", p)
         elif not os.path.exists(f"hebwords/{n}.jpg"): save(n, pages(titles="File:" + q)[0])
     except Exception as e: print("fail", n, str(e)[:200])
