@@ -1,0 +1,71 @@
+{
+ "id": "empire_babylon_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "*Babylon* kept|the receipt.",
+ "duration": 49.96,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -3.5
+ },
+ "outputs": {
+  "mp4": "out/empire_babylon_v1.mp4",
+  "cover": "covers/empire_babylon_v1_cover.jpg",
+  "preview": "previews/empire_babylon_v1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/empire_babylon_v1_0.jpg",
+  "1": "out/frames/empire_babylon_v1_1.jpg",
+  "3": "out/frames/empire_babylon_v1_3.jpg",
+  "last": "out/frames/empire_babylon_v1_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Babylonian Chronicle 5, British Museum 21946",
+   "year": "597 BCE"
+  },
+  {
+   "label": "Ration list VAT 16378, Pergamon Museum",
+   "year": "592 BCE"
+  },
+  {
+   "label": "2 Kings 24 to 25",
+   "year": "Bible"
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/empire_babylon_v1.layout.json",
+  "igmask": "previews/empire_babylon_v1_igmask.jpg"
+ },
+ "voice": "pre-made voice file voice/empire_babylon_v1_vo.wav",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -3.5
+ },
+ "stops": [
+  "BABYLON",
+  "THE SIEGE",
+  "EXILE",
+  "THE TEMPLE BURNS",
+  "IS IT TRUE?",
+  "THE DIG",
+  "OIL FOR A KING",
+  "SAME STORY",
+  "PERSIA",
+  "GOING HOME",
+  "STILL HERE"
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 170.4
+}
