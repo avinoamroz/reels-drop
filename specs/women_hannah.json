@@ -1,0 +1,534 @@
+{
+ "id": "women_hannah",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "She jumped|*toward* the Nazis.",
+ "voice": {
+  "file": "voice/women_hannah_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.16,
+  "maxpause": 0.24,
+  "lead": 0.05
+ },
+ "music": {
+  "bed": "soft_piano",
+  "lufs": -16,
+  "bed_lufs": -24,
+  "duck_db": 9
+ },
+ "lines": [
+  {
+   "say": "Everyone was running from the Nazis. She jumped toward them."
+  },
+  {
+   "say": "Hannah Senesh. Budapest. A writer's daughter.",
+   "screen": "Hannah *Senesh*",
+   "screen_size": 96,
+   "until": "L2-0.1"
+  },
+  {
+   "say": "In 1939, at eighteen, she moved to the Land of Israel.",
+   "screen": "*1939,* age 18",
+   "screen_size": 96,
+   "until": "L3-0.1"
+  },
+  {
+   "say": "She milked cows. She joined a kibbutz by the sea.",
+   "screen": "A kibbutz *by the sea*",
+   "at": "L3:joined",
+   "until": "L4-0.1",
+   "screen_y": 1080
+  },
+  {
+   "say": "And there, she wrote words you may know. Eli, Eli.",
+   "screen": "*Eli, Eli*",
+   "at": "L4:eli",
+   "until": "L5-0.1",
+   "screen_size": 110,
+   "screen_y": 1080
+  },
+  {
+   "say": "She was safe. So why did she go back?",
+   "screen": "So why *go back?*",
+   "at": "L5:so",
+   "until": "L6-0.1",
+   "screen_size": 96,
+   "screen_y": 1080
+  },
+  {
+   "say": "Because Hungary's Jews were in danger. And her mother was one of them."
+  },
+  {
+   "say": "March 1944. She is twenty-two. She trains with the British, and parachutes into Yugoslavia.",
+   "screen": "*March 1944,* age 22",
+   "until": "L7:and-0.1",
+   "screen_size": 84,
+   "screen_y": 1080
+  },
+  {
+   "say": "Days later, Germany takes Hungary.",
+   "screen": "Germany takes *Hungary*",
+   "until": "L9-0.1",
+   "screen_size": 70
+  },
+  {
+   "say": "In June, she crosses the border anyway. They catch her within hours.",
+   "screen": "*June 1944:* over the border",
+   "until": "L10-0.1",
+   "screen_size": 62
+  },
+  {
+   "say": "They torture her for her radio code. She does not give it.",
+   "screen": "Her *radio code*",
+   "until": "L11-0.1",
+   "screen_size": 96,
+   "screen_y": 1080
+  },
+  {
+   "say": "So they arrest her mother, and put them face to face. Still nothing.",
+   "screen": "They arrest *her mother*",
+   "until": "L12-0.1",
+   "screen_size": 80
+  },
+  {
+   "say": "Then, a choice. Beg for mercy, or be shot. She refuses to beg.",
+   "screen": "*Beg,* or be shot",
+   "until": "L13-0.1",
+   "screen_size": 96,
+   "screen_y": 1080
+  },
+  {
+   "say": "She was twenty-three."
+  },
+  {
+   "say": "Today, Israel still sings her words.",
+   "screen": "They still *sing it*",
+   "until": "L15-0.1",
+   "screen_size": 96
+  },
+  {
+   "say": "Comment Golda, for the next woman.",
+   "screen": "Comment *GOLDA*",
+   "screen_size": 130,
+   "screen_y": 930
+  }
+ ],
+ "data": {
+  "tail": 0.55,
+  "cut": 0.2,
+  "hook_y": 1010,
+  "photos": [
+   {
+    "file": "templates/photos/women_history/h_last.jpg",
+    "at": 0,
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.35,
+     1.0,
+     0.5,
+     0.35,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/h_port.jpg",
+    "at": "L1-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.42,
+     0.4,
+     1.0,
+     0.42,
+     0.4,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "at": "L2-0.1",
+    "dim": 0,
+    "map": {
+     "cam": [
+      27,
+      39.6,
+      38,
+      27.2,
+      39.4,
+      41
+     ],
+     "sy": 930,
+     "hi": [
+      {
+       "codes": [
+        "HUN"
+       ],
+       "color": "#45A4DD",
+       "a": 0.7
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         19.04,
+         47.5
+        ],
+        [
+         34.99,
+         32.82
+        ]
+       ],
+       "at": "L2:she",
+       "dur": 1.1,
+       "bend": -0.12
+      }
+     ],
+     "pins": [
+      {
+       "lon": 19.04,
+       "lat": 47.5,
+       "label": "Budapest"
+      },
+      {
+       "lon": 34.99,
+       "lat": 32.82,
+       "at": "L2:land",
+       "label": "Land of Israel",
+       "dx": -250,
+       "dy": 10
+      }
+     ],
+     "names": [
+      {
+       "lon": 33.5,
+       "lat": 39.2,
+       "text": "Turkey",
+       "size": 40
+      },
+      {
+       "lon": 22.0,
+       "lat": 39.6,
+       "text": "Greece",
+       "size": 40
+      }
+     ]
+    }
+   },
+   {
+    "file": "templates/photos/women_history/h_cow.jpg",
+    "at": "L3-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/h_sdot.jpg",
+    "at": "L3:joined-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/h_beach.jpg",
+    "at": "L4-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.36,
+     0.4,
+     1.0,
+     0.36,
+     0.4,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/h_sdot.jpg",
+    "at": "L5-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.4,
+     1.25,
+     0.5,
+     0.4,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/h_bro.jpg",
+    "at": "L6-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.35,
+     0.3,
+     1.0,
+     0.35,
+     0.3,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/h_leave.jpg",
+    "at": "L7-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.12
+   },
+   {
+    "at": "L7:and",
+    "dim": 0,
+    "map": {
+     "cam": [
+      17.2,
+      46.0,
+      160,
+      17.3,
+      46.05,
+      182
+     ],
+     "sy": 910,
+     "hi": [
+      {
+       "codes": [
+        "SVN",
+        "HRV",
+        "BIH",
+        "SRB",
+        "MNE",
+        "MKD",
+        "KOS"
+       ],
+       "color": "#45A4DD",
+       "a": 0.55
+      },
+      {
+       "codes": [
+        "HUN"
+       ],
+       "color": "#E5484D",
+       "a": 0.9,
+       "at": "L8:germany"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         15.4,
+         45.6
+        ],
+        [
+         16.75,
+         46.45
+        ]
+       ],
+       "at": "L9:she",
+       "dur": 0.8,
+       "bend": -0.1
+      }
+     ],
+     "pins": [
+      {
+       "lon": 15.4,
+       "lat": 45.6,
+       "label": "She lands",
+       "at": "L7:parachutes",
+       "dy": -80,
+       "dx": -60
+      },
+      {
+       "lon": 19.04,
+       "lat": 47.5,
+       "label": "Budapest",
+       "dy": -75
+      },
+      {
+       "lon": 16.75,
+       "lat": 46.45,
+       "label": "Caught",
+       "at": "L9:catch",
+       "dy": -80,
+       "color": "#E5484D"
+      }
+     ],
+     "names": [
+      {
+       "lon": 17.4,
+       "lat": 44.85,
+       "text": "Yugoslavia",
+       "size": 60
+      },
+      {
+       "lon": 19.0,
+       "lat": 46.75,
+       "text": "Hungary",
+       "size": 56
+      }
+     ]
+    }
+   },
+   {
+    "file": "templates/photos/women_history/h_unif.jpg",
+    "at": "L10-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.4,
+     0.25,
+     1.35,
+     0.4,
+     0.25,
+     1.5
+    ],
+    "dim": 0.12,
+    "gray": true
+   },
+   {
+    "file": "templates/photos/women_history/h_parents.jpg",
+    "at": "L11-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.12,
+    "gray": true,
+    "fit": "contain",
+    "fy": 840
+   },
+   {
+    "file": "templates/photos/women_history/h_school.jpg",
+    "at": "L12-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.45,
+     0.4,
+     1.0,
+     0.45,
+     0.4,
+     1.1
+    ],
+    "dim": 0.12,
+    "gray": true
+   },
+   {
+    "file": "templates/photos/women_history/h_last.jpg",
+    "at": "L13-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.35,
+     1.2,
+     0.5,
+     0.35,
+     1.3
+    ],
+    "dim": 0.3
+   },
+   {
+    "file": "templates/photos/women_history/h_coffin.jpg",
+    "at": "L14-0.1",
+    "credit": "Nir Maor, CC BY-SA 3.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_43.jpg",
+    "at": "L15-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.62,
+     0.4,
+     1.2,
+     0.62,
+     0.4,
+     1.3
+    ],
+    "dim": 0.4
+   }
+  ],
+  "big": [
+   {
+    "at": "L13",
+    "until": "L14-0.05",
+    "value": 23,
+    "from": 18,
+    "roll": 0.5,
+    "sub": "years old",
+    "y": 1010
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "National Library of Israel",
+   "at": "L1",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "Hannah Senesh, A Walk to Caesarea",
+   "year": 1942,
+   "at": "L4",
+   "until": "L5-0.1"
+  },
+  {
+   "label": "Yad Vashem, USHMM. Today's borders",
+   "at": "L7:and",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "Yad Vashem, Jewish Women's Archive",
+   "at": "L10",
+   "until": "L14-0.1"
+  },
+  {
+   "label": "Her coffin comes home, 1950",
+   "at": "L14",
+   "until": "L15-0.1"
+  }
+ ],
+ "cover": {
+  "text": "She jumped|*toward*|the Nazis.",
+  "t": 0.1,
+  "blur": 1,
+  "y": 1150,
+  "size": 150
+ }
+}

@@ -1,0 +1,430 @@
+{
+ "id": "women_golda",
+ "account": "noamroz__",
+ "template": "photo_story",
+ "hook": "No taxi money.|Mission: *$25* *million.*",
+ "voice": {
+  "file": "voice/women_golda_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.16,
+  "maxpause": 0.24,
+  "lead": 0.05
+ },
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16,
+  "bed_lufs": -24,
+  "duck_db": 9
+ },
+ "lines": [
+  {
+   "say": "She had no money for a taxi. Her mission: twenty-five million dollars."
+  },
+  {
+   "say": "January 1948. Golda Meir lands in New York.",
+   "screen": "*New York,* 1948",
+   "until": "L2-0.1",
+   "screen_size": 96
+  },
+  {
+   "say": "Back home, a war has already started. And the money for defense is running out.",
+   "screen": "Defense money is *running out*",
+   "until": "L3-0.1",
+   "at": "L2:money",
+   "screen_size": 80
+  },
+  {
+   "say": "Ben-Gurion wanted to go himself. She said: send me.",
+   "screen": "Golda: *send me*",
+   "at": "L3:she",
+   "until": "L4-0.1",
+   "screen_size": 96,
+   "screen_y": 1080
+  },
+  {
+   "say": "Why her? Because she knew America.",
+   "screen": "Why *her?*",
+   "until": "L5-0.1",
+   "screen_size": 110
+  },
+  {
+   "say": "Born in Kyiv, she grew up in Milwaukee, in her mother's grocery store.",
+   "screen": "From Kyiv to *Milwaukee*",
+   "until": "L5:milwaukee+0.4",
+   "screen_size": 84
+  },
+  {
+   "say": "In Chicago, she stands up with no notes.",
+   "screen": "Chicago. *No notes.*",
+   "until": "L7-0.1",
+   "screen_size": 96,
+   "screen_y": 1080
+  },
+  {
+   "say": "We are at war, she says. But there is not a Jew in the Yishuv who does not believe we will win."
+  },
+  {
+   "say": "Did it work? Within weeks, she had the money. Many accounts say fifty million.",
+   "screen": "Did it *work?*",
+   "until": "L8:many-0.1",
+   "screen_size": 110
+  },
+  {
+   "say": "Ben-Gurion said history would remember a Jewish woman who got the money, which made the state possible."
+  },
+  {
+   "say": "That May, Israel declared independence.",
+   "screen": "*May 14,* 1948",
+   "until": "L11-0.1",
+   "screen_size": 96
+  },
+  {
+   "say": "Thirty-seven people signed. Only two were women."
+  },
+  {
+   "say": "She was one of them. She signed, and she cried.",
+   "screen": "She signed. *She cried.*",
+   "until": "L13-0.1",
+   "screen_size": 76
+  },
+  {
+   "say": "Twenty-one years later, she was prime minister.",
+   "screen": "*1969:* Prime Minister",
+   "until": "L14-0.1",
+   "screen_size": 90
+  },
+  {
+   "say": "So, who should be next? Deborah, or Queen Esther?",
+   "screen": "*Deborah* or *Esther?*",
+   "screen_size": 110,
+   "screen_y": 930
+  }
+ ],
+ "data": {
+  "tail": 0.55,
+  "cut": 0.2,
+  "hook_y": 1010,
+  "photos": [
+   {
+    "file": "templates/photos/women_history/g_43.jpg",
+    "at": 0,
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.62,
+     0.4,
+     1.0,
+     0.62,
+     0.4,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_rog.jpg",
+    "at": "L1-0.1",
+    "credit": "Undated US event, public domain, Wikimedia Commons",
+    "kb": [
+     0.86,
+     0.5,
+     1.15,
+     0.86,
+     0.5,
+     1.25
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_soccer.jpg",
+    "at": "L2-0.1",
+    "credit": "GPO, CC BY-SA 3.0, Wikimedia Commons",
+    "kb": [
+     0.24,
+     0.4,
+     1.0,
+     0.24,
+     0.4,
+     1.08
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_43.jpg",
+    "at": "L3-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.62,
+     0.38,
+     1.3,
+     0.62,
+     0.38,
+     1.45
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_1917.jpg",
+    "at": "L4-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.62,
+     0.5,
+     1.1,
+     0.62,
+     0.5,
+     1.22
+    ],
+    "dim": 0.12
+   },
+   {
+    "at": "L5-0.1",
+    "dim": 0,
+    "map": {
+     "cam": [
+      -28,
+      45,
+      8.6,
+      -32,
+      45,
+      9.4
+     ],
+     "sy": 860,
+     "hi": [
+      {
+       "codes": [
+        "USA"
+       ],
+       "color": "#45A4DD",
+       "a": 0.6
+      },
+      {
+       "codes": [
+        "UKR"
+       ],
+       "color": "#45A4DD",
+       "a": 0.6
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         30.5,
+         50.45
+        ],
+        [
+         -87.9,
+         43.04
+        ]
+       ],
+       "at": "L5:she",
+       "dur": 0.9,
+       "bend": 0.16
+      }
+     ],
+     "pins": [
+      {
+       "lon": 30.5,
+       "lat": 50.45,
+       "label": "Kyiv",
+       "dy": -75
+      },
+      {
+       "lon": -87.9,
+       "lat": 43.04,
+       "label": "Milwaukee",
+       "at": "L5:milwaukee",
+       "dy": 85
+      }
+     ]
+    }
+   },
+   {
+    "file": "templates/photos/women_history/g_milw.jpg",
+    "at": "L5:milwaukee+0.45",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_kin49.jpg",
+    "at": "L6-0.1",
+    "credit": "Later US speech. Kinneret Day School, CC BY-SA 4.0",
+    "kb": [
+     0.47,
+     0.4,
+     1.0,
+     0.47,
+     0.4,
+     1.08
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_48a.jpg",
+    "at": "L8-0.1",
+    "credit": "Hans Pinn, GPO, public domain, Wikimedia Commons",
+    "kb": [
+     0.24,
+     0.4,
+     1.0,
+     0.24,
+     0.4,
+     1.08
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_dec1.jpg",
+    "at": "L10-0.1",
+    "credit": "Benno Rothenberg, CC BY 4.0, Wikimedia Commons",
+    "kb": [
+     0.55,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.08
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_dec2.jpg",
+    "at": "L11-0.1",
+    "credit": "Benno Rothenberg, CC BY 4.0, Wikimedia Commons",
+    "kb": [
+     0.53,
+     0.85,
+     1.3,
+     0.53,
+     0.85,
+     1.38
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_sign.jpg",
+    "at": "L12-0.1",
+    "credit": "Benno Rothenberg, public domain, Wikimedia Commons",
+    "kb": [
+     0.53,
+     0.5,
+     1.0,
+     0.53,
+     0.5,
+     1.12
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_pm.jpg",
+    "at": "L13-0.1",
+    "credit": "Knesset photographer, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.4,
+     1.08
+    ],
+    "dim": 0.12
+   },
+   {
+    "file": "templates/photos/women_history/g_43.jpg",
+    "at": "L14-0.1",
+    "credit": "public domain, Wikimedia Commons",
+    "kb": [
+     0.62,
+     0.4,
+     1.2,
+     0.62,
+     0.4,
+     1.1
+    ],
+    "dim": 0.4
+   }
+  ],
+  "quote": [
+   {
+    "at": "L7",
+    "until": "L8-0.1",
+    "text": "We are at war, but there is *not a Jew* in the Yishuv who does not believe *we will win.*",
+    "who": "Golda, 1948. Yishuv = the Jews of the Land",
+    "size": 58
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.1",
+    "text": "...a Jewish woman *who got the money* which made the state possible.",
+    "who": "David Ben-Gurion",
+    "size": 62
+   }
+  ],
+  "big": [
+   {
+    "at": "L8:many",
+    "until": "L9-0.1",
+    "value": 50,
+    "from": 0,
+    "prefix": "$",
+    "suffix": "M",
+    "sub": "in many accounts (some: 30)",
+    "roll": 0.8
+   },
+   {
+    "at": "L11",
+    "until": "L12-0.1",
+    "value": 37,
+    "from": 0,
+    "suffix": " signed",
+    "sub": "only 2 were women",
+    "roll": 0.6
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Henry Montor, in JTA",
+   "year": 2017,
+   "at": 0.1,
+   "until": "L1-0.1"
+  },
+  {
+   "label": "Hadassah Magazine",
+   "at": "L2",
+   "until": "L5-0.1"
+  },
+  {
+   "label": "JTA report",
+   "year": "26 Jan 1948",
+   "at": "L7",
+   "until": "L8-0.1"
+  },
+  {
+   "label": "JWA, History.com; Medzini 2017: over 30",
+   "at": "L8:many",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "Quoted in JTA",
+   "year": 2017,
+   "at": "L9",
+   "until": "L10-0.1"
+  }
+ ],
+ "cover": {
+  "text": "No taxi money.|Mission:|*$25* *million.*",
+  "t": 0.1,
+  "blur": 1,
+  "y": 1150,
+  "size": 130
+ }
+}

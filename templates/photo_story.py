@@ -12,6 +12,10 @@ data keys (all times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "
            extra darkening (default 0.25). gray: true = desaturate (for the "blockade" irony beats).
            fit: "contain" (20 Dec 2026, Noam: "zoom out on animals"): the WHOLE photo, full width, centred at fy (default
            880), over a blurred, darkened cover of itself; kb zoom then scales the photo (1 = full width).
+           map: instead of file, a moving map (26 Dec 2026): {cam: [lon0, lat0, k0, lon1, lat1, k1] (k = px per degree),
+           sy (screen y of the camera centre, default 860), hi: [{codes, color, at, a}] tinted countries,
+           routes: [{pts: [[lon, lat], ...], at, dur, color, bend}], pins: [{lon, lat, at, label, dx, dy, color}],
+           names: [{lon, lat, text, at, size, color}]}. Today's borders; the whole land of Israel, Green Line in green.
   cut      crossfade seconds between photos (default 0.25; 0 = hard cut)
   big      [{at, until, value, from, prefix, suffix, dec, sub, y}]          counting number card (yellow)
   stamp    [{at, until, text, color: red|green|yellow, y, angle, size}]     rubber stamp that slams on
@@ -76,12 +80,56 @@ def _contain(im, bg, cx, cy, z, fy):
     return fg * m + bg * (1 - m)
 
 
+def _map_prep(m, A, MR):
+    """anchors -> seconds for every timed part of a map layer"""
+    m = dict(m, MR=MR)
+    for key in ("hi", "routes", "pins", "names"): m[key] = [dict(x, t0=A(x.get("at"), 0.0)) for x in m.get(key, [])]
+    return m
+
+
+def _map_layer(m, u, t):
+    """float32 BGR frame of a map layer at camera progress u (0..1) and time t, with its routes, pins and names"""
+    c = m["cam"]; lon, lat = c[0] + (c[3] - c[0]) * u, c[1] + (c[4] - c[1]) * u; k = c[2] * (c[5] / c[2]) ** u
+    cosf = math.cos(math.radians((c[1] + c[4]) / 2)); v = m["MR"].view(lon, lat, k, cosf, m.get("sy", 860))
+    hi, ha, hc = [], {}, {}
+    for g in m["hi"]:
+        a = g.get("a", 0.85) * seg(t, g["t0"], g["t0"] + 0.5)
+        if a <= 0.01: continue
+        for code in g["codes"]:
+            if code not in hi: hi.append(code)
+            ha[code] = a; hc[code] = g.get("color", SKY)
+    img, M = m["MR"].render(v, H, hi=hi, hi_a=ha, hi_c=hc)
+    cv = Canvas(img.astype(np.float32))
+    for n in m["names"]:
+        a = seg(t, n["t0"], n["t0"] + 0.35)
+        if a > 0.01:
+            with LAY.role("map label"): cv.text(n["text"], *geo2px(M, n["lon"], n["lat"]), n.get("size", 44), n.get("color", WHITE), 0.92 * a, maxw=700)
+    for r in m["routes"]:
+        g = seg(t, r["t0"], r["t0"] + r.get("dur", 1.2))
+        if g <= 0.01: continue
+        (x0, y0), (x1, y1) = [geo2px(M, *q) for q in (r["pts"][0], r["pts"][-1])]
+        nx, ny = -(y1 - y0), x1 - x0; b = r.get("bend", 0.18)
+        q = ((x0 + x1) / 2 + nx * b, (y0 + y1) / 2 + ny * b); n = max(2, int(60 * g)); pts = []
+        for i in range(n + 1):
+            w = g * i / n; pts.append(((1 - w) ** 2 * x0 + 2 * w * (1 - w) * q[0] + w * w * x1, (1 - w) ** 2 * y0 + 2 * w * (1 - w) * q[1] + w * w * y1))
+        col = r.get("color", YEL); cv.line(pts, "#06122B", 18, 0.55); cv.line(pts, col, 10, 1.0); cv.circ(*pts[-1], 15, col, 1.0, stroke="#FFFFFF", lw=4)
+    for p in m["pins"]:
+        a = seg(t, p["t0"], p["t0"] + 0.25)
+        if a <= 0.01: continue
+        x, y = geo2px(M, p["lon"], p["lat"]); WG.pin(cv, x, y, p.get("color", YEL), a, t, 14)
+        if p.get("label"):
+            with LAY.role("map label"): WG.tag(cv, p["label"], x + p.get("dx", 0), y + p.get("dy", -70), p.get("size", 52), WHITE, a)
+    return cv.out().astype(np.float32)
+
+
 def run(S):
     D = S["data"]; work = workdir(S)
     SF = use_safe(S); CX = CXS()           # safe layout (14 Dec 2026): text inside x 60 to 920, y 250 to 1500 (core/base.py SAFE)
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
-    P = []
+    P = []; MR = MapR() if any(p.get("map") for p in D["photos"]) else None
+    if MR: MR.local = {}                                   # the detailed shapes are clipped to the Levant: tint whole countries instead
     for k, p in enumerate(D["photos"]):
+        if p.get("map"): P.append(dict(p, t0=A(p["at"]), map=_map_prep(p["map"], A, MR))); continue
         P.append(dict(p, t0=A(p["at"]), im=_load(p["file"], p.get("gray", False))))
         if p.get("fit") == "contain":       # blurred, darkened cover of the same photo behind the whole photo
             P[-1]["bgc"] = cv2.GaussianBlur(_kb(P[-1]["im"], 0.5, 0.5, 1.0), (0, 0), 28) * 0.55
@@ -105,6 +153,7 @@ def run(S):
     def photo_layer(p, t):
         kb = p.get("kb") or [0.5, 0.5, 1.0, 0.5, 0.5, 1.12]
         u = ease((t - p["t0"]) / max(0.5, p["t1"] - p["t0"] + XF))
+        if p.get("map"): return _map_layer(p["map"], u, t) * VIG
         if p.get("fit") == "contain":
             img = _contain(p["im"], p["bgc"], kb[0] + (kb[3] - kb[0]) * u, kb[1] + (kb[4] - kb[1]) * u, kb[2] + (kb[5] - kb[2]) * u, p.get("fy", 880))
         else:
@@ -228,4 +277,4 @@ def run(S):
     aud = build_mix(S, T, work, ev)
     final = os.path.join(REPO, "out", f"{S['id']}.mp4"); os.makedirs(os.path.dirname(final), exist_ok=True)
     encode(frame, T.END, f"{work}/mix.m4a", final, loop=True)
-    return dict(voice=J["voice"], mix=aud, photos=[dict(file=p["file"], credit=p.get("credit")) for p in P])
+    return dict(voice=J["voice"], mix=aud, photos=[dict(file=p.get("file", "map"), credit=p.get("credit")) for p in P])
