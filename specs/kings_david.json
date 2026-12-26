@@ -1,0 +1,454 @@
+{
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.15,
+  "maxpause": 0.28,
+  "lead": 0.0
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/s3t_teldan.jpg",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "line1": "Was he real?",
+  "line2": "KING DAVID",
+  "sub": "KINGS OF ISRAEL",
+  "credit": "Tel Dan stele, Israel Museum. Liadmalone, CC BY-SA 4.0"
+ },
+ "id": "kings_david",
+ "hook": "Was *King David*|real?",
+ "subs_replace": {
+  "nineteen ninety three": "1993",
+  "He's thirty": "He's 30",
+  "a hundred and fifty": "150",
+  "Three thousand": "3,000"
+ },
+ "lines": [
+  {
+   "say": "Was King David real?",
+   "gap": 0.2
+  },
+  {
+   "say": "For a long time, some scholars said he was just a legend.",
+   "sub_he": "הרבה שנים היו חוקרים שאמרו:|הוא רק אגדה."
+  },
+  {
+   "say": "Then, in nineteen ninety three, a broken stone turned up at Tel Dan.",
+   "sub_he": "ואז, ב-1993,|נמצאה אבן שבורה בתל דן."
+  },
+  {
+   "say": "An enemy king carved it, to brag about his wars. And there it is: House of David.",
+   "sub_he": "מלך אויב חקק אותה, כדי להתרברב.|ושם זה כתוב: בית דוד."
+  },
+  {
+   "say": "So who was he? The Bible starts in Bethlehem, with the youngest of eight brothers.",
+   "sub_he": "אז מי הוא היה? התנ\"ך מתחיל בבית לחם,|עם הצעיר מבין שמונה אחים."
+  },
+  {
+   "say": "You know Goliath. Here's the part you don't.",
+   "sub_he": "את גוליית אתם מכירים.|הנה החלק שפחות."
+  },
+  {
+   "say": "King Saul wants him dead. So David runs, and hides in a cave at Ein Gedi.",
+   "sub_he": "שאול המלך רוצה להרוג אותו.|אז דוד בורח ומסתתר במערה בעין גדי."
+  },
+  {
+   "say": "Then he hides where nobody would look. In Gath, Goliath's home town.",
+   "sub_he": "ואז הוא מסתתר במקום הכי לא צפוי:|בגת, העיר של גוליית."
+  },
+  {
+   "say": "Saul dies in battle, on Mount Gilboa. David is crowned in Hebron. He's thirty.",
+   "sub_he": "שאול נופל בקרב בגלבוע.|דוד מומלך בחברון. הוא בן 30."
+  },
+  {
+   "say": "But his biggest move comes next. He takes a small hilltop town, and makes it his capital.",
+   "sub_he": "אבל המהלך הגדול עוד לפניו.|הוא כובש עיר קטנה על גבעה,|והופך אותה לבירה."
+  },
+  {
+   "say": "Jerusalem.",
+   "sub_he": "ירושלים."
+  },
+  {
+   "say": "The stone can't prove every story. But about a hundred and fifty years later, even his enemies called his family the House of David.",
+   "sub_he": "האבן לא מוכיחה כל סיפור.|אבל כ-150 שנה אחריו,|גם האויבים קראו למשפחה שלו: בית דוד."
+  },
+  {
+   "say": "Comment Jerusalem, and I'll send you what happened to that little town.",
+   "screen": "Comment *JERUSALEM*",
+   "screen_he": "ואשלח לכם מה קרה לעיר הקטנה הזאת"
+  },
+  {
+   "say": "Three thousand years later, people still ask.",
+   "sub_he": "3,000 שנה אחר כך, עדיין שואלים:"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.2,
+   31.9,
+   300
+  ],
+  "hook_y": 800,
+  "note": {
+   "text": "From the Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L4:the",
+   "until": "L10e"
+  },
+  "books": [
+   {
+    "at": "L2:broken",
+    "until": "L3e+0.05",
+    "en": "THE STONE",
+    "he": "האבן"
+   },
+   {
+    "at": "L4:the",
+    "until": "L5e",
+    "en": "THE SHEPHERD",
+    "he": "הרועה"
+   },
+   {
+    "at": "L6",
+    "until": "L7e",
+    "en": "ON THE RUN",
+    "he": "במנוסה"
+   },
+   {
+    "at": "L8:david",
+    "until": "L9:he",
+    "en": "THE KING",
+    "he": "המלך"
+   },
+   {
+    "at": "L10",
+    "until": "L10e+0.1",
+    "en": "JERUSALEM",
+    "he": "ירושלים",
+    "size": 130
+   },
+   {
+    "at": "L11",
+    "until": "L11e",
+    "en": "THE EVIDENCE",
+    "he": "העדות"
+   }
+  ],
+  "years": [
+   {
+    "at": "L2:nineteen",
+    "year": 1993,
+    "he": "",
+    "label": "1993"
+   },
+   {
+    "at": "L4:the",
+    "year": -1000,
+    "he": "",
+    "label": "c. 1000 BCE"
+   },
+   {
+    "at": "L11:about",
+    "year": -840,
+    "he": "",
+    "label": "c. 840 BCE"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L2:turned",
+    "fly": "L2",
+    "lon": 35.652,
+    "lat": 33.249,
+    "cam": [
+     35.4,
+     32.95,
+     290
+    ],
+    "place": "TEL DAN|northern Israel",
+    "icon": "🪨"
+   },
+   {
+    "at": "L4:bethlehem",
+    "fly": "L4",
+    "nopath": true,
+    "lon": 35.2,
+    "lat": 31.705,
+    "cam": [
+     35.12,
+     31.8,
+     420
+    ],
+    "place": "BETHLEHEM",
+    "icon": "🐑",
+    "ref": "1 Samuel 16:11, 17:12",
+    "ref_he": "שמואל א טז, יא"
+   },
+   {
+    "at": "L5:part",
+    "fly": "L5",
+    "nopath": true,
+    "lon": 35.2,
+    "lat": 31.705,
+    "cam": [
+     35.12,
+     31.78,
+     470
+    ],
+    "place": "BETHLEHEM",
+    "icon": "🪨",
+    "ref": "1 Samuel 17",
+    "ref_he": "שמואל א יז"
+   },
+   {
+    "at": "L6:hides",
+    "fly": "L6:so",
+    "lon": 35.39,
+    "lat": 31.46,
+    "cam": [
+     35.25,
+     31.5,
+     440
+    ],
+    "from": [
+     35.2,
+     31.705
+    ],
+    "place": "EIN GEDI|by the Dead Sea",
+    "icon": "🕳",
+    "ref": "1 Samuel 24:1 to 3",
+    "ref_he": "שמואל א כד, א"
+   },
+   {
+    "at": "L7:gath",
+    "fly": "L7:look",
+    "lon": 34.847,
+    "lat": 31.7,
+    "cam": [
+     35.0,
+     31.68,
+     440
+    ],
+    "place": "GATH|Goliath's city",
+    "icon": "😳",
+    "place_dirs": [
+     180,
+     150,
+     -150
+    ],
+    "ref": "1 Samuel 17:4, 27:2",
+    "ref_he": "שמואל א כז, ב"
+   },
+   {
+    "at": "L8:mount",
+    "fly": "L8",
+    "nopath": true,
+    "lon": 35.42,
+    "lat": 32.44,
+    "cam": [
+     35.3,
+     32.3,
+     300
+    ],
+    "place": "MOUNT GILBOA",
+    "icon": "⚔️",
+    "ref": "1 Samuel 31",
+    "ref_he": "שמואל א לא"
+   },
+   {
+    "at": "L8:hebron",
+    "fly": "L8:david",
+    "lon": 35.1,
+    "lat": 31.53,
+    "cam": [
+     35.12,
+     31.6,
+     420
+    ],
+    "place": "HEBRON",
+    "icon": "👑",
+    "ref": "2 Samuel 5:4",
+    "ref_he": "שמואל ב ה, ד",
+    "from": [
+     34.847,
+     31.7
+    ]
+   },
+   {
+    "at": "L9:takes",
+    "fly": "L9:but",
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.75,
+     640
+    ],
+    "place": "JERUSALEM",
+    "icon": "👑",
+    "ref": "2 Samuel 5:5 to 9",
+    "ref_he": "שמואל ב ה, ז",
+    "until": "L10e+0.1"
+   },
+   {
+    "at": "L11",
+    "fly": "L11-0.1",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.75,
+     640
+    ],
+    "place": null,
+    "labels": false,
+    "ref": "Tel Dan stele, Israel Museum",
+    "ref_he": "מוזיאון ישראל"
+   }
+  ],
+  "photos": [
+   {
+    "at": -1,
+    "until": "L1:scholars",
+    "file": "photos/s3t_teldan.jpg",
+    "focus": [
+     0.64,
+     0.45
+    ],
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "credit": "Photo: Liadmalone, CC BY-SA 4.0"
+   },
+   {
+    "at": "L13:people",
+    "until": "END+3",
+    "file": "photos/s3t_teldan.jpg",
+    "focus": [
+     0.64,
+     0.45
+    ],
+    "zoom": [
+     1.0,
+     1.0
+    ],
+    "credit": "Photo: Liadmalone, CC BY-SA 4.0"
+   },
+   {
+    "at": "L3",
+    "until": "L3e+0.1",
+    "file": "photos/s3t_teldan.jpg",
+    "focus": [
+     0.68,
+     0.62
+    ],
+    "zoom": [
+     1.15,
+     1.75
+    ],
+    "marks": [
+     [
+      0.642,
+      0.622,
+      0.745,
+      0.672,
+      "L3:house"
+     ]
+    ],
+    "credit": "Photo: Liadmalone, CC BY-SA 4.0"
+   },
+   {
+    "at": "L6:hides",
+    "until": "L6e+0.1",
+    "file": "photos/kg_gedi2.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "credit": "Photo: Mary Madigan, CC BY 2.0"
+   },
+   {
+    "at": "L10-0.1",
+    "until": "L10e+0.4",
+    "file": "photos/kg_cityd2.jpg",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "credit": "Photo: AVRAM GRAICER, CC BY-SA 3.0"
+   },
+   {
+    "at": "L11",
+    "until": "L11e",
+    "file": "photos/s3t_teldan.jpg",
+    "focus": [
+     0.66,
+     0.6
+    ],
+    "zoom": [
+     1.6,
+     1.3
+    ],
+    "marks": [
+     [
+      0.642,
+      0.622,
+      0.745,
+      0.672,
+      "L11:called"
+     ]
+    ],
+    "credit": "Photo: Liadmalone, CC BY-SA 4.0"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12-0.2",
+    "cam": [
+     35.236,
+     31.773,
+     480
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L13-0.1",
+    "cam": [
+     35.2,
+     31.9,
+     300
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L12",
+   "L12e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Tel Dan stele, Israel Museum",
+   "year": "c. 840 BCE, found 1993"
+  },
+  {
+   "label": "1 Samuel 16 to 31, 2 Samuel 5",
+   "year": "Hebrew Bible"
+  }
+ ]
+}

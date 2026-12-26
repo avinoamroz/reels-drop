@@ -1,0 +1,696 @@
+{
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.15,
+  "maxpause": 0.28,
+  "lead": 0.0
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/kg_tunnel3.jpg",
+  "focus": [
+   0.48,
+   0.5
+  ],
+  "line1": "46 cities fell. One didn't.",
+  "line2": "JERUSALEM, 701 BCE",
+  "sub": "KINGS OF ISRAEL",
+  "credit": "Hezekiah's tunnel. Davidbena, CC BY-SA 4.0"
+ },
+ "id": "kings_hezekiah",
+ "hook": "*46 cities* fell.|*One* didn't.",
+ "subs_replace": {
+  "seven oh one": "701",
+  "Five hundred and thirty three": "533",
+  "thirty talents": "30 talents"
+ },
+ "lines": [
+  {
+   "say": "Forty six cities fell. One didn't.",
+   "gap": 0.2
+  },
+  {
+   "say": "It's seven oh one BCE. Assyria is the superpower, and its king, Sennacherib, is marching on Judah.",
+   "sub_he": "701 לפני הספירה. אשור היא המעצמה,|והמלך שלה, סנחריב, צועד על יהודה."
+  },
+  {
+   "say": "Why? The king in Jerusalem, Hezekiah, dared to rebel.",
+   "sub_he": "למה? המלך בירושלים, חזקיהו,|העז למרוד."
+  },
+  {
+   "say": "City after city falls. Sennacherib is so proud of Lachish, he carves it on his palace walls.",
+   "sub_he": "עיר אחרי עיר נופלת.|סנחריב כל כך גאה בלכיש,|שהוא מגלף אותה על קירות הארמון."
+  },
+  {
+   "say": "Jerusalem is next. And its water comes from one spring, down the slope.",
+   "sub_he": "ירושלים הבאה בתור.|והמים שלה מגיעים ממעיין אחד, במורד."
+  },
+  {
+   "say": "So Hezekiah's men cut a tunnel through solid rock. Two teams, from opposite ends. Five hundred and thirty three meters.",
+   "sub_he": "אז האנשים של חזקיהו חוצבים מנהרה בסלע.|שני צוותים, משני הקצוות.|533 מטר."
+  },
+  {
+   "say": "They met in the middle. And left a note in Hebrew: axe against axe.",
+   "sub_he": "הם נפגשו באמצע. והשאירו כתובת בעברית:|\"גרזן על גרזן\"."
+  },
+  {
+   "say": "Then the army arrives. Sennacherib brags: I locked him up, like a bird in a cage.",
+   "sub_he": "ואז הצבא מגיע. סנחריב מתרברב:|\"כלאתי אותו כמו ציפור בכלוב\"."
+  },
+  {
+   "say": "But look what's missing. He never says he took Jerusalem.",
+   "sub_he": "אבל שימו לב מה חסר.|הוא לא כותב שכבש את ירושלים."
+  },
+  {
+   "say": "So what happened? The Bible says an angel struck the camp. Sennacherib says Hezekiah paid.",
+   "sub_he": "אז מה קרה? בתנ\"ך: מלאך היכה במחנה.|אצל סנחריב: חזקיהו שילם."
+  },
+  {
+   "say": "And both sides give the same number: thirty talents of gold.",
+   "sub_he": "ושני הצדדים כותבים אותו מספר:|30 כיכר זהב."
+  },
+  {
+   "say": "The tunnel is still there, under the City of David. You can walk it today.",
+   "sub_he": "המנהרה עדיין שם, מתחת לעיר דוד.|אפשר ללכת בה גם היום."
+  },
+  {
+   "say": "Comment David, and I'll send you his story.",
+   "screen": "Comment *DAVID*",
+   "screen_he": "ואשלח לכם את הסיפור של דוד המלך"
+  },
+  {
+   "say": "And the final score?",
+   "sub_he": "ומה התוצאה הסופית?"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   35.02,
+   31.6,
+   760
+  ],
+  "hook_y": 530,
+  "years": [
+   {
+    "at": "L1",
+    "year": -701,
+    "he": "לפני כ-2,700 שנה",
+    "label": "701 BCE"
+   }
+  ],
+  "books": [
+   {
+    "at": "L1:assyria",
+    "until": "L1e",
+    "en": "ASSYRIA",
+    "he": "אשור"
+   },
+   {
+    "at": "L2:hezekiah",
+    "until": "L2e+0.1",
+    "en": "HEZEKIAH",
+    "he": "חזקיהו"
+   },
+   {
+    "at": "L3",
+    "until": "L3e",
+    "en": "46 CITIES",
+    "he": "46 ערים"
+   },
+   {
+    "at": "L5",
+    "until": "L5:five",
+    "en": "THE TUNNEL",
+    "he": "המנהרה"
+   },
+   {
+    "at": "L5:five",
+    "until": "L5e+0.1",
+    "en": "533 METERS",
+    "he": "533 מטר"
+   },
+   {
+    "at": "L6:left",
+    "until": "L6e",
+    "en": "\"AXE AGAINST AXE\"",
+    "he": "גרזן על גרזן",
+    "size": 80
+   },
+   {
+    "at": "L7:locked",
+    "until": "L7e",
+    "en": "\"LIKE A BIRD IN A CAGE\"",
+    "he": "כמו ציפור בכלוב",
+    "size": 80
+   },
+   {
+    "at": "L8:he",
+    "until": "L8e",
+    "en": "NOT ONE WORD",
+    "he": "אף מילה"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:assyria",
+    "fly": "L1",
+    "nopath": true,
+    "lon": 43.15,
+    "lat": 36.36,
+    "cam": [
+     41.0,
+     34.9,
+     62
+    ],
+    "place": "NINEVEH|today Mosul, Iraq",
+    "icon": "👑"
+   },
+   {
+    "at": "L1:judah",
+    "fly": "L1:sennacherib",
+    "lon": 34.98,
+    "lat": 31.9,
+    "via": [
+     [
+      40.0,
+      36.6
+     ],
+     [
+      37.2,
+      36.0
+     ],
+     [
+      36.2,
+      34.3
+     ],
+     [
+      35.4,
+      33.2
+     ],
+     [
+      34.95,
+      32.4
+     ]
+    ],
+    "cam": [
+     36.3,
+     33.0,
+     95
+    ],
+    "place": "JUDAH",
+    "icon": "⚔️",
+    "ref": "Sennacherib's prism",
+    "ref_he": "מנסרת סנחריב"
+   },
+   {
+    "at": "L2:jerusalem",
+    "fly": "L2",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.15,
+     31.75,
+     460
+    ],
+    "place": "JERUSALEM",
+    "icon": "👑",
+    "ref": "2 Kings 18:7",
+    "ref_he": "מלכים ב יח, ז"
+   },
+   {
+    "at": "L3:proud",
+    "fly": "L3:sennacherib-0.9",
+    "lon": 34.849,
+    "lat": 31.565,
+    "cam": [
+     35.02,
+     31.6,
+     760
+    ],
+    "place": "LACHISH",
+    "icon": "🔥",
+    "ref": "2 Kings 18:13",
+    "ref_he": "מלכים ב יח, יג"
+   },
+   {
+    "at": "L4:next",
+    "fly": "L4-0.3",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.77,
+     760
+    ],
+    "place": "JERUSALEM",
+    "icon": "💧",
+    "ref": "2 Chronicles 32:2 to 4",
+    "ref_he": "דברי הימים ב לב, ג"
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.2",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.77,
+     780
+    ],
+    "place": "JERUSALEM",
+    "ref": "2 Kings 20:20",
+    "ref_he": "מלכים ב כ, כ"
+   },
+   {
+    "at": "L6",
+    "fly": "L6-0.2",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.77,
+     800
+    ],
+    "place": "JERUSALEM",
+    "ref": "Siloam inscription, c. 700 BCE",
+    "ref_he": "כתובת השילוח"
+   },
+   {
+    "at": "L7:army",
+    "fly": "L7",
+    "lon": 35.236,
+    "lat": 31.785,
+    "cam": [
+     35.236,
+     31.773,
+     1000
+    ],
+    "place": null,
+    "labels": false,
+    "ref": "Sennacherib's prism",
+    "ref_he": "מנסרת סנחריב",
+    "from": [
+     34.849,
+     31.565
+    ]
+   },
+   {
+    "at": "L9",
+    "fly": "L8e",
+    "nopath": true,
+    "lon": 35.236,
+    "lat": 31.773,
+    "cam": [
+     35.22,
+     31.78,
+     600
+    ],
+    "place": "JERUSALEM",
+    "labels": false,
+    "icon": "❓"
+   }
+  ],
+  "dots": [
+   {
+    "at": -1,
+    "until": "L0e+0.7",
+    "n": 46,
+    "poly": [
+     [
+      34.72,
+      31.62
+     ],
+     [
+      34.86,
+      31.85
+     ],
+     [
+      35.12,
+      31.88
+     ],
+     [
+      35.33,
+      31.84
+     ],
+     [
+      35.36,
+      31.5
+     ],
+     [
+      35.2,
+      31.28
+     ],
+     [
+      34.88,
+      31.27
+     ],
+     [
+      34.7,
+      31.42
+     ]
+    ],
+    "keep": [
+     35.236,
+     31.773
+    ]
+   },
+   {
+    "at": "L3",
+    "until": "L3:sennacherib",
+    "n": 46,
+    "poly": [
+     [
+      34.72,
+      31.62
+     ],
+     [
+      34.86,
+      31.85
+     ],
+     [
+      35.12,
+      31.88
+     ],
+     [
+      35.33,
+      31.84
+     ],
+     [
+      35.36,
+      31.5
+     ],
+     [
+      35.2,
+      31.28
+     ],
+     [
+      34.88,
+      31.27
+     ],
+     [
+      34.7,
+      31.42
+     ]
+    ],
+    "keep": [
+     35.236,
+     31.773
+    ],
+    "hit": [
+     "L3:city",
+     "L3:falls"
+    ],
+    "label": "46 cities, map positions illustrative",
+    "label_xy": [
+     490,
+     1180
+    ]
+   },
+   {
+    "at": "L7:army",
+    "until": "L8e",
+    "pts": [
+     [
+      35.236,
+      31.943
+     ],
+     [
+      35.2978,
+      31.9347
+     ],
+     [
+      35.3536,
+      31.9105
+     ],
+     [
+      35.3978,
+      31.8729
+     ],
+     [
+      35.4262,
+      31.8255
+     ],
+     [
+      35.436,
+      31.773
+     ],
+     [
+      35.4262,
+      31.7205
+     ],
+     [
+      35.3978,
+      31.6731
+     ],
+     [
+      35.3536,
+      31.6355
+     ],
+     [
+      35.2978,
+      31.6113
+     ],
+     [
+      35.236,
+      31.603
+     ],
+     [
+      35.1742,
+      31.6113
+     ],
+     [
+      35.1184,
+      31.6355
+     ],
+     [
+      35.0742,
+      31.6731
+     ],
+     [
+      35.0458,
+      31.7205
+     ],
+     [
+      35.036,
+      31.773
+     ],
+     [
+      35.0458,
+      31.8255
+     ],
+     [
+      35.0742,
+      31.8729
+     ],
+     [
+      35.1184,
+      31.9105
+     ],
+     [
+      35.1742,
+      31.9347
+     ]
+    ],
+    "hit": [
+     "L7:army",
+     "L7:cage"
+    ],
+    "keep": [
+     35.236,
+     31.773
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "END+3",
+    "n": 46,
+    "poly": [
+     [
+      34.72,
+      31.62
+     ],
+     [
+      34.86,
+      31.85
+     ],
+     [
+      35.12,
+      31.88
+     ],
+     [
+      35.33,
+      31.84
+     ],
+     [
+      35.36,
+      31.5
+     ],
+     [
+      35.2,
+      31.28
+     ],
+     [
+      34.88,
+      31.27
+     ],
+     [
+      34.7,
+      31.42
+     ]
+    ],
+    "keep": [
+     35.236,
+     31.773
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "at": "L9:the",
+    "until": "L11+0.1",
+    "title": "WHO WON?",
+    "he": "מי ניצח?",
+    "title_size": 92,
+    "y": 430,
+    "src": "2 Kings 18:14, 19:35 | Prism",
+    "src_he": "מלכים ב יח, יט",
+    "lines": [
+     {
+      "text": "Bible: *an angel* struck",
+      "size": 62,
+      "delay": 0.3,
+      "he": "תנ\"ך: מלאך היכה במחנה"
+     },
+     {
+      "text": "Assyria: *he paid*",
+      "size": 62,
+      "delay": 2.4,
+      "he": "אשור: חזקיהו שילם"
+     },
+     {
+      "text": "Both: *30 talents of gold*",
+      "size": 62,
+      "delay": 5.6,
+      "he": "שניהם: 30 כיכר זהב"
+     }
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "at": "L3:lachish",
+    "until": "L3e+0.1",
+    "file": "photos/am_lachish.jpg",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "credit": "Photo: Osama Shukir Muhammed, CC BY-SA 4.0"
+   },
+   {
+    "at": "L5:tunnel",
+    "until": "L5e+0.1",
+    "file": "photos/kg_tunnel3.jpg",
+    "focus": [
+     0.48,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.25
+    ],
+    "credit": "Photo: Davidbena, CC BY-SA 4.0"
+   },
+   {
+    "at": "L6",
+    "until": "L6e+0.1",
+    "file": "photos/s3t_siloam.jpg",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "credit": "Photo: ywpark2003, CC0"
+   },
+   {
+    "at": "L11",
+    "until": "L11e+0.1",
+    "file": "photos/kg_tunnel2.jpg",
+    "focus": [
+     0.56,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "credit": "Photo: Davidbena, CC BY-SA 4.0"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L3-0.3",
+    "cam": [
+     35.02,
+     31.6,
+     760
+    ],
+    "dur": 0.7
+   },
+   {
+    "at": "L12-0.2",
+    "cam": [
+     35.1,
+     31.7,
+     560
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L13-0.1",
+    "cam": [
+     35.02,
+     31.6,
+     760
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L12",
+   "L12e"
+  ]
+ },
+ "sources": [
+  {
+   "label": "Sennacherib's prism (Taylor Prism), British Museum",
+   "year": "c. 691 BCE"
+  },
+  {
+   "label": "Siloam inscription, Istanbul Archaeology Museums",
+   "year": "c. 700 BCE"
+  },
+  {
+   "label": "2 Kings 18 to 20, 2 Chronicles 32",
+   "year": "Hebrew Bible"
+  }
+ ]
+}

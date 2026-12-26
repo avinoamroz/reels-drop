@@ -46,7 +46,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
             fractions, drawn from their anchor. credit: small line at y 1298
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
   dots      [{at, until, n, poly: [[lon, lat], ...], seed, hit: [t0, t1], keep: [lon, lat], label, label_he, label_xy}]
-            n places spread inside poly (seeded, evenly spaced: an illustration, say so on screen); each turns from sky to red
+            pts: [[lon, lat], ...] places drawn in that order, or n places spread inside poly (seeded, evenly spaced: an illustration, say so on screen); each turns from sky to red
             in turn between the hit anchors (no hit: all red). keep: one gold place that never turns. label counts the red ones
             when it contains {n}
 """
@@ -376,6 +376,8 @@ def run(S):
 
     DOTS = []
     for d in D.get("dots", []):
+        if d.get("pts"):                                            # given places, in their given order
+            DOTS.append(dict(d, pts=[tuple(q) for q in d["pts"]], t0=A(d["at"]), t1=A(d["until"]), h=[A(x) for x in d["hit"]] if d.get("hit") else None)); continue
         poly = np.array(d["poly"], np.float32); rng = np.random.default_rng(d.get("seed", 3)); pts = []; gap = float(d.get("gap", 0.05))
         while len(pts) < int(d["n"]):
             for _ in range(4000):
