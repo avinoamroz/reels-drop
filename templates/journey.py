@@ -37,6 +37,9 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   banners   [{at, until, text, he}]  time-jump ribbon in the map band ("Two generations later")
   cards     [{at, until, title, he, lines: [{text, he, size}], src}]  full-screen dated card over a dimmed map
   labels    [{text, lon, lat, kmin, kmax, prio}]  replaces the default modern labels ("|" = two lines)
+  photos    [{at, until, src, credit, focus: [fx, fy]}]  real photo card in the map band (y 640 to 1190, slow push in), credit
+            on the photo; the map dims behind it and its labels, pins and icons hide
+  fires     [{at, lon, lat, until, fake, size}]  a flame that lights at `at` and keeps burning (fake: red ring)
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
   hook_y    hook card centre (default 800)
@@ -359,6 +362,16 @@ def run(S):
     NOTE = D.get("note"); PROG = D.get("progress")
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
+    PHO = []
+    for p in D.get("photos", []):
+        im = cv2.imread(os.path.join(REPO, p["src"]), cv2.IMREAD_COLOR)
+        if im is None: raise SystemExit(f"journey: cannot read photo {p['src']}")
+        fx, fy = p.get("focus", [0.5, 0.5]); ih, iw = im.shape[:2]; pw, ph = 840 * 1.12, 540 * 1.12
+        sc = max(pw / iw, ph / ih); cw, ch = pw / sc, ph / sc
+        x0 = min(max(fx * iw - cw / 2, 0), iw - cw); y0 = min(max(fy * ih - ch / 2, 0), ih - ch)
+        im = cv2.resize(im[int(y0):int(y0 + ch), int(x0):int(x0 + cw)], (int(pw), int(ph)), interpolation=cv2.INTER_AREA)
+        PHO.append(dict(p, t0=A(p["at"]), t1=A(p["until"]), img=np.dstack([im[:, :, ::-1], np.full(im.shape[:2], 255, np.uint8)])))
+    FIRES = [dict(f, t0=A(f["at"]), t1=A(f["until"]) if f.get("until") else None) for f in D.get("fires", [])]
     hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
 
     # camera timeline: [(t0, t1, cam_from_fn, cam_to)] flights; hold = slow push
@@ -492,10 +505,12 @@ def run(S):
         dimk = 0.0
         for c in BIG: dimk = max(dimk, win(t, c["t0"] - 0.2, c["t1"], 0.45, 0.45))
         endk = max([win(t, c["t0"] - 0.1, c["t1"], 0.35, 0.3) for c in CARDS_S] or [0.0])
+        phk = max([win(t, p["t0"] - 0.1, p["t1"], 0.25, 0.25) for p in PHO] or [0.0])
+        if phk > 0: base = base * (1 - 0.55 * phk)
         if dimk > 0: base = base * (1 - 0.8 * dimk)
         if endk > 0: base = base * (1 - 0.35 * endk)
         cv = Canvas(base)
-        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk)
+        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk) * (1 - 0.9 * phk)
         # ---------------- paths (gold, glowing), drawn in order
         for s in ST:
             if t < s["f0"]: continue
@@ -524,7 +539,7 @@ def run(S):
                 cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
             cv.circ(x, y, 11 if act else 7, GOLD, pa, stroke="#FFFFFF", lw=2.5)
             if act and (s.get("icon") or s.get("flag")):
-                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
+                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk) * (1 - phk)
                 if s.get("icon_hold") is not None: ia *= 1 - seg(t, s["t"] + s["icon_hold"], s["t"] + s["icon_hold"] + 0.4)
                 pop = back(seg(t, s["t"] - 0.05, s["t"] + 0.4, lambda q: q)) if t < s["t"] + 0.4 else 1.0
                 bob = 6 * math.sin((t - s["t"]) * 2.2)
@@ -533,10 +548,21 @@ def run(S):
                     cv.circ(ix, iy, 64 * max(0.05, pop), "#0B1730", 0.55 * ia, stroke=GOLD, lw=2.5)
                     if s.get("flag"): WG.flag(cv, s["flag"], ix, iy, 84 * max(0.05, pop), ia)
                     else: WG.emo(cv, s["icon"], ix, iy, 84 * max(0.05, pop), ia)
+        # ---------------- fires that keep burning
+        for j, f in enumerate(FIRES):
+            fa = win(t, f["t0"], f["t1"] if f["t1"] is not None else END0, 0.12, 0.4) * pfa * (1 - dimk) * (1 - endk)
+            if fa <= 0.01: continue
+            x, y = geo2px(M, f["lon"], f["lat"])
+            if not (-60 < x < W + 60 and -60 < y < H + 60): continue
+            fl = 1 + 0.07 * math.sin(t * 9 + j * 2.1) + 0.05 * math.sin(t * 17 + j); z = f.get("size", 74) * fl * back(seg(t, f["t0"], f["t0"] + 0.35, lambda q: q))
+            col = "#FF4A4A" if f.get("fake") else "#FF9A2E"
+            for r_, a_ in ((1.5, 0.10), (1.0, 0.16), (0.62, 0.22)): cv.circ(x, y - z * 0.3, max(1, z * r_), col, a_ * fa)
+            WG.emo(cv, "🔥", x, y - z * 0.42, max(2, z), fa)
+            if f.get("fake"): cv.c.new_path(); WG.mark(cv, "N", x + z * 0.42, y - z * 0.05, 20, fa)
         # ---------------- modern map labels
         hook_a = 1 - seg(t, HOOK_END + 0.15, HOOK_END + 0.55)
         ban_a = max([win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3) for b in BAN] or [0.0])
-        la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
+        la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk) * (1 - phk)) ** 2 * pfa
         if cur is not None and cur.get("labels") is False: la = 0.0
         if cur is not None and cur.get("icon_hold") is not None: la *= seg(t, cur["t"] + cur["icon_hold"] + 0.2, cur["t"] + cur["icon_hold"] + 0.6)
         if la > 0.01:
@@ -554,6 +580,20 @@ def run(S):
                         for j, ln in enumerate(p["lines"]):
                             z = szs[j]; yy += z * 0.56
                             cv.text(ln, cx, yy, z, cols[min(j, len(cols) - 1)], 0.95 * la, maxw=900, minsz=36); yy += z * 0.56
+        # ---------------- real photos
+        for p in PHO:
+            a = win(t, p["t0"] - 0.1, p["t1"], 0.25, 0.25)
+            if a <= 0.01: continue
+            z = (1 + 0.10 * seg(t, p["t0"] - 0.1, p["t1"], lambda q: q)) / 1.12
+            c_ = cv.c; c_.save(); x0, y0, w_, h_, r_ = 70, 650, 840, 540, 30
+            c_.new_sub_path(); c_.arc(x0 + w_ - r_, y0 + r_, r_, -math.pi / 2, 0); c_.arc(x0 + w_ - r_, y0 + h_ - r_, r_, 0, math.pi / 2)
+            c_.arc(x0 + r_, y0 + h_ - r_, r_, math.pi / 2, math.pi); c_.arc(x0 + r_, y0 + r_, r_, math.pi, 1.5 * math.pi); c_.close_path(); c_.clip()
+            cv.image(p["img"], x0 + w_ / 2, y0 + h_ / 2, z, a); c_.restore(); c_.new_path()
+            cv.rrect(x0, y0, w_, h_, r_, None, 0, stroke=GOLD, lw=3, sa=0.9 * a)
+            if p.get("credit"):
+                with LAY.role("credit"):
+                    tw_ = min(780, cv.tw(p["credit"], 36)); cv.rrect(x0 + 14, y0 + h_ - 62, tw_ + 36, 50, 22, "#0B1730", 0.72 * a)
+                    cv.text(p["credit"], x0 + 32, y0 + h_ - 37, 36, "#FFFFFF", 0.95 * a, align="l", shadow=False, maxw=780, minsz=36)
         # ---------------- progress bar (series)
         if PROG:
             pa = 0.0

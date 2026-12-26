@@ -1,0 +1,663 @@
+{
+ "id": "holiday_rosh_hashanah",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*Rosh Hashanah*|on one map.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/holiday_rosh_hashanah_vo.wav",
+  "tempo": 1.0,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "lines": [
+  {
+   "say": "Rosh Hashanah on one map.",
+   "gap": 0.15
+  },
+  {
+   "say": "It's the Jewish New Year. But how did anyone know it had started?",
+   "sub_he": "זה ראש השנה היהודי.|אבל איך ידעו שהוא התחיל?"
+  },
+  {
+   "say": "Jerusalem, two thousand years ago.",
+   "sub_he": "ירושלים, לפני 2,000 שנה."
+  },
+  {
+   "say": "Witnesses run in. They saw the new moon!",
+   "sub_he": "עדים מגיעים בריצה:|הם ראו את הירח החדש!"
+  },
+  {
+   "say": "So on the Mount of Olives, they light a fire.",
+   "sub_he": "אז בהר הזיתים מדליקים אש."
+  },
+  {
+   "say": "Mount Sartava sees it, and lights the next one.",
+   "sub_he": "בסרטבא רואים אותה,|ומדליקים את הבאה."
+  },
+  {
+   "say": "Mountain to mountain. The Hauran, today Syria.",
+   "sub_he": "מהר להר. החורן, היום בסוריה."
+  },
+  {
+   "say": "All the way to the Jews of Babylon, today Iraq.",
+   "sub_he": "עד ליהודי בבל, היום עיראק."
+  },
+  {
+   "say": "The whole exile looked like one big bonfire.",
+   "sub_he": "כל הגולה נראתה כמו מדורה אחת."
+  },
+  {
+   "say": "Then rivals start lighting fake fires.",
+   "sub_he": "ואז יריבים מתחילים להדליק|אש מזויפת."
+  },
+  {
+   "say": "So Jerusalem sends runners instead. And runners are slow.",
+   "sub_he": "אז ירושלים שולחת שליחים.|ושליחים הם איטיים."
+  },
+  {
+   "say": "Sometimes the witnesses came late, so one day became two. It still is.",
+   "sub_he": "לפעמים העדים איחרו,|אז יום אחד הפך ליומיים. עד היום."
+  },
+  {
+   "say": "So how do you celebrate it today?",
+   "sub_he": "אז איך חוגגים היום?"
+  },
+  {
+   "say": "Hear the shofar, a ram's horn. A hundred blasts.",
+   "sub_he": "שומעים שופר, קרן של איל.|100 תקיעות."
+  },
+  {
+   "say": "Dip an apple in honey, for a sweet year.",
+   "sub_he": "טובלים תפוח בדבש,|לשנה מתוקה."
+  },
+  {
+   "say": "Go to the water, and throw your mistakes in.",
+   "sub_he": "הולכים אל המים,|ומשליכים את הטעויות."
+  },
+  {
+   "say": "Then say Shana Tova. A good year.",
+   "sub_he": "ואומרים: שנה טובה."
+  },
+  {
+   "say": "On day ten, a whole country stops.",
+   "sub_he": "ביום העשירי, מדינה שלמה עוצרת."
+  },
+  {
+   "say": "Comment Kippur for Yom Kippur.",
+   "screen": "Comment *KIPPUR*",
+   "screen_he": "כתבו: כיפור"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "cam0": [
+   39.6,
+   32.6,
+   62
+  ],
+  "hook_y": 800,
+  "books": [
+   {
+    "at": "L1",
+    "en": "NEW YEAR",
+    "he": "ראש השנה"
+   },
+   {
+    "at": "L3:they",
+    "en": "NEW MOON",
+    "he": "הירח החדש"
+   },
+   {
+    "at": "L4",
+    "en": "FIRE",
+    "he": "אש"
+   },
+   {
+    "at": "L9:fake",
+    "en": "FAKE FIRES",
+    "he": "אש מזויפת"
+   },
+   {
+    "at": "L10",
+    "en": "RUNNERS",
+    "he": "שליחים"
+   },
+   {
+    "at": "L11:one",
+    "en": "TWO DAYS",
+    "he": "יומיים"
+   },
+   {
+    "at": "L12",
+    "en": "HOW TO DO IT",
+    "he": "איך חוגגים"
+   },
+   {
+    "at": "L13:shofar",
+    "en": "SHOFAR",
+    "he": "שופר"
+   },
+   {
+    "at": "L14:apple",
+    "en": "HONEY",
+    "he": "דבש"
+   },
+   {
+    "at": "L15:water",
+    "en": "TASHLICH",
+    "he": "תשליך"
+   },
+   {
+    "at": "L16:shana",
+    "en": "SHANA TOVA",
+    "he": "שנה טובה"
+   },
+   {
+    "at": "L17:whole",
+    "en": "DAY 10",
+    "he": "היום העשירי"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L2:jerusalem",
+    "fly": "L1:but",
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.35,
+     31.85,
+     240
+    ],
+    "place": "JERUSALEM",
+    "icon": "🏛️"
+   },
+   {
+    "at": "L3:moon",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.3,
+     31.82,
+     330
+    ],
+    "place": "JERUSALEM",
+    "icon": "🌙",
+    "ref": "Mishnah Rosh Hashanah 2:5 to 7",
+    "ref_he": "משנה ראש השנה ב"
+   },
+   {
+    "at": "L4:olives",
+    "nopath": true,
+    "lon": 35.245,
+    "lat": 31.779,
+    "cam": [
+     35.36,
+     31.92,
+     430
+    ],
+    "place": "MOUNT OF|OLIVES",
+    "icon": null,
+    "ref": "Mishnah Rosh Hashanah 2:4",
+    "ref_he": "משנה ראש השנה ב, ד"
+   },
+   {
+    "at": "L5:sees",
+    "fly": "L5:mount",
+    "lon": 35.459,
+    "lat": 32.095,
+    "cam": [
+     35.42,
+     31.98,
+     430
+    ],
+    "place": "MOUNT SARTAVA",
+    "place_dirs": [
+     -90,
+     -60
+    ],
+    "ref": "Mishnah Rosh Hashanah 2:4",
+    "ref_he": "משנה ראש השנה ב, ד"
+   },
+   {
+    "at": "L6:hauran",
+    "fly": "L6:mountain",
+    "lon": 36.6,
+    "lat": 32.68,
+    "via": [
+     [
+      35.55,
+      32.6
+     ]
+    ],
+    "cam": [
+     35.95,
+     32.25,
+     230
+    ],
+    "place": "THE HAURAN|today Syria",
+    "place_dirs": [
+     90,
+     60,
+     120,
+     0,
+     180
+    ],
+    "skip_labels": [
+     "JUDEA AND SAMARIA (WEST BANK)",
+     "SYRIA"
+    ],
+    "ref": "Mishnah Rosh Hashanah 2:4",
+    "ref_he": "משנה ראש השנה ב, ד"
+   },
+   {
+    "at": "L7:babylon",
+    "fly": "L7:all",
+    "lon": 43.78,
+    "lat": 33.35,
+    "via": [
+     [
+      38.6,
+      33.6
+     ],
+     [
+      40.9,
+      34.4
+     ],
+     [
+      42.4,
+      34.1
+     ]
+    ],
+    "cam": [
+     39.6,
+     32.8,
+     76
+    ],
+    "place": "BABYLON|today Iraq",
+    "place_dirs": [
+     90,
+     60,
+     120
+    ],
+    "skip_labels": [
+     "IRAQ",
+     "GAZA",
+     "JUDEA AND SAMARIA (WEST BANK)",
+     "LEBANON"
+    ],
+    "ref": "Talmud, Rosh Hashanah 23b",
+    "ref_he": "ראש השנה כג ע\"ב"
+   },
+   {
+    "at": "L9:rivals",
+    "fly": "L9:then",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.3,
+     32.05,
+     250
+    ],
+    "place": "JERUSALEM",
+    "skip_labels": [
+     "JUDEA AND SAMARIA (WEST BANK)"
+    ],
+    "ref": "Mishnah Rosh Hashanah 2:2",
+    "ref_he": "משנה ראש השנה ב, ב"
+   },
+   {
+    "at": "L10:runners",
+    "fly": "L10:so",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     36.6,
+     32.7,
+     125
+    ],
+    "place": "JERUSALEM",
+    "icon": "🏃",
+    "ref": "Mishnah Rosh Hashanah 2:2",
+    "ref_he": "משנה ראש השנה ב, ב",
+    "branches": [
+     [
+      [
+       35.235,
+       31.778
+      ],
+      [
+       35.4,
+       32.3
+      ],
+      [
+       35.5,
+       32.8
+      ],
+      [
+       36.3,
+       33.5
+      ]
+     ],
+     [
+      [
+       35.235,
+       31.778
+      ],
+      [
+       36.0,
+       32.0
+      ],
+      [
+       36.6,
+       32.7
+      ],
+      [
+       37.6,
+       34.0
+      ]
+     ],
+     [
+      [
+       35.235,
+       31.778
+      ],
+      [
+       34.8,
+       31.5
+      ],
+      [
+       34.0,
+       31.2
+      ],
+      [
+       32.9,
+       31.0
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L11:late",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.35,
+     31.9,
+     240
+    ],
+    "place": "JERUSALEM",
+    "icon": "⏳",
+    "ref": "Mishnah Rosh Hashanah 4:4",
+    "ref_he": "משנה ראש השנה ד, ד"
+   },
+   {
+    "at": "L12:celebrate",
+    "nopath": true,
+    "lon": 34.77,
+    "lat": 32.07,
+    "cam": [
+     34.9,
+     31.9,
+     170
+    ],
+    "labels": true,
+    "place": "TEL AVIV"
+   },
+   {
+    "at": "L17:whole",
+    "fly": "L17:on",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.0,
+     31.5,
+     115
+    ],
+    "place": "ISRAEL",
+    "skip_labels": [
+     "ISRAEL"
+    ],
+    "icon": "🚫"
+   }
+  ],
+  "fires": [
+   {
+    "at": "L4:fire-0.1",
+    "lon": 35.245,
+    "lat": 31.779,
+    "until": "L9",
+    "size": 92
+   },
+   {
+    "at": "L5:lights",
+    "lon": 35.459,
+    "lat": 32.095,
+    "until": "L9",
+    "size": 92
+   },
+   {
+    "at": "L6:to",
+    "lon": 35.53,
+    "lat": 32.59,
+    "until": "L9"
+   },
+   {
+    "at": "L6:hauran+0.1",
+    "lon": 36.6,
+    "lat": 32.68,
+    "until": "L9",
+    "size": 88
+   },
+   {
+    "at": "L7:way+0.1",
+    "lon": 38.6,
+    "lat": 33.6,
+    "until": "L9"
+   },
+   {
+    "at": "L7:jews",
+    "lon": 40.9,
+    "lat": 34.4,
+    "until": "L9"
+   },
+   {
+    "at": "L7:babylon",
+    "lon": 43.78,
+    "lat": 33.35,
+    "until": "L9",
+    "size": 92
+   },
+   {
+    "at": "L8:whole",
+    "lon": 44.4,
+    "lat": 32.6,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:whole",
+    "lon": 43.0,
+    "lat": 33.9,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:exile",
+    "lon": 44.3,
+    "lat": 33.6,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:exile",
+    "lon": 42.3,
+    "lat": 34.5,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:looked",
+    "lon": 44.9,
+    "lat": 32.0,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:like",
+    "lon": 43.3,
+    "lat": 32.9,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:one",
+    "lon": 45.4,
+    "lat": 33.1,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:one",
+    "lon": 41.8,
+    "lat": 33.6,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:big",
+    "lon": 44.0,
+    "lat": 34.6,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:bonfire",
+    "lon": 45.6,
+    "lat": 31.4,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L8:bonfire",
+    "lon": 43.0,
+    "lat": 32.2,
+    "until": "L9",
+    "size": 58
+   },
+   {
+    "at": "L9:lighting",
+    "lon": 34.95,
+    "lat": 32.5,
+    "until": "L10",
+    "fake": true,
+    "size": 84
+   },
+   {
+    "at": "L9:fake",
+    "lon": 35.33,
+    "lat": 32.25,
+    "until": "L10",
+    "fake": true,
+    "size": 84
+   },
+   {
+    "at": "L9:fires",
+    "lon": 35.5,
+    "lat": 32.7,
+    "until": "L10",
+    "fake": true,
+    "size": 84
+   }
+  ],
+  "photos": [
+   {
+    "at": "L12:how",
+    "until": "L13-0.05",
+    "src": "photos/hol_symbols.jpg",
+    "credit": "Gilabrand, CC BY-SA 3.0",
+    "focus": [
+     0.5,
+     0.78
+    ]
+   },
+   {
+    "at": "L13:hear",
+    "until": "L14-0.05",
+    "src": "photos/hol_shofar.jpg",
+    "credit": "Zachi Evenor, CC BY 2.0"
+   },
+   {
+    "at": "L14:dip",
+    "until": "L15-0.05",
+    "src": "photos/hol_honey.jpg",
+    "credit": "MathKnight, CC BY 4.0"
+   },
+   {
+    "at": "L15:go",
+    "until": "L15e+0.1",
+    "src": "photos/zy_sunset.jpg",
+    "credit": "Roee Gabay, CC BY-SA 4.0"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L18",
+    "cam": [
+     39.6,
+     32.6,
+     62
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L18",
+   "L18e"
+  ]
+ },
+ "subs_replace": {
+  "two thousand years ago": "2,000 years ago",
+  "A hundred blasts": "100 blasts",
+  "day ten": "day 10"
+ },
+ "sources": [
+  {
+   "label": "Mishnah and Talmud, Rosh Hashanah",
+   "year": "c. 200 to 500 CE"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/hol_shofar.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "Rosh Hashanah",
+  "line2": "ON ONE MAP",
+  "sub": "WHY DOES THE NEW YEAR TAKE 2 DAYS?",
+  "credit": "Shofar. Zachi Evenor, CC BY 2.0"
+ },
+ "caption_en": "How do you tell a whole people it's New Year, with no phone and no calendar? You light a mountain.\n\n1. Every Jewish month begins with the new moon, and Rosh Hashanah falls on the first of the month. In Jerusalem, a court waited for witnesses who saw it (Mishnah, Rosh Hashanah 2:5 to 7).\n2. Then came the fires: Mount of Olives, Mount Sartava, Gropina, the Hauran (today Syria), Beit Baltin, until the exile in Babylon (today Iraq) looked like one big bonfire (Mishnah 2:4). This was done for new months in general.\n\nBtw, I'm doing every Jewish holiday this way. Follow @noamroz__ so you don't miss the next one 🤍\n\n3. Rivals (the Mishnah says Cutheans) lit false fires, so Jerusalem sent messengers instead (2:2).\n4. Once, the witnesses came late in the day. That is how one day became two (4:4). It is still two days, in Israel too.\n\nHow to celebrate:\n🐏 Hear the shofar. The custom is 100 blasts.\n🍎 Dip an apple in honey, for a sweet year.\n🌊 Tashlich: go to the water and cast off your mistakes.\n👋 Say Shana Tova, a good year.\n\nComment KIPPUR for the story of Yom Kippur\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "איך מודיעים לעם שלם שהתחילה שנה, בלי טלפון ובלי לוח שנה? מדליקים הר.\n\nבירושלים חיכו לעדים שראו את הירח החדש. ואז הדליקו אש בהר הזיתים, בסרטבא, בגרופינא, בחורן ובבית בלתין, עד שכל הגולה בבבל נראתה כמו מדורה אחת. כשיריבים הדליקו אש מזויפת, עברו לשליחים. וכשהעדים איחרו, יום אחד הפך ליומיים.\n\nאיך חוגגים: שופר, תפוח בדבש, תשליך, ושנה טובה.\n\nכתבו כיפור ונשלח לכם את הסיפור של יום כיפור.",
+ "hashtags": [
+  "#RoshHashanah",
+  "#Jewish",
+  "#Israel"
+ ],
+ "caption_sources": "Sources: Mishnah Rosh Hashanah 2:2 to 7 and 4:4; Talmud, Rosh Hashanah 23b; Chabad.org (customs today). The route between the named mountains is drawn as an illustration.\nPhotos: Symbols of Rosh Hashanah, Gilabrand, CC BY-SA 3.0; Shofar, Zachi Evenor, CC BY 2.0; Apples and honey, MathKnight, CC BY 4.0; Habonim-Dor Beach, Roee Gabay, CC BY-SA 4.0. Made with AI tools, AI voice."
+}

@@ -1,0 +1,696 @@
+{
+ "id": "holiday_yom_kippur",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*Yom Kippur*|on one map.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/holiday_yom_kippur_vo.wav",
+  "tempo": 1.0,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "lines": [
+  {
+   "say": "Yom Kippur on one map.",
+   "gap": 0.15
+  },
+  {
+   "say": "The holiest day of the Jewish year. And it starts with two goats.",
+   "sub_he": "היום הקדוש ביותר בשנה.|והוא מתחיל בשני שעירים."
+  },
+  {
+   "say": "Jerusalem, the Temple. One goat is for God.",
+   "sub_he": "ירושלים, בית המקדש.|שעיר אחד לאלוהים."
+  },
+  {
+   "say": "The other carries everyone's sins into the desert,",
+   "sub_he": "השני נושא את החטאים|של כולם אל המדבר,"
+  },
+  {
+   "say": "past ten huts, to the edge of a cliff.",
+   "sub_he": "דרך עשר סוכות, עד קצה הצוק."
+  },
+  {
+   "say": "That's where the word scapegoat comes from.",
+   "sub_he": "מכאן הביטוי: שעיר לעזאזל."
+  },
+  {
+   "say": "Now meet the man who ran the wrong way.",
+   "sub_he": "ועכשיו, האיש שברח|לכיוון ההפוך."
+  },
+  {
+   "say": "God tells Jonah: go east, to Nineveh, today Iraq.",
+   "sub_he": "אלוהים אומר ליונה: לך מזרחה,|לנינוה, היום בעיראק."
+  },
+  {
+   "say": "He goes down to Jaffa, and sails west, for Tarshish. Maybe Spain.",
+   "sub_he": "הוא יורד ליפו, ומפליג מערבה|לתרשיש. אולי ספרד."
+  },
+  {
+   "say": "A storm. A giant fish. Three days later, he's back on land.",
+   "sub_he": "סערה. דג ענק.|אחרי שלושה ימים הוא שוב ביבשה."
+  },
+  {
+   "say": "This time, he goes to Nineveh. The whole city changes, and it's forgiven.",
+   "sub_he": "הפעם הוא הולך לנינוה.|כל העיר משתנה, ונסלח לה."
+  },
+  {
+   "say": "Jews read his story every Yom Kippur. Because you can always turn around.",
+   "sub_he": "קוראים את הסיפור בכל יום כיפור.|כי תמיד אפשר להסתובב."
+  },
+  {
+   "say": "Now look at Israel today. The airport closes. The highways empty.",
+   "sub_he": "ועכשיו, ישראל של היום.|שדה התעופה נסגר. הכבישים מתרוקנים."
+  },
+  {
+   "say": "And kids take over, on bikes.",
+   "sub_he": "והילדים משתלטים, על אופניים."
+  },
+  {
+   "say": "How do you keep it? Twenty five hours, no food, no water.",
+   "sub_he": "איך שומרים אותו?|25 שעות, בלי אוכל ובלי מים."
+  },
+  {
+   "say": "But first, ask the people you hurt to forgive you.",
+   "sub_he": "אבל קודם, מבקשים סליחה|ממי שפגענו בו."
+  },
+  {
+   "say": "One long shofar blast, and it's over.",
+   "sub_he": "תקיעה גדולה אחת, וזה נגמר."
+  },
+  {
+   "say": "Five days later, everyone moves into a hut.",
+   "screen": "Follow *@noamroz__*",
+   "screen_he": "עוד 5 ימים: סוכות"
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "cam0": [
+   35.6,
+   31.75,
+   120
+  ],
+  "hook_y": 800,
+  "books": [
+   {
+    "at": "L1:two",
+    "en": "TWO GOATS",
+    "he": "שני שעירים"
+   },
+   {
+    "at": "L5:scapegoat",
+    "en": "SCAPEGOAT",
+    "he": "שעיר לעזאזל"
+   },
+   {
+    "at": "L7:jonah",
+    "en": "JONAH",
+    "he": "יונה"
+   },
+   {
+    "at": "L11:because",
+    "en": "TURN AROUND",
+    "he": "תשובה"
+   },
+   {
+    "at": "L12",
+    "en": "TODAY",
+    "he": "היום"
+   },
+   {
+    "at": "L14:twenty",
+    "en": "25 HOURS",
+    "he": "25 שעות"
+   },
+   {
+    "at": "L15:ask",
+    "en": "SAY SORRY",
+    "he": "לבקש סליחה"
+   },
+   {
+    "at": "L16:shofar",
+    "en": "SHOFAR",
+    "he": "תקיעה גדולה"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L2:jerusalem",
+    "fly": "L1:and",
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.33,
+     31.74,
+     600
+    ],
+    "place": "JERUSALEM",
+    "icon": "🐐",
+    "ref": "Leviticus 16:7 to 10",
+    "ref_he": "ויקרא טז, ז עד י"
+   },
+   {
+    "at": "L3:desert",
+    "fly": "L3:the",
+    "lon": 35.31,
+    "lat": 31.735,
+    "via": [
+     [
+      35.265,
+      31.765
+     ]
+    ],
+    "cam": [
+     35.33,
+     31.735,
+     1050
+    ],
+    "place": "JUDEAN|DESERT",
+    "icon": "🐐",
+    "ref": "Leviticus 16:21 to 22",
+    "ref_he": "ויקרא טז, כא"
+   },
+   {
+    "at": "L4:cliff",
+    "fly": "L4:past",
+    "lon": 35.345,
+    "lat": 31.708,
+    "cam": [
+     35.32,
+     31.725,
+     1250
+    ],
+    "place": "THE CLIFF|traditional site",
+    "icon": "⛰️",
+    "ref": "Mishnah Yoma 6:4 to 6",
+    "ref_he": "משנה יומא ו, ד"
+   },
+   {
+    "at": "L6:man",
+    "fly": "L6:now",
+    "nopath": true,
+    "lon": 35.29,
+    "lat": 32.74,
+    "cam": [
+     37.4,
+     33.0,
+     95
+    ],
+    "labels": true,
+    "icon": "🏃"
+   },
+   {
+    "at": "L7:nineveh",
+    "fly": "L7:god",
+    "nopath": true,
+    "lon": 43.15,
+    "lat": 36.36,
+    "cam": [
+     39.6,
+     34.0,
+     80
+    ],
+    "place": "NINEVEH|today Iraq",
+    "icon": "🏙️",
+    "ref": "Jonah 1:2",
+    "ref_he": "יונה א, ב"
+   },
+   {
+    "at": "L8:jaffa",
+    "fly": "L8:he",
+    "from": [
+     35.29,
+     32.74
+    ],
+    "lon": 34.75,
+    "lat": 32.05,
+    "cam": [
+     35.0,
+     32.2,
+     130
+    ],
+    "place": "JAFFA",
+    "icon": "⛵",
+    "ref": "Jonah 1:3",
+    "ref_he": "יונה א, ג"
+   },
+   {
+    "at": "L8:west+0.3",
+    "fly": "L8:and",
+    "silent": true,
+    "lon": 22.0,
+    "lat": 34.3,
+    "via": [
+     [
+      31,
+      33.4
+     ],
+     [
+      26.5,
+      34.3
+     ]
+    ],
+    "cam": [
+     16.0,
+     36.2,
+     24
+    ]
+   },
+   {
+    "at": "L8:tarshish",
+    "nopath": true,
+    "lon": -6.3,
+    "lat": 36.9,
+    "cam": null,
+    "place": "TARSHISH|maybe Spain",
+    "skip_labels": [
+     "SPAIN"
+    ],
+    "icon": "❓",
+    "ref": "Jonah 1:3",
+    "ref_he": "יונה א, ג"
+   },
+   {
+    "at": "L9:storm",
+    "fly": "L9:a",
+    "nopath": true,
+    "lon": 22.0,
+    "lat": 34.3,
+    "cam": [
+     25.5,
+     34.6,
+     48
+    ],
+    "icon": "🌊",
+    "ref": "Jonah 1:4",
+    "ref_he": "יונה א, ד"
+   },
+   {
+    "at": "L9:fish",
+    "nopath": true,
+    "cam": null,
+    "lon": 22.0,
+    "lat": 34.3,
+    "icon": "🐋",
+    "ref": "Jonah 2:1",
+    "ref_he": "יונה ב, א"
+   },
+   {
+    "at": "L9:land",
+    "fly": "L9:three",
+    "from": [
+     22.0,
+     34.3
+    ],
+    "lon": 35.0,
+    "lat": 32.75,
+    "via": [
+     [
+      27,
+      33.6
+     ],
+     [
+      32,
+      33.0
+     ]
+    ],
+    "cam": [
+     33.5,
+     32.9,
+     70
+    ],
+    "icon": "🏖️",
+    "ref": "Jonah 2:11",
+    "ref_he": "יונה ב, יא"
+   },
+   {
+    "at": "L10:nineveh",
+    "fly": "L10:this",
+    "lon": 43.15,
+    "lat": 36.36,
+    "via": [
+     [
+      36.3,
+      33.5
+     ],
+     [
+      38.0,
+      35.6
+     ],
+     [
+      40.5,
+      36.8
+     ]
+    ],
+    "cam": [
+     39.6,
+     34.4,
+     80
+    ],
+    "place": "NINEVEH|today Iraq",
+    "icon": "🕊️",
+    "ref": "Jonah 3:3 to 10",
+    "ref_he": "יונה ג"
+   },
+   {
+    "at": "L11:every",
+    "nopath": true,
+    "cam": null,
+    "lon": 43.15,
+    "lat": 36.36,
+    "place": "NINEVEH|today Iraq",
+    "icon": "📖",
+    "ref": "Talmud, Megillah 31a",
+    "ref_he": "מגילה לא ע\"א"
+   },
+   {
+    "at": "L12:israel",
+    "fly": "L12:now",
+    "nopath": true,
+    "lon": 34.885,
+    "lat": 32.0,
+    "cam": [
+     35.0,
+     31.6,
+     125
+    ],
+    "icon": "👀"
+   },
+   {
+    "at": "L12:airport",
+    "nopath": true,
+    "lon": 34.885,
+    "lat": 32.0,
+    "cam": [
+     34.95,
+     31.95,
+     230
+    ],
+    "place": "BEN GURION|AIRPORT",
+    "icon": "✈️"
+   },
+   {
+    "at": "L14:how",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.0,
+     31.6,
+     125
+    ],
+    "place": "JERUSALEM",
+    "icon": "🕯️",
+    "ref": "Leviticus 23:27 to 32",
+    "ref_he": "ויקרא כג, כז"
+   },
+   {
+    "at": "L15:people",
+    "nopath": true,
+    "cam": null,
+    "lon": 35.235,
+    "lat": 31.778,
+    "place": "JERUSALEM",
+    "icon": "🤝",
+    "ref": "Mishnah Yoma 8:9",
+    "ref_he": "משנה יומא ח, ט"
+   },
+   {
+    "at": "L16",
+    "nopath": true,
+    "cam": null,
+    "lon": 35.235,
+    "lat": 31.778,
+    "place": "JERUSALEM"
+   }
+  ],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   },
+   {
+    "text": "JUDEA AND SAMARIA|(WEST BANK)",
+    "lon": 35.12,
+    "lat": 31.62,
+    "kmin": 431,
+    "prio": 0
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.95,
+    "lat": 31.83,
+    "kmin": 431,
+    "prio": 1
+   },
+   {
+    "text": "JORDAN",
+    "lon": 35.72,
+    "lat": 31.75,
+    "kmin": 431,
+    "prio": 2
+   },
+   {
+    "text": "DEAD SEA",
+    "lon": 35.5,
+    "lat": 31.6,
+    "kmin": 431,
+    "prio": 3
+   }
+  ],
+  "fires": [],
+  "photos": [
+   {
+    "at": "L12:highways-0.1",
+    "until": "L13-0.05",
+    "src": "photos/hol_kippur_road.jpg",
+    "credit": "Oren Rozen, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.62
+    ]
+   },
+   {
+    "at": "L13",
+    "until": "L13e+0.1",
+    "src": "photos/hol_kippur_bikes.jpg",
+    "credit": "Jerusalem, Yom Kippur. zeevveez, CC BY 2.0"
+   },
+   {
+    "at": "L16",
+    "until": "L16e",
+    "src": "photos/hol_shofar.jpg",
+    "credit": "Zachi Evenor, CC BY 2.0"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L17",
+    "cam": [
+     35.6,
+     31.75,
+     120
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L17",
+   "L17e"
+  ]
+ },
+ "subs_replace": {
+  "Twenty five hours": "25 hours",
+  "two goats": "2 goats",
+  "ten huts": "10 huts",
+  "Three days": "3 days",
+  "Five days": "5 days"
+ },
+ "sources": [
+  {
+   "label": "Leviticus 16, Jonah, Mishnah Yoma",
+   "year": "tradition"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/hol_kippur_road.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Yom Kippur",
+  "line2": "ON ONE MAP",
+  "sub": "WHERE DID ALL THE CARS GO?",
+  "credit": "Tel Aviv on Yom Kippur, Oren Rozen, CC BY-SA 4.0"
+ },
+ "caption_en": "One day a year, a whole country goes quiet. It starts with two goats.\n\n1. In the Temple in Jerusalem, one goat was for God. The other carried the people's sins into the desert (Leviticus 16). The Mishnah describes ten huts on the way to the cliff (Yoma 6). The traditional site is Jabal Muntar, about 14 km from Jerusalem.\n2. The English word scapegoat comes from here: William Tyndale's Bible translation, 1530.\n\nBtw, I'm doing every Jewish holiday this way. Follow @noamroz__ so you don't miss the next one 🤍\n\n3. Jonah is told to go to Nineveh, today Iraq. He goes to Jaffa and sails the other way, for Tarshish (its location is debated, Spain is one theory). A storm, a fish, three days, and a second chance (Jonah 1 to 3). Jews read it every Yom Kippur (Talmud, Megillah 31a).\n4. In Israel today the airport closes, the highways empty, and kids take the roads on bikes.\n\nHow to keep it:\n🕯️ About 25 hours with no food or water. Health comes first: if fasting is dangerous for you, Jewish law says don't.\n🤝 First ask forgiveness from the people you hurt (Mishnah Yoma 8:9).\n🐏 One long shofar blast, and it's over.\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "יום אחד בשנה מדינה שלמה נעצרת. וזה מתחיל בשני שעירים.\n\nשעיר אחד לאלוהים, והשני נושא את החטאים אל המדבר: שעיר לעזאזל. אחר כך יונה, שנשלח לנינוה וברח מיפו לכיוון ההפוך. קוראים את הסיפור שלו בכל יום כיפור, כי תמיד אפשר להסתובב.\n\nהיום: שדה התעופה סגור, הכבישים ריקים, והילדים על אופניים. ולפני הצום, מבקשים סליחה ממי שפגענו בו. גמר חתימה טובה.",
+ "hashtags": [
+  "#YomKippur",
+  "#Jewish",
+  "#Israel"
+ ],
+ "caption_sources": "Sources: Leviticus 16; Jonah 1 to 3; Mishnah Yoma 6 and 8:9; Talmud, Megillah 31a; Times of Israel (airport and roads); Etymonline (scapegoat).\nPhotos: Tel Aviv on Yom Kippur, Oren Rozen, CC BY-SA 4.0; Jerusalem on Yom Kippur, zeevveez, CC BY 2.0; Shofar, Zachi Evenor, CC BY 2.0. Made with AI tools, AI voice."
+}
