@@ -40,6 +40,10 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
   hook_y    hook card centre (default 800)
+  photos    [{file, at, until, credit, kb: [x0, y0, z0, x1, y1, z1], dim: 0..1 darker}]  full-screen real photos over the map (crop centre 0..1 and
+            zoom at start and end); titles, captions and subtitles stay on top, map labels hide, credit top left
+  highlight [{at, until, code}]  a country (ISO3) filled gold, e.g. the one the reel is about
+  extra_labels  more map labels on top of the default ones
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
 """
 import os, sys, math, re
@@ -146,6 +150,7 @@ VIG = (1 - 0.5 * np.clip(((_xx - W / 2) / (W * 0.75)) ** 2 + ((_yy - H * 0.47) /
 SHADE = (1 - 0.45 * np.clip(1 - _yy / 620, 0, 1) ** 1.4 - 0.55 * np.clip((_yy - 1020) / 520, 0, 1) ** 1.2)[..., None].astype(np.float32)
 SEAN = (cv2.GaussianBlur(np.random.default_rng(5).normal(0, 1, (H // 4, W // 4)).astype(np.float32), (0, 0), 3) * 6)
 SEAN = cv2.resize(SEAN, (W, H))[..., None]
+PSHADE = (0.92 - 0.62 * np.clip(1 - (_yy - 430) / 300, 0, 1) ** 1.0 - 0.6 * np.clip((_yy - 960) / 320, 0, 1) ** 1.0)[..., None].astype(np.float32)
 del _yy, _xx
 
 
@@ -160,6 +165,10 @@ class Geo:
     def view(s, cam):
         lon, lat, k = cam
         return mt.View((lon, lat), FOCUS, k, 0.0, math.cos(math.radians(lat))).M()
+    hl = ()                                          # [(ISO3, alpha)] countries filled gold in this frame
+    def fill_hl(s, cv, M, vb, k):
+        for code, a in s.hl:
+            if a > 0.01: mt.fill(cv, M, s.shape[code], _hexf("E2A93B"), 0.38 * a, vb, outline=_hexf("FFD877"), lw=max(2.0, min(k / 25, 5)), oalpha=0.95 * a)
     def render(s, cam):
         """cam (lon, lat, k) -> (float32 BGR frame, M)"""
         M = s.view(cam); inv = np.linalg.inv(M)
@@ -200,6 +209,7 @@ class Geo:
         if polys:
             lay = cv.copy(); cv2.polylines(lay, polys, True, (207, 194, 185), max(1, int(round(lw))), cv2.LINE_AA, mt.SS)
             cv2.addWeighted(lay, 0.18, cv, 0.82, 0, cv)
+        s.fill_hl(cv, M, vb, k)
         # rivers
         for name, pts in RIVERS.items():
             p = np.round(mt.apply(M, np.array(pts, float)) * mt.SC).astype(np.int32)
@@ -261,6 +271,7 @@ class HoloGeo(Geo):
         gb = cv2.GaussianBlur(glow, (0, 0), 5)
         out = cv.astype(np.float32) + gb * 0.9 + glow * 0.55
         out = np.clip(out, 0, 255).astype(np.uint8)
+        s.fill_hl(out, M, vb, k)
         # rivers (ancient routes follow them): dim cyan
         for name, pts in RIVERS.items():
             p = np.round(mt.apply(M, np.array(pts, float)) * mt.SC).astype(np.int32)
@@ -359,6 +370,24 @@ def run(S):
     NOTE = D.get("note"); PROG = D.get("progress")
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
+    PHO = []
+    for p_ in D.get("photos", []):
+        im_ = cv2.imread(os.path.join(REPO, p_["file"]))
+        if im_ is None: raise SystemExit(f"photo missing: {p_['file']}")
+        PHO.append(dict(p_, im=im_, t0=A(p_["at"]), t1=A(p_["until"])))
+    HL = [dict(h_, t0=A(h_["at"]), t1=A(h_["until"])) for h_ in D.get("highlight", [])]
+
+    def photo_alpha(p_, t): return win(t, p_["t0"] - 0.12, p_["t1"] + 0.12, 0.24, 0.24)
+
+    def photo_frame(p_, t):
+        """cover crop of the photo, slow push from kb start to kb end, dark at the top and bottom for the text"""
+        kb = p_.get("kb", [0.5, 0.5, 1.0, 0.5, 0.5, 1.12]); u = min(1.0, max(0.0, (t - p_["t0"] + 0.12) / max(0.1, p_["t1"] - p_["t0"] + 0.24)))
+        cx, cy, z = [kb[j] + (kb[j + 3] - kb[j]) * u for j in range(3)]
+        h, w = p_["im"].shape[:2]; sc = max(W / w, H / h) * z
+        x = min(max(cx * w, W / 2 / sc), w - W / 2 / sc); y = min(max(cy * h, H / 2 / sc), h - H / 2 / sc)
+        f = cv2.warpAffine(p_["im"], np.float32([[sc, 0, W / 2 - x * sc], [0, sc, H / 2 - y * sc]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        return f.astype(np.float32) * PSHADE * p_.get("dim", 1.0)
+
     hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
 
     # camera timeline: [(t0, t1, cam_from_fn, cam_to)] flights; hold = slow push
@@ -393,7 +422,7 @@ def run(S):
         return max(0.0, a)
 
     # ---------------------------------------------------------------- labels (placed once per hold)
-    LBL = D.get("labels") or DEF_LABELS
+    LBL = list(D.get("labels") or DEF_LABELS) + list(D.get("extra_labels", []))
     MEAS = Canvas(np.zeros((H, W, 3), np.float32))
     PLACE = {}
 
@@ -488,7 +517,9 @@ def run(S):
     def frame(t):
         cam = cam_at(t)
         G.t = t
+        G.hl = [(h_["code"], win(t, h_["t0"], h_["t1"], 0.01 if h_["t0"] <= 0 else 0.4, 0.4)) for h_ in HL if h_["t0"] <= t <= h_["t1"]]
         base, M = G.render(cam)
+        pha = max([photo_alpha(p_, t) for p_ in PHO] or [0.0])
         dimk = 0.0
         for c in BIG: dimk = max(dimk, win(t, c["t0"] - 0.2, c["t1"], 0.45, 0.45))
         endk = max([win(t, c["t0"] - 0.1, c["t1"], 0.35, 0.3) for c in CARDS_S] or [0.0])
@@ -537,6 +568,7 @@ def run(S):
         hook_a = 1 - seg(t, HOOK_END + 0.15, HOOK_END + 0.55)
         ban_a = max([win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3) for b in BAN] or [0.0])
         la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
+        la *= (1 - pha) ** 3
         if cur is not None and cur.get("labels") is False: la = 0.0
         if cur is not None and cur.get("icon_hold") is not None: la *= seg(t, cur["t"] + cur["icon_hold"] + 0.2, cur["t"] + cur["icon_hold"] + 0.6)
         if la > 0.01:
@@ -554,6 +586,17 @@ def run(S):
                         for j, ln in enumerate(p["lines"]):
                             z = szs[j]; yy += z * 0.56
                             cv.text(ln, cx, yy, z, cols[min(j, len(cols) - 1)], 0.95 * la, maxw=900, minsz=36); yy += z * 0.56
+        # ---------------- full-screen photos (over the map, under the text)
+        if pha > 0.005:
+            o_ = cv.out().astype(np.float32)
+            for p_ in PHO:
+                a = photo_alpha(p_, t)
+                if a > 0.005: o_ = o_ * (1 - a) + photo_frame(p_, t) * a * (1 - 0.6 * endk)
+            cv = Canvas(o_)
+            for p_ in PHO:
+                a = photo_alpha(p_, t) * (1 - endk)
+                if a > 0.3 and p_.get("credit"):
+                    with LAY.role("credit"): cv.text(p_["credit"], 70, 336, 36, "#DDE3EC", (a - 0.3) / 0.7 * 0.9, align="l", shadow=True, maxw=560)
         # ---------------- progress bar (series)
         if PROG:
             pa = 0.0
