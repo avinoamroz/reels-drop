@@ -40,6 +40,12 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
   hook_y    hook card centre (default 800)
+  photos    [{at, until, file, credit, kb, gray, dim}]  full-bleed real photos over the map (27 Dec 2026, decade reels): slow Ken
+            Burns kb [cx0, cy0, z0, cx1, cy1, z1], crossfades; paths, pins and map labels hide meanwhile; credit at y 1186
+            fit: true shows the whole width of a wide photo (z, cx, y0) over its own blurred copy, for two people far apart
+  path_life seconds after which a path is gone (default: it stays, dimmed); for reels that jump all over the world
+  strip     {items: ["40", "50", ...], lit, next, next_at}  series strip under the brand mark for the whole reel: one tick per
+            part, the lit one gold; from next_at the `next` tick pulses (the part the closer asks for)
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
 """
 import os, sys, math, re
@@ -297,6 +303,42 @@ def cut(pts, frac):
     return out
 
 
+def photo_img(path):
+    p = path if os.path.isabs(path) else os.path.join(REPO, path)
+    if not os.path.exists(p): CM.subprocess.run(["git", "-C", REPO, "sparse-checkout", "add", "/" + path], check=False, capture_output=True)
+    im = cv2.imread(p, cv2.IMREAD_COLOR)
+    if im is None: raise SystemExit(f"journey: cannot read photo {path}")
+    return im
+
+
+_py = np.arange(H, dtype=np.float32)[:, None, None]
+PH_SHADE = (1 - 0.72 * np.clip(1 - (_py - 430) / 330, 0, 1) - 0.62 * np.clip((_py - 1080) / 260, 0, 1)).astype(np.float32)   # legible year (top) and subtitles (bottom)
+del _py
+
+
+def photo_frame(im, kb, u, gray=False, dim=0.0):
+    cx, cy, z = [kb[i] + (kb[i + 3] - kb[i]) * u for i in range(3)]
+    h, w = im.shape[:2]; s = max(W / w, H / h) * max(1.0, z); cw, ch = W / s, H / s
+    x0 = min(max(cx * w - cw / 2, 0), w - cw); y0 = min(max(cy * h - ch / 2, 0), h - ch)
+    M = np.array([[s, 0, -x0 * s], [0, s, -y0 * s]], np.float32)
+    out = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
+    if gray: out = out.mean(2, keepdims=True).repeat(3, 2)
+    return out * PH_SHADE * (1 - dim)
+
+
+def photo_fit(im, u, y0=900, z=1.0, cx=0.5):
+    """a wide photo with two subjects: the whole width on screen (z 1.0 to z + 5%), its own blurred copy behind, soft edges"""
+    h, w = im.shape[:2]
+    s = max(W / w, H / h); bg = cv2.resize(im, None, fx=s / 4, fy=s / 4, interpolation=cv2.INTER_AREA)
+    a, b = (bg.shape[0] - H // 4) // 2, (bg.shape[1] - W // 4) // 2
+    bg = cv2.resize(cv2.GaussianBlur(bg[a:a + H // 4, b:b + W // 4], (0, 0), 9), (W, H), interpolation=cv2.INTER_LINEAR).astype(np.float32) * 0.5
+    k = W / w * z * (1 + 0.05 * u); M = np.array([[k, 0, W / 2 - cx * w * k], [0, k, y0 - h * k / 2]], np.float32)
+    fg = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+    yy = np.arange(H, dtype=np.float32)[:, None, None]; hh = h * k / 2
+    m = np.clip((hh - np.abs(yy - y0)) / 90, 0, 1)
+    return (bg * (1 - m) + fg * m) * PH_SHADE
+
+
 def yr_txt(y):
     y = int(round(y))
     if y == 0: y = 1
@@ -358,6 +400,8 @@ def run(S):
     Y_END = A(D["years_until"]) if D.get("years_until") else END0
     NOTE = D.get("note"); PROG = D.get("progress")
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
+    PHO = [dict(p, t0=A(p["at"]), t1=A(p["until"]), im=photo_img(p["file"])) for p in D.get("photos", [])]
+    STRIP = D.get("strip"); LIFE = D.get("path_life")
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
     hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
 
@@ -488,14 +532,22 @@ def run(S):
     def frame(t):
         cam = cam_at(t)
         G.t = t
+        phs = [(p, win(t, p["t0"] - 0.12, p["t1"] + 0.12, 0.24, 0.24)) for p in PHO if p["t0"] - 0.12 <= t <= p["t1"] + 0.12]
+        pha = max([a for _, a in phs] or [0.0])
         base, M = G.render(cam)
+        for p, a in phs:
+            if a <= 0.005: continue
+            u = min(1.0, max(0.0, (t - p["t0"] + 0.12) / (p["t1"] - p["t0"] + 0.24)))
+            if p.get("fit"):
+                base = base * (1 - a) + photo_fit(p["im"], u, p.get("y0", 900), p.get("z", 1.0), p.get("cx", 0.5)) * (1 - p.get("dim", 0.0)) * a; continue
+            base = base * (1 - a) + photo_frame(p["im"], p.get("kb") or [0.5, 0.5, 1.0, 0.5, 0.48, 1.09], u, p.get("gray", False), p.get("dim", 0.0)) * a
         dimk = 0.0
         for c in BIG: dimk = max(dimk, win(t, c["t0"] - 0.2, c["t1"], 0.45, 0.45))
         endk = max([win(t, c["t0"] - 0.1, c["t1"], 0.35, 0.3) for c in CARDS_S] or [0.0])
         if dimk > 0: base = base * (1 - 0.8 * dimk)
         if endk > 0: base = base * (1 - 0.35 * endk)
         cv = Canvas(base)
-        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk)
+        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk) * (1 - pha) ** 2
         # ---------------- paths (gold, glowing), drawn in order
         for s in ST:
             if t < s["f0"]: continue
@@ -505,6 +557,7 @@ def run(S):
                 if len(sub) < 2: continue
                 pts = [geo2px(M, x, y) for x, y in sub]
                 age = 1.0 - 0.6 * seg(t, s["f1"] + 1.0, s["f1"] + 4.0)
+                if LIFE: age *= 1 - seg(t, s["f1"] + LIFE, s["f1"] + LIFE + 0.8)
                 cv.line(pts, GOLD, 20 * w0, 0.10 * pfa * age); cv.line(pts, GOLD, 9 * w0, 0.35 * pfa * age)
                 cv.line(pts, "#FFE7A8", 3.6 * w0, 0.95 * pfa * age)
                 if u < 1:
@@ -518,13 +571,14 @@ def run(S):
             if not (-100 < x < W + 100 and -100 < y < H + 100): continue
             act = cur is s
             pa = (1.0 if act else 0.6) * pfa * (1 - dimk)
+            if LIFE and not act: pa *= 1 - seg(t, (s["i1"] or T.END) + LIFE, (s["i1"] or T.END) + LIFE + 0.8)
             if pa < 0.02: continue
             if act:
                 pr = ((t - s["t"]) * 0.8) % 1.0
-                cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
+                if pha < 0.4: cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
             cv.circ(x, y, 11 if act else 7, GOLD, pa, stroke="#FFFFFF", lw=2.5)
             if act and (s.get("icon") or s.get("flag")):
-                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
+                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk) * (1 - pha) ** 2
                 if s.get("icon_hold") is not None: ia *= 1 - seg(t, s["t"] + s["icon_hold"], s["t"] + s["icon_hold"] + 0.4)
                 pop = back(seg(t, s["t"] - 0.05, s["t"] + 0.4, lambda q: q)) if t < s["t"] + 0.4 else 1.0
                 bob = 6 * math.sin((t - s["t"]) * 2.2)
@@ -579,6 +633,20 @@ def run(S):
                         if he and he != en:
                             w_ = he_w(he, 36); hx = ax_ + w_ / 2 if al == "l" else (ax_ - w_ / 2 if al == "r" else ax_)
                             hebrew(cv, he, hx, yb + 92, 36, (242, 193, 78) if on else (174, 182, 198), pa)
+        for p, a in phs:
+            if p.get("credit") and a > 0.01:
+                with LAY.role("credit"): cv.text("Photo: " + p["credit"], CXS(), 1186, 36, "#D5DAE3", 0.85 * a, bold=False, maxw=840, minsz=36, shadow=True)
+        # ---------------- series strip (one tick per part)
+        if STRIP:
+            with LAY.role("progress"):
+                it = STRIP["items"]; n = len(it); xs = [110 + (870 - 110) * j / (n - 1) for j in range(n)]; lit = STRIP["lit"]
+                cv.line([(xs[0], 336), (xs[-1], 336)], "#FFFFFF", 3, 0.25)
+                for j, x in enumerate(xs):
+                    on = j == lit; nx = STRIP.get("next") == j and STRIP.get("next_at") is not None and t >= A(STRIP["next_at"])
+                    if nx:
+                        pr = ((t - A(STRIP["next_at"])) * 1.1) % 1.0; cv.circ(x, 336, 12 + 24 * pr, None, 1 - pr * 0.6, stroke=GOLD, lw=3); cv.c.new_path()
+                    cv.circ(x, 336, 12 if on or nx else 6, GOLD if on or nx else "#AEB6C6", 1.0 if on or nx else 0.7)
+                    cv.text(it[j], x, 376, 40 if on or nx else 36, GOLD if on or nx else "#AEB6C6", 1.0 if on or nx else 0.75, shadow=True, maxw=90)
         # ---------------- brand mark
         with LAY.role("brand"): cv.text("ISRAEL FACTS", 70, 282, 36, "#DDE3EC", 0.85, align="l", shadow=True, maxw=300)
         # ---------------- note pill (top left) and year counter (top right)

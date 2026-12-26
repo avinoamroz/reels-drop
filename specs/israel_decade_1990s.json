@@ -1,0 +1,718 @@
+{
+ "id": "israel_decade_1990s",
+ "hook": "Israel's whole *1990s*|on one map.",
+ "subs_replace": {
+  "four and a half million": "4.5 million",
+  "thirty six": "36",
+  "Fourteen thousand": "14,000",
+  "two hundred and eighty seven million dollars": "$287 million",
+  "forty": "40",
+  "turns fifty": "turns 50",
+  "six million": "6 million",
+  "a million": "1 million",
+  "Nineteen ninety one": "1991",
+  "Nineteen ninety two": "1992",
+  "Nineteen ninety three": "1993",
+  "Nineteen ninety five": "1995",
+  "Nineteen ninety eight": "1998",
+  "nineteen ninety nine": "1999",
+  "Nineteen ninety": "1990",
+  "two thousand for the two thousands": "2000 for the 2000s"
+ },
+ "data": {
+  "strip": {
+   "items": [
+    "40",
+    "50",
+    "60",
+    "70",
+    "80",
+    "90",
+    "00",
+    "10",
+    "20"
+   ],
+   "lit": 5,
+   "next": 6,
+   "next_at": "L21"
+  },
+  "books": [
+   {
+    "at": "L1",
+    "en": "1990",
+    "he": "העלייה הגדולה"
+   },
+   {
+    "at": "L3",
+    "en": "1991",
+    "he": "מלחמת המפרץ"
+   },
+   {
+    "at": "L5:four",
+    "en": "1991",
+    "he": "מבצע שלמה"
+   },
+   {
+    "at": "L8",
+    "en": "1992",
+    "he": "המדליה הראשונה"
+   },
+   {
+    "at": "L10",
+    "en": "1993",
+    "he": "הסכם אוסלו"
+   },
+   {
+    "at": "L12:with",
+    "en": "1994",
+    "he": "שלום עם ירדן"
+   },
+   {
+    "at": "L13:but",
+    "en": "1994",
+    "he": "פיגועי ההתאבדות"
+   },
+   {
+    "at": "L14",
+    "en": "1995",
+    "he": "רצח רבין"
+   },
+   {
+    "at": "L17",
+    "en": "1998",
+    "he": "ICQ נמכרת"
+   },
+   {
+    "at": "L19",
+    "en": "1998",
+    "he": "אירוויזיון ויובל 50"
+   },
+   {
+    "at": "L20:by",
+    "en": "1999",
+    "he": "סוף העשור"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:soviet",
+    "fly": "L1-0.2",
+    "lon": 37.62,
+    "lat": 55.75,
+    "cam": [
+     36.4,
+     44,
+     17.5
+    ],
+    "place": "MOSCOW",
+    "icon": "✈️",
+    "icon_dx": -105,
+    "icon_dy": 0,
+    "ref": "Immigrants 1990 to 1999: 956,319 (CBS)"
+   },
+   {
+    "at": "L2:people",
+    "fly": "L1:gates+0.2",
+    "lon": 34.78,
+    "lat": 32.08,
+    "cam": [
+     36.4,
+     44,
+     17.5
+    ],
+    "via": [
+     [
+      36.5,
+      44
+     ]
+    ],
+    "silent": true,
+    "branches": [
+     [
+      [
+       30.5,
+       50.4
+      ],
+      [
+       33.5,
+       40
+      ],
+      [
+       34.78,
+       32.08
+      ]
+     ],
+     [
+      [
+       44.8,
+       41.7
+      ],
+      [
+       39,
+       36
+      ],
+      [
+       34.78,
+       32.08
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L3:fires",
+    "fly": "L3-0.2",
+    "lon": 41.2,
+    "lat": 33.5,
+    "cam": [
+     37.6,
+     32.9,
+     92
+    ],
+    "nopath": true,
+    "place": "WESTERN IRAQ",
+    "icon": "🚀",
+    "ref": "Jan to Feb 1991. Israel MFA",
+    "icon_dy": -110
+   },
+   {
+    "at": "L3:israel",
+    "fly": "L3:fires+0.15",
+    "lon": 34.78,
+    "lat": 32.08,
+    "cam": [
+     37.6,
+     32.9,
+     92
+    ],
+    "from": [
+     41.2,
+     33.5
+    ],
+    "via": [
+     [
+      38.2,
+      33.6
+     ]
+    ],
+    "silent": true,
+    "branches": [
+     [
+      [
+       41.2,
+       33.5
+      ],
+      [
+       38.0,
+       34.0
+      ],
+      [
+       35.0,
+       32.8
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L5:very",
+    "fly": "L5-0.2",
+    "lon": 38.75,
+    "lat": 9.02,
+    "cam": [
+     36.6,
+     20.5,
+     17.5
+    ],
+    "nopath": true,
+    "place": "ADDIS ABABA",
+    "icon": "✈️",
+    "ref": "Operation Solomon, May 1991"
+   },
+   {
+    "at": "L6:ethiopian",
+    "fly": "L5:flight",
+    "lon": 34.78,
+    "lat": 32.08,
+    "cam": [
+     36.6,
+     20.5,
+     17.5
+    ],
+    "from": [
+     38.75,
+     9.02
+    ],
+    "via": [
+     [
+      37.5,
+      20
+     ]
+    ],
+    "silent": true
+   },
+   {
+    "at": "L8:barcelona",
+    "fly": "L8-0.3",
+    "lon": 2.17,
+    "lat": 41.39,
+    "cam": [
+     17,
+     37.2,
+     26
+    ],
+    "via": [
+     [
+      18,
+      37.5
+     ]
+    ],
+    "place": "BARCELONA",
+    "icon": "🥋",
+    "ref": "Judo, silver, 30 July 1992"
+   },
+   {
+    "at": "L10:white",
+    "fly": "L10-0.4",
+    "lon": -77.04,
+    "lat": 38.9,
+    "cam": [
+     -76.6,
+     38.6,
+     38
+    ],
+    "via": [
+     [
+      -36,
+      46
+     ]
+    ],
+    "place": "WASHINGTON",
+    "icon": "🤝",
+    "ref": "White House, 13 Sept 1993"
+   },
+   {
+    "at": "L12:jordan",
+    "fly": "L11:so-0.1",
+    "lon": 35.0,
+    "lat": 29.6,
+    "cam": [
+     35.2,
+     30.9,
+     105
+    ],
+    "from": [
+     34.95,
+     31.0
+    ],
+    "place": "ISRAEL-JORDAN BORDER",
+    "icon": "🕊️",
+    "ref": "Peace treaty, 26 Oct 1994"
+   },
+   {
+    "at": "L13:HAMAS",
+    "fly": "L13-0.2",
+    "lon": 34.78,
+    "lat": 32.08,
+    "cam": [
+     34.95,
+     32.0,
+     118
+    ],
+    "place": "TEL AVIV",
+    "icon": "🚌",
+    "ref": "Bus 5, 19 Oct 1994: 22 killed"
+   },
+   {
+    "at": "L15:rally",
+    "fly": "L14",
+    "lon": 34.7806,
+    "lat": 32.0805,
+    "cam": [
+     34.9,
+     32.05,
+     150
+    ],
+    "nopath": true,
+    "place": "TEL AVIV",
+    "icon": "🕯️",
+    "ref": "4 Nov 1995"
+   },
+   {
+    "at": "L18:israelis",
+    "fly": "L17-0.2",
+    "lon": 34.79,
+    "lat": 32.07,
+    "cam": [
+     34.95,
+     31.9,
+     95
+    ],
+    "nopath": true,
+    "place": "TEL AVIV",
+    "icon": "💬",
+    "ref": "AOL, SEC filing, June 1998"
+   },
+   {
+    "at": "L19:dana",
+    "fly": "L19-0.3",
+    "lon": -1.9,
+    "lat": 52.48,
+    "cam": [
+     16,
+     42.6,
+     19
+    ],
+    "via": [
+     [
+      17,
+      44
+     ]
+    ],
+    "place": "BIRMINGHAM",
+    "icon": "🎤",
+    "ref": "Eurovision, 9 May 1998"
+   },
+   {
+    "at": "L20:end",
+    "fly": "L20-0.3",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.4,
+     31.75,
+     72
+    ],
+    "nopath": true,
+    "labels": true,
+    "ref": "Population: CBS"
+   }
+  ],
+  "banners": [
+   {
+    "at": "L18:two",
+    "until": "L18e+0.05",
+    "text": "$287,000,000",
+    "he": "287 מיליון דולר"
+   },
+   {
+    "at": "L20:four",
+    "until": "L20e+0.05",
+    "text": "4.5M to 6.2M people",
+    "he": "מ-4.5 ל-6.2 מיליון תושבים"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L21:two",
+    "cam": [
+     36,
+     31.8,
+     60
+    ],
+    "dur": 1.6
+   }
+  ],
+  "photos": [
+   {
+    "at": -1,
+    "until": 0.62,
+    "file": "photos/dec_oslo.jpg",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.45,
+     1.04,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "at": 0.62,
+    "until": 1.16,
+    "file": "photos/dec_gulf_family2.jpg",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.45,
+     1.04,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "at": 1.16,
+    "until": 1.7,
+    "file": "photos/sol_idf1.jpg",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.45,
+     1.04,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "at": 1.7,
+    "until": 2.25,
+    "file": "photos/dec_arad.jpg",
+    "dim": 0.3,
+    "kb": [
+     0.5,
+     0.45,
+     1.04,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "at": "L2",
+    "until": "L2:here+0.2",
+    "file": "photos/pb_soviet.jpg",
+    "credit": "Tsvika Israeli, GPO",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.35,
+     1.12
+    ]
+   },
+   {
+    "at": "L4",
+    "until": "L4e+0.05",
+    "file": "photos/dec_gulf_family2.jpg",
+    "credit": "Government Press Office"
+   },
+   {
+    "at": "L6:land",
+    "until": "L6e",
+    "file": "photos/sol_idf2.jpg",
+    "credit": "IDF Archive",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.55,
+     0.5,
+     1.1
+    ]
+   },
+   {
+    "at": "L7",
+    "until": "L7e+0.05",
+    "file": "photos/sol_idf1.jpg",
+    "credit": "IDF Archive",
+    "kb": [
+     0.55,
+     0.3,
+     1.25,
+     0.72,
+     0.3,
+     1.4
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L9e+0.05",
+    "file": "photos/dec_arad.jpg",
+    "credit": "Government Press Office"
+   },
+   {
+    "at": "L11",
+    "until": "L11:hand+0.45",
+    "file": "photos/dec_oslo.jpg",
+    "credit": "Vince Musi, White House"
+   },
+   {
+    "at": "L12:yes",
+    "until": "L12e+0.05",
+    "file": "photos/pt_jordan_gpo.jpg",
+    "credit": "GPO",
+    "fit": true,
+    "z": 1.25,
+    "cx": 0.47
+   },
+   {
+    "at": "L13:suicide",
+    "until": "L13e+0.05",
+    "file": "photos/dec_bus94.jpg",
+    "credit": "Dan Hadani Archive"
+   },
+   {
+    "at": "L16",
+    "until": "L16e+0.05",
+    "file": "photos/dec_rabin_funeral.jpg",
+    "credit": "Government Press Office"
+   },
+   {
+    "at": "L19:wins",
+    "until": "L19:and-0.05",
+    "file": "photos/dec_dana09.jpg",
+    "credit": "Kruczynski"
+   }
+  ],
+  "map_style": "holo",
+  "borders": 0.28,
+  "cam0": [
+   36,
+   31.8,
+   60
+  ],
+  "hook_y": 800,
+  "path_fade": [
+   "L21-0.3",
+   "L21+0.8"
+  ],
+  "tail": 0.5,
+  "path_life": 3.0
+ },
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/israel_decade_1990s_vo.wav",
+  "tempo": 1.13,
+  "gap": 0.12,
+  "maxpause": 0.22,
+  "lead": 0.0
+ },
+ "lines": [
+  {
+   "say": "Israel's whole nineteen nineties, on one map.",
+   "gap": 0.15
+  },
+  {
+   "say": "Nineteen ninety. The Soviet gates open.",
+   "sub_he": "1990. השערים של ברית המועצות נפתחים."
+  },
+  {
+   "say": "In ten years, nearly a million people move here, to a country of four and a half million.",
+   "sub_he": "בעשר שנים עולים לכאן כמעט מיליון איש,|למדינה של ארבעה וחצי מיליון."
+  },
+  {
+   "say": "Nineteen ninety one. Saddam Hussein fires about forty missiles at Israel.",
+   "sub_he": "1991. סדאם חוסיין יורה|כ-40 טילים על ישראל."
+  },
+  {
+   "say": "People sit in gas masks, and Israel doesn't fire back.",
+   "sub_he": "אנשים יושבים עם מסכות גז,|וישראל לא מגיבה."
+  },
+  {
+   "say": "Four months later, a very different flight.",
+   "sub_he": "ארבעה חודשים אחר כך, טיסה אחרת לגמרי."
+  },
+  {
+   "say": "Fourteen thousand Ethiopian Jews land in thirty six hours.",
+   "sub_he": "14,000 יהודי אתיופיה|נוחתים תוך 36 שעות."
+  },
+  {
+   "say": "One plane carries over a thousand of them.",
+   "sub_he": "במטוס אחד טסים יותר מאלף איש."
+  },
+  {
+   "say": "Nineteen ninety two, Barcelona.",
+   "sub_he": "1992, ברצלונה."
+  },
+  {
+   "say": "Yael Arad wins Israel's first Olympic medal, ever.",
+   "sub_he": "יעל ארד זוכה במדליה האולימפית|הראשונה של ישראל."
+  },
+  {
+   "say": "Nineteen ninety three, the White House.",
+   "sub_he": "1993, הבית הלבן."
+  },
+  {
+   "say": "Rabin shakes Arafat's hand. So, does peace come?",
+   "sub_he": "רבין לוחץ את ידו של ערפאת.|אז השלום מגיע?"
+  },
+  {
+   "say": "With Jordan, yes, a year later.",
+   "sub_he": "עם ירדן, כן. שנה אחר כך."
+  },
+  {
+   "say": "But at home, HAMAS suicide bombers blow up buses.",
+   "sub_he": "אבל בבית, מחבלי חמאס|מפוצצים אוטובוסים."
+  },
+  {
+   "say": "Nineteen ninety five.",
+   "sub_he": "1995."
+  },
+  {
+   "say": "After a peace rally in Tel Aviv, Rabin is shot dead.",
+   "sub_he": "אחרי עצרת שלום בתל אביב,|רבין נרצח בירייה."
+  },
+  {
+   "say": "The killer is an Israeli Jew. So how does a country go on?",
+   "sub_he": "הרוצח הוא יהודי ישראלי.|איך מדינה ממשיכה מכאן?"
+  },
+  {
+   "say": "Nineteen ninety eight.",
+   "sub_he": "1998."
+  },
+  {
+   "say": "Four Israelis sell a chat app called ICQ, for two hundred and eighty seven million dollars.",
+   "sub_he": "ארבעה ישראלים מוכרים את ICQ|תמורת 287 מיליון דולר."
+  },
+  {
+   "say": "That same year, Dana International wins Eurovision, and Israel turns fifty.",
+   "sub_he": "באותה שנה דנה אינטרנשיונל זוכה באירוויזיון,|וישראל חוגגת 50."
+  },
+  {
+   "say": "By the end of nineteen ninety nine, four and a half million people are over six million.",
+   "sub_he": "בסוף 1999, ארבעה וחצי מיליון|הם כבר יותר משישה מיליון."
+  },
+  {
+   "say": "Comment two thousand for the two thousands.",
+   "screen": "Comment *2000* for the 2000s",
+   "screen_he": "כתבו 2000 ותקבלו את העשור הבא"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Israel CBS via Jewish Virtual Library (population, immigration)",
+   "year": "1989 to 1999"
+  },
+  {
+   "label": "Israel Ministry of Foreign Affairs (Gulf War missiles, Dizengoff bombing)",
+   "year": "1991, 1994"
+  },
+  {
+   "label": "Guinness World Records (Operation Solomon flight)",
+   "year": "1991"
+  },
+  {
+   "label": "AOL filing to the US SEC (Mirabilis)",
+   "year": "1998"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/dec_oslo.jpg",
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "line1": "Israel's 1990s",
+  "line2": "ON ONE MAP",
+  "sub": "1990 TO 1999",
+  "credit": "Vince Musi, The White House, public domain"
+ },
+ "caption_en": "Comment 2000 for the 2000s\n\nThe whole 1990s in Israel, on one map:\n\n1990: the Soviet gates open. 956,319 immigrants arrive from 1990 to 1999, to a country of about 4.5 million.\n1991: Iraq fires about 40 missiles at Israel. Israel does not fire back. Four months later, Operation Solomon brings more than 14,000 Ethiopian Jews in 36 hours. One plane carries over 1,000 people.\n1992: Yael Arad wins silver in judo, Israel's first Olympic medal.\n1993: the Rabin and Arafat handshake at the White House.\n1994: peace with Jordan. The same year, an Israeli, Baruch Goldstein, murders 29 Palestinians at prayer in Hebron, and HAMAS suicide bombers attack buses. The Dizengoff bus bombing kills 22.\n1995: Prime Minister Yitzhak Rabin is murdered by an Israeli after a peace rally in Tel Aviv.\n1998: ICQ is sold to AOL for $287 million, Dana International wins Eurovision, and Israel turns 50.\n1999: more than 6 million people live here.\n\nWhich moment do you remember?\n\nFollow @noamroz__ for the next decade.",
+ "caption_he": "כל שנות ה-90 בישראל, על מפה אחת: העלייה מברית המועצות, הטילים מעיראק, מבצע שלמה, המדליה האולימפית הראשונה, הסכמי אוסלו, השלום עם ירדן, הטבח בחברון ופיגועי ההתאבדות של חמאס, רצח רבין, ICQ ודנה אינטרנשיונל.\n\nכתבו 2000 בתגובות, ואשלח לכם את שנות ה-2000.",
+ "caption_sources": "Sources: Israel CBS via Jewish Virtual Library; Israel Ministry of Foreign Affairs; Guinness World Records; AOL filing to the US SEC, June 1998.\nPhotos: Government Press Office of Israel, IDF Archive (CC BY-SA), Dan Hadani Archive, National Library of Israel (CC BY 4.0), Vince Musi / The White House, Dana International by Daniel Kruczynski (CC BY-SA 2.0, 2009). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#IsraelHistory",
+  "#1990s"
+ ]
+}
