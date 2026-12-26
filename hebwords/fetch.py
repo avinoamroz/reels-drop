@@ -8,7 +8,7 @@ def get(url, **k):
     for a in range(5):
         r = S.get(url, timeout=60, **k)
         if r.status_code != 429: r.raise_for_status(); return r
-        time.sleep(min(60, int(r.headers.get("retry-after", 10))) + 1)
+        time.sleep(int(r.headers.get("retry-after", 10)) + 1)
     r.raise_for_status()
 def pages(**q):
     r = get(API, params=dict(action="query", format="json", prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1920, **q)).json()
@@ -16,7 +16,7 @@ def pages(**q):
 def save(name, p):
     ii = p["imageinfo"][0]; md = {k: v.get("value") for k, v in ii["extmetadata"].items()}
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii["thumburl"]).content))).convert("RGB"); im.thumbnail((1920, 1920)); im.save(f"hebwords/{name}.jpg", quality=88)
-    json.dump(dict(title=p["title"], page=ii["descriptionurl"], license=strip(md.get("LicenseShortName")), author=strip(md.get("Artist"))[:90], date=strip(md.get("DateTimeOriginal"))[:40], desc=strip(md.get("ImageDescription"))[:200], size=im.size), open(f"hebwords/{name}.json", "w"), ensure_ascii=False, indent=1)
+    time.sleep(3); json.dump(dict(title=p["title"], page=ii["descriptionurl"], license=strip(md.get("LicenseShortName")), author=strip(md.get("Artist"))[:90], date=strip(md.get("DateTimeOriginal"))[:40], desc=strip(md.get("ImageDescription"))[:200], size=im.size), open(f"hebwords/{name}.json", "w"), ensure_ascii=False, indent=1)
 for l in open("hebwords/list.txt", encoding="utf-8"):
     l = l.strip()
     if not l: continue
