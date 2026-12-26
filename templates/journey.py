@@ -40,6 +40,13 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
   hook_y    hook card centre (default 800)
+  add_labels  extra map labels on top of the default ones, same fields as labels (e.g. ancient rivers)
+  stops also take branch_until: anchor where the gold branch paths of that stop fade out (e.g. two rivers that light up)
+  photos    [{at, until, src, focus, label, he, credit, contain, zoom}]  a real photo over the map, edge to edge, slow zoom:
+            src = repo path, focus = [x, y] crop centre 0 to 1, contain = true shows a wide picture whole over its own
+            blurred copy; label + he + credit sit in the caption band, the book title and year stay, map text is hidden
+  progress also takes  word ("BOOK" instead of "PART") and  lit_only (true: only the lit step and, from next_at, the
+            next step are named; for bars with more than 4 steps)
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
 """
 import os, sys, math, re
@@ -297,6 +304,26 @@ def cut(pts, frac):
     return out
 
 
+def photo_fit(im, p):
+    """a photo prepared once per reel: cover crop at 1.12x the canvas (room for the slow zoom), shaded for the text bands"""
+    Z = 1.12; w, h = int(W * Z), int(H * Z)
+    def crop(src, fx, fy):
+        k = max(w / src.shape[1], h / src.shape[0]); r = cv2.resize(src, (max(w, round(src.shape[1] * k)), max(h, round(src.shape[0] * k))),
+                                                                   interpolation=cv2.INTER_AREA if k < 1 else cv2.INTER_CUBIC)
+        x = int((r.shape[1] - w) * fx); y = int((r.shape[0] - h) * fy); return r[y:y + h, x:x + w]
+    fx, fy = p.get("focus", [0.5, 0.5])
+    if not p.get("contain"): out = crop(im, fx, fy)
+    else:
+        sm = cv2.GaussianBlur(cv2.resize(crop(im, fx, fy), (w // 8, h // 8), interpolation=cv2.INTER_AREA), (0, 0), 7)
+        out = (cv2.resize(sm, (w, h), interpolation=cv2.INTER_LINEAR) * 0.45).astype(np.uint8)
+        zw = float(p.get("zoom", 1.0)); nw = int(w * zw); nh = int(im.shape[0] * nw / im.shape[1])
+        r = cv2.resize(im, (nw, nh), interpolation=cv2.INTER_AREA if nw < im.shape[1] else cv2.INTER_CUBIC)
+        x = int((nw - w) * fx); y0 = int(p.get("cy", 860) * Z - nh / 2); out[y0:y0 + nh] = r[:, x:x + w]
+    y = np.arange(h, dtype=np.float32)[:, None, None] / Z
+    g = 1 - 0.62 * np.clip((700 - y) / 330, 0, 1) - 0.72 * np.clip((y - 1000) / 180, 0, 1)
+    return np.clip(out * g, 0, 255).astype(np.uint8)
+
+
 def yr_txt(y):
     y = int(round(y))
     if y == 0: y = 1
@@ -357,6 +384,11 @@ def run(S):
     YR = sorted([dict(y, t0=A(y["at"])) for y in D.get("years", [])], key=lambda y: y["t0"])
     Y_END = A(D["years_until"]) if D.get("years_until") else END0
     NOTE = D.get("note"); PROG = D.get("progress")
+    PHO = []
+    for p_ in D.get("photos", []):
+        im = cv2.imread(os.path.join(REPO, p_["src"]))
+        if im is None: raise SystemExit(f"photo not found: {p_['src']}")
+        PHO.append(dict(p_, t0=A(p_["at"]), t1=A(p_["until"]), im=photo_fit(im, p_)))
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
     hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
@@ -393,7 +425,7 @@ def run(S):
         return max(0.0, a)
 
     # ---------------------------------------------------------------- labels (placed once per hold)
-    LBL = D.get("labels") or DEF_LABELS
+    LBL = (D.get("labels") or DEF_LABELS) + D.get("add_labels", [])
     MEAS = Canvas(np.zeros((H, W, 3), np.float32))
     PLACE = {}
 
@@ -494,8 +526,16 @@ def run(S):
         endk = max([win(t, c["t0"] - 0.1, c["t1"], 0.35, 0.3) for c in CARDS_S] or [0.0])
         if dimk > 0: base = base * (1 - 0.8 * dimk)
         if endk > 0: base = base * (1 - 0.35 * endk)
+        phk = 0.0
+        for p_ in PHO:
+            pa_ = win(t, p_["t0"], p_["t1"], 0.22, 0.28)
+            if pa_ <= 0.01: continue
+            z = 1.0 + 0.10 * (t - p_["t0"]) / max(0.5, p_["t1"] - p_["t0"]); f_ = z / 1.12; hh, ww = p_["im"].shape[:2]
+            A_ = np.array([[f_, 0, W / 2 - f_ * ww / 2], [0, f_, 860 - f_ * 860 * 1.12]], np.float32)
+            ph = cv2.warpAffine(p_["im"], A_, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+            base = base * (1 - pa_) + ph.astype(np.float32) * pa_; phk = max(phk, pa_)
         cv = Canvas(base)
-        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk)
+        pfa = (1 - phk) * (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk)
         # ---------------- paths (gold, glowing), drawn in order
         for s in ST:
             if t < s["f0"]: continue
@@ -505,6 +545,7 @@ def run(S):
                 if len(sub) < 2: continue
                 pts = [geo2px(M, x, y) for x, y in sub]
                 age = 1.0 - 0.6 * seg(t, s["f1"] + 1.0, s["f1"] + 4.0)
+                if s.get("branch_until"): age = 1 - seg(t, A(s["branch_until"]), A(s["branch_until"]) + 0.4)
                 cv.line(pts, GOLD, 20 * w0, 0.10 * pfa * age); cv.line(pts, GOLD, 9 * w0, 0.35 * pfa * age)
                 cv.line(pts, "#FFE7A8", 3.6 * w0, 0.95 * pfa * age)
                 if u < 1:
@@ -521,10 +562,10 @@ def run(S):
             if pa < 0.02: continue
             if act:
                 pr = ((t - s["t"]) * 0.8) % 1.0
-                cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
+                if phk < 0.5: cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
             cv.circ(x, y, 11 if act else 7, GOLD, pa, stroke="#FFFFFF", lw=2.5)
             if act and (s.get("icon") or s.get("flag")):
-                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
+                ia = (1 - phk) * win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
                 if s.get("icon_hold") is not None: ia *= 1 - seg(t, s["t"] + s["icon_hold"], s["t"] + s["icon_hold"] + 0.4)
                 pop = back(seg(t, s["t"] - 0.05, s["t"] + 0.4, lambda q: q)) if t < s["t"] + 0.4 else 1.0
                 bob = 6 * math.sin((t - s["t"]) * 2.2)
@@ -536,7 +577,7 @@ def run(S):
         # ---------------- modern map labels
         hook_a = 1 - seg(t, HOOK_END + 0.15, HOOK_END + 0.55)
         ban_a = max([win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3) for b in BAN] or [0.0])
-        la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
+        la = (1 - phk) ** 2 * landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
         if cur is not None and cur.get("labels") is False: la = 0.0
         if cur is not None and cur.get("icon_hold") is not None: la *= seg(t, cur["t"] + cur["icon_hold"] + 0.2, cur["t"] + cur["icon_hold"] + 0.6)
         if la > 0.01:
@@ -554,6 +595,15 @@ def run(S):
                         for j, ln in enumerate(p["lines"]):
                             z = szs[j]; yy += z * 0.56
                             cv.text(ln, cx, yy, z, cols[min(j, len(cols) - 1)], 0.95 * la, maxw=900, minsz=36); yy += z * 0.56
+        # ---------------- photo label + credit
+        for p_ in PHO:
+            a = win(t, p_["t0"] + 0.1, p_["t1"], 0.25, 0.25)
+            if a <= 0.01: continue
+            with LAY.role("caption"):
+                if p_.get("label"): cv.text(p_["label"], CXS(), 1120, 54, "#FFFFFF", a, maxw=840, shadow=True, minsz=40)
+                if p_.get("he"): hebrew(cv, p_["he"], CXS(), 1188, 44, (242, 193, 78), a)
+            if p_.get("credit"):
+                with LAY.role("ref"): cv.text(p_["credit"], CXS(), 1268, 36, "#B9C4D6", a, maxw=840, shadow=True, minsz=36)
         # ---------------- progress bar (series)
         if PROG:
             pa = 0.0
@@ -561,7 +611,7 @@ def run(S):
             if pa > 0.01:
                 with LAY.role("progress"):
                     steps = PROG["steps"]; xs = PROG.get("xs", [120, 390, 650, 880]); yb = PROG.get("y", 340); lit = int(PROG.get("lit", 1))
-                    pe = f"PART {PROG.get('part', 1)} OF {PROG.get('of', 3)}"; hw = he_w(PROG["he"], 36) if PROG.get("he") else 0
+                    pe = f"{PROG.get('word', 'PART')} {PROG.get('part', 1)} OF {PROG.get('of', 3)}"; hw = he_w(PROG["he"], 36) if PROG.get("he") else 0
                     cv.text(pe, 905 - (hw + 26 if hw else 0), 282, 36, GOLD, pa, align="r", shadow=True, maxw=400)
                     if PROG.get("he"): hebrew(cv, PROG["he"], 905 - hw / 2, 282, 36, (242, 193, 78), pa)
                     cv.line([(xs[0], yb), (xs[-1], yb)], "#FFFFFF", 4, 0.28 * pa)
@@ -573,6 +623,7 @@ def run(S):
                         if nxt is not None and j == lit + 1 and t >= A(nxt):
                             pr = ((t - A(nxt)) * 0.9) % 1.0; cv.circ(x, yb, 15 + 26 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
                         en, he = steps[j]
+                        if PROG.get("lit_only") and not (j == lit or (nxt is not None and j == lit + 1 and t >= A(nxt))): continue
                         al = "l" if j == 0 else ("r" if j == len(xs) - 1 else "c")
                         ax_ = 70 if j == 0 else (905 if j == len(xs) - 1 else x)
                         cv.text(en, ax_, yb + 46, 36, "#FFFFFF" if on else "#AEB6C6", pa, align=al, shadow=True, maxw=320)
@@ -635,7 +686,7 @@ def run(S):
                     if s.get("cap_he"):
                         im = hebrew_img(s["cap_he"], 46, (242, 193, 78)); sc_ = min(1.0, 840 / im.shape[1])
                         cv.image(im, CXS(), 1162, sc_, ca); lay_img(im, CXS(), 1162, sc_, ca, s["cap_he"])
-                ra = a * seg(t, s["i0"] + 0.35, s["i0"] + 0.65)
+                ra = a * (1 - phk) ** 2 * seg(t, s["i0"] + 0.35, s["i0"] + 0.65)
                 if (s.get("ref") or s.get("ref_he")) and ra > 0.01:
                     with LAY.role("ref"): draw_pill(cv, s.get("ref"), s.get("ref_he"), CXS(), 1246, ra)
         # ---------------- banners (time jumps)

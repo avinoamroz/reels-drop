@@ -1,0 +1,878 @@
+{
+ "id": "torah_book1",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "All of *Genesis*|on one map.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/torah_book1_vo.wav",
+  "chain": "plain",
+  "tempo": 1.0,
+  "gap": 0.14,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "six hundred kilometers": "600 km (370 miles)",
+  "over six hundred": "over 600",
+  "Comment two": "Comment 2",
+  "Part two": "Part 2"
+ },
+ "lines": [
+  {
+   "say": "All of Genesis, on one map.",
+   "gap": 0.15
+  },
+  {
+   "say": "It opens with the whole world. It ends with a coffin in Egypt. How?",
+   "sub_he": "הוא נפתח בעולם כולו.|ונגמר בארון קבורה במצרים. איך?"
+  },
+  {
+   "say": "Eden. Four rivers, and two still flow: the Tigris and the Euphrates.",
+   "sub_he": "עדן. ארבעה נהרות, ושניים|עדיין זורמים: החידקל והפרת."
+  },
+  {
+   "say": "The flood. The ark lands in the mountains of Ararat.",
+   "sub_he": "המבול. התיבה נחה על הרי אררט."
+  },
+  {
+   "say": "Babel, today Iraq. One tower, one language. Then, nobody understands anybody.",
+   "sub_he": "בבל, היום עיראק. מגדל אחד, שפה אחת.|ופתאום אף אחד לא מבין אף אחד."
+  },
+  {
+   "say": "Now watch the story shrink, to one family.",
+   "sub_he": "ועכשיו הסיפור מצטמצם|למשפחה אחת."
+  },
+  {
+   "say": "God tells Abraham: go, to the land I will show you.",
+   "sub_he": "אלוהים אומר לאברהם: לך לך,|אל הארץ אשר אראך."
+  },
+  {
+   "say": "He walks over six hundred kilometers, to Shechem.",
+   "sub_he": "הוא הולך יותר מ-600 ק\"מ, עד שכם."
+  },
+  {
+   "say": "The first land he buys there? A grave, in Hebron.",
+   "sub_he": "האדמה הראשונה שהוא קונה בארץ?|קבר. בחברון."
+  },
+  {
+   "say": "His grandson Jacob runs from his own brother, back to Haran.",
+   "sub_he": "הנכד שלו, יעקב, בורח מאח שלו,|בחזרה לחרן."
+  },
+  {
+   "say": "He comes home with a new name: Israel.",
+   "sub_he": "הוא חוזר הביתה עם שם חדש: ישראל."
+  },
+  {
+   "say": "Then his sons throw their own brother, Joseph, into a pit.",
+   "sub_he": "ואז הבנים שלו זורקים לבור|את אחיהם, יוסף."
+  },
+  {
+   "say": "Sold to Egypt as a slave, he ends up running it.",
+   "sub_he": "הוא נמכר למצרים כעבד,|ובסוף מנהל אותה."
+  },
+  {
+   "say": "Famine. The same brothers come for food. They don't recognize him.",
+   "sub_he": "רעב. אותם אחים באים לבקש אוכל.|הם לא מזהים אותו."
+  },
+  {
+   "say": "So the whole family moves to Egypt.",
+   "sub_he": "וכל המשפחה עוברת למצרים."
+  },
+  {
+   "say": "Joseph dies there. His last request? Carry my bones home.",
+   "sub_he": "יוסף מת שם. הבקשה האחרונה שלו?|קחו את העצמות שלי הביתה."
+  },
+  {
+   "say": "Do they? Comment two for Part two: Exodus.",
+   "screen": "Do they? *Comment 2* for *Part 2*",
+   "screen_he": "הם יקיימו? כתבו 2 לחלק 2: שמות"
+  },
+  {
+   "say": "From Eden to Egypt:",
+   "sub_he": "מעדן ועד מצרים:",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   40.4,
+   32.6,
+   46
+  ],
+  "hook_y": 800,
+  "progress": {
+   "word": "BOOK",
+   "part": 1,
+   "of": 5,
+   "he": "ספר 1 מתוך 5",
+   "lit": 0,
+   "lit_only": true,
+   "xs": [
+    80,
+    335,
+    530,
+    710,
+    895
+   ],
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "EXODUS",
+     "שמות"
+    ],
+    [
+     "LEVITICUS",
+     "ויקרא"
+    ],
+    [
+     "NUMBERS",
+     "במדבר"
+    ],
+    [
+     "DEUTERONOMY",
+     "דברים"
+    ]
+   ],
+   "show": [
+    [
+     0,
+     "L1:ends-0.2"
+    ],
+    [
+     "L16",
+     "L16e+0.3"
+    ]
+   ],
+   "next_at": "L16:comment"
+  },
+  "note": {
+   "text": "Traditional dates",
+   "he": null,
+   "at": "L3:flood",
+   "until": "L16"
+  },
+  "books": [
+   {
+    "at": "L1:ends",
+    "en": "GENESIS",
+    "he": "בראשית"
+   }
+  ],
+  "years": [
+   {
+    "at": "L3:flood",
+    "year": -2104,
+    "he": "שנת א'תרנ\"ו",
+    "label": "c. 2104 BCE"
+   },
+   {
+    "at": "L4:tower",
+    "year": -1764,
+    "he": "שנת א'תתקצ\"ו",
+    "label": "c. 1764 BCE"
+   },
+   {
+    "at": "L7:walks",
+    "year": -1737,
+    "he": "שנת ב'כ\"ג",
+    "label": "c. 1737 BCE"
+   },
+   {
+    "at": "L8:grave",
+    "year": -1675,
+    "he": "שנת ב'פ\"ה",
+    "label": "c. 1675 BCE"
+   },
+   {
+    "at": "L10:new",
+    "year": -1555,
+    "he": "שנת ב'ר\"ה",
+    "label": "c. 1555 BCE"
+   },
+   {
+    "at": "L11:brother",
+    "year": -1544,
+    "he": "שנת ב'רי\"ו",
+    "label": "c. 1544 BCE"
+   },
+   {
+    "at": "L12:ends",
+    "year": -1531,
+    "he": "שנת ב'רכ\"ט",
+    "label": "c. 1531 BCE"
+   },
+   {
+    "at": "L14:moves",
+    "year": -1522,
+    "he": "שנת ב'רל\"ח",
+    "label": "c. 1522 BCE"
+   },
+   {
+    "at": "L15:dies",
+    "year": -1451,
+    "he": "שנת ב'ש\"ט",
+    "label": "c. 1451 BCE"
+   }
+  ],
+  "add_labels": [
+   {
+    "text": "TIGRIS",
+    "lon": 44.75,
+    "lat": 34.75,
+    "kmin": 80,
+    "kmax": 95,
+    "prio": -2,
+    "cols": [
+     "#FFE7A8"
+    ],
+    "dirs": [
+     0,
+     -20
+    ],
+    "radii": [
+     130,
+     165
+    ]
+   },
+   {
+    "text": "EUPHRATES",
+    "lon": 40.75,
+    "lat": 33.75,
+    "kmin": 80,
+    "kmax": 95,
+    "prio": -2,
+    "cols": [
+     "#FFE7A8"
+    ],
+    "dirs": [
+     120,
+     90,
+     150
+    ],
+    "radii": [
+     110,
+     140
+    ]
+   }
+  ],
+  "stops": [
+   {
+    "at": "L2:eden+0.15",
+    "fly": "L1e-0.1",
+    "lon": 44.6,
+    "lat": 31.9,
+    "cam": [
+     44.0,
+     33.0,
+     88
+    ],
+    "place": "EDEN|exact place unknown",
+    "icon": "🌴",
+    "ref": "Genesis 2:10 to 14",
+    "ref_he": "בראשית ב, י",
+    "nopath": true,
+    "branches": [
+     [
+      [
+       40.22,
+       37.91
+      ],
+      [
+       41.2,
+       37.8
+      ],
+      [
+       42.18,
+       37.33
+      ],
+      [
+       43.13,
+       36.34
+      ],
+      [
+       43.4,
+       35.5
+      ],
+      [
+       43.68,
+       34.6
+      ],
+      [
+       43.87,
+       34.2
+      ],
+      [
+       44.37,
+       33.31
+      ],
+      [
+       45.0,
+       32.95
+      ],
+      [
+       45.82,
+       32.5
+      ],
+      [
+       46.6,
+       32.1
+      ],
+      [
+       47.15,
+       31.84
+      ],
+      [
+       47.43,
+       31.0
+      ]
+     ],
+     [
+      [
+       38.6,
+       38.2
+      ],
+      [
+       38.1,
+       37.6
+      ],
+      [
+       37.98,
+       37.03
+      ],
+      [
+       38.05,
+       36.45
+      ],
+      [
+       39.0,
+       35.95
+      ],
+      [
+       40.14,
+       35.33
+      ],
+      [
+       40.92,
+       34.45
+      ],
+      [
+       41.95,
+       34.35
+      ],
+      [
+       42.35,
+       34.13
+      ],
+      [
+       43.3,
+       33.42
+      ],
+      [
+       43.78,
+       33.35
+      ],
+      [
+       44.3,
+       32.8
+      ],
+      [
+       44.42,
+       32.54
+      ],
+      [
+       44.9,
+       31.95
+      ],
+      [
+       45.8,
+       31.3
+      ],
+      [
+       46.26,
+       31.05
+      ],
+      [
+       47.43,
+       31.0
+      ]
+     ]
+    ],
+    "branch_until": "L2e",
+    "skip_labels": [
+     "SYRIA",
+     "IRAQ",
+     "TURKEY"
+    ],
+    "place_dirs": [
+     180,
+     90,
+     150
+    ]
+   },
+   {
+    "at": "L3:flood",
+    "fly": "L2e",
+    "lon": 44.3,
+    "lat": 39.7,
+    "cam": [
+     43.6,
+     38.9,
+     70
+    ],
+    "place": "ARARAT|today Turkey",
+    "icon": "🌈",
+    "ref": "Genesis 8:4",
+    "ref_he": "בראשית ח, ד",
+    "nopath": true
+   },
+   {
+    "at": "L4:babel+0.2",
+    "fly": "L3e",
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     44.0,
+     32.8,
+     88
+    ],
+    "place": "BABEL|today Iraq",
+    "icon": "🧱",
+    "ref": "Genesis 11:1 to 9",
+    "ref_he": "בראשית יא, א",
+    "nopath": true
+   },
+   {
+    "at": "L5:one",
+    "fly": "L5:now",
+    "lon": 39.03,
+    "lat": 36.86,
+    "cam": [
+     38.6,
+     36.4,
+     72
+    ],
+    "place": "HARAN|today Turkey",
+    "icon": "⛺",
+    "ref": "Genesis 11:31",
+    "ref_he": "בראשית יא, לא",
+    "nopath": true
+   },
+   {
+    "at": "L6:god+0.1",
+    "fly": "L5e+0.05",
+    "lon": 39.03,
+    "lat": 36.86,
+    "cam": [
+     37.8,
+     35.8,
+     62
+    ],
+    "place": "HARAN|today Turkey",
+    "icon": "🐪",
+    "ref": "Genesis 12:1",
+    "ref_he": "בראשית יב, א",
+    "nopath": true
+   },
+   {
+    "at": "L7:shechem",
+    "fly": "L7:walks",
+    "lon": 35.28,
+    "lat": 32.21,
+    "cam": [
+     35.5,
+     32.3,
+     100
+    ],
+    "place": "SHECHEM|today Nablus",
+    "icon": "🌳",
+    "ref": "Genesis 12:4 to 6",
+    "ref_he": "בראשית יב, ו",
+    "from": [
+     39.03,
+     36.86
+    ],
+    "via": [
+     [
+      38.4,
+      35.2
+     ],
+     [
+      37.2,
+      34.4
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      35.6,
+      32.7
+     ]
+    ]
+   },
+   {
+    "at": "L8:grave",
+    "fly": "L8:first",
+    "lon": 35.11,
+    "lat": 31.53,
+    "cam": [
+     35.0,
+     31.6,
+     118
+    ],
+    "place": "HEBRON|Cave of Machpelah",
+    "icon": "🪦",
+    "ref": "Genesis 23:16 to 20",
+    "ref_he": "בראשית כג, טז",
+    "via": [
+     [
+      35.24,
+      31.9
+     ]
+    ]
+   },
+   {
+    "at": "L9:haran",
+    "fly": "L9:runs",
+    "lon": 39.03,
+    "lat": 36.86,
+    "cam": [
+     37.2,
+     35.6,
+     58
+    ],
+    "place": "HARAN|today Turkey",
+    "icon": "🏃",
+    "ref": "Genesis 27:43, 28:10",
+    "ref_he": "בראשית כז, מג",
+    "from": [
+     34.84,
+     31.245
+    ],
+    "via": [
+     [
+      35.24,
+      31.93
+     ],
+     [
+      35.7,
+      32.7
+     ],
+     [
+      36.3,
+      33.5
+     ],
+     [
+      37.2,
+      34.4
+     ],
+     [
+      38.4,
+      35.4
+     ]
+    ]
+   },
+   {
+    "at": "L10:new",
+    "fly": "L10",
+    "lon": 35.7,
+    "lat": 32.19,
+    "cam": [
+     35.6,
+     32.25,
+     104
+    ],
+    "place": "JABBOK RIVER|today Jordan",
+    "icon": "🤼",
+    "ref": "Genesis 32:28",
+    "ref_he": "בראשית לב, כט",
+    "via": [
+     [
+      38.0,
+      35.0
+     ],
+     [
+      37.0,
+      33.9
+     ],
+     [
+      36.2,
+      32.8
+     ]
+    ]
+   },
+   {
+    "at": "L11:brother",
+    "fly": "L11:his",
+    "lon": 35.24,
+    "lat": 32.41,
+    "cam": [
+     35.2,
+     32.3,
+     112
+    ],
+    "place": "DOTHAN",
+    "icon": "🕳",
+    "ref": "Genesis 37:17, 37:24",
+    "ref_he": "בראשית לז, יז",
+    "from": [
+     35.11,
+     31.53
+    ],
+    "via": [
+     [
+      35.24,
+      31.93
+     ],
+     [
+      35.28,
+      32.21
+     ]
+    ]
+   },
+   {
+    "at": "L12:egypt",
+    "fly": "L12:sold",
+    "lon": 31.55,
+    "lat": 30.75,
+    "cam": [
+     32.6,
+     31.0,
+     88
+    ],
+    "place": "EGYPT",
+    "icon": "👑",
+    "ref": "Genesis 37:28, 41:41",
+    "ref_he": "בראשית מא, מא",
+    "via": [
+     [
+      34.9,
+      32.0
+     ],
+     [
+      34.4,
+      31.4
+     ],
+     [
+      33.2,
+      31.05
+     ]
+    ],
+    "skip_labels": [
+     "EGYPT"
+    ]
+   },
+   {
+    "at": "L13:same",
+    "fly": "L13:famine",
+    "lon": 31.55,
+    "lat": 30.75,
+    "cam": [
+     32.9,
+     31.1,
+     92
+    ],
+    "place": "EGYPT",
+    "icon": "🌾",
+    "ref": "Genesis 42:3, 42:8",
+    "ref_he": "בראשית מב, ח",
+    "from": [
+     35.11,
+     31.53
+    ],
+    "via": [
+     [
+      34.5,
+      31.2
+     ],
+     [
+      33.3,
+      30.95
+     ]
+    ],
+    "skip_labels": [
+     "EGYPT"
+    ]
+   },
+   {
+    "at": "L14:moves",
+    "fly": "L14:so",
+    "lon": 31.9,
+    "lat": 30.82,
+    "cam": [
+     32.6,
+     31.0,
+     96
+    ],
+    "place": "GOSHEN|in Egypt",
+    "icon": "🐑",
+    "ref": "Genesis 46:5 to 7, 47:6",
+    "ref_he": "בראשית מז, ו",
+    "from": [
+     35.11,
+     31.53
+    ],
+    "via": [
+     [
+      34.84,
+      31.245
+     ],
+     [
+      33.6,
+      30.8
+     ]
+    ],
+    "place_dirs": [
+     180,
+     90
+    ]
+   },
+   {
+    "at": "L15:joseph+0.1",
+    "fly": "L14e",
+    "lon": 31.9,
+    "lat": 30.82,
+    "cam": [
+     32.4,
+     31.0,
+     104
+    ],
+    "place": "GOSHEN|in Egypt",
+    "icon": "⚱",
+    "ref": "Genesis 50:25, 50:26",
+    "ref_he": "בראשית נ, כה",
+    "nopath": true,
+    "place_dirs": [
+     180,
+     90
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "at": "L1:ends",
+    "until": "L1e+0.1",
+    "src": "templates/photos/torah_book1/coffin.jpg",
+    "contain": true,
+    "label": "A real Egyptian coffin",
+    "he": "ארון קבורה מצרי אמיתי",
+    "credit": "The Met, New York"
+   },
+   {
+    "at": "L3:lands",
+    "until": "L3e+0.25",
+    "src": "templates/photos/torah_book1/ararat.jpg",
+    "label": "Mount Ararat, today Turkey",
+    "he": "הר אררט, היום טורקיה",
+    "credit": "Photo: V. Argenberg, CC BY 4.0"
+   },
+   {
+    "at": "L4:tower",
+    "until": "L4e+0.1",
+    "src": "templates/photos/torah_book1/babylon.jpg",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "label": "The ruins of Babylon",
+    "he": "חורבות בבל",
+    "credit": "Photo: Matson Collection, LOC"
+   },
+   {
+    "at": "L8:grave+0.25",
+    "until": "L8e+0.3",
+    "src": "templates/photos/torah_book1/hebron.jpg",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "label": "Cave of Machpelah, Hebron",
+    "he": "מערת המכפלה, חברון",
+    "credit": "Photo: Djampa, CC BY-SA 4.0"
+   },
+   {
+    "at": "L15:dies",
+    "until": "L15:last+0.1",
+    "src": "templates/photos/torah_book1/coffin.jpg",
+    "contain": true,
+    "label": "A real Egyptian coffin",
+    "he": "ארון קבורה מצרי אמיתי",
+    "credit": "The Met, New York"
+   },
+   {
+    "at": "L13:same+0.3",
+    "until": "L13e+0.05",
+    "src": "templates/photos/torah_book1/aamu.jpg",
+    "contain": true,
+    "zoom": 2.3,
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "label": "Egyptian tomb art: visitors from Asia",
+    "he": "ציור קבר מצרי: אורחים מאסיה",
+    "credit": "Beni Hasan, c. 1900 BCE"
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L1:opens",
+    "cam": [
+     38.0,
+     33.5,
+     27
+    ],
+    "dur": 1.5
+   },
+   {
+    "at": "L16",
+    "cam": [
+     40.4,
+     32.6,
+     46
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L16e",
+   "L17:egypt"
+  ]
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/torah_book1/ararat.jpg",
+  "line1": "All of Genesis",
+  "line2": "ON ONE MAP",
+  "sub": "BOOK 1 OF 5"
+ },
+ "sources": [
+  {
+   "label": "Genesis, Hebrew Bible",
+   "year": "chapters 2 to 50"
+  },
+  {
+   "label": "Seder Olam, traditional chronology",
+   "year": "2nd century CE"
+  }
+ ],
+ "caption_en": "It opens with the whole world. It ends with one coffin.\n\nAll of Genesis on one map: Eden, Ararat, Babel, Haran, Shechem, Hebron and Egypt.\n\nJoseph's last request: carry my bones home. Do they?\n\nComment 2 for Part 2 of the Torah\n\nBook 1 of 5. Save this map.",
+ "caption_he": "כל ספר בראשית על מפה אחת: מעדן ועד ארון קבורה במצרים.\nהבקשה האחרונה של יוסף: קחו את העצמות שלי הביתה. הם יקיימו?\nכתבו 2 בתגובות ונשלח לכם את חלק 2: שמות.\n\nDates: traditional Jewish chronology. The exact place of Eden is unknown.\nPhotos: Mount Ararat, Vyacheslav Argenberg, CC BY 4.0. Cave of Machpelah, Djampa, CC BY-SA 4.0. Babylon, Matson Collection, Library of Congress. Coffin of Nakhtkhnum, The Met. Beni Hasan tomb painting, facsimile.",
+ "hashtags": [
+  "#Torah",
+  "#Genesis",
+  "#Israel"
+ ]
+}
