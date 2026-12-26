@@ -70,6 +70,20 @@ def commons_search(q, min_w=1200):
     raise ValueError(f"no JPEG >= {min_w} px on Commons for: {q}")
 
 
+def loc_search(q):
+    """Library of Congress picture search in the Matson (American Colony) collection, public domain -> (image url, credits)"""
+    r = requests.get("https://www.loc.gov/collections/g-eric-and-edith-matson-photographs/", headers=UA, timeout=60,
+                     params={"q": q, "fo": "json", "c": 25})
+    r.raise_for_status()
+    for it in r.json().get("results", []):
+        im = [u.split("#")[0] for u in it.get("image_url", []) if ".jpg" in u]
+        if im:
+            return im[-1], {"source": "Library of Congress", "title": it.get("title"), "page": it.get("id"), "license": "Public domain",
+                            "author": "Matson Collection", "credit_line": "Matson Collection, Library of Congress", "date": it.get("date"),
+                            "found": [x.get("title") for x in r.json()["results"][:12]]}
+    raise ValueError(f"nothing in the Library of Congress for: {q}")
+
+
 def get(url):
     for i in range(4):
         try:
@@ -103,7 +117,9 @@ def main():
             if url.startswith("search:"):          # "search:<query>": first large JPEG the Commons file search finds
                 meta["query"] = url[7:].strip(); url = commons_search(meta["query"]); meta["resolved"] = url
             src, title = url, commons_title(url)
-            if title:
+            if url.startswith("loc:"):             # "loc:<query>": Library of Congress, Matson collection
+                src, cm = loc_search(url[4:].strip()); meta.update(cm)
+            elif title:
                 src, cm = commons_info(title); meta.update(cm)
             else:
                 meta.update({"source": urllib.parse.urlparse(url).netloc, "license": None,
