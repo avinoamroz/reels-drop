@@ -1,0 +1,594 @@
+{
+ "id": "history_tel_aviv",
+ "account": "noamroz__",
+ "template": "city_story",
+ "hook": "In *1909,* this was|Tel Aviv.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -25,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/history_tel_aviv_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.0,
+  "gap": 0.16,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "In nineteen oh nine, this was Tel Aviv.",
+   "he": "ב-1909, ככה נראתה תל אביב."
+  },
+  {
+   "say": "Sixty-six plots of sand, drawn by lottery. With seashells.",
+   "he": "66 מגרשים בחול, בהגרלה עם צדפים."
+  },
+  {
+   "say": "But the story starts next door, in Jaffa. A port almost four thousand years old.",
+   "he": "אבל הסיפור מתחיל ביפו, נמל בן כמעט 4,000 שנה."
+  },
+  {
+   "say": "The pharaohs held it. The Crusaders took it. So did Napoleon.",
+   "he": "הפרעונים שלטו בה, הצלבנים כבשו אותה, וגם נפוליאון."
+  },
+  {
+   "say": "Then Jewish families from Jaffa bought the dunes next door.",
+   "he": "ואז משפחות יהודיות מיפו קנו את החולות ליד."
+  },
+  {
+   "say": "Eight years later, the Ottomans expelled them all.",
+   "he": "שמונה שנים אחר כך, העות'מאנים גירשו את כולם."
+  },
+  {
+   "say": "They came back. Now watch the numbers.",
+   "he": "הם חזרו. עכשיו תסתכלו על המספרים."
+  },
+  {
+   "say": "Nineteen twenty-five: thirty-four thousand people.",
+   "he": "1925: שלושים וארבעה אלף איש."
+  },
+  {
+   "say": "Nineteen thirty-six: over a hundred and twenty thousand.",
+   "he": "1936: יותר ממאה ועשרים אלף."
+  },
+  {
+   "say": "They built it white. Four thousand modern buildings, now a World Heritage site.",
+   "he": "בנו אותה לבנה: 4,000 מבנים, אתר מורשת עולמית."
+  },
+  {
+   "say": "May nineteen forty-eight. In this hall, Ben Gurion declares the State of Israel.",
+   "he": "מאי 1948. באולם הזה בן גוריון מכריז על המדינה."
+  },
+  {
+   "say": "Jaffa surrenders that same week. Most of its Arab residents were gone. About four thousand stayed.",
+   "he": "יפו נכנעת באותו שבוע.|רוב התושבים הערבים כבר לא שם. כ-4,000 נשארו."
+  },
+  {
+   "say": "In nineteen fifty, the two cities became one.",
+   "he": "ב-1950 שתי הערים הפכו לאחת."
+  },
+  {
+   "say": "Today, almost half a million people live here.",
+   "he": "היום גרים כאן כמעט חצי מיליון איש."
+  },
+  {
+   "say": "Want the city three thousand years older? Comment Jerusalem.",
+   "he": "רוצים את העיר שמבוגרת ממנה ב-3,000 שנה?"
+  },
+  {
+   "say": "Hard to believe, but",
+   "he": "קשה להאמין, אבל"
+  }
+ ],
+ "subs_replace": {
+  "nineteen oh nine": "1909",
+  "Sixty-six": "66",
+  "four thousand": "4,000",
+  "Four thousand": "4,000",
+  "Nineteen twenty-five": "1925",
+  "thirty-four thousand": "34,000",
+  "Nineteen thirty-six": "1936",
+  "a hundred and twenty thousand": "120,000",
+  "a hundred and": "120,000",
+  "twenty thousand": "people",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty": "1950",
+  "three thousand": "3,000"
+ },
+ "data": {
+  "city": "templates/data/city_tlv",
+  "origin": [
+   34.7695,
+   32.064
+  ],
+  "hook_y": 640,
+  "polys": {
+   "plots": [
+    [
+     34.7682,
+     32.0625
+    ],
+    [
+     34.7703,
+     32.0625
+    ],
+    [
+     34.771,
+     32.0655
+    ],
+    [
+     34.7688,
+     32.0655
+    ]
+   ]
+  },
+  "scenes": [
+   {
+    "at": 0,
+    "photo": "photos/bz_jaffa.jpg",
+    "credit": "Plot lottery, 1909. A. Soskin, public domain",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.5,
+     0.6,
+     1.18
+    ],
+    "dim": 0.05
+   },
+   {
+    "at": "L1",
+    "map": [
+     [
+      34.7695,
+      32.064,
+      2600
+     ],
+     [
+      34.7695,
+      32.064,
+      900
+     ]
+    ],
+    "shapes": [
+     {
+      "ref": "plots",
+      "at": "L1",
+      "color": "#FFD23F",
+      "fill": 0.45,
+      "label": "66 plots",
+      "label_at": [
+       34.7696,
+       32.0668
+      ]
+     }
+    ]
+   },
+   {
+    "at": "L2",
+    "map": [
+     [
+      34.7655,
+      32.062,
+      1500
+     ],
+     [
+      34.753,
+      32.0545,
+      1300
+     ]
+    ],
+    "pins": [
+     {
+      "lon": 34.752,
+      "lat": 32.054,
+      "label": "Jaffa port",
+      "at": "L2:Jaffa"
+     }
+    ]
+   },
+   {
+    "at": "L3",
+    "photo": "photos/bz_jaffa.jpg",
+    "credit": "MISSING",
+    "kb": [
+     0.35,
+     0.5,
+     1.0,
+     0.6,
+     0.5,
+     1.12
+    ],
+    "gray": false
+   },
+   {
+    "at": "L4",
+    "map": [
+     [
+      34.76,
+      32.0585,
+      2300
+     ],
+     [
+      34.764,
+      32.061,
+      2100
+     ]
+    ],
+    "shapes": [
+     {
+      "ref": "plots",
+      "at": "L4:bought",
+      "color": "#FFD23F",
+      "fill": 0.5,
+      "label": "The dunes",
+      "label_at": [
+       34.7695,
+       32.069
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": 34.752,
+      "lat": 32.054,
+      "label": "Jaffa"
+     }
+    ]
+   },
+   {
+    "at": "L5",
+    "map": [
+     [
+      34.769,
+      32.065,
+      1500
+     ],
+     [
+      34.769,
+      32.065,
+      1300
+     ]
+    ],
+    "light": [
+     420,
+     0
+    ]
+   },
+   {
+    "at": "L6",
+    "map": [
+     [
+      34.769,
+      32.066,
+      1300
+     ],
+     [
+      34.772,
+      32.069,
+      2400
+     ]
+    ],
+    "light": [
+     0,
+     420
+    ]
+   },
+   {
+    "at": "L7",
+    "map": [
+     [
+      34.772,
+      32.069,
+      2400
+     ],
+     [
+      34.774,
+      32.074,
+      3400
+     ]
+    ],
+    "light": [
+     420,
+     1300
+    ]
+   },
+   {
+    "at": "L8",
+    "map": [
+     [
+      34.774,
+      32.074,
+      3400
+     ],
+     [
+      34.778,
+      32.08,
+      4600
+     ]
+    ],
+    "light": [
+     1300,
+     2700
+    ]
+   },
+   {
+    "at": "L9",
+    "photo": "photos/bz_jaffa.jpg",
+    "credit": "MISSING",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "at": "L10",
+    "photo": "photos/bz_jaffa.jpg",
+    "credit": "MISSING",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.42,
+     1.15
+    ]
+   },
+   {
+    "at": "L11",
+    "photo": "photos/bc_fd_tlvair.jpg",
+    "credit": "ywpark2003 Prof. Yong Woo Park, CC BY 4.0, Wikimedia Commons",
+    "kb": [
+     0.4,
+     0.5,
+     1.1,
+     0.6,
+     0.5,
+     1.0
+    ]
+   },
+   {
+    "at": "L12",
+    "map": [
+     [
+      34.762,
+      32.059,
+      3000
+     ],
+     [
+      34.77,
+      32.068,
+      4200
+     ]
+    ],
+    "light": [
+     2700,
+     4200
+    ],
+    "pins": [
+     {
+      "lon": 34.752,
+      "lat": 32.054,
+      "label": "Jaffa"
+     },
+     {
+      "lon": 34.776,
+      "lat": 32.08,
+      "label": "Tel Aviv"
+     }
+    ]
+   },
+   {
+    "at": "L13",
+    "photo": "photos/cs_tlv2.jpg",
+    "credit": "מקף־עברי, CC BY-SA 4.0, Wikimedia Commons",
+    "kb": [
+     0.55,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "at": "L14",
+    "photo": "photos/bm_jlm2.jpg",
+    "credit": "Berthold Werner, Public domain, Wikimedia Commons",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.25
+   },
+   {
+    "at": "L15",
+    "photo": "photos/bz_jaffa.jpg",
+    "credit": "Plot lottery, 1909. A. Soskin, public domain",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.5,
+     0.55,
+     1.0
+    ],
+    "dim": 0.05
+   }
+  ],
+  "dial": [
+   {
+    "at": "L1",
+    "year": 1909,
+    "text": "Tel Aviv, day one"
+   },
+   {
+    "at": "L2",
+    "year": "c. 1800 BCE",
+    "text": "Jaffa, the old port"
+   },
+   {
+    "at": "L3:The",
+    "year": "1200s BCE",
+    "text": "Ramses II builds a gate"
+   },
+   {
+    "at": "L3:Crusaders",
+    "year": 1099,
+    "text": "Crusaders"
+   },
+   {
+    "at": "L3:So",
+    "year": 1799,
+    "text": "Napoleon"
+   },
+   {
+    "at": "L4",
+    "year": 1909,
+    "text": "Outside Jaffa"
+   },
+   {
+    "at": "L5",
+    "year": 1917,
+    "text": "Expelled",
+    "from": 1909
+   },
+   {
+    "at": "L6",
+    "year": 1918,
+    "text": "They return",
+    "from": 1917
+   },
+   {
+    "at": "L7",
+    "year": 1925,
+    "from": 1918
+   },
+   {
+    "at": "L8",
+    "year": 1936,
+    "from": 1925
+   },
+   {
+    "at": "L9",
+    "year": "The White City",
+    "text": "UNESCO, since 2003"
+   },
+   {
+    "at": "L10",
+    "year": "14 May 1948",
+    "text": "Independence Hall, Tel Aviv"
+   },
+   {
+    "at": "L11",
+    "year": "13 May 1948",
+    "text": "Jaffa surrenders"
+   },
+   {
+    "at": "L12",
+    "year": 1950,
+    "text": "Tel Aviv-Yafo"
+   },
+   {
+    "at": "L13",
+    "year": "Today",
+    "until": "L14-0.05"
+   }
+  ],
+  "count": [
+   {
+    "at": "L7:thirty",
+    "until": "L8",
+    "from": 0,
+    "value": 34000,
+    "sub": "people"
+   },
+   {
+    "at": "L8:over",
+    "until": "L9",
+    "from": 34000,
+    "value": 120000,
+    "suffix": "+",
+    "sub": "people"
+   },
+   {
+    "at": "L11:About",
+    "until": "L12",
+    "from": 0,
+    "value": 4000,
+    "prefix": "~",
+    "sub": "Arab residents stayed"
+   },
+   {
+    "at": "L13:almost",
+    "until": "L14",
+    "from": 120000,
+    "value": 494900,
+    "sub": "residents, 2024"
+   }
+  ],
+  "cta": {
+   "at": "L14:Comment",
+   "word": "JERUSALEM",
+   "sub": "and I'll send you its history",
+   "until": "L15"
+  }
+ },
+ "sources": [
+  {
+   "at": "L1",
+   "until": "L2",
+   "label": "Today's map: OSM. Lottery: Tel Aviv Municipality",
+   "year": "2026"
+  },
+  {
+   "at": "L2",
+   "until": "L3",
+   "label": "Today's map: OSM. Dating: UCLA / Mainz dig",
+   "year": "2012"
+  },
+  {
+   "at": "L4",
+   "until": "L5",
+   "label": "Today's map: OSM. Tel Aviv Municipality",
+   "year": "2026"
+  },
+  {
+   "at": "L5",
+   "until": "L9",
+   "label": "Today's map: OSM. Growth area illustrative",
+   "year": "2026"
+  },
+  {
+   "at": "L12",
+   "until": "L13",
+   "label": "Today's map: OSM. Tel Aviv Municipality",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/tj_lot.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "What city is this?",
+  "line2": "1909",
+  "sub": "A HISTORY IN 50 SECONDS",
+  "credit": "Plot lottery, 1909. A. Soskin, public domain"
+ },
+ "caption_en": "Comment JERUSALEM for the history of Jerusalem\n\n66 families, 66 plots of sand, one lottery with seashells. That was Tel Aviv on 11 April 1909.\n\nThe short version:\n1. Jaffa came first: a port settled around 1800 BCE. Ramses II built a gate there, the Crusaders took it in 1099, Napoleon in 1799.\n2. 1909: Jewish families from Jaffa found a new neighborhood on the dunes.\n3. 1917: the Ottomans expel the Jews of Tel Aviv and Jaffa. They return after the British arrive.\n4. 1925: 34,000 people. 1936: over 120,000.\n5. The White City: about 4,000 modern buildings, on UNESCO's list since 2003.\n6. May 1948: Jaffa surrenders on the 13th, Israel declares independence on the 14th. Most of Jaffa's Arab residents had fled or been driven out in the fighting. About 4,000 stayed.\n7. 1950: the two cities become Tel Aviv-Yafo. Today: 494,900 residents (2024).\n\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "66 משפחות, 66 מגרשים בחול והגרלה אחת עם צדפים. ככה התחילה תל אביב, ב-11 באפריל 1909.\n\nרוצים את ההיסטוריה של ירושלים? כתבו JERUSALEM בתגובות ואשלח לכם.\n\nSources: Tel Aviv-Yafo Municipality, UNESCO, UCLA and Mainz (Jaffa dig)\nPhotos: Plot lottery, 1909. A. Soskin, public domain; MISSING; ywpark2003 Prof. Yong Woo Park, CC BY 4.0; מקף־עברי, CC BY-SA 4.0; Berthold Werner, Public domain\n\n#TelAviv #Jaffa #Israel #History"
+}

@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: photos
+  group: photos-${{ github.ref }}   # per branch: one queue for all branches cancelled waiting runs
   cancel-in-progress: false
 jobs:
   photos:
