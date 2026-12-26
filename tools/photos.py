@@ -32,7 +32,22 @@ def commons_title(url):
     return None
 
 
+def cached_info(title):
+    """photos/*_meta.json (already looked up): no API call, standard-size thumbnail"""
+    import glob
+    for f in glob.glob("photos/*_meta.json"):
+        for m in json.load(open(f, encoding="utf-8")).values():
+            if "File:" + m["file"].replace("_", " ") == title.replace("_", " "):
+                a = strip(m.get("Artist"))[:80]
+                return m["url"], {"source": "Wikimedia Commons", "title": title, "license": m.get("LicenseShortName"), "author": a,
+                                  "date": m.get("DateTimeOriginal"), "credit_line": f"{a}, {m.get('LicenseShortName')}, Wikimedia Commons"}
+    return None
+
+
 def commons_info(title):
+    c = cached_info(title)
+    if c:
+        return c
     r = requests.get(API, params={"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
                                   "iiprop": "url|extmetadata|size", "iiurlwidth": MAX}, headers=UA, timeout=60)
     r.raise_for_status()
@@ -75,7 +90,7 @@ def get(url):
         try:
             r = requests.get(url, headers=UA, timeout=120)
             if r.status_code == 429 or r.status_code >= 500:
-                time.sleep(5 * (i + 1)); continue
+                time.sleep(max(12 * (i + 1), min(60, int(r.headers.get('retry-after') or 0)))); continue
             r.raise_for_status()
             return r
         except requests.RequestException:
@@ -87,6 +102,8 @@ def get(url):
 def main():
     os.makedirs("photos", exist_ok=True)
     lines = [l.split(None, 1) for l in open("photos/list.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
+    only = os.environ.get("ONLY")
+    lines = [l for l in lines if not only or l[0].startswith(only)]
     for parts in lines:
         if len(parts) != 2:
             continue
@@ -131,7 +148,7 @@ def main():
             meta.update({"ok": False, "error": f"{type(e).__name__}: {e}"[:500]})
             print(f"FAILED {name}: {meta['error']}")
         json.dump(meta, open(js, "w"), indent=1, ensure_ascii=False)
-        time.sleep(1)
+        time.sleep(4)
 
 
 if __name__ == "__main__":

@@ -26,6 +26,7 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -q --retries 5 pillow requests cairosvg
       - name: Download and resize
+        env: {ONLY: "${{ startsWith(github.ref_name, 'claude/project-thread-pl6ha9') && 'pm15_' || '' }}"}
         run: |
           mkdir -p photos; touch photos/list.txt
           python tools/photos.py
