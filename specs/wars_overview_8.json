@@ -1,0 +1,939 @@
+{
+ "id": "wars_overview_8",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "Israel's *8* big wars.|One map.",
+ "lines": [
+  {
+   "say": "Israel's eight big wars. One map.",
+   "sub_he": "שמונה המלחמות הגדולות של ישראל|על מפה אחת"
+  },
+  {
+   "say": "Nineteen forty-eight. Israel is one day old. Five Arab armies invade.",
+   "sub_he": "1948. ישראל בת יום|חמישה צבאות ערב פולשים"
+  },
+  {
+   "say": "Nineteen fifty-six. Egypt blocks Israel's ships. Israel, Britain and France attack.",
+   "sub_he": "1956. מצרים חוסמת את הספנות לישראל|ישראל, בריטניה וצרפת תוקפות"
+  },
+  {
+   "say": "Nineteen sixty-seven. Egypt blocks the sea again. Israel strikes first. Six days later, the map has more than tripled.",
+   "sub_he": "1967. מצרים שוב חוסמת את הים|ישראל תוקפת ראשונה|אחרי שישה ימים השטח גדל פי שלושה ויותר"
+  },
+  {
+   "say": "Then the war people forget: Attrition. Years of fire along the Suez Canal.",
+   "sub_he": "המלחמה שכולם שוכחים: ההתשה|שנים של אש לאורך תעלת סואץ"
+  },
+  {
+   "say": "Nineteen seventy-three. Yom Kippur, the holiest day. Egypt and Syria attack together.",
+   "sub_he": "1973. יום כיפור, היום הקדוש ביותר|מצרים וסוריה תוקפות יחד"
+  },
+  {
+   "say": "Now the twist. Six years later, Egypt signs peace. And it still holds.",
+   "sub_he": "ועכשיו הטוויסט|שש שנים אחרי, מצרים חותמת על שלום|והוא מחזיק עד היום"
+  },
+  {
+   "say": "Nineteen eighty-two. Lebanon. Israel goes in to push out the PLO, and stays eighteen years.",
+   "sub_he": "1982. לבנון|ישראל נכנסת כדי לסלק את אש\"ף|ונשארת 18 שנה"
+  },
+  {
+   "say": "Two thousand six. Lebanon again. Hezbollah crosses the border. Thirty-four days.",
+   "sub_he": "2006. שוב לבנון|חיזבאללה חוצה את הגבול. 34 ימים"
+  },
+  {
+   "say": "Twenty twenty-three. HAMAS attacks on October seventh. The war spreads to Lebanon, Yemen and Iran.",
+   "sub_he": "2023. חמאס תוקף ב-7 באוקטובר|המלחמה מתפשטת ללבנון, תימן ואיראן"
+  },
+  {
+   "say": "Eight wars. Well over a hundred thousand dead, on all sides.",
+   "sub_he": "שמונה מלחמות|הרבה יותר ממאה אלף הרוגים, מכל הצדדים"
+  },
+  {
+   "say": "How did it start? Comment nineteen forty-eight.",
+   "sub_he": "איך זה התחיל?",
+   "screen": "Comment *1948*",
+   "screen_he": "כתבו 1948 ואשלח לכם את הסרטון",
+   "at": "L11:comment",
+   "until": "L11e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      31.3,
+      30.1
+     ],
+     [
+      33.0,
+      30.8
+     ],
+     [
+      34.4,
+      31.3
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      36.4,
+      31.9
+     ],
+     [
+      35.9,
+      31.9
+     ],
+     [
+      35.35,
+      31.85
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      36.3,
+      33.4
+     ],
+     [
+      36.0,
+      33.0
+     ],
+     [
+      35.65,
+      32.75
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      35.45,
+      33.75
+     ],
+     [
+      35.4,
+      33.4
+     ],
+     [
+      35.35,
+      33.05
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      39.5,
+      33.2
+     ],
+     [
+      37.5,
+      32.7
+     ],
+     [
+      35.7,
+      32.4
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      50.0,
+      35.2
+     ],
+     [
+      43.0,
+      34.2
+     ],
+     [
+      36.2,
+      32.3
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      42.5,
+      20.0
+     ],
+     [
+      39.0,
+      25.5
+     ],
+     [
+      35.6,
+      30.0
+     ]
+    ],
+    "col": "#FF7A66"
+   }
+  ],
+  "cam0": [
+   35.0,
+   31.6,
+   98
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 1948
+   },
+   {
+    "at": "L2",
+    "year": 1956
+   },
+   {
+    "at": "L3",
+    "year": 1967
+   },
+   {
+    "at": "L4:attrition",
+    "year": 1969
+   },
+   {
+    "at": "L5",
+    "year": 1973
+   },
+   {
+    "at": "L6:six",
+    "year": 1979
+   },
+   {
+    "at": "L7",
+    "year": 1982
+   },
+   {
+    "at": "L8",
+    "year": 2006
+   },
+   {
+    "at": "L9",
+    "year": 2023
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1+0.1",
+    "fly": "L0e-0.1",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.7,
+     32.0,
+     81
+    ],
+    "title": "INDEPENDENCE",
+    "he": "מלחמת העצמאות",
+    "toll": [
+     [
+      "ISRAEL",
+      "6,373"
+     ],
+     [
+      "ARAB SIDE",
+      "7,000 to 20,000"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "tag": "WAR 1 OF 8",
+    "icon_hold": 0.6,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.3,
+        30.1
+       ],
+       [
+        33.0,
+        30.8
+       ],
+       [
+        34.4,
+        31.3
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:five"
+     },
+     {
+      "pts": [
+       [
+        36.4,
+        31.9
+       ],
+       [
+        35.9,
+        31.9
+       ],
+       [
+        35.35,
+        31.85
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:five"
+     },
+     {
+      "pts": [
+       [
+        36.3,
+        33.4
+       ],
+       [
+        36.0,
+        33.0
+       ],
+       [
+        35.65,
+        32.75
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:five"
+     },
+     {
+      "pts": [
+       [
+        35.45,
+        33.75
+       ],
+       [
+        35.4,
+        33.4
+       ],
+       [
+        35.35,
+        33.05
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:five"
+     },
+     {
+      "pts": [
+       [
+        39.5,
+        33.2
+       ],
+       [
+        37.5,
+        32.7
+       ],
+       [
+        35.7,
+        32.4
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:five"
+     }
+    ],
+    "photo": [
+     {
+      "src": "photos/n8_dec_bg.jpg",
+      "at": "L1:israel",
+      "until": "L1:five",
+      "credit": "Tel Aviv, 14 May 1948"
+     }
+    ],
+    "title_size": 100
+   },
+   {
+    "at": "L2+0.1",
+    "fly": "L1e-0.1",
+    "nopath": true,
+    "lon": 33.9,
+    "lat": 30.3,
+    "cam": [
+     33.6,
+     30.4,
+     95
+    ],
+    "title": "SINAI WAR",
+    "he": "מבצע קדש",
+    "toll": [
+     [
+      "ISRAEL",
+      "About 200"
+     ],
+     [
+      "EGYPT",
+      "1,000 to 3,000"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "tag": "WAR 2 OF 8",
+    "icon_hold": 0.6,
+    "branches": [
+     {
+      "pts": [
+       [
+        34.4,
+        30.9
+       ],
+       [
+        33.8,
+        30.5
+       ],
+       [
+        32.9,
+        30.1
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L2:israel"
+     },
+     {
+      "pts": [
+       [
+        31.2,
+        32.7
+       ],
+       [
+        31.8,
+        32.0
+       ],
+       [
+        32.3,
+        31.3
+       ]
+      ],
+      "col": "#F2C14E",
+      "at": "L2:britain"
+     }
+    ]
+   },
+   {
+    "at": "L3+0.1",
+    "fly": "L2e-0.1",
+    "nopath": true,
+    "lon": 34.4,
+    "lat": 30.2,
+    "cam": [
+     34.5,
+     30.9,
+     93
+    ],
+    "title": "SIX DAY WAR",
+    "he": "ששת הימים",
+    "toll": [
+     [
+      "ISRAEL",
+      "776 to 983"
+     ],
+     [
+      "ARAB SIDE",
+      "11,500 to 18,300"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "tag": "WAR 3 OF 8",
+    "icon_hold": 0.6,
+    "photo": [
+     {
+      "src": "photos/hic_67.jpg",
+      "at": "L3:israel",
+      "until": "L3:six",
+      "credit": "Western Wall, Jerusalem, June 1967"
+     }
+    ]
+   },
+   {
+    "at": "L4:attrition",
+    "fly": "L3e-0.1",
+    "nopath": true,
+    "lon": 32.35,
+    "lat": 30.4,
+    "cam": [
+     32.6,
+     30.4,
+     146
+    ],
+    "title": "ATTRITION",
+    "he": "מלחמת ההתשה",
+    "toll": [
+     [
+      "ISRAEL",
+      "921 to 1,424"
+     ],
+     [
+      "EGYPT",
+      "2,900 to 10,000"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "tag": "WAR 4 OF 8",
+    "icon_hold": 0.6,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.7,
+        30.55
+       ],
+       [
+        32.15,
+        30.5
+       ],
+       [
+        32.55,
+        30.45
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:years"
+     },
+     {
+      "pts": [
+       [
+        33.1,
+        30.2
+       ],
+       [
+        32.7,
+        30.15
+       ],
+       [
+        32.2,
+        30.1
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L4:fire"
+     }
+    ]
+   },
+   {
+    "at": "L5+0.1",
+    "fly": "L4e-0.1",
+    "nopath": true,
+    "lon": 34.0,
+    "lat": 31.3,
+    "cam": [
+     34.4,
+     31.5,
+     85
+    ],
+    "title": "YOM KIPPUR WAR",
+    "he": "מלחמת יום הכיפורים",
+    "toll": [
+     [
+      "ISRAEL",
+      "2,500 to 2,800"
+     ],
+     [
+      "ARAB SIDE",
+      "8,000 to 18,500"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "tag": "WAR 5 OF 8",
+    "icon_hold": 0.6,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.6,
+        30.5
+       ],
+       [
+        32.3,
+        30.4
+       ],
+       [
+        33.1,
+        30.3
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:egypt"
+     },
+     {
+      "pts": [
+       [
+        36.4,
+        33.3
+       ],
+       [
+        36.1,
+        33.1
+       ],
+       [
+        35.75,
+        32.95
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:syria"
+     }
+    ]
+   },
+   {
+    "at": "L6:six",
+    "fly": "L5e-0.1",
+    "nopath": true,
+    "lon": 31.24,
+    "lat": 30.04,
+    "cam": [
+     33.4,
+     30.8,
+     88
+    ],
+    "title": "PEACE",
+    "he": "שלום עם מצרים",
+    "cap": "Israel returns all of Sinai",
+    "cap_he": "ישראל מחזירה את כל סיני",
+    "ref": "Peace treaty, 26 March 1979",
+    "icon_hold": 0.6,
+    "photo": [
+     {
+      "src": "photos/pt_egypt_sign.jpg",
+      "at": "L6:six",
+      "until": "L6:and",
+      "credit": "Sadat, Carter and Begin, 26 March 1979",
+      "fy": 0.45
+     }
+    ]
+   },
+   {
+    "at": "L7+0.1",
+    "fly": "L6e-0.1",
+    "nopath": true,
+    "lon": 35.5,
+    "lat": 33.6,
+    "cam": [
+     35.5,
+     33.0,
+     146
+    ],
+    "title": "LEBANON WAR",
+    "he": "מלחמת לבנון הראשונה",
+    "toll": [
+     [
+      "ISRAEL",
+      "About 650"
+     ],
+     [
+      "LEBANON",
+      "17,000 to 19,000"
+     ]
+    ],
+    "ref": "PLO: Palestine Liberation Organization",
+    "tag": "WAR 6 OF 8",
+    "icon_hold": 0.6,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.25,
+        33.0
+       ],
+       [
+        35.35,
+        33.4
+       ],
+       [
+        35.5,
+        33.8
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L7:israel"
+     }
+    ]
+   },
+   {
+    "at": "L8+0.1",
+    "fly": "L7e-0.1",
+    "nopath": true,
+    "lon": 35.4,
+    "lat": 33.2,
+    "cam": [
+     35.5,
+     33.0,
+     171
+    ],
+    "title": "LEBANON AGAIN",
+    "he": "מלחמת לבנון השנייה",
+    "toll": [
+     [
+      "ISRAEL",
+      "165"
+     ],
+     [
+      "LEBANON",
+      "1,035 to 1,191"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "tag": "WAR 7 OF 8",
+    "icon_hold": 0.6,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.35,
+        33.45
+       ],
+       [
+        35.3,
+        33.2
+       ],
+       [
+        35.28,
+        32.95
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L8:hezbollah"
+     }
+    ],
+    "photo": [
+     {
+      "src": "photos/ia_hezb_weapons.jpg",
+      "at": "L8:hezbollah+0.5",
+      "until": "L8:thirty",
+      "credit": "Hezbollah anti-tank missile. Photo: IDF"
+     }
+    ]
+   },
+   {
+    "at": "L9+0.1",
+    "fly": "L8e-0.1",
+    "nopath": true,
+    "lon": 34.45,
+    "lat": 31.45,
+    "cam": [
+     34.9,
+     31.6,
+     159
+    ],
+    "title": "OCTOBER 7 WAR",
+    "he": "מלחמת 7 באוקטובר",
+    "toll": [
+     [
+      "ISRAEL",
+      "2,347"
+     ],
+     [
+      "GAZA",
+      "About 75,000"
+     ]
+    ],
+    "ref": "Gaza: Health Ministry (HAMAS-run), Dec 2026",
+    "tag": "WAR 8 OF 8",
+    "icon_hold": 0.6,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        34.35,
+        31.38
+       ],
+       [
+        34.5,
+        31.42
+       ],
+       [
+        34.68,
+        31.46
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L9:attacks-0.4"
+     }
+    ],
+    "photo": [
+     {
+      "src": "photos/ec3_kfaraza1.jpg",
+      "at": "L9:attacks-0.5",
+      "until": "L9:the",
+      "credit": "Kfar Aza, a home attacked on 7 October"
+     }
+    ],
+    "until": "L9:spreads+0.3"
+   },
+   {
+    "at": "L10+0.1",
+    "fly": "L9:spreads",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     42.5,
+     27.0,
+     27
+    ],
+    "silent": false,
+    "title": "8 WARS",
+    "he": "שמונה מלחמות",
+    "cap": "Well over 100,000 dead, on all sides",
+    "cap_he": "הרבה יותר מ-100,000 הרוגים, מכל הצדדים",
+    "ref": "Sum of the low estimates, 1948 to 2026",
+    "icon_hold": 0.6,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.6,
+        34.0
+       ],
+       [
+        35.4,
+        33.4
+       ],
+       [
+        35.2,
+        32.6
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L9:lebanon"
+     },
+     {
+      "pts": [
+       [
+        44.2,
+        15.4
+       ],
+       [
+        40.5,
+        21.0
+       ],
+       [
+        35.3,
+        30.0
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L9:yemen"
+     },
+     {
+      "pts": [
+       [
+        51.4,
+        35.7
+       ],
+       [
+        44.0,
+        34.5
+       ],
+       [
+        35.6,
+        32.2
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L9:iran"
+     }
+    ]
+   }
+  ],
+  "fills": [
+   {
+    "at": "L3:map",
+    "until": "L6:and+0.3",
+    "region": "sinai",
+    "col": "#7FC4FF",
+    "a": 0.42
+   },
+   {
+    "at": "L3:map",
+    "until": "L4",
+    "region": "golan",
+    "col": "#7FC4FF",
+    "a": 0.42
+   },
+   {
+    "at": "L3:map",
+    "until": "L4",
+    "region": "terr",
+    "col": "#7FC4FF",
+    "a": 0.3
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11-0.1",
+    "cam": [
+     35.0,
+     31.6,
+     98
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "eight big wars": "8 big wars",
+  "Six days later": "6 days later",
+  "Six years later": "6 years later",
+  "eighteen years": "18 years",
+  "Thirty-four days": "34 days",
+  "October seventh": "October 7th",
+  "Eight wars": "8 wars",
+  "a hundred thousand": "100,000",
+  "Five Arab": "5 Arab"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 14.0,
+  "text": "*8* wars.|One map.",
+  "label": "Israel since 1948"
+ },
+ "caption_en": "Israel's 8 big wars, on one map 👇\n\nComment 1948 for the 1948 war, and I'll send it to you 🤍\n\nKilled in each war (estimates differ, so I give the range):\n1948, Independence: Israel 6,373. Arab side about 7,000 to 20,000.\n1956, Sinai: Israel about 200. Egypt 1,000 to 3,000.\n1967, Six Day War: Israel 776 to 983. Arab side 11,500 to 18,300.\n1967 to 1970, Attrition: Israel 921 to 1,424. Egypt 2,900 to 10,000.\n1973, Yom Kippur: Israel 2,500 to 2,800. Arab side 8,000 to 18,500.\n1982, Lebanon: Israel about 650 (to 1985). Lebanon 17,000 to 19,000 (Lebanese figures).\n2006, Lebanon: Israel 165. Lebanon 1,035 to 1,191.\n2023 to today: Israel 2,347. Gaza about 75,000 (Gaza Health Ministry, HAMAS-run, no split between fighters and civilians). Thousands more in Lebanon and Iran.\n\nAnd the part I love: Egypt, the enemy in five of them, signed peace in 1979. It still holds.",
+ "caption_he": "שמונה המלחמות הגדולות של ישראל, על מפה אחת. כתבו 1948 בתגובות ואשלח לכם את הסרטון על מלחמת העצמאות. מצרים נלחמה בנו בחמש מהן, וחתמה על שלום ב-1979. הוא מחזיק עד היום.",
+ "caption_sources": "Sources: Jewish Virtual Library, Wikipedia (each war), Al Jazeera 26 Dec 2026, World Israel News Oct 2026. Photos: GPO, Bamahane (CC BY-SA 3.0), IDF (CC BY 2.0), Oren Rozen (CC BY-SA 4.0), Assaf Kutin (cover, CC BY-SA 4.0). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#IsraelHistory",
+  "#MiddleEast"
+ ]
+}

@@ -1,0 +1,616 @@
+{
+ "id": "war_1948",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "*1* day old.|*5* armies invade.",
+ "lines": [
+  {
+   "say": "One day old. Five armies invade.",
+   "sub_he": "בת יום אחד|חמישה צבאות פולשים"
+  },
+  {
+   "say": "But this war starts six months earlier, with a vote.",
+   "sub_he": "אבל המלחמה מתחילה חצי שנה קודם|בהצבעה"
+  },
+  {
+   "say": "The U.N. offers two states: one Jewish, one Arab. Jewish leaders say yes. Arab leaders say no.",
+   "sub_he": "האו\"ם מציע שתי מדינות: יהודית וערבית|ההנהגה היהודית אומרת כן|ההנהגה הערבית אומרת לא"
+  },
+  {
+   "say": "The fighting starts the next day.",
+   "sub_he": "הקרבות מתחילים למחרת"
+  },
+  {
+   "say": "May fourteenth: Ben-Gurion declares the State of Israel. By morning, Egyptian planes bomb Tel Aviv.",
+   "sub_he": "14 במאי: בן גוריון מכריז על מדינת ישראל|עד הבוקר, מטוסים מצריים מפציצים את תל אביב"
+  },
+  {
+   "say": "Egypt, Transjordan, Syria, Lebanon, Iraq. Against about six hundred and fifty thousand Jews.",
+   "sub_he": "מצרים, עבר הירדן, סוריה, לבנון, עיראק|מול כ-650,000 יהודים"
+  },
+  {
+   "say": "Jerusalem is cut off. A hundred thousand Jews, on rationed food and water.",
+   "sub_he": "ירושלים נצורה|100,000 יהודים, עם מזון ומים בקיצוב"
+  },
+  {
+   "say": "So they build a secret road through the hills, at night.",
+   "sub_he": "אז סוללים דרך סודית בהרים, בלילות"
+  },
+  {
+   "say": "And then, the war turns. March nineteen forty-nine: Israel reaches the Red Sea. With no flag. So they draw one, in ink.",
+   "sub_he": "ואז המלחמה מתהפכת|מרץ 1949: ישראל מגיעה לים סוף|אין דגל. אז מציירים אחד, בדיו"
+  },
+  {
+   "say": "The price? Over six thousand Israelis, almost one in a hundred.",
+   "sub_he": "המחיר? יותר מ-6,000 ישראלים|כמעט אחד מכל מאה"
+  },
+  {
+   "say": "Thousands more on the Arab side. And about seven hundred thousand Palestinians become refugees.",
+   "sub_he": "עוד אלפים בצד הערבי|וכ-700,000 פלסטינים הופכים לפליטים"
+  },
+  {
+   "say": "Four neighbors sign an armistice. Not one signs peace.",
+   "sub_he": "ארבע שכנות חותמות על שביתת נשק|אף אחת לא חותמת על שלום"
+  },
+  {
+   "say": "Seven years later, war again. Comment nineteen fifty-six.",
+   "sub_he": "שבע שנים אחרי, שוב מלחמה",
+   "screen": "Comment *1956*",
+   "screen_he": "כתבו 1956 ואשלח לכם את הסרטון",
+   "at": "L12:comment",
+   "until": "L12e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      31.3,
+      30.1
+     ],
+     [
+      33.0,
+      30.8
+     ],
+     [
+      34.4,
+      31.3
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      36.4,
+      31.9
+     ],
+     [
+      35.9,
+      31.9
+     ],
+     [
+      35.35,
+      31.85
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      36.3,
+      33.4
+     ],
+     [
+      36.0,
+      33.0
+     ],
+     [
+      35.65,
+      32.75
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      35.45,
+      33.75
+     ],
+     [
+      35.4,
+      33.4
+     ],
+     [
+      35.35,
+      33.05
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      39.5,
+      33.2
+     ],
+     [
+      37.5,
+      32.7
+     ],
+     [
+      35.7,
+      32.4
+     ]
+    ],
+    "col": "#FF7A66"
+   }
+  ],
+  "cam0": [
+   35.6,
+   31.8,
+   88
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1:six",
+    "year": 1947
+   },
+   {
+    "at": "L4",
+    "year": 1948
+   },
+   {
+    "at": "L8:march",
+    "year": 1949
+   },
+   {
+    "at": "L12",
+    "year": 1956
+   }
+  ],
+  "years_until": "L12:comment",
+  "stops": [
+   {
+    "at": "L1:vote-0.2",
+    "fly": "L0e",
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.0,
+     31.65,
+     102
+    ],
+    "title": "A VOTE",
+    "he": "הצבעה באו\"ם",
+    "cap": "29 November 1947",
+    "cap_he": "29 בנובמבר 1947",
+    "ref": "UN Resolution 181",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "icon": "🗳"
+   },
+   {
+    "at": "L2:two",
+    "fly": "L2-0.1",
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.0,
+     31.65,
+     117
+    ],
+    "title": "2 STATES",
+    "he": "שתי מדינות",
+    "cap": "33 yes, 13 no, 10 abstain",
+    "cap_he": "33 בעד, 13 נגד, 10 נמנעים",
+    "ref": "UN Resolution 181, 1947",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/ic_unscop.jpg",
+      "at": "L2:jewish+0.75",
+      "until": "L2:arab+1.9",
+      "credit": "Ben-Gurion speaks to the UN committee, 1947",
+      "fy": 0.62
+     }
+    ]
+   },
+   {
+    "at": "L3:next-0.2",
+    "fly": "L3-0.1",
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.0,
+     31.75,
+     134
+    ],
+    "title": "WAR",
+    "he": "המלחמה מתחילה",
+    "cap": "The next day: 30 November 1947",
+    "cap_he": "למחרת: 30 בנובמבר 1947",
+    "ref": "Britannica: 1948 Arab-Israeli War",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "icon": "⚔️"
+   },
+   {
+    "at": "L4:ben",
+    "fly": "L4-0.1",
+    "lon": 34.77,
+    "lat": 32.06,
+    "cam": [
+     34.85,
+     32.0,
+     159
+    ],
+    "title": "TEL AVIV",
+    "he": "תל אביב",
+    "cap": "Independence, then an air raid",
+    "cap_he": "עצמאות, ואז הפצצה מהאוויר",
+    "ref": "14 and 15 May 1948",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/n8_dec_bg.jpg",
+      "at": "L4:ben",
+      "until": "L4:by",
+      "credit": "Declaration of Independence, 14 May 1948"
+     },
+     {
+      "src": "photos/prb_post1948.jpg",
+      "at": "L4:by",
+      "until": "L4e+0.1",
+      "credit": "The Palestine Post, 16 May 1948",
+      "fy": 0.45,
+      "zoom": 0.93
+     }
+    ]
+   },
+   {
+    "at": "L5+0.1",
+    "fly": "L4e",
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     36.0,
+     32.0,
+     78
+    ],
+    "title": "5 ARMIES",
+    "he": "חמישה צבאות",
+    "cap": "Against about 650,000 Jews",
+    "cap_he": "מול כ-650,000 יהודים",
+    "ref": "15 May 1948",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.3,
+        30.1
+       ],
+       [
+        33.0,
+        30.8
+       ],
+       [
+        34.4,
+        31.3
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5"
+     },
+     {
+      "pts": [
+       [
+        36.4,
+        31.9
+       ],
+       [
+        35.9,
+        31.9
+       ],
+       [
+        35.35,
+        31.85
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:transjordan"
+     },
+     {
+      "pts": [
+       [
+        36.3,
+        33.4
+       ],
+       [
+        36.0,
+        33.0
+       ],
+       [
+        35.65,
+        32.75
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:syria"
+     },
+     {
+      "pts": [
+       [
+        35.45,
+        33.75
+       ],
+       [
+        35.4,
+        33.4
+       ],
+       [
+        35.35,
+        33.05
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:lebanon"
+     },
+     {
+      "pts": [
+       [
+        39.5,
+        33.2
+       ],
+       [
+        37.5,
+        32.7
+       ],
+       [
+        35.7,
+        32.4
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:iraq"
+     }
+    ]
+   },
+   {
+    "at": "L6+0.2",
+    "fly": "L5e",
+    "lon": 35.21,
+    "lat": 31.78,
+    "cam": [
+     35.1,
+     31.8,
+     210
+    ],
+    "title": "JERUSALEM",
+    "he": "ירושלים במצור",
+    "cap": "100,000 Jews under siege",
+    "cap_he": "100,000 יהודים במצור",
+    "ref": "Israel Ministry of Defense archive",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L7:secret",
+    "fly": "L7",
+    "lon": 35.21,
+    "lat": 31.78,
+    "cam": [
+     35.05,
+     31.8,
+     300
+    ],
+    "title": "BURMA ROAD",
+    "he": "דרך בורמה",
+    "cap": "A secret road, built at night",
+    "cap_he": "דרך סודית, נסללה בלילות",
+    "ref": "Opened June 1948",
+    "icon_hold": 0.7,
+    "nopath": false,
+    "from": [
+     34.9,
+     31.83
+    ],
+    "via": [
+     [
+      34.98,
+      31.8
+     ],
+     [
+      35.05,
+      31.82
+     ],
+     [
+      35.12,
+      31.79
+     ]
+    ],
+    "x": 1
+   },
+   {
+    "at": "L8:israel",
+    "fly": "L8:war",
+    "lon": 34.95,
+    "lat": 29.55,
+    "cam": [
+     34.95,
+     30.5,
+     117
+    ],
+    "title": "THE RED SEA",
+    "he": "ים סוף",
+    "cap": "The Ink Flag, raised at Eilat",
+    "cap_he": "דגל הדיו, מונף באילת",
+    "ref": "10 March 1949",
+    "icon_hold": 0.7,
+    "nopath": false,
+    "from": [
+     34.8,
+     31.25
+    ],
+    "via": [
+     [
+      34.9,
+      30.7
+     ],
+     [
+      35.1,
+      30.1
+     ]
+    ],
+    "x": 1
+   },
+   {
+    "at": "L9:over",
+    "fly": "L9-0.1",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.1,
+     31.7,
+     100
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "6,373"
+     ],
+     [
+      "ARAB SIDE",
+      "7,000 to 20,000"
+     ]
+    ],
+    "ref": "Killed, soldiers and civilians. Estimates",
+    "icon_hold": 0.6,
+    "until": "L10:and"
+   },
+   {
+    "at": "L10:seven",
+    "fly": "L10:and",
+    "lon": 35.3,
+    "lat": 33.0,
+    "cam": [
+     35.2,
+     32.0,
+     93
+    ],
+    "title": "REFUGEES",
+    "he": "פליטים",
+    "cap": "About 700,000 Palestinians",
+    "cap_he": "כ-700,000 פלסטינים",
+    "ref": "UN estimates, 1949 and 1950",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/spl_galilee_ref.jpg",
+      "at": "L10:about",
+      "until": "L10e+0.1",
+      "credit": "Leaving the Galilee, 1948. Photo: Fred Csasznik"
+     }
+    ]
+   },
+   {
+    "at": "L11:sign",
+    "fly": "L11-0.1",
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.2,
+     31.6,
+     98
+    ],
+    "title": "NO PEACE",
+    "he": "אין שלום",
+    "cap": "Armistice: Egypt, Lebanon, Jordan, Syria",
+    "cap_he": "שביתת נשק: מצרים, לבנון, ירדן, סוריה",
+    "ref": "Armistice Agreements, 1949",
+    "icon_hold": 0.7,
+    "nopath": true
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12-0.1",
+    "cam": [
+     35.6,
+     31.8,
+     88
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "Five armies": "5 armies",
+  "six months": "6 months",
+  "May fourteenth": "May 14th",
+  "about six hundred and": "about",
+  "fifty thousand Jews": "650,000 Jews",
+  "Four neighbors": "4 neighbors",
+  "A hundred thousand": "100,000",
+  "six thousand": "6,000",
+  "one in a hundred": "1 in 100",
+  "seven hundred thousand": "700,000",
+  "Seven years": "7 years"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "*1* day old.|*5* armies.",
+  "label": "Israel's wars: 1948"
+ },
+ "caption_en": "The 1948 war: how did Israel survive? 👇\n\nComment 1956 for the 1956 war, and I'll send it to you 🤍\n\n29 Nov 1947: the UN votes for two states, one Jewish and one Arab (33 to 13). Jewish leaders accept. Arab leaders reject it. The fighting starts the next day.\n14 May 1948: Ben-Gurion declares the State of Israel. On the 15th, Egypt, Transjordan, Syria, Lebanon and Iraq invade, and Egyptian planes bomb Tel Aviv.\nJune 1948: the \"Burma Road\" opens, a secret road through the hills to besieged Jerusalem.\n10 March 1949: Israel reaches Eilat and raises a flag drawn in ink.\n\nThe price: 6,373 Israelis killed, almost 1 in 100. On the Arab side, about 7,000 to 20,000 (never settled). About 700,000 Palestinians became refugees: some fled, some were expelled.\n\n1949: Egypt, Lebanon, Transjordan and Syria sign an armistice. Peace with Egypt came 30 years later.",
+ "caption_he": "מלחמת העצמאות ב-50 שניות: ההצבעה באו\"ם, חמישה צבאות, דרך בורמה ודגל הדיו באילת. כתבו 1956 בתגובות ואשלח לכם את הסרטון על מבצע קדש.",
+ "caption_sources": "Sources: UN Resolution 181, US Office of the Historian, Israel Ministry of Defense archive, Jewish Virtual Library, UN reports 1949 and 1950 on refugees. Photos: GPO, Fred Csasznik. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Israel1948",
+  "#JewishHistory"
+ ]
+}
