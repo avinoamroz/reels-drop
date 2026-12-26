@@ -1,0 +1,739 @@
+{
+ "id": "build_water",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Refilling a *lake*|from the *sea*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/build_water_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.1,
+  "maxpause": 0.2,
+  "gap": 0.13
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "nineteen forties": "1940s",
+  "nineteen sixty four": "1964",
+  "one million": "1 million",
+  "Two thousand five": "2005",
+  "eighty percent": "80%",
+  "about eighty": "about 80",
+  "six plants": "6 plants"
+ },
+ "lines": [
+  {
+   "say": "Israel is refilling a lake from the sea.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nobody had ever done that. And it all started with used pipes.",
+   "gap": 0.12
+  },
+  {
+   "say": "In the nineteen forties, pipes that fought the fires of the London Blitz get a second life, in the Negev desert.",
+   "gap": 0.12
+  },
+  {
+   "say": "A whole year of water: one million cubic meters. Enough for a few farms. Not for a country.",
+   "gap": 0.12
+  },
+  {
+   "say": "So in nineteen sixty four, Israel builds a river inside a pipe. From the Sea of Galilee, south.",
+   "gap": 0.12
+  },
+  {
+   "say": "Now it can move more than that, every single day.",
+   "gap": 0.12
+  },
+  {
+   "say": "But even a lake can run low. So a desert kibbutz teaches water to drip, straight to the root.",
+   "gap": 0.12
+  },
+  {
+   "say": "And the biggest lake of all was right there. Just one problem: salt.",
+   "gap": 0.12
+  },
+  {
+   "say": "Two thousand five. The first big plant turns the sea into drinking water. Today, six plants make about eighty percent of it.",
+   "gap": 0.12
+  },
+  {
+   "say": "Now, the twist. With the sea on tap, Israel turns the river around.",
+   "gap": 0.12
+  },
+  {
+   "say": "Back to the lake it came from.",
+   "gap": 0.12
+  },
+  {
+   "say": "But something was even harder than water. Bringing back a language. Comment Hebrew, and I'll send it to you.",
+   "gap": 0.12
+  },
+  {
+   "say": "And that lake?",
+   "gap": 0.12
+  }
+ ],
+ "sources": [
+  {
+   "label": "Water Authority, JPost, Ynet",
+   "year": 2025,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Seth M. Siegel, Let There Be Water",
+   "year": 2015,
+   "at": "L2",
+   "until": "L3e"
+  },
+  {
+   "label": "Center for Israel Education",
+   "at": "L4:inside",
+   "until": "L5e"
+  },
+  {
+   "label": "Netafim and Kibbutz Hatzerim, 1965",
+   "at": "L6:desert",
+   "until": "L6e"
+  },
+  {
+   "label": "Times of Israel",
+   "year": 2026,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "Jerusalem Post",
+   "year": 2025,
+   "at": "L9:israel",
+   "until": "L10e"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/mw_kinneret.jpg",
+  "line1": "Who refills a lake",
+  "line2": "FROM THE SEA?",
+  "sub": "BUILDING ISRAEL: WATER",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "cam0": [
+   35.2,
+   32.62,
+   960
+  ],
+  "strip": {
+   "steps": [
+    "💧",
+    "💬",
+    "⚡",
+    "💰",
+    "🛡️"
+   ],
+   "lit": 0
+  },
+  "loop_at": "L12",
+  "hook_y": 455,
+  "hook_size": 116,
+  "lake": [
+   [
+    0,
+    0.35
+   ],
+   [
+    2.6,
+    0.75
+   ],
+   [
+    "L4",
+    0.8
+   ],
+   [
+    "L6",
+    0.8
+   ],
+   [
+    "L6:low",
+    0.2
+   ],
+   [
+    "L9",
+    0.25
+   ],
+   [
+    "L10",
+    0.25
+   ],
+   [
+    "L10e+0.6",
+    0.98
+   ]
+  ],
+  "cams": [
+   {
+    "at": "L2:in#2",
+    "cam": [
+     34.74,
+     31.3,
+     1000
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L4:inside",
+    "cam": [
+     35.12,
+     32.72,
+     760
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L4:from",
+    "cam": [
+     35.02,
+     31.98,
+     340
+    ],
+    "dur": 2.0
+   },
+   {
+    "at": "L5",
+    "cam": [
+     35.02,
+     31.62,
+     340
+    ],
+    "dur": 0.8
+   },
+   {
+    "at": "L5e+0.05",
+    "cam": [
+     35.42,
+     32.72,
+     1150
+    ],
+    "dur": 0.9
+   },
+   {
+    "at": "L7",
+    "cam": [
+     34.72,
+     32.0,
+     400
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L8:drinking",
+    "cam": [
+     34.72,
+     31.72,
+     400
+    ],
+    "dur": 0.8
+   },
+   {
+    "at": "L9",
+    "cam": [
+     35.02,
+     31.98,
+     340
+    ],
+    "dur": 0.9
+   },
+   {
+    "at": "L10",
+    "cam": [
+     35.2,
+     32.62,
+     960
+    ],
+    "dur": 1.3
+   }
+  ],
+  "photos": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "src": "photos/mw_kinneret.jpg",
+    "credit": "Davidi Vardi, CC BY 2.5"
+   },
+   {
+    "at": "L2",
+    "until": "L2:in#2",
+    "src": "photos/eb_gevim.jpg",
+    "credit": "1947 pipe, Gevim, Z. Stein, CC BY 2.5",
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "at": "L4",
+    "until": "L4:inside",
+    "src": "photos/mw_pipe1964.jpg",
+    "credit": "Fritz Cohen, 1959"
+   },
+   {
+    "at": "L6:so",
+    "until": "L7",
+    "src": "photos/mw_drip.jpg",
+    "credit": "Juandev, CC BY-SA 3.0"
+   },
+   {
+    "at": "L8",
+    "until": "L8:today",
+    "src": "photos/gmw_desal.jpg",
+    "credit": "Sorek plant, Mark Neyman, CC BY-SA 3.0",
+    "crop": [
+     0.36,
+     0,
+     1,
+     1
+    ],
+    "focus": [
+     0.3,
+     0.5
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "pts": [
+     [
+      34.86,
+      32.47
+     ],
+     [
+      34.98,
+      32.5
+     ],
+     [
+      35.26,
+      32.78
+     ],
+     [
+      35.45,
+      32.85
+     ],
+     [
+      35.54,
+      32.85
+     ]
+    ],
+    "at": 0,
+    "until": "L1",
+    "w": 16,
+    "speed": 230
+   },
+   {
+    "pts": [
+     [
+      34.58,
+      31.52
+     ],
+     [
+      34.64,
+      31.5
+     ],
+     [
+      34.74,
+      31.41
+     ],
+     [
+      34.72,
+      31.37
+     ],
+     [
+      34.71,
+      31.24
+     ],
+     [
+      34.88,
+      31.22
+     ]
+    ],
+    "at": "L2:in#2+0.3",
+    "until": "L4",
+    "dur": 1.3,
+    "w": 9,
+    "speed": 110
+   },
+   {
+    "pts": [
+     [
+      34.64,
+      31.5
+     ],
+     [
+      34.58,
+      31.45
+     ],
+     [
+      34.56,
+      31.34
+     ]
+    ],
+    "at": "L2:in#2+0.9",
+    "until": "L4",
+    "dur": 0.8,
+    "w": 9,
+    "speed": 110
+   },
+   {
+    "pts": [
+     [
+      35.53,
+      32.86
+     ],
+     [
+      35.26,
+      32.78
+     ],
+     [
+      34.98,
+      32.5
+     ],
+     [
+      34.93,
+      32.09
+     ],
+     [
+      34.68,
+      31.45
+     ],
+     [
+      34.62,
+      31.3
+     ]
+    ],
+    "at": "L4:from",
+    "until": "L12",
+    "dur": 2.0,
+    "w": 17,
+    "speed": 210,
+    "rev_at": "L9:turns"
+   },
+   {
+    "pts": [
+     [
+      34.86,
+      32.47
+     ],
+     [
+      34.98,
+      32.5
+     ]
+    ],
+    "at": "L9:sea",
+    "until": "L12",
+    "dur": 0.6,
+    "w": 14,
+    "speed": -210
+   }
+  ],
+  "nodes": [
+   {
+    "lon": 35.59,
+    "lat": 32.82,
+    "at": 0,
+    "until": "L1",
+    "label": "Sea of|Galilee",
+    "dy": 150,
+    "dx": -10,
+    "r": 0,
+    "size": 48
+   },
+   {
+    "lon": 34.8,
+    "lat": 32.76,
+    "at": 0,
+    "until": "L1",
+    "label": "Mediterranean|Sea",
+    "r": 0,
+    "dy": 0,
+    "dx": 52,
+    "size": 44
+   },
+   {
+    "lon": 34.74,
+    "lat": 31.16,
+    "at": "L2:desert",
+    "until": "L3",
+    "label": "Negev",
+    "dy": 0,
+    "r": 0,
+    "size": 60
+   },
+   {
+    "lon": 35.59,
+    "lat": 32.82,
+    "at": "L4:south",
+    "until": "L6",
+    "label": "Sea of|Galilee",
+    "dx": 130,
+    "dy": -30,
+    "r": 0
+   },
+   {
+    "lon": 34.62,
+    "lat": 31.3,
+    "at": "L4:south",
+    "until": "L5",
+    "label": "Negev",
+    "dx": 0,
+    "dy": 62,
+    "r": 12
+   },
+   {
+    "lon": 34.38,
+    "lat": 32.35,
+    "at": "L7:biggest",
+    "until": "L8",
+    "label": "Mediterranean|Sea",
+    "r": 0,
+    "dy": -30,
+    "size": 54,
+    "dx": -10
+   },
+   {
+    "lon": 34.88,
+    "lat": 32.47,
+    "at": "L8:six+0.00",
+    "until": "L9",
+    "r": 13,
+    "label": "Hadera",
+    "dx": -24,
+    "dy": 0,
+    "align": "r"
+   },
+   {
+    "lon": 34.7,
+    "lat": 31.93,
+    "at": "L8:six+0.13",
+    "until": "L9",
+    "r": 13,
+    "label": null,
+    "dx": -24,
+    "dy": 0,
+    "align": "r"
+   },
+   {
+    "lon": 34.745,
+    "lat": 31.97,
+    "at": "L8:six+0.26",
+    "until": "L9",
+    "r": 13,
+    "label": null,
+    "dx": -24,
+    "dy": 0,
+    "align": "r"
+   },
+   {
+    "lon": 34.72,
+    "lat": 31.9,
+    "at": "L8:six+0.39",
+    "until": "L9",
+    "r": 13,
+    "label": null,
+    "dx": -24,
+    "dy": 0,
+    "align": "r"
+   },
+   {
+    "lon": 34.64,
+    "lat": 31.84,
+    "at": "L8:six+0.52",
+    "until": "L9",
+    "r": 13,
+    "label": null,
+    "dx": -24,
+    "dy": 0,
+    "align": "r"
+   },
+   {
+    "lon": 34.53,
+    "lat": 31.63,
+    "at": "L8:six+0.65",
+    "until": "L9",
+    "r": 13,
+    "label": "Ashkelon",
+    "dx": -24,
+    "dy": 0,
+    "align": "r"
+   },
+   {
+    "lon": 35.59,
+    "lat": 32.82,
+    "at": "L10",
+    "until": "L11",
+    "label": "Sea of|Galilee",
+    "dy": 150,
+    "dx": -10,
+    "r": 0,
+    "size": 48
+   }
+  ],
+  "sea": {
+   "at": "L7:biggest",
+   "until": "L9"
+  },
+  "heads": [
+   {
+    "at": "L1",
+    "until": "L1:and",
+    "text": "A *world first*",
+    "size": 120
+   },
+   {
+    "at": "L1:and",
+    "until": "L2",
+    "text": "It started with|*used pipes*",
+    "size": 108
+   },
+   {
+    "at": "L2",
+    "until": "L2:get",
+    "text": "*1940s*|London fire pipes",
+    "size": 150,
+    "size2": 80
+   },
+   {
+    "at": "L2:get",
+    "until": "L3",
+    "text": "Same pipes.|*New job.*",
+    "size": 112
+   },
+   {
+    "at": "L4",
+    "until": "L4:inside",
+    "text": "*1964*",
+    "size": 190,
+    "y": 420
+   },
+   {
+    "at": "L4:inside",
+    "until": "L4:from+0.25",
+    "text": "A river|*inside a pipe*",
+    "size": 112
+   },
+   {
+    "at": "L6",
+    "until": "L6:so",
+    "text": "The lake is|*running low*",
+    "size": 112
+   },
+   {
+    "at": "L6:desert",
+    "until": "L7",
+    "text": "*1965*|Drip, drip, drip",
+    "size": 150,
+    "size2": 80
+   },
+   {
+    "at": "L7",
+    "until": "L7:salt",
+    "text": "The *biggest* lake",
+    "size": 108
+   },
+   {
+    "at": "L7:salt",
+    "until": "L8",
+    "text": "Problem: *salt*",
+    "size": 112
+   },
+   {
+    "at": "L8",
+    "until": "L8:today",
+    "text": "*2005*|Sea to tap",
+    "size": 170,
+    "size2": 84
+   },
+   {
+    "at": "L9",
+    "until": "L9:israel",
+    "text": "Now, the *twist*",
+    "size": 112
+   },
+   {
+    "at": "L9:israel",
+    "until": "L10",
+    "text": "The river|*turns around*",
+    "size": 112
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "text": "Back to|*the lake*",
+    "size": 120
+   }
+  ],
+  "bigs": [
+   {
+    "at": "L3",
+    "until": "L4",
+    "value": 1000000,
+    "label": "cubic meters in a YEAR",
+    "dur": 1.4,
+    "size": 140
+   },
+   {
+    "at": "L8:eighty",
+    "until": "L9",
+    "value": 80,
+    "from": 0,
+    "prefix": "~",
+    "suffix": "%",
+    "label": "of Israel's drinking water",
+    "dur": 0.8,
+    "size": 190
+   }
+  ],
+  "rows": {
+   "at": "L5",
+   "until": "L6",
+   "y": 990,
+   "vmax": 1.7,
+   "items": [
+    {
+     "label": "1947 pipe, in a YEAR",
+     "value": 1.0,
+     "txt": "1.0M m³",
+     "col": "#5E7FA8"
+    },
+    {
+     "label": "1964 carrier, in a DAY",
+     "value": 1.7,
+     "txt": "1.7M m³",
+     "at": "L5:more"
+    }
+   ]
+  },
+  "comment": {
+   "at": "L11",
+   "until": "L12",
+   "word": "HEBREW",
+   "word_at": "L11:comment",
+   "emoji": "💬",
+   "tease": "Harder than water: *a language*"
+  }
+ }
+}

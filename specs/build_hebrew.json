@@ -1,0 +1,692 @@
+{
+ "id": "build_hebrew",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "His best friend:|a *dog.* Why?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/build_hebrew_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.1,
+  "maxpause": 0.2,
+  "gap": 0.13
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "eighteen eighty two": "1882",
+  "Nineteen twenty two": "1922",
+  "eighty thousand": "80,000",
+  "Nineteen forty eight": "1948",
+  "grown ups": "grown-ups",
+  "thirty years": "30 years",
+  "a million": "1 million",
+  "nine million": "9 million"
+ },
+ "lines": [
+  {
+   "say": "This boy's best friend was a dog.",
+   "gap": 0.12
+  },
+  {
+   "say": "Because in eighteen eighty two, he was the only child on Earth raised in Hebrew.",
+   "gap": 0.12
+  },
+  {
+   "say": "His father, Eliezer Ben Yehuda, wanted to wake up a language people mostly prayed in.",
+   "gap": 0.12
+  },
+  {
+   "say": "One problem. Hebrew had no word for ice cream. Or for doll. Or even for dictionary. So he made them up.",
+   "gap": 0.12
+  },
+  {
+   "say": "Ten years later, how many families in Jerusalem spoke only Hebrew at home? Four.",
+   "gap": 0.12
+  },
+  {
+   "say": "So how do you get from four families to a whole country? You start with the kids.",
+   "gap": 0.12
+  },
+  {
+   "say": "Rishon LeZion opens the first school to teach everything in Hebrew.",
+   "gap": 0.12
+  },
+  {
+   "say": "Then, Haifa. A new college picks German. Teachers and students go on strike, and Hebrew wins.",
+   "gap": 0.12
+  },
+  {
+   "say": "Nineteen twenty two: eighty thousand speakers.",
+   "gap": 0.12
+  },
+  {
+   "say": "And then came the real test. Nineteen forty eight. A new country, and people arriving from everywhere, who can't understand each other.",
+   "gap": 0.12
+  },
+  {
+   "say": "So the grown ups go back to school. In thirty years, a million newcomers study Hebrew.",
+   "gap": 0.12
+  },
+  {
+   "say": "Today? Over nine million people speak it.",
+   "gap": 0.12
+  },
+  {
+   "say": "And many of its words come from one very old book. Comment Torah, and I'll show you that whole book on one map.",
+   "gap": 0.12
+  },
+  {
+   "say": "And it all started with one family.",
+   "gap": 0.12
+  }
+ ],
+ "sources": [
+  {
+   "label": "National Geographic; I. Ben-Avi memoir",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Academy of the Hebrew Language",
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "C. Hagège, On the Death and Life of Languages",
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Jewish Virtual Library",
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "National Library of Israel",
+   "at": "L7:new",
+   "until": "L7e"
+  },
+  {
+   "label": "British census",
+   "year": 1922,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "JTA",
+   "year": 1979,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "CBS estimates",
+   "at": "L11",
+   "until": "L11e"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/hb_benavi.jpg",
+  "line1": "His best friend was a dog",
+  "line2": "WHY?",
+  "sub": "BUILDING ISRAEL: THE LANGUAGE",
+  "focus": [
+   0.5,
+   0.3
+  ]
+ },
+ "data": {
+  "stickers": [
+   {
+    "at": 0,
+    "until": "L1",
+    "emoji": "🐕",
+    "x": 770,
+    "y": 1090,
+    "size": 250
+   },
+   {
+    "at": "L13",
+    "until": "END+9",
+    "emoji": "🐕",
+    "x": 770,
+    "y": 1090,
+    "size": 250
+   }
+  ],
+  "cam0": [
+   35.1,
+   31.8,
+   1300
+  ],
+  "strip": {
+   "steps": [
+    "💧",
+    "💬",
+    "⚡",
+    "💰",
+    "🛡️"
+   ],
+   "lit": 1
+  },
+  "loop_at": "L13",
+  "hook_y": 440,
+  "hook_size": 104,
+  "cams": [
+   {
+    "at": "L4",
+    "cam": [
+     35.1,
+     31.8,
+     1300
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L5",
+    "cam": [
+     34.98,
+     31.98,
+     1150
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L6",
+    "cam": [
+     34.95,
+     31.92,
+     1100
+    ],
+    "dur": 0.8
+   },
+   {
+    "at": "L7",
+    "cam": [
+     35.02,
+     32.68,
+     1000
+    ],
+    "dur": 0.9
+   },
+   {
+    "at": "L8",
+    "cam": [
+     34.95,
+     32.35,
+     400
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L11",
+    "cam": [
+     34.95,
+     32.25,
+     290
+    ],
+    "dur": 1.8
+   }
+  ],
+  "photos": [
+   {
+    "at": 0,
+    "until": "L1",
+    "src": "photos/hb_benavi.jpg",
+    "credit": "Itamar Ben-Avi, 1880s",
+    "fit": "portrait",
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "src": "photos/as_jlm.jpg",
+    "credit": "Jerusalem walls, Pudelek, CC BY-SA 4.0"
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "src": "photos/iia_benyehuda.jpg",
+    "credit": "Ya'ackov Ben-Dov"
+   },
+   {
+    "at": "L3",
+    "until": "L4",
+    "src": "photos/ml_desk.jpg",
+    "credit": "Eliezer Ben-Yehuda, about 1912"
+   },
+   {
+    "at": "L7:new",
+    "until": "L8",
+    "src": "photos/ml_tech.jpg",
+    "credit": "The Technion, Haifa, Matson Collection",
+    "crop": [
+     0.05,
+     0.06,
+     0.93,
+     0.94
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L9:and#2",
+    "src": "photos/n8_dec_bg.jpg",
+    "credit": "Rudi Weissenstein, 14 May 1948",
+    "focus": [
+     0.47,
+     0.5
+    ]
+   },
+   {
+    "at": "L9:and#2",
+    "until": "L9:who",
+    "src": "photos/n8_mc_wait.jpg",
+    "credit": "Zoltan Kluger, immigrants from Yemen"
+   },
+   {
+    "at": "L9:who",
+    "until": "L10",
+    "src": "photos/mr_haifa1.jpg",
+    "credit": "New immigrants, Haifa port"
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "src": "photos/ml_ulpan2.jpg",
+    "credit": "Leni Sonnenfeld, Beersheba",
+    "dim": 0.66
+   },
+   {
+    "at": "L13",
+    "until": "END+9",
+    "src": "photos/hb_benavi.jpg",
+    "credit": "Itamar Ben-Avi, 1880s",
+    "fit": "portrait",
+    "zoom": [
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "nodes": [
+   {
+    "lon": 34.83,
+    "lat": 31.83,
+    "at": "L4:four+0.00",
+    "until": "L5",
+    "emoji": "🏠"
+   },
+   {
+    "lon": 35.01,
+    "lat": 31.83,
+    "at": "L4:four+0.12",
+    "until": "L5",
+    "emoji": "🏠"
+   },
+   {
+    "lon": 35.190000000000005,
+    "lat": 31.83,
+    "at": "L4:four+0.24",
+    "until": "L5",
+    "emoji": "🏠"
+   },
+   {
+    "lon": 35.370000000000005,
+    "lat": 31.83,
+    "at": "L4:four+0.36",
+    "until": "L5",
+    "emoji": "🏠"
+   },
+   {
+    "lon": 35.215,
+    "lat": 31.778,
+    "at": "L4",
+    "until": "L4:four",
+    "label": "Jerusalem",
+    "dy": -62,
+    "r": 16,
+    "size": 64
+   },
+   {
+    "lon": 35.215,
+    "lat": 31.778,
+    "at": "L5",
+    "until": "L6",
+    "r": 14,
+    "label": "4 families",
+    "dy": -56,
+    "size": 52
+   },
+   {
+    "lon": 34.8,
+    "lat": 31.97,
+    "at": "L6",
+    "until": "L7",
+    "emoji": "🏫",
+    "esize": 190,
+    "label": "Rishon LeZion",
+    "dy": 130,
+    "dx": 30,
+    "size": 60
+   },
+   {
+    "lon": 35.02,
+    "lat": 32.78,
+    "at": "L7:haifa+0.25",
+    "until": "L7:new",
+    "label": "Haifa",
+    "dy": -62,
+    "size": 66,
+    "r": 16
+   }
+  ],
+  "dots": {
+   "steps": [
+    [
+     "L8",
+     0
+    ],
+    [
+     "L8:eighty",
+     0
+    ],
+    [
+     "L8:eighty+0.7",
+     8
+    ],
+    [
+     "L11",
+     8
+    ],
+    [
+     "L11:nine",
+     30
+    ],
+    [
+     "L11:people+0.6",
+     900
+    ]
+   ],
+   "points": [
+    [
+     34.8,
+     32.07,
+     30,
+     0.055
+    ],
+    [
+     35.215,
+     31.8,
+     11,
+     0.022
+    ],
+    [
+     35.0,
+     32.8,
+     10,
+     0.03
+    ],
+    [
+     34.79,
+     31.25,
+     8,
+     0.03
+    ],
+    [
+     34.88,
+     32.3,
+     6,
+     0.04
+    ],
+    [
+     34.65,
+     31.8,
+     5,
+     0.02
+    ],
+    [
+     34.57,
+     31.67,
+     3,
+     0.015
+    ],
+    [
+     34.93,
+     32.52,
+     4,
+     0.04
+    ],
+    [
+     35.3,
+     32.7,
+     5,
+     0.05
+    ],
+    [
+     35.1,
+     32.98,
+     3,
+     0.02
+    ],
+    [
+     35.53,
+     32.79,
+     2,
+     0.012
+    ],
+    [
+     34.95,
+     29.56,
+     2,
+     0.008
+    ],
+    [
+     34.96,
+     31.93,
+     5,
+     0.04
+    ],
+    [
+     35.48,
+     32.97,
+     2,
+     0.02
+    ]
+   ],
+   "until": "L12"
+  },
+  "words": [
+   {
+    "at": "L3:ice",
+    "until": "L4",
+    "emoji": "🍦",
+    "en": "ice cream",
+    "he": "גלידה",
+    "y": 610
+   },
+   {
+    "at": "L3:doll",
+    "until": "L4",
+    "emoji": "🧸",
+    "en": "doll",
+    "he": "בובה",
+    "y": 800
+   },
+   {
+    "at": "L3:dictionary",
+    "until": "L4",
+    "emoji": "📖",
+    "en": "dictionary",
+    "he": "מילון",
+    "y": 990
+   }
+  ],
+  "heads": [
+   {
+    "at": "L1",
+    "until": "L2",
+    "text": "*1882*|The only one",
+    "size": 170,
+    "size2": 84
+   },
+   {
+    "at": "L2",
+    "until": "L3",
+    "text": "Waking up|*a language*",
+    "size": 108,
+    "y": 1010
+   },
+   {
+    "at": "L3",
+    "until": "L3:so",
+    "text": "There was *no word* for",
+    "size": 84
+   },
+   {
+    "at": "L3:so",
+    "until": "L4",
+    "text": "He *made them up*",
+    "size": 100
+   },
+   {
+    "at": "L4",
+    "until": "L5",
+    "text": "Speaking *only*|Hebrew at home",
+    "size": 100
+   },
+   {
+    "at": "L5",
+    "until": "L5:you#2",
+    "text": "4 families to|a *whole country?*",
+    "size": 104
+   },
+   {
+    "at": "L5:you#2",
+    "until": "L6",
+    "text": "Start with|*the kids*",
+    "size": 118
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "text": "*1880s*|All in Hebrew",
+    "size": 150,
+    "size2": 84
+   },
+   {
+    "at": "L7:new",
+    "until": "L7:teachers",
+    "text": "*1913*|A college picks German",
+    "size": 150,
+    "size2": 72
+   },
+   {
+    "at": "L7:teachers",
+    "until": "L7:hebrew",
+    "text": "*Strike!*",
+    "size": 170,
+    "y": 420
+   },
+   {
+    "at": "L7:hebrew",
+    "until": "L8",
+    "text": "Hebrew *wins*",
+    "size": 130
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "*1922*|1 dot = 10,000 speakers",
+    "size": 170,
+    "size2": 64
+   },
+   {
+    "at": "L9",
+    "until": "L9:nineteen",
+    "text": "The *real test*",
+    "size": 120,
+    "y": 700
+   },
+   {
+    "at": "L9:nineteen",
+    "until": "L9:and#2+0.2",
+    "text": "*1948*",
+    "size": 190,
+    "y": 710
+   },
+   {
+    "at": "L9:and#2+0.2",
+    "until": "L10",
+    "text": "From *everywhere*",
+    "size": 112
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "text": "Grown ups,|*back to school*",
+    "size": 108
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "text": "*Today*|1 dot = 10,000 speakers",
+    "size": 150,
+    "size2": 64
+   }
+  ],
+  "bigs": [
+   {
+    "at": "L4:four",
+    "until": "L5",
+    "value": 4,
+    "from": 4,
+    "label": "families",
+    "size": 210,
+    "y": 1030
+   },
+   {
+    "at": "L8:eighty",
+    "until": "L9",
+    "value": 80000,
+    "label": "Hebrew speakers",
+    "size": 150
+   },
+   {
+    "at": "L10:million",
+    "until": "L11",
+    "value": 1000000,
+    "from": 200000,
+    "label": "newcomers in 30 years",
+    "size": 140
+   },
+   {
+    "at": "L11:nine",
+    "until": "L12",
+    "value": 9,
+    "suffix": " million+",
+    "label": "people speak Hebrew",
+    "size": 140,
+    "dur": 1.4,
+    "y": 1110
+   }
+  ],
+  "comment": {
+   "at": "L12",
+   "until": "L13",
+   "word": "TORAH",
+   "word_at": "L12:comment",
+   "emoji": "📜",
+   "tease": "One *very old* book"
+  }
+ }
+}
