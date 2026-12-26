@@ -1,0 +1,40 @@
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Some weights of the model checkpoint at facebook/wav2vec2-xlsr-53-espeak-cv-ft were not used when initializing Wav2Vec2ForCTC: ['wav2vec2.encoder.pos_conv_embed.conv.weight_g', 'wav2vec2.encoder.pos_conv_embed.conv.weight_v']
+- This IS expected if you are initializing Wav2Vec2ForCTC from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing Wav2Vec2ForCTC from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at facebook/wav2vec2-xlsr-53-espeak-cv-ft and are newly initialized: ['wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original0', 'wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original1']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[22:20:31] gate: take 1/5 [en] "What's ten meters under Jerusalem?": all risky words pass
+[22:20:37] gate: take 1/5 [en] 'Archaeologists dug one hole beside the Western Wall, and hit fifteen l': all risky words pass
+[22:20:38] gate: take 1/5 [en] 'First, the Moroccan Quarter. Homes, demolished in nineteen sixty-seven': all risky words pass
+[22:20:38] gate: golden clip saved: voice/golden/moroccan.wav
+[22:20:38] gate: golden clip saved: voice/golden/quarter.wav
+[22:20:40] gate: take 1/5 [en] 'Under it, the Ottomans, and the Middle Ages.': all risky words pass
+[22:20:40] gate: golden clip saved: voice/golden/ottomans.wav
+[22:20:42] gate: take 1/5 [en] 'Under them, a house from the first centuries of Islam.': all risky words pass
+[22:20:43] gate: take 1/5 [en] 'Every generation just built on top of the last one.': all risky words pass
+[22:20:44] gate: take 1/5 [en] 'Then, almost six meters down, your feet hit stone. A Roman street, ele': all risky words pass
+[22:20:44] gate: golden clip saved: voice/golden/roman.wav
+[22:20:47] gate: take 1/5 [en] 'A house from the kingdom of Judah. Twenty-six hundred years old, with ': all risky words pass
+[22:20:48] gate: take 1/5 [en] 'And in the dirt, a tiny lump of clay, stamped in Hebrew: governor of t': all risky words pass
+[22:20:49] gate: take 1/5 [en] 'Basically, the mayor of Jerusalem.': all risky words pass
+[22:20:50] gate: take 1/5 [en] 'Ten meters. Bedrock. One hole, twenty-seven hundred years.': all risky words pass
+[22:20:52] gate: take 1/5 [en] 'Want to see Masada, cut open? Comment Fortress.': all risky words pass
+[22:20:52] gate: golden clip saved: voice/golden/masada.wav
+[22:20:52] gate: golden clip saved: voice/golden/fortress.wav
+[22:20:52] pron [en]: What's ten meters under Jerusalem?
+[22:20:52] pron [en]: Archaeologists dug one hole beside the Western Wall, and hit fifteen layers. Let's fall through them.
+[22:20:52] pron [en]: First, the Moroccan Quarter. Homes, demolished in nineteen sixty-seven.
+[22:20:52] pron [en]: Under it, the Ottomans, and the Middle Ages.
+[22:20:52] pron [en]: Under them, a house from the first centuries of Islam.
+[22:20:52] pron [en]: Every generation just built on top of the last one.
+[22:20:52] pron [en]: Then, almost six meters down, your feet hit stone. A Roman street, eleven meters wide.
+[22:20:52] pron [en]: And somebody scratched board games into the pavement. Most cities would end here. But lift those stones...
+[22:20:52] pron [en]: A house from the kingdom of Judah. Twenty-six hundred years old, with walls still taller than you.
+[22:20:52] pron [en]: And in the dirt, a tiny lump of clay, stamped in Hebrew: governor of the city.
+[22:20:52] pron [en]: Basically, the mayor of Jerusalem.
+[22:20:52] pron [en]: Ten meters. Bedrock. One hole, twenty-seven hundred years.
+[22:20:52] pron [en]: Want to see Masada, cut open? Comment Fortress.
+[22:20:52] pron [en]: So next time you stand there, look down, and ask:
+voice ok: Cartesia sonic-3 (68.5 s, 154 words, 14 run(s), pronunciation pass) voice/jerusalem_layers_vo.wav

@@ -1,0 +1,42 @@
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Some weights of the model checkpoint at facebook/wav2vec2-xlsr-53-espeak-cv-ft were not used when initializing Wav2Vec2ForCTC: ['wav2vec2.encoder.pos_conv_embed.conv.weight_g', 'wav2vec2.encoder.pos_conv_embed.conv.weight_v']
+- This IS expected if you are initializing Wav2Vec2ForCTC from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing Wav2Vec2ForCTC from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at facebook/wav2vec2-xlsr-53-espeak-cv-ft and are newly initialized: ['wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original0', 'wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original1']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[22:20:57] gate: take 1/5 [en] 'One stone broke two thousand years of silence.': all risky words pass
+[22:20:59] gate: take 1/5 [en] 'The cliffs above the Dead Sea, around nineteen forty-seven. A shepherd': all risky words pass
+[22:20:59] gate: golden clip saved: voice/golden/dead.wav
+[22:21:10] gate: take 1/5 [en] 'Clay jars. And hidden with them, seven scrolls, about two thousand yea': FAIL years (score 0.25 < 0.5)
+[22:21:11] gate: take 2/5 [en] 'Clay jars. And hidden with them, seven scrolls, about two thousand yea': all risky words pass
+[22:21:14] gate: take 1/5 [en] 'November twenty-ninth, nineteen forty-seven. Professor Sukenik takes a': all risky words pass
+[22:21:14] gate: golden clip saved: voice/golden/sukenik.wav
+[22:21:15] gate: take 1/5 [en] 'That same day, the United Nations votes for a Jewish state.': all risky words pass
+[22:21:31] gate: take 1/5 [en] 'But the other four are still out there. Until, in nineteen fifty-four,': FAIL Wall (score 0.43 < 0.5)
+[22:21:45] gate: take 2/5 [en] 'But the other four are still out there. Until, in nineteen fifty-four,': FAIL Wall (score 0.43 < 0.5)
+[22:21:51] gate: take 3/5 [en] 'But the other four are still out there. Until, in nineteen fifty-four,': FAIL Wall (score 0.43 < 0.5); Street (score 0.32 < 0.5)
+[22:22:09] gate: take 4/5 [en] 'But the other four are still out there. Until, in nineteen fifty-four,': FAIL Wall (score 0.43 < 0.5)
+[22:22:18] gate: take 5/5 [en] 'But the other four are still out there. Until, in nineteen fifty-four,': FAIL Wall (score 0.43 < 0.5)
+[22:22:18] gate: 'Wall' failed in 5 takes: golden clip voice/golden/wall.wav spliced in
+[22:22:18] gate: golden clip saved: voice/golden/street.wav
+[22:22:18] gate: golden clip saved: voice/golden/journal.wav
+[22:22:21] gate: take 1/5 [en] "Sukenik's own son buys them for Israel, in secret. Price? A quarter of": all risky words pass
+[22:22:23] gate: take 1/5 [en] 'One of them is the whole book of Isaiah. Seven meters long, and a thou': all risky words pass
+[22:22:23] gate: golden clip saved: voice/golden/isaiah.wav
+[22:22:25] gate: take 1/5 [en] 'Want to see the scroll that never changed? Comment Scroll.': all risky words pass
+[22:22:25] gate: golden clip saved: voice/golden/scroll.wav
+[22:22:25] pron [en]: One stone broke two thousand years of silence.
+[22:22:25] pron [en]: The cliffs above the Dead Sea, around nineteen forty-seven. A shepherd is looking for a lost animal.
+[22:22:25] pron [en]: He throws a stone into a dark cave. And something inside... breaks.
+[22:22:25] pron [en]: Clay jars. And hidden with them, seven scrolls, about two thousand years old.
+[22:22:25] pron [en]: What's a treasure like that worth? Four of them sell for less than a hundred dollars.
+[22:22:25] pron [en]: November twenty-ninth, nineteen forty-seven. Professor Sukenik takes a bus to Bethlehem, and comes home with scrolls.
+[22:22:25] pron [en]: That same day, the United Nations votes for a Jewish state.
+[22:22:25] pron [en]: But the other four are still out there. Until, in nineteen fifty-four, they turn up in the Wall Street Journal. For sale.
+[22:22:25] pron [en]: Sukenik's own son buys them for Israel, in secret. Price? A quarter of a million dollars.
+[22:22:25] pron [en]: One of them is the whole book of Isaiah. Seven meters long, and a thousand years older than any Hebrew copy known before.
+[22:22:25] pron [en]: And the cliffs weren't done. Eleven caves. More than nine hundred texts.
+[22:22:25] pron [en]: Want to see the scroll that never changed? Comment Scroll.
+[22:22:25] pron [en]: And all of it, because...
+voice ok: Cartesia sonic-3 (70.9 s, 181 words, 13 run(s), pronunciation pass) voice/scrolls_found_vo.wav
