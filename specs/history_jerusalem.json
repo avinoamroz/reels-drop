@@ -2,7 +2,7 @@
  "id": "history_jerusalem",
  "account": "noamroz__",
  "template": "city_story",
- "hook": "All of Jerusalem:|*12 acres*",
+ "hook": "All of Jerusalem:|*12* *acres*",
  "music": {
   "bed": "journey",
   "lufs": -16,
@@ -93,6 +93,7 @@
  },
  "data": {
   "city": "templates/data/city_jlm",
+  "dry": true,
   "origin": [
    35.233,
    31.7765
@@ -101,66 +102,66 @@
   "polys": {
    "dav": [
     [
-     35.2352,
+     35.23532,
      31.7757
     ],
     [
-     35.2365,
+     35.23622,
      31.7757
     ],
     [
-     35.2366,
+     35.23629,
      31.774
     ],
     [
-     35.2361,
+     35.23595,
      31.7718
     ],
     [
-     35.2355,
+     35.23553,
      31.7705
     ],
     [
-     35.2349,
+     35.23511,
      31.7706
     ],
     [
-     35.235,
+     35.23518,
      31.7725
     ],
     [
-     35.235,
+     35.23518,
      31.7742
     ]
    ],
    "hez": [
     [
-     35.228,
-     31.7766
+     35.22808,
+     31.77657
     ],
     [
-     35.2335,
-     31.7785
+     35.23349,
+     31.77843
     ],
     [
-     35.237,
-     31.7795
+     35.23693,
+     31.77942
     ],
     [
-     35.2372,
-     31.7757
+     35.23712,
+     31.77568
     ],
     [
-     35.2355,
-     31.7703
+     35.23545,
+     31.77038
     ],
     [
-     35.23,
-     31.7705
+     35.23005,
+     31.77058
     ],
     [
-     35.2282,
-     31.7725
+     35.22828,
+     31.77254
     ]
    ],
    "wal": [
@@ -217,23 +218,28 @@
   "scenes": [
    {
     "at": 0,
+    "light": [
+     5200,
+     0
+    ],
+    "dim": 0.38,
     "map": [
      [
       35.233,
       31.7765,
-      4300
+      3600
      ],
      [
-      35.2357,
-      31.7735,
-      1500
+      35.2345,
+      31.7763,
+      2100
      ]
     ],
     "shapes": [
      {
       "ref": "dav",
-      "at": 0,
-      "color": "#FFD23F",
+      "at": -1,
+      "color": "#27D3FF",
       "fill": 0.75
      }
     ]
@@ -242,26 +248,38 @@
     "at": "L1",
     "map": [
      [
-      35.2357,
-      31.7735,
-      1500
+      35.2345,
+      31.7763,
+      2100
      ],
      [
-      35.2357,
-      31.7738,
-      1000
+      35.2345,
+      31.7763,
+      2100
      ]
     ],
     "shapes": [
      {
+      "ref": "wal",
+      "at": "L1:King",
+      "color": "#FFFFFF",
+      "fill": 0.08,
+      "lw": 4,
+      "label": "Today's Old City",
+      "label_at": [
+       35.2318,
+       31.7785
+      ]
+     },
+     {
       "ref": "dav",
-      "at": "L1",
-      "color": "#FFD23F",
-      "fill": 0.55,
+      "at": "L1-1",
+      "color": "#27D3FF",
+      "fill": 0.7,
       "label": "City of David",
       "label_at": [
-       35.2357,
-       31.7698
+       35.2318,
+       31.7711
       ]
      }
     ]
@@ -283,29 +301,16 @@
     "shapes": [
      {
       "ref": "dav",
-      "at": "L2",
-      "color": "#FFD23F",
+      "at": "L2-1",
+      "color": "#27D3FF",
       "fill": 0.55
      },
      {
       "ref": "hez",
       "at": "L2:thirteen",
-      "color": "#6CC3F2",
+      "color": "#FFD23F",
       "fill": 0.3
      }
-    ]
-   },
-   {
-    "at": "L2:behind",
-    "photo": "photos/bz_jaffa.jpg",
-    "credit": "MISSING",
-    "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.5,
-     1.12
     ]
    },
    {
@@ -319,7 +324,7 @@
      [
       35.233,
       31.7745,
-      1500
+      1600
      ]
     ],
     "shapes": [
@@ -333,47 +338,47 @@
    },
    {
     "at": "L4",
-    "photo": "photos/bz_jaffa.jpg",
-    "credit": "MISSING",
+    "photo": "photos/n8_han_model.jpg",
+    "credit": "Oren Rozen, CC BY-SA 4.0, Commons",
     "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.5,
-     1.14
+     0.55,
+     0.68,
+     1.45,
+     0.62,
+     0.66,
+     1.65
     ]
    },
    {
     "at": "L5",
-    "photo": "photos/bB_tc_wall.jpg",
-    "credit": "Gary Todd from Xinzheng, China, CC0, Wikimedia Commons",
+    "photo": "photos/am_titus1.jpg",
+    "credit": "Arch of Titus, Rome. Steerpike, public domain",
     "kb": [
+     0.4,
      0.5,
+     1.0,
+     0.55,
      0.5,
-     1.12,
-     0.5,
-     0.5,
-     1.0
+     1.1
     ]
    },
    {
     "at": "L6",
-    "photo": "photos/bz_jaffa.jpg",
-    "credit": "MISSING",
+    "photo": "photos/wfs_sepulchre.jpg",
+    "credit": "Berthold Werner, Public domain, Commons",
     "kb": [
-     0.5,
-     0.5,
-     1.0,
-     0.5,
-     0.45,
-     1.12
+     0.42,
+     0.38,
+     1.12,
+     0.42,
+     0.34,
+     1.28
     ]
    },
    {
     "at": "L6:Muslims",
     "photo": "photos/bm_jlm2.jpg",
-    "credit": "Berthold Werner, Public domain, Wikimedia Commons",
+    "credit": "Berthold Werner, Public domain, Commons",
     "kb": [
      0.5,
      0.5,
@@ -388,13 +393,13 @@
     "map": [
      [
       35.232,
-      31.778,
-      1900
+      31.7785,
+      2100
      ],
      [
       35.232,
-      31.778,
-      1600
+      31.7785,
+      1850
      ]
     ],
     "line": {
@@ -458,8 +463,8 @@
    },
    {
     "at": "L8",
-    "photo": "photos/bz_jaffa.jpg",
-    "credit": "MISSING",
+    "photo": "photos/as_jlm.jpg",
+    "credit": "Pudelek, CC BY-SA 4.0, Commons",
     "kb": [
      0.5,
      0.5,
@@ -473,14 +478,14 @@
     "at": "L9",
     "map": [
      [
-      35.23,
+      35.229,
       31.7765,
-      1700
+      2300
      ],
      [
       35.2275,
-      31.7745,
-      1500
+      31.7757,
+      2100
      ]
     ],
     "shapes": [
@@ -503,8 +508,8 @@
    },
    {
     "at": "L9:People",
-    "photo": "photos/bz_jaffa.jpg",
-    "credit": "MISSING",
+    "photo": "photos/salzmann_birket.jpg",
+    "credit": "A. Salzmann, 1854, public domain",
     "kb": [
      0.5,
      0.5,
@@ -559,8 +564,8 @@
        31.7712
       ],
       [
-       35.231,
-       31.7722
+       35.23,
+       31.77
       ],
       [
        35.229,
@@ -599,8 +604,8 @@
    },
    {
     "at": "L11",
-    "photo": "photos/bz_jaffa.jpg",
-    "credit": "MISSING",
+    "photo": "photos/hic_67.jpg",
+    "credit": "Bamahane, CC BY-SA 3.0, Commons",
     "kb": [
      0.5,
      0.5,
@@ -614,7 +619,7 @@
     "at": "L12",
     "map": [
      [
-      35.2283,
+      35.232,
       31.777,
       2600
      ],
@@ -631,8 +636,8 @@
     "shapes": [
      {
       "ref": "dav",
-      "at": "L12",
-      "color": "#FFD23F",
+      "at": "L12-1",
+      "color": "#27D3FF",
       "fill": 0.9
      }
     ]
@@ -640,7 +645,7 @@
    {
     "at": "L13",
     "photo": "photos/cs_tlv2.jpg",
-    "credit": "מקף־עברי, CC BY-SA 4.0, Wikimedia Commons",
+    "credit": "Makaf Ivri, CC BY-SA 4.0, Commons",
     "kb": [
      0.5,
      0.5,
@@ -653,23 +658,28 @@
    },
    {
     "at": "L14",
+    "light": [
+     5200,
+     5200
+    ],
+    "dim": 0.38,
     "map": [
      [
       35.233,
       31.7765,
-      4300
+      3600
      ],
      [
       35.233,
       31.7765,
-      4300
+      3600
      ]
     ],
     "shapes": [
      {
       "ref": "dav",
-      "at": "L14",
-      "color": "#FFD23F",
+      "at": "L14-1",
+      "color": "#27D3FF",
       "fill": 0.75
      }
     ]
@@ -687,6 +697,11 @@
     "text": "160 acres"
    },
    {
+    "at": "L2:behind",
+    "year": "c. 700 BCE",
+    "text": "Walls 7 meters thick"
+   },
+   {
     "at": "L3",
     "year": "586 BCE",
     "text": "Babylon"
@@ -699,7 +714,7 @@
    {
     "at": "L5",
     "year": "70 CE",
-    "text": "Rome"
+    "text": "Rome takes the menorah"
    },
    {
     "at": "L6",
@@ -772,38 +787,38 @@
  "sources": [
   {
    "at": "L1",
-   "until": "L2:behind",
-   "label": "Today's map: OSM. Sizes: Geva, BAS",
+   "until": "L3",
+   "label": "Map today: OSM. Sizes: Geva, BAS",
    "year": "2026"
   },
   {
    "at": "L3",
    "until": "L4",
-   "label": "Today's map: OSM. Outline approximate",
+   "label": "Map today: OSM. Outline approximate",
    "year": "2026"
   },
   {
    "at": "L7",
    "until": "L8",
-   "label": "Today's map: OSM. Walls: 1535 to 1542",
+   "label": "Map today: OSM. Walls: 1535 to 1542",
    "year": "2026"
   },
   {
    "at": "L9",
    "until": "L9:People",
-   "label": "Today's map: OSM. Mishkenot Sha'ananim, 1860",
+   "label": "Map today: OSM. Mishkenot, 1860",
    "year": "2026"
   },
   {
    "at": "L10",
    "until": "L11",
-   "label": "Today's map: OSM. 1949 armistice line, approximate",
+   "label": "Map today: OSM. 1949 line, approximate",
    "year": "2026"
   },
   {
    "at": "L12",
    "until": "L13",
-   "label": "Today's map: OSM. Population: Israel CBS",
+   "label": "Map today: OSM. Population: Israel CBS",
    "year": "2026"
   }
  ],
@@ -817,8 +832,8 @@
   "line1": "How big was",
   "line2": "KING DAVID'S CITY?",
   "sub": "JERUSALEM IN 50 SECONDS",
-  "credit": "Berthold Werner, Public domain, Wikimedia Commons"
+  "credit": "Berthold Werner, Public domain, Commons"
  },
  "caption_en": "Comment TEL AVIV for the history of Tel Aviv\n\nKing David's whole city was about 12 acres. Today Jerusalem covers about 31,000.\n\nThe short version:\n1. Around 1000 BCE: a narrow ridge south of today's Old City, 11 to 12 acres.\n2. Around 700 BCE: about 160 acres, with a wall 7 meters thick. You can still see it in the Jewish Quarter.\n3. 586 BCE: Babylon destroys the city. The Jews return and rebuild, and Herod doubles the Temple Mount.\n4. 70 CE: Rome destroys it again.\n5. 335: the Church of the Holy Sepulchre. 691: the Dome of the Rock.\n6. 1541: the Ottomans finish today's walls.\n7. 1860: Mishkenot Sha'ananim, the first Jewish neighborhood outside them.\n8. 1948: the war divides the city. Jews are expelled from the Old City, Arabs flee or are driven out of the west.\n9. 1967: Israel takes the east. Israel calls the whole city its capital; most countries don't recognize its rule in the east.\n10. Today: about 1.06 million people.\n\nFollow @noamroz__ for the facts behind the headlines.",
- "caption_he": "כל עיר דוד הייתה בערך 50 דונם. היום ירושלים היא כ-125 קמ\"ר.\n\nרוצים את ההיסטוריה של תל אביב? כתבו TEL AVIV בתגובות ואשלח לכם.\n\nSources: H. Geva (Biblical Archaeology Society), Israel CBS, Israel MFA\nPhotos: MISSING; Gary Todd from Xinzheng, China, CC0; Berthold Werner, Public domain; מקף־עברי, CC BY-SA 4.0\n\n#Jerusalem #Israel #History"
+ "caption_he": "כל עיר דוד הייתה בערך 50 דונם. היום ירושלים היא כ-125 קמ\"ר.\n\nרוצים את ההיסטוריה של תל אביב? כתבו TEL AVIV בתגובות ואשלח לכם.\n\nSources: H. Geva (Biblical Archaeology Society), Israel CBS, Israel MFA\nPhotos: Oren Rozen, CC BY-SA 4.0; Arch of Titus, Rome. Steerpike, public domain; Berthold Werner, Public domain; Pudelek, CC BY-SA 4.0; A. Salzmann, 1854, public domain; Bamahane, CC BY-SA 3.0; Makaf Ivri, CC BY-SA 4.0\n\n#Jerusalem #Israel #History"
 }
