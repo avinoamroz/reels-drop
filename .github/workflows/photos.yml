@@ -14,7 +14,7 @@ concurrency:
 jobs:
   photos:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,6 +31,7 @@ jobs:
           mkdir -p photos; touch photos/list.txt
           python tools/photos.py
       - name: Commit
+        if: always()
         run: |
           git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
           git add --sparse photos
