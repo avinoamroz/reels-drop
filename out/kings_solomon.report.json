@@ -1,0 +1,69 @@
+{
+ "id": "kings_solomon",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "Who took|*Solomon's gold?*",
+ "duration": 49.6,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.5
+ },
+ "outputs": {
+  "mp4": "out/kings_solomon.mp4",
+  "cover": "covers/kings_solomon_cover.jpg",
+  "preview": "previews/kings_solomon_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/kings_solomon_0.jpg",
+  "1": "out/frames/kings_solomon_1.jpg",
+  "3": "out/frames/kings_solomon_3.jpg",
+  "last": "out/frames/kings_solomon_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "1 Kings 6, 9, 10, 12, 14",
+   "year": "Hebrew Bible"
+  },
+  {
+   "label": "Bubastite Portal, Karnak (Shoshenq I)",
+   "year": "c. 925 BCE"
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/kings_solomon.layout.json",
+  "igmask": "previews/kings_solomon_igmask.jpg"
+ },
+ "voice": "pre-made voice file voice/kings_solomon_vo.wav",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.5
+ },
+ "stops": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 184.2
+}
