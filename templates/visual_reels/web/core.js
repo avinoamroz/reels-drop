@@ -1,4 +1,3 @@
-// photos, fonts, g.js and countries-50m.json: /mnt/project-files/reels/survival-visuals-27dec/source/web
 const W=1080,H=1920,CX=520,TAU=Math.PI*2,cv=document.getElementById('c');let c=cv.getContext('2d',{alpha:false})
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),lerp=(a,b,k)=>a+(b-a)*k,out=k=>1-Math.pow(1-cl(k),3),io=k=>{k=cl(k);return k*k*(3-2*k)},pr=(t,a,d=.35)=>out((t-a)/d)
 const pop=(t,a,d=.38)=>{const k=cl((t-a)/d),s=1.4;return k<=0?0:1+(s+1)*Math.pow(k-1,3)+s*Math.pow(k-1,2)}
