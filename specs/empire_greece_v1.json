@@ -1,0 +1,567 @@
+{
+ "id": "empire_greece_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "He stamped *God*|on his own coin",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "Three thirty two BCE": "332 BCE",
+  "twenty four": "24",
+  "For a hundred and fifty years": "For 150 years",
+  "Three years later": "3 years later",
+  "eight nights": "8 nights"
+ },
+ "lines": [
+  {
+   "say": "He stamped God on his own coin.",
+   "gap": 0.18
+  },
+  {
+   "say": "His name is Antiochus. And the coin says: King Antiochus, God made visible.",
+   "sub_he": "קוראים לו אנטיוכוס.|על המטבע כתוב:|המלך אנטיוכוס, האל הנגלה."
+  },
+  {
+   "say": "How did a Greek king get to Jerusalem?",
+   "sub_he": "איך מלך יווני הגיע לירושלים?"
+  },
+  {
+   "say": "Three thirty two BCE. Alexander the Great takes the land from Persia. He's twenty four.",
+   "sub_he": "אלכסנדר הגדול לוקח את הארץ מפרס.|הוא בן 24."
+  },
+  {
+   "say": "Then he dies, and his generals fight over the pieces.",
+   "sub_he": "ואז הוא מת,|והגנרלים שלו רבים על החתיכות."
+  },
+  {
+   "say": "For a hundred and fifty years, Greeks rule here, and Jews keep their own faith.",
+   "sub_he": "150 שנה היוונים שולטים כאן,|והיהודים שומרים על אמונתם."
+  },
+  {
+   "say": "Then comes the king from the coin. He bans Shabbat. He bans the Torah. And he puts an altar to Zeus in the Temple.",
+   "sub_he": "ואז מגיע המלך מהמטבע.|הוא אוסר על השבת ועל התורה.|ומציב מזבח לזאוס בבית המקדש."
+  },
+  {
+   "say": "One old priest and his five sons say no. They hide in the hills, and fight an empire.",
+   "sub_he": "כהן זקן וחמשת בניו מסרבים.|הם מסתתרים בהרים,|ונלחמים באימפריה."
+  },
+  {
+   "say": "Three years later, they win back the Temple, and light the menorah again.",
+   "sub_he": "אחרי 3 שנים הם משחררים את המקדש,|ומדליקים שוב את המנורה."
+  },
+  {
+   "say": "And the king who called himself God made visible? One Greek writer called him something else: the madman.",
+   "sub_he": "והמלך שקרא לעצמו האל הנגלה?|סופר יווני אחד קרא לו אחרת:|המשוגע."
+  },
+  {
+   "say": "But who ruled here before the Greeks? Comment PERSIA.",
+   "screen": "Who ruled before the Greeks? Comment *PERSIA*",
+   "screen_he": "מי שלט כאן לפני היוונים? כתבו PERSIA"
+  },
+  {
+   "say": "And every winter, Jews still light candles for eight nights. All because",
+   "sub_he": "ובכל חורף יהודים מדליקים נרות|במשך 8 לילות. והכל כי"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "coins": [],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ],
+  "territory": {
+   "name": "greece",
+   "color": "#2F7FD6",
+   "from": [
+    22.5,
+    40.8
+   ],
+   "keys": [
+    [
+     "L3-0.2",
+     0.0
+    ],
+    [
+     "L3e",
+     1.0
+    ],
+    [
+     "L8",
+     1.0
+    ],
+    [
+     "L8e",
+     0.0
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "at": 0,
+    "until": "L2-0.05",
+    "file": "em_antiochus",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "credit": "Coin of Antiochus IV. Photo: Samu0450",
+    "credit_y": 1300
+   },
+   {
+    "at": "L6",
+    "until": "L6:bans",
+    "file": "em_antiochus",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "credit": "Coin of Antiochus IV. Photo: Samu0450",
+    "credit_y": 1300
+   },
+   {
+    "at": "L7:They-0.1",
+    "until": "L8-0.05",
+    "file": "n8_han_tombs",
+    "fit": "cover",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.05
+    ],
+    "focus_to": [
+     0.6,
+     0.5
+    ],
+    "credit": "Hills near Modi'in. Photo: Bukvoed",
+    "credit_y": 1300
+   },
+   {
+    "at": "L9",
+    "until": "L10-0.05",
+    "file": "em_antiochus",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.08,
+     1.16
+    ],
+    "credit": "Coin of Antiochus IV. Photo: Samu0450",
+    "credit_y": 1300
+   },
+   {
+    "at": "L11",
+    "until": "END",
+    "file": "iia_hanukkah",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "zoom": [
+     1.12,
+     1.0
+    ],
+    "credit": "Hanukkah candles. Photo: Gatorfan252525",
+    "credit_y": 1300
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "title": "ANTIOCHUS",
+    "he": "אנטיוכוס",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L2-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L3:Alexander",
+    "fly": "L2",
+    "title": "ALEXANDER",
+    "he": "אלכסנדר הגדול",
+    "cam": [
+     31.0,
+     35.6,
+     34
+    ],
+    "via": [
+     [
+      26.6,
+      40.4
+     ],
+     [
+      30.0,
+      38.6
+     ],
+     [
+      35.0,
+      37.0
+     ],
+     [
+      36.0,
+      35.0
+     ]
+    ],
+    "from": [
+     22.5,
+     40.8
+    ],
+    "place": "JERUSALEM",
+    "until": "L4-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L4",
+    "fly": "L4-0.3",
+    "title": "HIS GENERALS",
+    "title_size": 100,
+    "he": "הגנרלים שלו",
+    "cam": [
+     38.0,
+     34.0,
+     34
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L5-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.3",
+    "title": "150 YEARS",
+    "he": "150 שנה",
+    "cam": [
+     35.1,
+     32.0,
+     120
+    ],
+    "nopath": true,
+    "place": "JERUSALEM",
+    "until": "L6-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L6",
+    "title": "THE KING",
+    "he": "המלך",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L6:bans-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L6:bans",
+    "title": "THE BANS",
+    "he": "הגזירות",
+    "cam": [
+     35.2,
+     31.75,
+     190
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "ref": "1 Maccabees 1",
+    "until": "L7-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L7",
+    "title": "THE MACCABEES",
+    "he": "המכבים",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L8-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title_size": 100
+   },
+   {
+    "at": "L8",
+    "fly": "L8-0.3",
+    "title": "HANUKKAH",
+    "he": "חנוכה",
+    "cam": [
+     35.2,
+     31.75,
+     170
+    ],
+    "nopath": true,
+    "icon": "🕎",
+    "place": "JERUSALEM",
+    "until": "L9-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9",
+    "title": "THE MADMAN",
+    "he": "המשוגע",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L10-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L11",
+    "title": "8 NIGHTS",
+    "he": "8 לילות",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L11:All-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": -170
+   },
+   {
+    "at": "L3",
+    "year": -332
+   },
+   {
+    "at": "L4",
+    "year": -323
+   },
+   {
+    "at": "L5",
+    "year": -250
+   },
+   {
+    "at": "L6",
+    "year": -167
+   },
+   {
+    "at": "L8",
+    "year": -164
+   },
+   {
+    "at": "L11",
+    "year": 2026
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Harvard Art Museums, tetradrachm of Antiochus IV",
+   "year": "175-164 BCE"
+  },
+  {
+   "label": "1 Maccabees 1 to 4",
+   "year": ""
+  },
+  {
+   "label": "Polybius, Histories 26",
+   "year": ""
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}

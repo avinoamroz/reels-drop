@@ -1,0 +1,569 @@
+{
+ "id": "empire_caliphs_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "A Muslim coin,|with *a menorah*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "thirteen hundred years": "1,300 years",
+  "Six thirty eight": "638",
+  "five hundred years": "500 years",
+  "seventy families": "70 families",
+  "Fifty years later": "50 years later",
+  "more than four hundred years": "more than 400 years"
+ },
+ "lines": [
+  {
+   "say": "A Muslim coin, with a menorah.",
+   "gap": 0.18
+  },
+  {
+   "say": "It's about thirteen hundred years old. One side says, in Arabic: Muhammad is the messenger of God.",
+   "sub_he": "הוא בן כ-1,300 שנה.|בצד אחד כתוב בערבית:|מוחמד שליח האל."
+  },
+  {
+   "say": "The other side shows the lamp of the Jewish Temple.",
+   "sub_he": "בצד השני: מנורת בית המקדש."
+  },
+  {
+   "say": "How did that happen?",
+   "sub_he": "איך זה קרה?"
+  },
+  {
+   "say": "Six thirty eight. Arab armies ride out of the desert, and take Jerusalem from the Byzantines.",
+   "sub_he": "צבאות ערביים יוצאים מהמדבר,|ולוקחים את ירושלים מהביזנטים."
+  },
+  {
+   "say": "For five hundred years, Jews were banned from living there.",
+   "sub_he": "500 שנה היה אסור|ליהודים לגור בה."
+  },
+  {
+   "say": "The new ruler, Caliph Umar, lets some of them come back. One old text says, seventy families.",
+   "sub_he": "השליט החדש, הח'ליף עומר,|נותן לחלקם לחזור.|לפי מקור עתיק: 70 משפחות."
+  },
+  {
+   "say": "Fifty years later, another caliph builds a golden dome, right where the Temple stood. The Dome of the Rock.",
+   "sub_he": "אחרי 50 שנה ח'ליף אחר בונה|כיפה מוזהבת, במקום שבו עמד המקדש."
+  },
+  {
+   "say": "And around that time, somebody puts a menorah on the money. Why? Nobody knows for sure.",
+   "sub_he": "ובערך אז, מישהו שם|מנורה על הכסף.|למה? אף אחד לא יודע בוודאות."
+  },
+  {
+   "say": "For more than four hundred years, Muslim rulers run this land from far away. Damascus. Baghdad. Cairo.",
+   "sub_he": "יותר מ-400 שנה שליטים מוסלמים|מנהלים את הארץ מרחוק.|דמשק. בגדד. קהיר."
+  },
+  {
+   "say": "And not one of them makes Jerusalem his capital.",
+   "sub_he": "ואף אחד מהם לא עושה|את ירושלים לבירה שלו."
+  },
+  {
+   "say": "But who banned the Jews from Jerusalem in the first place? Comment ROME.",
+   "screen": "Who banned the Jews? Comment *ROME*",
+   "screen_he": "מי אסר על היהודים? כתבו ROME"
+  },
+  {
+   "say": "So if anyone tells you there was never a Temple here, show them",
+   "sub_he": "אז אם מישהו יגיד לכם|שמעולם לא היה פה מקדש, תראו לו"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "coins": [],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ],
+  "territory": {
+   "name": "caliphate",
+   "color": "#2E9A5B",
+   "from": [
+    39.6,
+    24.5
+   ],
+   "keys": [
+    [
+     "L4-0.2",
+     0.0
+    ],
+    [
+     "L4e",
+     0.42
+    ],
+    [
+     "L9-0.2",
+     0.6
+    ],
+    [
+     "L9:Muslim",
+     1.0
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "at": 0,
+    "until": "L3+0.2",
+    "file": "em_menorahcoin",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.12
+    ],
+    "credit": "Umayyad coin, about 700 to 750 CE",
+    "credit_y": 1300
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.05",
+    "file": "wfs_dome",
+    "fit": "cover",
+    "focus": [
+     0.47,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "credit": "Dome of the Rock, finished 691 CE",
+    "credit_y": 1300
+   },
+   {
+    "at": "L8",
+    "until": "L9-0.05",
+    "file": "em_menorahcoin",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.04,
+     1.12
+    ],
+    "credit": "Umayyad coin, about 700 to 750 CE",
+    "credit_y": 1300
+   },
+   {
+    "at": "L12",
+    "until": "END",
+    "file": "em_menorahcoin",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "credit": "Umayyad coin, about 700 to 750 CE",
+    "credit_y": 1300
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "title": "1,300 YEARS OLD",
+    "he": "בן 1,300 שנה",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L2-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title_size": 96
+   },
+   {
+    "at": "L2",
+    "title": "THE MENORAH",
+    "he": "המנורה",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L3-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L4:Arab",
+    "fly": "L3",
+    "title": "JERUSALEM, 638",
+    "title_size": 100,
+    "he": "ירושלים",
+    "cam": [
+     37.6,
+     30.4,
+     48
+    ],
+    "via": [
+     [
+      37.6,
+      27.4
+     ],
+     [
+      36.6,
+      30.0
+     ],
+     [
+      36.2,
+      32.0
+     ]
+    ],
+    "from": [
+     39.6,
+     24.5
+    ],
+    "place": "JERUSALEM",
+    "until": "L5-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.3",
+    "title": "BANNED",
+    "he": "אסור להם להיכנס",
+    "cam": [
+     35.2,
+     31.8,
+     170
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "until": "L6-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L6",
+    "title": "70 FAMILIES",
+    "he": "70 משפחות",
+    "cam": [
+     35.3,
+     32.2,
+     190
+    ],
+    "nopath": true,
+    "labels": false,
+    "via": [
+     [
+      35.5,
+      32.4
+     ]
+    ],
+    "place": "JERUSALEM",
+    "ref": "A letter from the Cairo Geniza",
+    "until": "L7-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L7",
+    "title": "THE GOLDEN DOME",
+    "he": "כיפת הסלע",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L8-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title_size": 92
+   },
+   {
+    "at": "L8",
+    "title": "WHY?",
+    "he": "למה?",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L9-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9",
+    "fly": "L9-0.3",
+    "title": "FROM FAR AWAY",
+    "title_size": 100,
+    "he": "מרחוק",
+    "cam": [
+     37.4,
+     32.2,
+     44
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L10-0.1",
+    "branches": [
+     [
+      [
+       35.2354,
+       31.778
+      ],
+      [
+       36.3,
+       33.5
+      ]
+     ],
+     [
+      [
+       35.2354,
+       31.778
+      ],
+      [
+       44.4,
+       33.3
+      ]
+     ],
+     [
+      [
+       35.2354,
+       31.778
+      ],
+      [
+       31.24,
+       30.05
+      ]
+     ]
+    ],
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L10",
+    "title": "NEVER A CAPITAL",
+    "title_size": 92,
+    "he": "אף פעם לא בירה",
+    "cam": [
+     35.2,
+     31.9,
+     130
+    ],
+    "nopath": true,
+    "place": "JERUSALEM",
+    "until": "L11-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 700
+   },
+   {
+    "at": "L4",
+    "year": 638
+   },
+   {
+    "at": "L6",
+    "year": 641
+   },
+   {
+    "at": "L7",
+    "year": 691
+   },
+   {
+    "at": "L8",
+    "year": 700
+   },
+   {
+    "at": "L9",
+    "year": 970
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Umayyad menorah coin, coproduced-religions.org",
+   "year": "697-750"
+  },
+  {
+   "label": "Dome of the Rock",
+   "year": "691"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}

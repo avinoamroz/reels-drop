@@ -1,0 +1,594 @@
+{
+ "id": "empire_assyria_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "The *strangest brag*|in history",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "Seven twenty two BCE": "722 BCE",
+  "Twenty years later": "20 years later",
+  "forty six cities": "46 cities",
+  "ten lost tribes": "10 lost tribes"
+ },
+ "lines": [
+  {
+   "say": "The strangest brag in history.",
+   "gap": 0.18
+  },
+  {
+   "say": "A king of Assyria writes about Jerusalem. He says he locked up its king, like a bird in a cage.",
+   "sub_he": "מלך אשור כותב על ירושלים.|הוא כלא את המלך שלה,|כמו ציפור בכלוב."
+  },
+  {
+   "say": "But he leaves something out.",
+   "sub_he": "אבל הוא משמיט משהו."
+  },
+  {
+   "say": "Assyria has the scariest army of its time. It swallows country after country.",
+   "sub_he": "לאשור יש הצבא הכי מפחיד בתקופתו.|היא בולעת מדינה אחרי מדינה."
+  },
+  {
+   "say": "Seven twenty two BCE. It destroys the northern kingdom of Israel, and marches its people away.",
+   "sub_he": "היא מחריבה את ממלכת ישראל בצפון,|ומגלה את תושביה."
+  },
+  {
+   "say": "That's where the story of the ten lost tribes begins.",
+   "sub_he": "כאן מתחיל הסיפור|של עשרת השבטים האבודים."
+  },
+  {
+   "say": "Twenty years later, King Sennacherib comes for Judah. He takes forty six cities.",
+   "sub_he": "אחרי 20 שנה סנחריב בא על יהודה.|הוא כובש 46 ערים."
+  },
+  {
+   "say": "He's so proud of one, Lachish, that he carves it across a whole room of his palace.",
+   "sub_he": "באחת, לכיש, הוא כל כך גאה|שהוא מגלף אותה על קירות הארמון."
+  },
+  {
+   "say": "Then he reaches Jerusalem. But King Hezekiah is ready.",
+   "sub_he": "ואז הוא מגיע לירושלים.|אבל המלך חזקיהו מוכן."
+  },
+  {
+   "say": "He had a tunnel cut through solid rock, to bring the water inside. And Assyria never gets in.",
+   "sub_he": "הוא חצב מנהרה בסלע,|להביא את המים פנימה.|ואשור לא מצליחה להיכנס."
+  },
+  {
+   "say": "The Bible says an angel struck its camp. Assyria says: I locked him in a cage. It never says: I took the city.",
+   "sub_he": "בתנ\"ך מלאך מכה במחנה.|אשור אומרת: כלאתי אותו.|היא לא אומרת: כבשתי את העיר."
+  },
+  {
+   "say": "A century later, Assyria is gone. Who finished it off? Comment BABYLON.",
+   "screen": "Who finished off Assyria? Comment *BABYLON*",
+   "screen_he": "מי גמר את אשור? כתבו BABYLON"
+  },
+  {
+   "say": "And Jerusalem was still standing. That's what makes it",
+   "sub_he": "וירושלים עדיין עמדה.|בגלל זה זאת"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "coins": [],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ],
+  "territory": {
+   "name": "assyria",
+   "color": "#C77A1E",
+   "from": [
+    43.15,
+    36.36
+   ],
+   "keys": [
+    [
+     "L3-0.2",
+     0.0
+    ],
+    [
+     "L3e",
+     1.0
+    ],
+    [
+     "L12",
+     1.0
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "at": 0,
+    "until": "L2-0.05",
+    "file": "em_prism_v",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "credit": "Sennacherib's prism. British Museum",
+    "credit_y": 1300
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.05",
+    "file": "am_lachish",
+    "fit": "cover",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.05
+    ],
+    "focus_to": [
+     0.62,
+     0.5
+    ],
+    "credit": "Lachish relief, about 700 BCE. British Museum",
+    "credit_y": 1300
+   },
+   {
+    "at": "L9",
+    "until": "L9:And-0.2",
+    "file": "s3t_siloam",
+    "fit": "cover",
+    "focus": [
+     0.45,
+     0.6
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "focus_to": [
+     0.6,
+     0.6
+    ],
+    "credit": "The tunnel's inscription, about 700 BCE",
+    "credit_y": 1300
+   },
+   {
+    "at": "L10:Assyria-0.15",
+    "until": "L11-0.05",
+    "file": "em_prism_v",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.05,
+     1.16
+    ],
+    "credit": "Sennacherib's prism. British Museum",
+    "credit_y": 1300
+   },
+   {
+    "at": "L12",
+    "until": "END",
+    "file": "em_prism_v",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "credit": "Sennacherib's prism. British Museum",
+    "credit_y": 1300
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "title": "A CAGED BIRD",
+    "he": "ציפור בכלוב",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L2-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L2",
+    "title": "WHAT'S MISSING?",
+    "he": "מה חסר?",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L3-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title_size": 100
+   },
+   {
+    "at": "L3",
+    "fly": "L3-0.4",
+    "lon": 43.15,
+    "lat": 36.36,
+    "title": "ASSYRIA",
+    "he": "אשור",
+    "cam": [
+     40.0,
+     34.6,
+     48
+    ],
+    "nopath": true,
+    "place": "NINEVEH",
+    "cap": "today Iraq",
+    "cap_he": "היום עיראק",
+    "until": "L4-0.1"
+   },
+   {
+    "at": "L4:destroys",
+    "fly": "L4-0.2",
+    "lon": 35.19,
+    "lat": 32.28,
+    "title": "ISRAEL FALLS",
+    "he": "ממלכת ישראל נופלת",
+    "cam": [
+     37.4,
+     33.6,
+     64
+    ],
+    "via": [
+     [
+      40.0,
+      36.4
+     ],
+     [
+      37.2,
+      36.0
+     ],
+     [
+      36.4,
+      34.2
+     ]
+    ],
+    "from": [
+     43.15,
+     36.36
+    ],
+    "place": "SAMARIA",
+    "ref": "2 Kings 17",
+    "until": "L5-0.1"
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.2",
+    "lon": 43.15,
+    "lat": 36.36,
+    "title": "10 LOST TRIBES",
+    "title_size": 100,
+    "he": "עשרת השבטים",
+    "cam": [
+     39.8,
+     34.4,
+     52
+    ],
+    "via": [
+     [
+      36.4,
+      34.0
+     ],
+     [
+      38.4,
+      36.0
+     ]
+    ],
+    "labels": false,
+    "until": "L6-0.1"
+   },
+   {
+    "at": "L6:King",
+    "fly": "L6-0.2",
+    "title": "46 CITIES",
+    "he": "46 ערים",
+    "cam": [
+     35.0,
+     31.9,
+     150
+    ],
+    "nopath": true,
+    "place": "JERUSALEM",
+    "until": "L7-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L7",
+    "title": "LACHISH",
+    "he": "לכיש",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L8-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L8",
+    "fly": "L8-0.3",
+    "title": "JERUSALEM",
+    "he": "ירושלים",
+    "cam": [
+     35.2,
+     31.75,
+     210
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L9-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9",
+    "title": "THE TUNNEL",
+    "he": "נקבת השילוח",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L9:And-0.2",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9:And",
+    "fly": "L9:And-0.3",
+    "title": "NEVER GETS IN",
+    "title_size": 100,
+    "he": "לא מצליחה להיכנס",
+    "cam": [
+     35.2,
+     31.75,
+     170
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L10-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L10",
+    "title": "TWO VERSIONS",
+    "title_size": 100,
+    "he": "שתי גרסאות",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "ref": "2 Kings 19:35",
+    "until": "L10:Assyria-0.3",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L10:Assyria",
+    "title": "THE CAGE",
+    "he": "הכלוב",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L11-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": -691
+   },
+   {
+    "at": "L3",
+    "year": -730
+   },
+   {
+    "at": "L4",
+    "year": -722
+   },
+   {
+    "at": "L6",
+    "year": -701
+   },
+   {
+    "at": "L12",
+    "year": -701
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Annals of Sennacherib, Taylor Prism, British Museum",
+   "year": "691 BCE"
+  },
+  {
+   "label": "2 Kings 17 to 19",
+   "year": "Bible"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}

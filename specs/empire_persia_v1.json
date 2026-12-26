@@ -1,0 +1,641 @@
+{
+ "id": "empire_persia_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "Israel's coin|*hides an empire*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "Five thirty nine BCE": "539 BCE",
+  "two hundred years": "200 years",
+  "nineteen eighty five": "1985"
+ },
+ "lines": [
+  {
+   "say": "Israel's coin hides an empire.",
+   "gap": 0.18
+  },
+  {
+   "say": "One shekel. Look at the three tiny letters, next to the lily.",
+   "sub_he": "שקל אחד. תסתכלו על שלוש|האותיות הקטנות ליד השושן."
+  },
+  {
+   "say": "They say Yehud. That was the name of a province, in Persia.",
+   "sub_he": "כתוב שם יהד.|זה היה שם של מחוז, בפרס."
+  },
+  {
+   "say": "How did Judea end up there?",
+   "sub_he": "איך יהודה הגיעה לשם?"
+  },
+  {
+   "say": "Five thirty nine BCE. King Cyrus of Persia takes Babylon. And inside, he finds the exiles of Judea.",
+   "sub_he": "כורש מלך פרס כובש את בבל.|ובפנים הוא מוצא את גולי יהודה."
+  },
+  {
+   "say": "The Bible says he sends them home, to build the Temple again.",
+   "sub_he": "לפי התנ\"ך הוא שולח אותם הביתה,|לבנות שוב את בית המקדש."
+  },
+  {
+   "say": "Is there proof? This clay cylinder. Cyrus says he sent captured peoples home. He never names the Jews.",
+   "sub_he": "יש הוכחה? גליל החימר הזה.|כורש כותב שהחזיר עמים לארצם.|את היהודים הוא לא מזכיר."
+  },
+  {
+   "say": "But the Bible names him. It calls him messiah. The only foreigner who ever got that title.",
+   "sub_he": "אבל התנ\"ך מזכיר אותו, וקורא לו משיח.|הזר היחיד שקיבל את התואר."
+  },
+  {
+   "say": "For two hundred years, Judea is a tiny corner of a giant empire.",
+   "sub_he": "במשך 200 שנה יהודה היא|פינה קטנה באימפריה ענקית."
+  },
+  {
+   "say": "Then it starts making its own silver coins. Tiny ones. With a lily, and one word: Yehud.",
+   "sub_he": "ואז היא מתחילה לטבוע מטבעות כסף.|קטנטנים. עם שושן, ומילה אחת: יהד."
+  },
+  {
+   "say": "Persia falls to Alexander. The coins disappear into the ground.",
+   "sub_he": "פרס נופלת בידי אלכסנדר.|המטבעות נעלמים באדמה."
+  },
+  {
+   "say": "And in nineteen eighty five, Israel puts that same lily on its new shekel.",
+   "sub_he": "וב-1985 ישראל שמה|את אותו שושן על השקל החדש."
+  },
+  {
+   "say": "But who dragged them to Babylon in the first place? Comment BABYLON.",
+   "screen": "Who dragged them there? Comment *BABYLON*",
+   "screen_he": "מי גרר אותם לשם? כתבו BABYLON"
+  },
+  {
+   "say": "And next time you see a shekel, remember,",
+   "sub_he": "ובפעם הבאה שתראו שקל,|תזכרו"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bank of Israel, currency exhibition",
+   "year": "1985"
+  },
+  {
+   "label": "Cyrus Cylinder, British Museum",
+   "year": "539 BCE"
+  },
+  {
+   "label": "Ezra 1, Isaiah 45:1",
+   "year": "Bible"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ },
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "territory": {
+   "name": "persia",
+   "color": "#7A4FD0",
+   "from": [
+    52.89,
+    29.94
+   ],
+   "keys": [
+    [
+     "L3-0.2",
+     0.0
+    ],
+    [
+     "L4:Persia",
+     0.45
+    ],
+    [
+     "L5",
+     1.0
+    ],
+    [
+     "L10",
+     1.0
+    ],
+    [
+     "L10:Alexander+0.6",
+     0.0
+    ]
+   ]
+  },
+  "coins": [],
+  "photos": [
+   {
+    "at": 0,
+    "until": "L3-0.25",
+    "file": "em_shekel",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "credit": "One new shekel, Bank of Israel",
+    "marks": [
+     {
+      "at": "L1:three",
+      "until": "L2:name",
+      "x": 0.5,
+      "y": 0.5,
+      "r": 0.1
+     }
+    ]
+   },
+   {
+    "at": "L6",
+    "until": "L7-0.05",
+    "file": "ur_cyrus",
+    "fit": "cover",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus_to": [
+     0.62,
+     0.45
+    ],
+    "credit": "Cyrus Cylinder, British Museum. Photo: Mike Peel"
+   },
+   {
+    "at": "L7",
+    "until": "L8-0.05",
+    "file": "em_fouquet",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "credit": "Painting: Jean Fouquet, about 1470"
+   },
+   {
+    "at": "L9:silver-0.2",
+    "until": "L10-0.1",
+    "file": "em_lily",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "credit": "Yehud coin, about 350 BCE"
+   },
+   {
+    "at": "L10:coins-0.1",
+    "until": "L11:Israel-0.05",
+    "file": "em_lily",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "credit": "Yehud coin, about 350 BCE"
+   },
+   {
+    "at": "L11:lily-0.3",
+    "until": "L12-0.05",
+    "file": "em_shekel",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "credit": "One new shekel, Bank of Israel"
+   },
+   {
+    "at": "L13",
+    "until": "END",
+    "file": "em_shekel",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "credit": "One new shekel, Bank of Israel"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "title": "LOOK CLOSELY",
+    "he": "תסתכלו טוב",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L2-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L2",
+    "title": "YEHUD",
+    "he": "יהד",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L3-0.2",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L3",
+    "fly": "L3-0.4",
+    "title": "JUDEA",
+    "he": "יהודה",
+    "cam": [
+     35.2,
+     31.75,
+     150
+    ],
+    "nopath": true,
+    "place": "JERUSALEM",
+    "until": "L4-0.2",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L4:Cyrus",
+    "fly": "L4-0.2",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "CYRUS",
+    "he": "כורש",
+    "cam": [
+     43.6,
+     32.6,
+     42
+    ],
+    "via": [
+     [
+      50.5,
+      31.2
+     ],
+     [
+      47.5,
+      32.6
+     ]
+    ],
+    "from": [
+     52.89,
+     29.94
+    ],
+    "place": "BABYLON",
+    "cap": "today Iraq",
+    "cap_he": "היום עיראק",
+    "until": "L5-0.1"
+   },
+   {
+    "at": "L5:home",
+    "fly": "L5-0.1",
+    "title": "GOING HOME",
+    "he": "שיבת ציון",
+    "cam": [
+     38.5,
+     33.2,
+     60
+    ],
+    "via": [
+     [
+      42.0,
+      34.4
+     ],
+     [
+      39.0,
+      35.9
+     ],
+     [
+      36.8,
+      35.0
+     ],
+     [
+      36.2,
+      33.4
+     ]
+    ],
+    "place": "JERUSALEM",
+    "ref": "Ezra 1",
+    "until": "L6-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L6",
+    "title": "THE PROOF",
+    "he": "ההוכחה",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L7-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L7",
+    "title": "MESSIAH?",
+    "he": "משיח?",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L8-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L8",
+    "fly": "L8-0.3",
+    "title": "ONE TINY CORNER",
+    "title_size": 92,
+    "he": "פינה אחת קטנה",
+    "cam": [
+     39.4,
+     32.4,
+     32
+    ],
+    "nopath": true,
+    "place": "JUDEA",
+    "until": "L9-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9",
+    "title": "JUDEA'S COINS",
+    "he": "המטבעות של יהודה",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L10-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title_size": 100
+   },
+   {
+    "at": "L10:Alexander",
+    "fly": "L10-0.1",
+    "title": "ALEXANDER",
+    "he": "אלכסנדר הגדול",
+    "cam": [
+     39.2,
+     33.4,
+     32
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L11-0.1",
+    "ref": "332 BCE",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L11:Israel",
+    "title": "1985",
+    "he": "השקל החדש",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L12-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 2026
+   },
+   {
+    "at": "L2",
+    "year": -350
+   },
+   {
+    "at": "L4",
+    "year": -539
+   },
+   {
+    "at": "L5:home",
+    "year": -538
+   },
+   {
+    "at": "L8",
+    "year": -450
+   },
+   {
+    "at": "L9",
+    "year": -350
+   },
+   {
+    "at": "L10:Alexander",
+    "year": -332
+   },
+   {
+    "at": "L11:nineteen",
+    "year": 1985
+   },
+   {
+    "at": "L13",
+    "year": 2026
+   }
+  ],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ]
+ }
+}
