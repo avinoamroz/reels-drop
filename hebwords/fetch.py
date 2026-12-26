@@ -12,7 +12,7 @@ def get(url, **k):
     r.raise_for_status()
 def pages(**q):
     r = get(API, params=dict(action="query", format="json", prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=1920, **q)).json()
-    return sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    return print(q, len(r.get("query", {}).get("pages", {}))) or sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
 def save(name, p):
     ii = p["imageinfo"][0]; md = {k: v.get("value") for k, v in ii["extmetadata"].items()}
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii["thumburl"]).content))).convert("RGB"); im.thumbnail((1920, 1920)); im.save(f"hebwords/{name}.jpg", quality=88)
@@ -24,6 +24,7 @@ for l in open("hebwords/list.txt", encoding="utf-8"):
     try:
         if q[0] == "?":
             for i, p in enumerate(pages(generator="search", gsrnamespace=6, gsrlimit=int(m[0]), gsrsearch=q[1:])): 
+                if not p["imageinfo"][0]["url"].lower().endswith((".jpg", ".jpeg")): continue
                 if not os.path.exists(f"hebwords/{n}{i}.jpg"): save(f"{n}{i}", p)
         elif not os.path.exists(f"hebwords/{n}.jpg"): save(n, pages(titles="File:" + q)[0])
     except Exception as e: print("fail", n, str(e)[:200])
