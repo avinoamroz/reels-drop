@@ -7,7 +7,7 @@ import requests
 from PIL import Image, ImageOps
 
 Image.MAX_IMAGE_PIXELS = None
-UA = {"User-Agent": "reels-drop-photos/1.0 (https://github.com/avinoamroz/reels-drop; noam@expressenglish.co.il)"}
+UA = {"User-Agent": "reels-drop-photos/1.0"}
 API = "https://commons.wikimedia.org/w/api.php"
 MAX = 1920
 

@@ -351,7 +351,7 @@ def run(S):
         for s_ in INFO:
             if s_["i1"] is not None and s_["i0"] < bt < s_["i1"]: s_["i1"] = bt + 0.05
     for s in INFO:
-        if s["i1"] is None or s["i1"] > END0 + 0.05: s["i1"] = END0 + 0.05
+        if s["i1"] is None or (s["i1"] > END0 + 0.05 and s["i0"] < END0): s["i1"] = END0 + 0.05     # a stop after the end card keeps its title
     BIG = [dict(c, t0=A(c["at"]), t1=A(c["until"])) for c in D.get("cards", [])]
     BAN = [dict(b, t0=A(b["at"]), t1=A(b["until"])) for b in D.get("banners", [])]
     YR = sorted([dict(y, t0=A(y["at"])) for y in D.get("years", [])], key=lambda y: y["t0"])
@@ -537,7 +537,7 @@ def run(S):
         hook_a = 1 - seg(t, HOOK_END + 0.15, HOOK_END + 0.55)
         ban_a = max([win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3) for b in BAN] or [0.0])
         la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
-        if cur is not None and cur.get("labels") is False: la = 0.0
+        if (cur is not None and cur.get("labels") is False) or M[0, 2] < -6000: la = 0.0     # a photo covers the map (empire.py)
         if cur is not None and cur.get("icon_hold") is not None: la *= seg(t, cur["t"] + cur["icon_hold"] + 0.2, cur["t"] + cur["icon_hold"] + 0.6)
         if la > 0.01:
             PL = place_labels(t)

@@ -1,0 +1,661 @@
+{
+ "id": "empire_rome_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "Who is *crying*|on Rome's coin?",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "twenty five years": "25 years",
+  "Sixty three BCE": "63 BCE",
+  "year sixty six": "year 66",
+  "four legions": "4 legions",
+  "The year seventy": "The year 70",
+  "Nineteen forty nine": "1949"
+ },
+ "lines": [
+  {
+   "say": "Who is crying on Rome's coin?",
+   "gap": 0.18
+  },
+  {
+   "say": "She is Judea. And Rome made coins like this for twenty five years.",
+   "sub_he": "זאת יהודה.|ורומא טבעה מטבעות כאלה 25 שנה."
+  },
+  {
+   "say": "How did she get there? Two Jewish brothers fight over the crown.",
+   "sub_he": "איך היא הגיעה לשם?|שני אחים יהודים רבים על הכתר."
+  },
+  {
+   "say": "Sixty three BCE. Both ask Rome to decide. Rome decides to stay.",
+   "sub_he": "שניהם מבקשים מרומא להכריע.|רומא מחליטה להישאר."
+  },
+  {
+   "say": "Taxes. Governors. And in the year sixty six, revolt.",
+   "sub_he": "מיסים. נציבים. ובשנת 66: מרד."
+  },
+  {
+   "say": "So Rome sends four legions, to one city.",
+   "sub_he": "אז רומא שולחת 4 לגיונות לעיר אחת."
+  },
+  {
+   "say": "The year seventy. Jerusalem falls, and the Temple burns.",
+   "sub_he": "שנת 70. ירושלים נופלת,|ובית המקדש נשרף."
+  },
+  {
+   "say": "And Rome is so proud, it carves the loot in stone.",
+   "sub_he": "ורומא כל כך גאה,|שהיא מגלפת את השלל באבן."
+  },
+  {
+   "say": "Look closely. That's the Temple's menorah, carried through Rome.",
+   "sub_he": "תסתכלו טוב. זאת מנורת המקדש,|ברחובות רומא."
+  },
+  {
+   "say": "Then, one more revolt. Rome crushes it, and renames Judea: Syria Palaestina.",
+   "sub_he": "ואז עוד מרד. רומא מדכאת אותו,|ומחליפה ליהודה את השם."
+  },
+  {
+   "say": "So, was that the end of her? Look at that menorah again.",
+   "sub_he": "אז זה היה הסוף שלה?|תסתכלו שוב על המנורה."
+  },
+  {
+   "say": "Nineteen forty nine. Israel picks its emblem: the menorah from Rome's own arch.",
+   "sub_he": "ישראל בוחרת סמל:|המנורה מהשער של רומא."
+  },
+  {
+   "say": "Today, it's on every Israeli passport.",
+   "sub_he": "היום היא על כל דרכון ישראלי."
+  },
+  {
+   "say": "So where did Rome's exiles go? Comment EXILE.",
+   "screen": "Where did they go? Comment *EXILE*",
+   "screen_he": "לאן הם הלכו? כתבו EXILE"
+  },
+  {
+   "say": "And that woman under the palm tree? Now you know,",
+   "sub_he": "והאישה מתחת לדקל?|עכשיו אתם יודעים"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "territory": {
+   "name": "rome",
+   "color": "#C8323C",
+   "from": [
+    12.5,
+    41.9
+   ],
+   "keys": [
+    [
+     "L3-0.4",
+     0.0
+    ],
+    [
+     "L3:Rome",
+     0.62
+    ],
+    [
+     "L3e",
+     1.0
+    ]
+   ]
+  },
+  "coins": [
+   {
+    "at": 0,
+    "until": "L2-0.05",
+    "file": "em_capta2",
+    "box": [
+     518,
+     171,
+     166
+    ],
+    "back": [
+     171,
+     171,
+     166
+    ],
+    "flips": [
+     "L1:Rome",
+     "L1:twenty"
+    ],
+    "credit": "Coin of Emperor Vespasian, 71 CE. Photo: CNG"
+   },
+   {
+    "at": "L14",
+    "until": "END",
+    "file": "em_liberata",
+    "box": [
+     386,
+     170,
+     164
+    ],
+    "back": [
+     171,
+     428,
+     163
+    ],
+    "flips": [
+     "L14:palm",
+     "L14:know+0.75"
+    ],
+    "credit": "Israel's medal, and Rome's coin. Photo: Eli Morav"
+   }
+  ],
+  "photos": [
+   {
+    "at": "L6:Jerusalem",
+    "until": "L7",
+    "file": "em_hayez",
+    "fit": "cover",
+    "focus": [
+     0.42,
+     0.55
+    ],
+    "focus_to": [
+     0.62,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "credit": "Painting: Francesco Hayez, 1867"
+   },
+   {
+    "at": "L7",
+    "until": "L9",
+    "file": "em_menorah_v",
+    "fit": "cover",
+    "focus": [
+     0.46,
+     0.44
+    ],
+    "zoom": [
+     1.0,
+     1.14
+    ],
+    "credit": "Arch of Titus, Rome, about 81 CE"
+   },
+   {
+    "at": "L10:Look",
+    "until": "L11",
+    "file": "em_menorah_v",
+    "fit": "cover",
+    "focus": [
+     0.46,
+     0.44
+    ],
+    "zoom": [
+     1.08,
+     1.16
+    ],
+    "credit": "Arch of Titus, Rome, about 81 CE"
+   },
+   {
+    "at": "L11",
+    "until": "L12",
+    "file": "em_emblem",
+    "fit": "cover",
+    "focus": [
+     0.47,
+     0.49
+    ],
+    "zoom": [
+     1,
+     1.04
+    ],
+    "credit": "The emblem of Israel, 1949"
+   },
+   {
+    "at": "L12",
+    "until": "L13",
+    "file": "em_passport",
+    "fit": "cover",
+    "focus": [
+     0.47,
+     0.49
+    ],
+    "zoom": [
+     1,
+     1.04
+    ],
+    "credit": "Illustration of an Israeli passport"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "JUDEA CAPTURED",
+    "title_size": 92,
+    "he": "יהודה השבויה",
+    "cam": null,
+    "labels": false,
+    "until": "L2-0.1"
+   },
+   {
+    "at": "L2",
+    "fly": "L2-0.5",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "JUDEA",
+    "he": "יהודה",
+    "cam": [
+     35.2,
+     31.75,
+     190
+    ],
+    "nopath": true,
+    "icon": "👑",
+    "place": "JERUSALEM",
+    "until": "L3-0.2"
+   },
+   {
+    "at": "L3:Both",
+    "fly": "L3-0.3",
+    "lon": 12.5,
+    "lat": 41.9,
+    "title": "ROME",
+    "he": "רומא",
+    "cam": [
+     22.0,
+     38.6,
+     24
+    ],
+    "labels": false,
+    "nopath": true,
+    "place": "ROME",
+    "cap": "It takes over",
+    "cap_he": "רומא משתלטת",
+    "ref": "Pompey, 63 BCE",
+    "until": "L4-0.1"
+   },
+   {
+    "at": "L4",
+    "fly": "L4-0.7",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "REVOLT",
+    "he": "המרד הגדול",
+    "cam": [
+     35.1,
+     31.9,
+     120
+    ],
+    "nopath": true,
+    "until": "L5-0.1"
+   },
+   {
+    "at": "L5:legions",
+    "fly": "L5-0.2",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "4 LEGIONS",
+    "he": "4 לגיונות",
+    "cam": [
+     35.1,
+     31.95,
+     150
+    ],
+    "via": [
+     [
+      34.95,
+      32.45
+     ],
+     [
+      35.05,
+      32.1
+     ]
+    ],
+    "from": [
+     34.89,
+     32.5
+    ],
+    "place": "JERUSALEM",
+    "until": "L6-0.1",
+    "ref": "Josephus, The Jewish War"
+   },
+   {
+    "at": "L6",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "70 CE",
+    "he": "חורבן בית המקדש השני",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L7-0.1"
+   },
+   {
+    "at": "L7:carves",
+    "lon": 12.5,
+    "lat": 41.9,
+    "title": "ROME'S LOOT",
+    "he": "השלל של רומא",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L9-0.1"
+   },
+   {
+    "at": "L9",
+    "fly": "L9-0.5",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "BAR KOKHBA",
+    "he": "מרד בר כוכבא",
+    "cam": [
+     35.1,
+     31.6,
+     120
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L9:renames-0.1"
+   },
+   {
+    "at": "L9:renames",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "SYRIA PALAESTINA",
+    "title_size": 92,
+    "he": "השם החדש",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "ref": "Emperor Hadrian, about 135 CE",
+    "until": "L10:Look-0.1"
+   },
+   {
+    "at": "L10:Look",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "LOOK AGAIN",
+    "he": "תסתכלו שוב",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L11-0.1"
+   },
+   {
+    "at": "L11",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "1949",
+    "he": "סמל מדינת ישראל",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L12-0.1"
+   },
+   {
+    "at": "L12",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "TODAY",
+    "he": "היום",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L13-0.1"
+   },
+   {
+    "at": "L14:palm+0.3",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "ISRAEL LIBERATED",
+    "title_size": 92,
+    "he": "ישראל המשוחררת, תש\"ח",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L14:know+0.7"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 71
+   },
+   {
+    "at": "L2",
+    "year": -67
+   },
+   {
+    "at": "L3",
+    "year": -63
+   },
+   {
+    "at": "L4:sixty",
+    "year": 66
+   },
+   {
+    "at": "L6",
+    "year": 70
+   },
+   {
+    "at": "L7:carves",
+    "year": 81
+   },
+   {
+    "at": "L9",
+    "year": 132
+   },
+   {
+    "at": "L9:renames",
+    "year": 135
+   },
+   {
+    "at": "L11",
+    "year": 1949
+   },
+   {
+    "at": "L12",
+    "year": 2026
+   },
+   {
+    "at": "L14",
+    "year": 1948
+   }
+  ],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Josephus, The Jewish War",
+   "year": "75"
+  },
+  {
+   "label": "CNG, RIC II Vespasian",
+   "year": "71"
+  },
+  {
+   "label": "Arch of Titus",
+   "year": "81"
+  },
+  {
+   "label": "Emblem of the State of Israel",
+   "year": "1949"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}

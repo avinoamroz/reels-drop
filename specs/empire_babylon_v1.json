@@ -1,0 +1,706 @@
+{
+ "id": "empire_babylon_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "*Babylon* kept|the receipt.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "Five ninety seven BCE": "597 BCE",
+  "Around nineteen hundred": "Around 1900",
+  "ninety years": "90 years",
+  "Eleven years": "11 years",
+  "is eighteen": "is 18"
+ },
+ "lines": [
+  {
+   "say": "Babylon kept the receipt.",
+   "gap": 0.18
+  },
+  {
+   "say": "For what? For a king it took from Jerusalem.",
+   "sub_he": "קבלה על מה?|על מלך שהיא לקחה מירושלים."
+  },
+  {
+   "say": "Five ninety seven BCE. Nebuchadnezzar surrounds the city. The king of Judah is eighteen.",
+   "sub_he": "נבוכדנצר מקיף את העיר.|מלך יהודה בן 18."
+  },
+  {
+   "say": "He surrenders. Babylon takes him, and thousands of his people.",
+   "sub_he": "הוא נכנע. בבל לוקחת אותו,|ואלפים מבני עמו."
+  },
+  {
+   "say": "Eleven years later, Babylon comes back, and burns the Temple.",
+   "sub_he": "אחרי 11 שנה בבל חוזרת,|ושורפת את בית המקדש."
+  },
+  {
+   "say": "But how do we know it's not just a story?",
+   "sub_he": "אבל איך יודעים שזה לא רק סיפור?"
+  },
+  {
+   "say": "Around nineteen hundred, archaeologists dig up Babylon's palace. And they find clay tablets.",
+   "sub_he": "ארכאולוגים חופרים בארמון של בבל.|ומוצאים לוחות חימר."
+  },
+  {
+   "say": "A list of food rations. Oil, for the king of Judah. And for his five sons.",
+   "sub_he": "רשימה של מנות מזון.|שמן למלך יהודה, ולחמשת בניו."
+  },
+  {
+   "say": "The Bible says he ate from Babylon's table. And here is Babylon, saying the same thing.",
+   "sub_he": "התנ\"ך מספר שהוא אכל על חשבון בבל.|והנה בבל, אומרת אותו דבר."
+  },
+  {
+   "say": "Then Persia walks in. Babylon's empire is over, in less than ninety years.",
+   "sub_he": "ואז פרס נכנסת. האימפריה של בבל|נגמרת, אחרי פחות מ-90 שנה."
+  },
+  {
+   "say": "And the exiles? Many go home. But they bring something back.",
+   "sub_he": "והגולים? רבים חוזרים הביתה.|אבל הם מביאים איתם משהו."
+  },
+  {
+   "say": "Nisan. Tammuz. Kislev. Babylon's month names, still on every Hebrew calendar.",
+   "sub_he": "שמות החודשים של בבל,|עד היום בכל לוח שנה עברי."
+  },
+  {
+   "say": "They build a second Temple. Guess who burned that one? Comment ROME.",
+   "screen": "Who burned the second one? Comment *ROME*",
+   "screen_he": "מי שרף את השני? כתבו ROME"
+  },
+  {
+   "say": "And that king's oil? We only know, because",
+   "sub_he": "והשמן של המלך?|אנחנו יודעים רק כי"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "territory": {
+   "name": "babylon",
+   "color": "#D08A2E",
+   "from": [
+    44.42,
+    32.54
+   ],
+   "keys": [
+    [
+     "L1:king-0.2",
+     0.0
+    ],
+    [
+     "L2-0.1",
+     1.0
+    ],
+    [
+     "L9:Persia",
+     1.0
+    ],
+    [
+     "L9:over",
+     0.0
+    ]
+   ]
+  },
+  "coins": [],
+  "photos": [
+   {
+    "at": 0,
+    "until": "L1:king-0.3",
+    "file": "em_tablet",
+    "fit": "cover",
+    "focus": [
+     0.454,
+     0.482
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "credit": "Clay tablet from Babylon. Berlin museum"
+   },
+   {
+    "at": "L3:takes",
+    "until": "L4-0.05",
+    "file": "em_flight",
+    "fit": "cover",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "focus_to": [
+     0.6,
+     0.5
+    ],
+    "credit": "Painting: James Tissot, about 1900"
+   },
+   {
+    "at": "L6",
+    "until": "L6:tablets-0.3",
+    "file": "bB_vc_babylon",
+    "fit": "cover",
+    "focus": [
+     0.36,
+     0.5
+    ],
+    "focus_to": [
+     0.55,
+     0.52
+    ],
+    "zoom": [
+     1.25,
+     1.3
+    ],
+    "credit": "Babylon, 1932. Library of Congress"
+   },
+   {
+    "at": "L6:tablets-0.3",
+    "until": "L8-0.05",
+    "file": "em_tablet",
+    "fit": "cover",
+    "focus": [
+     0.454,
+     0.482
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "credit": "Ration list, 592 BCE. Bible: 2 Kings 25:30"
+   },
+   {
+    "at": "L8",
+    "until": "L8:here-0.3",
+    "file": "em_ishtar",
+    "fit": "cover",
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "focus_to": [
+     0.55,
+     0.4
+    ],
+    "credit": "Babylon's Ishtar Gate, rebuilt in Berlin"
+   },
+   {
+    "at": "L8:here-0.3",
+    "until": "L9-0.2",
+    "file": "em_tablet",
+    "fit": "cover",
+    "focus": [
+     0.454,
+     0.482
+    ],
+    "zoom": [
+     1.02,
+     1.08
+    ],
+    "credit": "Ration list, 592 BCE. Berlin museum"
+   },
+   {
+    "at": "L3",
+    "until": "L3:takes-0.1",
+    "file": "em_chronicle",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "at": "L11",
+    "until": "L11:Tammuz",
+    "file": "em_cal1",
+    "fit": "cover",
+    "zoom": [
+     1,
+     1
+    ]
+   },
+   {
+    "at": "L11:Tammuz",
+    "until": "L11:Kislev",
+    "file": "em_cal2",
+    "fit": "cover",
+    "zoom": [
+     1,
+     1
+    ]
+   },
+   {
+    "at": "L11:Kislev",
+    "until": "L12",
+    "file": "em_cal3",
+    "fit": "cover",
+    "zoom": [
+     1,
+     1
+    ]
+   },
+   {
+    "at": "L10",
+    "until": "L10:home-0.1",
+    "file": "em_exiles",
+    "fit": "cover",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "credit": "Painting: Eduard Bendemann, 1832"
+   },
+   {
+    "at": "L13",
+    "until": "END",
+    "file": "em_tablet",
+    "fit": "cover",
+    "focus": [
+     0.454,
+     0.482
+    ],
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "credit": "Clay tablet from Babylon. Berlin museum"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:king",
+    "fly": "L1:king-0.6",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "BABYLON",
+    "he": "בבל",
+    "cam": [
+     40.2,
+     32.4,
+     50
+    ],
+    "nopath": true,
+    "place": "BABYLON",
+    "until": "L2-0.1",
+    "cap": "today Iraq",
+    "cap_he": "היום עיראק"
+   },
+   {
+    "at": "L2:Nebuchadnezzar",
+    "fly": "L2",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "THE SIEGE",
+    "he": "המצור",
+    "cam": [
+     35.2,
+     31.75,
+     170
+    ],
+    "via": [
+     [
+      42.0,
+      34.4
+     ],
+     [
+      39.0,
+      35.9
+     ],
+     [
+      36.8,
+      35.4
+     ],
+     [
+      36.2,
+      33.6
+     ],
+     [
+      35.4,
+      32.5
+     ]
+    ],
+    "place": "JERUSALEM",
+    "until": "L3:takes-0.2",
+    "ref": "Babylonian Chronicle, British Museum"
+   },
+   {
+    "at": "L3:takes",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "EXILE",
+    "he": "הגלות",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L4-0.1"
+   },
+   {
+    "at": "L4",
+    "fly": "L4-0.3",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "THE TEMPLE BURNS",
+    "title_size": 92,
+    "he": "חורבן בית ראשון",
+    "cam": [
+     35.2,
+     31.75,
+     210
+    ],
+    "nopath": true,
+    "icon": "🔥",
+    "place": "JERUSALEM",
+    "until": "L5-0.1",
+    "ref": "2 Kings 25"
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.2",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "IS IT TRUE?",
+    "he": "זה באמת קרה?",
+    "cam": [
+     42.5,
+     32.8,
+     70
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L6-0.1"
+   },
+   {
+    "at": "L6",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "THE DIG",
+    "he": "החפירות",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L7-0.1"
+   },
+   {
+    "at": "L7",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "OIL FOR A KING",
+    "title_size": 100,
+    "he": "שמן למלך",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L8-0.1"
+   },
+   {
+    "at": "L8",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "SAME STORY",
+    "he": "אותו סיפור",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L9-0.1"
+   },
+   {
+    "at": "L9:Persia",
+    "fly": "L9-0.2",
+    "lon": 44.42,
+    "lat": 32.54,
+    "title": "PERSIA",
+    "he": "פרס",
+    "cam": [
+     43.0,
+     32.6,
+     38
+    ],
+    "via": [
+     [
+      50.5,
+      31.2
+     ],
+     [
+      47.5,
+      32.6
+     ]
+    ],
+    "from": [
+     52.9,
+     29.9
+    ],
+    "place": "BABYLON",
+    "until": "L10-0.1"
+   },
+   {
+    "at": "L10:home",
+    "fly": "L10-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "GOING HOME",
+    "he": "שיבת ציון",
+    "cam": [
+     38.5,
+     33.2,
+     60
+    ],
+    "via": [
+     [
+      42.0,
+      34.4
+     ],
+     [
+      39.0,
+      35.9
+     ],
+     [
+      36.8,
+      35.0
+     ],
+     [
+      36.2,
+      33.4
+     ]
+    ],
+    "until": "L11-0.1"
+   },
+   {
+    "at": "L11",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title": "STILL HERE",
+    "he": "עדיין כאן",
+    "cam": null,
+    "labels": false,
+    "nopath": true
+   }
+  ],
+  "years": [
+   {
+    "at": "L2",
+    "year": -597
+   },
+   {
+    "at": "L4",
+    "year": -586
+   },
+   {
+    "at": "L6",
+    "year": 1900
+   },
+   {
+    "at": "L7",
+    "year": -592
+   },
+   {
+    "at": "L9:Persia",
+    "year": -539
+   },
+   {
+    "at": "L10:home",
+    "year": -538
+   },
+   {
+    "at": "L11",
+    "year": 2026
+   }
+  ],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Babylonian Chronicle 5, British Museum 21946",
+   "year": "597 BCE"
+  },
+  {
+   "label": "Ration list VAT 16378, Pergamon Museum",
+   "year": "592 BCE"
+  },
+  {
+   "label": "2 Kings 24 to 25",
+   "year": "Bible"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}
