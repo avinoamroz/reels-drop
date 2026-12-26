@@ -17,6 +17,7 @@ Safe layout (14 Dec rules) is on: all text inside x 60 to 920, y 250 to 1500, la
 
 data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-2"):
   cam0      [lon, lat, k]  frame-0 view (k = px per degree of latitude); slow drift until the first flight
+  map_style "holo" (dark blue, cyan glow) | "parchment" (antique paper map, ink text, crimson route); default: dark satellite
   focus     [x, y] screen point the camera centres on (default [490, 860])
   stops     [{at, lon, lat, title, he, icon, flag, cap, cap_he, ref, ref_he, cam, via, from, fly, until, silent,
               branches, icon_dx, icon_dy, labels}]
@@ -271,6 +272,76 @@ class HoloGeo(Geo):
         return out.astype(np.float32) * SHADE, M
 
 
+class ParchmentGeo(Geo):
+    """map_style "parchment" (26 Dec 2026, torah_map_scroll): an antique engraved map. Warm paper anchored to the ground, a faded
+    blue-green sea with engraved coast lines, ink borders, the whole land of Israel in gold with Judea and Samaria (West Bank) and
+    Gaza a slightly different gold and the Green Line in green. The light palette (ink text, crimson route) is PARCH_MAP."""
+    def __init__(s, borders=0.3):
+        super().__init__(); s.borders = float(borders); s.t = 0.0
+        n = 1024; rng = np.random.default_rng(33); f = np.zeros((n, n), np.float32); amp = 1.0
+        for g in (6, 12, 24, 48, 96, 192):                       # periodic noise: the tile wraps without a seam
+            q = np.pad(rng.standard_normal((g, g)).astype(np.float32), 2, mode="wrap"); k = n // g + 1
+            big = cv2.resize(q, None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)[2 * k:-2 * k, 2 * k:-2 * k]
+            f += cv2.resize(big, (n, n), interpolation=cv2.INTER_AREA) * amp; amp *= 0.62
+        s.paper = np.clip(128 + (f - f.mean()) / f.std() * 38, 0, 255).astype(np.uint8)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        d = np.sqrt((np.abs(xx - W / 2) / (W / 2)) ** 4 + (np.abs(yy - H / 2) / (H / 2)) ** 4)
+        s.edge = (1 - 0.30 * np.clip((d - 0.55) / 0.86, 0, 1) ** 1.7)[..., None]
+    def render(s, cam):
+        lon, lat, k = cam; M = s.view(cam); inv = np.linalg.inv(M)
+        c = mt.apply(inv, np.array([[-60, -60], [W + 60, -60], [-60, H + 60], [W + 60, H + 60]], float))
+        vb = (c[:, 0].min(), c[:, 1].min(), c[:, 0].max(), c[:, 1].max())
+        T0 = np.array([[0.022, 0, 0], [0, -0.022, 0], [0, 0, 1.0]])
+        pap = cv2.warpAffine(s.paper, (M @ T0)[:2].astype(np.float32), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP).astype(np.float32)
+        pap = ((pap - 128) / 128)[..., None]
+        mask = np.zeros((H, W), np.uint8); one = np.array([255.0])
+        for code in s.m.world:
+            if code not in ("ISR", "PSE"): mt.fill(mask, M, s.shape[code], one, 1.0, vb)
+        for r in (s.m.sinai, s.m.golan, s.m.isr, s.m.terr): mt.fill(mask, M, r, one, 1.0, vb)
+        mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))        # hairline gaps between neighbours are not coast
+        lakes = [(np.array(p, float), (min(x for x, _ in p), min(y for _, y in p), max(x for x, _ in p), max(y for _, y in p))) for p in LAKES]
+        mt.fill(mask, M, lakes, np.array([0.0]), 1.0, vb)
+        dist = cv2.distanceTransform(255 - mask, cv2.DIST_L2, 5)
+        m = (mask.astype(np.float32) / 255)[..., None]
+        land = _hexf("EFDDB4") * (1 + 0.075 * pap); sea = _hexf("B9C6B4") * (1 + 0.06 * pap)
+        for d0, a_ in ((7, .5), (16, .36), (27, .25), (40, .16), (55, .09)):      # engraved water lines along the coast
+            ln = np.clip(1.6 - np.abs(dist - d0), 0, 1)[..., None] * a_
+            sea = sea * (1 - ln) + _hexf("4F6B66") * ln
+        out = np.clip(sea * (1 - m) + land * m, 0, 255).astype(np.uint8)
+        lw = max(1.0, min(k / 45, 2.2))
+        bord = out.copy()
+        for code in s.m.world:
+            if code not in ("ISR", "PSE"): mt.fill(bord, M, s.shape[code], np.zeros(3, np.float32), 0.0, vb, outline=_hexf("5B4022"), lw=lw)
+        cv2.addWeighted(bord, s.borders, out, 1 - s.borders, 0, out)
+        for pts in RIVERS.values():
+            p = np.round(mt.apply(M, np.array(pts, float)) * mt.SC).astype(np.int32)
+            cv2.polylines(out, [p], False, (138, 132, 92), max(1, int(round(min(4.0, k / 42)))), cv2.LINE_AA, mt.SS)
+        mt.fill(out, M, s.m.isr, _hexf("E0A32E"), 0.62, vb); mt.fill(out, M, s.m.terr, _hexf("C98F2C"), 0.68, vb)
+        mt.fill(out, M, lakes, _hexf("8FA9A0"), 1.0, vb)
+        er = max(1, int(round(lw))); coast = cv2.morphologyEx(mask, cv2.MORPH_GRADIENT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * er + 1, 2 * er + 1)))
+        ca = cv2.GaussianBlur(coast, (0, 0), 0.8).astype(np.float32)[..., None] / 255 * 0.85
+        out = np.clip(out * (1 - ca) + _hexf("3B2817") * ca, 0, 255).astype(np.uint8)
+        mt.fill(out, M, s.m.terr, np.zeros(3, np.float32), 0.0, vb, outline=_hexf("2E8B57"), lw=max(2, min(k / 40, 4)), oalpha=0.95)
+        return out.astype(np.float32) * s.edge, M
+
+
+INK, CRIM, CREAM = "#2A1B0E", "#A3271C", "#FFF7E4"
+PARCH_MAP = {**{h: CRIM for h in ("#FFCD50", "#F2C14E", "#FFD23F", "#FFD93D", "#FFC94D", "#F2A93B")},
+             **{h: "#8E1B12" for h in ("#FFE7A8", "#FFF3D0")},
+             **{h: INK for h in ("#FFFFFF", "#F5F5F7", "#DDE3EC")},
+             "#E6EAF0": "#4A3420", "#BFE9FF": "#5A4028", "#56607A": "#B79F78", "#AEB6C6": "#6B5236",
+             "#0B1730": CREAM, "#000000": "#FFF3D6"}
+PARCH_RGB = {(255, 255, 255): (42, 27, 14), (242, 193, 78): (150, 36, 24), (174, 182, 198): (107, 82, 54)}
+
+
+def parchment_on():
+    """light palette for the whole reel: the literal colours are remapped where they are drawn (base.SKIN), Hebrew too"""
+    global hebrew_img
+    SKIN.update(on=True, family=None, map=dict(PARCH_MAP)); plain = hebrew_img
+    def ink(txt, sz, col=(255, 255, 255)): return plain(txt, sz, PARCH_RGB.get(tuple(col), col))
+    CM.hebrew_img = hebrew_img = ink
+
+
 def smooth(pts, n=14):
     """Catmull-Rom through geo waypoints -> dense polyline"""
     P = [np.array(p, float) for p in pts]
@@ -313,7 +384,9 @@ def run(S):
     if D.get("focus"): FOCUS = tuple(float(x) for x in D["focus"])
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     HOLO = D.get("map_style") == "holo"
-    G = HoloGeo(D.get("borders", 0.3)) if HOLO else Geo()
+    PARCH = D.get("map_style") == "parchment"
+    if PARCH: parchment_on()
+    G = HoloGeo(D.get("borders", 0.3)) if HOLO else ParchmentGeo(D.get("borders", 0.3)) if PARCH else Geo()
     # ---------------------------------------------------------------- stops, camera keys, paths
     cam0 = list(D.get("cam0", [38.0, 33.0, 55.0]))
     ST = []
@@ -359,7 +432,7 @@ def run(S):
     NOTE = D.get("note"); PROG = D.get("progress")
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
-    hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
+    hook_img = hook_make(S, size=118, **(dict(col=(42, 27, 14), gold=(163, 39, 28)) if PARCH else {})); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
 
     # camera timeline: [(t0, t1, cam_from_fn, cam_to)] flights; hold = slow push
     KEYS = []                                      # (fly start, fly end, target cam)
@@ -678,7 +751,7 @@ def run(S):
                 WG.title(cv, c["text"].replace("|", " "), ty, a, 60, maxw=790)
                 if c.get("he"): hebrew(cv, c["he"], CXS(), ty + (118 if two else 82), 46, (242, 193, 78), a)
         out = cv.out().astype(np.float32)
-        out = paste_hook(out, hook_img, t, HOOK_END, HY)
+        out = paste_hook(out, hook_img, t, HOOK_END, HY, halo="light" if PARCH else "dark")
         c2 = Canvas(out)
         if HE:
             with LAY.role("subtitle"):
