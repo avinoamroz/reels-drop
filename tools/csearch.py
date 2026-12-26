@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """csearch worker: photos/search_req.txt lines "tag query" -> photos/search/<tag>.json (Commons file search with license, author, size)"""
 import html, json, os, re, requests
-UA = {"User-Agent": "reels-drop-photos/1.0 (https://github.com/avinoamroz/reels-drop; noam@expressenglish.co.il)"}
+UA = {"User-Agent": "photo-fetch/1.0"}
 API = "https://commons.wikimedia.org/w/api.php"
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 os.makedirs("photos/search", exist_ok=True)
