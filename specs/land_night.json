@@ -1,0 +1,558 @@
+{
+ "id": "land_night",
+ "account": "noamroz__",
+ "template": "land_above",
+ "hook": "*30* *years* of lights|from space",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/land_night_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.08,
+  "maxpause": 0.2,
+  "gap": 0.14
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "Nineteen ninety two.": "1992.",
+  "Two thousand and two.": "2002.",
+  "Twenty twelve.": "2012.",
+  "Twenty twenty two.": "2022.",
+  "twenty twenty two": "2022",
+  "five hundred million": "500 million",
+  "thirty years": "30 years"
+ },
+ "lines": [
+  {
+   "say": "Watch thirty years of lights switch on."
+  },
+  {
+   "say": "This is Israel from space."
+  },
+  {
+   "say": "Nineteen ninety two. Two thousand and two. Twenty twelve. Twenty twenty two."
+  },
+  {
+   "say": "In those thirty years, the population almost doubled."
+  },
+  {
+   "say": "Now, can you find the Dead Sea? It's the black hole, right there."
+  },
+  {
+   "say": "And the brightest spot? Tel Aviv, and the cities around it."
+  },
+  {
+   "say": "Now follow this thin line of light. South, through the desert, all the way to Eilat."
+  },
+  {
+   "say": "But the strangest light is not on land at all."
+  },
+  {
+   "say": "In twenty twenty two, a new star switched on in the sea."
+  },
+  {
+   "say": "It's not a star. It's a ship, pumping gas from under the seabed."
+  },
+  {
+   "say": "And some lights went out. This is Syria. And this is four years later."
+  },
+  {
+   "say": "So one dark picture shows you who is growing, who found gas, and who is at war."
+  },
+  {
+   "say": "And above all these lights, twice a year, fly five hundred million birds. Comment BIRDS, and I'll send it to you."
+  },
+  {
+   "say": "Now, back to the dark."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NOAA; 1992 and 2002 sharpened",
+   "at": "L1",
+   "until": "L2e"
+  },
+  {
+   "label": "Israel Central Bureau of Statistics",
+   "year": 2022,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Energean; NOAA VIIRS",
+   "year": 2022,
+   "at": "L8",
+   "until": "L9e"
+  },
+  {
+   "label": "NOAA VIIRS, 2012 and 2016",
+   "at": "L10",
+   "until": "L10e"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "covers/land_night_bg.jpg",
+  "line1": "Israel at night",
+  "line2": "FROM SPACE",
+  "sub": "FIND THE DEAD SEA",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "kind": "night",
+  "night_years": [
+   1992,
+   2002,
+   2012,
+   2016,
+   2022,
+   20220
+  ],
+  "cam0": [
+   34.95,
+   31.75,
+   370
+  ],
+  "hook_until": "L0e+0.1",
+  "hook_y": 400,
+  "loop_at": "L13",
+  "hook_back": 1.0,
+  "subs_from": "L1",
+  "wave": {
+   "at": 0,
+   "until": "L1e",
+   "from": [
+    34.8,
+    32.07
+   ],
+   "km0": 14,
+   "km1": 620
+  },
+  "nights": [
+   [
+    0,
+    2022
+   ],
+   [
+    "L2",
+    1992,
+    0.25
+   ],
+   [
+    "L2:two",
+    2002,
+    0.25
+   ],
+   [
+    "L2:twenty",
+    2012,
+    0.25
+   ],
+   [
+    "L2:twenty#3",
+    2022,
+    0.25
+   ],
+   [
+    "L6:eilat",
+    20220,
+    0.3
+   ],
+   [
+    "L8:switched",
+    2022,
+    0.35
+   ],
+   [
+    "L10:lights",
+    2012,
+    0.4
+   ],
+   [
+    "L10:this#2",
+    2016,
+    0.5
+   ],
+   [
+    "L11",
+    2022,
+    0.6
+   ]
+  ],
+  "yearbox": [
+   {
+    "at": "L2",
+    "until": "L2:two",
+    "year": 1992,
+    "y": 400
+   },
+   {
+    "at": "L2:two",
+    "until": "L2:twenty",
+    "year": 2002,
+    "y": 400
+   },
+   {
+    "at": "L2:twenty",
+    "until": "L2:twenty#3",
+    "year": 2012,
+    "y": 400
+   },
+   {
+    "at": "L2:twenty#3",
+    "until": "L3",
+    "year": 2022,
+    "y": 400
+   },
+   {
+    "at": "L10:lights+0.2",
+    "until": "L10:this#2",
+    "year": 2012,
+    "y": 380
+   },
+   {
+    "at": "L10:this#2",
+    "until": "L11",
+    "year": 2016,
+    "y": 380
+   }
+  ],
+  "cams": [
+   {
+    "at": "L2",
+    "cam": [
+     34.95,
+     31.75,
+     330
+    ],
+    "dur": 0.8
+   },
+   {
+    "at": "L4",
+    "cam": [
+     35.35,
+     31.5,
+     150
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L5",
+    "cam": [
+     34.88,
+     32.02,
+     105
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L6",
+    "cam": [
+     34.95,
+     31.15,
+     190
+    ],
+    "dur": 0.9
+   },
+   {
+    "at": "L6:south",
+    "cam": [
+     35.02,
+     29.72,
+     125
+    ],
+    "dur": 2.1
+   },
+   {
+    "at": "L7",
+    "cam": [
+     34.6,
+     32.6,
+     330
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L8",
+    "cam": [
+     34.62,
+     33.12,
+     135
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L10",
+    "cam": [
+     37.35,
+     34.6,
+     440
+    ],
+    "dur": 1.0
+   },
+   {
+    "at": "L11",
+    "cam": [
+     35.2,
+     32.2,
+     480
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L13",
+    "cam": [
+     34.95,
+     31.75,
+     370
+    ],
+    "dur": 1.2
+   }
+  ],
+  "borders": {
+   "at": "L1",
+   "until": "L13"
+  },
+  "places": [
+   {
+    "at": "L4:black",
+    "until": "L5",
+    "lon": 35.48,
+    "lat": 31.45,
+    "label": "Dead Sea",
+    "size": 60,
+    "tag": 1,
+    "dy": -300
+   },
+   {
+    "at": "L5:tel",
+    "until": "L6",
+    "lon": 34.8,
+    "lat": 32.07,
+    "label": "Tel Aviv",
+    "size": 64,
+    "tag": 1,
+    "dy": -190
+   },
+   {
+    "at": "L6:eilat",
+    "until": "L7",
+    "lon": 34.95,
+    "lat": 29.55,
+    "label": "Eilat",
+    "size": 60,
+    "tag": 1,
+    "dy": -90
+   },
+   {
+    "at": "L9:ship",
+    "until": "L10",
+    "lon": 34.29,
+    "lat": 33.2,
+    "label": "Karish gas ship",
+    "size": 58,
+    "tag": 1,
+    "dy": -130
+   },
+   {
+    "at": "L10:syria",
+    "until": "L11",
+    "lon": 38.3,
+    "lat": 34.35,
+    "label": "SYRIA",
+    "size": 60
+   },
+   {
+    "at": "L10:syria",
+    "until": "L11",
+    "lon": 38.45,
+    "lat": 36.7,
+    "label": "TURKEY",
+    "size": 44,
+    "a": 0.8
+   },
+   {
+    "at": "L10:syria",
+    "until": "L11",
+    "lon": 35.2,
+    "lat": 34.1,
+    "label": "LEBANON",
+    "size": 40,
+    "a": 0.8
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "lon": 34.0,
+    "lat": 31.9,
+    "label": "Mediterranean",
+    "size": 42,
+    "a": 0.75
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "lon": 36.4,
+    "lat": 31.2,
+    "label": "JORDAN",
+    "size": 44,
+    "a": 0.85
+   },
+   {
+    "at": "L1",
+    "until": "L2",
+    "lon": 33.6,
+    "lat": 31.0,
+    "label": "EGYPT",
+    "size": 44,
+    "a": 0.85
+   }
+  ],
+  "ring": [
+   {
+    "at": "L4:black",
+    "until": "L5",
+    "lon": 35.48,
+    "lat": 31.45,
+    "km": 27
+   },
+   {
+    "at": "L5:tel",
+    "until": "L6",
+    "lon": 34.82,
+    "lat": 32.07,
+    "km": 16
+   },
+   {
+    "at": "L8:switched",
+    "until": "L10",
+    "lon": 34.29,
+    "lat": 33.2,
+    "km": 9
+   }
+  ],
+  "heads": [
+   {
+    "at": "L4",
+    "until": "L4:it's",
+    "text": "Can you find|the *Dead Sea?*",
+    "size": 110,
+    "y": 330
+   },
+   {
+    "at": "L5",
+    "until": "L5:tel",
+    "text": "The *brightest* spot?",
+    "size": 84,
+    "y": 340
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "text": "Follow *the line*",
+    "size": 100,
+    "y": 340
+   },
+   {
+    "at": "L7",
+    "until": "L8",
+    "text": "The strangest|*light*",
+    "size": 110,
+    "y": 330
+   },
+   {
+    "at": "L8",
+    "until": "L9",
+    "text": "A new *star,* 2022",
+    "size": 96,
+    "y": 340
+   },
+   {
+    "at": "L9",
+    "until": "L10",
+    "text": "A ship, *pumping gas*",
+    "size": 80,
+    "y": 340
+   },
+   {
+    "at": "L11:who",
+    "until": "L11:found-0.1",
+    "text": "Who is *growing*",
+    "size": 100,
+    "y": 340
+   },
+   {
+    "at": "L11:found-0.1",
+    "until": "L11:war-0.75",
+    "text": "Who found *gas*",
+    "size": 100,
+    "y": 340
+   },
+   {
+    "at": "L11:war-0.75",
+    "until": "L12",
+    "text": "Who is *at war*",
+    "size": 100,
+    "y": 340
+   }
+  ],
+  "bigs": [
+   {
+    "at": "L3",
+    "until": "L4",
+    "value": 9.7,
+    "from": 5.2,
+    "fmt": "M1",
+    "suffix": " million",
+    "label": "people, up from 5.2 million in 1992",
+    "y": 370,
+    "size": 140,
+    "dur": 1.8
+   }
+  ],
+  "birds": {
+   "at": "L12",
+   "until": "L13",
+   "pts": [
+    [
+     34.6,
+     28.9
+    ],
+    [
+     35.0,
+     30.2
+    ],
+    [
+     35.45,
+     31.8
+    ],
+    [
+     35.6,
+     33.2
+    ],
+    [
+     36.0,
+     34.6
+    ]
+   ]
+  },
+  "comment": {
+   "at": "L12:comment-0.3",
+   "until": "L12e+0.1",
+   "word": "BIRDS",
+   "word_at": "L12:comment",
+   "tease": "*500 million* birds|over these lights",
+   "emoji": "🐦",
+   "dim": 0.74
+  }
+ }
+}
