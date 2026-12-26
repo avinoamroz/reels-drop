@@ -40,6 +40,10 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
   hook_y    hook card centre (default 800)
+  photos    [{at, until, file, credit, focus: [x, y], zoom: [z0, z1], marks: [[x0, y0, x1, y1, at], ...], dim}]  full-bleed real photo over
+            the map (slow zoom; focus = the photo point, 0 to 1, kept at the middle of the picture band; zoom 1 = covers the
+            screen). The map, pins and labels hide under it, titles, captions and subtitles stay. marks: gold boxes in photo
+            fractions, drawn from their anchor. credit: small line at y 1318
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
 """
 import os, sys, math, re
@@ -144,6 +148,7 @@ SEA_DEEP, SEA_SHALLOW = _hexf("07101C"), _hexf("16304A")
 _yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
 VIG = (1 - 0.5 * np.clip(((_xx - W / 2) / (W * 0.75)) ** 2 + ((_yy - H * 0.47) / (H * 0.66)) ** 2, 0, 1))[..., None].astype(np.float32)
 SHADE = (1 - 0.45 * np.clip(1 - _yy / 620, 0, 1) ** 1.4 - 0.55 * np.clip((_yy - 1020) / 520, 0, 1) ** 1.2)[..., None].astype(np.float32)
+PSHADE = (1 - 0.72 * np.clip(1 - _yy / 700, 0, 1) ** 0.8 - 0.80 * np.clip((_yy - 960) / 330, 0, 1) ** 0.9)[..., None].astype(np.float32)   # over photos
 SEAN = (cv2.GaussianBlur(np.random.default_rng(5).normal(0, 1, (H // 4, W // 4)).astype(np.float32), (0, 0), 3) * 6)
 SEAN = cv2.resize(SEAN, (W, H))[..., None]
 del _yy, _xx
@@ -359,6 +364,19 @@ def run(S):
     NOTE = D.get("note"); PROG = D.get("progress")
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
+    PH = []
+    for p in D.get("photos", []):
+        im = cv2.imread(os.path.join(REPO, p["file"]))
+        if im is None: raise SystemExit(f"photo missing: {p['file']}")
+        PH.append(dict(p, im=im, t0=A(p["at"]), t1=A(p["until"]), marks=[(m[:4], A(m[4])) for m in p.get("marks", [])]))
+
+    def photo_mat(p, t):
+        ih, iw = p["im"].shape[:2]; fx, fy = p.get("focus", [0.5, 0.5]); z0, z1 = p.get("zoom", [1.0, 1.08])
+        u = max(0.0, min(1.0, (t - p["t0"] + 0.3) / max(0.1, p["t1"] - p["t0"] + 0.6)))
+        k = max(W / iw, H / ih) * (z0 + (z1 - z0) * u)
+        tx = min(0.0, max(W - iw * k, W / 2 - fx * iw * k)); ty = min(0.0, max(H - ih * k, 860 - fy * ih * k))
+        return np.array([[k, 0, tx], [0, k, ty]], np.float32)
+
     hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
 
     # camera timeline: [(t0, t1, cam_from_fn, cam_to)] flights; hold = slow push
@@ -494,8 +512,25 @@ def run(S):
         endk = max([win(t, c["t0"] - 0.1, c["t1"], 0.35, 0.3) for c in CARDS_S] or [0.0])
         if dimk > 0: base = base * (1 - 0.8 * dimk)
         if endk > 0: base = base * (1 - 0.35 * endk)
+        pha, phs = 0.0, []
+        for p in PH:
+            a = win(t, p["t0"] - 0.15, p["t1"] + 0.15, 0.3, 0.3)
+            if a <= 0.01: continue
+            Mp = photo_mat(p, t)
+            im = cv2.warpAffine(p["im"], Mp, (W, H), flags=cv2.INTER_AREA if Mp[0, 0] < 1 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+            base = base * (1 - a) + im.astype(np.float32) * PSHADE * (p.get("dim", 0.92) * (1 - 0.55 * endk) * a)
+            pha = max(pha, a); phs.append((p, Mp, a))
         cv = Canvas(base)
-        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk)
+        for p, Mp, a in phs:
+            ih, iw = p["im"].shape[:2]
+            for (x0, y0, x1, y1), tm in p["marks"]:
+                ma = a * seg(t, tm, tm + 0.25)
+                if ma <= 0.01: continue
+                X0, Y0 = Mp[0, 0] * x0 * iw + Mp[0, 2], Mp[1, 1] * y0 * ih + Mp[1, 2]
+                cv.rrect(X0, Y0, Mp[0, 0] * (x1 - x0) * iw, Mp[1, 1] * (y1 - y0) * ih, 14, GOLD, 0.14 * ma, stroke=GOLD, lw=6, sa=ma)
+            if p.get("credit"):
+                with LAY.role("credit"): cv.text(p["credit"], CXS(), 1318, 36, "#E6EAF0", 0.85 * a * (1 - endk), maxw=840, shadow=True, minsz=36)
+        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk) * (1 - pha)
         # ---------------- paths (gold, glowing), drawn in order
         for s in ST:
             if t < s["f0"]: continue
@@ -518,13 +553,14 @@ def run(S):
             if not (-100 < x < W + 100 and -100 < y < H + 100): continue
             act = cur is s
             pa = (1.0 if act else 0.6) * pfa * (1 - dimk)
+            if pha > 0.98: continue
             if pa < 0.02: continue
             if act:
                 pr = ((t - s["t"]) * 0.8) % 1.0
-                cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
+                if pha < 0.5: cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
             cv.circ(x, y, 11 if act else 7, GOLD, pa, stroke="#FFFFFF", lw=2.5)
             if act and (s.get("icon") or s.get("flag")):
-                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
+                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk) * (1 - pha)
                 if s.get("icon_hold") is not None: ia *= 1 - seg(t, s["t"] + s["icon_hold"], s["t"] + s["icon_hold"] + 0.4)
                 pop = back(seg(t, s["t"] - 0.05, s["t"] + 0.4, lambda q: q)) if t < s["t"] + 0.4 else 1.0
                 bob = 6 * math.sin((t - s["t"]) * 2.2)
