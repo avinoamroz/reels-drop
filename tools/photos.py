@@ -33,9 +33,8 @@ def commons_title(url):
 
 
 def commons_info(title):
-    r = requests.get(API, params={"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
-                                  "iiprop": "url|extmetadata|size", "iiurlwidth": MAX}, headers=UA, timeout=60)
-    r.raise_for_status()
+    r = get(API, params={"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
+                                  "iiprop": "url|extmetadata|size", "iiurlwidth": MAX})
     page = next(iter(r.json()["query"]["pages"].values()))
     ii = page["imageinfo"][0]
     md = {k: v.get("value") for k, v in ii.get("extmetadata", {}).items()}
@@ -70,16 +69,16 @@ def commons_search(q, min_w=1200):
     raise ValueError(f"no JPEG >= {min_w} px on Commons for: {q}")
 
 
-def get(url):
-    for i in range(4):
+def get(url, params=None):
+    for i in range(7):
         try:
-            r = requests.get(url, headers=UA, timeout=120)
+            r = requests.get(url, params=params, headers=UA, timeout=120)
             if r.status_code == 429 or r.status_code >= 500:
-                time.sleep(5 * (i + 1)); continue
+                time.sleep(min(90, 5 * 2 ** i)); continue
             r.raise_for_status()
             return r
-        except requests.RequestException:
-            if i == 3: raise
+        except requests.RequestException as e:
+            if i == 6 or getattr(e, "response", None) is not None: raise   # 404 and the like: no retry
             time.sleep(5 * (i + 1))
     r.raise_for_status()
 
