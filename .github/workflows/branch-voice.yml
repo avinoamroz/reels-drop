@@ -21,13 +21,14 @@ jobs:
             /voices/
             /voice/golden/
             /voice/scrolls_found_vo*
+            /voice/jerusalem_layers_b_vo*
             /ref/follow_line_tts_t4*
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - name: Tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libcairo2-dev pkg-config libsndfile1 espeak-ng > /dev/null
-          pip install -q --retries 5 pycairo numpy scipy pillow python-bidi soundfile opencv-python-headless requests num2words faster-whisper==1.2.1 "av<15"
+          pip install -q --retries 5 pycairo numpy scipy pillow python-bidi soundfile opencv-python-headless requests num2words faster-whisper==1.2.1
           pip install -q --retries 5 torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q --retries 5 transformers==4.44.2 phonemizer
       - name: Voice
@@ -38,10 +39,11 @@ jobs:
           python - <<'P'
           from faster_whisper import WhisperModel
           m=WhisperModel("small.en",compute_type="int8")
-          import glob,os
+          import glob,os,subprocess
+          import numpy as np
           for f in glob.glob("voice/*_vo.wav"):
               i=os.path.basename(f)[:-7]
-              s,_=m.transcribe(f); open(f"voices/{i}.asr.txt","w").write("\n".join(x.text.strip() for x in s))
+              a=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-ac","1","-ar","16000","-f","f32le","-"],capture_output=True,check=True).stdout,np.float32); s,_=m.transcribe(a); open(f"voices/{i}.asr.txt","w").write("\n".join(x.text.strip() for x in s))
           P
       - name: Commit to this branch
         if: always()
