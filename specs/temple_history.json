@@ -1,0 +1,399 @@
+{
+ "id": "temple_history",
+ "account": "noamroz__",
+ "template": "temple",
+ "hook": "One hill,|*3,000* *years*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -25,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/temple_history_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.0,
+  "gap": 0.2,
+  "maxpause": 0.3
+ },
+ "lines": [
+  {
+   "say": "Three thousand years, on one hill.",
+   "he": "3,000 שנה, על גבעה אחת."
+  },
+  {
+   "say": "The Bible says King Solomon built the First Temple here.",
+   "he": "לפי התנ\"ך, המלך שלמה בנה כאן|את בית המקדש הראשון."
+  },
+  {
+   "say": "Babylon burned it. About seventy years later, the Jews were back, with a second one.",
+   "he": "בבל שרפה אותו. כ-70 שנה אחר כך|היהודים חזרו, עם מקדש שני."
+  },
+  {
+   "say": "King Herod made it enormous. And in the year seventy, Rome tore it down.",
+   "he": "המלך הורדוס הפך אותו לענק.|ובשנת 70 רומא החריבה אותו."
+  },
+  {
+   "say": "Then, for centuries, the hill was mostly left empty.",
+   "he": "ואז, במשך מאות שנים,|ההר נשאר כמעט ריק."
+  },
+  {
+   "say": "In six thirty eight, a Muslim army took Jerusalem. By six ninety one, they had built the Dome of the Rock. Then came the Al-Aqsa Mosque.",
+   "he": "ב-638 צבא מוסלמי כבש את ירושלים.|עד 691 הם בנו את כיפת הסלע.|אחר כך הגיע מסגד אל-אקצא."
+  },
+  {
+   "say": "In ten ninety nine, the Crusaders came, and turned the Dome into a church.",
+   "he": "ב-1099 הגיעו הצלבנים,|והפכו את כיפת הסלע לכנסייה."
+  },
+  {
+   "say": "Less than ninety years later, Saladin made it a Muslim shrine again.",
+   "he": "פחות מ-90 שנה אחר כך|צלאח א-דין החזיר אותה למוסלמים."
+  },
+  {
+   "say": "In nineteen sixty seven, Israel captured the Old City, and handed the running of the site back to the Muslim trust.",
+   "he": "ב-1967 ישראל כבשה את העיר העתיקה,|והחזירה את ניהול המקום לווקף המוסלמי."
+  },
+  {
+   "say": "Today that trust, linked to Jordan, runs it. And Israeli police guard it.",
+   "he": "היום הווקף, שקשור לירדן, מנהל את המקום.|ומשטרת ישראל שומרת עליו."
+  },
+  {
+   "say": "It's the holiest place in Judaism, and the third holiest in Islam.",
+   "he": "זה המקום הכי קדוש ביהדות,|והשלישי בקדושתו באסלאם."
+  },
+  {
+   "say": "But what did that very first Temple look like? Comment first.",
+   "he": "אבל איך נראה המקדש הראשון?|כתבו FIRST בתגובות."
+  },
+  {
+   "say": "Because all of this is...",
+   "he": "כי כל זה הוא..."
+  }
+ ],
+ "subs_replace": {
+  "Three thousand": "3,000",
+  "About seventy": "About 70",
+  "year seventy": "year 70",
+  "six thirty eight": "638",
+  "six ninety one": "691",
+  "ten ninety nine": "1099",
+  "than ninety": "than 90",
+  "nineteen sixty seven": "1967",
+  "Comment first": "Comment FIRST",
+  "this is...": "this is"
+ },
+ "data": {
+  "tail": 0.1,
+  "shots": [
+   {
+    "at": 0,
+    "shot": "lapse",
+    "src": "3D reconstructions, simplified"
+   },
+   {
+    "at": "L1-0.12",
+    "shot": "first",
+    "src": "3D reconstruction. 1 Kings 6 and 7"
+   },
+   {
+    "at": "L2-0.12",
+    "shot": "burn1",
+    "src": "3D reconstruction. 2 Kings 25:9"
+   },
+   {
+    "at": "L2:About-0.12",
+    "shot": "small",
+    "src": "3D reconstruction. Ezra 3 to 6"
+   },
+   {
+    "at": "L3-0.12",
+    "shot": "herod",
+    "src": "3D reconstruction. Josephus, War 5"
+   },
+   {
+    "at": "L3:And-0.12",
+    "shot": "burn2",
+    "marks": {
+     "down": "L3:tore-0.2"
+    },
+    "src": "3D reconstruction. Josephus, War 6"
+   },
+   {
+    "at": "L4-0.12",
+    "shot": "empty",
+    "src": "3D, simplified. Biblical Archaeology Society"
+   },
+   {
+    "at": "L5-0.12",
+    "shot": "dome",
+    "marks": {
+     "build": "L5:By+0.2",
+     "aqsa": "L5:Then+0.35"
+    },
+    "src": "3D, simplified. Biblical Archaeology Society"
+   },
+   {
+    "at": "L6-0.12",
+    "shot": "cross",
+    "marks": {
+     "up": "L6:turned-0.1"
+    },
+    "src": "3D, simplified. Biblical Archaeology Society"
+   },
+   {
+    "at": "L7-0.12",
+    "shot": "moon",
+    "marks": {
+     "up": "L7:made"
+    },
+    "src": "3D, simplified. Biblical Archaeology Society"
+   },
+   {
+    "at": "L8-0.12",
+    "photo": "photos/hic_67.jpg",
+    "kb": [
+     0.45,
+     0.55,
+     1.0,
+     0.62,
+     0.55,
+     1.1
+    ],
+    "src": "Western Wall, 1967. Bamahane, CC BY-SA 3.0"
+   },
+   {
+    "at": "L8:handed-0.12",
+    "photo": "photos/bh_aqsa.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ],
+    "src": "Al-Aqsa. Godot13, CC BY-SA 4.0"
+   },
+   {
+    "at": "L9-0.12",
+    "photo": "photos/wfs_dome.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.12,
+     0.5,
+     0.5,
+     1.0
+    ],
+    "src": "Photo: Berthold Werner, public domain"
+   },
+   {
+    "at": "L10-0.12",
+    "photo": "photos/bm_jlm2.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.15
+    ],
+    "src": "Photo: Berthold Werner, public domain"
+   },
+   {
+    "at": "L11-0.12",
+    "shot": "ask",
+    "src": "3D reconstruction. 1 Kings 6 and 7"
+   },
+   {
+    "at": "L12-0.12",
+    "shot": "loop",
+    "src": "3D reconstructions, simplified"
+   }
+  ],
+  "years": {
+   "at": "L1+0.05",
+   "until": "L10-0.15",
+   "from": -1000,
+   "to": 2026,
+   "stops": [
+    [
+     "L1+0.05",
+     -950,
+     "c"
+    ],
+    [
+     "L2+0.05",
+     -586
+    ],
+    [
+     "L2:Jews-0.1",
+     -516
+    ],
+    [
+     "L3+0.1",
+     -20,
+     "c"
+    ],
+    [
+     "L3:in",
+     70
+    ],
+    [
+     "L4+0.3",
+     600,
+     "",
+     2.6
+    ],
+    [
+     "L5:six-0.1",
+     638
+    ],
+    [
+     "L5:six#2-0.1",
+     691
+    ],
+    [
+     "L5:Then",
+     710,
+     "c"
+    ],
+    [
+     "L6:ten-0.1",
+     1099
+    ],
+    [
+     "L7:Less",
+     1187
+    ],
+    [
+     "L8:nineteen-0.1",
+     1967
+    ],
+    [
+     "L9-0.05",
+     2026
+    ]
+   ]
+  },
+  "labels": [
+   {
+    "at": "L5:Dome",
+    "until": "L5:Then-0.1",
+    "pt": "D",
+    "text": "Dome of the Rock",
+    "size": 60,
+    "dy": 500
+   },
+   {
+    "at": "L5:Mosque-0.4",
+    "until": "L5e+0.2",
+    "pt": "Q",
+    "text": "Al-Aqsa Mosque",
+    "size": 60,
+    "dy": -50
+   },
+   {
+    "at": "L9:trust",
+    "until": "L9e+0.2",
+    "xy": [
+     490,
+     640
+    ],
+    "text": "Runs it: Muslim trust (Waqf)",
+    "size": 58,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L9:Israeli-0.1",
+    "until": "L9e+0.2",
+    "xy": [
+     490,
+     760
+    ],
+    "text": "Guards it: Israeli police",
+    "size": 58,
+    "color": "#7FD4FF"
+   },
+   {
+    "at": "L10:holiest-0.1",
+    "until": "L10e+0.2",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "Judaism: holiest place",
+    "size": 66,
+    "color": "#7FD4FF"
+   },
+   {
+    "at": "L10:third-0.1",
+    "until": "L10e+0.2",
+    "xy": [
+     490,
+     515
+    ],
+    "text": "Islam: third holiest",
+    "size": 66,
+    "color": "#FFD23F"
+   }
+  ],
+  "cta": {
+   "at": "L11:Comment-0.05",
+   "until": "L12-0.1",
+   "word": "FIRST",
+   "sub": "for the First Temple"
+  },
+  "sfx": [
+   {
+    "at": "L2+0.1",
+    "kind": "thud",
+    "db": -18
+   },
+   {
+    "at": "L3:tore",
+    "kind": "thud",
+    "db": -18
+   },
+   {
+    "at": "L5:By+1.6",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L6:turned",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L7:made+0.1",
+    "kind": "thud",
+    "db": -22
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Biblical Archaeology Society, Era by era: the Temple Mount",
+   "year": 2025
+  },
+  {
+   "label": "Hebrew Bible; Josephus, Jewish War",
+   "year": "1st century"
+  },
+  {
+   "label": "Christian Science Monitor, Jerusalem site",
+   "year": 2026
+  }
+ ],
+ "cover": {
+  "shot": "cross/0010",
+  "dim": 0.85,
+  "y": 350,
+  "text": "One hill,|*3,000* *years*",
+  "label": "The Temple Mount"
+ },
+ "caption_en": "One hill, 3,000 years. Two Jewish Temples, a Muslim shrine, a church, and a Muslim shrine again.\n\nAbout 950 BCE: the First Temple, according to the Bible.\n586 BCE: Babylon burns it.\n516 BCE: the Second Temple. Later, Herod makes it enormous.\n70 CE: Rome destroys it.\n691: the Dome of the Rock, and then the Al-Aqsa Mosque.\n1099: the Crusaders turn the Dome into a church.\n1187: Saladin makes it a Muslim shrine again.\n1967: Israel captures the Old City, and hands the running of the site back to the Muslim trust, the Waqf.\n\nComment FIRST for the story of the First Temple\n\nThe 3D pictures are simplified reconstructions. The photos are real.\n\nSources: Biblical Archaeology Society (Era by era: the Temple Mount); the Hebrew Bible; Josephus; Christian Science Monitor (2026).\nPhotos: Bamahane (CC BY-SA 3.0), Godot13 (CC BY-SA 4.0), Berthold Werner, Wikimedia Commons.",
+ "caption_he": "גבעה אחת, 3,000 שנה. שני בתי מקדש, מקום קדוש למוסלמים, כנסייה, ושוב מקום קדוש למוסלמים.\n\nבערך 950 לפנה\"ס: בית המקדש הראשון, לפי התנ\"ך.\n586 לפנה\"ס: בבל שורפת אותו.\n516 לפנה\"ס: בית המקדש השני. אחר כך הורדוס הופך אותו לענק.\n70 לספירה: רומא מחריבה אותו.\n691: כיפת הסלע, ואחריה מסגד אל-אקצא.\n1099: הצלבנים הופכים את כיפת הסלע לכנסייה.\n1187: צלאח א-דין מחזיר אותה למוסלמים.\n1967: ישראל כובשת את העיר העתיקה, ומחזירה את ניהול המקום לווקף המוסלמי.\n\nכתבו FIRST בתגובות ותקבלו את הסרטון על בית המקדש הראשון.\n\nההדמיות הן שחזור פשוט. התמונות אמיתיות.",
+ "hashtags": "#jerusalem #templemount #domeoftherock #history #israel #biblehistory"
+}

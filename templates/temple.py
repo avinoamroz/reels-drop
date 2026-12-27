@@ -15,6 +15,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
          pt: tag on a model point. pts: a measure line between two model points. xy: tag at a fixed place. ph: tag on a photo point
   marksq [{at, until, box: [x0, y0, x1, y1]}]                a highlight drawn round a part of the photo (shares of the photo)
   plans  {at, until}                                          the two floor plans drawn over the photo
+  years  {at, until, from, to, stops: [[at, year], ...], roll}  a year counter that rolls from stop to stop, with a time line under it (BCE = negative; "c" as 3rd item = about)
   cta    {at, until, word, sub}
 cover.shot: a clean 3D frame for the cover, e.g. "open/0000"
 """
@@ -62,6 +63,7 @@ def run(S):
     MQ = [dict(m, t0=A(m["at"]), t1=A(m["until"])) for m in D.get("marksq", [])]
     PL = dict(D["plans"], t0=A(D["plans"]["at"]), t1=A(D["plans"]["until"])) if D.get("plans") else None
     CTA = dict(D["cta"], t0=A(D["cta"]["at"]), t1=A(D["cta"]["until"])) if D.get("cta") else None
+    YR = dict(D["years"], t0=A(D["years"]["at"]), t1=A(D["years"]["until"]), stops=[[A(q[0]), q[1], *q[2:]] for q in D["years"]["stops"]]) if D.get("years") else None
     CH = sub_chunks(T, S.get("subs_replace")); hook_img = hook_make(S); HY = D.get("hook_y", 385)
     HE = [(l["t0"], T.L[k + 1]["t0"] if k + 1 < len(T.L) else T.END, S["lines"][k].get("he")) for k, l in enumerate(T.L)]
     y_ = np.arange(H, dtype=np.float32)[:, None]; VIG = np.repeat(1 - np.clip((y_ - 1120) / 420, 0, 1) ** 1.1 * 0.5, W, 1)
@@ -115,6 +117,18 @@ def run(S):
             x0, y0 = p; x1 = p[0] + (q[0] - p[0]); u = ease(seg(t, m["t0"], m["t0"] + m.get("draw", 0.4)))
             cv.rrect(x0, y0, max(2, (x1 - x0) * u), q[1] - y0, 18, YEL, 0.20 * a, stroke=YEL, lw=8, sa=a)
 
+    def years(cv, t):
+        a = win(t, YR["t0"], YR["t1"], 0.2, 0.2)
+        if a <= 0.01: return
+        st_ = YR["stops"]; k = max([i for i, q in enumerate(st_) if t >= q[0]] or [0]); q = st_[k]; v0 = st_[k - 1][1] if k else q[1]; roll = q[3] if len(q) > 3 else YR.get("roll", 0.5)
+        u = ease(seg(t, q[0], q[0] + roll)); y = v0 + (q[1] - v0) * u; n = int(round(y)) or 1
+        txt = ("c. " if len(q) > 2 and q[2] == "c" else "") + (f"{-n} BCE" if n < 0 else f"{n} CE" if n < 1000 else str(n))
+        tag(cv, txt, CX, 372, a, YEL, 96); x0, x1 = SAFE["x0"] + 40, SAFE["x1"] - 40; X = lambda z: x0 + (x1 - x0) * (z - YR["from"]) / (YR["to"] - YR["from"])
+        cv.line([(x0, 478), (x1, 478)], "#0B1730", 20, 0.7 * a); cv.line([(x0, 478), (x1, 478)], WHITE, 6, 0.55 * a); cv.line([(x0, 478), (max(x0 + 1, X(y)), 478)], YEL, 10, a)
+        for i, z in enumerate(st_):
+            if i <= k: cv.circ(X(z[1]), 478, 9, YEL, a, stroke="#0B1730", lw=3)
+        cv.circ(X(y), 478, 16, YEL, a, stroke="#0B1730", lw=4)
+
     def plans(cv, t):
         """Solomon's Temple as 1 Kings 6 gives it, and Motza at about two thirds of the size. Simplified, doors down."""
         a = win(t, PL["t0"], PL["t1"], 0.25, 0.2)
@@ -141,6 +155,7 @@ def run(S):
         base = cv2.multiply(base, VIG, scale=(1 - dim) / 255)
         cv = Canvas(base); highlight(cv, s_, M, t); labels(cv, s_, pts, M, t)
         if PL: plans(cv, t)
+        if YR: years(cv, t)
         if CTA:
             a = win(t, CTA["t0"], CTA["t1"], 0.2, 0.2)
             if a > 0.01:

@@ -1,0 +1,383 @@
+{
+ "id": "temple_structure",
+ "account": "noamroz__",
+ "template": "temple",
+ "hook": "One stone,|*250* *tons*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -25,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/temple_structure_vo.wav",
+  "tempo": 1.0,
+  "lead": 0.0,
+  "gap": 0.2,
+  "maxpause": 0.3
+ },
+ "lines": [
+  {
+   "say": "This one stone weighs more than two hundred and fifty tons.",
+   "he": "האבן האחת הזאת שוקלת יותר מ-250 טון."
+  },
+  {
+   "say": "It sits inside the Western Wall. And there is no mortar holding it.",
+   "he": "היא נמצאת בתוך הכותל המערבי.|ואין שום מלט שמחזיק אותה."
+  },
+  {
+   "say": "Two thousand years ago, King Herod wanted a giant flat square, on top of a hill.",
+   "he": "לפני 2,000 שנה המלך הורדוס רצה|רחבה ענקית ושטוחה, על ראש גבעה."
+  },
+  {
+   "say": "So he built four huge walls around the hill. The longest one is almost five hundred meters.",
+   "he": "אז הוא בנה ארבעה קירות ענק סביב הגבעה.|הארוך שבהם כמעט 500 מטר."
+  },
+  {
+   "say": "Then he filled in the gap, and paved the top. That's twenty soccer fields.",
+   "he": "אחר כך מילא את הרווח וריצף מלמעלה.|זה 20 מגרשי כדורגל."
+  },
+  {
+   "say": "The stones were cut in quarries on higher ground, so they could move them downhill. Probably with oxen, and wooden rollers.",
+   "he": "את האבנים חצבו במקום גבוה יותר,|כדי להוריד אותן במדרון.|כנראה עם שוורים וגלילי עץ."
+  },
+  {
+   "say": "Look closely. Each stone has a flat frame carved around it. That's how you spot Herod's work.",
+   "he": "תסתכלו מקרוב. לכל אבן יש מסגרת חלקה מסביב.|ככה מזהים את הבנייה של הורדוס."
+  },
+  {
+   "say": "And every row sits about one inch further back than the row below.",
+   "he": "וכל שורה נסוגה בערך 2.5 ס\"מ|מהשורה שמתחתיה."
+  },
+  {
+   "say": "Rome destroyed the Temple on top. But the walls are still standing.",
+   "he": "רומא החריבה את המקדש שלמעלה.|אבל הקירות עדיין עומדים."
+  },
+  {
+   "say": "Most of the Western Wall is hidden today, behind houses and underground.",
+   "he": "רוב הכותל המערבי מוסתר היום,|מאחורי בתים ומתחת לאדמה."
+  },
+  {
+   "say": "Want to know what happened on top? Comment mount.",
+   "he": "רוצים לדעת מה קרה למעלה?|כתבו MOUNT בתגובות."
+  },
+  {
+   "say": "And that giant block?",
+   "he": "והאבן הענקית ההיא?"
+  }
+ ],
+ "subs_replace": {
+  "two hundred and fifty": "250",
+  "than two hundred": "than 250",
+  "and fifty tons": "tons",
+  "five hundred": "500",
+  "twenty soccer": "20 soccer",
+  "Comment mount": "Comment MOUNT"
+ },
+ "data": {
+  "tail": 0.12,
+  "shots": [
+   {
+    "at": 0,
+    "shot": "block",
+    "src": "3D model. Weight: radar study, 2006"
+   },
+   {
+    "at": "L1-0.12",
+    "photo": "photos/tm_great1.jpg",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ],
+    "src": "Western Wall Tunnels. Bukvoed, CC BY 4.0"
+   },
+   {
+    "at": "L1:And-0.12",
+    "shot": "joint",
+    "marks": {
+     "mor": "L1:mortar"
+    },
+    "src": "3D model of the wall"
+   },
+   {
+    "at": "L2-0.12",
+    "shot": "hill",
+    "marks": {
+     "sq": "L2:giant-0.1"
+    },
+    "src": "3D reconstruction, simplified"
+   },
+   {
+    "at": "L3-0.12",
+    "shot": "walls",
+    "marks": {
+     "four": "L3:four-0.1"
+    },
+    "src": "Western wall: 488 m. The others are shorter"
+   },
+   {
+    "at": "L4-0.12",
+    "shot": "fill",
+    "marks": {
+     "fill": "L4:filled",
+     "pave": "L4:paved",
+     "fields": "L4:twenty-0.2"
+    },
+    "src": "3D reconstruction. About 36 acres"
+   },
+   {
+    "at": "L5-0.12",
+    "shot": "haul",
+    "marks": {
+     "ox": "L5:oxen",
+     "rol": "L5:wooden+0.1"
+    },
+    "src": "3D scene. Quarry found at Ramat Shlomo"
+   },
+   {
+    "at": "L6-0.12",
+    "shot": "frame",
+    "marks": {
+     "fr": "L6:flat-0.1"
+    },
+    "src": "3D model of the wall"
+   },
+   {
+    "at": "L6:That's-0.12",
+    "photo": "photos/tm_great2.jpg",
+    "kb": [
+     0.42,
+     0.5,
+     1.0,
+     0.6,
+     0.5,
+     1.12
+    ],
+    "src": "Western Wall Tunnels. Bukvoed, CC BY 4.0"
+   },
+   {
+    "at": "L7-0.12",
+    "shot": "step",
+    "marks": {
+     "inch": "L7:one-0.2",
+     "back": "L7:back"
+    },
+    "src": "3D model. Set back 2 to 3 cm a row"
+   },
+   {
+    "at": "L8-0.12",
+    "shot": "burn",
+    "reel": "temple_second",
+    "src": "3D reconstruction. Josephus, War 6"
+   },
+   {
+    "at": "L8:But-0.12",
+    "photo": "photos/kg_cityd2.jpg",
+    "kb": [
+     0.52,
+     0.06,
+     1.75,
+     0.52,
+     0.1,
+     1.4
+    ],
+    "src": "Photo: Avram Graicer, CC BY-SA 3.0"
+   },
+   {
+    "at": "L9-0.12",
+    "shot": "west",
+    "marks": {
+     "seen": "L9:Western",
+     "house": "L9:behind",
+     "under": "L9:underground-0.25"
+    },
+    "src": "Simplified 3D diagram, not to exact scale"
+   },
+   {
+    "at": "L10-0.12",
+    "photo": "photos/wfs_dome.jpg",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "src": "Photo: Berthold Werner, public domain"
+   },
+   {
+    "at": "L11-0.12",
+    "shot": "loop",
+    "src": "3D model of the wall"
+   }
+  ],
+  "labels": [
+   {
+    "at": "L1:mortar-0.1",
+    "until": "L1e+0.1",
+    "pt": "J",
+    "text": "No mortar",
+    "dy": -170,
+    "size": 72,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L3:longest",
+    "until": "L3e+0.15",
+    "pts": [
+     "S",
+     "N"
+    ],
+    "text": "488 m (1,600 ft)",
+    "size": 62,
+    "dy": -90
+   },
+   {
+    "at": "L4:twenty-0.1",
+    "until": "L4e+0.2",
+    "xy": [
+     490,
+     345
+    ],
+    "text": "20 soccer fields",
+    "size": 84,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L5+0.3",
+    "until": "L5:so-0.1",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "The quarry",
+    "size": 72
+   },
+   {
+    "at": "L5:Probably",
+    "until": "L5e+0.1",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "Researchers' best guess",
+    "size": 60,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L6:That's+0.1",
+    "until": "L6e+0.1",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "The real wall",
+    "size": 72
+   },
+   {
+    "at": "L7:one-0.1",
+    "until": "L7:back+0.35",
+    "pts": [
+     "l",
+     "u"
+    ],
+    "text": "1 inch",
+    "size": 80,
+    "dy": -120
+   },
+   {
+    "at": "L8+0.2",
+    "until": "L8:But-0.2",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "70 CE",
+    "size": 110,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L8:But+0.1",
+    "until": "L8e+0.1",
+    "xy": [
+     490,
+     385
+    ],
+    "text": "Still standing",
+    "size": 84,
+    "color": "#FFD23F"
+   },
+   {
+    "at": "L9:Western+0.1",
+    "until": "L9e+0.15",
+    "pt": "Y",
+    "text": "What you see today",
+    "size": 56,
+    "dy": -70,
+    "color": "#FFD23F"
+   }
+  ],
+  "cta": {
+   "at": "L10:Comment-0.05",
+   "until": "L11-0.12",
+   "word": "MOUNT",
+   "sub": "for its whole story"
+  },
+  "sfx": [
+   {
+    "at": 0.35,
+    "kind": "thud",
+    "db": -18
+   },
+   {
+    "at": "L3:four+0.3",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L3:four+0.7",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L3:four+1.1",
+    "kind": "thud",
+    "db": -22
+   },
+   {
+    "at": "L8+0.1",
+    "kind": "thud",
+    "db": -18
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Western Stone, radar study (Jol and others)",
+   "year": 2006
+  },
+  {
+   "label": "Ritmeyer, Biblical Archaeology Review 15:6",
+   "year": 1989
+  },
+  {
+   "label": "Israel Antiquities Authority, Second Temple quarry",
+   "year": 2013
+  }
+ ],
+ "cover": {
+  "shot": "block/0000",
+  "dim": 0.85,
+  "y": 430,
+  "text": "One stone,|*250* *tons*",
+  "label": "How the Temple Mount was built"
+ },
+ "caption_en": "One stone in the Western Wall weighs about 250 tons or more. And there is no mortar holding it.\n\nYou can still see it in the Western Wall Tunnels. The old number, 500 to 600 tons, was based on a guess about its depth. A radar study in 2006 gave 250 to 300 metric tons.\n\nKing Herod wanted a flat square on top of a hill, so he built four walls around it, filled the gap and paved the top: about 36 acres, roughly 20 soccer fields. The western wall alone is 488 meters (1,600 feet).\n\nHow to spot a Herodian stone: a flat frame carved around it, and every row set back about an inch.\n\nComment MOUNT for the whole story of the Temple Mount\n\nThe 3D pictures are a simplified reconstruction. How the stones were moved is the researchers' best guess. The photos are real.\n\nSources: Western Stone radar study (2006); Leen and Kathleen Ritmeyer, Biblical Archaeology Review; Israel Antiquities Authority.\nPhotos: Bukvoed (CC BY 4.0), Avram Graicer (CC BY-SA 3.0), Berthold Werner, Wikimedia Commons.",
+ "caption_he": "אבן אחת בכותל המערבי שוקלת בערך 250 טון, אולי יותר. ואין שום מלט שמחזיק אותה.\n\nאפשר לראות אותה עד היום במנהרות הכותל. המספר הישן, 500 עד 600 טון, התבסס על ניחוש לגבי העומק שלה. בדיקת מכ\"ם מ-2006 נתנה 250 עד 300 טון.\n\nהורדוס רצה רחבה שטוחה על ראש גבעה. אז הוא הקיף אותה בארבעה קירות, מילא את הרווח וריצף מלמעלה: כ-144 דונם. רק הקיר המערבי באורך 488 מטר.\n\nכתבו MOUNT בתגובות ותקבלו את הסיפור המלא של הר הבית.\n\nההדמיות הן שחזור פשוט. התמונות אמיתיות.",
+ "hashtags": "#jerusalem #westernwall #templemount #herod #archaeology #israel"
+}
