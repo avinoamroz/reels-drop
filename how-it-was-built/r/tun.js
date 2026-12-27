@@ -58,7 +58,9 @@ function planB(t,cam,o){const f=o.fill??1;for(const m of [P.B1,P.B2,P.B3])m.u.fi
  E.C.sky.value=o.sky||0;E.C.sky0.value.set('#f7d9a0');E.C.sky1.value.set('#4b8fd0');B.look(cam);B.draw();
  if(o.crew)for(const [q,c] of [[a,'rgba(255,140,50,.9)'],[b,'rgba(80,190,255,.9)']]){const p=B.p(q[0],-3,q[1]);E.glow(p,95*(1+.1*Math.sin(t*14)),c,.9)}}
 const K=o=>({x:-85,y:0,z:150,d:760,az:24,el:38,sy:-20,...o});
-export function frame(E_,t,w,DUR){const g=E.g;const end=w(170)-.1;
+// Last card: follow, and the word for the last reel of the series (it stays over the loop back to the opening)
+export function frame(E_,t,w,DUR){scenes(E_,t,w,DUR);if(t>=w(165)-.05){E.head(t,w(165)-.05,DUR+1,['Follow and','comment *SKYLINE*'],{sz:104});E.pill('See Tel Aviv *rise from sand*',CX,1150,54,{k:back((t-w(165)-.3)/.25),stroke:E.YEL,fill:'rgba(4,26,66,.97)'})}}
+function scenes(E_,t,w,DUR){const g=E.g;const end=w(170)-.1;
  if(t<w(17)-.08||t>=end){const tt=t>=end?t-DUR:t;const z=E.cams([[-1.2,{x:0,y:8,z:0,d:88,az:0,el:6,sy:20}],[0,{x:0,y:1.25,z:0,d:17.5,az:0,el:3,sy:20}],[w(6)-.25,{x:0,y:1.35,z:0,d:16,az:0,el:3,sy:20},'lin'],[w(9)+.35,{x:0,y:8,z:0,d:88,az:0,el:6,sy:20}],[w(17),{x:0,y:7.6,z:0,d:81,az:3,el:7,sy:20},'lin']],tt);
   sectionA(t>=end?tt+30:t,z,lerp(.8,.68,seg(t,0,2)),{sun:lerp(1.1,2.6,seg(z.d,16,80)),hemi:lerp(1.15,1.4,seg(z.d,16,80))});E.shade(.55,.5);
   if(t>=end)return;E.head(t,-.5,w(6)-.05,['Two teams.','*One tunnel.*'],{sz:118});if(t>w(6)-.05)E.head(t,w(6)-.05,w(12)-.05,['Under a *city*.','In the dark.'],{sz:112});E.head(t,w(12)-.05,w(17)-.08,['How do they','ever *meet?*'],{sz:118});return}
@@ -88,7 +90,7 @@ export function frame(E_,t,w,DUR){const g=E.g;const end=w(170)-.1;
   planB(t,cam,{lid:false,fill:1,u0:1,u1:1,water:last?1:ez(seg(t,w(141),w(151)))});E.shade(.55,.5);
   if(!last){E.head(t,T1,w(141)-.05,['The *strangest* part'],{sz:92});if(t>w(141)-.05){const a=B.p(0,0,0),b=B.p(-128,0,318);const u=seg(t,w(141),w(144));E.pill('SPRING',a[0]+40,a[1]+80,42,{k:back((t-w(141))/.2)*cl((w(147)-t)/.1)});E.pill('POOL',b[0],b[1]-70,42,{k:back((t-w(143))/.2)});
     if(t>w(147)-.05){E.text('*30 cm*',CX,430,165,{k:.85+.15*back((t-w(148)+.1)/.25)});E.text(t>w(151)-.05?'one foot, over 533 meters':'from end to end',CX,518,54)}else E.head(t,w(141)-.05,w(147)-.05,['The floor *drops*'],{sz:104})}}
-  else{E.head(t,w(160)-.05,w(165)-.05,['Like *Israel facts?*'],{sz:96});E.head(t,w(165)-.05,end,['Follow','*@noamroz__*'],{sz:118});E.src('Route simplified, width not to scale')}
+  else{E.head(t,w(160)-.05,w(165)-.05,['Like *Israel facts?*'],{sz:96});E.src('Route simplified, width not to scale')}
   if(!P.inside&&t>w(153)-.05&&!last)E.head(t,w(153)-.05,w(160)-.05,['Still *running*'],{});return}
  E.photo('inside',t,w(153)-.05,w(160)-.05,{k0:1.02,k1:1.2,br:1.1});if(t<w(155)-.05){E.head(t,w(153)-.05,w(155)-.05,['*One foot*'],{sz:140});E.src('The tunnel today. Photo: Ian Scott, CC BY-SA 2.0')}else{E.photo('walk',t,w(155)-.05,w(160)-.05,{k0:1.02,k1:1.14,fx:.66,br:1.15});E.head(t,w(155)-.05,w(160)-.05,['The water','*still runs*'],{sz:118});E.src('Photo: Davidbena, CC BY-SA 4.0')}}
 export function coverArt(E_,w){sectionA(.42,{x:0,y:1.3,z:0,d:16.5,az:0,el:3,sy:-40},.7,{sun:1,hemi:1.1,lit:1.3});E.shade(.6,.75);E.text('Two teams.',540,430,140,{maxw:940});E.text('*One tunnel.*',540,580,140,{maxw:940});E.text('Did they meet?',540,1440,112,{maxw:940});E.pill('JERUSALEM, 700 BCE',540,1580,56,{stroke:E.YEL})}
