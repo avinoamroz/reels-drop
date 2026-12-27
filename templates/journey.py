@@ -46,6 +46,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   path_life seconds after which a path is gone (default: it stays, dimmed); for reels that jump all over the world
   strip     {items: ["40", "50", ...], lit, next, next_at}  series strip under the brand mark for the whole reel: one tick per
             part, the lit one gold; from next_at the `next` tick pulses (the part the closer asks for)
+lines[i].subs   hand-made English subtitle chunks [[number of spoken words, "text shown"], ...]
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
 """
 import os, sys, math, re
@@ -496,6 +497,8 @@ def run(S):
         return out
 
     # ---------------------------------------------------------------- subtitles
+    for l_, L in zip(T.L, [L for L in S["lines"] if L.get("say", "").strip()]):
+        if L.get("subs"): l_["subs"] = L["subs"]
     CH = sub_chunks(T, S.get("subs_replace"))
     CH = [c for c in CH if c[1] >= HOOK_END - 0.05]          # the hook card shows the first line
     # Hebrew subtitle line under the English one (line "sub_he", "|" splits it over the line's English chunks)

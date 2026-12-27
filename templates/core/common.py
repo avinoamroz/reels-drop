@@ -476,6 +476,11 @@ def sub_chunks(T, repl=None):
     CH = []
     for l in T.L:
         cur = []
+        if l.get("subs") and sum(n for n, _ in l["subs"]) == len(l["words"]):      # hand-made chunks [[word count, text], ...]
+            k = 0
+            for n, txt in l["subs"]:
+                CH.append([txt, l["words"][k]["t0"], l["words"][k + n - 1]["t1"]]); k += n
+            continue
         for w in l["words"]:
             cur.append(w)
             if len(cur) >= 6 or re.search(r"[.,?!:;]$", w["w"]) and len(cur) >= 2:
