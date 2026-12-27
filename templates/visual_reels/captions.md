@@ -74,7 +74,9 @@ Photos: Gilabrand and Eitan Ferman (CC BY-SA 3.0), Wikimedia Commons. Voice made
 
 #Shabbat #JewishHistory #Israel
 
-## 15. The scroll (series B, its own word: SCROLL)
+## 15. The scroll that never changed (series B, its own word: SCROLL)
+
+Title for the bot: "The scroll that never changed". It means this one scroll, the Ein Gedi one. Exact line in other reels, do not change: "Comment SCROLL for the scroll that never changed". "How the Dead Sea Scrolls were found" (approved by Noam 27 Dec, word CAVE) asks for it and waits until this reel is live: tell that thread when it is, or if it is dropped.
 
 This burnt lump is a book. It waited 45 years for someone to read it without opening it.
 
