@@ -135,7 +135,7 @@ def run(S):
             cv.rrect(44, y0 - 8, 900, h + 40, 6, "#2A1809", 0.28); cv.rrect(40, y0 - 20, 900, h + 40, 6, "#FFFDF6", 1.0)
             out = cv.out(); out[y0:y0 + h, 60:60 + w] = p; return out
         if k == "route":
-            for i, (x, y, w) in enumerate([(120, 640, 210), (880, 780, 250), (170, 900, 230), (900, 1010, 200), (640, 1130, 300)]):
+            for i, (x, y, w) in enumerate([(110, 745, 190), (880, 780, 250), (170, 900, 230), (900, 1010, 200), (640, 1130, 300)]):
                 p = [(x - w / 2 + w * v, y - math.sin(math.pi * v) * w * 0.27) for v in np.linspace(0, 1, 22)]; a = seg(tt, 0.1 + 0.05 * i, 0.5 + 0.05 * i)
                 cv.line(wob(p, 1.6, i), DARK, 4, 0.75 * a)
                 for j in range(3, 20, 2): cv.line([p[j], (p[j][0] - 10, p[j][1] + 16 + (j * 7) % 13)], DARK, 2, 0.5 * a)
@@ -151,7 +151,7 @@ def run(S):
             u = seg(t, go, there) - seg(t, back, back + 1.5); x, y = pos(u); home = t >= back
             for (nx, ny), nm, on in ((ROAD[0], s_["names"][0], not (0.15 < u)), (ROAD[-1], s_["names"][1], u > 0.9)):
                 cv.circ(nx, ny, 17, RED, a, stroke=DARK, lw=5)
-            serif(cv, s_["names"][0], 470, 612, 62, a, maxw=400); serif(cv, s_["names"][1], 300, 1160, 62, a, maxw=460)
+            serif(cv, s_["names"][0], 385, 612, 62, a, maxw=400); serif(cv, s_["names"][1], 300, 1160, 62, a, maxw=460)
             bus(cv, x, y + 6 - abs(math.sin(t * 16)) * 4, 1 if home else -1, a, 0.95)
             if home:
                 for i in range(2): cv.rrect(x - 30 + 34 * i, y - 122, 26, 40, 8, "#C79A5B", a, stroke=DARK, lw=4, sa=a)
