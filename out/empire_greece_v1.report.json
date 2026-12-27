@@ -1,0 +1,72 @@
+{
+ "id": "empire_greece_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "He stamped *God*|on his coin",
+ "duration": 47.73,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -3.5
+ },
+ "outputs": {
+  "mp4": "out/empire_greece_v1.mp4",
+  "cover": "covers/empire_greece_v1_cover.jpg",
+  "preview": "previews/empire_greece_v1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/empire_greece_v1_0.jpg",
+  "1": "out/frames/empire_greece_v1_1.jpg",
+  "3": "out/frames/empire_greece_v1_3.jpg",
+  "last": "out/frames/empire_greece_v1_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Harvard Art Museums, tetradrachm of Antiochus IV",
+   "year": "175-164 BCE"
+  },
+  {
+   "label": "1 Maccabees 1 to 4",
+   "year": ""
+  },
+  {
+   "label": "Polybius, Histories 26",
+   "year": ""
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/empire_greece_v1.layout.json",
+  "igmask": "previews/empire_greece_v1_igmask.jpg"
+ },
+ "voice": "pre-made voice file voice/empire_greece_v1_vo.wav",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -3.5
+ },
+ "stops": [
+  "ANTIOCHUS",
+  "ALEXANDER",
+  "HIS GENERALS",
+  "150 YEARS",
+  "THE KING",
+  "THE BANS",
+  "THE MACCABEES",
+  "HANUKKAH",
+  "THE MADMAN",
+  "8 NIGHTS"
+ ],
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: 1 Maccabees 1 to 4",
+  "source without year: Polybius, Histories 26"
+ ],
+ "render_s": 174.1
+}
