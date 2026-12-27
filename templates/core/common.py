@@ -765,7 +765,7 @@ def finish(S, final, extra):
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", final, "-vf", "scale=540:-2", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast",
                     "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", os.path.join(REPO, "previews", f"{sid}_540.mp4")], check=True)
     d = dur_of(final); frames = {}
-    for lab, t in (("0", 0.0), ("1", 1.0), ("3", 3.0), ("last", d - 0.05)):
+    for lab, t in (("0", 0.0), ("1", 1.0), ("3", 3.0), ("last", d - 0.15)):
         p = f"out/frames/{sid}_{lab}.jpg"; cv2.imwrite(os.path.join(REPO, p), grab(final, t, 540), [cv2.IMWRITE_JPEG_QUALITY, 85]); frames[lab] = p
     rep = dict(id=sid, account=S.get("account"), template=S.get("template"), hook=S.get("hook"), duration=round(d, 2),
                audio=measure(final), outputs=dict(mp4=f"out/{sid}.mp4", cover=f"covers/{sid}_cover.jpg", preview=f"previews/{sid}_540.mp4"),
