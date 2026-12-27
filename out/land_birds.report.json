@@ -1,0 +1,80 @@
+{
+ "id": "land_birds",
+ "account": "noamroz__",
+ "template": "land_flight",
+ "hook": "*500* *million* birds,|one tiny country",
+ "duration": 54.43,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.5
+ },
+ "outputs": {
+  "mp4": "out/land_birds.mp4",
+  "cover": "covers/land_birds_cover.jpg",
+  "preview": "previews/land_birds_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/land_birds_0.jpg",
+  "1": "out/frames/land_birds_1.jpg",
+  "3": "out/frames/land_birds_3.jpg",
+  "last": "out/frames/land_birds_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Tel Aviv University figure, Jewish Virtual Library",
+   "at": "L0:million",
+   "until": "L1e",
+   "y": 1276
+  },
+  {
+   "label": "Moment magazine",
+   "at": "L3:ride",
+   "until": "L3e",
+   "year": 2011,
+   "y": 1276
+  },
+  {
+   "label": "Krumenacker, counts in Israel",
+   "at": "L5:more",
+   "until": "L6e",
+   "y": 1276
+  },
+  {
+   "label": "Yossi Leshem in Moment magazine",
+   "at": "L8:lost",
+   "until": "L9e",
+   "year": 2011,
+   "y": 1276
+  },
+  {
+   "label": "Jerusalem Post (76%), Moment (88%)",
+   "at": "L10:fell",
+   "until": "L10e",
+   "y": 1276
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/land_birds.layout.json",
+  "igmask": "previews/land_birds_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.5
+ },
+ "voice": "pre-made voice file voice/land_birds_vo.wav",
+ "lint_warnings": [
+  "source without year: Tel Aviv University figure, Jewish Virtual Library",
+  "source without year: Krumenacker, counts in Israel",
+  "source without year: Jerusalem Post (76%), Moment (88%)"
+ ],
+ "render_s": 335.9
+}

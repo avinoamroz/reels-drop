@@ -1,0 +1,81 @@
+{
+ "id": "land_reef",
+ "account": "noamroz__",
+ "template": "land_flight",
+ "hook": "*Snow* to *coral*|in one day",
+ "duration": 62.13,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/land_reef.mp4",
+  "cover": "covers/land_reef_cover.jpg",
+  "preview": "previews/land_reef_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/land_reef_0.jpg",
+  "1": "out/frames/land_reef_1.jpg",
+  "3": "out/frames/land_reef_3.jpg",
+  "last": "out/frames/land_reef_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Pictures: Landsat 8, heights: NASA SRTM",
+   "at": "L0:tonight",
+   "until": "L1e",
+   "year": 2016,
+   "y": 1276
+  },
+  {
+   "label": "Israel Water Authority, Dec 2026",
+   "at": "L5:lowest",
+   "until": "L5e",
+   "y": 1276
+  },
+  {
+   "label": "NASA Earth Observatory",
+   "at": "L7:forty",
+   "until": "L7e",
+   "y": 1276
+  },
+  {
+   "label": "Mongabay",
+   "at": "L10:twenty",
+   "until": "L11e",
+   "year": 2025,
+   "y": 1276
+  },
+  {
+   "label": "Distance: our measure on the map",
+   "at": "L12",
+   "until": "L12e",
+   "y": 1276
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/land_reef.layout.json",
+  "igmask": "previews/land_reef_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "voice": "pre-made voice file voice/land_reef_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: Israel Water Authority, Dec 2026",
+  "source without year: NASA Earth Observatory",
+  "source without year: Distance: our measure on the map"
+ ],
+ "render_s": 550.3
+}

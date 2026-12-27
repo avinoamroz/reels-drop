@@ -68,7 +68,7 @@ def drop(cv, x, y, z, a, t):
 def run(S):
     D = S["data"]; work = workdir(S); use_safe(S); J = build_voice(S, work); T = Timing(J, D.get("tail", 0.3)); A = T.at; END = T.END; LOOP = A(D.get("loop_at"), END + 9)
     G = Terrain(np.load(f"{DATA}/ter_g.npy", mmap_mode="r"), np.load(f"{DATA}/ter_h.npy"), 560000, 3730000, 60, exag=D.get("exag", 1.8)) if D.get("cams") else None
-    WD = Wide() if D.get("wcams") else None; GR = [(A(a), k) for a, k in D["grounds"]]; MT = bool(os.environ.get("TPL_SNAPS"))
+    WD = Wide() if D.get("wcams") else None; GR = [(A(a), k) for a, k in D["grounds"]]
     if G: G.render((35.2, 31.3, 340, 90, 0))                                                          # compile before the workers start
     def curve(K, logs):
         if not K: return None
@@ -115,7 +115,7 @@ def run(S):
 
     def ground(kind, t):
         if os.environ.get("LAYOUT_ONLY") == "1" or LAY.on: return np.full((H, W, 3), 90, np.float32), (G.pose(CAM(t)) if kind == "ter" else WD.view(WCAM(t)))      # text check only: no picture needed
-        return G.render(CAM(t), mt=MT) if kind == "ter" else WD.render(WCAM(t))
+        return G.render(CAM(t)) if kind == "ter" else WD.render(WCAM(t))
 
     def flow(img, M, t, a):
         """the birds as thousands of lights on the wide map"""

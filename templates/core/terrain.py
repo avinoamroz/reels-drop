@@ -3,7 +3,7 @@ straight down to a low flight. The ground is a height grid with a colour picture
 cam = (lon, lat, distance km, pitch degrees, heading degrees): looks at that ground point; pitch 90 = straight down."""
 import math
 import numpy as np, cv2
-from numba import njit, prange
+from numba import njit
 
 
 @njit(fastmath=True, inline="always")
@@ -20,7 +20,7 @@ def _h(D, u, v):
 def _render_py(D, D2, C0, C1, C2, C3, res, ex, ey, ez, R, f, cx, cy, W, H, exag, hmax, fog, sky0, sky1, out, T0, st):
     """st > 1: first pass, one ray every st pixels, writes the distance into T0; st = 1: the picture, each ray starting just before its neighbours' hit"""
     ch, cw = T0.shape
-    for y in prange(0, H, st):
+    for y in range(0, H, st):
         for x in range(0, W, st):
             a, b = (x - cx) / f, (y - cy) / f
             dx, dy, dz = R[0, 0] * a + R[0, 1] * b + R[0, 2], R[1, 0] * a + R[1, 1] * b + R[1, 2], R[2, 0] * a + R[2, 1] * b + R[2, 2]
@@ -59,22 +59,23 @@ def _render_py(D, D2, C0, C1, C2, C3, res, ex, ey, ez, R, f, cx, cy, W, H, exag,
                 L = math.log2(fp) if fp > 1 else 0.0
                 if L > 2.999: L = 2.999
                 l0 = int(L); w1 = L - l0; F = 1 - math.exp(-(t / fog) ** 1.5) if fog > 0 else 0.0
-                for q in range(3):
-                    r0 = r1 = 0.0
-                    for z_ in range(2):
-                        l = l0 + z_; T = C0 if l == 0 else (C1 if l == 1 else (C2 if l == 2 else C3)); m = 1 << l
-                        uu, vv = (u + .5) / m - .5, (v + .5) / m - .5; HH, WW = T.shape[0], T.shape[1]
-                        uu = min(max(uu, 0.0), WW - 2.0); vv = min(max(vv, 0.0), HH - 2.0); i, j = int(uu), int(vv); p, o = uu - i, vv - j
-                        c_ = (T[j, i, q] * (1 - p) + T[j, i + 1, q] * p) * (1 - o) + (T[j + 1, i, q] * (1 - p) + T[j + 1, i + 1, q] * p) * o
-                        if z_ == 0: r0 = c_
-                        else: r1 = c_
-                    out[y, x, q] = (r0 * (1 - w1) + r1 * w1) * (1 - F) + sky0[q] * F
+                r = g_ = b_ = 0.0
+                for z_ in range(2):
+                    l = l0 + z_; wl = w1 if z_ else 1 - w1
+                    if wl <= 0: continue
+                    T = C0 if l == 0 else (C1 if l == 1 else (C2 if l == 2 else C3)); m = 1 << l
+                    uu, vv = (u + .5) / m - .5, (v + .5) / m - .5; HH, WW = T.shape[0], T.shape[1]
+                    uu = min(max(uu, 0.0), WW - 2.0); vv = min(max(vv, 0.0), HH - 2.0); i, j = int(uu), int(vv); p, o = uu - i, vv - j
+                    a0, a1, a2, a3 = (1 - p) * (1 - o) * wl, p * (1 - o) * wl, (1 - p) * o * wl, p * o * wl
+                    r += T[j, i, 0] * a0 + T[j, i + 1, 0] * a1 + T[j + 1, i, 0] * a2 + T[j + 1, i + 1, 0] * a3
+                    g_ += T[j, i, 1] * a0 + T[j, i + 1, 1] * a1 + T[j + 1, i, 1] * a2 + T[j + 1, i + 1, 1] * a3
+                    b_ += T[j, i, 2] * a0 + T[j, i + 1, 2] * a1 + T[j + 1, i, 2] * a2 + T[j + 1, i + 1, 2] * a3
+                out[y, x, 0] = r * (1 - F) + sky0[0] * F; out[y, x, 1] = g_ * (1 - F) + sky0[1] * F; out[y, x, 2] = b_ * (1 - F) + sky0[2] * F
             else:
                 for q in range(3): out[y, x, q] = sky0[q] * (1 - s) + sky1[q] * s
 
 
 _render = njit(fastmath=True)(_render_py)                          # one core: safe inside the encoder's worker processes
-_render_mt = njit(parallel=True, fastmath=True)(_render_py)       # all cores: single stills
 
 
 class Terrain:
@@ -95,10 +96,10 @@ class Terrain:
         e = np.array([x, y, z]) - fwd * d; u, v = (e[0] - s.x0) / s.res, (s.y1 - e[1]) / s.res
         if 0 <= u < s.D.shape[1] and 0 <= v < s.D.shape[0]: e[2] = max(e[2], _h(s.D, u, v) * s.exag + 350)      # never under the ground
         return e, np.stack([right, down, fwd], 1)
-    def render(s, cam, fog=150.0, mt=False):
+    def render(s, cam, fog=150.0):
         e, R = s.pose(cam); out = np.empty((s.H, s.W, 3), np.float32); fg = fog * 1000.0 * max(1.0, cam[2] / 60.0) if cam[3] < 80 else 0.0
         T0 = np.empty(((s.H + 5) // 6, (s.W + 5) // 6), np.float32)
-        for st in (6, 1): (_render_mt if mt else _render)(s.D, s.D2, *s.C, s.res, e[0] - s.x0, s.y1 - e[1], e[2], R, s.f, s.W / 2, s.cy, s.W, s.H, s.exag, s.hmax, fg, s.sky0, s.sky1, out, T0, st)
+        for st in (6, 1): _render(s.D, s.D2, *s.C, s.res, e[0] - s.x0, s.y1 - e[1], e[2], R, s.f, s.W / 2, s.cy, s.W, s.H, s.exag, s.hmax, fg, s.sky0, s.sky1, out, T0, st)
         return out, (e, R)
     def px(s, P, lon, lat, up=0.0, z=None):
         """screen x, y and depth (km); up = metres above the ground, z = metres above the sea instead"""

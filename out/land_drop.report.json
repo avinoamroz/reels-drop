@@ -1,0 +1,95 @@
+{
+ "id": "land_drop",
+ "account": "noamroz__",
+ "template": "land_flight",
+ "hook": "Follow *one* *drop*|of water",
+ "duration": 57.6,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.3
+ },
+ "outputs": {
+  "mp4": "out/land_drop.mp4",
+  "cover": "covers/land_drop_cover.jpg",
+  "preview": "previews/land_drop_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/land_drop_0.jpg",
+  "1": "out/frames/land_drop_1.jpg",
+  "3": "out/frames/land_drop_3.jpg",
+  "last": "out/frames/land_drop_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Pictures: Landsat 8, heights: NASA SRTM",
+   "at": "L0:across",
+   "until": "L1e",
+   "year": 2016,
+   "y": 1276
+  },
+  {
+   "label": "Israel Nature and Parks Authority",
+   "at": "L2",
+   "until": "L2e",
+   "y": 1276
+  },
+  {
+   "label": "Israel Water Authority",
+   "at": "L3:more",
+   "until": "L3e",
+   "year": 2026,
+   "y": 1276
+  },
+  {
+   "label": "Israel Hayom (opened 1964)",
+   "at": "L5:hundred",
+   "until": "L5e",
+   "y": 1276
+  },
+  {
+   "label": "Loftus, Israel Water Authority",
+   "at": "L8:six",
+   "until": "L8e",
+   "year": 2011,
+   "y": 1276
+  },
+  {
+   "label": "US EPA",
+   "at": "L10:almost",
+   "until": "L10e",
+   "year": 2023,
+   "y": 1276
+  },
+  {
+   "label": "Times of Israel (about 80%)",
+   "at": "L11:most",
+   "until": "L11:comment-0.3",
+   "year": 2026,
+   "y": 1276
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/land_drop.layout.json",
+  "igmask": "previews/land_drop_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.3
+ },
+ "voice": "pre-made voice file voice/land_drop_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: Israel Nature and Parks Authority",
+  "source without year: Israel Hayom (opened 1964)"
+ ],
+ "render_s": 690.7
+}
