@@ -1,0 +1,578 @@
+{
+ "id": "origins_yemen_c",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*400+* flights.|One whole *community*.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/origins_yemen_c_vo.wav",
+  "tempo": 1.16,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "More than four hundred": "400+",
+  "five hundred": "500",
+  "nineteen forty seven": "1947",
+  "nineteen forty nine": "1949",
+  "nineteen fifty": "1950",
+  "more than eighty": "more than 80",
+  "eight hundred and fifty": "850",
+  "eight hundred and": "850",
+  "fifty people never": "people never",
+  "forty eight": "48",
+  "more than a hundred": "100+",
+  "forty nine thousand": "49,000",
+  "twenty twenty one": "2021",
+  "Over a thousand": "Over 1,000",
+  "Comment Iraq": "Comment IRAQ",
+  "About four": "About 4"
+ },
+ "sources": [
+  {
+   "label": "Jewish Virtual Library; Alaska Airlines; Times of Israel",
+   "year": 2021
+  }
+ ],
+ "lines": [
+  {
+   "say": "More than four hundred flights. One whole community.",
+   "gap": 0.15
+  },
+  {
+   "say": "Yemen. Jews lived here before Islam. Around the year five hundred, it was even a Jewish kingdom.",
+   "sub_he": "תימן. יהודים חיו כאן לפני האסלאם.|בסביבות שנת 500|זו הייתה אפילו ממלכה יהודית."
+  },
+  {
+   "say": "So why did almost all of them leave?",
+   "sub_he": "אז למה כמעט כולם עזבו?"
+  },
+  {
+   "say": "Start with a law. A Jewish child who was orphaned could be taken, and raised as a Muslim.",
+   "sub_he": "נתחיל בחוק.|ילד יהודי שהתייתם|יכול היה להילקח ולגדול כמוסלמי."
+  },
+  {
+   "say": "December, nineteen forty seven. Riots in Aden kill more than eighty Jews.",
+   "sub_he": "דצמבר 1947.|בפרעות בעדן נרצחים יותר מ-80 יהודים."
+  },
+  {
+   "say": "And Yemen's ruler won't let them out. Then, in May, nineteen forty nine, he says yes.",
+   "sub_he": "ושליט תימן לא נותן להם לצאת.|ואז, במאי 1949, הוא מסכים."
+  },
+  {
+   "say": "Families walk to Aden, across mountains and desert. About eight hundred and fifty people never make it.",
+   "sub_he": "משפחות הולכות ברגל לעדן, דרך הרים ומדבר.|כ-850 איש לא מגיעים."
+  },
+  {
+   "say": "And at the end of the road? For many, the first airplane they have ever seen.",
+   "sub_he": "ובסוף הדרך?|בשביל רבים,|המטוס הראשון שראו בחיים."
+  },
+  {
+   "say": "Some are afraid to board. But they know this verse. I carried you on eagles' wings.",
+   "sub_he": "חלקם מפחדים לעלות.|אבל הם מכירים את הפסוק:|ואשא אתכם על כנפי נשרים."
+  },
+  {
+   "say": "The crew pulls out every seat. A plane built for forty eight takes more than a hundred.",
+   "sub_he": "הצוות מפרק את כל המושבים.|מטוס ל-48 נוסעים לוקח יותר ממאה."
+  },
+  {
+   "say": "By September, nineteen fifty, forty nine thousand people are in Israel.",
+   "sub_he": "עד ספטמבר 1950,|49,000 איש כבר בישראל."
+  },
+  {
+   "say": "But the landing was hard. Over a thousand families, most of them from Yemen, say their children vanished after they arrived.",
+   "sub_he": "אבל הנחיתה הייתה קשה.|יותר מאלף משפחות, רובן מתימן,|מספרות שהילדים שלהן נעלמו אחרי שהגיעו."
+  },
+  {
+   "say": "In twenty twenty one, Israel's government expressed regret, and offered compensation.",
+   "sub_he": "ב-2021 ממשלת ישראל הביעה צער|והציעה פיצויים."
+  },
+  {
+   "say": "And in Yemen today? About four Jews are left.",
+   "sub_he": "ובתימן היום?|נשארו כארבעה יהודים."
+  },
+  {
+   "say": "Next stop, Baghdad. Comment Iraq, and I'll send it to you.",
+   "screen": "Next stop: Baghdad.|Comment *IRAQ*",
+   "screen_he": "התחנה הבאה: בגדאד. כתבו IRAQ",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   40.5,
+   22.6,
+   40
+  ],
+  "hook_y": 800,
+  "highlight": [
+   {
+    "at": -2,
+    "until": "L14:baghdad",
+    "code": "YEM"
+   },
+   {
+    "at": "L14:baghdad",
+    "until": "END-0.4",
+    "code": "IRQ"
+   }
+  ],
+  "extra_labels": [
+   {
+    "text": "YEMEN",
+    "lon": 46.6,
+    "lat": 15.9,
+    "kmin": 20,
+    "prio": 1
+   },
+   {
+    "text": "SAUDI ARABIA",
+    "lon": 44.6,
+    "lat": 23.6,
+    "kmin": 20,
+    "prio": 4
+   },
+   {
+    "text": "RED SEA",
+    "lon": 38.6,
+    "lat": 20.2,
+    "kmin": 25,
+    "prio": 3
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:around",
+    "year": 500,
+    "label": "c. 500 CE"
+   },
+   {
+    "at": "L3",
+    "year": 1921,
+    "label": "1921"
+   },
+   {
+    "at": "L4",
+    "year": 1947,
+    "label": "1947"
+   },
+   {
+    "at": "L5:then",
+    "year": 1949,
+    "label": "1949"
+   },
+   {
+    "at": "L10",
+    "year": 1950,
+    "label": "1950"
+   },
+   {
+    "at": "L12",
+    "year": 2021,
+    "label": "2021"
+   },
+   {
+    "at": "L13",
+    "year": 2025,
+    "label": "2025"
+   }
+  ],
+  "years_until": "L14",
+  "stops": [
+   {
+    "at": "L1",
+    "fly": "L0e-0.2",
+    "nopath": true,
+    "lon": 44.2,
+    "lat": 15.35,
+    "cam": [
+     46.0,
+     16.7,
+     80
+    ],
+    "place": "SANAA",
+    "title": "YEMEN",
+    "title_size": 150,
+    "he": "תימן"
+   },
+   {
+    "at": "L1:around",
+    "nopath": true,
+    "lon": 44.2,
+    "lat": 15.35,
+    "place": "SANAA",
+    "title": "JEWISH KINGDOM",
+    "he": "ממלכת חמיר",
+    "cap": "Himyar, today's Yemen",
+    "ref": "Institute for Advanced Study"
+   },
+   {
+    "at": "L2",
+    "nopath": true,
+    "lon": 44.2,
+    "lat": 15.35,
+    "labels": false,
+    "title": "WHY LEAVE?",
+    "he": "אז למה עזבו?"
+   },
+   {
+    "at": "L4:riots",
+    "fly": "L4",
+    "nopath": true,
+    "lon": 45.03,
+    "lat": 12.8,
+    "cam": [
+     46.0,
+     16.6,
+     82
+    ],
+    "place": "ADEN",
+    "title": "80+ KILLED",
+    "he": "פרעות עדן",
+    "cap": "After the UN vote on a Jewish state",
+    "ref": "Aden, December 1947"
+   },
+   {
+    "at": "L5:yemen's",
+    "nopath": true,
+    "cam": [
+     46.0,
+     16.7,
+     80
+    ],
+    "fly": "L5",
+    "lon": 44.2,
+    "lat": 15.35,
+    "place": "SANAA",
+    "title": "THE GATE IS SHUT",
+    "he": "אסור לצאת"
+   },
+   {
+    "at": "L5:says",
+    "nopath": true,
+    "lon": 44.2,
+    "lat": 15.35,
+    "place": "SANAA",
+    "title": "MAY 1949: YES",
+    "he": "מאי 1949: מותר",
+    "ref": "Jewish Virtual Library"
+   },
+   {
+    "at": "L6:aden",
+    "fly": "L6",
+    "lon": 45.03,
+    "lat": 12.8,
+    "from": [
+     44.2,
+     15.35
+    ],
+    "via": [
+     [
+      44.7,
+      14.3
+     ]
+    ],
+    "cam": [
+     46.0,
+     16.6,
+     80
+    ],
+    "place": "ADEN",
+    "title": "ON FOOT",
+    "he": "ברגל לעדן"
+   },
+   {
+    "at": "L6:about",
+    "nopath": true,
+    "lon": 45.03,
+    "lat": 12.8,
+    "title": "850 DIED",
+    "he": "מתו בדרך",
+    "ref": "J. Schechtman, 1952"
+   },
+   {
+    "at": "L7:first",
+    "nopath": true,
+    "lon": 45.03,
+    "lat": 12.8,
+    "title": "FIRST PLANE EVER",
+    "he": "המטוס הראשון בחיים",
+    "ref": "Alaska Airlines archives"
+   },
+   {
+    "at": "L8:know",
+    "nopath": true,
+    "lon": 45.03,
+    "lat": 12.8,
+    "title": "ON EAGLES' WINGS",
+    "he": "על כנפי נשרים",
+    "ref": "Exodus 19:4",
+    "ref_he": "שמות יט, ד"
+   },
+   {
+    "at": "L9:plane",
+    "nopath": true,
+    "lon": 45.03,
+    "lat": 12.8,
+    "title": "48 SEATS, 100+",
+    "he": "יותר ממאה איש במטוס",
+    "ref": "Alaska Airlines archives"
+   },
+   {
+    "at": "L10:forty",
+    "fly": "L10",
+    "lon": 34.89,
+    "lat": 32.0,
+    "from": [
+     45.03,
+     12.8
+    ],
+    "via": [
+     [
+      43.2,
+      13.2
+     ],
+     [
+      41.4,
+      16.4
+     ],
+     [
+      38.8,
+      20.6
+     ],
+     [
+      36.4,
+      25.0
+     ],
+     [
+      35.0,
+      28.6
+     ]
+    ],
+    "cam": [
+     40.0,
+     24.2,
+     25
+    ],
+    "place": "LOD AIRPORT",
+    "icon": "✈️",
+    "icon_dx": -120,
+    "icon_dy": 0,
+    "title": "49,000",
+    "title_size": 126,
+    "he": "עלו לישראל",
+    "ref": "Jewish Virtual Library"
+   },
+   {
+    "at": "L11:over",
+    "fly": "L11",
+    "nopath": true,
+    "lon": 34.89,
+    "lat": 32.0,
+    "cam": [
+     35.1,
+     31.8,
+     115
+    ],
+    "title": "1,000+ FAMILIES",
+    "he": "פרשת ילדי תימן",
+    "labels": false,
+    "ref": "Times of Israel, 2021"
+   },
+   {
+    "at": "L12:government",
+    "nopath": true,
+    "lon": 34.89,
+    "lat": 32.0,
+    "labels": false,
+    "title": "REGRET, 2021",
+    "he": "הממשלה הביעה צער",
+    "cap": "₪162 million for the families",
+    "ref": "Times of Israel, 2021"
+   },
+   {
+    "at": "L13:about",
+    "fly": "L13",
+    "nopath": true,
+    "lon": 44.2,
+    "lat": 15.35,
+    "cam": [
+     46.6,
+     16.4,
+     70
+    ],
+    "place": "YEMEN TODAY",
+    "skip_labels": [
+     "YEMEN"
+    ],
+    "title": "ABOUT 4 LEFT",
+    "he": "נשארו כארבעה",
+    "ref": "Jewish Chronicle, July 2025"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L3",
+    "until": "L3e",
+    "title": "THE ORPHANS' LAW",
+    "title_size": 88,
+    "he": "גזירת היתומים",
+    "y": 600,
+    "lines": [
+     {
+      "text": "A Jewish orphan: *taken*",
+      "he": "ילד יהודי יתום: נלקח",
+      "delay": 1.2
+     },
+     {
+      "text": "Raised as a *Muslim*",
+      "he": "גדל כמוסלמי",
+      "delay": 3.0
+     }
+    ],
+    "src": "Yemen, enforced from 1921"
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/n8/n8_mc_plane.jpg",
+    "at": -1,
+    "until": "L0:one",
+    "dim": 0.5,
+    "credit": "Aden to Lod: GPO, 1949",
+    "kb": [
+     0.6,
+     0.5,
+     1.0,
+     0.6,
+     0.52,
+     1.1
+    ]
+   },
+   {
+    "file": "templates/photos/n8/n8_mc_walk.jpg",
+    "at": "L6:across",
+    "until": "L6e+0.1",
+    "credit": "Walking to Aden: GPO, 1949",
+    "kb": [
+     0.55,
+     0.5,
+     1,
+     0.45,
+     0.5,
+     1.1
+    ]
+   },
+   {
+    "file": "templates/photos/n8/n8_mc_wait.jpg",
+    "at": "L7:for",
+    "until": "L8:but",
+    "credit": "Aden: Z. Kluger, GPO, 1949",
+    "kb": [
+     0.3,
+     0.5,
+     1,
+     0.55,
+     0.5,
+     1.08
+    ]
+   },
+   {
+    "file": "templates/photos/n8/n8_mc_plane.jpg",
+    "at": "L8:but",
+    "until": "L8e",
+    "credit": "F. Cohen, GPO",
+    "kb": [
+     0.55,
+     0.5,
+     1,
+     0.6,
+     0.5,
+     1.15
+    ]
+   },
+   {
+    "file": "photos/bh_magic.jpg",
+    "at": "L9",
+    "until": "L9e+0.1",
+    "credit": "On board, 1949 to 1950",
+    "kb": [
+     0.5,
+     0.5,
+     1,
+     0.45,
+     0.55,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/or_ye_beitlid.jpg",
+    "at": "L11",
+    "until": "L11:over",
+    "credit": "Beit Lid camp: Z. Kluger, GPO, 1950",
+    "kb": [
+     0.5,
+     0.45,
+     1,
+     0.5,
+     0.4,
+     1.15
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L14",
+    "cam": [
+     43.0,
+     30.5,
+     46
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L14:send",
+    "cam": [
+     40.5,
+     22.6,
+     40
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L13",
+   "L13e"
+  ]
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "templates/photos/n8/n8_mc_walk.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Where are they going?",
+  "line2": "YEMEN'S JEWS",
+  "sub": "400+ FLIGHTS, ONE COMMUNITY",
+  "credit": "Walking to Aden, 1949. Zoltan Kluger, GPO, public domain"
+ },
+ "caption_en": "For many of them, it was the first airplane they had ever seen.\n\nWhere Israelis came from: Yemen.\n\n1. Jews lived in Yemen before Islam. Around the year 500 there was even a Jewish kingdom there, Himyar.\n2. Later, a law let the authorities take orphaned Jewish children and raise them as Muslims. In December 1947, riots in Aden killed more than 80 Jews.\n\nBtw, I'm telling the story of where Israelis came from, one country at a time. Follow @noamroz__ so you don't miss yours 🤍\n\n3. May 1949: Yemen's ruler lets the Jews leave. Families walk to Aden. About 850 people die on the way.\n4. Crews pull out the seats, and a plane built for 48 takes more than 100. By September 1950 about 49,000 people are in Israel.\n5. The landing was hard. Over 1,000 families, most of them from Yemen, say their children vanished after they arrived. Three state commissions concluded that most of the children died of illness. In 2021 the government expressed regret and approved compensation.\n\nComment IRAQ for the story of Iraq's Jews\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "בשביל רבים מהם זה היה המטוס הראשון שראו בחיים.\nמאיפה הגיעו הישראלים: תימן. משפחות הלכו ברגל לעדן, וכ-850 איש מתו בדרך. עד ספטמבר 1950 הגיעו לישראל כ-49,000 איש. גם הקליטה הייתה קשה: יותר מאלף משפחות, רובן מתימן, מספרות שהילדים שלהן נעלמו. ב-2021 הממשלה הביעה צער ואישרה פיצויים.\nכתבו IRAQ ואשלח לכם את הסיפור של יהודי עיראק.",
+ "caption_sources": "Sources: Institute for Advanced Study (Himyar); Alaska Airlines archives; Jewish Virtual Library; J. Schechtman, 1952; Times of Israel, 2021; Jewish Chronicle, July 2025.\nPhotos: Wikimedia Commons, GPO (Zoltan Kluger, Fritz Cohen), public domain. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Yemen",
+  "#JewishHistory"
+ ]
+}
