@@ -100,3 +100,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 26 Dec 09:39: posted Express 18029813752877425 (no caption, May 2024 reel) as FB 2564942684031081 (verified). Skipped 18120986798508931 (3 levels of learning English near duplicate). Guard and verify list runs again ended with the data store OutOfSpaceError warning; list results were fine.
 26 Dec 12:39: posted advocacy 18222344992340087 (friends who learned English from series, Hebrew) as FB 1645878566806123 (verified). Nothing skipped. Guard and verify list runs again ended with the data store OutOfSpaceError warning; list results were fine.
 27 Dec 09:46: posted Express 18010247105610521 (why not translate English words to Hebrew) as FB 1485255526496647 (verified). Nothing skipped.
+27 Dec 12:41: posted advocacy 18042539195771224 (sales calls, spouse in state service, Hebrew) as FB 1538253348201914 (verified). Nothing skipped.
