@@ -3,7 +3,7 @@
 Full screen photos and map, a split-flap ID card (LANGUAGE / FAITH) that flips as the years pass, 100 dots inside the
 country (1 dot = 1%), quote cards. Uses the reels-drop core (templates/core).
 
-  python3 neighbor_card.py egypt|lebanon [--snaps 0,3,8]     paths: NB_DIR (voice, timing, music), NB_PH (photos)
+  python3 neighbor_card.py egypt|lebanon|iraq|jordan [--snaps 0,3,8]     paths: NB_DIR (voice, timing, music), NB_PH (photos)
 """
 import os, sys, json, math, re
 REPO = os.environ.get("REPO", "/home/user/reels-drop"); sys.path[:0] = [REPO + "/templates/core", REPO + "/templates/opener", REPO + "/templates"]
@@ -16,11 +16,14 @@ from holo import Holo, chip, mono
 NB = os.environ.get("NB_DIR", "/tmp/nb"); PH = os.environ.get("NB_PH", "/tmp/nb/ph"); RP = REPO + "/photos"
 GRN = "#35C46A"; CX = 490
 
-NUM = [("Two thousand", "2,000"), ("two thousand", "2,000"), ("four thousand", "4,000"), ("four hundred,", "400,"), ("four hundreds,", "400s,"),
+NUM = [("two thousand and three.", "2003."), ("Two thousand", "2,000"), ("two thousand", "2,000"), ("four thousand", "4,000"), ("four hundred,", "400,"), ("four hundreds,", "400s,"),
        ("Six forty-one.", "641."), ("Twelve hundred", "1,200"), ("twelve hundred,", "1200,"), ("eight thirty-one,", "831,"), ("eighty-four percent", "84%"),
        ("sixteen hundreds,", "1600s,"), ("nineteen thirty-two,", "1932,"), ("Nineteen thirty-two.", "1932."), ("thirty percent.", "30%."), ("six thirties.", "630s."),
        ("Seven hundred", "700"), ("eighteen sixty.", "1860."), ("Nineteen twenty.", "1920."), ("Nineteen seventy-five.", "1975."), ("Nineteen ninety.", "1990."),
-       ("ninety percent", "90%"), ("nineteen eighty-five,", "1985,")]
+       ("ninety percent", "90%"), ("nineteen eighty-five,", "1985,"),
+       ("six hundreds,", "600s,"), ("one thousand,", "1000,"), ("a thousand years", "1,000 years"), ("Nineteen seventeen:", "1917:"), ("four in ten", "4 in 10"), ("Nineteen thirty-three.", "1933."), ("nineteen fifty-one,", "1951,"),
+       ("a hundred and twenty thousand", "120,000"), ("Twenty fourteen.", "2014."), ("One and a half million", "1.5 million"), ("a hundred and fifty thousand.", "150,000."), ("Three hundred", "300"),
+       ("five hundreds,", "500s,"), ("Six thirty-six.", "636."), ("Nineteen twenty-one.", "1921."), ("Nineteen forty-eight.", "1948."), ("Nineteen fifty-four.", "1954."), ("nineteen ninety-four,", "1994,"), ("Hamas", "HAMAS")]
 
 
 def digits(T):
@@ -130,7 +133,7 @@ def source(txt, a, b):
 
 
 AZ = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-COLS = dict(ARABIC=GRN, MUSLIM=GRN, EGYPTIAN=YEL, CHRISTIAN=YEL, ARAMAIC=YEL, HEBREW="#6CC4FF")
+COLS = dict(ARABIC=GRN, MUSLIM=GRN, EGYPTIAN=YEL, CHRISTIAN=YEL, ARAMAIC=YEL, HEBREW="#6CC4FF", JEWISH="#6CC4FF")
 
 
 def flap(cv, x, y, evs, t, al, n=9, tw=62, th=104, ev=None):
@@ -204,7 +207,7 @@ def dots(code, evs, a, b, c0=YEL, c1=GRN):
         M = LASTM[0]; R = abs(M[1, 1]) * d * .36
         for i, (lo, la) in enumerate(P):
             x, y = geo2px(M, lo, la); g = v - i; on = min(1, max(0, g)); rr = R * (1 + .35 * math.sin(math.pi * on)) * eout((t - a - i * .003) / .25) if t < a + .6 else R * (1 + .35 * math.sin(math.pi * on))
-            if a < 0 and on < .5: rr *= 1 + .4 * math.sin(math.pi * seg(t, .45 + .004 * i, 1.0 + .004 * i, lambda q: q))
+            if a < 0 and on < .5: rr *= 1 + .4 * math.sin(math.pi * min(1, max(0, (t - .45 - .004 * i) / .55)))
             cv.circ(x, y, max(rr, .1), c1 if on > .5 else c0, al)
     return f
 
@@ -280,7 +283,7 @@ def egypt(T):
           (look, Map((37.0, 27.0, 46), (33.0, 27.4, 60))), (k[4], Photo(p("amr"), .5, .5)), (k[5], Photo(p("red"), .5, .5, 1.15, 1.0)),
           (k[6], Map((31.0, 27.1, 60), (30.2, 26.7, 74), cy=870)), (k[7], Photo(p("codex"), .5, .4)), (k[8], Photo(RP + "/jl_eg_church_a.jpg", .5, .5)),
           (k[9], Photo(RP + "/jl_eg_cairo.jpg", .5, .5)), (k[10], Map((31.5, 28.6, 70), (33.4, 30.2, 120), isr=A("L10:That"), cy=1010)),
-          (k[11], Photo(RP + "/iia_benyehuda.jpg", .5, .1)), (k[12], Map((35.0, 31.4, 120), (37.5, 30.2, 44), lift={"LBN": (A("L12:next"), "LB"), "IRQ": (A("L12:next") + .15, "IQ"), "JOR": (A("L12:next") + .3, "JO")}, isr=k[12], cy=900))]
+          (k[11], Photo(RP + "/iia_benyehuda.jpg", .5, .1)), (k[12], Map((35.0, 31.4, 120), (37.5, 30.2, 44), lift={"LBN": (A("L12:next"), "LB"), "IRQ": (A("L12:next") + .15, "IQ"), "JOR": (A("L12:next") + .3, "JO")}, isr=k[12], cy=1010))]
     el = [card(-1, k[3] - .6 if False else look, [(-1, "EGYPT")], [("LANGUAGE", [(-2, "EGYPTIAN"), (A("L0:Egyptian") - .1, "EGYPTIAN"), (A("L0:Arabic") - .1, "ARABIC"), (k[1], "EGYPTIAN")], -2),
                                          ("FAITH", [(A("L1:gods") - .1, "OLD GODS"), (A("L2:Christian") - .1, "CHRISTIAN")], A("L1:gods") - .1)]),
           big("2,000 YEARS AGO", k[1], k[2], sz=96, sub="Rome rules"), big("400", k[2], look, sub="Most of Egypt is Christian"),
@@ -301,7 +304,7 @@ def egypt(T):
           word("*That means Israel too*", A("L10:That") - .05, k[11], 1190, 68), lab("EGYPT", 31.0, 28.6, k[10], A("L10:That") - .1, 54, WHITE), lab("ISRAEL", 33.65, 31.95, k[10] + .8, k[11], 44, WHITE), lab("JORDAN", 36.4, 31.2, k[10], k[11], 42),
           source("Photo: Eliezer Ben Yehuda, who revived Hebrew", k[11] + .2, k[12]), big("THE DIFFERENCE", k[11], k[12], sz=96, sub="We brought our language back"),
           card(k[11], k[12], [(0, "LANGUAGE TODAY")], [("EGYPT", [(k[11] - 1, "EGYPTIAN"), (A("L11:lost") - .05, "ARABIC")], k[11] - 1), ("ISRAEL", [(A("L11:We") - .2, "HEBREW")], A("L11:We") - .2)]),
-          big("NEXT NEIGHBOR?", k[12], E, sz=96, sub="Follow @noamroz__"), lab("LEBANON", 35.0, 34.9, A("L12:next"), E, 38, WHITE), lab("ISRAEL", 32.6, 31.7, k[12] + .4, E, 40, WHITE), lab("JORDAN", 37.0, 30.0, A("L12:next") + .4, E, 38, WHITE), lab("IRAQ", 43.4, 32.0, A("L12:next") + .4, E, 44, WHITE), lab("EGYPT", 29.8, 27.2, k[12] + .4, E, 44, WHITE)]
+          big("NEXT NEIGHBOR?", k[12], E, sz=96), lambda cv, t: ctabox(cv, t, k[12], E, "JORDAN", 545, "Follow and comment"), lab("LEBANON", 35.0, 34.9, A("L12:next") + 1.0, E, 38, WHITE), lab("ISRAEL", 32.6, 31.7, k[12] + .4, E, 40, WHITE), lab("JORDAN", 37.0, 30.0, A("L12:next") + .4, E, 38, WHITE), lab("IRAQ", 43.4, 32.0, A("L12:next") + .4, E, 44, WHITE), lab("EGYPT", 29.8, 27.2, k[12] + .4, E, 44, WHITE)]
     ev = [(A("L0:Arabic") - .1, "roll", A("L0:Arabic") + .5), (A("L2:Christian") - .1, "roll", A("L2:Christian") + .5), (k[6] + .5, "roll", k[6] + 1.6), (A("L7:Arabic"), "roll", A("L7:Arabic") + .5), (gt, "roll", A("L4:years")),
           (k[3], "thud", -14), (A("L5:crushed"), "thud", -14), (A("L10:That"), "thud", -14), (A("L4:years"), "ding", -26)] + [(x - .25, "whoosh", -30) for x, _ in bg[1:]]
     return dict(hook="4,000 years of *Egyptian.* Gone?", hend=k[1] - .5, bg=bg, el=el, ev=ev)
@@ -339,16 +342,79 @@ def lebanon(T):
     return dict(hook="Half Christian. Now *30%.* What happened?", hend=k[1] - .5, bg=bg, el=el, ev=ev)
 
 
-def ctabox(cv, t, a, b):
+def ctabox(cv, t, a, b, full="EGYPT", y=760, head="Comment"):
     al = fade(t, a, b)
     if al <= .01: return
-    z = 1 + .03 * math.sin((t - a) * 6); cv.c.save(); cv.c.translate(CX, 760); cv.c.scale(z, z)
-    cv.rrect(-390, -110, 780, 220, 50, "#FFFFFF", al); full = "EGYPT"; n = int(max(0, (t - a - .25) / .09))
-    with LAY.role("cta"): cv.text("Comment", 0, -48, 56, "#4A5B78", al, shadow=False); cv.text(full[:n], 0, 38, 104, "#C4302B", al, shadow=False)
+    z = 1 + .03 * math.sin((t - a) * 6); cv.c.save(); cv.c.translate(CX, y); cv.c.scale(z, z)
+    cv.rrect(-390, -110, 780, 220, 50, "#FFFFFF", al); n = int(max(0, (t - a - .25) / .09))
+    with LAY.role("cta"): cv.text(head, 0, -48, 56, "#4A5B78", al, shadow=False); cv.text(full[:n], 0, 38, 104, "#C4302B", al, shadow=False)
     cv.c.restore()
 
 
-FILES = dict(egypt=("egypt", "nb_egypt"), lebanon=("leb3", "nb_lebanon"))
+def iraq(T):
+    A = T.at; E = T.END; p = lambda n: f"{PH}/{n}.jpg"; k = [A(f"L{i}") - .08 for i in range(14)] + [E]; m = (43.7, 33.1); GREY = "#3A4660"
+    tal = A("L3:They") - .05; now = A("L10:Now") - .05; tod = A("L8:Today") - .05; rule = A("L11:same") - .1; ar = A("L0:Arabic") - .1; ch = A("L2:Christians") - .1
+    bg = [(0, Photo(p("horm"), .3, .5, 1.12, 1.0)), (k[1], Photo(p("em_ishtar"), .2, .3)), (k[2], Photo(p("horm"), .8, .5, 1.0, 1.12)), (k[3], Photo(p("or_iq_tissot"), .5, .5)), (tal, Photo(p("or_iq_talmud"), .5, .3, 1.0, 1.15, dim=.8)),
+          (k[4], Map((43.5, 31.5, 62), (43.9, 32.6, 84), cy=880)), (k[5], Photo(p("samar"), .5, .5)), (k[6], Photo(p("bagh"), .5, .4)), (k[7], Map((43.6, 34.2, 90), (43.0, 36.2, 190), cy=880)),
+          (k[8], Photo(p("or_iq_immig1951"), .6, .5)), (k[9], Photo(RP + "/mcr_mosul_b.jpg", .5, .5)), (k[10], Map((*m, 88), (*m, 82), cy=880)), (k[11], Map((43.0, 32.6, 80), (36.6, 31.6, 110), isr=rule, cy=1010)),
+          (k[12], Photo(p("or_iq_jews1941"), .5, .5)), (k[13], Photo(p("baal"), .5, .5))]
+    el = [card(-1, k[1], [(-1, "IRAQ")], [("LANGUAGE", [(-2, "ARAMAIC"), (ar, "ARABIC")], -2)]),
+          big("2,000 YEARS AGO", k[1], k[2], sz=96, sub="Persian kings rule"), card(k[1], tal, [(0, "IRAQ"), (k[3], "THE JEWS OF BABYLON")], [("LANGUAGE", [(0, "ARAMAIC")], 0), ("FAITH", [(A("L1:prays") - .1, "OLD GODS"), (ch, "CHRISTIAN"), (k[3], "JEWISH")], A("L1:prays") - .1)]),
+          source("Photo: Ishtar Gate of Babylon, 575 BC", k[1] + .2, k[2]), big("600s", k[2], k[3], sub="Biggest group: probably Christians"), source("Photo: Rabban Hormizd Monastery, Iraq", k[2] + .2, k[3]),
+          big("1,000 YEARS", k[3], tal, sz=120, sub="of Jews, before Islam"), source("Painting: James Tissot. Exile: 586 BC", k[3] + .2, tal), big("THE TALMUD", tal, k[4], sz=120, sub="Written in Iraq. In Aramaic."), source("Munich manuscript, 1342", tal + .1, k[4]),
+          big("630s", k[4], k[5], sub="Arab armies take Iraq"), path([(41.2, 27.6), (42.6, 29.6), (44.0, 31.6), (44.5, 33.1)], k[4] + .5, 1.1, k[5]), path([(44.5, 33.1), (43.6, 35.0), (43.1, 36.3)], k[4] + 1.6, .7, k[5]), lab("IRAQ", 42.0, 33.3, k[4], k[5], 60, WHITE), lab("PERSIA", 48.3, 33.6, k[4], k[5], 44), lab("ARABIA", 43.6, 28.2, k[4], k[5], 44),
+          big("YEAR 1000", k[5], k[6], sz=130, sub="Most people are Muslim", sc=GRN), card(k[5], k[6], [(0, "IRAQ")], [("FAITH", [(0, "CHRISTIAN"), (A("L5:most") - .1, "MUSLIM")], 0)]), source("Historian Hugh Kennedy. Minaret: Samarra", k[5] + .2, k[6]),
+          big("1917", k[6], k[7], sub="Baghdad"), tenrow(A("L6:four") - .1, k[7], 760, 4), word("*4 in 10* are Jews", A("L6:four") - .05, k[7], 930, 84), source("Ottoman count: 80,000 of 202,000", A("L6:four"), k[7]),
+          big("1933", k[7], k[8], sub="The Simele massacre"), lambda cv, t: pulse(cv, t, 42.85, 36.86, k[7] + .6, k[8]), lab("SIMELE", 42.85, 36.45, k[7] + .6, k[8], 48, WHITE), word("*600 to 6,000* Assyrians killed", A("L7:massacres") - .05, k[8], 1190, 62), source("British and Assyrian estimates", A("L7:massacres"), k[8]),
+          big("1951", k[8], tod, sub="120,000 Jews are gone"), big("TODAY", tod, k[9], sub="A handful left"), source("Photo: Israel, 1951. Jewish Virtual Library", k[8] + .2, k[9]),
+          big("2014", k[9], k[10], sub="ISIS in Mosul"), word("Convert", A("L9:convert") - .05, k[10], 800, 84), word("Pay", A("L9:pay") - .05, k[10], 940, 84), word("*Or die*", A("L9:or") - .05, k[10], 1080, 84), source("Photo: Al-Tahera Church, Mosul", k[9] + .2, k[10]),
+          big("1.5 MILLION", k[10], now, sz=120, sub="Christians in 2003"), big("UNDER 150,000", now, k[11], sz=100, sub="Christians left"), dots("IRQ", [(0, 0), (now, 90)], k[10], k[11], YEL, GREY), source("1 dot = 15,000 people. US State Department, 2023", k[10] + .2, k[11]),
+          quote([(k[11] + .3, '"conquered *Syria and Iraq*"'), (rule, '"any land the Moslems'), (rule + .25, 'have *conquered by force*"')], "HAMAS CHARTER, ARTICLE 11, 1988", k[11] + .05, k[12], 480), word("*Us* = Israel", A("L11:covers") - .05, k[12], 1190, 72),
+          lab("IRAQ", 42.6, 32.9, k[11], k[12], 54, WHITE), lab("ISRAEL", 33.7, 31.9, rule, k[12], 44, WHITE), lab("JORDAN", 36.6, 30.9, k[11] + .3, k[12], 40),
+          big("THEY CAME HOME", k[12], k[13], sz=100, sub="To Israel"), source("Photo: Iraqi Jews arriving in 1941", k[12] + .1, k[13]),
+          big("WHAT ABOUT LEBANON?", k[13], E, sz=84), lambda cv, t: ctabox(cv, t, k[13], E, "LEBANON")]
+    ev = [(ar, "roll", ar + .5), (ch, "roll", ch + .5), (A("L5:most"), "roll", A("L5:most") + .5), (now, "roll", now + 1.1), (k[4], "thud", -14), (k[7], "thud", -12), (A("L9:or"), "thud", -14), (rule, "thud", -14), (k[13] + .2, "ding", -24)] + [(x - .25, "whoosh", -30) for x, _ in bg[1:]]
+    return dict(hook="Iraq spoke the language of *Jesus*", hend=k[1] - .3, bg=bg, el=el, ev=ev)
+
+
+def pulse(cv, t, lon, lat, a, b):
+    al = fade(t, a, b)
+    if al <= .01: return
+    x, y = geo2px(LASTM[0], lon, lat); u = ((t - a) % .9) / .9; cv.circ(x, y, 20 + 70 * u, RED, al * .5 * (1 - u)); cv.circ(x, y, 20, RED, al)
+
+
+def count(n, a, d, b, x, y, sz, suf=""):
+    def f(cv, t):
+        al = fade(t, a, b)
+        if al > .01:
+            with LAY.role("title"): cv.text(f"{int(round(n * eout((t - a) / d))):,}{suf}", x, y, sz, YEL, al)
+    return f
+
+
+def jordan(T):
+    A = T.at; E = T.END; p = lambda n: f"{PH}/{n}.jpg"; k = [A(f"L{i}") - .08 for i in range(13)] + [E]; m = (36.9, 31.2); GREY = "#3A4660"
+    ham = A("L10:Hamas") - .08; ch = A("L2:Christian") - .1; jer = A("L3:And") - .05; three = A("L9:not") - .1; q = (k[6] - k[5]) / 5
+    bg = [(0, Map((*m, 178), (*m, 160), cy=880)), (k[1], Photo(RP + "/ik_petra.jpg", .5, .5)), (k[2], Photo(p("jerash"), .5, .5)), (k[3], Photo(p("madaba2"), .35, .4, 1.0, 1.1)), (jer, Photo(p("madaba2"), .42, .4, 1.1, 1.4)),
+          (k[4], Map((37.6, 30.6, 120), (36.2, 32.2, 230), cy=880)), (k[5], Map((*m, 178), (*m, 165), cy=880)), (k[6], Photo(RP + "/wbeb_church.jpg", .42, .5)), (k[7], Photo(p("hurva"), .66, .5)), (k[8], Photo(p("wein3"), .5, .5, 1.0, 1.05)),
+          (k[9], Photo(RP + "/jl_jo_amman.jpg", .5, .5)), (k[10], Photo(p("peace"), .5, .5, 1.0, 1.05)), (ham, Photo(p("mesh"), .5, .3)), (k[11], Photo(RP + "/n8_han_wall.jpg", .5, .6)), (k[12], Photo(p("ctes"), .5, .5))]
+    el = [dots("JOR", [(-9, 0), (999, 0)], -1, k[1], YEL, GREY), source("1 dot = 3 churches, not exact places. Schick", -1, k[1]),
+          big("2,000 YEARS AGO", k[1], k[2], sz=96, sub="The Nabataeans"), card(k[1], k[3], [(0, "JORDAN")], [("WRITING", [(A("L1:Aramaic") - .1, "ARAMAIC")], k[1]), ("FAITH", [(A("L1:pray") - .1, "OLD GODS"), (ch, "CHRISTIAN")], A("L1:pray") - .1)]),
+          big("500s", k[2], k[3], sub="Mostly Christian"), source("Historian Robert Schick. Photo: church in Jerash", k[2] + .1, k[3]),
+          big("500s", k[3], jer, sub="A church floor in Madaba"), big("JERUSALEM", jer, k[4], sz=130, sub="In the middle of the map"), source("Oldest map of the Holy Land. National Geographic", k[3] + .2, k[4]),
+          big("636", k[4], k[5], sub="Arab armies beat Byzantium"), path([(39.3, 27.6), (38.0, 29.6), (36.7, 31.6), (36.02, 32.68)], k[4] + .4, 1.4, k[5]), lab("YARMOUK", 35.55, 32.95, k[4] + 1.6, k[5], 46, WHITE), lab("JORDAN", 37.0, 31.0, k[4], k[5], 54, WHITE), lambda cv, t: pulse(cv, t, 35.95, 32.72, k[4] + 1.8, k[5]),
+          big("CENTURIES", k[5], k[6], sz=120, sub="The churches empty slowly"), dots("JOR", [(0, 0)] + [(k[5] + .2 + q * i, 24 * (i + 1)) for i in range(4)], k[5], k[6], YEL, GREY), source("Decline from the late 700s on. Schick", k[5] + .1, k[6]),
+          big("1921", k[6], k[7], sub="Prince Abdullah, from Mecca", y=990), source("Photo: Abdullah with Churchill, Jerusalem, 1921", k[6] + .2, k[7]),
+          big("1948", k[7], k[8], sub="Jordan's army in Jerusalem"), word("*Every Jew* has to leave", A("L7:every") - .05, k[8], 680, 76), source("Photo: soldier with a Torah scroll, Hurva ruins", k[7] + .2, k[8]),
+          quote([(k[8] + .5, '"not a *single Jew* remains'), (A("L8:remains") - .1, 'in the Jewish Quarter"')], "JORDANIAN COMMANDER, 1948", k[8] + .05, k[9], 1090), source("Quoted in Haaretz, 2006. Photo: the surrender", k[8] + .2, k[9]),
+          big("1954", k[9], k[10], sub="Who can be a citizen?"), quote([(A("L9:law") - .05, '"Any person who,'), (three, '*not being Jewish*..."')], "JORDAN'S NATIONALITY LAW", A("L9:law") - .2, k[10], 860), source("Law No. 6 of 1954, Article 3", A("L9:law"), k[10]),
+          big("1994", k[10], ham, sub="Jordan makes peace with Israel"), source("Photo: Yitzhak Rabin and King Hussein", k[10] + .2, ham), quote([(A("L10:want") - .05, '"from the sea to the river,'), (A("L10:sea") - .05, 'from *north to south*"')], "HAMAS LEADER MESHAAL, 2012", ham + .05, k[11], 1040), source("Khaled Meshaal, Gaza rally. Al Jazeera", ham + .1, k[11]),
+          big("NEVER AGAIN", A("L11:Never") - .05, k[12], sz=120), big("JERUSALEM", k[11], A("L11:Never") - .06, sz=120, sub="We've seen it without Jews"),
+          big("WHAT ABOUT IRAQ?", k[12], E, sz=96), lambda cv, t: ctabox(cv, t, k[12], E, "IRAQ")]
+    ev = [(ch, "roll", ch + .5), (k[5] + .2, "roll", k[6] - .5), (k[4], "thud", -14), (k[7], "thud", -12), (three, "thud", -14), (ham, "thud", -12), (k[12] + .2, "ding", -24)] + [(x - .25, "whoosh", -30) for x, _ in bg[1:]]
+    return dict(hook="*300* ancient churches. In Jordan?", hend=k[1] - .3, bg=bg, el=el, ev=ev)
+
+
+FILES = dict(iraq=("iraq", "nb_iraq"), jordan=("jordan", "nb_jordan"), egypt=("egypt", "nb_egypt"), lebanon=("leb3", "nb_lebanon"))
 
 
 def main():
@@ -377,8 +443,8 @@ def main():
     out = f"/tmp/nb/out/{sid}.mp4"; os.makedirs("/tmp/nb/out", exist_ok=True); C.REPO = "/tmp/nb"
     au = None
     if "--layout" not in sys.argv:
-        S["music"]["bed"] = "file:music.wav"; print(C.build_mix(S, T, "/tmp/nb/out", R["ev"], vo_path=f"{NB}/{fk}_vo.wav", dur=dur))
-        au = f"/tmp/nb/out/{sid}.m4a"; os.replace("/tmp/nb/out/mix.m4a", au)
+        S["music"]["bed"] = "file:music.wav"; mx = f"/tmp/nb/out/{sid}_mix"; os.makedirs(mx, exist_ok=True); print(C.build_mix(S, T, mx, R["ev"], vo_path=f"{NB}/{fk}_vo.wav", dur=dur))
+        au = f"/tmp/nb/out/{sid}.m4a"; os.replace(f"{mx}/mix.m4a", au)
     try: C.encode(frame, dur, au, out)
     except C.LayoutOnly: return
     print(out, C.measure(out), C.dur_of(out))
