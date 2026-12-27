@@ -1,0 +1,69 @@
+{
+ "id": "land_night",
+ "account": "noamroz__",
+ "template": "land_above",
+ "hook": "*30* *years* of lights|from space",
+ "duration": 47.3,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/land_night.mp4",
+  "cover": "covers/land_night_cover.jpg",
+  "preview": "previews/land_night_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/land_night_0.jpg",
+  "1": "out/frames/land_night_1.jpg",
+  "3": "out/frames/land_night_3.jpg",
+  "last": "out/frames/land_night_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "NOAA; 1992 and 2002 sharpened",
+   "at": "L1",
+   "until": "L2e"
+  },
+  {
+   "label": "Israel Central Bureau of Statistics",
+   "year": 2022,
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "Energean; NOAA VIIRS",
+   "year": 2022,
+   "at": "L8",
+   "until": "L9e"
+  },
+  {
+   "label": "NOAA VIIRS, 2012 and 2016",
+   "at": "L10",
+   "until": "L10e"
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/land_night.layout.json",
+  "igmask": "previews/land_night_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/land_night_vo.wav",
+ "lint_warnings": [
+  "source without year: NOAA; 1992 and 2002 sharpened",
+  "source without year: NOAA VIIRS, 2012 and 2016"
+ ],
+ "render_s": 220.3
+}

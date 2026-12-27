@@ -1,0 +1,82 @@
+{
+ "id": "land_deadsea",
+ "account": "noamroz__",
+ "template": "land_above",
+ "hook": "The *Dead Sea*|is *disappearing*",
+ "duration": 51.73,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/land_deadsea.mp4",
+  "cover": "covers/land_deadsea_cover.jpg",
+  "preview": "previews/land_deadsea_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/land_deadsea_0.jpg",
+  "1": "out/frames/land_deadsea_1.jpg",
+  "3": "out/frames/land_deadsea_3.jpg",
+  "last": "out/frames/land_deadsea_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Satellites: Landsat 1972, Sentinel-2 2026",
+   "at": "L1:fifty",
+   "until": "L4e"
+  },
+  {
+   "label": "CNN",
+   "year": 2026,
+   "at": "L5:not",
+   "until": "L6e"
+  },
+  {
+   "label": "Israel Water Authority, Oct 1976 to Dec 2026",
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "CNN",
+   "year": 2026,
+   "at": "L9:the#2",
+   "until": "L9e"
+  },
+  {
+   "label": "CNN, 2026 (holes: drawing)",
+   "at": "L10:ground",
+   "until": "L10e"
+  },
+  {
+   "label": "Geological Survey of Israel",
+   "at": "L11:scientists",
+   "until": "L11e"
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/land_deadsea.layout.json",
+  "igmask": "previews/land_deadsea_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/land_deadsea_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: Satellites: Landsat 1972, Sentinel-2 2026",
+  "source without year: Israel Water Authority, Oct 1976 to Dec 2026",
+  "source without year: CNN, 2026 (holes: drawing)",
+  "source without year: Geological Survey of Israel"
+ ],
+ "render_s": 232.4
+}
