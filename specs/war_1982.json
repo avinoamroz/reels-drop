@@ -1,0 +1,575 @@
+{
+ "id": "war_1982",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "*40* km planned.|*18* years long.",
+ "lines": [
+  {
+   "say": "It was meant to stop after forty kilometers. It lasted eighteen years.",
+   "sub_he": "זה היה אמור להיעצר אחרי 40 קילומטר|זה נמשך 18 שנה"
+  },
+  {
+   "say": "For years, the PLO attacks northern Israel from Lebanon.",
+   "sub_he": "במשך שנים אש\"ף תוקף את צפון ישראל מלבנון"
+  },
+  {
+   "say": "June nineteen eighty-two. Palestinian gunmen shoot Israel's ambassador in London. Three days later, Israel goes in.",
+   "sub_he": "יוני 1982. מחבלים פלסטינים יורים בשגריר ישראל בלונדון|שלושה ימים אחרי, ישראל נכנסת"
+  },
+  {
+   "say": "In the sky, Syria loses over eighty jets. Israel loses one.",
+   "sub_he": "באוויר, סוריה מאבדת יותר מ-80 מטוסים|ישראל מאבדת אחד"
+  },
+  {
+   "say": "But the army does not stop. It goes all the way to Beirut.",
+   "sub_he": "אבל הצבא לא עוצר|הוא מגיע עד ביירות"
+  },
+  {
+   "say": "After a two-month siege, over fourteen thousand PLO fighters leave Lebanon.",
+   "sub_he": "אחרי מצור של חודשיים|יותר מ-14,000 לוחמי אש\"ף עוזבים את לבנון"
+  },
+  {
+   "say": "Then, the darkest week. Lebanon's new president is murdered. A Christian militia, allied with Israel, kills hundreds in Sabra and Shatila. Maybe thousands.",
+   "sub_he": "ואז השבוע האפל ביותר. נשיא לבנון הנבחר נרצח|מיליציה נוצרית, בעלת ברית של ישראל|הורגת מאות בסברה ושתילה. אולי אלפים"
+  },
+  {
+   "say": "Israelis fill the streets in protest. An Israeli inquiry forces out the defense minister, Ariel Sharon.",
+   "sub_he": "ישראלים יוצאים לרחובות במחאה|ועדת חקירה ישראלית מביאה להדחת שר הביטחון, אריאל שרון"
+  },
+  {
+   "say": "The price? About six hundred and fifty Israelis. In Lebanon, seventeen thousand or more.",
+   "sub_he": "המחיר? כ-650 ישראלים|בלבנון, 17,000 ויותר"
+  },
+  {
+   "say": "The PLO is out. But a new enemy grows in its place: Hezbollah.",
+   "sub_he": "אש\"ף בחוץ|אבל אויב חדש צומח במקומו: חיזבאללה"
+  },
+  {
+   "say": "May two thousand: Israel leaves Lebanon. Six years later, it's back. Follow, and comment: Second Lebanon War.",
+   "sub_he": "מאי 2000: ישראל יוצאת מלבנון|שש שנים אחרי, היא חוזרת",
+   "screen": "Follow + comment|*SECOND LEBANON WAR*",
+   "screen_he": "עקבו וכתבו: לבנון השנייה",
+   "at": "L10:follow",
+   "until": "L10e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      35.12,
+      33.0
+     ],
+     [
+      35.25,
+      33.35
+     ],
+     [
+      35.45,
+      33.8
+     ]
+    ],
+    "col": "#7FC4FF"
+   },
+   {
+    "pts": [
+     [
+      35.55,
+      33.1
+     ],
+     [
+      35.6,
+      33.35
+     ],
+     [
+      35.75,
+      33.6
+     ]
+    ],
+    "col": "#7FC4FF"
+   }
+  ],
+  "cam0": [
+   35.5,
+   33.2,
+   294
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 1981
+   },
+   {
+    "at": "L2",
+    "year": 1982
+   },
+   {
+    "at": "L10",
+    "year": 2000
+   },
+   {
+    "at": "L10:six",
+    "year": 2006
+   }
+  ],
+  "years_until": "L10:follow",
+  "stops": [
+   {
+    "at": "L1:plo",
+    "fly": "L0e-0.1",
+    "lon": 35.3,
+    "lat": 33.2,
+    "cam": [
+     35.4,
+     33.1,
+     368
+    ],
+    "title": "THE NORTH",
+    "he": "הצפון",
+    "cap": "Rockets and raids from Lebanon",
+    "cap_he": "רקטות ופשיטות מלבנון",
+    "ref": "PLO: Palestine Liberation Organization",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.3,
+        33.4
+       ],
+       [
+        35.25,
+        33.22
+       ],
+       [
+        35.2,
+        33.02
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:attacks"
+     },
+     {
+      "pts": [
+       [
+        35.55,
+        33.45
+       ],
+       [
+        35.57,
+        33.3
+       ],
+       [
+        35.58,
+        33.18
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:northern"
+     }
+    ]
+   },
+   {
+    "at": "L2:palestinian",
+    "fly": "L2-0.05",
+    "lon": -0.13,
+    "lat": 51.5,
+    "cam": [
+     8.0,
+     46.0,
+     30
+    ],
+    "title": "LONDON",
+    "he": "לונדון",
+    "cap": "Ambassador Shlomo Argov is shot",
+    "cap_he": "השגריר שלמה ארגוב נורה",
+    "ref": "Abu Nidal group, 3 June 1982",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "place": "LONDON",
+    "skip_labels": [
+     "POLAND",
+     "GREECE",
+     "UKRAINE",
+     "SPAIN",
+     "ITALY"
+    ],
+    "until": "L2:three-0.2"
+   },
+   {
+    "at": "L2:goes-0.2",
+    "fly": "L2:three-0.1",
+    "lon": 35.35,
+    "lat": 33.3,
+    "cam": [
+     35.5,
+     33.3,
+     315
+    ],
+    "title": "40 KM",
+    "he": "40 קילומטר",
+    "cap": "The goal: push the PLO back",
+    "cap_he": "המטרה: להרחיק את אש\"ף",
+    "ref": "6 June 1982",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.12,
+        33.0
+       ],
+       [
+        35.2,
+        33.2
+       ],
+       [
+        35.3,
+        33.42
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L2:three"
+     },
+     {
+      "pts": [
+       [
+        35.55,
+        33.1
+       ],
+       [
+        35.55,
+        33.25
+       ],
+       [
+        35.6,
+        33.42
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L2:later"
+     }
+    ]
+   },
+   {
+    "at": "L3:syria",
+    "fly": "L3-0.05",
+    "lon": 35.95,
+    "lat": 33.85,
+    "cam": [
+     35.8,
+     33.6,
+     284
+    ],
+    "title": "82 TO 1",
+    "he": "82 מול 1",
+    "cap": "Jets lost in the air battles",
+    "cap_he": "מטוסים שאבדו בקרבות האוויר",
+    "ref": "Bekaa Valley, June 1982. Estimates: 82 to 86",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L4:beirut-0.4",
+    "fly": "L4-0.05",
+    "lon": 35.5,
+    "lat": 33.89,
+    "cam": [
+     35.5,
+     33.6,
+     346
+    ],
+    "title": "BEIRUT",
+    "he": "ביירות",
+    "cap": "Far beyond 40 km",
+    "cap_he": "הרבה מעבר ל-40 קילומטר",
+    "ref": "Siege from 14 June 1982",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.3,
+        33.42
+       ],
+       [
+        35.4,
+        33.65
+       ],
+       [
+        35.48,
+        33.83
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L4:goes"
+     }
+    ]
+   },
+   {
+    "at": "L5:over",
+    "fly": "L5-0.05",
+    "lon": 35.5,
+    "lat": 33.89,
+    "cam": [
+     31.0,
+     34.5,
+     56
+    ],
+    "title": "PLO LEAVES",
+    "he": "אש\"ף עוזב",
+    "cap": "Its new home: Tunisia",
+    "cap_he": "הבית החדש: תוניסיה",
+    "ref": "August and September 1982",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.3,
+        33.95
+       ],
+       [
+        28.0,
+        34.6
+       ],
+       [
+        20.0,
+        35.6
+       ]
+      ],
+      "col": "#F2C14E",
+      "at": "L5:over"
+     }
+    ]
+   },
+   {
+    "at": "L6:lebanon's",
+    "fly": "L6-0.05",
+    "lon": 35.49,
+    "lat": 33.86,
+    "cam": [
+     35.5,
+     33.8,
+     483
+    ],
+    "title": "SABRA, SHATILA",
+    "he": "סברה ושתילה",
+    "cap": "Estimates: 460 to 3,500 killed",
+    "cap_he": "הערכות: 460 עד 3,500 הרוגים",
+    "ref": "16 to 18 September 1982",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 92,
+    "photo": [
+     {
+      "src": "photos/jl_lb_shatila.jpg",
+      "at": "L6:kills",
+      "until": "L6e+0.05",
+      "credit": "Shatila, Beirut, years later",
+      "fy": 0.6
+     }
+    ]
+   },
+   {
+    "at": "L7+0.2",
+    "fly": "L7-0.05",
+    "lon": 34.78,
+    "lat": 32.08,
+    "cam": [
+     34.95,
+     32.1,
+     315
+    ],
+    "title": "TEL AVIV",
+    "he": "תל אביב",
+    "cap": "One of Israel's biggest protests",
+    "cap_he": "מההפגנות הגדולות בתולדות ישראל",
+    "ref": "Kahan Commission, February 1983",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L8:about",
+    "fly": "L8-0.05",
+    "nopath": true,
+    "lon": 35.5,
+    "lat": 33.4,
+    "cam": [
+     35.5,
+     33.2,
+     252
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "About 650"
+     ],
+     [
+      "LEBANON",
+      "17,000 to 19,000"
+     ]
+    ],
+    "ref": "Killed to 1985. Lebanese figures",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L9:new",
+    "fly": "L9-0.05",
+    "lon": 35.5,
+    "lat": 33.3,
+    "cam": [
+     35.6,
+     33.4,
+     294
+    ],
+    "title": "HEZBOLLAH",
+    "he": "חיזבאללה",
+    "cap": "Backed by Iran",
+    "cap_he": "בגיבוי איראן",
+    "ref": "Founded after the 1982 war",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "branches": [
+     {
+      "pts": [
+       [
+        40.0,
+        34.3
+       ],
+       [
+        37.5,
+        34.0
+       ],
+       [
+        35.9,
+        33.6
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L9:hezbollah"
+     }
+    ]
+   },
+   {
+    "at": "L10:israel",
+    "fly": "L10-0.05",
+    "lon": 35.4,
+    "lat": 33.1,
+    "cam": [
+     35.4,
+     33.0,
+     315
+    ],
+    "title": "ISRAEL LEAVES",
+    "he": "ישראל יוצאת",
+    "cap": "After 18 years",
+    "cap_he": "אחרי 18 שנה",
+    "ref": "24 May 2000",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.45,
+        33.45
+       ],
+       [
+        35.4,
+        33.25
+       ],
+       [
+        35.35,
+        33.03
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L10:israel"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "end_cams": [
+   {
+    "at": "L10:follow-0.1",
+    "cam": [
+     35.5,
+     33.2,
+     294
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "October Seventh": "October 7",
+  "forty kilometers": "40 km",
+  "eighteen years": "18 years",
+  "Three days": "3 days",
+  "over eighty": "over 80",
+  "two-month": "2-month",
+  "fourteen thousand": "14,000",
+  "six hundred and fifty": "650",
+  "seventeen thousand": "17,000",
+  "May two thousand": "May 2000",
+  "Six years": "6 years",
+  "two thousand six": "2006",
+  "nineteen eighty-two": "1982"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "Planned: *40* km.|It took *18* years.",
+  "label": "Israel's wars: 1982"
+ },
+ "caption_en": "Planned: 40 km. It took 18 years. The 1982 Lebanon war 👇\n\nFollow and comment SECOND LEBANON WAR, and I'll send it to you 🤍\n\nFor years the PLO attacks northern Israel from Lebanon. On 3 June 1982 gunmen of the Abu Nidal group (a rival of the PLO) shoot Israel's ambassador in London. On 6 June Israel goes in. The stated goal: push the PLO back 40 km.\nThe army reaches Beirut. After a siege, more than 14,000 PLO fighters leave Lebanon.\nSeptember: president-elect Bashir Gemayel is murdered. A Christian militia allied with Israel kills civilians in Sabra and Shatila: 460 to 3,500, by different counts.\nIsraelis protest in Tel Aviv. The Kahan Commission says defense minister Ariel Sharon was personally responsible for not preventing it.\n\nKilled to 1985: Israel about 650. Lebanon 17,000 to 19,000 (Lebanese figures).\n\nHezbollah grows out of this war. Israel leaves Lebanon in May 2000.",
+ "caption_he": "מלחמת לבנון הראשונה: תוכנית ל-40 קילומטר, שהפכה ל-18 שנה. עקבו וכתבו לבנון השנייה בתגובות ואשלח לכם את הסרטון על מלחמת לבנון השנייה.",
+ "caption_sources": "Sources: Wikipedia: 1982 Lebanon War, Kahan Commission report, Israel Ministry of Foreign Affairs. Photo: deutsch_laender (CC BY 2.0). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Lebanon",
+  "#IsraelHistory"
+ ]
+}

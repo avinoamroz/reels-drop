@@ -1,0 +1,598 @@
+{
+ "id": "war_1956_v2",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "*3* countries. *1* secret plan.|*1956.*",
+ "lines": [
+  {
+   "say": "Three countries. One secret plan. Nineteen fifty-six.",
+   "sub_he": "שלוש מדינות. תוכנית סודית אחת|1956"
+  },
+  {
+   "say": "July. Egypt's president, Nasser, takes over the Suez Canal.",
+   "sub_he": "יולי. נשיא מצרים, נאצר, משתלט על תעלת סואץ"
+  },
+  {
+   "say": "Britain and France want it back. Israel has its own reasons.",
+   "sub_he": "בריטניה וצרפת רוצות אותה בחזרה|לישראל יש סיבות משלה"
+  },
+  {
+   "say": "Egypt blocks its ships. And armed raiders keep crossing from Gaza.",
+   "sub_he": "מצרים חוסמת את הספינות שלה|ומסתננים חמושים ממשיכים לחצות מעזה"
+  },
+  {
+   "say": "So in October, in a house near Paris, the three sign a secret deal.",
+   "sub_he": "אז באוקטובר, בבית ליד פריז|השלוש חותמות על הסכם סודי"
+  },
+  {
+   "say": "Israel attacks first. Then Britain and France step in, as peacemakers.",
+   "sub_he": "ישראל תוקפת ראשונה|ואז בריטניה וצרפת נכנסות, כאילו כמפשרות"
+  },
+  {
+   "say": "October twenty-ninth. Israeli paratroopers land deep in Sinai.",
+   "sub_he": "29 באוקטובר|צנחנים ישראלים נוחתים עמוק בסיני"
+  },
+  {
+   "say": "In about a week, Israel holds almost all of it. The secret plan works.",
+   "sub_he": "תוך כשבוע ישראל מחזיקה כמעט בכולו|התוכנית הסודית עובדת"
+  },
+  {
+   "say": "Then comes the twist. America is against it. And it presses Israel to give everything back.",
+   "sub_he": "ואז מגיע הטוויסט. אמריקה נגד|והיא לוחצת על ישראל להחזיר הכול"
+  },
+  {
+   "say": "March nineteen fifty-seven: Israel does.",
+   "sub_he": "מרץ 1957: ישראל מחזירה"
+  },
+  {
+   "say": "The price? About two hundred Israeli soldiers. And one to three thousand Egyptians.",
+   "sub_he": "המחיר? כ-200 חיילים ישראלים|ובין אלף לשלושת אלפים מצרים"
+  },
+  {
+   "say": "What did Israel get? An open sea route, with U.N. troops on guard. For ten years.",
+   "sub_he": "מה ישראל קיבלה? נתיב ים פתוח|בשמירת חיילי האו\"ם. לעשר שנים"
+  },
+  {
+   "say": "Then Egypt closes it again. Follow, and comment: Six Day War.",
+   "sub_he": "ואז מצרים סוגרת אותו שוב",
+   "screen": "Follow + comment|*SIX-DAY WAR*",
+   "screen_he": "עקבו וכתבו: ששת הימים",
+   "at": "L12:follow",
+   "until": "L12e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      34.5,
+      30.9
+     ],
+     [
+      33.9,
+      30.6
+     ],
+     [
+      33.1,
+      30.3
+     ]
+    ],
+    "col": "#7FC4FF"
+   },
+   {
+    "pts": [
+     [
+      31.2,
+      32.7
+     ],
+     [
+      31.8,
+      32.0
+     ],
+     [
+      32.3,
+      31.3
+     ]
+    ],
+    "col": "#F2C14E"
+   },
+   {
+    "pts": [
+     [
+      32.3,
+      32.9
+     ],
+     [
+      32.6,
+      32.1
+     ],
+     [
+      32.75,
+      31.3
+     ]
+    ],
+    "col": "#F2C14E"
+   }
+  ],
+  "cam0": [
+   33.4,
+   30.6,
+   105
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 1956
+   },
+   {
+    "at": "L9",
+    "year": 1957
+   },
+   {
+    "at": "L12",
+    "year": 1967
+   }
+  ],
+  "years_until": "L12:follow",
+  "stops": [
+   {
+    "at": "L1+0.1",
+    "fly": "L0e-0.1",
+    "lon": 32.35,
+    "lat": 30.5,
+    "cam": [
+     32.6,
+     30.5,
+     134
+    ],
+    "title": "SUEZ CANAL",
+    "he": "תעלת סואץ",
+    "cap": "Nasser takes it over",
+    "cap_he": "נאצר משתלט עליה",
+    "ref": "26 July 1956",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/hic_khar.jpg",
+      "at": "L1:president-0.1",
+      "until": "L1:the",
+      "credit": "Nasser, in the dark suit, 1967",
+      "fy": 0.42
+     },
+     {
+      "src": "photos/ik_suez.jpg",
+      "at": "L1:the",
+      "until": "L1e",
+      "credit": "The Suez Canal in modern times",
+      "fy": 0.45
+     }
+    ]
+   },
+   {
+    "at": "L2+0.2",
+    "fly": "L1e",
+    "lon": 32.35,
+    "lat": 30.5,
+    "cam": [
+     33.0,
+     30.8,
+     102
+    ],
+    "title": "BRITAIN, FRANCE",
+    "he": "בריטניה וצרפת",
+    "cap": "They want the canal back",
+    "cap_he": "רוצות את התעלה בחזרה",
+    "ref": "Office of the Historian, US State Dept",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 96,
+    "until": "L3-0.1"
+   },
+   {
+    "at": "L3+0.2",
+    "fly": "L2:israel",
+    "lon": 34.5,
+    "lat": 27.95,
+    "cam": [
+     34.6,
+     28.7,
+     140
+    ],
+    "title": "BLOCKED",
+    "he": "חסימה ימית",
+    "cap": "No ships to Eilat",
+    "cap_he": "אין מעבר לאילת",
+    "ref": "Straits of Tiran",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "until": "L3:and"
+   },
+   {
+    "at": "L3:raiders",
+    "fly": "L3:and",
+    "lon": 34.45,
+    "lat": 31.4,
+    "cam": [
+     34.8,
+     31.5,
+     207
+    ],
+    "title": "RAIDS",
+    "he": "הסתננויות",
+    "cap": "Armed raids from Gaza",
+    "cap_he": "פשיטות חמושות מעזה",
+    "ref": "Jewish Virtual Library: Sinai Campaign",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        34.4,
+        31.42
+       ],
+       [
+        34.6,
+        31.5
+       ],
+       [
+        34.85,
+        31.6
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:crossing"
+     },
+     {
+      "pts": [
+       [
+        34.32,
+        31.3
+       ],
+       [
+        34.5,
+        31.25
+       ],
+       [
+        34.72,
+        31.28
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:from"
+     }
+    ]
+   },
+   {
+    "at": "L4:house",
+    "fly": "L4-0.15",
+    "lon": 2.22,
+    "lat": 48.82,
+    "cam": [
+     8.0,
+     45.5,
+     34
+    ],
+    "title": "SEVRES",
+    "he": "הסכם סוור",
+    "cap": "Israel, Britain and France",
+    "cap_he": "ישראל, בריטניה וצרפת",
+    "ref": "Protocol of Sevres, 24 October 1956",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "place": "PARIS",
+    "skip_labels": [
+     "POLAND",
+     "GREECE",
+     "UKRAINE",
+     "SPAIN",
+     "ITALY"
+    ]
+   },
+   {
+    "at": "L5+0.3",
+    "fly": "L4e-0.1",
+    "lon": 33.8,
+    "lat": 30.4,
+    "cam": [
+     33.5,
+     30.6,
+     100
+    ],
+    "title": "THE PLAN",
+    "he": "התוכנית",
+    "cap": "1. Israel attacks. 2. They \"step in\"",
+    "cap_he": "ישראל תוקפת, והן \"מתערבות\"",
+    "ref": "Protocol of Sevres, 1956",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        34.5,
+        30.9
+       ],
+       [
+        33.9,
+        30.6
+       ],
+       [
+        33.1,
+        30.3
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L5"
+     },
+     {
+      "pts": [
+       [
+        31.2,
+        32.7
+       ],
+       [
+        31.8,
+        32.0
+       ],
+       [
+        32.3,
+        31.3
+       ]
+      ],
+      "col": "#F2C14E",
+      "at": "L5:britain"
+     }
+    ]
+   },
+   {
+    "at": "L6:paratroopers",
+    "fly": "L6-0.05",
+    "lon": 32.95,
+    "lat": 30.02,
+    "cam": [
+     33.2,
+     30.2,
+     128
+    ],
+    "title": "PARATROOPERS",
+    "he": "צנחנים בסיני",
+    "cap": "Near the Mitla Pass",
+    "cap_he": "ליד מעבר המיתלה",
+    "ref": "29 October 1956",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100,
+    "x": 1
+   },
+   {
+    "at": "L7:israel",
+    "fly": "L7-0.05",
+    "lon": 33.8,
+    "lat": 29.6,
+    "cam": [
+     33.8,
+     29.7,
+     112
+    ],
+    "title": "SINAI",
+    "he": "סיני",
+    "cap": "Taken in about a week",
+    "cap_he": "נכבש תוך כשבוע",
+    "ref": "Israel Ministry of Defense archive",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/sv3_gaza.jpg",
+      "at": "L7:the",
+      "until": "L7e+0.1",
+      "credit": "Israeli soldiers in Gaza, November 1956",
+      "fy": 0.33
+     }
+    ]
+   },
+   {
+    "at": "L8:america",
+    "fly": "L8",
+    "lon": 33.8,
+    "lat": 29.6,
+    "cam": [
+     33.9,
+     30.0,
+     102
+    ],
+    "title": "AMERICA: NO",
+    "he": "אמריקה מתנגדת",
+    "cap": "\"No choice but to exert pressure\"",
+    "cap_he": "\"אין ברירה אלא להפעיל לחץ\"",
+    "ref": "Eisenhower, 20 February 1957",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104
+   },
+   {
+    "at": "L9:israel",
+    "fly": "L9-0.05",
+    "lon": 33.8,
+    "lat": 29.6,
+    "cam": [
+     33.9,
+     30.4,
+     95
+    ],
+    "title": "SINAI RETURNED",
+    "he": "ישראל נסוגה",
+    "cap": "Israel leaves Sinai and Gaza",
+    "cap_he": "ישראל יוצאת מסיני ומעזה",
+    "ref": "March 1957",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100
+   },
+   {
+    "at": "L10:about",
+    "fly": "L10-0.05",
+    "nopath": true,
+    "lon": 34.0,
+    "lat": 30.6,
+    "cam": [
+     34.0,
+     30.6,
+     102
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "About 200"
+     ],
+     [
+      "EGYPT",
+      "1,000 to 3,000"
+     ]
+    ],
+    "ref": "Killed. Egypt's number was never settled",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L11:open",
+    "fly": "L11-0.05",
+    "lon": 34.93,
+    "lat": 29.5,
+    "cam": [
+     34.6,
+     28.7,
+     140
+    ],
+    "title": "OPEN SEA",
+    "he": "נתיב ים פתוח",
+    "cap": "UN troops at Sharm el-Sheikh",
+    "cap_he": "חיילי או\"ם בשארם א-שייח'",
+    "ref": "1957 to 1967",
+    "icon_hold": 0.7,
+    "nopath": false,
+    "from": [
+     34.85,
+     27.3
+    ],
+    "via": [
+     [
+      34.55,
+      27.85
+     ],
+     [
+      34.75,
+      28.7
+     ]
+    ],
+    "photo": [
+     {
+      "src": "photos/ic_pearson57.jpg",
+      "at": "L11:with",
+      "until": "L11:for",
+      "credit": "Lester Pearson, Nobel Prize for the UN force",
+      "fy": 0.44
+     }
+    ],
+    "until": "L12-0.05"
+   },
+   {
+    "at": "L12:closes",
+    "fly": "L12-0.05",
+    "lon": 34.5,
+    "lat": 27.95,
+    "cam": [
+     34.55,
+     28.4,
+     152
+    ],
+    "title": "CLOSED AGAIN",
+    "he": "סגור שוב",
+    "cap": "22 May 1967",
+    "cap_he": "22 במאי 1967",
+    "ref": "Office of the Historian, US State Dept",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100
+   }
+  ],
+  "fills": [
+   {
+    "at": "L7:holds",
+    "until": "L9:israel",
+    "region": "sinai",
+    "col": "#7FC4FF",
+    "a": 0.42
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12:follow-0.1",
+    "cam": [
+     33.4,
+     30.6,
+     105
+    ],
+    "dur": 1.6
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "Three countries": "3 countries",
+  "One secret": "1 secret",
+  "October twenty-ninth": "October 29th",
+  "two hundred": "200",
+  "one to three thousand": "1,000 to 3,000",
+  "ten years": "10 years",
+  "nineteen sixty-seven": "1967"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "*3* countries.|*1* secret.",
+  "label": "Israel's wars: 1956"
+ },
+ "caption_en": "3 countries, 1 secret plan: the 1956 Sinai war 👇\n\nFollow and comment SIX-DAY WAR, and I'll send it to you 🤍\n\nJuly 1956: Nasser nationalizes the Suez Canal. Britain and France want it back. Egypt also blocks Israeli ships, and armed raiders keep crossing from Gaza.\n24 October: in Sevres, near Paris, Israel, Britain and France sign a secret deal. Israel attacks, then the other two \"step in\".\n29 October: Israeli paratroopers land near the Mitla Pass. In about a week Israel holds almost all of Sinai, and Gaza.\nThen President Eisenhower says no. By March 1957 Israel leaves.\n\nThe price: about 200 Israeli soldiers. 1,000 to 3,000 Egyptians (never settled). UN reports also count hundreds of civilians killed in Khan Yunis and Rafah, in Gaza; Israel disputed the accounts.\n\nWhat Israel got: ships could reach Eilat, with UN troops at Sharm el-Sheikh. In May 1967 Egypt closed the sea again. You know what came next.",
+ "caption_he": "מבצע קדש, 1956: שלוש מדינות, הסכם סודי אחד ליד פריז, ונשיא אמריקאי שאמר לא. עקבו וכתבו ששת הימים בתגובות ואשלח לכם את הסרטון על מלחמת ששת הימים.",
+ "caption_sources": "Sources: Protocol of Sevres, US Office of the Historian, Eisenhower address 20 Feb 1957, Israel Ministry of Defense archive, Jewish Virtual Library, UNRWA report 1956. Photos: Benno Rothenberg / National Library of Israel (CC BY 4.0), Aah-Yeah (CC BY 2.0), Capital Press. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Suez1956",
+  "#IsraelHistory"
+ ]
+}

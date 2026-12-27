@@ -1,0 +1,665 @@
+{
+ "id": "war_1967",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "*6* days.|The map *triples*.",
+ "lines": [
+  {
+   "say": "Six days. And Israel's map more than triples.",
+   "sub_he": "שישה ימים|והמפה של ישראל גדלה פי שלושה ויותר"
+  },
+  {
+   "say": "May nineteen sixty-seven. Egypt sends the U.N. troops away, and closes the sea to Israel's ships.",
+   "sub_he": "מאי 1967. מצרים מסלקת את חיילי האו\"ם|וסוגרת את הים לספינות של ישראל"
+  },
+  {
+   "say": "Egyptian tanks fill Sinai. Jordan signs a pact with Egypt.",
+   "sub_he": "טנקים מצריים ממלאים את סיני|ירדן חותמת על ברית עם מצרים"
+  },
+  {
+   "say": "June fifth, early morning. Israel strikes first. Almost every jet takes off. Only twelve stay home.",
+   "sub_he": "5 ביוני, מוקדם בבוקר. ישראל תוקפת ראשונה|כמעט כל המטוסים ממריאים. רק 12 נשארים"
+  },
+  {
+   "say": "By night, most of Egypt's air force is gone.",
+   "sub_he": "עד הלילה, רוב חיל האוויר המצרי מושמד"
+  },
+  {
+   "say": "Israel asks Jordan to stay out. Jordan fights anyway.",
+   "sub_he": "ישראל מבקשת מירדן לא להתערב|ירדן נלחמת בכל זאת"
+  },
+  {
+   "say": "June seventh: Israeli paratroopers reach the Western Wall. For nineteen years, Israelis could not pray there.",
+   "sub_he": "7 ביוני: הצנחנים מגיעים לכותל|19 שנה ישראלים לא יכלו להתפלל שם"
+  },
+  {
+   "say": "Then the Golan Heights. Day six. It's over.",
+   "sub_he": "ואז רמת הגולן|היום השישי. נגמר"
+  },
+  {
+   "say": "The price? Up to a thousand Israelis. More than eleven thousand on the Arab side.",
+   "sub_he": "המחיר? עד אלף ישראלים|יותר מ-11,000 בצד הערבי"
+  },
+  {
+   "say": "And about three hundred thousand Palestinians flee, or are forced out.",
+   "sub_he": "וכ-300,000 פלסטינים בורחים או מגורשים"
+  },
+  {
+   "say": "That summer, Arab leaders answer: no peace, no recognition, no negotiations.",
+   "sub_he": "באותו קיץ מנהיגי ערב עונים|לא לשלום, לא להכרה, לא למשא ומתן"
+  },
+  {
+   "say": "And at the canal, the shooting starts again. Follow, and comment: War of Attrition.",
+   "sub_he": "ובתעלה, האש מתחדשת",
+   "screen": "Follow + comment|*WAR OF ATTRITION*",
+   "screen_he": "עקבו וכתבו: מלחמת ההתשה",
+   "at": "L11:follow",
+   "until": "L11e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      34.6,
+      31.9
+     ],
+     [
+      33.4,
+      32.0
+     ],
+     [
+      32.0,
+      31.0
+     ]
+    ],
+    "col": "#7FC4FF"
+   },
+   {
+    "pts": [
+     [
+      34.7,
+      31.0
+     ],
+     [
+      33.8,
+      30.4
+     ],
+     [
+      32.8,
+      30.0
+     ]
+    ],
+    "col": "#7FC4FF"
+   },
+   {
+    "pts": [
+     [
+      35.0,
+      31.9
+     ],
+     [
+      35.25,
+      31.85
+     ],
+     [
+      35.5,
+      31.85
+     ]
+    ],
+    "col": "#7FC4FF"
+   },
+   {
+    "pts": [
+     [
+      35.4,
+      32.9
+     ],
+     [
+      35.65,
+      33.0
+     ],
+     [
+      35.9,
+      33.05
+     ]
+    ],
+    "col": "#7FC4FF"
+   }
+  ],
+  "cam0": [
+   34.6,
+   31.0,
+   90
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 1967
+   }
+  ],
+  "years_until": "L11:follow",
+  "stops": [
+   {
+    "at": "L1:egypt",
+    "fly": "L0e-0.1",
+    "lon": 34.5,
+    "lat": 27.95,
+    "cam": [
+     34.6,
+     28.9,
+     128
+    ],
+    "title": "SEA CLOSED",
+    "he": "הים נסגר",
+    "cap": "No Israeli ships to Eilat",
+    "cap_he": "אין מעבר לספינות ישראל לאילת",
+    "ref": "Straits of Tiran, 22 to 23 May 1967",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L2+0.1",
+    "fly": "L1e-0.1",
+    "lon": 33.6,
+    "lat": 30.6,
+    "cam": [
+     34.2,
+     30.9,
+     88
+    ],
+    "title": "SURROUNDED",
+    "he": "מוקפים",
+    "cap": "Egypt, Jordan and Syria, side by side",
+    "cap_he": "מצרים, ירדן וסוריה, זו לצד זו",
+    "ref": "Defense pact, 30 May 1967",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.9,
+        30.4
+       ],
+       [
+        32.9,
+        30.3
+       ],
+       [
+        33.9,
+        30.6
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L2"
+     },
+     {
+      "pts": [
+       [
+        36.6,
+        31.9
+       ],
+       [
+        36.1,
+        31.9
+       ],
+       [
+        35.7,
+        31.9
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L2:jordan"
+     },
+     {
+      "pts": [
+       [
+        36.4,
+        33.3
+       ],
+       [
+        36.1,
+        33.1
+       ],
+       [
+        35.8,
+        32.95
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L2:pact"
+     }
+    ]
+   },
+   {
+    "at": "L3:israel",
+    "fly": "L3-0.05",
+    "lon": 34.2,
+    "lat": 31.2,
+    "cam": [
+     32.8,
+     30.9,
+     95
+    ],
+    "title": "STRIKE FIRST",
+    "he": "מכה מקדימה",
+    "cap": "Only 12 jets stay home",
+    "cap_he": "רק 12 מטוסים נשארים בבית",
+    "ref": "5 June 1967",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        34.6,
+        31.9
+       ],
+       [
+        33.4,
+        32.0
+       ],
+       [
+        32.0,
+        31.0
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L3:israel"
+     },
+     {
+      "pts": [
+       [
+        34.7,
+        31.5
+       ],
+       [
+        33.6,
+        31.0
+       ],
+       [
+        32.6,
+        30.3
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L3:almost"
+     },
+     {
+      "pts": [
+       [
+        34.7,
+        31.0
+       ],
+       [
+        33.8,
+        29.8
+       ],
+       [
+        32.9,
+        28.6
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L3:jet"
+     }
+    ]
+   },
+   {
+    "at": "L4:most",
+    "fly": "L4-0.05",
+    "lon": 31.6,
+    "lat": 30.2,
+    "cam": [
+     32.2,
+     30.4,
+     107
+    ],
+    "title": "DAY 1",
+    "he": "היום הראשון",
+    "cap": "Over 300 Egyptian aircraft destroyed",
+    "cap_he": "יותר מ-300 מטוסים מצריים הושמדו",
+    "ref": "Israel's count. The number is disputed",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L5+0.15",
+    "fly": "L4e",
+    "lon": 35.21,
+    "lat": 31.78,
+    "cam": [
+     35.4,
+     31.8,
+     236
+    ],
+    "title": "JORDAN JOINS",
+    "he": "ירדן מצטרפת",
+    "cap": "Israel had asked it to stay out",
+    "cap_he": "ישראל ביקשה ממנה לא להתערב",
+    "ref": "5 June 1967",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.95,
+        31.95
+       ],
+       [
+        35.6,
+        31.9
+       ],
+       [
+        35.28,
+        31.8
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:fights"
+     }
+    ]
+   },
+   {
+    "at": "L6+0.1",
+    "fly": "L5e-0.05",
+    "lon": 35.235,
+    "lat": 31.777,
+    "cam": [
+     35.2,
+     31.8,
+     293
+    ],
+    "title": "THE WALL",
+    "he": "הכותל המערבי",
+    "cap": "Jerusalem, in Israeli hands",
+    "cap_he": "ירושלים בידי ישראל",
+    "ref": "7 June 1967",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/hic_67.jpg",
+      "at": "L6:paratroopers",
+      "until": "L6e+0.05",
+      "credit": "Paratroopers at the Western Wall, June 1967"
+     }
+    ]
+   },
+   {
+    "at": "L7+0.1",
+    "fly": "L7-0.1",
+    "lon": 35.8,
+    "lat": 33.0,
+    "cam": [
+     35.6,
+     32.9,
+     298
+    ],
+    "title": "THE GOLAN",
+    "he": "רמת הגולן",
+    "cap": "Taken on 9 and 10 June",
+    "cap_he": "נכבשה ב-9 וב-10 ביוני",
+    "ref": "June 1967",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/gl_tanks67.jpg",
+      "at": "L7:golan",
+      "until": "L7:day",
+      "credit": "Israeli tanks on the Golan, June 1967"
+     }
+    ],
+    "branches": [
+     {
+      "pts": [
+       [
+        35.6,
+        33.15
+       ],
+       [
+        35.72,
+        33.1
+       ],
+       [
+        35.85,
+        33.03
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L7"
+     }
+    ],
+    "until": "L8-0.1"
+   },
+   {
+    "at": "L8:up",
+    "fly": "L8-0.05",
+    "nopath": true,
+    "lon": 34.6,
+    "lat": 30.9,
+    "cam": [
+     34.5,
+     31.0,
+     90
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "776 to 983"
+     ],
+     [
+      "ARAB SIDE",
+      "11,500 to 18,300"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L9:three",
+    "fly": "L9-0.05",
+    "lon": 35.4,
+    "lat": 31.9,
+    "cam": [
+     35.6,
+     31.9,
+     152
+    ],
+    "title": "REFUGEES",
+    "he": "פליטים",
+    "cap": "About 300,000 leave the West Bank",
+    "cap_he": "כ-300,000 עוזבים את הגדה המערבית",
+    "ref": "Estimates: 280,000 to 325,000",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.25,
+        32.0
+       ],
+       [
+        35.55,
+        31.95
+       ],
+       [
+        35.9,
+        31.95
+       ]
+      ],
+      "col": "#F2C14E",
+      "at": "L9:flee"
+     }
+    ]
+   },
+   {
+    "at": "L10+0.2",
+    "fly": "L10-0.1",
+    "lon": 32.53,
+    "lat": 15.6,
+    "cam": [
+     33.5,
+     21.5,
+     34
+    ],
+    "title": "3 NOS",
+    "he": "שלושת הלאווים",
+    "cap": "No peace, no recognition, no talks",
+    "cap_he": "לא לשלום, לא להכרה, לא למשא ומתן",
+    "ref": "Khartoum summit, 1 September 1967",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "place": "KHARTOUM",
+    "photo": [
+     {
+      "src": "photos/hic_khar.jpg",
+      "at": "L10:leaders",
+      "until": "L10:no",
+      "credit": "Arab leaders in Khartoum, 1967",
+      "fy": 0.3
+     }
+    ]
+   },
+   {
+    "at": "L11:canal",
+    "fly": "L10e",
+    "lon": 32.35,
+    "lat": 30.4,
+    "cam": [
+     32.6,
+     30.5,
+     140
+    ],
+    "title": "SUEZ CANAL",
+    "he": "תעלת סואץ",
+    "cap": "Israel on one side, Egypt on the other",
+    "cap_he": "ישראל בגדה אחת, מצרים בשנייה",
+    "ref": "1967 to 1970",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.7,
+        30.55
+       ],
+       [
+        32.1,
+        30.5
+       ],
+       [
+        32.5,
+        30.45
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L11:shooting"
+     }
+    ]
+   }
+  ],
+  "fills": [
+   {
+    "at": "L7e-0.3",
+    "until": "L11e",
+    "region": "sinai",
+    "col": "#7FC4FF",
+    "a": 0.42
+   },
+   {
+    "at": "L6:reach",
+    "until": "L11e",
+    "region": "terr",
+    "col": "#7FC4FF",
+    "a": 0.3
+   },
+   {
+    "at": "L7:golan",
+    "until": "L11e",
+    "region": "golan",
+    "col": "#7FC4FF",
+    "a": 0.42
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11:follow-0.1",
+    "cam": [
+     34.6,
+     31.0,
+     90
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "October Seventh": "October 7",
+  "Six days": "6 days",
+  "June fifth": "June 5th",
+  "Only twelve": "Only 12",
+  "June seventh": "June 7th",
+  "nineteen years": "19 years",
+  "Day six": "Day 6",
+  "a thousand Israelis": "1,000 Israelis",
+  "eleven thousand": "11,000",
+  "three hundred thousand": "300,000",
+  "nineteen sixty-seven": "1967",
+  "nineteen sixty-nine": "1969"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "*6* days.|The map triples.",
+  "label": "Israel's wars: 1967"
+ },
+ "caption_en": "6 days that more than tripled Israel's map 👇\n\nFollow and comment WAR OF ATTRITION, and I'll send it to you 🤍\n\nMay 1967: Egypt sends the UN troops out of Sinai and closes the Straits of Tiran to Israeli ships. On 30 May Jordan signs a defense pact with Egypt.\n5 June: Israel strikes first. All but 12 of its jets take off, and most of Egypt's air force is destroyed. Israel asks Jordan to stay out. Jordan opens fire.\n7 June: paratroopers reach the Western Wall. Under Jordan, from 1948 to 1967, Israelis could not pray there.\n10 June: it ends on the Golan Heights.\n\nKilled: Israel 776 to 983. Arab side 11,500 to 18,300. About 280,000 to 325,000 Palestinians fled the West Bank or were expelled.\n\n1 September, Khartoum: Arab leaders say no peace, no recognition, no negotiations.",
+ "caption_he": "מלחמת ששת הימים בפחות מדקה: סגירת מצרי טיראן, המכה של חיל האוויר, הכותל והגולן. עקבו וכתבו ההתשה בתגובות ואשלח לכם את הסרטון על מלחמת ההתשה.",
+ "caption_sources": "Sources: US State Department summary (Jewish Virtual Library), Wikipedia: Six-Day War, Council on Foreign Relations, Center for Israel Education. Photos: Bamahane (CC BY-SA 3.0), Assaf Kutin (CC BY-SA 4.0), public domain. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#SixDayWar",
+  "#IsraelHistory"
+ ]
+}

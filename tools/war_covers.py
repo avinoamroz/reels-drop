@@ -18,3 +18,8 @@ if __name__=="__main__":
     cover("wars_overview_8","photos/gl_tanks67.jpg",.22,.5,["*8* wars.","One map."],"Israel since 1948",190)
     cover("war_1948","photos/n8_dec_bg.jpg",.52,.5,["*1* day old.","*5* armies."],"Israel's wars: 1948",170)
     cover("war_1956",sys.argv[1] if len(sys.argv)>1 else "photos/sv3_gaza.jpg",.5,.5,["*3* countries.","*1* secret."],"Israel's wars: 1956",150)
+    cover("war_1967","photos/hic_67.jpg",.45,.5,["*6* days.","Map *x3.*"],"Israel's wars: 1967",180)
+    cover("war_1969","photos/hic_khar.jpg",.42,.3,["The war","*nobody*","talks about."],"Israel's wars: 1969",140,y0=1060)
+    cover("war_1982","photos/bc_ps_beirut.jpg",.5,.5,["*40* km planned.","*18* years."],"Israel's wars: 1982",118)
+    cover("war_2006","photos/ia_hezb_weapons.jpg",.5,.5,["*34* days.","*4,000* rockets."],"Israel's wars: 2006",130)
+    cover("war_2023","photos/fr_nova2.jpg",.7,.5,["October *7*.","*6:29* a.m."],"Israel's wars: 2023",165)

@@ -1,0 +1,627 @@
+{
+ "id": "war_1973",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "*2* p.m.|Yom Kippur. *Sirens.*",
+ "lines": [
+  {
+   "say": "Two p.m. The holiest day of the year. Sirens.",
+   "sub_he": "שתיים בצהריים|היום הקדוש בשנה. אזעקות"
+  },
+  {
+   "say": "October sixth, nineteen seventy-three. Yom Kippur. Egypt and Syria attack together.",
+   "sub_he": "6 באוקטובר 1973. יום כיפור|מצרים וסוריה תוקפות יחד"
+  },
+  {
+   "say": "There were warnings. Even from Jordan's king. Israel misread them.",
+   "sub_he": "היו אזהרות. אפילו ממלך ירדן|ישראל קראה אותן לא נכון"
+  },
+  {
+   "say": "At the canal, about four hundred and fifty Israelis, in small forts. Thirty-two thousand Egyptians cross in hours.",
+   "sub_he": "בתעלה, כ-450 ישראלים במעוזים קטנים|32,000 מצרים חוצים תוך שעות"
+  },
+  {
+   "say": "On the Golan, a hundred and eighty Israeli tanks face eight hundred Syrian ones.",
+   "sub_he": "בגולן, 180 טנקים ישראליים|מול 800 טנקים סוריים"
+  },
+  {
+   "say": "In a valley they now call the Valley of Tears, a few crews hold the line.",
+   "sub_he": "בעמק שנקרא היום עמק הבכא|צוותים בודדים מחזיקים את הקו"
+  },
+  {
+   "say": "Then the war turns. Israel crosses the canal, the other way.",
+   "sub_he": "ואז המלחמה מתהפכת|ישראל חוצה את התעלה, לכיוון השני"
+  },
+  {
+   "say": "It stops a hundred and one kilometers from Cairo.",
+   "sub_he": "היא נעצרת 101 קילומטר מקהיר"
+  },
+  {
+   "say": "The price? Over twenty-five hundred Israelis, in under three weeks. Eight thousand or more on the Arab side.",
+   "sub_he": "המחיר? יותר מ-2,500 ישראלים בפחות משלושה שבועות|8,000 ויותר בצד הערבי"
+  },
+  {
+   "say": "Israel is in shock. Golda Meir resigns.",
+   "sub_he": "ישראל בהלם|גולדה מאיר מתפטרת"
+  },
+  {
+   "say": "And then, the twist. Four years later, Egypt's president stands in Jerusalem, and talks peace.",
+   "sub_he": "ואז הטוויסט. ארבע שנים אחרי|נשיא מצרים עומד בירושלים, ומדבר על שלום"
+  },
+  {
+   "say": "The next war comes from the north. Follow, and comment: First Lebanon War.",
+   "sub_he": "המלחמה הבאה באה מצפון",
+   "screen": "Follow + comment|*FIRST LEBANON WAR*",
+   "screen_he": "עקבו וכתבו: מלחמת לבנון",
+   "at": "L11:follow",
+   "until": "L11e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      31.6,
+      30.5
+     ],
+     [
+      32.3,
+      30.4
+     ],
+     [
+      33.1,
+      30.3
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      36.5,
+      33.3
+     ],
+     [
+      36.2,
+      33.1
+     ],
+     [
+      35.8,
+      32.95
+     ]
+    ],
+    "col": "#FF7A66"
+   }
+  ],
+  "cam0": [
+   34.5,
+   31.5,
+   88
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 1973
+   },
+   {
+    "at": "L9",
+    "year": 1974
+   },
+   {
+    "at": "L10",
+    "year": 1977
+   },
+   {
+    "at": "L11",
+    "year": 1982
+   }
+  ],
+  "years_until": "L11:follow",
+  "stops": [
+   {
+    "at": "L1:yom",
+    "fly": "L0e-0.1",
+    "lon": 34.4,
+    "lat": 31.5,
+    "cam": [
+     34.5,
+     31.5,
+     85
+    ],
+    "title": "YOM KIPPUR",
+    "he": "יום כיפור",
+    "cap": "Attacked on two fronts at once",
+    "cap_he": "מתקפה בשתי חזיתות בבת אחת",
+    "ref": "6 October 1973, 14:00",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.6,
+        30.5
+       ],
+       [
+        32.3,
+        30.4
+       ],
+       [
+        33.1,
+        30.3
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:egypt"
+     },
+     {
+      "pts": [
+       [
+        36.5,
+        33.3
+       ],
+       [
+        36.2,
+        33.1
+       ],
+       [
+        35.8,
+        32.95
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:syria"
+     }
+    ]
+   },
+   {
+    "at": "L2:warnings",
+    "fly": "L1e",
+    "lon": 35.93,
+    "lat": 31.95,
+    "cam": [
+     35.4,
+     31.9,
+     134
+    ],
+    "title": "WARNINGS",
+    "he": "אזהרות",
+    "cap": "Israel did not believe a war was coming",
+    "cap_he": "ישראל לא האמינה שתפרוץ מלחמה",
+    "ref": "King Hussein met Golda Meir, 25 Sept 1973",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L3:canal",
+    "fly": "L3-0.1",
+    "lon": 32.45,
+    "lat": 30.45,
+    "cam": [
+     32.6,
+     30.5,
+     194
+    ],
+    "title": "450 vs 32,000",
+    "he": "450 מול 32,000",
+    "cap": "The first hours at the canal",
+    "cap_he": "השעות הראשונות בתעלה",
+    "ref": "Suez Canal, 6 October 1973",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.8,
+        30.95
+       ],
+       [
+        32.15,
+        30.9
+       ],
+       [
+        32.6,
+        30.85
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:thirty"
+     },
+     {
+      "pts": [
+       [
+        31.8,
+        30.5
+       ],
+       [
+        32.15,
+        30.45
+       ],
+       [
+        32.65,
+        30.4
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:egyptians"
+     },
+     {
+      "pts": [
+       [
+        31.9,
+        30.05
+       ],
+       [
+        32.3,
+        30.03
+       ],
+       [
+        32.75,
+        30.0
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:cross"
+     }
+    ]
+   },
+   {
+    "at": "L4:hundred",
+    "fly": "L4-0.1",
+    "lon": 35.8,
+    "lat": 33.0,
+    "cam": [
+     35.8,
+     32.95,
+     380
+    ],
+    "title": "180 vs 800",
+    "he": "180 מול 800",
+    "cap": "Tanks on the Golan Heights",
+    "cap_he": "טנקים ברמת הגולן",
+    "ref": "First day, 6 October 1973",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        36.25,
+        33.25
+       ],
+       [
+        36.05,
+        33.17
+       ],
+       [
+        35.86,
+        33.1
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:face"
+     },
+     {
+      "pts": [
+       [
+        36.25,
+        33.0
+       ],
+       [
+        36.05,
+        32.98
+       ],
+       [
+        35.86,
+        32.96
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:eight"
+     },
+     {
+      "pts": [
+       [
+        36.2,
+        32.75
+       ],
+       [
+        36.0,
+        32.78
+       ],
+       [
+        35.82,
+        32.82
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:syrian"
+     }
+    ]
+   },
+   {
+    "at": "L5:valley",
+    "fly": "L4e+0.1",
+    "lon": 35.8,
+    "lat": 33.15,
+    "cam": [
+     35.8,
+     33.1,
+     480
+    ],
+    "title": "VALLEY OF TEARS",
+    "he": "עמק הבכא",
+    "cap": "Outnumbered, and still holding",
+    "cap_he": "מעטים מול רבים, ומחזיקים",
+    "ref": "Golan Heights, 6 to 9 October 1973",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 88
+   },
+   {
+    "at": "L6:israel",
+    "fly": "L6-0.05",
+    "lon": 32.3,
+    "lat": 30.4,
+    "cam": [
+     32.4,
+     30.4,
+     202
+    ],
+    "title": "THE CROSSING",
+    "he": "צליחת התעלה",
+    "cap": "Israeli forces reach the west bank",
+    "cap_he": "כוחות ישראליים מגיעים לגדה המערבית של התעלה",
+    "ref": "15 to 16 October 1973",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "branches": [
+     {
+      "pts": [
+       [
+        33.1,
+        30.45
+       ],
+       [
+        32.7,
+        30.42
+       ],
+       [
+        32.2,
+        30.4
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L6:israel"
+     }
+    ]
+   },
+   {
+    "at": "L7+0.3",
+    "fly": "L6e",
+    "lon": 31.9,
+    "lat": 30.0,
+    "cam": [
+     32.0,
+     30.1,
+     194
+    ],
+    "title": "KM 101",
+    "he": "קילומטר 101",
+    "cap": "101 km (63 miles) from Cairo",
+    "cap_he": "101 קילומטר מקהיר",
+    "ref": "End of the war, October 1973",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        32.3,
+        30.4
+       ],
+       [
+        32.2,
+        30.15
+       ],
+       [
+        32.1,
+        29.98
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L7"
+     }
+    ]
+   },
+   {
+    "at": "L8:over",
+    "fly": "L8-0.05",
+    "nopath": true,
+    "lon": 34.4,
+    "lat": 31.4,
+    "cam": [
+     34.4,
+     31.4,
+     90
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "2,500 to 2,800"
+     ],
+     [
+      "ARAB SIDE",
+      "8,000 to 18,500"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L9+0.15",
+    "fly": "L9-0.1",
+    "lon": 35.2,
+    "lat": 31.78,
+    "cam": [
+     35.1,
+     31.8,
+     171
+    ],
+    "title": "SHOCK",
+    "he": "הלם",
+    "cap": "Golda Meir steps down",
+    "cap_he": "גולדה מאיר מתפטרת",
+    "ref": "April 1974",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L10:four",
+    "fly": "L10-0.05",
+    "lon": 35.2,
+    "lat": 31.78,
+    "cam": [
+     34.0,
+     31.0,
+     102
+    ],
+    "title": "SADAT COMES",
+    "he": "סאדאת מגיע",
+    "cap": "Peace signed in 1979. It still holds",
+    "cap_he": "השלום נחתם ב-1979. הוא מחזיק עד היום",
+    "ref": "Jerusalem, November 1977",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "photo": [
+     {
+      "src": "photos/pt_sadat_knesset.jpg",
+      "at": "L10:president",
+      "until": "L10e+0.05",
+      "credit": "Anwar Sadat in the Knesset, November 1977",
+      "fx": 0.2,
+      "fy": 0.4
+     }
+    ],
+    "branches": [
+     {
+      "pts": [
+       [
+        31.3,
+        30.1
+       ],
+       [
+        33.2,
+        31.2
+       ],
+       [
+        34.8,
+        31.9
+       ]
+      ],
+      "col": "#F2C14E",
+      "at": "L10:four"
+     }
+    ]
+   },
+   {
+    "at": "L11+0.15",
+    "fly": "L10e+0.05",
+    "lon": 35.5,
+    "lat": 33.4,
+    "cam": [
+     35.5,
+     33.0,
+     146
+    ],
+    "title": "THE NORTH",
+    "he": "הצפון",
+    "cap": "Next: Lebanon",
+    "cap_he": "הבאה בתור: לבנון",
+    "ref": "June 1982",
+    "icon_hold": 0.7,
+    "nopath": true
+   }
+  ],
+  "fills": [],
+  "end_cams": [
+   {
+    "at": "L11:follow-0.1",
+    "cam": [
+     34.5,
+     31.5,
+     88
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "October Seventh": "October 7",
+  "Two p.m.": "2 p.m.",
+  "October sixth": "October 6th",
+  "four hundred and fifty": "450",
+  "Thirty-two thousand": "32,000",
+  "a hundred and eighty": "180",
+  "eight hundred": "800",
+  "a hundred and one kilometers": "101 km",
+  "twenty-five hundred": "2,500",
+  "three weeks": "3 weeks",
+  "Eight thousand": "8,000",
+  "Four years": "4 years",
+  "nineteen seventy-three": "1973",
+  "nineteen eighty-two": "1982"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "*2* p.m.|Yom Kippur.",
+  "label": "Israel's wars: 1973"
+ },
+ "caption_en": "2 p.m. on Yom Kippur, 1973 👇\n\nFollow and comment FIRST LEBANON WAR, and I'll send it to you 🤍\n\n6 October 1973: Egypt and Syria attack together on the holiest day of the Jewish year. There were warnings, even from King Hussein of Jordan. Israel misread them.\nAt the Suez Canal: about 450 Israelis in small forts, against 32,000 Egyptian soldiers in the first hours.\nOn the Golan: about 180 Israeli tanks against 800 Syrian ones.\n15 October: Israeli forces cross the canal. The war ends with them 101 km from Cairo.\n\nKilled: Israel 2,500 to 2,800. Arab side 8,000 to 18,500.\n\nApril 1974: Golda Meir resigns. November 1977: President Sadat speaks in the Knesset. In 1979 Egypt and Israel sign peace. It still holds.",
+ "caption_he": "מלחמת יום הכיפורים בפחות מדקה: האזהרות, התעלה, עמק הבכא, הצליחה, וסאדאת בירושלים. עקבו וכתבו לבנון בתגובות ואשלח לכם את הסרטון על מלחמת לבנון.",
+ "caption_sources": "Sources: Wikipedia: Yom Kippur War, Israel State Archives, Center for Israel Education. Photo: public domain. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#YomKippurWar",
+  "#IsraelHistory"
+ ]
+}

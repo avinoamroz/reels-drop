@@ -1,0 +1,523 @@
+{
+ "id": "war_2006",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "*34* days.|*4,000* rockets.",
+ "lines": [
+  {
+   "say": "Thirty-four days. Four thousand rockets. One border.",
+   "sub_he": "34 ימים. 4,000 רקטות. גבול אחד"
+  },
+  {
+   "say": "July twelfth, two thousand six. Hezbollah crosses from Lebanon, kills three soldiers, and takes two.",
+   "sub_he": "12 ביולי 2006. חיזבאללה חוצה מלבנון|הורג שלושה חיילים וחוטף שניים"
+  },
+  {
+   "say": "Their names: Ehud Goldwasser and Eldad Regev.",
+   "sub_he": "שמותיהם: אהוד גולדווסר ואלדד רגב"
+  },
+  {
+   "say": "Israel strikes back. From the air, from the sea, then on the ground.",
+   "sub_he": "ישראל מגיבה|מהאוויר, מהים, ואז על הקרקע"
+  },
+  {
+   "say": "Hezbollah fires over a hundred rockets a day. Haifa is hit. Hundreds of thousands of Israelis leave home.",
+   "sub_he": "חיזבאללה יורה יותר ממאה רקטות ביום. חיפה נפגעת|מאות אלפי ישראלים עוזבים את הבית"
+  },
+  {
+   "say": "In Lebanon, about a million people flee. Parts of Beirut lie in ruins.",
+   "sub_he": "בלבנון, כמיליון איש בורחים|חלקים מביירות בהריסות"
+  },
+  {
+   "say": "Hezbollah's leader, Nasrallah, later says: we did not think, even one percent, that it would lead to this war.",
+   "sub_he": "מנהיג חיזבאללה, נסראללה, אומר אחר כך|לא חשבנו, אפילו באחוז אחד, שזה יוביל למלחמה כזאת"
+  },
+  {
+   "say": "The price? A hundred and sixty-five Israelis. In Lebanon, more than a thousand.",
+   "sub_he": "המחיר? 165 ישראלים|בלבנון, יותר מאלף"
+  },
+  {
+   "say": "August fourteenth, ceasefire. The U.N. calls for Hezbollah to disarm. It never does.",
+   "sub_he": "14 באוגוסט, הפסקת אש|האו\"ם קורא לפרק את חיזבאללה מנשקו. זה לא קורה"
+  },
+  {
+   "say": "Two years later, the two soldiers come home. In coffins.",
+   "sub_he": "שנתיים אחרי, שני החיילים חוזרים הביתה|בארונות"
+  },
+  {
+   "say": "Then, years of tense quiet in the north. Until one October. Follow, and comment: October Seventh War.",
+   "sub_he": "ואז שנים של שקט מתוח בצפון|עד אוקטובר אחד",
+   "screen": "Follow + comment|*OCTOBER 7 WAR*",
+   "screen_he": "עקבו וכתבו: 7 באוקטובר",
+   "at": "L10:follow",
+   "until": "L10e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      35.3,
+      33.35
+     ],
+     [
+      35.15,
+      33.05
+     ],
+     [
+      35.0,
+      32.83
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      35.5,
+      33.4
+     ],
+     [
+      35.55,
+      33.2
+     ],
+     [
+      35.57,
+      33.02
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      35.4,
+      33.35
+     ],
+     [
+      35.4,
+      33.1
+     ],
+     [
+      35.3,
+      32.72
+     ]
+    ],
+    "col": "#FF7A66"
+   }
+  ],
+  "cam0": [
+   35.4,
+   33.1,
+   315
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 2006
+   },
+   {
+    "at": "L9",
+    "year": 2008
+   },
+   {
+    "at": "L10:until",
+    "year": 2023
+   }
+  ],
+  "years_until": "L10:follow",
+  "stops": [
+   {
+    "at": "L1:hezbollah",
+    "fly": "L0e-0.1",
+    "lon": 35.28,
+    "lat": 33.09,
+    "cam": [
+     35.35,
+     33.15,
+     441
+    ],
+    "title": "THE RAID",
+    "he": "החטיפה",
+    "cap": "3 soldiers killed, 2 taken",
+    "cap_he": "שלושה חיילים נהרגו, שניים נחטפו",
+    "ref": "Near Zar'it, 12 July 2006",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.35,
+        33.3
+       ],
+       [
+        35.32,
+        33.2
+       ],
+       [
+        35.29,
+        33.09
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:crosses"
+     }
+    ]
+   },
+   {
+    "at": "L2+0.15",
+    "fly": "L2-0.1",
+    "lon": 35.28,
+    "lat": 33.09,
+    "cam": [
+     35.32,
+     33.1,
+     546
+    ],
+    "title": "EHUD AND ELDAD",
+    "he": "אהוד ואלדד",
+    "cap": "Goldwasser and Regev",
+    "cap_he": "גולדווסר ורגב",
+    "ref": "Reserve soldiers",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 88
+   },
+   {
+    "at": "L3+0.15",
+    "fly": "L2e",
+    "lon": 35.45,
+    "lat": 33.5,
+    "cam": [
+     35.5,
+     33.4,
+     294
+    ],
+    "title": "WAR",
+    "he": "מלחמה",
+    "cap": "Israel's aim: stop Hezbollah",
+    "cap_he": "המטרה: לעצור את חיזבאללה",
+    "ref": "12 July to 14 August 2006",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/ia_hezb_weapons.jpg",
+      "at": "L3:sea+0.3",
+      "until": "L3e+0.05",
+      "credit": "Hezbollah anti-tank missile. Photo: IDF"
+     }
+    ],
+    "branches": [
+     {
+      "pts": [
+       [
+        34.9,
+        32.9
+       ],
+       [
+        35.1,
+        33.3
+       ],
+       [
+        35.4,
+        33.75
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L3:air"
+     },
+     {
+      "pts": [
+       [
+        34.7,
+        33.2
+       ],
+       [
+        34.95,
+        33.45
+       ],
+       [
+        35.3,
+        33.55
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L3:sea"
+     }
+    ]
+   },
+   {
+    "at": "L4:rockets-0.6",
+    "fly": "L3e+0.05",
+    "lon": 35.0,
+    "lat": 32.8,
+    "cam": [
+     35.2,
+     32.95,
+     346
+    ],
+    "title": "4,000 ROCKETS",
+    "he": "4,000 רקטות",
+    "cap": "Haifa is hit again and again",
+    "cap_he": "חיפה נפגעת שוב ושוב",
+    "ref": "About 3,970 to 4,230 in 34 days",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.3,
+        33.3
+       ],
+       [
+        35.15,
+        33.05
+       ],
+       [
+        35.0,
+        32.83
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:rockets"
+     },
+     {
+      "pts": [
+       [
+        35.5,
+        33.35
+       ],
+       [
+        35.55,
+        33.2
+       ],
+       [
+        35.57,
+        33.02
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:day"
+     },
+     {
+      "pts": [
+       [
+        35.4,
+        33.3
+       ],
+       [
+        35.4,
+        33.1
+       ],
+       [
+        35.3,
+        32.72
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L4:haifa"
+     }
+    ]
+   },
+   {
+    "at": "L5:million-0.4",
+    "fly": "L5-0.05",
+    "lon": 35.5,
+    "lat": 33.89,
+    "cam": [
+     35.5,
+     33.6,
+     315
+    ],
+    "title": "LEBANON",
+    "he": "לבנון",
+    "cap": "About 1,000,000 people flee",
+    "cap_he": "כמיליון איש בורחים",
+    "ref": "July and August 2006",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L6:nasrallah-0.2",
+    "fly": "L6-0.05",
+    "lon": 35.51,
+    "lat": 33.85,
+    "cam": [
+     35.5,
+     33.6,
+     357
+    ],
+    "title": "\"NOT EVEN 1%\"",
+    "he": "\"אפילו לא אחוז\"",
+    "cap": "He did not expect this war",
+    "cap_he": "הוא לא ציפה למלחמה כזאת",
+    "ref": "Nasrallah, TV interview, 27 August 2006",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100
+   },
+   {
+    "at": "L7:hundred",
+    "fly": "L7-0.05",
+    "nopath": true,
+    "lon": 35.45,
+    "lat": 33.2,
+    "cam": [
+     35.5,
+     33.1,
+     273
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "165"
+     ],
+     [
+      "LEBANON",
+      "1,035 to 1,191"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L8+0.15",
+    "fly": "L8-0.1",
+    "lon": 35.4,
+    "lat": 33.2,
+    "cam": [
+     35.4,
+     33.2,
+     346
+    ],
+    "title": "RESOLUTION 1701",
+    "he": "החלטה 1701",
+    "cap": "Hezbollah must disarm. It never does",
+    "cap_he": "חיזבאללה צריך להתפרק מנשקו. זה לא קורה",
+    "ref": "UN Security Council, 11 August 2006",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 84
+   },
+   {
+    "at": "L9:soldiers",
+    "fly": "L9-0.05",
+    "lon": 35.1,
+    "lat": 33.09,
+    "cam": [
+     35.15,
+     33.0,
+     441
+    ],
+    "title": "HOME",
+    "he": "הביתה",
+    "cap": "16 July 2008",
+    "cap_he": "16 ביולי 2008",
+    "ref": "Prisoner exchange at Rosh Hanikra",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L10+0.15",
+    "fly": "L10-0.1",
+    "lon": 35.4,
+    "lat": 33.05,
+    "cam": [
+     35.3,
+     32.6,
+     116
+    ],
+    "title": "TENSE QUIET",
+    "he": "שקט מתוח",
+    "cap": "17 years",
+    "cap_he": "17 שנה",
+    "ref": "2006 to 2023",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104
+   }
+  ],
+  "fills": [],
+  "end_cams": [
+   {
+    "at": "L10:follow-0.1",
+    "cam": [
+     35.4,
+     33.1,
+     315
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "October Seventh": "October 7",
+  "Thirty-four days": "34 days",
+  "Four thousand": "4,000",
+  "One border": "1 border",
+  "July twelfth": "July 12th",
+  "three soldiers": "3 soldiers",
+  "takes two": "takes 2",
+  "over a hundred rockets": "over 100 rockets",
+  "one percent": "1%",
+  "A hundred and sixty-five": "165",
+  "a thousand": "1,000",
+  "August fourteenth": "August 14th",
+  "Two years": "2 years",
+  "the two soldiers": "the 2 soldiers",
+  "two thousand six": "2006",
+  "twenty twenty-three": "2023"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "*34* days.|*4,000* rockets.",
+  "label": "Israel's wars: 2006"
+ },
+ "caption_en": "34 days, about 4,000 rockets: the 2006 Lebanon war 👇\n\nFollow and comment OCTOBER 7 WAR, and I'll send it to you 🤍\n\n12 July 2006: Hezbollah crosses the border, kills 3 soldiers and takes 2, Ehud Goldwasser and Eldad Regev.\nIsrael strikes from the air and the sea, then on the ground. Hezbollah fires more than 100 rockets a day. 300,000 to 500,000 Israelis and about a million Lebanese leave their homes.\n\nKilled: Israel 165 (121 soldiers, 44 civilians). Lebanon 1,035 to 1,191, by different counts.\n\n27 August, Nasrallah on TV: \"We did not think, even one percent, that the capture would lead to a war at this time and of this magnitude.\"\n\nUN Resolution 1701 calls for Hezbollah to disarm. It did not. The two soldiers came home on 16 July 2008, in coffins.",
+ "caption_he": "מלחמת לבנון השנייה: 34 ימים, כ-4,000 רקטות, ואהוד גולדווסר ואלדד רגב ז\"ל שחזרו אחרי שנתיים. עקבו וכתבו 7 באוקטובר בתגובות ואשלח לכם את הסרטון הבא.",
+ "caption_sources": "Sources: Wikipedia: 2006 Lebanon War, CBS News 27 August 2006, UN Resolution 1701. Photo: IDF (CC BY 2.0). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Lebanon",
+  "#IsraelHistory"
+ ]
+}

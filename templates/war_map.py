@@ -773,6 +773,14 @@ def run(S):
         for c in CARDS_S:
             a = win(t, c["t0"] - 0.1, c["t1"], 0.3, 0.3)
             if a <= 0.01: continue
+            if "|" in c["text"]:                       # two lines: the ask, then the word to comment, as big as fits
+                l1, l2 = c["text"].split("|", 1); s2_ = 84
+                while cv.tw(l2.replace("*", ""), s2_) > 760: s2_ -= 2
+                with LAY.role("end card"):
+                    WG.panel(cv, 70, 800 - 155, 840, 310, a)
+                    WG.title(cv, l1, 712, a, 56, maxw=790); WG.title(cv, l2, 796, a, s2_, maxw=790)
+                    if c.get("he"): hebrew(cv, c["he"], CXS(), 892, 48, (242, 193, 78), a)
+                continue
             with LAY.role("end card"):
                 two = cv.tw(c["text"].replace("*", "").replace("|", " "), 60) > 790
                 hh = (150 if not two else 230) + (80 if c.get("he") else 0)

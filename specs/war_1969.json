@@ -1,0 +1,643 @@
+{
+ "id": "war_1969",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "The war|*nobody* talks about.",
+ "lines": [
+  {
+   "say": "The war almost nobody talks about.",
+   "sub_he": "המלחמה שכמעט אף אחד לא מדבר עליה"
+  },
+  {
+   "say": "After nineteen sixty-seven, Israel holds one bank of the Suez Canal. Egypt holds the other.",
+   "sub_he": "אחרי 1967 ישראל מחזיקה גדה אחת של תעלת סואץ|מצרים מחזיקה את השנייה"
+  },
+  {
+   "say": "March nineteen sixty-nine. Egypt's president, Nasser, wants to wear Israel down. Shell by shell.",
+   "sub_he": "מרץ 1969. נשיא מצרים, נאצר, רוצה להתיש את ישראל|פגז אחרי פגז"
+  },
+  {
+   "say": "Israeli soldiers sit in small forts, under fire, for months.",
+   "sub_he": "חיילים ישראלים יושבים במעוזים קטנים|תחת אש, במשך חודשים"
+  },
+  {
+   "say": "Israel answers with commando raids. Then with jets, deep inside Egypt.",
+   "sub_he": "ישראל עונה בפשיטות קומנדו|ואז במטוסים, עמוק בתוך מצרים"
+  },
+  {
+   "say": "One strike hits a school, taken for an army base. Forty-six children are killed.",
+   "sub_he": "תקיפה אחת פוגעת בבית ספר, שנחשב בטעות לבסיס צבאי|46 ילדים נהרגים"
+  },
+  {
+   "say": "Then comes the twist: Moscow steps in. More than ten thousand Soviet troops, with missiles and pilots.",
+   "sub_he": "ואז הטוויסט: מוסקבה נכנסת|יותר מ-10,000 חיילים סובייטים, עם טילים וטייסים"
+  },
+  {
+   "say": "July nineteen seventy. Israeli and Soviet pilots fight in the sky. Five Soviet jets go down. Israel loses none.",
+   "sub_he": "יולי 1970. טייסים ישראלים וסובייטים נלחמים באוויר|חמישה מטוסים סובייטיים מופלים. אף ישראלי"
+  },
+  {
+   "say": "Eight days later, a ceasefire.",
+   "sub_he": "שמונה ימים אחרי, הפסקת אש"
+  },
+  {
+   "say": "The price? Around a thousand Israelis. And thousands of Egyptians.",
+   "sub_he": "המחיר? כאלף ישראלים|ואלפי מצרים"
+  },
+  {
+   "say": "Not one border moves. But Egypt's missiles do: right up to the canal.",
+   "sub_he": "אף גבול לא זז|אבל הטילים של מצרים כן: עד לתעלה"
+  },
+  {
+   "say": "Three years later, they cover a surprise attack. Follow, and comment: Yom Kippur War.",
+   "sub_he": "שלוש שנים אחרי, הם מחפים על מתקפת פתע",
+   "screen": "Follow + comment|*YOM KIPPUR WAR*",
+   "screen_he": "עקבו וכתבו: מלחמת יום כיפור",
+   "at": "L11:follow",
+   "until": "L11e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      31.6,
+      30.9
+     ],
+     [
+      32.0,
+      30.8
+     ],
+     [
+      32.5,
+      30.7
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      31.6,
+      30.2
+     ],
+     [
+      32.05,
+      30.2
+     ],
+     [
+      32.55,
+      30.2
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      33.6,
+      30.6
+     ],
+     [
+      33.1,
+      30.55
+     ],
+     [
+      32.6,
+      30.5
+     ]
+    ],
+    "col": "#7FC4FF"
+   }
+  ],
+  "cam0": [
+   32.8,
+   30.5,
+   144
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 1967
+   },
+   {
+    "at": "L2",
+    "year": 1969
+   },
+   {
+    "at": "L5",
+    "year": 1970
+   },
+   {
+    "at": "L11",
+    "year": 1973
+   }
+  ],
+  "years_until": "L11:follow",
+  "stops": [
+   {
+    "at": "L1:israel",
+    "fly": "L0e-0.1",
+    "lon": 32.35,
+    "lat": 30.45,
+    "cam": [
+     32.6,
+     30.5,
+     184
+    ],
+    "title": "SUEZ CANAL",
+    "he": "תעלת סואץ",
+    "cap": "Two armies, one canal between them",
+    "cap_he": "שני צבאות, תעלה אחת ביניהם",
+    "ref": "The line after June 1967",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L2:egypt",
+    "fly": "L2-0.05",
+    "lon": 32.35,
+    "lat": 30.45,
+    "cam": [
+     32.4,
+     30.4,
+     208
+    ],
+    "title": "ATTRITION",
+    "he": "מלחמת ההתשה",
+    "cap": "Wear Israel down, day after day",
+    "cap_he": "להתיש את ישראל, יום אחרי יום",
+    "ref": "Declared 8 March 1969",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "photo": [
+     {
+      "src": "photos/hic_khar.jpg",
+      "at": "L2:president",
+      "until": "L2:shell",
+      "credit": "Nasser, in the dark suit, 1967",
+      "fy": 0.42
+     }
+    ],
+    "branches": [
+     {
+      "pts": [
+       [
+        31.6,
+        30.9
+       ],
+       [
+        32.0,
+        30.8
+       ],
+       [
+        32.5,
+        30.7
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L2:shell"
+     },
+     {
+      "pts": [
+       [
+        31.6,
+        30.5
+       ],
+       [
+        32.05,
+        30.45
+       ],
+       [
+        32.55,
+        30.4
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L2:shell+0.3"
+     },
+     {
+      "pts": [
+       [
+        31.7,
+        30.05
+       ],
+       [
+        32.15,
+        30.05
+       ],
+       [
+        32.65,
+        30.05
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L2e-0.2"
+     }
+    ]
+   },
+   {
+    "at": "L3+0.15",
+    "fly": "L2e+0.05",
+    "lon": 32.5,
+    "lat": 30.4,
+    "cam": [
+     32.6,
+     30.4,
+     264
+    ],
+    "title": "BAR-LEV LINE",
+    "he": "קו בר-לב",
+    "cap": "Small forts along the canal",
+    "cap_he": "מעוזים קטנים לאורך התעלה",
+    "ref": "East bank of the canal",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104
+   },
+   {
+    "at": "L4+0.15",
+    "fly": "L3e",
+    "lon": 32.5,
+    "lat": 29.9,
+    "cam": [
+     32.0,
+     30.0,
+     168
+    ],
+    "title": "DEEP STRIKES",
+    "he": "תקיפות בעומק",
+    "cap": "Commandos first, then the air force",
+    "cap_he": "קודם קומנדו, אחר כך חיל האוויר",
+    "ref": "1969 to 1970",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "branches": [
+     {
+      "pts": [
+       [
+        33.3,
+        29.6
+       ],
+       [
+        32.9,
+        29.7
+       ],
+       [
+        32.55,
+        29.85
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L4:commando"
+     },
+     {
+      "pts": [
+       [
+        33.6,
+        30.3
+       ],
+       [
+        32.6,
+        30.1
+       ],
+       [
+        31.4,
+        29.9
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L4:jets"
+     }
+    ]
+   },
+   {
+    "at": "L5:school",
+    "fly": "L5-0.05",
+    "lon": 32.03,
+    "lat": 30.8,
+    "cam": [
+     32.0,
+     30.7,
+     240
+    ],
+    "title": "BAHR EL-BAQAR",
+    "he": "בחר אל-בקר",
+    "cap": "A school. 46 children killed",
+    "cap_he": "בית ספר. 46 ילדים נהרגו",
+    "ref": "8 April 1970",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 92
+   },
+   {
+    "at": "L6:moscow",
+    "fly": "L6-0.1",
+    "lon": 37.62,
+    "lat": 55.75,
+    "cam": [
+     35.0,
+     43.5,
+     24
+    ],
+    "title": "MOSCOW STEPS IN",
+    "he": "מוסקבה נכנסת",
+    "cap": "10,000 to 12,000 Soviet troops",
+    "cap_he": "10,000 עד 12,000 חיילים סובייטים",
+    "ref": "Operation Kavkaz, 1970",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 88,
+    "place": "MOSCOW",
+    "branches": [
+     {
+      "pts": [
+       [
+        37.0,
+        53.0
+       ],
+       [
+        34.5,
+        43.0
+       ],
+       [
+        31.6,
+        31.3
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L6:steps"
+     }
+    ]
+   },
+   {
+    "at": "L7:israeli",
+    "fly": "L6e",
+    "lon": 32.1,
+    "lat": 29.7,
+    "cam": [
+     32.2,
+     30.0,
+     208
+    ],
+    "title": "ISRAEL 5, USSR 0",
+    "he": "קרב אוויר",
+    "cap": "Jets shot down in one battle",
+    "cap_he": "מטוסים שהופלו בקרב אחד",
+    "ref": "Operation Rimon 20, 30 July 1970",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 92,
+    "branches": [
+     {
+      "pts": [
+       [
+        33.2,
+        29.7
+       ],
+       [
+        32.8,
+        29.75
+       ],
+       [
+        32.35,
+        29.75
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L7:israeli"
+     },
+     {
+      "pts": [
+       [
+        31.3,
+        29.9
+       ],
+       [
+        31.6,
+        29.85
+       ],
+       [
+        31.95,
+        29.75
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L7:soviet"
+     }
+    ]
+   },
+   {
+    "at": "L8:ceasefire-0.3",
+    "fly": "L8-0.05",
+    "lon": 32.35,
+    "lat": 30.45,
+    "cam": [
+     32.6,
+     30.6,
+     160
+    ],
+    "title": "CEASEFIRE",
+    "he": "הפסקת אש",
+    "cap": "Brokered by the United States",
+    "cap_he": "בתיווך ארצות הברית",
+    "ref": "7 August 1970",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L9:around",
+    "fly": "L9-0.05",
+    "nopath": true,
+    "lon": 32.6,
+    "lat": 30.4,
+    "cam": [
+     32.8,
+     30.5,
+     144
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "921 to 1,424"
+     ],
+     [
+      "EGYPT",
+      "2,900 to 10,000"
+     ]
+    ],
+    "ref": "Killed. Sources in the caption",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L10:missiles",
+    "fly": "L10-0.05",
+    "lon": 32.2,
+    "lat": 30.5,
+    "cam": [
+     32.3,
+     30.45,
+     224
+    ],
+    "title": "MISSILES",
+    "he": "טילים ליד התעלה",
+    "cap": "About 100 sites near the canal",
+    "cap_he": "כ-100 אתרי טילים ליד התעלה",
+    "ref": "By October 1970",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.3,
+        30.7
+       ],
+       [
+        31.7,
+        30.65
+       ],
+       [
+        32.15,
+        30.6
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L10:missiles"
+     },
+     {
+      "pts": [
+       [
+        31.3,
+        30.2
+       ],
+       [
+        31.7,
+        30.2
+       ],
+       [
+        32.2,
+        30.2
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L10:right"
+     }
+    ]
+   },
+   {
+    "at": "L11:surprise",
+    "fly": "L11-0.05",
+    "lon": 32.6,
+    "lat": 30.4,
+    "cam": [
+     32.9,
+     30.5,
+     152
+    ],
+    "title": "OCTOBER 1973",
+    "he": "אוקטובר 1973",
+    "cap": "Under those missiles, Egypt crosses",
+    "cap_he": "בחסות הטילים, מצרים חוצה",
+    "ref": "Yom Kippur War",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 100,
+    "branches": [
+     {
+      "pts": [
+       [
+        31.6,
+        30.5
+       ],
+       [
+        32.3,
+        30.4
+       ],
+       [
+        33.1,
+        30.3
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L11:surprise"
+     }
+    ]
+   }
+  ],
+  "fills": [],
+  "end_cams": [
+   {
+    "at": "L11:follow-0.1",
+    "cam": [
+     32.8,
+     30.5,
+     144
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "October Seventh": "October 7",
+  "Forty-six": "46",
+  "ten thousand": "10,000",
+  "Five Soviet": "5 Soviet",
+  "Eight days": "8 days",
+  "a thousand Israelis": "1,000 Israelis",
+  "Three years": "3 years",
+  "nineteen sixty-seven": "1967",
+  "nineteen sixty-nine": "1969",
+  "nineteen seventy-three": "1973",
+  "nineteen seventy.": "1970."
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "The war *nobody*|talks about.",
+  "label": "Israel's wars: 1969"
+ },
+ "caption_en": "The war almost nobody talks about: Israel, Egypt, and Soviet pilots 👇\n\nFollow and comment YOM KIPPUR WAR, and I'll send it to you 🤍\n\nMarch 1969: Nasser declares a war of attrition along the Suez Canal. Israeli soldiers hold small forts, the Bar-Lev Line, under heavy shelling.\nIsrael answers with commando raids, and from January 1970 with air strikes deep in Egypt. On 8 April 1970 a strike hits a school in Bahr el-Baqar, taken for a military site. 46 children are killed.\nThe Soviet Union sends more than 10,000 troops, with missiles and pilots. On 30 July 1970 Israel shoots down 5 Soviet jets in one battle.\n7 August 1970: ceasefire. Then Egypt moves its missiles up to the canal.\n\nKilled: Israel 921 to 1,424. Egypt 2,900 to 10,000 (estimates differ a lot).",
+ "caption_he": "מלחמת ההתשה, המלחמה שכמעט לא מדברים עליה: מעוזים תחת אש, טייסים סובייטים, והפסקת אש שהכינה את 1973. עקבו וכתבו יום כיפור בתגובות ואשלח לכם את הסרטון על מלחמת יום הכיפורים.",
+ "caption_sources": "Sources: Wikipedia: War of Attrition, Operation Rimon 20; Israel Ministry of Foreign Affairs. Photo: public domain. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#ColdWar",
+  "#IsraelHistory"
+ ]
+}

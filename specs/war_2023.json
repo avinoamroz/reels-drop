@@ -1,0 +1,555 @@
+{
+ "id": "war_2023",
+ "account": "noamroz__",
+ "template": "war_map",
+ "series": "israel_wars",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "hook": "October *7*.|*6:29* a.m.",
+ "lines": [
+  {
+   "say": "October seventh. Six twenty-nine in the morning.",
+   "sub_he": "7 באוקטובר|6:29 בבוקר"
+  },
+  {
+   "say": "HAMAS breaks through the Gaza fence. About twelve hundred people are killed. Two hundred and fifty-one are taken hostage.",
+   "sub_he": "חמאס פורץ את הגדר מעזה|כ-1,200 בני אדם נהרגים. 251 נחטפים"
+  },
+  {
+   "say": "At a music festival. In their own homes.",
+   "sub_he": "במסיבת מוזיקה|בבתים שלהם"
+  },
+  {
+   "say": "Israel goes to war in Gaza. The next day, Hezbollah opens fire from Lebanon. Then the Houthis, from Yemen.",
+   "sub_he": "ישראל יוצאת למלחמה בעזה|למחרת חיזבאללה פותח באש מלבנון|ואז החות'ים, מתימן"
+  },
+  {
+   "say": "September twenty twenty-four. Hezbollah's pagers explode. Its leader, Nasrallah, is killed.",
+   "sub_he": "ספטמבר 2024. הביפרים של חיזבאללה מתפוצצים|המנהיג שלו, נסראללה, נהרג"
+  },
+  {
+   "say": "Then Israel fights Iran itself. Twice. June twenty twenty-five, and February twenty twenty-six.",
+   "sub_he": "ואז ישראל נלחמת באיראן עצמה. פעמיים|יוני 2025, ופברואר 2026"
+  },
+  {
+   "say": "October twenty twenty-five: a ceasefire in Gaza. The last living hostages come home.",
+   "sub_he": "אוקטובר 2025: הפסקת אש בעזה|החטופים החיים האחרונים חוזרים הביתה"
+  },
+  {
+   "say": "January twenty twenty-six: Ran Gvili, the last of them all, is brought back for burial.",
+   "sub_he": "ינואר 2026: רן גואילי, האחרון מכולם|מוחזר לקבורה"
+  },
+  {
+   "say": "The price? Over twenty-three hundred Israelis. In Gaza, about seventy-five thousand, says its HAMAS-run health ministry.",
+   "sub_he": "המחיר? יותר מ-2,300 ישראלים|בעזה, כ-75,000, לפי משרד הבריאות שבשליטת חמאס"
+  },
+  {
+   "say": "HAMAS still holds its weapons. But the peace with Egypt still holds too.",
+   "sub_he": "חמאס עדיין מחזיק בנשק|אבל גם השלום עם מצרים עדיין מחזיק"
+  },
+  {
+   "say": "So how did it all start? Follow, and comment: War of Independence.",
+   "sub_he": "אז איך הכול התחיל?",
+   "screen": "Follow + comment|*WAR OF INDEPENDENCE*",
+   "screen_he": "עקבו וכתבו: מלחמת העצמאות",
+   "at": "L10:follow",
+   "until": "L10e+0.75",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "intro": [
+   {
+    "pts": [
+     [
+      34.42,
+      31.5
+     ],
+     [
+      34.5,
+      31.5
+     ],
+     [
+      34.64,
+      31.53
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      34.36,
+      31.4
+     ],
+     [
+      34.44,
+      31.4
+     ],
+     [
+      34.58,
+      31.38
+     ]
+    ],
+    "col": "#FF7A66"
+   },
+   {
+    "pts": [
+     [
+      34.3,
+      31.3
+     ],
+     [
+      34.36,
+      31.26
+     ],
+     [
+      34.48,
+      31.2
+     ]
+    ],
+    "col": "#FF7A66"
+   }
+  ],
+  "cam0": [
+   34.7,
+   31.5,
+   285
+  ],
+  "hook_y": 800,
+  "years": [
+   {
+    "at": "L1",
+    "year": 2023
+   },
+   {
+    "at": "L4",
+    "year": 2024
+   },
+   {
+    "at": "L5",
+    "year": 2025
+   },
+   {
+    "at": "L5:february",
+    "year": 2026
+   },
+   {
+    "at": "L6",
+    "year": 2025
+   },
+   {
+    "at": "L7",
+    "year": 2026
+   }
+  ],
+  "years_until": "L10:follow",
+  "stops": [
+   {
+    "at": "L1+0.15",
+    "fly": "L0e-0.1",
+    "lon": 34.45,
+    "lat": 31.42,
+    "cam": [
+     34.6,
+     31.45,
+     462
+    ],
+    "title": "OCTOBER 7",
+    "he": "7 באוקטובר",
+    "cap": "251 hostages, taken into Gaza",
+    "cap_he": "251 חטופים נלקחו לעזה",
+    "ref": "7 October 2023",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "branches": [
+     {
+      "pts": [
+       [
+        34.42,
+        31.5
+       ],
+       [
+        34.5,
+        31.5
+       ],
+       [
+        34.62,
+        31.52
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:breaks"
+     },
+     {
+      "pts": [
+       [
+        34.36,
+        31.4
+       ],
+       [
+        34.44,
+        31.4
+       ],
+       [
+        34.56,
+        31.38
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:through"
+     },
+     {
+      "pts": [
+       [
+        34.3,
+        31.3
+       ],
+       [
+        34.36,
+        31.26
+       ],
+       [
+        34.46,
+        31.22
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L1:fence"
+     }
+    ]
+   },
+   {
+    "at": "L2+0.1",
+    "fly": "L2-0.1",
+    "lon": 34.47,
+    "lat": 31.4,
+    "cam": [
+     34.55,
+     31.42,
+     572
+    ],
+    "title": "THE VICTIMS",
+    "he": "הנרצחים",
+    "cap": "Nova festival, and the kibbutzim",
+    "cap_he": "מסיבת הנובה והקיבוצים",
+    "ref": "About 1,200 killed",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "photo": [
+     {
+      "src": "photos/fr_nova2.jpg",
+      "at": "L2:music-0.2",
+      "until": "L2:in",
+      "credit": "Nova festival memorial, Re'im"
+     },
+     {
+      "src": "photos/ec3_kfaraza1.jpg",
+      "at": "L2:in",
+      "until": "L2e+0.1",
+      "credit": "Kfar Aza, a home attacked on 7 October"
+     }
+    ]
+   },
+   {
+    "at": "L3:hezbollah",
+    "fly": "L3:next-0.1",
+    "lon": 35.3,
+    "lat": 33.0,
+    "cam": [
+     38.5,
+     25.5,
+     34
+    ],
+    "title": "MANY FRONTS",
+    "he": "כמה חזיתות",
+    "cap": "Gaza, Lebanon, Yemen",
+    "cap_he": "עזה, לבנון, תימן",
+    "ref": "From October 2023",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104,
+    "branches": [
+     {
+      "pts": [
+       [
+        35.5,
+        34.2
+       ],
+       [
+        35.4,
+        33.5
+       ],
+       [
+        35.25,
+        32.9
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:hezbollah"
+     },
+     {
+      "pts": [
+       [
+        44.2,
+        15.4
+       ],
+       [
+        40.5,
+        21.0
+       ],
+       [
+        35.3,
+        29.6
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L3:houthis"
+     }
+    ]
+   },
+   {
+    "at": "L4:hezbollah's",
+    "fly": "L3e",
+    "lon": 35.5,
+    "lat": 33.87,
+    "cam": [
+     35.5,
+     33.6,
+     285
+    ],
+    "title": "THE PAGERS",
+    "he": "הביפרים",
+    "cap": "17 September 2024",
+    "cap_he": "17 בספטמבר 2024",
+    "ref": "Nasrallah killed on 27 September 2024",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104
+   },
+   {
+    "at": "L5:iran-0.3",
+    "fly": "L4e+0.05",
+    "lon": 51.4,
+    "lat": 35.7,
+    "cam": [
+     43.5,
+     32.5,
+     36
+    ],
+    "title": "IRAN",
+    "he": "איראן",
+    "cap": "June 2025. February 2026",
+    "cap_he": "יוני 2025. פברואר 2026",
+    "ref": "America joins in both",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "place": "TEHRAN",
+    "branches": [
+     {
+      "pts": [
+       [
+        51.0,
+        35.4
+       ],
+       [
+        44.0,
+        34.5
+       ],
+       [
+        35.8,
+        32.2
+       ]
+      ],
+      "col": "#FF7A66",
+      "at": "L5:iran"
+     },
+     {
+      "pts": [
+       [
+        35.4,
+        31.6
+       ],
+       [
+        43.0,
+        32.4
+       ],
+       [
+        50.6,
+        34.9
+       ]
+      ],
+      "col": "#7FC4FF",
+      "at": "L5:twice"
+     }
+    ]
+   },
+   {
+    "at": "L6:ceasefire",
+    "fly": "L6-0.05",
+    "lon": 34.45,
+    "lat": 31.42,
+    "cam": [
+     34.7,
+     31.5,
+     374
+    ],
+    "title": "CEASEFIRE",
+    "he": "הפסקת אש",
+    "cap": "The last 20 living hostages return",
+    "cap_he": "20 החטופים החיים האחרונים חוזרים",
+    "ref": "10 to 13 October 2025",
+    "icon_hold": 0.7,
+    "nopath": true
+   },
+   {
+    "at": "L7:ran",
+    "fly": "L7-0.05",
+    "lon": 34.6,
+    "lat": 31.45,
+    "cam": [
+     34.8,
+     31.6,
+     374
+    ],
+    "title": "RAN GVILI",
+    "he": "רן גואילי",
+    "cap": "The last hostage comes home",
+    "cap_he": "החטוף האחרון חוזר הביתה",
+    "ref": "26 January 2026",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 108
+   },
+   {
+    "at": "L8:over",
+    "fly": "L8-0.05",
+    "nopath": true,
+    "lon": 34.6,
+    "lat": 31.5,
+    "cam": [
+     34.8,
+     31.6,
+     247
+    ],
+    "title": "THE PRICE",
+    "he": "המחיר",
+    "toll": [
+     [
+      "ISRAEL",
+      "2,347"
+     ],
+     [
+      "GAZA",
+      "About 75,000"
+     ]
+    ],
+    "ref": "Gaza: Health Ministry (HAMAS-run), Dec 2026",
+    "icon_hold": 0.6
+   },
+   {
+    "at": "L9:peace",
+    "fly": "L9-0.05",
+    "lon": 31.24,
+    "lat": 30.04,
+    "cam": [
+     33.4,
+     30.9,
+     95
+    ],
+    "title": "PEACE HOLDS",
+    "he": "השלום מחזיק",
+    "cap": "Egypt since 1979, Jordan since 1994",
+    "cap_he": "מצרים מ-1979, ירדן מ-1994",
+    "ref": "Peace treaties",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 104
+   },
+   {
+    "at": "L10+0.1",
+    "fly": "L9e",
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     34.9,
+     31.6,
+     107
+    ],
+    "title": "SINCE 1948",
+    "he": "מאז 1948",
+    "cap": "8 big wars, one country",
+    "cap_he": "שמונה מלחמות גדולות, מדינה אחת",
+    "ref": "1948 to 2026",
+    "icon_hold": 0.7,
+    "nopath": true,
+    "title_size": 108
+   }
+  ],
+  "fills": [],
+  "end_cams": [
+   {
+    "at": "L10:follow-0.1",
+    "cam": [
+     34.7,
+     31.5,
+     285
+    ],
+    "dur": 1.8
+   }
+  ]
+ },
+ "subs_replace": {
+  "Nineteen forty-eight": "1948",
+  "Nineteen fifty-six": "1956",
+  "Nineteen sixty-seven": "1967",
+  "Nineteen seventy-three": "1973",
+  "Nineteen eighty-two": "1982",
+  "Two thousand six": "2006",
+  "Twenty twenty-three": "2023",
+  "nineteen forty-eight": "1948",
+  "nineteen fifty-six": "1956",
+  "nineteen forty-nine": "1949",
+  "nineteen fifty-seven": "1957",
+  "October Seventh": "October 7",
+  "October seventh": "October 7th",
+  "Six twenty-nine in the morning": "6:29 in the morning",
+  "twelve hundred": "1,200",
+  "Two hundred and fifty-one": "251",
+  "twenty-three hundred": "2,300",
+  "seventy-five thousand": "75,000",
+  "twenty twenty-four": "2024",
+  "twenty twenty-five": "2025",
+  "twenty twenty-six": "2026"
+ },
+ "sources": [
+  {
+   "label": "Sources in the caption",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 2.0,
+  "text": "October *7*.|*6:29* a.m.",
+  "label": "Israel's wars: 2023"
+ },
+ "caption_en": "October 7, 6:29 a.m. The war that is still not over 👇\n\nFollow and comment WAR OF INDEPENDENCE, and I'll send it to you 🤍\n\n7 October 2023: HAMAS attacks from Gaza. About 1,200 people are killed and 251 are taken hostage.\nThe next day Hezbollah opens fire from Lebanon. Then the Houthis from Yemen.\nSeptember 2024: the pagers, and Nasrallah is killed.\nJune 2025 and February 2026: Israel and Iran fight directly, and America joins.\nOctober 2025: a ceasefire in Gaza, and the last 20 living hostages come home. 26 January 2026: Ran Gvili, the last hostage, is brought back for burial.\n\nKilled: Israel 2,347. Gaza about 75,000 (Gaza Health Ministry, HAMAS-run, no split between fighters and civilians). Thousands more in Lebanon and Iran.\n\nRight now, December 2026: HAMAS has not disarmed, and strikes in Gaza go on under the ceasefire. The peace with Egypt and Jordan still holds.",
+ "caption_he": "מ-7 באוקטובר 2023 ועד היום: עזה, לבנון, תימן, איראן, והחטוף האחרון, רן גואילי ז\"ל, שחזר הביתה. עקבו וכתבו העצמאות בתגובות ואשלח לכם את הסרטון על המלחמה הראשונה.",
+ "caption_sources": "Sources: Wikipedia: Gaza war, Business Standard Oct 2026, NPR 26 Jan 2026, World Israel News, Al Jazeera 26 Dec 2026. Photos: Shlomo Rodad (CC BY 2.5), Oren Rozen (CC BY-SA 4.0). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#October7",
+  "#IsraelHistory"
+ ]
+}
