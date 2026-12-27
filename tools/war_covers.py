@@ -23,3 +23,4 @@ if __name__=="__main__":
     cover("war_1982","photos/bc_ps_beirut.jpg",.5,.5,["*40* km planned.","*18* years."],"Israel's wars: 1982",118)
     cover("war_2006","photos/ia_hezb_weapons.jpg",.5,.5,["*34* days.","*4,000* rockets."],"Israel's wars: 2006",130)
     cover("war_2023","photos/fr_nova2.jpg",.7,.5,["October *7*.","*6:29* a.m."],"Israel's wars: 2023",165)
+    cover("war_1973","photos/dg_golan73.jpg",.1,.4,["*2* p.m.","Yom Kippur."],"Israel's wars: 1973",160)
