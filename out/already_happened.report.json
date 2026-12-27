@@ -1,0 +1,188 @@
+{
+ "id": "already_happened",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Ask *Jordan.* Ask *Lebanon.*|Ask *Kuwait.*",
+ "duration": 63.8,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -0.5
+ },
+ "outputs": {
+  "mp4": "out/already_happened.mp4",
+  "cover": "covers/already_happened_cover.jpg",
+  "preview": "previews/already_happened_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/already_happened_0.jpg",
+  "1": "out/frames/already_happened_1.jpg",
+  "3": "out/frames/already_happened_3.jpg",
+  "last": "out/frames/already_happened_last.jpg"
+ },
+ "caption_en": "\"Just leave, and there will be peace.\" We don't have to imagine it. Arab countries already saw what armed groups do with a base next door.\n\n🇯🇴 Jordan 1970: factions of the PLO (the Palestine Liberation Organization) built a state inside the state, fired on King Hussein's motorcade and blew up 3 hijacked airliners. In Black September thousands died, many of them Palestinian civilians. By 1971 the PLO was out.\n🇱🇧 Lebanon: the south became \"Fatahland\". In the 1975 civil war (many sides) the PLO was one of them. 1982: out of Beirut by sea, after Israel invaded.\n🇰🇼 Kuwait 1990: Arafat backed Saddam's invasion. Palestinian families paid: over 350,000 before the war, under 50,000 by 1992.\n🇪🇬 Egypt said Gaza's tunnels served Sinai militants and flooded them in 2015.\nGaza: Israel left in 2005. In 2007 HAMAS took it from Fatah by force: 161 killed in a week. HAMAS is Sunni, armed by Iran's Shi'a regime.\n\nMany Palestinians were victims of these groups too. That's why Israel isn't leaving.\n\nSources: Shlaim, Lion of Jordan (2008); Salibi (1998); Library of Congress, Lebanon study (1987); NYT (1982); VOA (2004); HRW World Report 1993; Al Jazeera (2015); PCHR via HRW (2008); US State Dept terrorism report 2021. AI voice.\n\nSend this to someone who says \"just leave\".",
+ "caption_he": "\"פשוט תצאו ויהיה שלום.\" לא צריך לדמיין: מדינות ערב כבר ראו מה ארגונים חמושים עושים עם בסיס ליד הבית. ירדן 1970, לבנון עד 1982, כווית 1990, מצרים 2015, עזה 2007. גם הרבה פלסטינים היו קורבנות של הארגונים האלה. ובגלל זה ישראל לא יוצאת.",
+ "hashtags": [
+  "#Israel",
+  "#MiddleEast",
+  "#history"
+ ],
+ "sources": [
+  {
+   "label": "Avi Shlaim, Lion of Jordan; Salibi, Modern History of Jordan",
+   "year": 2008,
+   "at": "L1",
+   "until": "L4-0.1"
+  },
+  {
+   "label": "Library of Congress, Lebanon: A Country Study; Laffin",
+   "year": 1987,
+   "at": "L4",
+   "until": "L6-0.1"
+  },
+  {
+   "label": "New York Times, PLO pullout from Beirut",
+   "year": 1982,
+   "at": "L6",
+   "until": "L7-0.1"
+  },
+  {
+   "label": "VOA, Abbas apologizes to Kuwait",
+   "year": 2004,
+   "at": "L7",
+   "until": "L9-0.1"
+  },
+  {
+   "label": "Human Rights Watch, World Report: Kuwait",
+   "year": 1993,
+   "at": "L9",
+   "until": "L10-0.1"
+  },
+  {
+   "label": "Al Jazeera; Human Rights Watch",
+   "year": 2015,
+   "at": "L10",
+   "until": "L11-0.1"
+  },
+  {
+   "label": "Palestinian Centre for Human Rights, via HRW",
+   "year": 2008,
+   "at": "L11",
+   "until": "L13-0.1"
+  },
+  {
+   "label": "US State Dept",
+   "year": 2021,
+   "at": "L13",
+   "until": "L14-0.1"
+  }
+ ],
+ "transcript": {
+  "score": 0.953,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Ask Jordan. Ask Lebanon. Ask Kuwait.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jordan, nineteen seventy. Factions of the PLO, the Palestine Liberation Organization, built a state inside the state.",
+    "score": 0.941,
+    "flag": "ok"
+   },
+   {
+    "line": "They shot at the King, and blew up three hijacked airliners.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Jordan's army struck back. Thousands died, many Palestinian civilians. By seventy-one, the PLO was out.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Then Lebanon. Its south became Fatahland.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "Civil war, many sides, the PLO among them.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "In nineteen eighty-two, after Israel invaded, it left Beirut by sea.",
+    "score": 0.917,
+    "flag": "ok"
+   },
+   {
+    "line": "Then Kuwait, nineteen ninety. Arafat backed Saddam Hussein's invasion.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Families paid for that choice.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Over three hundred fifty thousand Palestinians lived there. By ninety-two, under fifty thousand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Egypt said Gaza's tunnels served Sinai militants, and flooded them in twenty fifteen.",
+    "score": 0.846,
+    "flag": "ok"
+   },
+   {
+    "line": "Gaza: Israel left in two thousand five. Two years later, HAMAS took it by force.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A hundred sixty-one killed in one week.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "HAMAS: Sunni, but armed by Iran's Shi'a regime.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "Many Palestinians were victims of these groups too.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Leave for peace? We've seen it. That's why Israel isn't leaving.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Don't believe me?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Ask Jordan. Ask Lebanon. Ask Kuwait. Jordan, 1970. Factions of the PLO, the Palestine Liberation Organization, built a state inside the state. They shot at the king and blew up three hijacked airliners. Jordan's army struck back. Thousands died, many Palestinian civilians. By 71, the PLO was out. Then Lebanon. Its south became Fatilat. Civil War. Many sides, the low among them. In 1982, after Israel invaded, it left Beirut by sea. Then Kuwait, 1990. Arafat backed Saddam Hussein's invasion. Families paid for that choice. Over 350,000 Palestinians lived there. By 1992, under 50,000, Egypt sent Gaza's tunnels, served Sinai militants, and flooded them in 2015. Gaza, Israel left in 2005. Two years later, Hamas took it by force. 161 killed in one week. Hamas. Sunni, but armed by Iran's Shia regime. Many Palestinians were victims of these groups too. Leave for peace. We've seen it. That's why Israel isn't leaving. Don't believe me?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "body_s": 62.3,
+ "opener": {
+  "style": "globe_spin_whip",
+  "opener_s": 2.4,
+  "narration_starts": 1.5
+ },
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 194.6
+}

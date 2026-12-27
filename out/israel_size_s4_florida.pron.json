@@ -1,0 +1,81 @@
+{
+ "id": "israel_size_s4_florida",
+ "gate": "gate1",
+ "model": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+ "result": "pass",
+ "n": 3,
+ "failed": [],
+ "unknown": [
+  "florida",
+  "jacksonville",
+  "miami"
+ ],
+ "auto_added": [],
+ "words": [
+  {
+   "word": "Florida",
+   "slug": "florida",
+   "line": 1,
+   "t0": 5.055,
+   "t1": 5.542,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "flˈɔːɹɪdə",
+   "heard_ipa": "f l oː ɹ d ɐ",
+   "heard_seg": "flordɐ",
+   "score": 0.743,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Jacksonville",
+   "slug": "jacksonville",
+   "line": 1,
+   "t0": 6.309,
+   "t1": 7.019,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "dʒˈæksənvˌɪl",
+   "heard_ipa": "dʒ aː k s ə n v ɪ l",
+   "heard_seg": "ʤaksənvɪl",
+   "score": 0.956,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  },
+  {
+   "word": "Miami",
+   "slug": "miami",
+   "line": 2,
+   "t0": 8.804,
+   "t1": 9.439,
+   "voice": "en",
+   "status": "unknown",
+   "why_risky": "lexicon",
+   "target_ipa": "maɪˈæmi",
+   "heard_ipa": "m aɪ ɛ m i",
+   "heard_seg": "maɪɛmi",
+   "score": 0.933,
+   "stress": null,
+   "asr": null,
+   "raw_take": null,
+   "ok": true,
+   "why": []
+  }
+ ],
+ "sheet": "out/israel_size_s4_florida.pron.mp3",
+ "howto": "Internal QA: out/<id>.pron.mp3 strings every risky word (beep between). Fix a word: templates/PRONUNCIATION.md",
+ "sheet_order": [
+  "Florida",
+  "Jacksonville",
+  "Miami"
+ ],
+ "vocalised": []
+}

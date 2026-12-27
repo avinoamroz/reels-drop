@@ -1,0 +1,202 @@
+{
+ "id": "zion_origin_bible",
+ "account": "noamroz__",
+ "template": "bible_scroll",
+ "hook": "Where is *Zion* in the Bible?",
+ "duration": 59.9,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/zion_origin_bible.mp4",
+  "cover": "covers/zion_origin_bible_cover.jpg",
+  "preview": "previews/zion_origin_bible_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/zion_origin_bible_0.jpg",
+  "1": "out/frames/zion_origin_bible_1.jpg",
+  "3": "out/frames/zion_origin_bible_3.jpg",
+  "last": "out/frames/zion_origin_bible_last.jpg"
+ },
+ "caption_en": "",
+ "caption_he": "",
+ "hashtags": [
+  "#Israel",
+  "#Zion",
+  "#Jerusalem",
+  "#Bible",
+  "#JewishHistory"
+ ],
+ "sources": [
+  {
+   "label": "2 Samuel 5:7, King James Bible",
+   "year": 1611,
+   "at": "L4+0.3",
+   "until": "L6"
+  },
+  {
+   "label": "Blue Letter Bible, Strong's H6726",
+   "year": 2026,
+   "at": "L7",
+   "until": "L8"
+  },
+  {
+   "label": "Isaiah 2:3, King James Bible",
+   "year": 1611,
+   "at": "L8:out",
+   "until": "L9"
+  },
+  {
+   "label": "Psalm 137:1, King James Bible",
+   "year": 1611,
+   "at": "L9:by",
+   "until": "L10"
+  },
+  {
+   "label": "1 Kings 8:1: the city of David, which is Zion",
+   "year": 1611,
+   "at": "L11",
+   "until": "L12"
+  },
+  {
+   "label": "Nathan Birnbaum, Vienna",
+   "year": 1890,
+   "at": "L13",
+   "until": "L15"
+  }
+ ],
+ "transcript": {
+  "score": 0.976,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Where is Zion in the Bible?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And what does it have to do with Zionism?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Genesis. Exodus. All five books of Moses. Not once.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Joshua. Judges. First Samuel. Still nothing. So where is it?",
+    "score": 0.9,
+    "flag": "ok"
+   },
+   {
+    "line": "Second Samuel, chapter five.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "David took the stronghold of Zion. The same is the city of David.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "That's the first time. But guess how many times Zion comes back.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Over a hundred and fifty.",
+    "score": 0.8,
+    "flag": "ok"
+   },
+   {
+    "line": "Isaiah: out of Zion shall go forth the law, and the word of the Lord from Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Psalms, in exile: by the rivers of Babylon, we wept, when we remembered Zion.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Notice something? Zion keeps standing next to Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Because Zion is Jerusalem. First David's fortress, then the whole city.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Almost three thousand years later, one man gave it a new name. Who?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Nathan Birnbaum, in Vienna, eighteen ninety.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "He called it Zionism. And it means one thing: coming back to Zion. Back to Jerusalem.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Next time someone asks where Zion is in the Bible, send them this.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Where is Zion in the Bible? And what does it have to do with Zionism, Genesis, Exodus, all five books of Moses? Not once, Joshua, Judges, 1 Samuel, still nothing. So where is it? 2 Samuel, chapter 5. David took the stronghold of Zion, the same as the city of David. That's the first time. But guess how many times Zion comes back? Over 150 Isaiah. Out of Zion shall go forth the law, and the word of the Lord from Jerusalem, Psalms in exile. By the rivers of Babylon, we wept when we remembered Zion. Notice something, Zion keeps standing next to Jerusalem, because Zion is Jerusalem. First David's fortress, then the whole city. Almost 3,000 years later, one man gave it a new name, who? Nathan Birnbaum, in Vienna, 1890. He called it Zionism, and it means one thing, coming back to Zion, Back to Jerusalem. Next time someone asks where Zion is in the Bible, send them this.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/zion_origin_bible.layout.json",
+  "igmask": "previews/zion_origin_bible_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 59.91,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 211.4,
+ "pron_gate": {
+  "result": "pass",
+  "n": 36,
+  "failed": [],
+  "unknown": [
+   "babylon",
+   "bible",
+   "birnbaum",
+   "city",
+   "david",
+   "jerusalem",
+   "lord",
+   "moses",
+   "new",
+   "one",
+   "samuel",
+   "second",
+   "three",
+   "vienna",
+   "years",
+   "zion",
+   "zionism"
+  ],
+  "sheet": "out/zion_origin_bible.pron.mp3",
+  "vocalised": []
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "id": "bbc_rulebook",
+ "account": "noamroz__",
+ "template": "rulebook",
+ "hook": "The BBC rulebook,|rule *5*",
+ "duration": 54.37,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/bbc_rulebook.mp4",
+  "cover": "covers/bbc_rulebook_cover.jpg",
+  "preview": "previews/bbc_rulebook_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/bbc_rulebook_0.jpg",
+  "1": "out/frames/bbc_rulebook_1.jpg",
+  "3": "out/frames/bbc_rulebook_3.jpg",
+  "last": "out/frames/bbc_rulebook_last.jpg"
+ },
+ "caption_en": "see posting payload",
+ "caption_he": "see posting payload",
+ "hashtags": [
+  "#BBC",
+  "#Israel",
+  "#MediaBias"
+ ],
+ "sources": [
+  {
+   "label": "Ofcom ruling on BBC Gaza documentary",
+   "year": "17 Oct 2025"
+  },
+  {
+   "label": "BBC News Channel, Al-Ahli blast coverage",
+   "year": "17 Oct 2023"
+  },
+  {
+   "label": "UK PM statement to Parliament",
+   "year": "23 Oct 2023"
+  },
+  {
+   "label": "BBC News, Jonathan Munro, Media Society (Press Gazette)",
+   "year": "19 Oct 2023"
+  },
+  {
+   "label": "John Simpson, BBC (Press Gazette)",
+   "year": "11 Oct 2023"
+  },
+  {
+   "label": "UK Home Office proscription of HAMAS",
+   "year": "Nov 2021"
+  },
+  {
+   "label": "BBC News on-air apology, Al-Shifa",
+   "year": "15 Nov 2023"
+  },
+  {
+   "label": "White House, John Kirby",
+   "year": "14 Nov 2023"
+  }
+ ],
+ "transcript": {
+  "score": 0.865,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Narrator's dad works for <<h|ɑ|ˈ|m|ɑ|s>>? Don't tell viewers.",
+    "score": 0.6,
+    "flag": "MISS"
+   },
+   {
+    "line": "That's rule five of the BBC rulebook.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Ofcom, twenty twenty five: a British Broadcasting Corporation Gaza film was materially misleading.",
+    "score": 0.923,
+    "flag": "ok"
+   },
+   {
+    "line": "The narrator's father? A <<h|ɑ|ˈ|m|ɑ|s>> official.",
+    "score": 0.625,
+    "flag": "MISS"
+   },
+   {
+    "line": "Rule three. Hospital explodes? Blame Israel first.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "BBC, live: hard to see what else this could be, other than an Israeli air strike.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "Western intelligence: likely a rocket from Gaza.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "BBC: wrong to speculate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Rule nine. <<h|ɑ|ˈ|m|ɑ|s>> are militants. Never terrorists.",
+    "score": 0.556,
+    "flag": "MISS"
+   },
+   {
+    "line": "BBC's John Simpson: calling them terrorists means taking sides.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Britain? Bans <<h|ɑ|ˈ|m|ɑ|s>> as terrorists.",
+    "score": 0.571,
+    "flag": "MISS"
+   },
+   {
+    "line": "Rule two. Army brings doctors? Report: targeting doctors.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Al Shifa raid. BBC: the army is targeting medical teams.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Not true. The army brought medics. BBC apologised.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "White House: <<h|ɑ|ˈ|m|ɑ|s>> used Al Shifa as a command and control node.",
+    "score": 0.786,
+    "flag": "MISS"
+   },
+   {
+    "line": "The BBC does issue corrections. Judge it by the record.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Send this to someone who still trusts rule five.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Narrators dad works for Hamas. Don't tell viewers. That's Rule 5 of the BBC rulebook. Ofcom 2025. A British Broadcasting Corporation Gaza film was materially misleading. The narrator's father? A Hamas official. Rule 3. Hospital explodes. Blame Israel first. BBC. Live. Hard to see what else this could be other than an Israeli airstrike. Western intelligence. Likely a rocket from Gaza. BBC. Wrong to speculate. Rule 9. Hamas. Our militants. Never terrorists. BBC's John Simpson calling them terrorists means taking sides. Britain bans Hamas as terrorists. Rule 2. Army brings doctors? Report. Targeting doctors. Al-Shifa raid. BBC. The army is targeting medical teams. Not true. The army brought medics. BBC apologized. White House. Hamas used Al-Shifa as a command and control node. The BBC does issue corrections. Judge it by the record. Send this to someone who still trusts Rule 5.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "tightened_s": 9.38,
+ "photos": [
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_bh2.jpg",
+   "credit": "Oxyman, CC BY 2.5, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_bh4.jpg",
+   "credit": "Ben Brooksbank, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_bh3.jpg",
+   "credit": "Stephen Craven, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_wm1.jpg",
+   "credit": "Diliff, CC BY-SA 2.5, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_bh2.jpg",
+   "credit": "Oxyman, CC BY 2.5, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_bh3.jpg",
+   "credit": "Stephen Craven, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_wm2.jpg",
+   "credit": "Adrian Pingstone, public domain, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_bh4.jpg",
+   "credit": "Ben Brooksbank, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "file": "templates/photos/bbc_rulebook/bbc_wh1.jpg",
+   "credit": "Matt H. Wade, CC BY-SA 3.0, Wikimedia Commons"
+  }
+ ],
+ "flips": [
+  {
+   "page": 5,
+   "seq": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "start": 0.0,
+   "land": 0.8
+  },
+  {
+   "page": 3,
+   "seq": [
+    5,
+    4,
+    3
+   ],
+   "start": 13.51,
+   "land": 14.01
+  },
+  {
+   "page": 9,
+   "seq": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "start": 25.43,
+   "land": 26.43
+  },
+  {
+   "page": 2,
+   "seq": [
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "start": 35.19,
+   "land": 35.89
+  },
+  {
+   "page": 2,
+   "seq": null,
+   "start": 49.14,
+   "land": 49.14
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 105.3
+}

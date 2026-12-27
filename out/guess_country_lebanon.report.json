@@ -1,0 +1,159 @@
+{
+ "id": "guess_country_lebanon",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*30+* jobs banned.|Guess the *country.*",
+ "duration": 48.27,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/guess_country_lebanon.mp4",
+  "cover": "covers/guess_country_lebanon_cover.jpg",
+  "preview": "previews/guess_country_lebanon_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/guess_country_lebanon_0.jpg",
+  "1": "out/frames/guess_country_lebanon_1.jpg",
+  "3": "out/frames/guess_country_lebanon_3.jpg",
+  "last": "out/frames/guess_country_lebanon_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Lebanon",
+  "#MiddleEast"
+ ],
+ "sources": [],
+ "transcript": {
+  "score": 1.0,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Thirty plus jobs, banned. Guess the country.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "They're Palestinians. Their families arrived here in nineteen forty-eight.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Three generations, born here. Still no citizenship.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So they can't vote.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Buying a home? Since two thousand one, the law says no.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Want to be a doctor, a lawyer, an engineer? Over thirty professions are off limits.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And their camps are ringed by checkpoints.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Born here. Raised here. Still foreigners.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which country is it?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This country is Lebanon.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now, the same test for Arab citizens of Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A Muslim judge sits on the Supreme Court.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "One in four doctors is Arab. Almost half the pharmacists.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Send this to the next person who asks.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, guess the country.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "30 plus jobs banned. Guess the country. They're Palestinians. Their families arrived here in 1948. Three generations born here. Still no citizenship. So they can't vote. Buying a home. Since 2001, the law says no. Want to be a doctor? A lawyer? An engineer. Over 30 professions are off limits. And their camps are ringed by checkpoints. Born here. Raised here. Still foreigners. So, which country is it? This country is Lebanon. Now, the same test for Arab citizens of Israel. In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on the Supreme Court. One in four doctors is Arab, almost half the pharmacists. Send this to the next person who asks. So, guess the country.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/guess_country_lebanon.layout.json",
+  "igmask": "previews/guess_country_lebanon_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 48.28,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [
+  "no sources"
+ ],
+ "render_s": 161.2,
+ "pron_gate": {
+  "result": "pass",
+  "n": 19,
+  "failed": [],
+  "unknown": [
+   "an",
+   "can_t",
+   "country",
+   "court",
+   "lebanon",
+   "muslim",
+   "one",
+   "palestinians",
+   "supreme",
+   "they_re",
+   "thirty",
+   "three",
+   "two"
+  ],
+  "sheet": "out/guess_country_lebanon.pron.mp3",
+  "vocalised": []
+ }
+}

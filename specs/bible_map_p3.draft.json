@@ -1,0 +1,220 @@
+{
+ "id": "bible_map_p3",
+ "status": "draft",
+ "account": "noamroz__",
+ "template": "journey",
+ "title": "The Tanakh on a map, Part 3 of 3: the Writings (Babylon, Persia, the return)",
+ "hook": "*70* years in exile. Then home.",
+ "hook_alt": [
+  "From Babylon back to Jerusalem.",
+  "Part 3: The Writings on one map."
+ ],
+ "note": "DRAFT, not rendered. Built for template journey with map_style holo, books, place labels and sub_he like specs/bible_map_p1.json. DATING DECISION NEEDED: Part 1 used traditional Jewish dating (Seder Olam, AM minus 3760). From the monarchy on, traditional and historians' dates split widely (the Seder Olam Persian-period gap, about 165 years). Each beat carries year_trad and year_hist; recommended on screen: 'Traditional: c. X BCE' plus a small 'Historians: c. Y BCE' line. The brief's '586 BCE' for Jerusalem is the historians' date; the traditional date is c. 422/423 BCE. In Part 3 the gap is largest (Cyrus: traditional c. 370 BCE vs historians 539/538 BCE).",
+ "progress": {
+  "steps": [
+   [
+    "TORAH",
+    "תורה"
+   ],
+   [
+    "PROPHETS",
+    "נביאים"
+   ],
+   [
+    "WRITINGS",
+    "כתובים"
+   ]
+  ],
+  "lit": 2,
+  "part": 3,
+  "of": 3
+ },
+ "books": [
+  [
+   "PSALMS",
+   "תהילים"
+  ],
+  [
+   "DANIEL",
+   "דניאל"
+  ],
+  [
+   "ESTHER",
+   "אסתר"
+  ],
+  [
+   "EZRA",
+   "עזרא"
+  ],
+  [
+   "NEHEMIAH",
+   "נחמיה"
+  ],
+  [
+   "CHRONICLES",
+   "דברי הימים"
+  ]
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "book": "PSALMS",
+   "place": "BABYLON|today Iraq",
+   "lon": 44.42,
+   "lat": 32.54,
+   "say": "By the rivers of Babylon, we sat and wept for Zion.",
+   "sub_he": "על נהרות בבל, שם ישבנו וגם בכינו בזכרנו את ציון.",
+   "refs": [
+    "Psalms 137:1"
+   ],
+   "route": "Jerusalem to Babylon along the Fertile Crescent (not across the desert)"
+  },
+  {
+   "n": 2,
+   "book": "DANIEL",
+   "place": "BABYLON|today Iraq",
+   "lon": 44.42,
+   "lat": 32.54,
+   "say": "Daniel. A Judean exile serves at the Babylonian court.",
+   "sub_he": "דניאל. גולה מיהודה משרת בחצר מלך בבל.",
+   "refs": [
+    "Daniel 1:1 to 6"
+   ]
+  },
+  {
+   "n": 3,
+   "book": "DANIEL",
+   "place": "BABYLON",
+   "lon": 44.42,
+   "lat": 32.54,
+   "say": "The writing on the wall. That night, Babylon falls to Persia.",
+   "sub_he": "הכתובת על הקיר. באותו לילה בבל נופלת לפרס.",
+   "refs": [
+    "Daniel 5:25 to 6:1"
+   ],
+   "year_trad": -371,
+   "year_hist": -539,
+   "hist_note": "historians: Persia takes Babylon 539 BCE",
+   "verify": "traditional year of Belshazzar's fall (AM 3389)"
+  },
+  {
+   "n": 4,
+   "book": "EZRA",
+   "place": "BABYLON",
+   "lon": 44.42,
+   "lat": 32.54,
+   "say": "Cyrus of Persia lets the Jews go home, and rebuild the Temple.",
+   "sub_he": "כורש מלך פרס מתיר ליהודים לחזור, ולבנות את המקדש.",
+   "refs": [
+    "Ezra 1:1 to 3",
+    "2 Chronicles 36:22 to 23"
+   ],
+   "year_trad": -370,
+   "year_trad_am": "ג'ש\"צ",
+   "year_hist": -538,
+   "hist_note": "historians: 538 BCE",
+   "circular_hint": "2 Chronicles 36:23 is the last verse of the Tanakh: 'let him go up'. Strong end line."
+  },
+  {
+   "n": 5,
+   "book": "ESTHER",
+   "place": "SHUSHAN|today Iran",
+   "lon": 48.25,
+   "lat": 32.19,
+   "say": "Esther. In Shushan, the Persian capital, a Jewish queen saves her people.",
+   "sub_he": "אסתר. בשושן הבירה, מלכה יהודייה מצילה את עמה.",
+   "refs": [
+    "Esther 1:2",
+    "Esther 8:3 to 8",
+    "Esther 9:17 to 19"
+   ],
+   "year_trad": -355,
+   "year_hist": -474,
+   "hist_note": "the story is set under Ahasuerus, usually identified with Xerxes I (486 to 465 BCE); historicity debated",
+   "verify": "traditional year of the Purim events (AM 3404/3405)",
+   "caution": "Esther 9 includes the Jews' battle against their attackers; keep it to 'saves her people', no gore."
+  },
+  {
+   "n": 6,
+   "book": "DANIEL",
+   "place": "SHUSHAN|today Iran",
+   "lon": 48.25,
+   "lat": 32.19,
+   "say": "Daniel sees a vision here too, in Shushan.",
+   "sub_he": "גם דניאל רואה חזון כאן, בשושן.",
+   "refs": [
+    "Daniel 8:2"
+   ],
+   "optional": true
+  },
+  {
+   "n": 7,
+   "book": "EZRA",
+   "place": "JERUSALEM|the Second Temple",
+   "lon": 35.235,
+   "lat": 31.778,
+   "say": "Back in Jerusalem, the Second Temple stands.",
+   "sub_he": "בירושלים, בית המקדש השני עומד.",
+   "refs": [
+    "Ezra 6:15"
+   ],
+   "year_trad": -348,
+   "year_hist": -515,
+   "hist_note": "historians: 516/515 BCE",
+   "verify": "traditional year (AM 3412)",
+   "route": "return route Babylon up the Euphrates and down through Syria, like Abraham's (circular with Part 1)"
+  },
+  {
+   "n": 8,
+   "book": "EZRA",
+   "place": "JERUSALEM",
+   "lon": 35.235,
+   "lat": 31.778,
+   "say": "Ezra the scribe arrives from Babylon, with the Torah.",
+   "sub_he": "עזרא הסופר מגיע מבבל, עם התורה.",
+   "refs": [
+    "Ezra 7:6 to 9"
+   ],
+   "year_trad": -347,
+   "year_hist": -458,
+   "hist_note": "historians: 458 BCE (some argue 398)",
+   "verify": "traditional year (AM 3413)"
+  },
+  {
+   "n": 9,
+   "book": "NEHEMIAH",
+   "place": "JERUSALEM|the walls",
+   "lon": 35.235,
+   "lat": 31.778,
+   "say": "Nehemiah leaves the Persian court, and rebuilds the walls in 52 days.",
+   "sub_he": "נחמיה עוזב את חצר פרס, ובונה את החומות ב-52 יום.",
+   "refs": [
+    "Nehemiah 2:1 to 6",
+    "Nehemiah 6:15"
+   ],
+   "year_trad": null,
+   "year_hist": -445,
+   "hist_note": "historians: 445 BCE",
+   "verify": "Seder Olam dates Nehemiah's mission (AM 3426, about 334 BCE, per some listings): confirm before using"
+  },
+  {
+   "n": 10,
+   "book": "CHRONICLES",
+   "place": "JERUSALEM",
+   "lon": 35.235,
+   "lat": 31.778,
+   "say": "And the Tanakh's very last words? Let him go up.",
+   "sub_he": "והמילים האחרונות בתנ\"ך? ויעל.",
+   "refs": [
+    "2 Chronicles 36:23"
+   ],
+   "circular": "end on the whole route of all 3 parts lit at once, Ur to Jerusalem; last line loops into the hook"
+  }
+ ],
+ "ending": {
+  "share": "Send this to someone who's read it but never seen it on a map.",
+  "follow": "Follow for the next journey.",
+  "loop": "Seventy years in exile. Then home."
+ },
+ "caption_sources": "Hebrew Bible: Psalms 137; Daniel 1, 5, 6, 8; Ezra 1, 6, 7; Esther 1, 8, 9; Nehemiah 2, 6; 2 Chronicles 36. Dates: traditional Jewish chronology (Seder Olam); historians date these events differently (historians' dates shown beside them)."
+}

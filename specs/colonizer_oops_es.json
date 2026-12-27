@@ -1,0 +1,505 @@
+{
+ "id": "colonizer_oops_es",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Jews conquered *2* empires.|Allegedly.",
+ "music": {
+  "bed": "bounce",
+  "lufs": -16,
+  "bed_lufs": -27,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.1,
+  "maxpause": 0.16,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "three thousand": "3,000",
+  "Three thousand": "3,000",
+  "fifteen twenty-one": "1521",
+  "fifteen thirty-two": "1532",
+  "fifteen sixty-five": "1565",
+  "eighteen ninety-eight": "1898",
+  "Say-oo-tah": "Ceuta",
+  "Fifteen twenty-one": "1521",
+  "Fifteen thirty-two": "1532",
+  "Fifteen sixty-five": "1565",
+  "Eighteen ninety-eight": "1898"
+ },
+ "lines": [
+  {
+   "say": "The Jews conquered two empires. Allegedly.",
+   "gap": 0.2
+  },
+  {
+   "say": "The Jews conquered the Aztec Empire.",
+   "screen": "The Jews conquered *the Aztecs.*"
+  },
+  {
+   "say": "Oh wait, that was Spain. Fifteen twenty-one.",
+   "screen": "Oh wait. That was *Spain.* 1521",
+   "gap": 0.15
+  },
+  {
+   "say": "The Jews conquered the Inca Empire.",
+   "screen": "The Jews conquered *the Inca.*"
+  },
+  {
+   "say": "Oh wait, that was Spain. From fifteen thirty-two.",
+   "screen": "Oh wait. *Spain.* From 1532",
+   "gap": 0.15
+  },
+  {
+   "say": "The Jews colonized the Philippines.",
+   "screen": "The Jews colonized *the Philippines.*"
+  },
+  {
+   "say": "Oh wait, that was Spain. Fifteen sixty-five to eighteen ninety-eight.",
+   "screen": "Oh wait. *Spain.* 1565 to 1898",
+   "gap": 0.15
+  },
+  {
+   "say": "The Jews still rule two cities in Africa.",
+   "screen": "The Jews still rule *2 cities* in Africa."
+  },
+  {
+   "say": "Oh wait, that's Spain. Say-oo-tah and Melilla, still Spanish today.",
+   "screen": "Oh wait. *Spain.* Ceuta and Melilla",
+   "gap": 0.15
+  },
+  {
+   "say": "Two empires, gone in a few years. That was Spain.",
+   "screen": "Aztec and Inca: *Spain*"
+  },
+  {
+   "say": "It's the pot calling the kettle black.",
+   "screen": "The pot calling the kettle *black*",
+   "screen_icon": "🫖",
+   "gap": 0.15
+  },
+  {
+   "say": "So the Jews colonized nowhere? There's one place they're accused of.",
+   "screen": "So... the Jews colonized *nowhere?*",
+   "gap": 0.15
+  },
+  {
+   "say": "Judea and Samaria, also called the West Bank. Named after the Kingdom of Judah, about three thousand years ago.",
+   "screen": "*Judea* and Samaria (West Bank)"
+  },
+  {
+   "say": "Centuries before Islam began, in the seventh century.",
+   "screen": "Judah: *3,000 years* ago. Islam: 7th century"
+  },
+  {
+   "say": "Many countries call the settlements illegal. Israel disputes it. Argue that, not history.",
+   "gap": 0.15
+  },
+  {
+   "say": "We connect the dots, so you can be Israel's best advocate.",
+   "screen": "We connect the dots. Follow *@noamroz__*",
+   "gap": 0.1
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, who conquered two empires?",
+   "gap": 0.05
+  }
+ ],
+ "data": {
+  "cam0": [
+   40,
+   10,
+   330
+  ],
+  "hook_y": 900,
+  "title_y": 262,
+  "credit_y": 1712,
+  "cams": [
+   {
+    "at": "L1-0.2",
+    "view": [
+     -100,
+     22,
+     36,
+     980
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L3-0.2",
+    "view": [
+     -75,
+     -9.5,
+     26,
+     980
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L5-0.2",
+    "view": [
+     122,
+     12,
+     22,
+     980
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L7-0.2",
+    "view": [
+     -4,
+     35.5,
+     10,
+     980
+    ],
+    "dur": 1.1
+   },
+   {
+    "at": "L9-0.2",
+    "view": [
+     40,
+     10,
+     330,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L11-0.2",
+    "view": [
+     35.3,
+     31.7,
+     7.5,
+     980
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L15-0.2",
+    "view": [
+     40,
+     10,
+     330,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L2:wait+0.00",
+    "until": "L11",
+    "code": "MEX",
+    "color": "#E0A030",
+    "alpha": 0.9
+   },
+   {
+    "at": "L4:wait+0.00",
+    "until": "L11",
+    "code": "PER",
+    "color": "#E0A030",
+    "alpha": 0.9
+   },
+   {
+    "at": "L6:wait+0.00",
+    "until": "L11",
+    "code": "PHL",
+    "color": "#E0A030",
+    "alpha": 0.9
+   }
+  ],
+  "pins": [
+   {
+    "at": "L2+0.2",
+    "until": "L3",
+    "lon": -99.13,
+    "lat": 19.43,
+    "label": "Tenochtitlan 1521",
+    "color": "yellow"
+   },
+   {
+    "at": "L4+0.2",
+    "until": "L5",
+    "lon": -71.97,
+    "lat": -13.53,
+    "label": "Cusco",
+    "color": "yellow"
+   },
+   {
+    "at": "L6+0.2",
+    "until": "L7",
+    "lon": 120.98,
+    "lat": 14.6,
+    "label": "Manila",
+    "color": "yellow"
+   },
+   {
+    "at": "L8+0.2",
+    "until": "L9",
+    "lon": -5.32,
+    "lat": 35.89,
+    "label": "Ceuta",
+    "color": "yellow"
+   },
+   {
+    "at": "L8+0.2",
+    "until": "L9",
+    "lon": -2.94,
+    "lat": 35.29,
+    "label": "Melilla",
+    "color": "yellow"
+   }
+  ],
+  "counter": {
+   "label": "Empires the Jews conquered",
+   "at": "L2",
+   "until": "L11",
+   "y": 560,
+   "steps": [
+    {
+     "at": "L2:wait",
+     "text": "0 of 1"
+    },
+    {
+     "at": "L4:wait",
+     "text": "0 of 2"
+    },
+    {
+     "at": "L6:wait",
+     "text": "0 of 3"
+    },
+    {
+     "at": "L8:wait",
+     "text": "0 of 4"
+    }
+   ]
+  },
+  "names": [
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Israel",
+    "lon": 34.85,
+    "lat": 31.0,
+    "size": 46
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Gaza",
+    "lon": 34.1,
+    "lat": 31.45,
+    "size": 42
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Jordan",
+    "lon": 36.9,
+    "lat": 31.0,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Egypt",
+    "lon": 32.6,
+    "lat": 30.0,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Lebanon",
+    "lon": 35.9,
+    "lat": 33.95,
+    "size": 44
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Syria",
+    "lon": 37.6,
+    "lat": 33.6,
+    "size": 48
+   },
+   {
+    "at": "L11+1.0",
+    "until": "L15",
+    "text": "Mediterranean",
+    "lon": 32.6,
+    "lat": 32.6,
+    "size": 40
+   }
+  ],
+  "brand": {
+   "text": "Israel Facts",
+   "show": [
+    [
+     0,
+     "L0e"
+    ],
+    [
+     "L16",
+     "END"
+    ]
+   ]
+  },
+  "routes": [
+   {
+    "at": "L2:wait",
+    "until": "L11",
+    "path": [
+     [
+      -5.98,
+      37.39
+     ],
+     [
+      -30,
+      30
+     ],
+     [
+      -60,
+      22
+     ],
+     [
+      -96.13,
+      19.2
+     ]
+    ],
+    "kind": "line",
+    "color": "#E0A030",
+    "width": 8,
+    "draw": 1.4,
+    "emo": "⛵"
+   },
+   {
+    "at": "L4:wait",
+    "until": "L11",
+    "path": [
+     [
+      -5.98,
+      37.39
+     ],
+     [
+      -40,
+      18
+     ],
+     [
+      -79.5,
+      9.0
+     ],
+     [
+      -80.5,
+      -3
+     ],
+     [
+      -77.15,
+      -12.05
+     ]
+    ],
+    "kind": "line",
+    "color": "#E0A030",
+    "width": 8,
+    "draw": 1.4,
+    "emo": "⛵"
+   },
+   {
+    "at": "L6:wait",
+    "until": "L11",
+    "path": [
+     [
+      -99.88,
+      16.85
+     ],
+     [
+      -140,
+      14
+     ],
+     [
+      170,
+      13
+     ],
+     [
+      120.98,
+      14.6
+     ]
+    ],
+    "kind": "line",
+    "color": "#E0A030",
+    "width": 8,
+    "draw": 1.6,
+    "emo": "⛵"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Britannica, Aztec: Spanish conquest (1521)",
+   "year": 2024,
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "label": "Britannica, Inca: Spanish conquest (from 1532)",
+   "year": 2024,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Britannica, Philippines: Spanish period (1565 to 1898)",
+   "year": 2024,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Britannica, Ceuta; Melilla",
+   "year": 2024,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
+   "year": 2024,
+   "at": "L12",
+   "until": "L12e"
+  },
+  {
+   "label": "Britannica, Islam (from 610 CE)",
+   "year": 2024,
+   "at": "L13",
+   "until": "L13e"
+  },
+  {
+   "label": "ICJ advisory opinion 2024; Israel MFA",
+   "year": 2024,
+   "at": "L14",
+   "until": "L14e"
+  }
+ ],
+ "end": {
+  "at": "L14",
+  "until": "L14e+0.1",
+  "balance": "Argue the *settlements,* not history.",
+  "y": 1000
+ },
+ "cover": {
+  "t": 1.0,
+  "big": "2",
+  "text": "Jews conquered|*2 empires?*"
+ },
+ "is_ai_generated": true,
+ "caption_en": "The Jews conquered two empires. Allegedly. It's the pot calling the kettle black. 🫖\n\n• The Aztec Empire: Spain, 1521\n• The Inca Empire: Spain, from 1532\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• The Philippines: Spain, 1565 to 1898\n• Western Sahara: Spain, until 1975\n• Today: Ceuta and Melilla in North Africa are still Spanish\n\nJews: 0.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE), centuries before Islam began in the 7th century.\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about Spain as a state and its empire, never about a people.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nSources: Britannica (Aztec, Inca, Philippines, Western Sahara, Ceuta, Melilla, Judah, Islam); ICJ (2024).\nMade with AI tools.",
+ "caption_he": "היהודים כבשו שתי אימפריות. לכאורה. האצטקים: ספרד, 1521. האינקה: ספרד, מ-1532. הפיליפינים: 1565 עד 1898. והיום? סאוטה ומלייה בצפון אפריקה עדיין ספרדיות. זה הפוסל במומו פוסל.\nהיהודים: 0.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון (הגדה המערבית), שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה, מאות שנים לפני שהאסלאם התחיל.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Spain",
+  "#Colonialism",
+  "#JewishHistory"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "israel_size_s4_florida",
+ "account": "noamroz__",
+ "template": "size_story",
+ "hook": "Israel top to bottom: *420* km",
+ "duration": 14.2,
+ "audio": {
+  "lufs": -15.9,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/israel_size_s4_florida.mp4",
+  "cover": "covers/israel_size_s4_florida_cover.jpg",
+  "preview": "previews/israel_size_s4_florida_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/israel_size_s4_florida_0.jpg",
+  "1": "out/frames/israel_size_s4_florida_1.jpg",
+  "3": "out/frames/israel_size_s4_florida_3.jpg",
+  "last": "out/frames/israel_size_s4_florida_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Israel MFA: Israel is some 420 km long",
+   "year": 2026,
+   "at": 0.3,
+   "until": "L1:drop+0.4"
+  },
+  {
+   "label": "distancefrom.co: Jacksonville to Miami 528 km, straight line",
+   "year": 2026,
+   "at": "L1:jacksonville",
+   "until": "L3-0.2"
+  }
+ ],
+ "transcript": {
+  "score": 0.968,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Israel, top to bottom? About four hundred twenty kilometres.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "Drop it on Florida, starting at Jacksonville.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It doesn't even reach Miami.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Share this with a friend who thinks Israel is huge.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Israel top to bottom about 420 kilometers drop it on Florida starting at Jacksonville it doesn't even reach Miami share this with a friend who thinks Israel is huge",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/israel_size_s4_florida.layout.json",
+  "igmask": "previews/israel_size_s4_florida_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 14.21,
+ "mix": {
+  "lufs": -15.9,
+  "true_peak": -2.0
+ },
+ "story": true,
+ "lint_warnings": [],
+ "render_s": 31.1,
+ "pron_gate": {
+  "result": "pass",
+  "n": 3,
+  "failed": [],
+  "unknown": [
+   "florida",
+   "jacksonville",
+   "miami"
+  ],
+  "sheet": "out/israel_size_s4_florida.pron.mp3",
+  "vocalised": []
+ }
+}

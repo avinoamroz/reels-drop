@@ -1,0 +1,128 @@
+{
+ "id": "syria_like_israel",
+ "account": "noamroz__",
+ "template": "judged_like",
+ "hook": "Syria, judged like *Israel.*|*Ready?*",
+ "duration": 50.17,
+ "audio": {
+  "lufs": -16.3,
+  "true_peak": -1.7
+ },
+ "outputs": {
+  "mp4": "out/syria_like_israel.mp4",
+  "cover": "covers/syria_like_israel_cover.jpg",
+  "preview": "previews/syria_like_israel_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/syria_like_israel_0.jpg",
+  "1": "out/frames/syria_like_israel_1.jpg",
+  "3": "out/frames/syria_like_israel_3.jpg",
+  "last": "out/frames/syria_like_israel_last.jpg"
+ },
+ "caption_en": "Syria, judged like Israel. Ready? 🇸🇾\n\nSame test Amnesty (2022) and Human Rights Watch (2021) use on Israel: the Rome Statute's \"institutionalized regime of systematic oppression and domination\". Real facts only:\n\n1. After Assad fell in December 2024, Syria's interim president signed a temporary constitution on 13 March 2025, for five years.\n2. The president must be a Muslim (Assad's 2012 constitution said the same), and Islamic jurisprudence is \"the main source\" of law.\n3. Parliament: no popular vote. Electoral colleges picked two thirds in 2025, and the president named the other 70 of 210 in 2026. Officials cite wartime logistics.\n4. Syria's side: a transition, still changing. A January 2026 decree gave citizenship to Kurds stripped of it in 1962. Killings of Alawite and Druze civilians in 2025 are under inquiry (USCIRF, 2026).\n\nBy the same definition used on Israel: is this apartheid? You decide.\n\nIsrael: about 21% of citizens are Arab. They vote, Arab parties won 19 Knesset seats in October 2026, and Justice Khaled Kabub has sat on the Supreme Court since 2022. Israel has real problems too.\n\nSyria is rarely called apartheid. Israel is called it daily. One standard.",
+ "caption_he": "סוריה, אם היו בודקים אותה כמו את ישראל, לפי אותה הגדרת אפרטהייד. עובדות בלבד: אחרי נפילת אסד נחתמה ב-2025 חוקה זמנית לחמש שנים. הנשיא חייב להיות מוסלמי, כמו בימי אסד, והפסיקה האסלאמית היא המקור העיקרי לחקיקה. אין בחירות עממיות לפרלמנט, והנשיא ממנה שליש. סוריה אומרת שזו תקופת מעבר, וב-2026 צו נתן אזרחות לכורדים שהיו חסרי אזרחות מאז 1962. האם זה אפרטהייד? תחליטו אתם. בישראל כ-21% מהאזרחים ערבים, הם מצביעים, המפלגות הערביות זכו ב-19 מושבים, ושופט ערבי יושב בעליון. גם לישראל יש בעיות אמיתיות. אותו סטנדרט לכולן.",
+ "hashtags": [
+  "#Israel",
+  "#Syria",
+  "#DoubleStandard",
+  "#Apartheid"
+ ],
+ "sources": [
+  {
+   "label": "Rome Statute, article 7",
+   "year": 1998
+  },
+  {
+   "label": "Syria Constitutional Declaration, article 3",
+   "year": 2025
+  },
+  {
+   "label": "Al Jazeera, Syrian parliament convenes",
+   "year": "Jul 2026"
+  },
+  {
+   "label": "Al Jazeera, Syria decree grants Kurds new rights",
+   "year": "Jan 2026"
+  },
+  {
+   "label": "USCIRF, Syria Country Update",
+   "year": 2026
+  },
+  {
+   "label": "Israel Central Bureau of Statistics",
+   "year": "end of 2025"
+  },
+  {
+   "label": "Knesset election results (all votes counted)",
+   "year": "Oct 2026"
+  },
+  {
+   "label": "Israel Supreme Court, Justice Khaled Kabub",
+   "year": 2022
+  }
+ ],
+ "transcript": {
+  "score": 0.986,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Syria, judged like Israel. Ready?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "The test: the same apartheid definition used on Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Assad fell in December 2024. In 2025, Syria's new leaders signed a five year temporary constitution.",
+    "score": 0.958,
+    "flag": "ok"
+   },
+   {
+    "line": "The president? Must be a Muslim, as under Assad. The main source of law? Islamic jurisprudence. Parliament? No popular vote. The president picks a third.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Syria says it's a transition. And in 2026, a decree gave citizenship to Kurds left stateless since 1962.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "By the same definition used on Israel: is this apartheid? You decide.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Israel: one in five citizens is Arab. They vote. Arab parties won 19 seats. Arab judges sit on the Supreme Court.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Syria is rarely called apartheid. Israel is called it daily. Both have real problems. One standard.",
+    "score": 0.938,
+    "flag": "ok"
+   },
+   {
+    "line": "So, let's run the test again.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Syria, judged like Israel. Ready? The test, the same apartheid definition used on Israel. Assad fell in December 2024. In 2025, Syria's new leader signed a five-year temporary constitution. The president must be a Muslim, as under Assad. The main source of law, Islamic jurisprudence. Parliament, no popular vote. The president picks a third. Syria says it's a transition. And in 2026, a decree gave citizenship to Kurds left stateless since 1962. By the same definition used on Israel, Is this apartheid? You decide. Israel. One in five citizens is Arab. They vote. Arab parties won 19 seats. Arab judges sit on the Supreme Court. Syria is rarely called apartheid. Israel is called daily. Both have real problems. One standard. If you love Israeli facts, follow. Noam Raz for more. So, let's run the test again.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "mix": {
+  "lufs": -16.3,
+  "true_peak": -1.7
+ },
+ "scenes": 10,
+ "min_text_px": 38,
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 101.0
+}

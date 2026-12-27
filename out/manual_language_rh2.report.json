@@ -1,0 +1,64 @@
+{
+ "id": "manual_language_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "Dead *1,700* years.|Now *9M* speakers.",
+ "duration": 60.0,
+ "audio": {
+  "lufs": -15.9,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/manual_language_rh2.mp4",
+  "cover": "covers/manual_language_rh2_cover.jpg",
+  "preview": "previews/manual_language_rh2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/manual_language_rh2_0.jpg",
+  "1": "out/frames/manual_language_rh2_1.jpg",
+  "3": "out/frames/manual_language_rh2_3.jpg",
+  "last": "out/frames/manual_language_rh2_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Israel",
+  "#LanguageLearning"
+ ],
+ "sources": [
+  {
+   "label": "Academy of the Hebrew Language",
+   "year": 2023
+  },
+  {
+   "label": "Israel CBS survey",
+   "year": 2023
+  }
+ ],
+ "transcript": {
+  "score": 0.977,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Step one, your people arrive from more than 70 countries. Yiddish, Arabic, Ladino, Russian, Persian, and Herak. Step two, pick a language with no native speaker",
+    "score": 0.977,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Dead for 1700 years. Now, 9 million speakers. How? Step 1. Your people arrive from more than 70 countries. Yiddish. Arabic. Ladino. Russian. Persian. Amharic. Step 2. Pick a language with no native speakers for about 1700 years. Step 3. Eliezer Ben-Yehuda raises his son in it. Itamar, born 1882. One of the first native speakers in modern times. Step 4. No word for ice cream. In vent 1. Dictionary. Ice cream. Doll. Homolent. Then the dictionary. 17 volumes. 51 years. Step 5. 1913. Your technical college plans to teach science in German. Teachers and students walk out. February 1914. Hebrew wins. Step 6. The Open. Hebrew class for newcomers. Since 1949. Step 7. Today. Over 9 million people speak it. Linguists call it the most successful language revival in history. If a country can learn a dead language, you can learn a living one. Now, how do you build a country?",
+  "expected": "source reel transcript after the cut"
+ },
+ "status": "rendered, not posted",
+ "voice": "new spoken hook + source reel audio kept after the cut",
+ "source": "out/manual_language.mp4",
+ "cut": 4.15,
+ "hook_dur": 4.930000000000001,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.0
+ },
+ "body_kept_s": 55.35,
+ "lint_warnings": [],
+ "render_s": 196.3
+}

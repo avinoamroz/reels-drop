@@ -1,0 +1,62 @@
+{
+ "id": "palestine_rebrand_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "Jerusalem Post's|old name?|*Palestine* Post.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.1
+ },
+ "lines": [
+  {
+   "say": "The Jerusalem Post's old name? The Palestine Post."
+  }
+ ],
+ "data": {
+  "source": "out/palestine_rebrand.mp4",
+  "cut": 4.4,
+  "hook_dur": 2.4,
+  "count": {
+   "from": 0,
+   "to": 16,
+   "suffix": " years",
+   "label": "before Israel existed. A Jewish paper."
+  },
+  "brand": true,
+  "hook_y": 660,
+  "hook_size": 140,
+  "peek_blur": 18,
+  "peek_dim": 0.34,
+  "peek_zoom": 0.1,
+  "subs_y": 1612
+ },
+ "sources": [
+  {
+   "label": "The Jerusalem Post archives",
+   "year": 1932
+  },
+  {
+   "label": "JTA",
+   "year": 1950
+  }
+ ],
+ "hashtags": [
+  "#Israel",
+  "#History",
+  "#JerusalemPost"
+ ],
+ "cover": {
+  "t": 1.4,
+  "text": "Jerusalem Post's|old name?|*Palestine* Post.",
+  "label": "Watch a name change owners."
+ },
+ "is_ai_generated": true,
+ "parent": "palestine_rebrand",
+ "note": "Rehook of failed trial (12 Dec, 143 views). New spoken hook + count-up card replaces the newspaper opener, body of out/palestine_rebrand.mp4 from 4.4 s ('Watch the word Palestinian change owners') unchanged."
+}

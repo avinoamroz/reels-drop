@@ -1,0 +1,298 @@
+{
+ "id": "syria_like_israel",
+ "account": "noamroz__",
+ "template": "judged_like",
+ "hook": "Syria, judged like *Israel.*|*Ready?*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.12,
+  "gap": 0.15,
+  "maxpause": 0.25
+ },
+ "lines": [
+  {
+   "say": "Syria, judged like Israel. Ready?"
+  },
+  {
+   "say": "The test: the same apartheid definition used on Israel."
+  },
+  {
+   "say": "Assad fell in December 2024. In 2025, Syria's new leaders signed a five year temporary constitution."
+  },
+  {
+   "say": "The president? Must be a Muslim, as under Assad. The main source of law? Islamic jurisprudence. Parliament? No popular vote. The president picks a third."
+  },
+  {
+   "say": "Syria says it's a transition. And in 2026, a decree gave citizenship to Kurds left stateless since 1962."
+  },
+  {
+   "say": "By the same definition used on Israel: is this apartheid? You decide."
+  },
+  {
+   "say": "Israel: one in five citizens is Arab. They vote. Arab parties won 19 seats. Arab judges sit on the Supreme Court."
+  },
+  {
+   "say": "Syria is rarely called apartheid. Israel is called it daily. Both have real problems. One standard."
+  },
+  {
+   "follow": true
+  },
+  {
+   "say": "So, let's run the test again."
+  }
+ ],
+ "data": {
+  "country": "Syria",
+  "hook_map": {
+   "cam": [
+    38.2,
+    34.5,
+    9.5
+   ],
+   "hi": [
+    "SYR"
+   ],
+   "color": "sky",
+   "stamp": "UNDER REVIEW"
+  },
+  "scenes": [
+   {
+    "kind": "hook"
+   },
+   {
+    "header": "THE TEST",
+    "title": "The definition used on *Israel*",
+    "vis": [
+     {
+      "type": "quote",
+      "text": "institutionalized regime of systematic oppression and domination",
+      "by": "Rome Statute, article 7, 1998",
+      "y": 830
+     }
+    ],
+    "note": {
+     "kind": "THE TEST",
+     "text": "Amnesty International (2022) and Human Rights Watch (2021) applied this definition to Israel.",
+     "at": "L1:definition"
+    },
+    "at": "L1"
+   },
+   {
+    "header": "FINDING 1",
+    "title": "A new *constitution*, 2025",
+    "vis": [
+     {
+      "type": "photo",
+      "file": "photos/jl_sy_dam_b.jpg",
+      "credit": "CREDIT:jl_sy_dam_b"
+     }
+    ],
+    "note": {
+     "kind": "TRUE PART",
+     "text": "Constitutional declaration signed 13 March 2025, for a five year transition (Al Jazeera).",
+     "at": "L2:2025"
+    },
+    "at": "L2"
+   },
+   {
+    "header": "FINDINGS 2 TO 4",
+    "title": "The *scorecard*",
+    "vis": [
+     {
+      "type": "checks",
+      "y0": 640,
+      "rows": [
+       {
+        "label": "Any faith can be president",
+        "mark": "N",
+        "at": "L3:Must"
+       },
+       {
+        "label": "Faith neutral law",
+        "mark": "N",
+        "at": "L3:jurisprudence"
+       },
+       {
+        "label": "Popular vote for parliament",
+        "mark": "N",
+        "at": "L3:No"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "kind": "TRUE PART",
+     "text": "Declaration art. 3 (2025). 70 of 210 seats named by the president (Al Jazeera, Jul 2026).",
+     "at": "L3:main"
+    },
+    "at": "L3"
+   },
+   {
+    "header": "SYRIA'S SIDE",
+    "title": "A *transition*, still changing",
+    "vis": [
+     {
+      "type": "photo",
+      "file": "photos/jl_sy_dam_a.jpg",
+      "credit": "CREDIT:jl_sy_dam_a"
+     }
+    ],
+    "note": {
+     "kind": "TRUE PART",
+     "text": "Jan 2026 decree: citizenship for Kurds stripped by the 1962 census, Kurdish a national language.",
+     "at": "L4:decree"
+    },
+    "at": "L4"
+   },
+   {
+    "title": "By the *same* definition:",
+    "vis": [
+     {
+      "type": "text",
+      "text": "Is this *apartheid?*",
+      "y": 760,
+      "size": 110
+     },
+     {
+      "type": "text",
+      "text": "You decide.",
+      "y": 980,
+      "size": 80,
+      "at": "L5:You"
+     }
+    ],
+    "at": "L5"
+   },
+   {
+    "title": "*Israel*",
+    "vis": [
+     {
+      "type": "israel",
+      "stats": [
+       {
+        "big": "1 in 5",
+        "sub": "citizens are Arab",
+        "at": "L6:one"
+       },
+       {
+        "big": "19",
+        "sub": "Knesset seats, Arab parties",
+        "at": "L6:19"
+       },
+       {
+        "big": "Arab",
+        "sub": "Supreme Court justice",
+        "at": "L6:judges"
+       }
+      ]
+     }
+    ],
+    "note": {
+     "kind": "REALITY CHECK",
+     "text": "Israel: about 21% of citizens are Arab (CBS, 2025). 19 Arab party seats (Oct 2026). Justice Kabub (2022).",
+     "at": "L6:vote"
+    },
+    "at": "L6"
+   },
+   {
+    "title": "*One* standard",
+    "vis": [
+     {
+      "type": "versus",
+      "y": 640,
+      "items": [
+       {
+        "flag": "SY",
+        "name": "Syria",
+        "sub": "Rarely called it",
+        "sub_col": "sky"
+       },
+       {
+        "flag": "IL",
+        "name": "Israel",
+        "sub": "Called it daily",
+        "sub_col": "red"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Both have *real problems*",
+      "y": 900,
+      "size": 66,
+      "at": "L7:Both"
+     },
+     {
+      "type": "scales",
+      "y": 1110,
+      "at": "L7:One"
+     }
+    ],
+    "at": "L7"
+   },
+   {
+    "title": "Your verdict: *same test* for all?",
+    "vis": [
+     {
+      "type": "scales",
+      "y": 820
+     }
+    ],
+    "at": "L8"
+   },
+   {
+    "at": "L9",
+    "kind": "hook"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Rome Statute, article 7",
+   "year": 1998
+  },
+  {
+   "label": "Syria Constitutional Declaration, article 3",
+   "year": 2025
+  },
+  {
+   "label": "Al Jazeera, Syrian parliament convenes",
+   "year": "Jul 2026"
+  },
+  {
+   "label": "Al Jazeera, Syria decree grants Kurds new rights",
+   "year": "Jan 2026"
+  },
+  {
+   "label": "USCIRF, Syria Country Update",
+   "year": 2026
+  },
+  {
+   "label": "Israel Central Bureau of Statistics",
+   "year": "end of 2025"
+  },
+  {
+   "label": "Knesset election results (all votes counted)",
+   "year": "Oct 2026"
+  },
+  {
+   "label": "Israel Supreme Court, Justice Khaled Kabub",
+   "year": 2022
+  }
+ ],
+ "caption_en": "Syria, judged like Israel. Ready? 🇸🇾\n\nSame test Amnesty (2022) and Human Rights Watch (2021) use on Israel: the Rome Statute's \"institutionalized regime of systematic oppression and domination\". Real facts only:\n\n1. After Assad fell in December 2024, Syria's interim president signed a temporary constitution on 13 March 2025, for five years.\n2. The president must be a Muslim (Assad's 2012 constitution said the same), and Islamic jurisprudence is \"the main source\" of law.\n3. Parliament: no popular vote. Electoral colleges picked two thirds in 2025, and the president named the other 70 of 210 in 2026. Officials cite wartime logistics.\n4. Syria's side: a transition, still changing. A January 2026 decree gave citizenship to Kurds stripped of it in 1962. Killings of Alawite and Druze civilians in 2025 are under inquiry (USCIRF, 2026).\n\nBy the same definition used on Israel: is this apartheid? You decide.\n\nIsrael: about 21% of citizens are Arab. They vote, Arab parties won 19 Knesset seats in October 2026, and Justice Khaled Kabub has sat on the Supreme Court since 2022. Israel has real problems too.\n\nSyria is rarely called apartheid. Israel is called it daily. One standard.",
+ "caption_he": "סוריה, אם היו בודקים אותה כמו את ישראל, לפי אותה הגדרת אפרטהייד. עובדות בלבד: אחרי נפילת אסד נחתמה ב-2025 חוקה זמנית לחמש שנים. הנשיא חייב להיות מוסלמי, כמו בימי אסד, והפסיקה האסלאמית היא המקור העיקרי לחקיקה. אין בחירות עממיות לפרלמנט, והנשיא ממנה שליש. סוריה אומרת שזו תקופת מעבר, וב-2026 צו נתן אזרחות לכורדים שהיו חסרי אזרחות מאז 1962. האם זה אפרטהייד? תחליטו אתם. בישראל כ-21% מהאזרחים ערבים, הם מצביעים, המפלגות הערביות זכו ב-19 מושבים, ושופט ערבי יושב בעליון. גם לישראל יש בעיות אמיתיות. אותו סטנדרט לכולן.",
+ "hashtags": [
+  "#Israel",
+  "#Syria",
+  "#DoubleStandard",
+  "#Apartheid"
+ ],
+ "cover": {
+  "t": 1.0,
+  "text": "Syria, judged|like *Israel*"
+ }
+}

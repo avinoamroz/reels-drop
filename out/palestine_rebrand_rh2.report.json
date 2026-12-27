@@ -1,0 +1,66 @@
+{
+ "id": "palestine_rebrand_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "Jerusalem Post's|old name?|*Palestine* Post.",
+ "duration": 63.27,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/palestine_rebrand_rh2.mp4",
+  "cover": "covers/palestine_rebrand_rh2_cover.jpg",
+  "preview": "previews/palestine_rebrand_rh2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/palestine_rebrand_rh2_0.jpg",
+  "1": "out/frames/palestine_rebrand_rh2_1.jpg",
+  "3": "out/frames/palestine_rebrand_rh2_3.jpg",
+  "last": "out/frames/palestine_rebrand_rh2_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#History",
+  "#JerusalemPost"
+ ],
+ "sources": [
+  {
+   "label": "The Jerusalem Post archives",
+   "year": 1932
+  },
+  {
+   "label": "JTA",
+   "year": 1950
+  }
+ ],
+ "transcript": {
+  "score": 0.982,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "the word Palestinian change owners. 1902 the Anglo-Palestine Bank founded by Zionists. Under the British, Jews and Arabs were Palestinian citizens. 34 Palestine",
+    "score": 0.982,
+    "flag": "ok"
+   }
+  ],
+  "heard": "The Jerusalem Post's Old Name? The Palestine Post. Watch the word Palestinian change owners. 1902. The Anglo-Palestine Bank. Founded by Zionists. Under the British, Jews and Arabs were Palestinian citizens. 34. Palestine's World Cup team. Every player Jewish. 36. The Palestine Orchestra. Jewish musicians. Arabs use the name too. The Jaffa Paper. Palestine. 1948. Israel is born. Rebrand time. The Palestine Post becomes the Jerusalem Post. The Orchestra? Israel Philharmonic. The Bank? Banklami. The team? Israel. Palestinian now means the Arabs of the land. The flag? Older than you think. 1916. The Arab Revolt flag. 48. Gaza's all-Palestine government adopts it. 64. The PLO. The Palestine Liberation Organization takes it. Jordan's flag? Almost identical, plus a stalker. First leader? Not Arafat, but Ahmad Shukari. Every nation is born sometime. Jordan 46. Israel 48. Today, millions call themselves Palestinian, and that's real. The name has a surprising history. It started with a newspaper.",
+  "expected": "source reel transcript after the cut"
+ },
+ "status": "rendered, not posted",
+ "voice": "new spoken hook + source reel audio kept after the cut",
+ "source": "out/palestine_rebrand.mp4",
+ "cut": 4.4,
+ "hook_dur": 3.53,
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "body_kept_s": 60.0,
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 102.7
+}

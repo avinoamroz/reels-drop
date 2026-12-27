@@ -1,0 +1,188 @@
+{
+ "id": "unrwa_unhcr_split",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "hook": "1 UN agency.|For *1 people?*",
+ "duration": 67.27,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -1.7
+ },
+ "outputs": {
+  "mp4": "out/unrwa_unhcr_split.mp4",
+  "cover": "covers/unrwa_unhcr_split_cover.jpg",
+  "preview": "previews/unrwa_unhcr_split_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/unrwa_unhcr_split_0.jpg",
+  "1": "out/frames/unrwa_unhcr_split_1.jpg",
+  "3": "out/frames/unrwa_unhcr_split_3.jpg",
+  "last": "out/frames/unrwa_unhcr_split_last.jpg"
+ },
+ "caption_en": "1 UN agency. For 1 people? 🇺🇳\n\nTwo ways to treat a refugee.\n\nWay one, every other refugee story since the 1940s. A real tragedy, then a new passport and a new life:\n🇮🇳 1947, India and Pakistan: about 14 million people crossed the new borders (1951 censuses).\n🇩🇪 1944 to 1950: about 12 million Germans fled or were expelled, and became citizens of West and East Germany.\n🇮🇱 After 1948: about 850,000 Jews were driven out of Arab countries (US House Resolution 185, 2008). Around 650,000 came to Israel and became citizens.\n🇻🇳 1975 to 1995: almost 800,000 Vietnamese boat people were resettled in the US, France, Australia, Canada and more.\n\nWay two, Palestinian refugees: their own agency, UNRWA, which registers \"the descendants of Palestine refugee males\". 1950: about 750,000. Today: some 5.9 million eligible. In Jordan most have full citizenship, and over 2.39 million are still registered as refugees. Every other refugee is served by UNHCR, whose goal is a durable solution. Under the 1951 Refugee Convention, refugee status ends once a person has a new nationality and its protection.\n\nDid you know both ways? Tell me in the comments.\nFollow @noamroz__ for the next one.\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "סוכנות או\"ם אחת. לעם אחד? שתי דרכים לטפל בפליט. דרך אחת, כל סיפור פליטים אחר מאז שנות ה-40: הודו ופקיסטן 1947, כ-14 מיליון. גרמנים 1944 עד 1950, כ-12 מיליון. כ-850 אלף יהודים שגורשו מארצות ערב, רובם הפכו לישראלים. כ-800 אלף פליטי סירות מווייטנאם. טרגדיה, ואז דרכון חדש וחיים חדשים. דרך שתיים: לפליטים הפלסטינים סוכנות משלהם, אונר\"א, שרושמת גם את צאצאי הפליטים. 1950: כ-750 אלף. היום: כ-5.9 מיליון. בירדן לרובם אזרחות מלאה, ויותר מ-2.39 מיליון עדיין רשומים כפליטים.",
+ "hashtags": [
+  "#Israel",
+  "#UNRWA",
+  "#Refugees"
+ ],
+ "sources": [
+  {
+   "label": "1951 censuses of India and Pakistan",
+   "year": 1951,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Flight and expulsion of Germans, 1944 to 1950",
+   "year": "est.",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "US House Resolution 185",
+   "year": 2008,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "UNHCR, State of the World's Refugees",
+   "year": 2000,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "UNRWA via ReliefWeb",
+   "year": 2024,
+   "at": "L8",
+   "until": "L10"
+  },
+  {
+   "label": "UNRWA Jordan",
+   "year": 2024,
+   "at": "L10",
+   "until": "L11"
+  },
+  {
+   "label": "UNHCR; 1951 Refugee Convention, Art. 1 C (3)",
+   "year": 1951,
+   "at": "L11",
+   "until": "L12"
+  }
+ ],
+ "transcript": {
+  "score": 0.989,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "One U.N. agency. For one people?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "There are two ways to treat a refugee.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Way one. Nineteen forty-seven, India and Pakistan: about fourteen million people crossed the new borders.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "After nineteen forty-five: about twelve million Germans fled or were expelled, and became citizens of Germany.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "After nineteen forty-eight: about eight hundred fifty thousand Jews were driven out of Arab countries. Most became Israelis.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Vietnam: almost eight hundred thousand boat people, resettled around the world.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "A real tragedy. Then a new passport, and a new life.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Way two. Palestinian refugees get their own agency: UNRWA.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "In nineteen fifty, about seven hundred fifty thousand. Today, about five point nine million.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "UNRWA registers the descendants of refugee men, generation after generation.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In Jordan, most have full citizenship. Over two point three million are still registered as refugees.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Every other refugee is handled by UNHCR, which aims to end refugee status, not pass it on.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A status that grows every generation keeps the conflict frozen, instead of solving it.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, one U.N. agency, for one people?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "One UN agency. For one people? There are two ways to treat a refugee. Way 1. 1947. India and Pakistan. About 14 million people crossed the new borders. After 1945, about 12 million Germans fled or were expelled and became citizens of Germany. After 1948, about 850,000 Jews were driven out of Arab countries. Most became Israelis. Vietnam. Almost 800,000 Bo people. Resettled around the world. A real tragedy. Then a new passport and a new life. Way too. Palestinian refugees get their own agency? UNRWA. In 1950, about 750,000. Today, about 5.9 million. UNRWA registers the descendants of refugee men, generation after generation. In Jordan, most have full citizenship. Over 2.3 million are still registered as refugees. Every other refugee is handled by UNHCR, which aims to end refugee status, not pass it on. A status that grows every generation keeps the conflict frozen instead of solving it. If you love Israeli facts, follow Noam Rose for more. So, one UN agency for one people?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/unrwa_unhcr_split.layout.json",
+  "igmask": "previews/unrwa_unhcr_split_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 67.26,
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -1.7
+ },
+ "lint_warnings": [],
+ "render_s": 153.8,
+ "pron_gate": {
+  "result": "pass",
+  "n": 21,
+  "failed": [],
+  "unknown": [
+   "germans",
+   "germany",
+   "india",
+   "jordan",
+   "one",
+   "pakistan",
+   "palestinian",
+   "three",
+   "two",
+   "u_n",
+   "world"
+  ],
+  "sheet": "out/unrwa_unhcr_split.pron.mp3",
+  "vocalised": []
+ }
+}

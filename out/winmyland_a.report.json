@@ -1,0 +1,124 @@
+{
+ "id": "winmyland_a",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "The Holy Land,|for *€26?*",
+ "duration": 27.9,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "outputs": {
+  "mp4": "out/winmyland_a.mp4",
+  "cover": "covers/winmyland_a_cover.jpg",
+  "preview": "previews/winmyland_a_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/winmyland_a_0.jpg",
+  "1": "out/frames/winmyland_a_1.jpg",
+  "3": "out/frames/winmyland_a_3.jpg",
+  "last": "out/frames/winmyland_a_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#ad",
+  "#Israel",
+  "#ZichronYaakov"
+ ],
+ "sources": [
+  {
+   "label": "winmylandisrael.com",
+   "year": "24 Dec 2026",
+   "at": "L4",
+   "until": "L6"
+  }
+ ],
+ "transcript": {
+  "score": 0.931,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Want to win a piece of the Holy Land for twenty-six euros?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This is Zichron Yaakov. The Mediterranean on one side. Mount Carmel on the other.",
+    "score": 0.929,
+    "flag": "ok"
+   },
+   {
+    "line": "Stone streets. An old winery. Rose gardens.",
+    "score": 0.857,
+    "flag": "ok"
+   },
+   {
+    "line": "Baron Rothschild put his fortune behind this town. And he's buried in these gardens.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land is raffling a two hundred and fifty square metre agricultural plot.",
+    "score": 0.929,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty-six euros a ticket. One thousand eight hundred tickets.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
+    "score": 0.8,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Want to win a piece of the Holy Land for 26 Euros? This is Zihron Yaakov, the Mediterranean on one side, Mount Carmel on the other, stone streets, and old winery, rose gardens. Baron Rothschild put his fortune behind this town, and he's buried in these gardens. Win My Land is raffling a 250 square metro agricultural plot, 26 Euros a ticket, 1,800 tickets. Go Go to winmylandisrael.com 10% off with code NOAM10",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/winmyland_a.layout.json",
+  "igmask": "previews/winmyland_a_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.1
+ },
+ "photos": [
+  {
+   "file": "photos/zy_aerial2017.jpg",
+   "credit": "Zeev Stein, 2017, CC BY 2.5"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 101.5,
+ "pron_gate": {
+  "result": "pass",
+  "n": 23,
+  "failed": [],
+  "unknown": [
+   "an",
+   "baron",
+   "carmel",
+   "holy",
+   "land",
+   "mediterranean",
+   "mount",
+   "old",
+   "one",
+   "raffling",
+   "side",
+   "twenty_six",
+   "two"
+  ],
+  "sheet": "out/winmyland_a.pron.mp3",
+  "vocalised": []
+ }
+}

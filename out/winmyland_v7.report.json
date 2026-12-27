@@ -1,0 +1,170 @@
+{
+ "id": "winmyland_v7",
+ "account": "noamroz__",
+ "template": "cine_timeline",
+ "hook": "The Holy Land,|for *€26?*",
+ "duration": 33.6,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/winmyland_v7.mp4",
+  "cover": "covers/winmyland_v7_cover.jpg",
+  "preview": "previews/winmyland_v7_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/winmyland_v7_0.jpg",
+  "1": "out/frames/winmyland_v7_1.jpg",
+  "3": "out/frames/winmyland_v7_3.jpg",
+  "last": "out/frames/winmyland_v7_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#ad",
+  "#Israel",
+  "#ZichronYaakov"
+ ],
+ "sources": [
+  {
+   "label": "Jewish Agency; Culture Trip",
+   "year": 2026,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "Jewish Agency; Jewish Virtual Library",
+   "year": 2026,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Israel Central Bureau of Statistics",
+   "year": "1983, 2021",
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "winmylandisrael.com",
+   "year": "24 Dec 2026",
+   "at": "L4",
+   "until": "L6"
+  }
+ ],
+ "transcript": {
+  "score": 0.917,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Want to win a piece of the Holy Land for twenty-six euros?",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Zichron Yaakov. The southern end of Mount Carmel, overlooking the Mediterranean.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "Founded in eighteen eighty-two. Baron Edmond de Rothschild named it after his father, James. In Hebrew, Yaakov.",
+    "score": 0.944,
+    "flag": "ok"
+   },
+   {
+    "line": "In nineteen eighty-three, about five thousand people lived here. Today, almost twenty-four thousand.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land is raffling a two hundred and fifty square metre agricultural plot here.",
+    "score": 0.933,
+    "flag": "ok"
+   },
+   {
+    "line": "Twenty-six euros a ticket. One thousand eight hundred tickets.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Win my land says more than sixteen hundred are already sold.",
+    "score": 0.909,
+    "flag": "ok"
+   },
+   {
+    "line": "Go to win my land israel dot com. Ten percent off, with code Noam ten.",
+    "score": 0.667,
+    "flag": "MISS"
+   }
+  ],
+  "heard": "Want to win a piece of the Holy Land for 26 Euros? Zihron Yaakov. The southern end of Mount Carmel, overlooking the Mediterranean. Founded in 1882, Baron Edmund de Rothschild named it after his father James, in Hebrew Yaakov. In 1983, about 5,000 people lived here, today almost 24,000. When My Land is raffling a 250 square metro agricultural plot here. 26 Euros a ticket. 1,800 tickets. When My Land says more than 1,600 are already sold. Go to winmylandisrael.com, 10% off with code NOAM10.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/winmyland_v7.layout.json",
+  "igmask": "previews/winmyland_v7_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "photos": [
+  {
+   "file": "photos/zy_aerial2017.jpg",
+   "credit": "Zeev Stein, 2017, CC BY 2.5"
+  },
+  {
+   "file": "photos/zy_edmond_p.jpg",
+   "credit": "French School, c. 1900, public domain"
+  },
+  {
+   "file": "photos/zy_james.jpg",
+   "credit": "Hippolyte Flandrin, public domain"
+  },
+  {
+   "file": "photos/zy_view1969.jpg",
+   "credit": "PikiWiki Israel, 1969, public domain"
+  },
+  {
+   "file": "photos/zy_aerial2017.jpg",
+   "credit": "Zeev Stein, 2017, CC BY 2.5"
+  },
+  {
+   "file": "photos/wml_1.jpg",
+   "credit": "WinMyLand"
+  },
+  {
+   "file": "photos/wml_2.jpg",
+   "credit": "WinMyLand"
+  }
+ ],
+ "lint_warnings": [],
+ "render_s": 112.2,
+ "pron_gate": {
+  "result": "pass",
+  "n": 25,
+  "failed": [],
+  "unknown": [
+   "baron",
+   "carmel",
+   "holy",
+   "james",
+   "land",
+   "mediterranean",
+   "mount",
+   "one",
+   "raffling",
+   "twenty_four",
+   "twenty_six",
+   "two"
+  ],
+  "sheet": "out/winmyland_v7.pron.mp3",
+  "vocalised": []
+ }
+}

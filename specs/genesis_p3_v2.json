@@ -1,0 +1,742 @@
+{
+ "id": "genesis_p3_v2",
+ "account": "noamroz__",
+ "template": "journey",
+ "series": "genesis",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.14,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "part": 3,
+ "hook": "Born in *1948*.|Twice.",
+ "pron_gate": {
+  "takes": 8
+ },
+ "subs_replace": {
+  "Part three of three": "Part 3 of 3",
+  "nineteen forty eight": "1948",
+  "November nineteen forty seven": "November 1947",
+  "Thirty three to thirteen": "33 to 13",
+  "May fourteenth": "May 14",
+  "eight hundred fifty thousand": "850,000",
+  "one in a hundred": "1 in 100",
+  "Nineteen sixty seven": "1967",
+  "six days": "6 days",
+  "nineteen seventy nine": "1979",
+  "nineteen ninety four": "1994",
+  "Twenty twenty": "2020",
+  "ten million": "10 million",
+  "thirty two billion": "$32 billion",
+  "one for part one": "1 for Part 1",
+  "five Arab armies": "5 Arab armies"
+ },
+ "lines": [
+  {
+   "say": "Born in nineteen forty eight. Twice.",
+   "gap": 0.22
+  },
+  {
+   "say": "Part three of three. First Abraham: Hebrew year nineteen forty eight."
+  },
+  {
+   "say": "Then Israel, with a vote."
+  },
+  {
+   "say": "November nineteen forty seven: the U.N. votes for a Jewish state and an Arab state."
+  },
+  {
+   "say": "Thirty three to thirteen. The Jews say yes. Arab leaders say no."
+  },
+  {
+   "say": "May fourteenth, nineteen forty eight: Ben-Gurion declares the State of Israel."
+  },
+  {
+   "say": "The next day, five Arab armies invade."
+  },
+  {
+   "say": "Israel wins, but loses almost one in a hundred people."
+  },
+  {
+   "say": "Then, the forgotten exodus: about eight hundred fifty thousand Jews, forced out of Arab lands."
+  },
+  {
+   "say": "Nineteen sixty seven: in six days, Jerusalem is one city again."
+  },
+  {
+   "say": "Then, the twist: peace. With two Arab neighbours.",
+   "gap": 0.2
+  },
+  {
+   "say": "Twenty twenty: the Abraham Accords. Yes, named after the same Abraham."
+  },
+  {
+   "say": "Today: over ten million people. Google's biggest deal ever? Israel's Wiz: thirty two billion."
+  },
+  {
+   "say": "Comment one for part one.",
+   "screen": "Comment *1* for Part 1",
+   "screen_he": "כתבו 1 בתגובות ואשלח לכם את חלק 1",
+   "gap": 0.6,
+   "until": "L13e+1.4"
+  },
+  {
+   "say": "From Genesis to today: Abraham and Israel. Both",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "cam0": [
+   45.2,
+   31.6,
+   72.0
+  ],
+  "hook_y": 800,
+  "progress": {
+   "steps": [
+    [
+     "GENESIS",
+     "בראשית"
+    ],
+    [
+     "PROMISED LAND",
+     "הארץ המובטחת"
+    ],
+    [
+     "1948",
+     "1948"
+    ],
+    [
+     "TODAY",
+     "היום"
+    ]
+   ],
+   "lit": 3,
+   "part": 3,
+   "of": 3,
+   "he": "חלק 3 מתוך 3",
+   "show": [
+    [
+     0,
+     "L1:first"
+    ],
+    [
+     "L13",
+     "L13e+0.3"
+    ]
+   ]
+  },
+  "years": [
+   {
+    "at": "L1:abraham",
+    "year": -1813,
+    "he": "שנת א'תתקמ\"ח"
+   },
+   {
+    "at": "L3:november",
+    "year": 1947
+   },
+   {
+    "at": "L5:may",
+    "year": 1948,
+    "he": "שנת תש\"ח"
+   },
+   {
+    "at": "L9:nineteen",
+    "year": 1967
+   },
+   {
+    "at": "L10:twist",
+    "year": 1979
+   },
+   {
+    "at": "L10:arab",
+    "year": 1994
+   },
+   {
+    "at": "L11:twenty",
+    "year": 2020
+   },
+   {
+    "at": "L12:today",
+    "year": 2026,
+    "label": "TODAY"
+   }
+  ],
+  "banners": [
+   {
+    "at": "L11:yes",
+    "until": "L11e+0.25",
+    "text": "The same Abraham as Part 1",
+    "he": "אותו אברהם מחלק 1"
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1:abraham",
+    "fly": "L1:first",
+    "lon": 46.1,
+    "lat": 30.96,
+    "cam": [
+     45.6,
+     31.3,
+     85
+    ],
+    "title": "ABRAHAM",
+    "he": "אברהם",
+    "icon": "⭐",
+    "cap": "Born in the Hebrew year 1948",
+    "cap_he": "אברם נולד בשנת 1948 לבריאה",
+    "ref": "Genesis 11:26",
+    "ref_he": "בראשית יא, כו",
+    "icon_hold": 1.2
+   },
+   {
+    "at": "L2:israel",
+    "fly": "L2",
+    "lon": 34.95,
+    "lat": 31.9,
+    "via": [
+     [
+      44.9,
+      32.4
+     ],
+     [
+      41.0,
+      34.0
+     ],
+     [
+      37.0,
+      33.2
+     ]
+    ],
+    "cam": [
+     35.0,
+     31.7,
+     80
+    ],
+    "title": "ISRAEL",
+    "he": "ישראל",
+    "flag": "IL",
+    "cap": "It starts with a vote",
+    "cap_he": "הכול מתחיל בהצבעה",
+    "ref": "UN Resolution 181, 1947",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L3:votes",
+    "fly": "L3",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.0,
+     31.65,
+     92
+    ],
+    "title": "UN VOTE",
+    "he": "החלטת החלוקה",
+    "icon": "🗳",
+    "cap": "A Jewish state and an Arab state",
+    "cap_he": "מדינה יהודית ומדינה ערבית",
+    "ref": "UN Resolution 181, 29 Nov 1947",
+    "ref_he": "החלטה 181",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L4:thirty",
+    "fly": "L4-0.4",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.901,
+    "cam": [
+     35.0,
+     31.7,
+     100
+    ],
+    "title": "33 YES, 13 NO",
+    "he": "33 בעד, 13 נגד",
+    "icon": "✋",
+    "cap": "Jews accept. Arab leaders reject.",
+    "cap_he": "היהודים מקבלים. המנהיגים הערבים דוחים",
+    "ref": "UN General Assembly, 1947",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L5:ben",
+    "fly": "L5",
+    "lon": 34.77,
+    "lat": 32.06,
+    "cam": [
+     34.85,
+     32.0,
+     120
+    ],
+    "title": "INDEPENDENCE",
+    "he": "הכרזת העצמאות",
+    "flag": "IL",
+    "place": "TEL AVIV",
+    "cap": "\"to be known as the State of Israel\"",
+    "cap_he": "\"היא מדינת ישראל\"",
+    "ref": "Declaration of Independence, 1948",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L6:five",
+    "fly": "L6",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.9,
+     32.0,
+     58
+    ],
+    "branches": [
+     [
+      [
+       31.3,
+       30.1
+      ],
+      [
+       33.0,
+       30.8
+      ],
+      [
+       34.4,
+       31.2
+      ]
+     ],
+     [
+      [
+       35.93,
+       31.95
+      ],
+      [
+       35.5,
+       31.9
+      ]
+     ],
+     [
+      [
+       36.3,
+       33.5
+      ],
+      [
+       35.8,
+       33.0
+      ]
+     ],
+     [
+      [
+       35.5,
+       33.9
+      ],
+      [
+       35.3,
+       33.15
+      ]
+     ],
+     [
+      [
+       44.4,
+       33.3
+      ],
+      [
+       39.5,
+       32.8
+      ],
+      [
+       35.7,
+       32.4
+      ]
+     ]
+    ],
+    "title": "5 ARMIES",
+    "he": "חמישה צבאות",
+    "icon": "⚔️",
+    "cap": "Egypt, Transjordan, Syria, Lebanon, Iraq",
+    "cap_he": "מצרים, עבר הירדן, סוריה, לבנון, עיראק",
+    "ref": "Britannica: 1948 Arab Israeli War",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L7:loses",
+    "fly": "L7",
+    "nopath": true,
+    "lon": 34.95,
+    "lat": 31.9,
+    "cam": [
+     35.0,
+     31.7,
+     85
+    ],
+    "title": "1 IN 100",
+    "he": "אחד ממאה",
+    "icon": "🕯",
+    "cap": "About 6,000 Israelis killed",
+    "cap_he": "כ-6,000 הרוגים, כאחוז מהיישוב",
+    "ref": "Israel Ministry of Defense, 1949",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L8:eight",
+    "fly": "L8",
+    "nopath": true,
+    "lon": 34.77,
+    "lat": 32.06,
+    "cam": [
+     18.0,
+     28.0,
+     20
+    ],
+    "branches": [
+     [
+      [
+       -5.0,
+       34.0
+      ],
+      [
+       2.0,
+       35.5
+      ],
+      [
+       12.0,
+       35.0
+      ],
+      [
+       25.0,
+       33.5
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ],
+     [
+      [
+       10.2,
+       36.8
+      ],
+      [
+       20.0,
+       34.5
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ],
+     [
+      [
+       13.2,
+       32.9
+      ],
+      [
+       24.0,
+       32.5
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ],
+     [
+      [
+       31.2,
+       30.0
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ],
+     [
+      [
+       44.2,
+       15.4
+      ],
+      [
+       40.0,
+       22.0
+      ],
+      [
+       36.5,
+       28.5
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ],
+     [
+      [
+       44.4,
+       33.3
+      ],
+      [
+       39.0,
+       33.0
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ],
+     [
+      [
+       36.3,
+       33.5
+      ],
+      [
+       34.8,
+       32.0
+      ]
+     ]
+    ],
+    "title": "850,000",
+    "he": "850 אלף",
+    "icon": "🧳",
+    "cap": "Jews forced out of Arab lands",
+    "cap_he": "יהודים שגורשו מארצות ערב",
+    "ref": "JIMENA, 1948 to 1970s",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L9:jerusalem",
+    "fly": "L9",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.25,
+     31.8,
+     150
+    ],
+    "title": "SIX DAYS",
+    "he": "ששת הימים",
+    "icon": "🏙",
+    "cap": "Jerusalem is one city again",
+    "cap_he": "ירושלים מתאחדת",
+    "ref": "Britannica: Six Day War, 1967",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L10:twist",
+    "fly": "L10-0.25",
+    "lon": 31.24,
+    "lat": 30.04,
+    "cam": [
+     33.2,
+     30.6,
+     70
+    ],
+    "title": "PEACE: EGYPT",
+    "he": "שלום עם מצרים",
+    "icon": "🕊",
+    "cap": "Israel returns all of Sinai",
+    "cap_he": "ישראל מחזירה את כל סיני",
+    "ref": "Egypt Israel Peace Treaty, 1979",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L10:arab",
+    "fly": "L10:with-0.1",
+    "lon": 35.93,
+    "lat": 31.95,
+    "via": [
+     [
+      33.5,
+      30.6
+     ]
+    ],
+    "cam": [
+     35.6,
+     31.9,
+     92
+    ],
+    "title": "PEACE: JORDAN",
+    "he": "שלום עם ירדן",
+    "icon": "🕊",
+    "cap": "Peace treaty, 26 Oct 1994",
+    "cap_he": "הסכם השלום נחתם ב-1994",
+    "ref": "Israel Jordan Peace Treaty, 1994",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L11:accords",
+    "fly": "L11",
+    "lon": 54.37,
+    "lat": 24.45,
+    "via": [
+     [
+      38.0,
+      29.0
+     ],
+     [
+      47.0,
+      25.5
+     ]
+    ],
+    "cam": [
+     26.0,
+     27.0,
+     19
+    ],
+    "branches": [
+     [
+      [
+       35.0,
+       31.8
+      ],
+      [
+       43.0,
+       28.0
+      ],
+      [
+       50.58,
+       26.22
+      ]
+     ],
+     [
+      [
+       35.0,
+       31.8
+      ],
+      [
+       20.0,
+       34.0
+      ],
+      [
+       5.0,
+       35.0
+      ],
+      [
+       -5.0,
+       34.0
+      ]
+     ],
+     [
+      [
+       35.0,
+       31.8
+      ],
+      [
+       33.5,
+       22.0
+      ],
+      [
+       32.53,
+       15.6
+      ]
+     ]
+    ],
+    "title": "ABRAHAM ACCORDS",
+    "title_size": 100,
+    "he": "הסכמי אברהם",
+    "icon": "🤝",
+    "cap": "UAE, Bahrain, Morocco, Sudan",
+    "cap_he": "האמירויות, בחריין, מרוקו, סודן",
+    "ref": "US State Department, 2020",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L12:ten",
+    "fly": "L12",
+    "lon": 34.95,
+    "lat": 31.9,
+    "via": [
+     [
+      47.0,
+      25.5
+     ],
+     [
+      38.0,
+      29.0
+     ]
+    ],
+    "cam": [
+     35.0,
+     31.7,
+     85
+    ],
+    "title": "10.3 MILLION",
+    "he": "10.3 מיליון",
+    "flag": "IL",
+    "cap": "Israelis today",
+    "cap_he": "ישראלים היום",
+    "ref": "Israel CBS, Sep 2026",
+    "icon_hold": 1.0
+   },
+   {
+    "at": "L12:wiz",
+    "fly": "L12:israel-0.15",
+    "nopath": true,
+    "lon": 34.77,
+    "lat": 32.06,
+    "cam": [
+     34.85,
+     32.0,
+     115
+    ],
+    "title": "$32 BILLION",
+    "he": "32 מיליארד דולר",
+    "icon": "💻",
+    "cap": "Google buys Wiz: its biggest deal ever",
+    "cap_he": "גוגל קונה את Wiz, העסקה הגדולה בתולדותיה",
+    "ref": "Startup Nation Central, 2025",
+    "icon_hold": 1.0
+   }
+  ],
+  "end_cams": [
+   {
+    "at": 0.3,
+    "cam": [
+     45.5,
+     31.35,
+     80
+    ],
+    "dur": 2.4
+   },
+   {
+    "at": "L14-0.2",
+    "cam": [
+     45.2,
+     31.6,
+     72.0
+    ],
+    "dur": 2.2
+   }
+  ],
+  "path_fade": [
+   "L14",
+   "L14e+0.4"
+  ]
+ },
+ "sources": [
+  {
+   "label": "UN Res. 181; Declaration of Independence; Britannica; JIMENA; Israel CBS; Startup Nation Central",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "t": 20.0,
+  "text": "Born in *1948*.|Twice.",
+  "label": "History of Israel, Part 3 of 3"
+ },
+ "caption_en": "History of Israel since Genesis, Part 3 of 3: from 1948 to today 👇\n\nComment 1 and I'll send you Part 1, and the journey starts again 🤍\n\nBorn in 1948, twice: Abraham in the Hebrew year 1948 (Genesis 11:26, traditional count), and the State of Israel in 1948.\n\n1. 29 Nov 1947: the UN General Assembly votes for a Jewish state and an Arab state (Resolution 181): 33 yes, 13 no, 10 abstentions. The Jewish leadership accepts; the Arab leadership and the Arab states reject it.\n2. 14 May 1948: David Ben Gurion declares \"the establishment of a Jewish state in Eretz Israel, to be known as the State of Israel\".\n3. The next day Egypt, Transjordan, Syria, Lebanon and Iraq invade. Israel wins, and loses about 6,000 people, almost 1 in 100.\n4. About 850,000 Jews are forced out of Arab countries between 1948 and the 1970s. Most of them come to Israel.\n\nBtw, I tell Israel's story one chapter at a time, from Genesis to today 🤍\n\n5. 1967: the Six Day War. In six days, Jerusalem is one city again.\n6. 1979: peace with Egypt, and Israel returns all of Sinai. 1994: peace with Jordan.\n7. 2020: the Abraham Accords with the UAE and Bahrain, then Morocco and Sudan. Named after the same Abraham.\n8. Today: about 10.3 million Israelis (CBS, Sep 2026). Google's biggest deal ever is an Israeli startup: Wiz, $32 billion.\n\nFollow @noamroz__ for the facts behind the headlines.",
+ "caption_he": "היסטוריה של ישראל מבראשית, חלק 3 מתוך 3: מ-1948 ועד היום.\n\nכתבו 1 בתגובות ואשלח לכם את חלק 1.\n\nאברהם נולד בשנת 1948 לבריאה, ומדינת ישראל ב-1948. החלטת האו\"ם, הכרזת העצמאות, חמישה צבאות פולשים, 850 אלף יהודים מארצות ערב, ירושלים מתאחדת, שלום עם מצרים וירדן, והסכמי אברהם.\n\nעקבו אחרי @noamroz__ לעובדות שמאחורי הכותרות.",
+ "caption_sources": "Sources: UN Resolution 181, 1947. Declaration of Independence, 1948. Britannica (1948 war, Six Day War). Israel Ministry of Defense. JIMENA. Peace treaties 1979 and 1994. US State Dept, Abraham Accords, 2020. Israel CBS, Sep 2026. Startup Nation Central, 2025.\nMade with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#JewishHistory",
+  "#Israel1948"
+ ],
+ "_note": "genesis_p3_v2 (25 Dec 2026): genesis_p3 with ONLY the end changed (Noam 24 Dec: one call to action only). Removed the follow line (spoken 'follow Noam Roz' + its card); the comment CTA card holds 1.4 s past the spoken CTA (line gap 0.6 s) into the loop line. Same voice takes: voice/genesis_p3_v2_vo.* is a copy of voice/genesis_p3_vo.* (TTS script unchanged)."
+}

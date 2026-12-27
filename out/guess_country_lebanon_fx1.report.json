@@ -1,0 +1,160 @@
+{
+ "id": "guess_country_lebanon_fx1",
+ "account": "noamroz__",
+ "template": "scorecard_panel",
+ "hook": "*30+* jobs banned.|Guess the *country.*",
+ "duration": 53.43,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -1.8
+ },
+ "outputs": {
+  "mp4": "out/guess_country_lebanon_fx1.mp4",
+  "cover": "covers/guess_country_lebanon_fx1_cover.jpg",
+  "preview": "previews/guess_country_lebanon_fx1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/guess_country_lebanon_fx1_0.jpg",
+  "1": "out/frames/guess_country_lebanon_fx1_1.jpg",
+  "3": "out/frames/guess_country_lebanon_fx1_3.jpg",
+  "last": "out/frames/guess_country_lebanon_fx1_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Lebanon",
+  "#MiddleEast"
+ ],
+ "sources": [],
+ "transcript": {
+  "score": 0.994,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Thirty plus jobs, banned. Guess the country. Then we run the same test on Israel.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "They're Palestinians. Their families arrived here in nineteen forty-eight.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Three generations, born here. Still no citizenship. And that's only the start.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So they can't vote.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Buying a home? Since two thousand one, the law says no. But the job list is worse.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Want to be a doctor, a lawyer, an engineer? Over thirty professions are off limits.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "And their camps are ringed by checkpoints. Now the strangest part.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Born here. Raised here. Still foreigners.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, which country is it? Not the one most people guess.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "This country is Lebanon.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Now, the same test for Arab citizens of Israel. Guess how many Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "In twenty twenty-six, Arab parties won nineteen Knesset seats.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "A Muslim judge sits on the Supreme Court.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "One in four doctors is Arab. Almost half the pharmacists.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Same five rows. Israel: five out of five.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, guess the country.",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "30 plus jobs banned. Guess the country. Then we run the same test on Israel. They're Palestinians. Their families arrived here in 1948. Three generations born here. Still no citizenship. And that's only the start. So they can't vote. Buying a home? Since 2001, the law says no. But the job list is worse. Want to be a doctor? A lawyer? An engineer? Over 30 professions are off-limits. And their camps are ringed by checkpoints. Now the strangest part. Born here. Raised here. still foreigners. So which country is it? Not the one most people guess. This country is Lebanon. Now the same test for Arab citizens of Israel. Guess how many Knesset seats? In 2026, Arab parties won 19 Knesset seats. A Muslim judge sits on a Supreme Court. One in four doctors is Arab, almost half the pharmacists. Same 5 rows. Israel. 5 out of 5. So, guess the country.",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/guess_country_lebanon_fx1.layout.json",
+  "igmask": "previews/guess_country_lebanon_fx1_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "body_s": 53.44,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -1.8
+ },
+ "lint_warnings": [
+  "no sources"
+ ],
+ "render_s": 138.8,
+ "pron_gate": {
+  "result": "pass",
+  "n": 22,
+  "failed": [],
+  "unknown": [
+   "an",
+   "can_t",
+   "country",
+   "court",
+   "lebanon",
+   "muslim",
+   "one",
+   "palestinians",
+   "part",
+   "supreme",
+   "they_re",
+   "thirty",
+   "three",
+   "two"
+  ],
+  "sheet": "out/guess_country_lebanon_fx1.pron.mp3",
+  "vocalised": []
+ }
+}

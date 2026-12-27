@@ -1,0 +1,61 @@
+{
+ "id": "manual_language_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "Dead *1,700* years.|Now *9M* speakers.",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.08,
+  "gap": 0.12,
+  "maxpause": 0.2,
+  "lead": 0.1
+ },
+ "lines": [
+  {
+   "say": "Dead for seventeen hundred years. Now, nine million speakers. How?"
+  }
+ ],
+ "data": {
+  "source": "out/manual_language.mp4",
+  "cut": 4.15,
+  "hook_dur": 2.4,
+  "count": {
+   "from": 0,
+   "to": 1700,
+   "label": "years with no native speakers"
+  },
+  "brand": true,
+  "hook_y": 700,
+  "hook_size": 140,
+  "peek_blur": 18,
+  "peek_dim": 0.34,
+  "peek_zoom": 0.1,
+  "subs_y": 1612
+ },
+ "sources": [
+  {
+   "label": "Academy of the Hebrew Language",
+   "year": 2023
+  },
+  {
+   "label": "Israel CBS survey",
+   "year": 2023
+  }
+ ],
+ "hashtags": [
+  "#Hebrew",
+  "#Israel",
+  "#LanguageLearning"
+ ],
+ "cover": {
+  "t": 1.4,
+  "text": "Dead *1,700* years.|Now *9M* speakers.",
+  "label": "How did it come back?"
+ },
+ "is_ai_generated": true,
+ "parent": "manual_language",
+ "note": "Rehook of failed trial (12 Dec, 0 views). New spoken hook + count-up card replaces the ship photo opener, body of out/manual_language.mp4 from 4.15 s ('Step one') unchanged."
+}

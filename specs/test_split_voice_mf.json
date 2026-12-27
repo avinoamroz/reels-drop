@@ -1,0 +1,54 @@
+{
+ "id": "test_split_voice_mf",
+ "account": "noamroz__",
+ "template": "split_footage",
+ "note": "helper: voices the two re-worded lines of muslims_freest_v2_split ('freest' was mispronounced, Noam 16 Dec); not a reel",
+ "hook": "Where are Muslims *most free?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.1,
+  "gap": 0.6,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "lines": [
+  {
+   "say": "Where are Muslims most free?"
+  },
+  {
+   "say": "So, where are Muslims most free?"
+  }
+ ],
+ "data": {
+  "footage": [
+   {
+    "at": 0,
+    "file": "photos/bh_shiraz.jpg",
+    "credit": "Laurens R. Krol, CC BY 4.0",
+    "label": "SHIRAZ, IRAN"
+   }
+  ],
+  "cards": [
+   {
+    "at": 0,
+    "kind": "text",
+    "lines": [
+     "Voice test"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "voice test",
+   "year": 2026
+  }
+ ],
+ "caption_en": "",
+ "caption_he": "",
+ "hashtags": []
+}

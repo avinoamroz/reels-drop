@@ -1,0 +1,234 @@
+{
+ "id": "he_read_test",
+ "account": "expressenglishcom",
+ "template": "he_cards",
+ "hook": "3 קריאות, אותם *4* משפטים",
+ "duration": 33.03,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/he_read_test.mp4",
+  "cover": "covers/he_read_test_cover.jpg",
+  "preview": "previews/he_read_test_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/he_read_test_0.jpg",
+  "1": "out/frames/he_read_test_1.jpg",
+  "3": "out/frames/he_read_test_3.jpg",
+  "last": "out/frames/he_read_test_last.jpg"
+ },
+ "caption_en": "Hebrew read test: the same 4 sentences with full nikud, without nikud, and without nikud plus the lexicon (the new default). Not for posting. Round 2: lexicon phrases vowelise only the ambiguous word.",
+ "caption_he": "בדיקת קריאה בעברית: אותם 4 משפטים עם ניקוד מלא, בלי ניקוד, ובלי ניקוד עם מילון המילים (ברירת המחדל החדשה). לא לפרסום.",
+ "hashtags": [],
+ "sources": [
+  {
+   "label": "Hebrew voice read test, not for posting",
+   "year": 2026
+  }
+ ],
+ "transcript": {
+  "score": 0.878,
+  "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
+  "lines": [
+   {
+    "line": "הספר סיפר לי על הספר החדש שלו.",
+    "lang": "he",
+    "nikud": "full",
+    "heard": "הספר סיפר לי על הספר החדש שלו, שולו.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "שתיתי חלב, אבל לא אכלתי חלב.",
+    "lang": "he",
+    "nikud": "full",
+    "heard": "פשוט איתי חלב, אבל לא אכלתי חלב.",
+    "score": 0.833,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "שתיתי",
+      "heard": "פשוט איתי"
+     }
+    ]
+   },
+   {
+    "line": "נועם רז ייסד את אקספרס ב-2016, עם 2,200 מתאמנים.",
+    "lang": "he",
+    "nikud": "full",
+    "heard": "נועם רז ייסד את אקספרס ב-2016 עם 2,200 מתאמנים.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "שלחתי מייל עם פידבק לפני הדדליין בזום.",
+    "lang": "he",
+    "nikud": "full",
+    "heard": "שולחתי מהם פידבק לפני הדד ליין בזום.",
+    "score": 0.429,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "שלחתי מייל עם",
+      "heard": "שולחתי מהם"
+     },
+     {
+      "said": "הדדליין",
+      "heard": "הדד ליין"
+     }
+    ]
+   },
+   {
+    "line": "הספר סיפר לי על הספר החדש שלו.",
+    "lang": "he",
+    "nikud": "raw",
+    "heard": "הספר סיפר לי על הספר החדש שלו.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "שתיתי חלב, אבל לא אכלתי חלב.",
+    "lang": "he",
+    "nikud": "raw",
+    "heard": "קטיתי חלב אבל לא אכלתי חלב.",
+    "score": 0.833,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "שתיתי",
+      "heard": "קטיתי"
+     }
+    ]
+   },
+   {
+    "line": "נועם רז ייסד את אקספרס ב-2016, עם 2,200 מתאמנים.",
+    "lang": "he",
+    "nikud": "raw",
+    "heard": "נועם רז ייסד את אקספרס ב-2016 עם 2,200 מתאמנים.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "שלחתי מייל עם פידבק לפני הדדליין בזום.",
+    "lang": "he",
+    "nikud": "raw",
+    "heard": "שלחתי מייל עם פידבק לפני הדדליין בזום.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "הספר סיפר לי על הספר החדש שלו.",
+    "lang": "he",
+    "nikud": "lex",
+    "heard": "הסאפר סיפר לי על הסאפר החדש שלו.",
+    "score": 0.714,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "הספר",
+      "heard": "הסאפר"
+     },
+     {
+      "said": "הספר",
+      "heard": "הסאפר"
+     }
+    ]
+   },
+   {
+    "line": "שתיתי חלב, אבל לא אכלתי חלב.",
+    "lang": "he",
+    "nikud": "lex",
+    "heard": "השתיתי חלב אבל לא אכלתי חלב",
+    "score": 0.833,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "שתיתי",
+      "heard": "השתיתי"
+     }
+    ]
+   },
+   {
+    "line": "נועם רז ייסד את אקספרס ב-2016, עם 2,200 מתאמנים.",
+    "lang": "he",
+    "nikud": "lex",
+    "heard": "נועם רז ייסד את אקספרס ב-2016 עם 2,200 מתאמנים.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "שלחתי מייל עם פידבק לפני הדדליין בזום.",
+    "lang": "he",
+    "nikud": "lex",
+    "heard": "שלחתי מיילים פידבק לפני הדדליין בזום.",
+    "score": 0.714,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "מייל עם",
+      "heard": "מיילים"
+     }
+    ]
+   }
+  ],
+  "misread": [
+   {
+    "said": "שתיתי",
+    "heard": "פשוט איתי",
+    "line": 1
+   },
+   {
+    "said": "שלחתי מייל עם",
+    "heard": "שולחתי מהם",
+    "line": 3
+   },
+   {
+    "said": "הדדליין",
+    "heard": "הדד ליין",
+    "line": 3
+   },
+   {
+    "said": "שתיתי",
+    "heard": "קטיתי",
+    "line": 5
+   },
+   {
+    "said": "הספר",
+    "heard": "הסאפר",
+    "line": 8
+   },
+   {
+    "said": "הספר",
+    "heard": "הסאפר",
+    "line": 8
+   },
+   {
+    "said": "שתיתי",
+    "heard": "השתיתי",
+    "line": 9
+   },
+   {
+    "said": "מייל עם",
+    "heard": "מיילים",
+    "line": 11
+   }
+  ],
+  "expected": "spec lines, each heard in its own language"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "lint_warnings": [],
+ "render_s": 71.6
+}

@@ -1,0 +1,177 @@
+{
+ "id": "colonizer_oops_es",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Jews conquered *2* empires.|Allegedly.",
+ "duration": 49.97,
+ "audio": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/colonizer_oops_es.mp4",
+  "cover": "covers/colonizer_oops_es_cover.jpg",
+  "preview": "previews/colonizer_oops_es_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/colonizer_oops_es_0.jpg",
+  "1": "out/frames/colonizer_oops_es_1.jpg",
+  "3": "out/frames/colonizer_oops_es_3.jpg",
+  "last": "out/frames/colonizer_oops_es_last.jpg"
+ },
+ "caption_en": "The Jews conquered two empires. Allegedly. It's the pot calling the kettle black. 🫖\n\n• The Aztec Empire: Spain, 1521\n• The Inca Empire: Spain, from 1532\n\nBtw, I take one accusation against Israel at a time and check it against the history books. Follow @noamroz__ so you always have the facts ready 🤍\n\n• The Philippines: Spain, 1565 to 1898\n• Western Sahara: Spain, until 1975\n• Today: Ceuta and Melilla in North Africa are still Spanish\n\nJews: 0.\n\nThe one place Jews are accused of colonizing is Judea and Samaria (West Bank), named after the Kingdom of Judah, about 3,000 years ago (Tel Dan Stele, 9th century BCE), centuries before Islam began in the 7th century.\n\nMany countries call the settlements illegal (ICJ advisory opinion, 2024). Israel disputes it. Argue that, not history.\n\nThis is about Spain as a state and its empire, never about a people.\n\nWe connect the dots, so you can be Israel's best advocate. Follow @noamroz__ for the next dot 🤍\n\nSources: Britannica (Aztec, Inca, Philippines, Western Sahara, Ceuta, Melilla, Judah, Islam); ICJ (2024).\nMade with AI tools.",
+ "caption_he": "היהודים כבשו שתי אימפריות. לכאורה. האצטקים: ספרד, 1521. האינקה: ספרד, מ-1532. הפיליפינים: 1565 עד 1898. והיום? סאוטה ומלייה בצפון אפריקה עדיין ספרדיות. זה הפוסל במומו פוסל.\nהיהודים: 0.\nהמקום היחיד שבו מאשימים את היהודים ב\"קולוניזציה\" הוא יהודה ושומרון (הגדה המערבית), שנקראים על שם ממלכת יהודה, לפני כ-3,000 שנה, מאות שנים לפני שהאסלאם התחיל.\nמדינות רבות רואות בהתנחלויות הפרה של החוק הבינלאומי, וישראל חולקת על כך. תתווכחו על זה, לא על ההיסטוריה.\nכאן מחברים את הנקודות, כדי שתדעו להסביר את ישראל ולנצח בוויכוח. עקבו לנקודה הבאה.",
+ "hashtags": [
+  "#Israel",
+  "#Spain",
+  "#Colonialism",
+  "#JewishHistory"
+ ],
+ "sources": [
+  {
+   "label": "Britannica, Aztec: Spanish conquest (1521)",
+   "year": 2024,
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "label": "Britannica, Inca: Spanish conquest (from 1532)",
+   "year": 2024,
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Britannica, Philippines: Spanish period (1565 to 1898)",
+   "year": 2024,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Britannica, Ceuta; Melilla",
+   "year": 2024,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "Britannica, Judah; Tel Dan Stele (9th century BCE)",
+   "year": 2024,
+   "at": "L12",
+   "until": "L12e"
+  },
+  {
+   "label": "Britannica, Islam (from 610 CE)",
+   "year": 2024,
+   "at": "L13",
+   "until": "L13e"
+  },
+  {
+   "label": "ICJ advisory opinion 2024; Israel MFA",
+   "year": 2024,
+   "at": "L14",
+   "until": "L14e"
+  }
+ ],
+ "transcript": {
+  "score": 0.936,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "The Jews conquered two empires. Allegedly.",
+    "score": 0.833,
+    "flag": "ok"
+   },
+   {
+    "line": "The Jews conquered the Aztec Empire.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Oh wait, that was Spain. Fifteen twenty-one.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "The Jews conquered the Inca Empire.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Oh wait, that was Spain. From fifteen thirty-two.",
+    "score": 0.889,
+    "flag": "ok"
+   },
+   {
+    "line": "The Jews colonized the Philippines.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Oh wait, that was Spain. Fifteen sixty-five to eighteen ninety-eight.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "The Jews still rule two cities in Africa.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Oh wait, that's Spain. Say-oo-tah and Melilla, still Spanish today.",
+    "score": 0.75,
+    "flag": "MISS"
+   },
+   {
+    "line": "Two empires, gone in a few years. That was Spain.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "It's the pot calling the kettle black.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So the Jews colonized nowhere? There's one place they're accused of.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Judea and Samaria, also called the West Bank. Named after the Kingdom of Judah, about three thousand years ago.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "Centuries before Islam began, in the seventh century.",
+    "score": 0.875,
+    "flag": "ok"
+   },
+   {
+    "line": "Many countries call the settlements illegal. Israel disputes it. Argue that, not history.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "We connect the dots, so you can be Israel's best advocate.",
+    "score": 1.0,
+    "flag": "ok"
+   },
+   {
+    "line": "So, who conquered two empires?",
+    "score": 1.0,
+    "flag": "ok"
+   }
+  ],
+  "heard": "Jews conquered two empires, allegedly. The Jews conquered the Aztec Empire. Oh wait, that was Spain. 1521. The Jews conquered the Inca Empire. Oh wait, that was Spain. From 1532. The Jews colonized the Philippines. Oh wait, that was Spain. 1565-1898. The Jews still rule two cities in Africa. Oh wait, that's Spain. Sayuta and Melilla. Still Spanish today. Two empires gone in a few years. That was Spain. It's the pot calling the kettle black. So the Jews colonized nowhere? There's one place they're accused of. Judea and Samaria also called the West Bank, named after the Kingdom of Judah about 3000 years ago, centuries before Islam began, in the 7th century. Many countries call the settlements illegal. Israel disputes it. Argue that, not history. We connect the dots, so you can be Israel's best advocate. If you love Israeli facts, follow Noam Raz for more. So, who conquered two empires?",
+  "expected": "spec lines"
+ },
+ "status": "rendered, not posted",
+ "voice": "cached voice (script unchanged)",
+ "body_s": 49.98,
+ "opener": null,
+ "mix": {
+  "lufs": -16.2,
+  "true_peak": -2.0
+ },
+ "lint_warnings": [],
+ "render_s": 111.4
+}

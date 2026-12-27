@@ -1,0 +1,268 @@
+{
+ "id": "name_hannah_fx1",
+ "account": "noamroz__",
+ "template": "name_origin",
+ "hook": "Is your name|*Hannah?*",
+ "duration": 25.83,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/name_hannah_fx1.mp4",
+  "cover": "covers/name_hannah_fx1_cover.jpg",
+  "preview": "previews/name_hannah_fx1_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/name_hannah_fx1_0.jpg",
+  "1": "out/frames/name_hannah_fx1_1.jpg",
+  "3": "out/frames/name_hannah_fx1_3.jpg",
+  "last": "out/frames/name_hannah_fx1_last.jpg"
+ },
+ "caption_en": "Is your name Hannah? Tag one 👇\n\nYour name is Hebrew: חנה (Chana).\nFrom the Hebrew root ch-n-n, \"to be gracious\": Hannah means \"grace, favour\" (chen = grace).\n\nIt first appears in the Hebrew Bible in 1 Samuel 1:2: Hannah, the mother of the prophet Samuel.\n\nBtw, I show where everyday words and names come from in Israel. Follow @noamroz__ for your name next 🤍\n\nThen it travelled the world: Anna (Italian, German), Anne (French), Anita (Spanish), Anya (Russian), Ann (English), Hanne (Danish).\n\nYour name is over 2,000 years old: the books it appears in are among the Dead Sea Scrolls, copied from about 250 BCE. And it was born in Hebrew, the language of ancient Israel.\n\nNot a Hannah? Tag one 👇 Which name should I do next? Comment it.\n\nJoin us: follow @noamroz__ and share it with a Hannah.\n\nהשם חנה הוא שם עברי. חנה, מהשורש ח-נ-ן: \"חן\".\nמופיעה לראשונה בתנ\"ך בספר שמואל א', פרק א' פסוק ב': חנה, אמו של שמואל.\nהשם בן יותר מ-2,000 שנה, ונולד בעברית, השפה של ישראל הקדומה. תייגו מישהו בשם הזה 👇\n\nSources: Brown-Driver-Briggs Hebrew lexicon (1906); Behind the Name (2025); Hebrew Bible (1 Samuel 1:2); Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library.\nPhotos (Wikimedia Commons): Great Isaiah Scroll (Dead Sea Scrolls), public domain; Gerbrand van den Eeckhout, Hannah brings Samuel to Eli, public domain; Shrine of the Book, Jerusalem: deror_avi, CC BY-SA 3.0.\nMade with AI tools.\n\n#Hebrew #Names #Israel",
+ "caption_he": null,
+ "hashtags": [
+  "#Hebrew",
+  "#Names",
+  "#Israel"
+ ],
+ "sources": [
+  {
+   "label": "Behind the Name; BDB lexicon",
+   "year": 2025,
+   "at": "L1",
+   "until": "L5e"
+  },
+  {
+   "label": "1 Samuel 1:2, Leningrad Codex (1008)",
+   "year": 1008,
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "Behind the Name",
+   "year": 2025,
+   "at": "L7",
+   "until": "L7e"
+  },
+  {
+   "label": "Dead Sea Scrolls, from c. 250 BCE",
+   "year": 2025,
+   "at": "L8",
+   "until": "L8e"
+  }
+ ],
+ "transcript": {
+  "score": 0.947,
+  "model": "ivrit-ai/whisper-large-v3-turbo-ct2 (he) + faster-whisper small.en (en), per line",
+  "lines": [
+   {
+    "line": "Is your name Hannah?",
+    "lang": "en",
+    "nikud": null,
+    "heard": "is your name Hannah.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Your name is Hebrew. And it's a compliment.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name is Hebrew, and it's a compliment.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "It comes from one Hebrew word.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "It comes from one Hebrew word.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "חֵן.",
+    "lang": "he",
+    "nikud": true,
+    "heard": "חאן.",
+    "score": 0.0,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "חן",
+      "heard": "חאן"
+     }
+    ]
+   },
+   {
+    "line": "It means grace.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "It means grace.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Grace.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Grace.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "First seen in the Hebrew Bible. First Samuel chapter one verse two.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "First seen in the Hebrew Bible, 1 Samuel chapter 1 verse 2.",
+    "score": 0.917,
+    "flag": "ok",
+    "misread": [
+     {
+      "said": "first",
+      "heard": "one"
+     }
+    ]
+   },
+   {
+    "line": "Then it travelled the world. Anna. Anne. Anita. Anya.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Then, it traveled the world. Anna, Ann, Anita, Anya.",
+    "score": 0.778,
+    "flag": "MISS",
+    "misread": [
+     {
+      "said": "travelled",
+      "heard": "traveled"
+     },
+     {
+      "said": "anne",
+      "heard": "ann"
+     }
+    ]
+   },
+   {
+    "line": "Your name is over two thousand years old. And it was born in Hebrew, the language of ancient Israel.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Your name is over 2000 years old, and it was born in Hebrew, the language of ancient Israel.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Not a Hannah? Tag one.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Not a Hannah. Tag 1.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "Follow for your name next.",
+    "lang": "en",
+    "nikud": null,
+    "heard": "Follow for your name next.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   },
+   {
+    "line": "So, tell me:",
+    "lang": "en",
+    "nikud": null,
+    "heard": "So, tell me.",
+    "score": 1.0,
+    "flag": "ok",
+    "misread": []
+   }
+  ],
+  "misread": [
+   {
+    "said": "חן",
+    "heard": "חאן",
+    "line": 3
+   },
+   {
+    "said": "first",
+    "heard": "one",
+    "line": 6
+   },
+   {
+    "said": "travelled",
+    "heard": "traveled",
+    "line": 7
+   },
+   {
+    "said": "anne",
+    "heard": "ann",
+    "line": 7
+   }
+  ],
+  "expected": "spec lines, each heard in its own language"
+ },
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/name_hannah_fx1.layout.json",
+  "igmask": "previews/name_hannah_fx1_igmask.jpg"
+ },
+ "voice": "cached voice (script unchanged)",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.2
+ },
+ "photos": [
+  {
+   "file": "photos/hn_isaiah.jpg",
+   "credit": "Great Isaiah Scroll, public domain"
+  },
+  {
+   "file": "photos/nm_hannah.jpg",
+   "credit": "G. van den Eeckhout, public domain"
+  },
+  {
+   "file": "templates/photos/hebrew_names_no1/hn_isaiah.jpg",
+   "credit": "Shrine of the Book: deror_avi, CC BY-SA"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 63.7,
+ "pron_gate": {
+  "result": "pass",
+  "n": 13,
+  "failed": [],
+  "unknown": [
+   "bible",
+   "hannah",
+   "he_chn",
+   "old",
+   "one",
+   "samuel",
+   "two",
+   "world",
+   "years"
+  ],
+  "sheet": "out/name_hannah_fx1.pron.mp3",
+  "vocalised": [
+   {
+    "say": "חֵן.",
+    "lang": "he",
+    "voice": "176ee319-58ca-4736-b3c2-a69b5bd18bd2",
+    "tts": "חֵן."
+   }
+  ]
+ }
+}

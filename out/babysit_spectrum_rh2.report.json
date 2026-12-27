@@ -1,0 +1,68 @@
+{
+ "id": "babysit_spectrum_rh2",
+ "account": "noamroz__",
+ "template": "rehook",
+ "hook": "Is Gaza a *colony?*|*6* cases.",
+ "duration": 63.63,
+ "audio": {
+  "lufs": -15.9,
+  "true_peak": -2.8
+ },
+ "outputs": {
+  "mp4": "out/babysit_spectrum_rh2.mp4",
+  "cover": "covers/babysit_spectrum_rh2_cover.jpg",
+  "preview": "previews/babysit_spectrum_rh2_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/babysit_spectrum_rh2_0.jpg",
+  "1": "out/frames/babysit_spectrum_rh2_1.jpg",
+  "3": "out/frames/babysit_spectrum_rh2_3.jpg",
+  "last": "out/frames/babysit_spectrum_rh2_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": [
+  "#Israel",
+  "#Gaza",
+  "#HAMAS"
+ ],
+ "sources": [
+  {
+   "label": "Britannica",
+   "year": 2024
+  },
+  {
+   "label": "UN OCHA",
+   "year": 2022
+  },
+  {
+   "label": "US CRS",
+   "year": 2005
+  }
+ ],
+ "transcript": {
+  "score": 0.989,
+  "model": "faster-whisper small.en",
+  "lines": [
+   {
+    "line": "Colonizer rules you. A babysitter cleans up and goes home. Far left, Britain. It ruled nearly a quarter of the world's land. Far right, a babysitter. Kids make ",
+    "score": 0.989,
+    "flag": "ok"
+   }
+  ],
+  "heard": "is Gaza colony six cases one test. A colonizer rules you. A babysitter cleans up and goes home. Far left. Britain. It ruled nearly a quarter of the world's land. Far right. A babysitter. Kids make the mess. You clean it up. Not your house. Two. Algeria. 132 years of French rule and about a million sellers. Five. The Marshall Plan. America paid about 13 billion. Europe ruled itself. 3. Hong Kong A world-class port, but ruled from London until 1997. Here's the line. Who rules you? 4. Gaza. It looks colonized. Israel and Egypt kept the borders closed, but in 2005 Israel left. Every settler. Every soldier. In 2007 Hamas took over by force. Power and water still came from Israel, plus about 500 trucks a day. Hamas dug hundreds of miles of tunnels and fired rockets. Who rules Gaza? Hamas. right on the line. Gazans paid for Hamas rule. The blockade hurt them too. Hamas chose rockets over roads. So next time someone says colonizer, ask them.",
+  "expected": "source reel transcript after the cut"
+ },
+ "status": "rendered, not posted",
+ "voice": "new spoken hook + source reel audio kept after the cut",
+ "source": "babysit_spectrum.mp4",
+ "cut": 4.4,
+ "hook_dur": 3.62,
+ "mix": {
+  "lufs": -15.9,
+  "true_peak": -2.8
+ },
+ "body_kept_s": 60.27,
+ "lint_warnings": [],
+ "render_s": 75.5
+}

@@ -1,0 +1,52 @@
+"""israel_dog_rh1 hook background: Israel map (whole land, Green Line, WB/Gaza shade) with a big dog silhouette over it,
+a pulsing '?' and six paw prints popping in by 1.5 s. No text (the rehook template puts the hook on top)."""
+import os, sys, math
+REPO = "/home/claude/rd_wb"
+sys.path.insert(0, f"{REPO}/templates/core"); sys.path.insert(0, f"{REPO}/templates")
+import numpy as np, cv2
+from common import *
+import pet_story as PSt
+
+OUT = sys.argv[1]; DUR = float(sys.argv[2]) if len(sys.argv) > 2 else 4.6
+MR = MapR(); LAT = 31.45; cosf = math.cos(math.radians(LAT))
+FR = {}
+
+def mapimg(t):
+    k = 250 + 22 * ease(t / DUR)
+    key = round(k, 1)
+    if key not in FR:
+        img, M = MR.render(MR.view(35.05, LAT, k, cosf, 1010), H)
+        FR[key] = img.astype(np.float32)
+    return FR[key]
+
+C = dict(PSt.PAL["dog"])
+def paw(cv, x, y, r, col, a):
+    cv.circ(x, y + r * 0.35, r * 0.62, col, a)
+    for k, (dx, dy) in enumerate(((-0.62, -0.35), (-0.22, -0.72), (0.22, -0.72), (0.62, -0.35))):
+        cv.circ(x + dx * r, y + dy * r, r * 0.26, col, a)
+
+def frame(t):
+    base = mapimg(t)
+    # darken edges so the dog and hook read; keep Israel bright
+    yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    vign = 0.55 + 0.45 * np.exp(-((yy - 0.53) / 0.33) ** 2)
+    cv = Canvas(base * vign)
+    s = 1.22 * (0.9 + 0.1 * back(min(1.0, t / 0.45)))
+    gy = 1430
+    # glow behind the silhouette
+    cv.circ(540, gy - 380, 380, SKY, 0.10 + 0.04 * math.sin(t * 3))
+    cv.c.push_group(); PSt.draw_pet(cv, "dog", 540, gy, s, t, PSt.MOODS["alert"], C, 1.0, sil="#45A4DD"); cv.c.pop_group_to_source(); cv.c.paint_with_alpha(0.58)
+    q = 1 + 0.06 * math.sin(t * 4)
+    cv.text("?", 540, gy - 360 * s, 300 * q, YEL, 1.0)
+    # six paws walking in, one by one, by 1.5 s
+    for k in range(6):
+        t0 = 0.15 + 0.2 * k; a = seg(t, t0, t0 + 0.15)
+        if a > 0.01:
+            x = 215 + 130 * k; y = 1520 + (14 if k % 2 else -14)
+            paw(cv, x, y, 34 * back(min(1, (t - t0) / 0.25)), YEL, a)
+    return np.clip(cv.out(), 0, 255).astype(np.uint8)
+
+if os.environ.get("SNAP"):
+    cv2.imwrite(OUT, np.hstack([cv2.resize(frame(float(x)), (360, 640)) for x in os.environ["SNAP"].split(",")]))
+else:
+    encode(frame, DUR, None, OUT, loop=False)

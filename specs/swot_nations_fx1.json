@@ -1,0 +1,502 @@
+{
+ "id": "swot_nations_fx1",
+ "account": "noamroz__",
+ "template": "swot",
+ "hook": "*7* countries.|One business *test.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.1,
+  "lead": 0.1,
+  "gap": 0.15
+ },
+ "subs_replace": {
+  "six point three percent": "6.3%",
+  "twenty thirty": "2030",
+  "sixty percent": "60%",
+  "thirty percent": "30%",
+  "forty trillion dollars": "$40 trillion",
+  "R and D": "R&D",
+  "A.I.": "AI"
+ },
+ "lines": [
+  {
+   "say": "Seven countries. One business test.",
+   "gap": 0.2
+  },
+  {
+   "say": "Israel. Strength: R and D, six point eight percent of GDP. Weakness: cost of living. Opportunity: Abraham Accords. Threat: Iran's proxies."
+  },
+  {
+   "say": "Saudi Arabia: second biggest oil reserves, a budget hooked on oil, Vision twenty thirty, and cheap oil."
+  },
+  {
+   "say": "Egypt: the Suez Canal, heavy debt, record tourism, and Houthi attacks that cut canal income sixty percent."
+  },
+  {
+   "say": "Iran: huge gas reserves, over fifty percent inflation, young educated people, and a regime facing unrest."
+  },
+  {
+   "say": "Russia: energy and the top nuclear arsenal, a commodity economy, Arctic sea routes, and the bill for war."
+  },
+  {
+   "say": "China: thirty percent of world manufacturing, a shrinking population, the lead in electric cars and solar, and trade wars."
+  },
+  {
+   "say": "The U.S.: innovation and the dollar, forty trillion dollars of debt, the lead in A.I., and deep polarisation."
+  },
+  {
+   "say": "Every grid has a red box."
+  },
+  {
+   "say": "No country is all green. What counts is what it does next.",
+   "gap": 0.3
+  },
+  {
+   "say": "Follow Noam Roz for more Israel facts.",
+   "wav": "ref/follow_line_one.wav",
+   "gap": 0.12,
+   "screen": "Follow *@noamroz__* for more Israel facts",
+   "until": "L11-0.05",
+   "screen_y": 1530,
+   "follow": true
+  },
+  {
+   "say": "So, which one would you invest in?"
+  }
+ ],
+ "data": {
+  "map": {
+   "view": [
+    12.0,
+    38.0,
+    5.0,
+    1010
+   ],
+   "grid_at": 0.85,
+   "back": "L11"
+  },
+  "hook_y": 400,
+  "countries": [
+   {
+    "name": "Israel",
+    "flag": "IL",
+    "code": "ISR",
+    "at": "L1",
+    "mini": [
+     35.2,
+     31.4,
+     30
+    ],
+    "pin": [
+     34.9,
+     31.5
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_telaviv.jpg",
+     "credit": "Tel Aviv. PikiWiki Israel, CC BY 2.5",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.55,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "R&D 6.8% of GDP",
+      "short": "R&D",
+      "at": "L1:strength"
+     },
+     "W": {
+      "text": "High cost of living",
+      "short": "Prices",
+      "at": "L1:weakness"
+     },
+     "O": {
+      "text": "Abraham Accords trade",
+      "short": "Peace deals",
+      "at": "L1:opportunity"
+     },
+     "T": {
+      "text": "Iran's proxies",
+      "short": "Iran",
+      "at": "L1:threat"
+     }
+    },
+    "fdx": -60,
+    "fdy": -80
+   },
+   {
+    "name": "Saudi Arabia",
+    "flag": "SA",
+    "code": "SAU",
+    "at": "L2",
+    "mini": [
+     45.0,
+     24.0,
+     8.5
+    ],
+    "pin": [
+     45.0,
+     24.0
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_riyadh.jpg",
+     "credit": "Riyadh. B.alotaby, CC BY-SA 4.0",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.45,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "2nd largest oil reserves",
+      "short": "Oil",
+      "at": "L2:second"
+     },
+     "W": {
+      "text": "Budget hooked on oil",
+      "short": "Oil budget",
+      "at": "L2:budget"
+     },
+     "O": {
+      "text": "Vision 2030",
+      "short": "Vision 2030",
+      "at": "L2:vision"
+     },
+     "T": {
+      "text": "Cheap oil",
+      "short": "Cheap oil",
+      "at": "L2:cheap"
+     }
+    },
+    "fdx": 30,
+    "fdy": 80
+   },
+   {
+    "name": "Egypt",
+    "flag": "EG",
+    "code": "EGY",
+    "at": "L3",
+    "mini": [
+     30.5,
+     27.0,
+     12
+    ],
+    "pin": [
+     30.5,
+     27.0
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_suez.jpg",
+     "credit": "Suez Canal. Aah-Yeah, CC BY 2.0",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.55,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "Suez Canal",
+      "short": "Suez",
+      "at": "L3:suez"
+     },
+     "W": {
+      "text": "Heavy debt",
+      "short": "Debt",
+      "at": "L3:heavy"
+     },
+     "O": {
+      "text": "Record tourism",
+      "short": "Tourism",
+      "at": "L3:record"
+     },
+     "T": {
+      "text": "Red Sea attacks",
+      "short": "Red Sea",
+      "at": "L3:houthi"
+     }
+    },
+    "fdx": -80,
+    "fdy": 30
+   },
+   {
+    "name": "Iran",
+    "flag": "IR",
+    "code": "IRN",
+    "at": "L4",
+    "mini": [
+     53.5,
+     32.5,
+     9.5
+    ],
+    "pin": [
+     53.5,
+     32.5
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_tehran.jpg",
+     "credit": "Tehran. Salehi1990mohsen, CC BY-SA 4.0",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.45,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "2nd largest gas reserves",
+      "short": "Gas",
+      "at": "L4:huge"
+     },
+     "W": {
+      "text": "Sanctions, 50%+ inflation",
+      "short": "Inflation",
+      "at": "L4:inflation"
+     },
+     "O": {
+      "text": "Young, educated population",
+      "short": "Youth",
+      "at": "L4:young"
+     },
+     "T": {
+      "text": "Isolation, war, unrest",
+      "short": "Unrest",
+      "at": "L4:regime"
+     }
+    },
+    "fdx": 80,
+    "fdy": -40
+   },
+   {
+    "name": "Russia",
+    "flag": "RU",
+    "code": "RUS",
+    "at": "L5",
+    "mini": [
+     100.0,
+     62.0,
+     2.4
+    ],
+    "pin": [
+     45.0,
+     56.0
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_kremlin.jpg",
+     "credit": "Moscow. Vyacheslav Argenberg, CC BY 4.0",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.55,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "Energy, top nuclear arsenal",
+      "short": "Energy",
+      "at": "L5:energy"
+     },
+     "W": {
+      "text": "Commodity economy",
+      "short": "Commodities",
+      "at": "L5:economy"
+     },
+     "O": {
+      "text": "Arctic sea route",
+      "short": "Arctic",
+      "at": "L5:arctic"
+     },
+     "T": {
+      "text": "War costs, sanctions",
+      "short": "War bill",
+      "at": "L5:bill"
+     }
+    }
+   },
+   {
+    "name": "China",
+    "flag": "CN",
+    "code": "CHN",
+    "at": "L6",
+    "mini": [
+     104.0,
+     35.5,
+     4.2
+    ],
+    "pin": [
+     108.0,
+     33.0
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_shanghai.jpg",
+     "credit": "Shanghai. King of Hearts, CC BY-SA 4.0",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.45,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "30% of world manufacturing",
+      "short": "Factories",
+      "at": "L6:thirty"
+     },
+     "W": {
+      "text": "Shrinking population",
+      "short": "Ageing",
+      "at": "L6:shrinking"
+     },
+     "O": {
+      "text": "Leads EVs and solar",
+      "short": "EVs, solar",
+      "at": "L6:lead"
+     },
+     "T": {
+      "text": "Trade wars",
+      "short": "Tariffs",
+      "at": "L6:trade"
+     }
+    }
+   },
+   {
+    "name": "United States",
+    "flag": "US",
+    "code": "USA",
+    "at": "L7",
+    "mini": [
+     -97.0,
+     39.0,
+     4.3
+    ],
+    "pin": [
+     -98.0,
+     39.0
+    ],
+    "photo": {
+     "file": "templates/photos/swot_nations/sw_capitol.jpg",
+     "credit": "US Capitol. USCapitol, public domain",
+     "kb": [
+      0.5,
+      0.5,
+      1.0,
+      0.55,
+      0.5,
+      1.12
+     ]
+    },
+    "items": {
+     "S": {
+      "text": "Innovation and the dollar",
+      "short": "Dollar",
+      "at": "L7:innovation"
+     },
+     "W": {
+      "text": "$40 trillion debt",
+      "short": "Debt",
+      "at": "L7:forty"
+     },
+     "O": {
+      "text": "Leads in AI",
+      "short": "AI",
+      "at": "L7:lead"
+     },
+     "T": {
+      "text": "Political polarisation",
+      "short": "Division",
+      "at": "L7:deep"
+     }
+    }
+   }
+  ],
+  "board": {
+   "at": "L8",
+   "red_at": "L8:red"
+  }
+ },
+ "sources": [
+  {
+   "label": "OECD MSTI (R&D, 2024 data); OECD Economic Survey of Israel",
+   "year": 2026,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "OPEC Statistical Bulletin; Saudi Ministry of Finance",
+   "year": 2025,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "Suez Canal Authority (2023 vs 2024); IMF; Egypt tourism ministry",
+   "year": 2025,
+   "at": "L3",
+   "until": "L4"
+  },
+  {
+   "label": "Energy Institute; Statistical Centre of Iran",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "FAS nuclear forces; IMF; World Bank",
+   "year": 2025,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "UNIDO; China NBS; IEA",
+   "year": 2025,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "US Treasury; IMF COFER; Stanford AI Index; Pew",
+   "year": 2026,
+   "at": "L7",
+   "until": "L8"
+  }
+ ],
+ "end": {
+  "at": "L9",
+  "balance": "No country is all *green.* What counts is what it does next.",
+  "cta": "Send this to someone who invests"
+ },
+ "caption_en": "Every country has a red box. Which one would you invest in?\n\nA SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) is what companies run before a big decision. Here it is for 7 countries, one item per box:\n\n🇮🇱 Israel: R&D at 6.8% of GDP, highest in the OECD (OECD MSTI, 2024 data) | cost of living | Abraham Accords (2020) | Iran's proxies\n🇸🇦 Saudi Arabia: 2nd largest proven oil reserves (OPEC) | a budget that leans on oil | Vision 2030 | cheap oil\n🇪🇬 Egypt: the Suez Canal | heavy debt, IMF programme | record tourism | Houthi attacks cut canal income from $10.25B (2023) to $4.0B (2024) (Suez Canal Authority)\n🇮🇷 Iran: 2nd largest gas reserves (Energy Institute) | inflation above 50% (Statistical Centre of Iran, 2026) | a young, educated population | a regime facing unrest\n🇷🇺 Russia: energy and the largest nuclear arsenal (FAS, 2025) | a commodity economy | Arctic sea routes | the cost of war and sanctions\n🇨🇳 China: about 30% of world manufacturing (UNIDO) | a shrinking population (NBS) | the lead in EVs and solar (IEA) | trade wars\n🇺🇸 US: innovation and the dollar (IMF COFER) | $40 trillion of debt (US Treasury, Aug 2026) | the lead in AI (Stanford AI Index) | polarisation (Pew)\n\nNo country is all green. What counts is what it does next.\n\nPhotos (Wikimedia Commons): PikiWiki Israel (CC BY 2.5); B.alotaby (CC BY-SA 4.0); Aah-Yeah (CC BY 2.0); Salehi1990mohsen (CC BY-SA 4.0); Vyacheslav Argenberg (CC BY 4.0); King of Hearts (CC BY-SA 4.0); USCapitol (public domain). AI voice.",
+ "caption_he": "ניתוח SWOT ל־7 מדינות, פריט אחד בכל משבצת: חוזקה, חולשה, הזדמנות, איום.\nישראל: מו\"פ 6.8% מהתוצר, הגבוה ב־OECD | יוקר המחיה | הסכמי אברהם | שלוחי איראן.\nאף מדינה לא ירוקה לגמרי. מה שקובע זה מה היא עושה עם זה. במי הייתם משקיעים?",
+ "hashtags": [
+  "#Israel",
+  "#geopolitics",
+  "#economy"
+ ],
+ "cover": {
+  "t": 52.0,
+  "text": "*7* countries.|One business *test.*",
+  "big": "SWOT"
+ },
+ "parent": "swot_nations"
+}

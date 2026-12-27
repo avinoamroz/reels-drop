@@ -1,0 +1,692 @@
+{
+ "id": "nobel_counter_fx1",
+ "account": "noamroz__",
+ "template": "live_counter",
+ "hook": "*14* Nobel laureates.|One *tiny* country.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.24,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Fourteen Nobel": "14 Nobel",
+  "Fourteen laureates": "14 laureates",
+  "Nineteen sixty-six": "1966",
+  "Nineteen seventy-eight": "1978",
+  "Nineteen ninety-four": "1994",
+  "twenty twenty-five": "2025",
+  "zero point two percent": "0.2%",
+  "Comment idea": "Comment IDEA"
+ },
+ "pron": {
+  "lex": {
+   "rabin": "r|ɑ|ˈ|b|iː|n",
+   "peres": "ˈ|p|ɛ|r|ɛ|s",
+   "aumann": "ˈ|aʊ|m|ə|n",
+   "mokyr": "ˈ|m|oʊ|k|ɪ|r",
+   "ciechanover": "tʃ|ɛ|k|ɑ|ˈ|n|oʊ|v|ɛ|r",
+   "shechtman": "ˈ|ʃ|ɛ|k|t|m|ə|n",
+   "agnon": "ˈ|ɑ|g|n|oʊ|n",
+   "warshel": "ˈ|w|ɔ|r|ʃ|ə|l",
+   "shmuel": "ʃ|m|u|ˈ|ɛ|l"
+  }
+ },
+ "lines": [
+  {
+   "say": "Fourteen Nobel laureates. One tiny country.",
+   "gap": 0.15
+  },
+  {
+   "say": "Israel has about one in eight hundred people on Earth. Watch the count."
+  },
+  {
+   "say": "Nineteen sixty-six. The first: Shmuel Yosef Agnon, for literature."
+  },
+  {
+   "say": "Nineteen seventy-eight. Menachem Begin, for peace with Egypt."
+  },
+  {
+   "say": "Nineteen ninety-four. Rabin and Peres. Peace again."
+  },
+  {
+   "say": "Then science takes over. Kahneman. Hershko and Ciechanover."
+  },
+  {
+   "say": "Aumann. Ada Yonath, the first Israeli woman to win."
+  },
+  {
+   "say": "Shechtman. Levitt and Warshel. Angrist. And Mokyr, in twenty twenty-five."
+  },
+  {
+   "say": "Fourteen laureates. Six of them in chemistry."
+  },
+  {
+   "say": "Now the whole world. Jews are about zero point two percent of humanity."
+  },
+  {
+   "say": "Yet more than one in five Nobel laureates is Jewish."
+  },
+  {
+   "follow": true,
+   "say": "Follow Noam Roz for more Israel facts.",
+   "wav": "ref/follow_line_one.wav",
+   "screen": "Follow *@noamroz__* for more Israel facts"
+  },
+  {
+   "say": "Fourteen Nobel laureates. One tiny country."
+  }
+ ],
+ "data": {
+  "brand": {
+   "topic": "NOBEL",
+   "year": 2026
+  },
+  "title": {
+   "text": "Israel's *Nobel* count"
+  },
+  "cam0": [
+   35.0,
+   31.4,
+   7.4,
+   900,
+   280
+  ],
+  "clock": {
+   "steps": [
+    {
+     "at": 0,
+     "year": 1948
+    },
+    {
+     "at": "L1",
+     "year": 1948
+    },
+    {
+     "at": "L2:sixty",
+     "year": 1966
+    },
+    {
+     "at": "L3",
+     "year": 1966
+    },
+    {
+     "at": "L3:seventy",
+     "year": 1978
+    },
+    {
+     "at": "L4",
+     "year": 1978
+    },
+    {
+     "at": "L4:ninety",
+     "year": 1994
+    },
+    {
+     "at": "L5",
+     "year": 1994
+    },
+    {
+     "at": "L5:kahneman",
+     "year": 2002
+    },
+    {
+     "at": "L5:hershko",
+     "year": 2004
+    },
+    {
+     "at": "L6:aumann",
+     "year": 2005
+    },
+    {
+     "at": "L6:yonath",
+     "year": 2009
+    },
+    {
+     "at": "L7:shechtman",
+     "year": 2011
+    },
+    {
+     "at": "L7:levitt",
+     "year": 2013
+    },
+    {
+     "at": "L7:angrist",
+     "year": 2021
+    },
+    {
+     "at": "L7:mokyr",
+     "year": 2025
+    }
+   ],
+   "y": 570,
+   "size": 110
+  },
+  "series": {
+   "cum": [
+    [
+     1948,
+     0
+    ],
+    [
+     1965.4,
+     0
+    ],
+    [
+     1966,
+     1
+    ],
+    [
+     1977.4,
+     1
+    ],
+    [
+     1978,
+     2
+    ],
+    [
+     1993.4,
+     2
+    ],
+    [
+     1994,
+     4
+    ],
+    [
+     2001.4,
+     4
+    ],
+    [
+     2002,
+     5
+    ],
+    [
+     2003.4,
+     5
+    ],
+    [
+     2004,
+     7
+    ],
+    [
+     2004.4,
+     7
+    ],
+    [
+     2005,
+     8
+    ],
+    [
+     2008.4,
+     8
+    ],
+    [
+     2009,
+     9
+    ],
+    [
+     2010.4,
+     9
+    ],
+    [
+     2011,
+     10
+    ],
+    [
+     2012.4,
+     10
+    ],
+    [
+     2013,
+     12
+    ],
+    [
+     2020.4,
+     12
+    ],
+    [
+     2021,
+     13
+    ],
+    [
+     2024.4,
+     13
+    ],
+    [
+     2025,
+     14
+    ]
+   ],
+   "chem": [
+    [
+     1948,
+     0
+    ],
+    [
+     2003.4,
+     0
+    ],
+    [
+     2004,
+     2
+    ],
+    [
+     2008.4,
+     2
+    ],
+    [
+     2009,
+     3
+    ],
+    [
+     2010.4,
+     3
+    ],
+    [
+     2011,
+     4
+    ],
+    [
+     2012.4,
+     4
+    ],
+    [
+     2013,
+     6
+    ]
+   ],
+   "econ": [
+    [
+     1948,
+     0
+    ],
+    [
+     2001.4,
+     0
+    ],
+    [
+     2002,
+     1
+    ],
+    [
+     2004.4,
+     1
+    ],
+    [
+     2005,
+     2
+    ],
+    [
+     2020.4,
+     2
+    ],
+    [
+     2021,
+     3
+    ],
+    [
+     2024.4,
+     3
+    ],
+    [
+     2025,
+     4
+    ]
+   ],
+   "peace": [
+    [
+     1948,
+     0
+    ],
+    [
+     1977.4,
+     0
+    ],
+    [
+     1978,
+     1
+    ],
+    [
+     1993.4,
+     1
+    ],
+    [
+     1994,
+     3
+    ]
+   ],
+   "lit": [
+    [
+     1948,
+     0
+    ],
+    [
+     1965.4,
+     0
+    ],
+    [
+     1966,
+     1
+    ]
+   ]
+  },
+  "total": {
+   "series": "cum",
+   "label": "ISRAELI|LAUREATES",
+   "y": 790,
+   "size": 100
+  },
+  "bars": {
+   "title": "BY PRIZE",
+   "x0": 530,
+   "x1": 890,
+   "y0": 930,
+   "rowh": 76,
+   "vmax": 6,
+   "rows": [
+    {
+     "label": "Chemistry",
+     "series": "chem"
+    },
+    {
+     "label": "Economics",
+     "series": "econ"
+    },
+    {
+     "label": "Peace",
+     "series": "peace"
+    },
+    {
+     "label": "Literature",
+     "series": "lit"
+    }
+   ]
+  },
+  "dots": {
+   "items": [
+    {
+     "lon": 35.21,
+     "lat": 31.78,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L2:agnon",
+     "label": "Agnon",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -46
+    },
+    {
+     "lon": 35.162,
+     "lat": 31.817,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L3:begin",
+     "label": "Begin",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -46
+    },
+    {
+     "lon": 35.218,
+     "lat": 31.703,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L4:rabin",
+     "label": "Rabin",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": 50
+    },
+    {
+     "lon": 35.278,
+     "lat": 31.856,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L4:peres",
+     "label": "Peres",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -50
+    },
+    {
+     "lon": 35.083,
+     "lat": 31.761,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L5:kahneman",
+     "label": "Kahneman",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": 52
+    },
+    {
+     "lon": 35.02,
+     "lat": 32.78,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L5:hershko",
+     "label": "Hershko",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -48
+    },
+    {
+     "lon": 34.972,
+     "lat": 32.817,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L5:ciechanover",
+     "label": "Ciechanover",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": 50
+    },
+    {
+     "lon": 35.332,
+     "lat": 31.714,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L6:aumann",
+     "label": "Aumann",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": 52
+    },
+    {
+     "lon": 34.81,
+     "lat": 31.9,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L6:yonath",
+     "label": "Ada Yonath",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -50
+    },
+    {
+     "lon": 35.028,
+     "lat": 32.703,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L7:shechtman",
+     "label": "Shechtman",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -48
+    },
+    {
+     "lon": 34.762,
+     "lat": 31.937,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L7:levitt",
+     "label": "Levitt",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": -50
+    },
+    {
+     "lon": 34.818,
+     "lat": 31.823,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L7:warshel",
+     "label": "Warshel",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": 50
+    },
+    {
+     "lon": 35.169,
+     "lat": 31.91,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L7:angrist",
+     "label": "Angrist",
+     "ls": 0.9,
+     "ldx": -150,
+     "ldy": 0
+    },
+    {
+     "lon": 35.131,
+     "lat": 31.651,
+     "n": 1,
+     "r": 8,
+     "col": "#FFD23F",
+     "at": "L7:mokyr",
+     "label": "Mokyr",
+     "ls": 2.0,
+     "ldx": 0,
+     "ldy": 56
+    }
+   ],
+   "fill": 0.5,
+   "unit": "1 dot = 1 laureate",
+   "unit_y": 1236
+  },
+  "label_x1": 480,
+  "captions": [
+   {
+    "at": "L1",
+    "text": "10 million people"
+   },
+   {
+    "at": "L2",
+    "text": "1966: the first"
+   },
+   {
+    "at": "L3",
+    "text": "Peace prizes"
+   },
+   {
+    "at": "L5",
+    "text": "Science takes over"
+   },
+   {
+    "at": "L8",
+    "text": "14 laureates"
+   },
+   {
+    "at": "L9",
+    "until": "L10e",
+    "text": "Jews worldwide"
+   }
+  ],
+  "compare": [
+   {
+    "at": "L9:jews",
+    "until": "L10e",
+    "title": "Jews' share of the *world* vs of *Nobels*",
+    "box": [
+     60,
+     560,
+     920,
+     960
+    ],
+    "vmax": 25,
+    "rows": [
+     {
+      "label": "World",
+      "value": 0.2,
+      "txt": "0.2%"
+     },
+     {
+      "label": "Laureates",
+      "value": 22,
+      "txt": "22%",
+      "hl": true,
+      "at": "L10:one"
+     }
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "at": "L11",
+    "until": "L12",
+    "kind": "follow"
+   }
+  ],
+  "panel_hide": [
+   [
+    -1,
+    "L1"
+   ]
+  ],
+  "loop_at": "L12",
+  "hook_y": 780,
+  "tail": 0.35
+ },
+ "sources": [
+  {
+   "label": "Nobel Prize Outreach, nobelprize.org",
+   "year": 2025,
+   "at": "L1",
+   "until": "L9"
+  },
+  {
+   "label": "Jewish laureates: JVL; world Jews: JPR",
+   "year": 2025,
+   "at": "L9",
+   "until": "L11"
+  }
+ ],
+ "caption_en": "Send this to the next person who asks.\n\n14 Nobel laureates. One tiny country, with about 1 in 800 people on Earth.\n\n1. 1966: Agnon (Literature). 1978: Begin (Peace). 1994: Rabin and Peres (Peace).\n2. Then science: Kahneman (2002), Hershko and Ciechanover (2004), Aumann (2005), Ada Yonath (2009, the first Israeli woman), Shechtman (2011), Levitt and Warshel (2013), Angrist (2021), Mokyr (2025).\n3. Chemistry 6, Economics 4, Peace 3, Literature 1.\n\nBtw, I take one claim about Israel at a time and check it against the record. Follow @noamroz__ so you always have the facts ready 🤍\n\n4. Jews are about 0.2% of humanity, yet about 22% of individual laureates (at least 220 of 965, 1901 to 2025).\n\nDots: city most linked to each laureate (illustrative).\n\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "שלחו את זה למי שהבא ישאל.\n\n14 זוכי פרס נובל. מדינה אחת קטנה. בישראל חי בערך אחד מכל 800 בני אדם בעולם. 1966: הראשון, ש\"י עגנון. 1978: מנחם בגין. 1994: רבין ופרס. ואז המדע: כהנמן, הרשקו וצ'חנובר, אומן, עדה יונת (הישראלית הראשונה שזכתה), שכטמן, לויט וורשל, אנגריסט, ומוקיר ב־2025. שישה מהם בכימיה.\n\nבעולם: היהודים הם כ־0.2% מהאנושות, ובכל זאת יותר מאחד מכל חמישה זוכי נובל הוא יהודי.\n\nזה לא גנים. זו תרבות של שאלות וויכוחים.",
+ "hashtags": [
+  "#Israel",
+  "#NobelPrize",
+  "#science"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bc_mz_medal.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "One tiny country,",
+  "line2": "14 NOBEL LAUREATES",
+  "sub": "1966 TO 2025 · NOBELPRIZE.ORG"
+ },
+ "caption_sources": "Sources: nobelprize.org (1966 to 2026); Wikipedia, Lists of Israeli and of Jewish Nobel laureates (2026); Jewish Virtual Library (2026); JPR/DellaPergola, world Jewish population 15.8M (2024); UN WPP 2024.\nCover: Nobel medal by R. Renninger, Berlin-George, CC BY-SA 3.0, Wikimedia Commons. AI voice.",
+ "parent": "nobel_counter"
+}
