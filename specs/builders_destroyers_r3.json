@@ -1,0 +1,328 @@
+{
+ "id": "builders_destroyers_r3",
+ "account": "noamroz__",
+ "template": "map_counter",
+ "hook": "Same faith.|*Mars* or *ruins?*",
+ "music": {
+  "bed": "doc_piano",
+  "lufs": -16
+ },
+ "voice": {
+  "tempo": 1.1,
+  "file": "voice/builders_destroyers_r3_take.wav"
+ },
+ "subs_replace": {
+  "two thousand year old": "2,000 year old",
+  "sixty thousand": "60,000",
+  "twenty nine": "29",
+  "a hundred thousand": "100,000"
+ },
+ "lines": [
+  {
+   "say": "Same faith: build, or destroy.",
+   "gap": 0.25
+  },
+  {
+   "say": "The UAE, a Muslim country, put a probe in orbit around Mars in 2021.",
+   "screen": "*UAE:* a probe orbiting Mars",
+   "until": "L2-0.1"
+  },
+  {
+   "say": "ISIS, extremists using the same faith, blew up Palmyra's two thousand year old Temple of Bel.",
+   "screen": "*ISIS:* blew up a 2,000 year old temple",
+   "until": "L3-0.1",
+   "gap": 0.35
+  },
+  {
+   "say": "Same faith. Opposite choices.",
+   "screen": "Same faith. *Opposite choices.*",
+   "until": "L4-0.1",
+   "gap": 0.4
+  },
+  {
+   "say": "Norway, a mostly Christian country, ranks second in the world in human development.",
+   "screen": "*Norway:* number 2 in human development",
+   "screen_icon": "🕊️",
+   "until": "L5-0.1"
+  },
+  {
+   "say": "In Uganda, the Lord's Resistance Army, claiming to fight in God's name, abducted at least sixty thousand children.",
+   "screen": "*Lord's Resistance Army:* fighting in *God's name*",
+   "until": "L6-0.1",
+   "gap": 0.35,
+   "screen_size": 96
+  },
+  {
+   "say": "Israel, the Jewish state, is number one in the world in research spending.",
+   "screen": "*Israel:* number 1 in research spending",
+   "screen_icon": "🔬",
+   "until": "L7-0.1"
+  },
+  {
+   "say": "In 1994, a Jewish extremist from the Kach movement murdered twenty nine Muslim worshippers in Hebron.",
+   "screen": "*Kach* extremist, Hebron, 1994",
+   "until": "L8-0.1"
+  },
+  {
+   "say": "Within three weeks, Israel's government outlawed Kach as a terror group.",
+   "screen": "Israel *outlawed* Kach as a terror group",
+   "until": "L9-0.4",
+   "gap": 0.4
+  },
+  {
+   "say": "Every faith has builders and destroyers."
+  },
+  {
+   "say": "The difference is the choice.",
+   "gap": 0.3
+  }
+ ],
+ "data": {
+  "cam0": [
+   40.0,
+   30.0,
+   34.0
+  ],
+  "hook_y": 930,
+  "cams": [
+   {
+    "at": "L1-0.3",
+    "view": [
+     54.5,
+     24.4,
+     16.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L2-0.3",
+    "view": [
+     38.3,
+     34.6,
+     16.0,
+     960
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L4-0.3",
+    "view": [
+     10.8,
+     60.0,
+     26.0,
+     960
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L5-0.3",
+    "view": [
+     32.4,
+     1.4,
+     12.0,
+     960
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L6-0.3",
+    "view": [
+     35.0,
+     31.6,
+     5.5,
+     960
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L9-0.4",
+    "view": [
+     40.0,
+     30.0,
+     34.0,
+     960
+    ],
+    "dur": 1.2
+   }
+  ],
+  "icons": [
+   {
+    "at": "L4:norway",
+    "until": "L5-0.3",
+    "lon": 10.75,
+    "lat": 59.91,
+    "emo": "🕊️",
+    "size": 110,
+    "label": "Norway: HDI #2",
+    "col": "yellow"
+   },
+   {
+    "at": "L6:number",
+    "until": "L7",
+    "lon": 34.78,
+    "lat": 32.08,
+    "emo": "🔬",
+    "size": 100,
+    "label": "Israel: R&D #1",
+    "col": "yellow"
+   }
+  ],
+  "pins": [
+   {
+    "at": "L5:uganda",
+    "until": "L6",
+    "lon": 32.3,
+    "lat": 2.78,
+    "label": "Northern Uganda",
+    "color": "red",
+    "size": 56
+   }
+  ],
+  "big": [
+   {
+    "at": "L5:abducted",
+    "until": "L6-0.1",
+    "value": 60000,
+    "from": 0,
+    "suffix": "+",
+    "sub": "children abducted",
+    "y": 1010
+   },
+   {
+    "at": "L6:research",
+    "until": "L7-0.1",
+    "value": 6.76,
+    "from": 0,
+    "dec": 2,
+    "suffix": "%",
+    "sub": "of GDP on research",
+    "y": 960
+   }
+  ],
+  "highlight": [
+   {
+    "at": "L5",
+    "until": "L6-0.1",
+    "code": "UGA"
+   }
+  ],
+  "photos": [
+   {
+    "file": "templates/photos/builders_r3/mars.jpg",
+    "at": 0,
+    "until": "L2-0.1",
+    "credit": "NASA",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.35
+    ],
+    "dim": 0.2
+   },
+   {
+    "file": "templates/photos/builders_r3/bel.jpg",
+    "at": "L2-0.1",
+    "until": "L4-0.3",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.55,
+     1.0,
+     0.72,
+     0.5,
+     1.25
+    ],
+    "dim": 0.38
+   },
+   {
+    "file": "templates/photos/builders_r3/hebron.jpg",
+    "at": "L7-0.2",
+    "until": "L8-0.1",
+    "credit": "Djampa, CC BY-SA 4.0",
+    "kb": [
+     0.55,
+     0.5,
+     1.0,
+     0.7,
+     0.5,
+     1.15
+    ],
+    "dim": 0.38
+   },
+   {
+    "file": "templates/photos/builders_r3/knesset.jpg",
+    "at": "L8-0.1",
+    "until": "L9-0.05",
+    "credit": "Clema12, CC BY-SA 4.0",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.6,
+     0.5,
+     1.15
+    ],
+    "dim": 0.38
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Emirates Mars Mission",
+   "year": 2021,
+   "at": "L1",
+   "until": "L2"
+  },
+  {
+   "label": "UNESCO, Temple of Bel",
+   "year": 2015,
+   "at": "L2",
+   "until": "L3"
+  },
+  {
+   "label": "UNDP Human Development Report",
+   "year": 2026,
+   "at": "L4",
+   "until": "L5"
+  },
+  {
+   "label": "UN Secretary-General, S/2013/297",
+   "year": 2013,
+   "at": "L5",
+   "until": "L6"
+  },
+  {
+   "label": "WIPO Global Innovation Index",
+   "year": 2026,
+   "at": "L6",
+   "until": "L7"
+  },
+  {
+   "label": "Israel State Archives",
+   "year": 1994,
+   "at": "L7",
+   "until": "L9"
+  }
+ ],
+ "end": {
+  "at": "L9",
+  "balance": "Every faith has *builders* and *destroyers.*",
+  "cta": "Send this to a friend"
+ },
+ "caption_en": "Same faith. Opposite choices. 🕊️\n\nIslam: the UAE put the Hope probe into Mars orbit (9 Feb 2021). ISIS blew up the 2,000 year old Temple of Bel in Palmyra (Aug 2015, confirmed by UN satellite images).\nChristianity: Norway ranks 2nd of 193 countries in human development (UNDP 2025). The Lord's Resistance Army in Uganda, which claimed to fight in God's name, abducted 60,000 to 100,000 children (UN Secretary-General, 2013).\nJudaism: Israel is 1st in the world in research spending, 6.35% of GDP (WIPO 2025). In 1994 a Kach extremist murdered 29 Muslim worshippers in Hebron, and Israel's government outlawed Kach and Kahane Chai as terror groups within three weeks.\n\nNorway, the UAE and Israel are all in the world's top 30 for human development (2, 15 and 27 of 193). The LRA alone is responsible for more than 100,000 deaths (UN, 2013).\n\nNo faith is the problem. Every faith has builders and destroyers. The difference is the choice.\n\nSend this to a friend of another faith.",
+ "caption_he": "אותה אמונה. בחירות הפוכות. 🕊️\n\nאיסלאם: איחוד האמירויות הכניס את גשושית Hope למסלול סביב מאדים (9.2.2021). דאעש פוצץ את מקדש בל בן 2,000 השנים בפלמירה (אוגוסט 2015, אושר בתצלומי לוויין של האו\"ם).\nנצרות: נורווגיה במקום השני מתוך 193 מדינות במדד הפיתוח האנושי (האו\"ם, 2025). \"צבא ההתנגדות של האל\" באוגנדה, שטען שהוא נלחם בשם אלוהים, חטף בין 60,000 ל-100,000 ילדים (מזכ\"ל האו\"ם, 2013).\nיהדות: ישראל במקום הראשון בעולם בהשקעה במחקר ופיתוח, 6.35% מהתוצר (WIPO, 2025). ב-1994 קיצוני מתנועת כך רצח 29 מתפללים מוסלמים בחברון, והממשלה הוציאה את כך ואת כהנא חי מחוץ לחוק כארגוני טרור תוך שלושה שבועות.\n\nנורווגיה, האמירויות וישראל כולן ב-30 הראשונות בעולם בפיתוח אנושי. ה-LRA לבדו אחראי ליותר מ-100,000 הרוגים.\n\nאף אמונה היא לא הבעיה. בכל אמונה יש בונים ויש הורסים. ההבדל הוא הבחירה.",
+ "hashtags": [
+  "#Israel",
+  "#interfaith",
+  "#MiddleEast"
+ ],
+ "cover": {
+  "t": 21.0,
+  "big": "3 faiths",
+  "text": "Same faith,|*opposite* choices?"
+ }
+}
