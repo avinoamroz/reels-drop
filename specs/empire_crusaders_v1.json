@@ -1,0 +1,620 @@
+{
+ "id": "empire_crusaders_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "The king who|*refused a crown*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "ten ninety nine": "1099",
+  "After three years": "After 3 years",
+  "Around eleven seventy": "Around 1170",
+  "twelve hundred": "1,200",
+  "fourteen": "14",
+  "eleven eighty seven": "1187",
+  "Three months later": "3 months later",
+  "Twelve ninety one.": "1291.",
+  "Almost two hundred years": "Almost 200 years"
+ },
+ "lines": [
+  {
+   "say": "The king who refused a crown.",
+   "gap": 0.18
+  },
+  {
+   "say": "July, ten ninety nine. After three years on the road, knights from Europe break into Jerusalem.",
+   "sub_he": "אחרי 3 שנים בדרך,|אבירים מאירופה פורצים לירושלים."
+  },
+  {
+   "say": "They kill thousands of people inside, Muslims and Jews.",
+   "sub_he": "הם הורגים אלפי אנשים,|מוסלמים ויהודים."
+  },
+  {
+   "say": "Then they offer the city to a knight named Godfrey. And the story goes, he says: I won't wear a crown of gold, where Jesus wore a crown of thorns.",
+   "sub_he": "הם מציעים את העיר לאביר בשם גוטפריד.|לפי הסיפור הוא אומר: לא אענוד כתר זהב|במקום שבו ישו ענד כתר קוצים."
+  },
+  {
+   "say": "A year later, he's dead. And his brother takes the crown.",
+   "sub_he": "אחרי שנה הוא מת.|ואח שלו לוקח את הכתר."
+  },
+  {
+   "say": "It's not an empire. It's a tiny kingdom, with giant castles.",
+   "sub_he": "זאת לא אימפריה.|זאת ממלכה קטנה, עם מבצרים ענקיים."
+  },
+  {
+   "say": "Around eleven seventy, a Jewish traveler counts the Jews he meets here. About twelve hundred, in fourteen cities.",
+   "sub_he": "נוסע יהודי, בנימין מטודלה,|סופר את היהודים שהוא פוגש.|בערך 1,200, ב-14 ערים."
+  },
+  {
+   "say": "Then, eleven eighty seven. Saladin traps their army near Tiberias, in July, with no water.",
+   "sub_he": "צלאח א-דין לוכד את הצבא שלהם|ליד טבריה, ביולי, בלי מים."
+  },
+  {
+   "say": "Three months later, he has Jerusalem.",
+   "sub_he": "אחרי 3 חודשים ירושלים בידיו."
+  },
+  {
+   "say": "The crusaders hold on to the coast for another century. Acre becomes their capital, and you can still walk through their halls.",
+   "sub_he": "הצלבנים מחזיקים בחוף עוד 100 שנה.|עכו היא הבירה, ואפשר עדיין|ללכת באולמות שלהם."
+  },
+  {
+   "say": "Twelve ninety one. Acre falls, and it's over. Who finished them? An army of slaves. Comment MAMLUK.",
+   "screen": "Who finished them? Comment *MAMLUK*",
+   "screen_he": "מי גמר אותם? כתבו MAMLUK"
+  },
+  {
+   "say": "Almost two hundred years, and it all started with",
+   "sub_he": "כמעט 200 שנה,|והכל התחיל עם"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "coins": [],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ],
+  "territory": {
+   "name": "crusader",
+   "color": "#D64545",
+   "from": [
+    35.2354,
+    31.778
+   ],
+   "keys": [
+    [
+     "L4-0.2",
+     0.0
+    ],
+    [
+     "L5",
+     0.5
+    ],
+    [
+     "L5e",
+     1.0
+    ],
+    [
+     "L8",
+     1.0
+    ],
+    [
+     "L8e",
+     0.0
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "at": 0,
+    "until": "L1-0.05",
+    "file": "em_crown",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "credit": "Illustration: gold crown, crown of thorns",
+    "credit_y": 1300
+   },
+   {
+    "at": "L3:And",
+    "until": "L4-0.05",
+    "file": "em_crown",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "credit": "Told by William of Tyre, 12th century",
+    "credit_y": 1300
+   },
+   {
+    "at": "L5:giant-0.2",
+    "until": "L6-0.05",
+    "file": "fD_krak",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "credit": "Krak des Chevaliers, Syria",
+    "credit_y": 1300
+   },
+   {
+    "at": "L9:you-0.1",
+    "until": "L10-0.05",
+    "file": "em_acre",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.07
+    ],
+    "credit": "Crusader halls, Acre. Photo: Ariel Manor, PikiWiki",
+    "credit_y": 1300
+   },
+   {
+    "at": "L11",
+    "until": "END",
+    "file": "em_crown",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "credit": "Illustration: gold crown, crown of thorns",
+    "credit_y": 1300
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "fly": "L1-0.3",
+    "title": "JULY 1099",
+    "he": "יולי 1099",
+    "cam": [
+     27.0,
+     39.0,
+     26
+    ],
+    "via": [
+     [
+      16.4,
+      48.2
+     ],
+     [
+      23.3,
+      42.7
+     ],
+     [
+      28.98,
+      41.0
+     ],
+     [
+      32.5,
+      37.9
+     ],
+     [
+      36.2,
+      36.2
+     ],
+     [
+      35.5,
+      33.9
+     ]
+    ],
+    "from": [
+     5.6,
+     50.3
+    ],
+    "labels": false,
+    "place": "JERUSALEM",
+    "until": "L2-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L2",
+    "fly": "L2-0.3",
+    "title": "THE MASSACRE",
+    "title_size": 100,
+    "he": "הטבח",
+    "cam": [
+     35.2,
+     31.8,
+     170
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "until": "L3:And-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L3:And",
+    "title": "GODFREY",
+    "he": "גוטפריד",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L4-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L4",
+    "fly": "L4-0.2",
+    "title": "BALDWIN, KING",
+    "title_size": 100,
+    "he": "המלך בלדווין",
+    "cam": [
+     35.2,
+     31.8,
+     150
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "until": "L5-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L5",
+    "fly": "L5-0.2",
+    "title": "A TINY KINGDOM",
+    "title_size": 92,
+    "he": "ממלכה קטנה",
+    "cam": [
+     35.0,
+     32.2,
+     88
+    ],
+    "nopath": true,
+    "labels": false,
+    "until": "L5:giant-0.3",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L6",
+    "fly": "L6-0.2",
+    "title": "1,200 JEWS",
+    "he": "1,200 יהודים",
+    "cam": [
+     35.0,
+     32.2,
+     110
+    ],
+    "nopath": true,
+    "labels": false,
+    "ref": "Benjamin of Tudela, about 1170",
+    "until": "L7-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L7:Saladin",
+    "fly": "L7-0.2",
+    "lon": 35.46,
+    "lat": 32.8,
+    "title": "HATTIN",
+    "he": "קרני חיטין",
+    "cam": [
+     35.3,
+     32.7,
+     190
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "TIBERIAS",
+    "until": "L8-0.1"
+   },
+   {
+    "at": "L8",
+    "fly": "L8-0.2",
+    "title": "SALADIN",
+    "he": "צלאח א-דין",
+    "cam": [
+     35.2,
+     32.0,
+     130
+    ],
+    "via": [
+     [
+      35.45,
+      32.3
+     ]
+    ],
+    "from": [
+     35.46,
+     32.8
+    ],
+    "place": "JERUSALEM",
+    "until": "L9-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9",
+    "fly": "L9-0.3",
+    "lon": 35.07,
+    "lat": 32.93,
+    "title": "THE COAST",
+    "he": "החוף",
+    "cam": [
+     35.0,
+     32.6,
+     110
+    ],
+    "nopath": true,
+    "place": "ACRE",
+    "until": "L9:you-0.2"
+   },
+   {
+    "at": "L9:you",
+    "title": "THE HALLS",
+    "he": "האולמות",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L10-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L10",
+    "fly": "L10-0.3",
+    "lon": 35.07,
+    "lat": 32.93,
+    "title": "ACRE FALLS",
+    "he": "עכו נופלת",
+    "cam": [
+     35.0,
+     32.6,
+     130
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "ACRE",
+    "until": "L10:Who-0.1"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 1099
+   },
+   {
+    "at": "L4",
+    "year": 1100
+   },
+   {
+    "at": "L6",
+    "year": 1170
+   },
+   {
+    "at": "L7",
+    "year": 1187
+   },
+   {
+    "at": "L9",
+    "year": 1191
+   },
+   {
+    "at": "L10",
+    "year": 1291
+   },
+   {
+    "at": "L11",
+    "year": 1099
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "William of Tyre",
+   "year": "12th century"
+  },
+  {
+   "label": "Benjamin of Tudela",
+   "year": "about 1170"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}

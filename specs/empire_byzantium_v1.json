@@ -1,0 +1,613 @@
+{
+ "id": "empire_byzantium_v1",
+ "account": "noamroz__",
+ "template": "empire",
+ "hook": "Israel's oldest map|*is a floor*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.06,
+  "gap": 0.12,
+  "maxpause": 0.28,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "subs_replace": {
+  "More than two million": "More than 2 million",
+  "almost fifteen hundred years": "almost 1,500 years",
+  "the war of nineteen": "the war of",
+  "sixty seven": "1967",
+  "In six thirty eight": "In 638"
+ },
+ "lines": [
+  {
+   "say": "Israel's oldest map is a floor.",
+   "gap": 0.18
+  },
+  {
+   "say": "It's in a church in Madaba, Jordan, and it's made of tiny colored stones. More than two million of them.",
+   "sub_he": "היא בכנסייה במידבא שבירדן,|עשויה מאבנים צבעוניות קטנטנות.|יותר משני מיליון."
+  },
+  {
+   "say": "It's almost fifteen hundred years old. So who made it?",
+   "sub_he": "היא בת כמעט 1,500 שנה.|אז מי עשה אותה?"
+  },
+  {
+   "say": "The Byzantines. That's the eastern half of Rome, the half that didn't fall.",
+   "sub_he": "הביזנטים.|החצי המזרחי של רומא,|החצי שלא נפל."
+  },
+  {
+   "say": "But this Rome is Christian. It fills the land with churches.",
+   "sub_he": "אבל רומא הזאת נוצרית.|היא ממלאת את הארץ בכנסיות."
+  },
+  {
+   "say": "The biggest city on the map? Jerusalem. But there's a catch.",
+   "sub_he": "העיר הכי גדולה במפה? ירושלים.|אבל יש בעיה."
+  },
+  {
+   "say": "Jews are banned from living there. In the fourth century, they're let in one day a year, to cry over their Temple.",
+   "sub_he": "ליהודים אסור לגור בה.|במאה הרביעית נותנים להם להיכנס|יום אחד בשנה, לבכות על המקדש."
+  },
+  {
+   "say": "So Jewish life moves north, to the Galilee.",
+   "sub_he": "אז החיים היהודיים|עוברים צפונה, לגליל."
+  },
+  {
+   "say": "That's where they write the Jerusalem Talmud, and cover their own synagogue floors with mosaics.",
+   "sub_he": "שם כותבים את התלמוד הירושלמי,|ומרצפים בתי כנסת בפסיפסים."
+  },
+  {
+   "say": "Then, after the war of nineteen sixty seven, archaeologists dig in Jerusalem, and find the main street, right where the floor said it would be.",
+   "sub_he": "אחרי מלחמת ששת הימים|ארכאולוגים מוצאים את הרחוב הראשי,|בדיוק איפה שהרצפה אמרה."
+  },
+  {
+   "say": "In six thirty eight, the Byzantines lose Jerusalem for good. Who took it? Comment CALIPH.",
+   "screen": "Who took Jerusalem? Comment *CALIPH*",
+   "screen_he": "מי לקח את ירושלים? כתבו CALIPH"
+  },
+  {
+   "say": "You can still walk down that street today. And if you ever get lost there, remember,",
+   "sub_he": "אפשר ללכת ברחוב הזה גם היום.|ואם תלכו שם לאיבוד, תזכרו"
+  }
+ ],
+ "data": {
+  "cam0": [
+   35.0,
+   32.6,
+   60
+  ],
+  "hook_y": 420,
+  "tail": 0.55,
+  "coins": [],
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 30,
+    "prio": 0
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   }
+  ],
+  "territory": {
+   "name": "byzantium",
+   "color": "#8E44C8",
+   "from": [
+    28.98,
+    41.01
+   ],
+   "keys": [
+    [
+     "L3-0.2",
+     0.0
+    ],
+    [
+     "L3e",
+     1.0
+    ],
+    [
+     "L9-0.3",
+     1.0
+    ],
+    [
+     "L9+0.8",
+     0.0
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "at": 0,
+    "until": "L3-0.05",
+    "file": "em_madaba",
+    "fit": "cover",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.04
+    ],
+    "focus_to": [
+     0.72,
+     0.5
+    ],
+    "credit": "Madaba map, 6th century. Photo: Carole Raddato",
+    "credit_y": 1300
+   },
+   {
+    "at": "L4:churches-0.3",
+    "until": "L5-0.05",
+    "file": "wfs_sepulchre",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "credit": "Holy Sepulchre. Photo: Berthold Werner",
+    "credit_y": 1300
+   },
+   {
+    "at": "L5",
+    "until": "L6-0.05",
+    "file": "em_madaba",
+    "fit": "cover",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus_to": [
+     0.42,
+     0.5
+    ],
+    "credit": "Jerusalem on the Madaba map",
+    "credit_y": 1300
+   },
+   {
+    "at": "L8:cover-0.2",
+    "until": "L9-0.05",
+    "file": "em_alpha",
+    "fit": "cover",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.05
+    ],
+    "focus_to": [
+     0.62,
+     0.5
+    ],
+    "credit": "Beth Alpha, 6th century. Photo: Betty Nudler",
+    "credit_y": 1300
+   },
+   {
+    "at": "L9:find",
+    "until": "L10-0.05",
+    "file": "em_cardo",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1,
+     1.08
+    ],
+    "credit": "The Cardo, Jerusalem. Photo: Zairon",
+    "credit_y": 1300
+   },
+   {
+    "at": "L11",
+    "until": "L11:And-0.1",
+    "file": "em_cardo",
+    "fit": "cover",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "credit": "The Cardo, Jerusalem",
+    "credit_y": 1300
+   },
+   {
+    "at": "L11:And",
+    "until": "END",
+    "file": "em_madaba",
+    "fit": "cover",
+    "focus": [
+     0.36,
+     0.5
+    ],
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "focus_to": [
+     0.3,
+     0.5
+    ],
+    "credit": "Madaba map, 6th century",
+    "credit_y": 1300
+   }
+  ],
+  "stops": [
+   {
+    "at": "L1",
+    "title": "THE FLOOR",
+    "he": "הרצפה",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L2-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L2",
+    "title": "1,500 YEARS OLD",
+    "he": "בת 1,500 שנה",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L3-0.1",
+    "lon": 35.2354,
+    "lat": 31.778,
+    "title_size": 96
+   },
+   {
+    "at": "L3",
+    "fly": "L3-0.4",
+    "lon": 28.98,
+    "lat": 41.01,
+    "title": "BYZANTIUM",
+    "he": "האימפריה הביזנטית",
+    "cam": [
+     29.5,
+     37.4,
+     34
+    ],
+    "nopath": true,
+    "place": "CONSTANTINOPLE",
+    "until": "L4-0.1"
+   },
+   {
+    "at": "L4",
+    "fly": "L4-0.3",
+    "title": "CHRISTIAN ROME",
+    "title_size": 96,
+    "he": "רומא הנוצרית",
+    "cam": [
+     35.0,
+     32.2,
+     95
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "until": "L4:churches-0.4",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L5",
+    "title": "JERUSALEM",
+    "he": "ירושלים",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L6-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L6",
+    "fly": "L6-0.3",
+    "title": "ONE DAY A YEAR",
+    "title_size": 96,
+    "he": "יום אחד בשנה",
+    "cam": [
+     35.2,
+     31.8,
+     170
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "ref": "Jerome, 4th century",
+    "until": "L7-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L7",
+    "fly": "L7-0.2",
+    "lon": 35.46,
+    "lat": 32.8,
+    "title": "THE GALILEE",
+    "he": "הגליל",
+    "cam": [
+     35.2,
+     32.4,
+     140
+    ],
+    "via": [
+     [
+      35.4,
+      32.2
+     ]
+    ],
+    "from": [
+     35.2354,
+     31.778
+    ],
+    "place": "TIBERIAS",
+    "until": "L8:cover-0.3"
+   },
+   {
+    "at": "L8:cover",
+    "title": "THEIR FLOORS",
+    "he": "הרצפות שלהם",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L9-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9",
+    "fly": "L9-0.3",
+    "title": "THE DIG",
+    "he": "החפירה",
+    "cam": [
+     35.2,
+     31.75,
+     190
+    ],
+    "nopath": true,
+    "labels": false,
+    "place": "JERUSALEM",
+    "until": "L9:find-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L9:find",
+    "title": "THE STREET",
+    "he": "הרחוב",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L10-0.1",
+    "lon": 35.2354,
+    "lat": 31.778
+   },
+   {
+    "at": "L11",
+    "title": "STILL THERE",
+    "he": "עדיין שם",
+    "cam": null,
+    "labels": false,
+    "nopath": true,
+    "until": "L11:And-0.2",
+    "lon": 35.2354,
+    "lat": 31.778
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 560
+   },
+   {
+    "at": "L3",
+    "year": 395
+   },
+   {
+    "at": "L5",
+    "year": 560
+   },
+   {
+    "at": "L6",
+    "year": 390
+   },
+   {
+    "at": "L7",
+    "year": 400
+   },
+   {
+    "at": "L9",
+    "year": 1970
+   },
+   {
+    "at": "L10",
+    "year": 638
+   },
+   {
+    "at": "L11",
+    "year": 2026
+   }
+  ]
+ },
+ "sources": [
+  {
+   "label": "Madaba map",
+   "year": "6th century"
+  },
+  {
+   "label": "Jerome, on Zephaniah 1:15",
+   "year": "4th century"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "t": 0.6
+ }
+}
