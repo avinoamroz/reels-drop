@@ -1,0 +1,486 @@
+{
+ "id": "origins_ethiopia",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*1,088* people.|One *plane*.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/origins_ethiopia_vo.wav",
+  "tempo": 1.1,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "One thousand and eighty eight": "1,088",
+  "nineteen seventy five": "1975",
+  "four thousand": "4,000",
+  "nineteen eighty four": "1984",
+  "nineteen ninety one": "1991",
+  "thirty five": "35",
+  "Thirty six": "36",
+  "Fourteen thousand": "14,325",
+  "three hundred and twenty five people": "14,325 people",
+  "nineteen ninety six": "1996",
+  "more than a hundred and": "more than 170,000",
+  "seventy thousand Israelis": "Israelis",
+  "Comment Morocco": "Comment MOROCCO"
+ },
+ "sources": [
+  {
+   "label": "Guinness World Records; Israel CBS; ynet",
+   "year": 2024
+  }
+ ],
+ "lines": [
+  {
+   "say": "One thousand and eighty eight people. One plane.",
+   "gap": 0.15
+  },
+  {
+   "say": "Ethiopia. For centuries, Jews here dream of Jerusalem.",
+   "sub_he": "אתיופיה.|מאות שנים יהודים כאן חולמים על ירושלים."
+  },
+  {
+   "say": "In nineteen seventy five, Israel says yes. You're Jews. You can come home.",
+   "sub_he": "ב-1975 ישראל אומרת כן.|אתם יהודים. אתם יכולים לבוא הביתה."
+  },
+  {
+   "say": "But Ethiopia won't let them go. So thousands start walking, to Sudan.",
+   "sub_he": "אבל אתיופיה לא נותנת להם לצאת.|אז אלפים מתחילים ללכת, לסודן."
+  },
+  {
+   "say": "Weeks on foot. About four thousand people die on the way, and in the camps.",
+   "sub_he": "שבועות ברגל.|כ-4,000 איש מתים בדרך ובמחנות."
+  },
+  {
+   "say": "November, nineteen eighty four. Secret flights begin. Then the news gets out, and Sudan stops them.",
+   "sub_he": "נובמבר 1984.|טיסות סודיות מתחילות.|ואז הסיפור נחשף, וסודן עוצרת אותן."
+  },
+  {
+   "say": "May, nineteen ninety one. Rebels close in on the capital. Now, or never.",
+   "sub_he": "מאי 1991.|המורדים מתקרבים לבירה.|עכשיו או לעולם לא."
+  },
+  {
+   "say": "Israel sends thirty five planes, and pulls out the seats.",
+   "sub_he": "ישראל שולחת 35 מטוסים,|ומפרקת את המושבים."
+  },
+  {
+   "say": "Thirty six hours. Fourteen thousand, three hundred and twenty five people.",
+   "sub_he": "36 שעות.|14,325 איש."
+  },
+  {
+   "say": "One jumbo jet sets a world record that still stands. Two babies are born in the air.",
+   "sub_he": "מטוס אחד קובע שיא עולם|שלא נשבר עד היום.|שני תינוקות נולדים באוויר."
+  },
+  {
+   "say": "But the landing was hard. In nineteen ninety six, they find out their blood donations were secretly thrown away. They fill the streets.",
+   "sub_he": "אבל הנחיתה הייתה קשה.|ב-1996 הם מגלים|שתרומות הדם שלהם נזרקו בסתר.|הם יוצאים לרחובות."
+  },
+  {
+   "say": "Today, more than a hundred and seventy thousand Israelis have roots in Ethiopia.",
+   "sub_he": "היום, ליותר מ-170,000 ישראלים|יש שורשים באתיופיה."
+  },
+  {
+   "say": "Next stop, Casablanca. Comment Morocco, and I'll send it to you.",
+   "screen": "Next stop: Casablanca.|Comment *MOROCCO*",
+   "screen_he": "התחנה הבאה: קזבלנקה. כתבו MOROCCO",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   37.0,
+   21.0,
+   38
+  ],
+  "hook_y": 800,
+  "highlight": [
+   {
+    "at": -2,
+    "until": "L12",
+    "code": "ETH"
+   },
+   {
+    "at": "L12:casablanca",
+    "until": "END-0.4",
+    "code": "MAR"
+   }
+  ],
+  "extra_labels": [
+   {
+    "text": "ETHIOPIA",
+    "lon": 39.6,
+    "lat": 8.2,
+    "kmin": 20,
+    "prio": 1
+   },
+   {
+    "text": "SUDAN",
+    "lon": 31.0,
+    "lat": 15.6,
+    "kmin": 20,
+    "prio": 2
+   },
+   {
+    "text": "RED SEA",
+    "lon": 38.6,
+    "lat": 20.2,
+    "kmin": 25,
+    "prio": 3
+   }
+  ],
+  "years": [
+   {
+    "at": "L2",
+    "year": 1975,
+    "label": "1975"
+   },
+   {
+    "at": "L5",
+    "year": 1984,
+    "label": "1984"
+   },
+   {
+    "at": "L6",
+    "year": 1991,
+    "label": "1991"
+   },
+   {
+    "at": "L10:in",
+    "year": 1996,
+    "label": "1996"
+   },
+   {
+    "at": "L11",
+    "year": 2024,
+    "label": "2024"
+   }
+  ],
+  "years_until": "L12",
+  "stops": [
+   {
+    "at": "L1",
+    "cam": [
+     38.5,
+     13.2,
+     62
+    ],
+    "lon": 37.47,
+    "lat": 12.6,
+    "nopath": true,
+    "fly": "L0e-0.2",
+    "place": "GONDAR",
+    "title": "ETHIOPIA",
+    "title_size": 140,
+    "he": "אתיופיה"
+   },
+   {
+    "at": "L2:yes",
+    "lon": 37.47,
+    "lat": 12.6,
+    "nopath": true,
+    "labels": false,
+    "title": "1975: COME HOME",
+    "he": "חוק השבות",
+    "ref": "Law of Return"
+   },
+   {
+    "at": "L3:sudan",
+    "fly": "L3",
+    "lon": 35.38,
+    "lat": 14.03,
+    "from": [
+     37.47,
+     12.6
+    ],
+    "via": [
+     [
+      36.6,
+      13.4
+     ]
+    ],
+    "cam": [
+     36.6,
+     15.0,
+     120
+    ],
+    "place": "GEDAREF, SUDAN",
+    "title": "ON FOOT",
+    "title_size": 150,
+    "he": "ברגל לסודן"
+   },
+   {
+    "at": "L4:about",
+    "lon": 35.38,
+    "lat": 14.03,
+    "nopath": true,
+    "title": "4,000 DIED",
+    "he": "מתו בדרך ובמחנות",
+    "ref": "Memorial on Mount Herzl"
+   },
+   {
+    "at": "L5:secret",
+    "fly": "L5",
+    "lon": 34.89,
+    "lat": 32.0,
+    "from": [
+     32.55,
+     15.6
+    ],
+    "via": [
+     [
+      28.0,
+      24.0
+     ],
+     [
+      29.0,
+      30.5
+     ]
+    ],
+    "cam": [
+     35.0,
+     26.6,
+     34
+    ],
+    "place": "LOD AIRPORT",
+    "title": "OPERATION MOSES",
+    "he": "מבצע משה",
+    "ref": "1984 to 1985"
+   },
+   {
+    "at": "L6:rebels",
+    "cam": [
+     39.5,
+     11.6,
+     72
+    ],
+    "lon": 38.75,
+    "lat": 9.02,
+    "nopath": true,
+    "fly": "L6",
+    "place": "ADDIS ABABA",
+    "title": "NOW OR NEVER",
+    "he": "עכשיו או לעולם לא"
+   },
+   {
+    "at": "L7:planes",
+    "fly": "L7",
+    "lon": 38.75,
+    "lat": 9.02,
+    "from": [
+     34.89,
+     32.0
+    ],
+    "via": [
+     [
+      35.6,
+      28.0
+     ],
+     [
+      38.0,
+      20.0
+     ],
+     [
+      41.8,
+      13.5
+     ]
+    ],
+    "cam": [
+     38.5,
+     23.6,
+     30
+    ],
+    "place": "ADDIS ABABA",
+    "icon": "✈️",
+    "icon_dx": -120,
+    "icon_dy": 0,
+    "title": "35 PLANES",
+    "title_size": 140,
+    "he": "מבצע שלמה"
+   },
+   {
+    "at": "L8",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "36 HOURS",
+    "title_size": 150,
+    "he": "36 שעות",
+    "cap": "14,325 people",
+    "ref": "Operation Solomon, May 1991"
+   },
+   {
+    "at": "L9:one",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "WORLD RECORD",
+    "he": "שיא עולם",
+    "cap": "1,088 people on one 747",
+    "ref": "Guinness World Records"
+   },
+   {
+    "at": "L10:nineteen",
+    "cam": [
+     35.2,
+     33.0,
+     110
+    ],
+    "lon": 35.21,
+    "lat": 31.78,
+    "nopath": true,
+    "fly": "L10",
+    "place": "JERUSALEM",
+    "labels": false,
+    "title": "JANUARY 1996",
+    "he": "פרשת הדם"
+   },
+   {
+    "at": "L11:hundred",
+    "cam": [
+     35.1,
+     32.9,
+     88
+    ],
+    "lon": 35.21,
+    "lat": 31.78,
+    "nopath": true,
+    "fly": "L11",
+    "labels": false,
+    "title": "170,000+",
+    "title_size": 124,
+    "he": "ישראלים יוצאי אתיופיה",
+    "ref": "Israel CBS, 2024"
+   }
+  ],
+  "cards": [],
+  "photos": [
+   {
+    "file": "photos/sol_idf1.jpg",
+    "at": -1,
+    "until": "L0e-0.1",
+    "credit": "On board, May 1991: M. Zarfati",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.1
+    ],
+    "dim": 0.85
+   },
+   {
+    "file": "photos/dna_vsyn.jpg",
+    "at": "L1:for",
+    "until": "L2",
+    "credit": "Synagogue, Wolleka: S. Effron",
+    "kb": [
+     0.5,
+     0.5,
+     1,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/bh_solomon2.jpg",
+    "at": "L8:fourteen",
+    "until": "L9",
+    "credit": "Tsvika Israeli, GPO, 24 May 1991",
+    "kb": [
+     0.5,
+     0.5,
+     1,
+     0.5,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/sol_idf1.jpg",
+    "at": "L9:one",
+    "until": "L9e+0.1",
+    "credit": "On board, May 1991: M. Zarfati",
+    "kb": [
+     0.7,
+     0.5,
+     1.0,
+     0.4,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/bh_solomon1.jpg",
+    "at": "L11",
+    "until": "L11e+0.1",
+    "credit": "Tsvika Israeli, GPO, 24 May 1991",
+    "kb": [
+     0.5,
+     0.55,
+     1,
+     0.5,
+     0.45,
+     1.12
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12",
+    "cam": [
+     10.0,
+     30.0,
+     24
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L12:send",
+    "cam": [
+     37.0,
+     21.0,
+     38
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ]
+ },
+ "caption_en": "1,088 people. One plane. A world record nobody has broken.\n\nWhere Israelis came from: Ethiopia.\n\n1. For centuries, Jews in Ethiopia dream of Jerusalem. In 1975 Israel recognizes their right to come under the Law of Return.\n2. Ethiopia won't let them go, so thousands walk to Sudan. About 4,000 people die on the way and in the camps.\n\nBtw, I'm telling the story of where Israelis came from, one country at a time. Follow @noamroz__ so you don't miss yours 🤍\n\n3. November 1984 to January 1985, Operation Moses: secret flights from Sudan, until the news gets out.\n4. May 1991, Operation Solomon: 35 planes, 36 hours, 14,325 people. One 747 carries 1,088, including two babies born on board.\n5. The landing was hard. In January 1996 they find out that their blood donations were secretly thrown away, and thousands protest in Jerusalem.\n\nToday more than 170,000 Israelis have roots in Ethiopia.\n\nComment MOROCCO for the story of Morocco's Jews\nAnd where did your family come from?\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "1,088 איש. מטוס אחד. שיא עולם שלא נשבר.\nמאיפה הגיעו הישראלים: אתיופיה. מהחלום על ירושלים, דרך המסע ברגל לסודן שבו מתו כ-4,000 איש, ועד מבצע משה ומבצע שלמה: 14,325 איש ב-36 שעות. הנחיתה הייתה קשה, ופרשת הדם הוציאה אלפים לרחובות.\nכתבו MOROCCO ואשלח לכם את הסיפור של יהודי מרוקו. ומאיפה המשפחה שלכם?",
+ "caption_sources": "Sources: Guinness World Records; Israel CBS, 2024; Wikipedia (Operation Moses, Operation Solomon); ynet.\nPhotos: M. Zarfati (CC BY-SA 3.0), S. Effron (CC BY-SA 2.0), Tsvika Israeli, GPO, via Wikimedia Commons. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Ethiopia",
+  "#JewishHistory"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bh_solomon1.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "1,088 on one plane?",
+  "line2": "ETHIOPIA'S JEWS",
+  "sub": "36 HOURS. 35 PLANES.",
+  "credit": "Tsvika Israeli, GPO, 24 May 1991"
+ }
+}

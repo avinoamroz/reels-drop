@@ -1,0 +1,518 @@
+{
+ "id": "origins_iran",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*Muslims* by day.|*Jews* at home.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/origins_iran_vo.wav",
+  "tempo": 1.1,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "eighteen thirty nine": "1839",
+  "thirty six": "36",
+  "three hundred": "300",
+  "Twenty five hundred": "2,500",
+  "nineteen forty eight": "1948",
+  "a hundred thousand": "100,000",
+  "Nineteen seventy nine": "1979",
+  "ten thousand": "10,000",
+  "Comment Soviet": "Comment SOVIET"
+ },
+ "sources": [
+  {
+   "label": "Jewish Virtual Library; Wikipedia, Mashhadi Jews",
+   "year": 2026
+  }
+ ],
+ "lines": [
+  {
+   "say": "Muslims by day. Jews at home.",
+   "gap": 0.15
+  },
+  {
+   "say": "Iran. The city of Mashhad, eighteen thirty nine. A mob kills about thirty six Jews. The rest must convert, or die.",
+   "sub_he": "איראן. העיר משהד, 1839.|אספסוף רוצח כ-36 יהודים.|השאר חייבים להתאסלם, או למות."
+  },
+  {
+   "say": "About three hundred families pretend. For generations, they live two lives.",
+   "sub_he": "כ-300 משפחות מעמידות פנים.|דורות שלמים הן חיות חיים כפולים."
+  },
+  {
+   "say": "But the story starts much earlier. Twenty five hundred years ago, a Persian king, Cyrus, lets the Jews go home to Jerusalem. Many stay in Persia.",
+   "sub_he": "אבל הסיפור מתחיל הרבה קודם.|לפני 2,500 שנה מלך פרס, כורש,|נותן ליהודים לחזור לירושלים.|רבים נשארים בפרס."
+  },
+  {
+   "say": "By nineteen forty eight, about a hundred thousand Jews live in Iran. Tens of thousands leave for Israel.",
+   "sub_he": "ב-1948 חיים באיראן כ-100,000 יהודים.|עשרות אלפים עולים לישראל."
+  },
+  {
+   "say": "The rest stay. So why did they run?",
+   "sub_he": "השאר נשארים.|אז למה הם ברחו?"
+  },
+  {
+   "say": "Nineteen seventy nine. The Islamic Revolution.",
+   "sub_he": "1979.|המהפכה האסלאמית."
+  },
+  {
+   "say": "In May, a firing squad shoots Habib Elghanian, the head of the Jewish community. The charge? Spying for Israel.",
+   "sub_he": "במאי כיתת יורים מוציאה להורג|את חביב אלקניאן, ראש הקהילה היהודית.|האשמה? ריגול למען ישראל."
+  },
+  {
+   "say": "Tens of thousands of Jews run. No passport? Smugglers take them on foot, to Pakistan or Turkey.",
+   "sub_he": "עשרות אלפי יהודים בורחים.|אין דרכון? מבריחים לוקחים אותם ברגל,|לפקיסטן או לטורקיה."
+  },
+  {
+   "say": "Some never left. Fewer than ten thousand Jews still live in Iran.",
+   "sub_he": "חלק לא עזבו.|פחות מ-10,000 יהודים עדיין חיים באיראן."
+  },
+  {
+   "say": "And one boy from Tehran? He grew up to command Israel's army. Shaul Mofaz.",
+   "sub_he": "וילד אחד מטהרן?|הוא גדל להיות הרמטכ\"ל של ישראל.|שאול מופז."
+  },
+  {
+   "say": "Next stop, Moscow. Comment Soviet, and I'll send it to you.",
+   "screen": "Next stop: Moscow.|Comment *SOVIET*",
+   "screen_he": "התחנה הבאה: מוסקבה. כתבו SOVIET",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   45.0,
+   33.0,
+   42
+  ],
+  "hook_y": 800,
+  "highlight": [
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "IRN"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "RUS"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "UKR"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "BLR"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "MDA"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "EST"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "LVA"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "LTU"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "GEO"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "ARM"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "AZE"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "KAZ"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "UZB"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "TKM"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "KGZ"
+   },
+   {
+    "at": "L11:moscow",
+    "until": "END-0.4",
+    "code": "TJK"
+   }
+  ],
+  "extra_labels": [
+   {
+    "text": "IRAN",
+    "lon": 54.0,
+    "lat": 31.6,
+    "kmin": 20,
+    "prio": 1
+   },
+   {
+    "text": "PAKISTAN",
+    "lon": 65.0,
+    "lat": 28.6,
+    "kmin": 20,
+    "prio": 5
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 1839,
+    "label": "1839"
+   },
+   {
+    "at": "L3:twenty",
+    "year": -539,
+    "label": "539 BCE"
+   },
+   {
+    "at": "L4",
+    "year": 1948,
+    "label": "1948"
+   },
+   {
+    "at": "L6",
+    "year": 1979,
+    "label": "1979"
+   },
+   {
+    "at": "L9",
+    "year": 2026,
+    "label": "2026"
+   }
+  ],
+  "years_until": "L11",
+  "stops": [
+   {
+    "at": "L1",
+    "cam": [
+     56.0,
+     36.4,
+     56
+    ],
+    "lon": 59.6,
+    "lat": 36.3,
+    "nopath": true,
+    "fly": "L0e-0.2",
+    "place": "MASHHAD",
+    "title": "MASHHAD, 1839",
+    "he": "משהד"
+   },
+   {
+    "at": "L2:about",
+    "lon": 59.6,
+    "lat": 36.3,
+    "nopath": true,
+    "labels": false,
+    "title": "TWO LIVES",
+    "title_size": 140,
+    "he": "חיים כפולים",
+    "cap": "About 300 families"
+   },
+   {
+    "at": "L3:jerusalem",
+    "fly": "L3",
+    "lon": 35.235,
+    "lat": 31.778,
+    "from": [
+     44.42,
+     32.54
+    ],
+    "via": [
+     [
+      41.0,
+      34.4
+     ],
+     [
+      38.4,
+      35.2
+     ],
+     [
+      36.3,
+      33.5
+     ]
+    ],
+    "cam": [
+     43.0,
+     34.6,
+     48
+    ],
+    "place": "JERUSALEM",
+    "title": "CYRUS SAYS: GO",
+    "he": "הכרזת כורש",
+    "ref": "Ezra 1",
+    "ref_he": "עזרא א"
+   },
+   {
+    "at": "L4:hundred",
+    "cam": [
+     53.0,
+     34.8,
+     50
+    ],
+    "lon": 51.39,
+    "lat": 35.69,
+    "nopath": true,
+    "fly": "L4",
+    "place": "TEHRAN",
+    "title": "100,000 JEWS",
+    "he": "100,000 יהודים",
+    "ref": "Jewish Virtual Library"
+   },
+   {
+    "at": "L5:so",
+    "lon": 51.39,
+    "lat": 35.69,
+    "nopath": true,
+    "labels": false,
+    "title": "WHY RUN?",
+    "title_size": 150,
+    "he": "אז למה ברחו?"
+   },
+   {
+    "at": "L6:islamic",
+    "lon": 51.39,
+    "lat": 35.69,
+    "nopath": true,
+    "labels": false,
+    "title": "1979",
+    "title_size": 150,
+    "he": "המהפכה האסלאמית"
+   },
+   {
+    "at": "L8:pakistan",
+    "fly": "L8",
+    "lon": 67.0,
+    "lat": 30.2,
+    "from": [
+     51.39,
+     35.69
+    ],
+    "via": [
+     [
+      57.1,
+      30.3
+     ],
+     [
+      61.0,
+      29.4
+     ]
+    ],
+    "cam": [
+     58.0,
+     33.2,
+     46
+    ],
+    "place": "PAKISTAN",
+    "skip_labels": [
+     "PAKISTAN"
+    ],
+    "title": "ON FOOT",
+    "title_size": 150,
+    "he": "ברגל, עם מבריחים"
+   },
+   {
+    "at": "L9:fewer",
+    "cam": [
+     53.0,
+     34.8,
+     50
+    ],
+    "lon": 51.39,
+    "lat": 35.69,
+    "nopath": true,
+    "fly": "L9",
+    "place": "IRAN TODAY",
+    "skip_labels": [
+     "IRAN"
+    ],
+    "title": "UNDER 10,000",
+    "he": "פחות מ-10,000",
+    "ref": "Jewish Virtual Library, 2026"
+   },
+   {
+    "at": "L10:grew",
+    "cam": [
+     35.0,
+     32.8,
+     88
+    ],
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "fly": "L10",
+    "labels": false,
+    "title": "SHAUL MOFAZ",
+    "he": "שאול מופז",
+    "cap": "Born in Tehran, 1948",
+    "ref": "Chief of staff, 1998 to 2002"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L7",
+    "until": "L7e",
+    "title": "HABIB ELGHANIAN",
+    "title_size": 88,
+    "he": "חביב אלקניאן",
+    "y": 600,
+    "lines": [
+     {
+      "text": "Head of Iran's Jews",
+      "he": "ראש קהילת יהודי איראן",
+      "delay": 1.2
+     },
+     {
+      "text": "*Executed*",
+      "size": 120,
+      "he": "הוצא להורג",
+      "delay": 3.2
+     }
+    ],
+    "src": "Tehran, 9 May 1979"
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/bh_esther.jpg",
+    "at": -1,
+    "until": "L0e-0.1",
+    "credit": "Tomb of Esther, Hamadan: yuen yan",
+    "kb": [
+     0.55,
+     0.5,
+     1.0,
+     0.58,
+     0.5,
+     1.1
+    ],
+    "dim": 0.75
+   },
+   {
+    "file": "photos/ur_cyrus.jpg",
+    "at": "L3:twenty",
+    "until": "L3:lets",
+    "credit": "Cyrus Cylinder: Mike Peel",
+    "kb": [
+     0.35,
+     0.5,
+     1.0,
+     0.6,
+     0.5,
+     1.05
+    ]
+   },
+   {
+    "file": "photos/bh_esther.jpg",
+    "at": "L3:many",
+    "until": "L3e+0.1",
+    "credit": "Tomb of Esther, Hamadan: yuen yan",
+    "kb": [
+     0.55,
+     0.5,
+     1,
+     0.6,
+     0.45,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/sw_tehran.jpg",
+    "at": "L9",
+    "until": "L9:fewer",
+    "credit": "Tehran: Salehi1990mohsen",
+    "kb": [
+     0.4,
+     0.5,
+     1.0,
+     0.42,
+     0.5,
+     1.12
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11",
+    "cam": [
+     40.0,
+     50.0,
+     30
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L11:send",
+    "cam": [
+     45.0,
+     33.0,
+     42
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L10",
+   "L10e"
+  ]
+ },
+ "caption_en": "Muslims by day. Jews at home.\n\nWhere Israelis came from: Iran.\n\n1. Mashhad, 1839: a mob kills about 36 Jews. The rest must convert. About 300 families live double lives for generations.\n2. The story starts about 2,500 years ago, when Cyrus, king of Persia, lets the Jews go home to Jerusalem. Many stay in Persia.\n\nBtw, I'm telling the story of where Israelis came from, one country at a time. Follow @noamroz__ so you don't miss yours 🤍\n\n3. 1948: about 100,000 Jews live in Iran. Tens of thousands leave for Israel.\n4. 1979: the Islamic Revolution. On 9 May, Habib Elghanian, the head of the Jewish community, is executed.\n5. Tens of thousands of Jews leave, some of them on foot with smugglers, to Pakistan or Turkey.\n6. Shaul Mofaz, born in Tehran in 1948, becomes chief of staff of Israel's army.\n\nJews still live in Iran today. Estimates run from about 8,600 to 20,000.\n\nComment SOVIET for the story of the Soviet Jews\nAnd where did your family come from?\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "מוסלמים ביום. יהודים בבית.\nמאיפה הגיעו הישראלים: איראן. מהצהרת כורש, דרך אנוסי משהד שחיו חיים כפולים, ועד המהפכה ב-1979, ההוצאה להורג של חביב אלקניאן והבריחה ברגל עם מבריחים. וילד אחד מטהרן גדל להיות הרמטכ\"ל, שאול מופז.\nכתבו SOVIET ואשלח לכם את הסיפור של יהודי ברית המועצות. ומאיפה המשפחה שלכם?",
+ "caption_sources": "Sources: Jewish Virtual Library; Wikipedia (Allahdad, Habib Elghanian, Shaul Mofaz); Ezra 1.\nPhotos: yuen yan (CC BY-SA 2.0), Mike Peel and Salehi1990mohsen (CC BY-SA 4.0), via Wikimedia Commons. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Iran",
+  "#JewishHistory"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bh_esther.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "Why did they hide?",
+  "line2": "IRAN'S JEWS",
+  "sub": "TWO LIVES, FOR GENERATIONS",
+  "credit": "Tomb of Esther, Hamadan. yuen yan, CC BY-SA 2.0"
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "id": "origins_soviet",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "Want to *leave?*|Lose your *job.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/origins_soviet_vo.wav",
+  "tempo": 1.1,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "nineteen seventy": "1970",
+  "Sixteen": "16",
+  "Nine years": "9 years",
+  "nineteen eighty six": "1986",
+  "Nineteen eighty nine": "1989",
+  "thirteen thousand": "13,000",
+  "Nineteen ninety": "1990",
+  "A hundred and eighty five thousand": "185,000",
+  "eight hundred thousand": "800,000",
+  "they bring fifty": "they bring 57,000",
+  "seven thousand engineers": "engineers",
+  "thirty thousand": "30,000",
+  "one in four": "1 in 4",
+  "five million": "5 million",
+  "Comment Ethiopia": "Comment ETHIOPIA"
+ },
+ "sources": [
+  {
+   "label": "M. Tolts, Harvard Davis Center; Wikipedia, Refusenik",
+   "year": 2020
+  }
+ ],
+ "lines": [
+  {
+   "say": "Want to leave? Lose your job.",
+   "gap": 0.15
+  },
+  {
+   "say": "The Soviet Union. Ask to move to Israel, and you can get fired. Then, you can go to prison, for not having a job.",
+   "sub_he": "ברית המועצות.|מי שמבקש לעלות לישראל, עלול להיות מפוטר.|ואז אפשר להיכנס לכלא,|כי אין לך עבודה."
+  },
+  {
+   "say": "They have a name. Refuseniks. People who asked to leave, and were refused.",
+   "sub_he": "יש להם שם. מסורבי עלייה.|אנשים שביקשו לצאת, וסורבו."
+  },
+  {
+   "say": "June, nineteen seventy. Sixteen people plan to seize a small plane, and fly out. They're arrested at the airport.",
+   "sub_he": "יוני 1970.|16 איש מתכננים להשתלט על מטוס קטן|ולברוח.|הם נעצרים בשדה התעופה."
+  },
+  {
+   "say": "Natan Sharansky? Nine years in prison.",
+   "sub_he": "נתן שרנסקי?|תשע שנים בכלא."
+  },
+  {
+   "say": "February, nineteen eighty six. He crosses a bridge in Berlin, and he's free.",
+   "sub_he": "פברואר 1986.|הוא חוצה גשר בברלין, והוא חופשי."
+  },
+  {
+   "say": "And then, the gates open.",
+   "sub_he": "ואז השערים נפתחים."
+  },
+  {
+   "say": "Nineteen eighty nine, thirteen thousand people come. Nineteen ninety? A hundred and eighty five thousand.",
+   "sub_he": "ב-1989 מגיעים 13,000 איש.|ב-1990? 185,000."
+  },
+  {
+   "say": "In ten years, more than eight hundred thousand. To a country of less than five million.",
+   "sub_he": "בעשר שנים, יותר מ-800,000.|למדינה של פחות מ-5 מיליון."
+  },
+  {
+   "say": "In four years they bring fifty seven thousand engineers. Israel had thirty thousand.",
+   "sub_he": "בארבע שנים מגיעים 57,000 מהנדסים.|בישראל היו 30,000."
+  },
+  {
+   "say": "But the landing was hard. One sports doctor worked in construction. Families lived in trailers. And one in four wasn't counted as Jewish, under religious law.",
+   "sub_he": "אבל הנחיתה הייתה קשה.|רופא ספורט אחד עבד בבניין.|משפחות גרו בקרוואנים.|ואחד מכל ארבעה|לא נחשב יהודי לפי ההלכה."
+  },
+  {
+   "say": "Today, you can hear Russian all over Israel.",
+   "sub_he": "היום שומעים רוסית|בכל רחבי ישראל."
+  },
+  {
+   "say": "Next stop, Ethiopia. Comment Ethiopia, and I'll send it to you.",
+   "screen": "Next stop: Ethiopia.|Comment *ETHIOPIA*",
+   "screen_he": "התחנה הבאה: אתיופיה. כתבו ETHIOPIA",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   37.0,
+   45.5,
+   30
+  ],
+  "hook_y": 800,
+  "highlight": [
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "RUS"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "UKR"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "BLR"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "MDA"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "EST"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "LVA"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "LTU"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "GEO"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "ARM"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "AZE"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "KAZ"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "UZB"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "TKM"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "KGZ"
+   },
+   {
+    "at": -2,
+    "until": "L10",
+    "code": "TJK"
+   },
+   {
+    "at": "L12:ethiopia",
+    "until": "END-0.4",
+    "code": "ETH"
+   }
+  ],
+  "years": [
+   {
+    "at": "L3",
+    "year": 1970,
+    "label": "1970"
+   },
+   {
+    "at": "L4",
+    "year": 1977,
+    "label": "1977"
+   },
+   {
+    "at": "L5",
+    "year": 1986,
+    "label": "1986"
+   },
+   {
+    "at": "L7",
+    "year": 1989,
+    "label": "1989"
+   },
+   {
+    "at": "L7:ninety+0.2",
+    "year": 1990,
+    "label": "1990"
+   },
+   {
+    "at": "L8",
+    "year": 1999,
+    "label": "1999"
+   },
+   {
+    "at": "L11",
+    "year": 2026,
+    "label": "2026"
+   }
+  ],
+  "years_until": "L12",
+  "stops": [
+   {
+    "at": "L1",
+    "cam": [
+     37.0,
+     56.6,
+     40
+    ],
+    "lon": 37.62,
+    "lat": 55.75,
+    "nopath": true,
+    "fly": "L0e-0.2",
+    "place": "MOSCOW",
+    "title": "THE SOVIET UNION",
+    "he": "ברית המועצות"
+   },
+   {
+    "at": "L2:refuseniks",
+    "lon": 37.62,
+    "lat": 55.75,
+    "nopath": true,
+    "labels": false,
+    "title": "REFUSENIKS",
+    "title_size": 130,
+    "he": "מסורבי עלייה"
+   },
+   {
+    "at": "L3:sixteen",
+    "cam": [
+     30.6,
+     60.8,
+     95
+    ],
+    "lon": 30.32,
+    "lat": 59.94,
+    "nopath": true,
+    "fly": "L3",
+    "place": "LENINGRAD",
+    "title": "16 PEOPLE, 1 PLANE",
+    "he": "מבצע חתונה",
+    "ref": "15 June 1970"
+   },
+   {
+    "at": "L4:nine",
+    "cam": [
+     37.0,
+     56.6,
+     60
+    ],
+    "lon": 37.62,
+    "lat": 55.75,
+    "nopath": true,
+    "fly": "L4",
+    "place": "MOSCOW",
+    "title": "9 YEARS",
+    "title_size": 150,
+    "he": "נתן שרנסקי",
+    "cap": "Arrested by the KGB, March 1977"
+   },
+   {
+    "at": "L5:bridge",
+    "cam": [
+     14.0,
+     53.4,
+     95
+    ],
+    "lon": 13.09,
+    "lat": 52.41,
+    "nopath": true,
+    "fly": "L5",
+    "place": "BERLIN",
+    "title": "FREE",
+    "title_size": 170,
+    "he": "חופשי",
+    "ref": "11 February 1986"
+   },
+   {
+    "at": "L6:gates",
+    "fly": "L6",
+    "lon": 34.89,
+    "lat": 32.0,
+    "from": [
+     37.62,
+     55.75
+    ],
+    "via": [
+     [
+      33.0,
+      46.0
+     ],
+     [
+      31.0,
+      38.0
+     ]
+    ],
+    "cam": [
+     35.5,
+     45.8,
+     32
+    ],
+    "place": "LOD AIRPORT",
+    "icon": "✈️",
+    "icon_dx": -120,
+    "icon_dy": 0,
+    "title": "THE GATES OPEN",
+    "he": "השערים נפתחים"
+   },
+   {
+    "at": "L7",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "13,000",
+    "title_size": 124,
+    "he": "עולים ב-1989"
+   },
+   {
+    "at": "L7:hundred",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "185,000",
+    "title_size": 124,
+    "he": "עולים ב-1990"
+   },
+   {
+    "at": "L8:eight",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "800,000+",
+    "title_size": 124,
+    "he": "עולים, 1990 עד 1999",
+    "ref": "M. Tolts, Harvard Davis Center"
+   },
+   {
+    "at": "L10:landing",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "A HARD LANDING",
+    "he": "נחיתה קשה"
+   },
+   {
+    "at": "L10:counted",
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "labels": false,
+    "title": "1 IN 4",
+    "title_size": 170,
+    "he": "לא נחשבו יהודים לפי ההלכה"
+   },
+   {
+    "at": "L11",
+    "cam": [
+     35.0,
+     32.9,
+     88
+    ],
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "fly": "L10e",
+    "labels": false,
+    "title": "PRIVET, ISRAEL",
+    "he": "פריווט, ישראל"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L9",
+    "until": "L9e",
+    "title": "ENGINEERS",
+    "he": "מהנדסים",
+    "y": 600,
+    "lines": [
+     {
+      "text": "Arrived: *57,000*",
+      "he": "הגיעו: 57,000",
+      "delay": 1.0
+     },
+     {
+      "text": "Israel had: *30,000*",
+      "he": "היו בישראל: 30,000",
+      "delay": 3.2
+     }
+    ],
+    "src": "1990 to 1993"
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/pb_soviet_b.jpg",
+    "at": -1,
+    "until": "L0e-0.1",
+    "credit": "Soviet immigrants, 1991: GPO",
+    "kb": [
+     0.72,
+     0.5,
+     1.0,
+     0.68,
+     0.5,
+     1.1
+    ],
+    "dim": 0.75
+   },
+   {
+    "file": "photos/sw_kremlin.jpg",
+    "at": "L1:then",
+    "until": "L1e+0.1",
+    "credit": "The Kremlin, Moscow: V. Argenberg",
+    "kb": [
+     0.3,
+     0.5,
+     1.0,
+     0.34,
+     0.5,
+     1.1
+    ]
+   },
+   {
+    "file": "photos/pb_soviet.jpg",
+    "at": "L8",
+    "until": "L8:eight",
+    "credit": "Tsvika Israeli, GPO, 1991",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/pb_soviet_b.jpg",
+    "at": "L10",
+    "until": "L10e+0.1",
+    "credit": "Tsvika Israeli, GPO, 1991",
+    "kb": [
+     0.68,
+     0.5,
+     1.0,
+     0.7,
+     0.45,
+     1.15
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12",
+    "cam": [
+     39.0,
+     18.0,
+     34
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L12:send",
+    "cam": [
+     37.0,
+     45.5,
+     30
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ]
+ },
+ "caption_en": "Want to leave? Lose your job. That was life for a refusenik.\n\nWhere Israelis came from: the Soviet Union.\n\n1. People who ask to move to Israel can lose their job. Then they can be charged with \"parasitism\", for not having one.\n2. June 1970: 16 people plan to seize a small plane near Leningrad and fly out. They are arrested at the airport.\n\nBtw, I'm telling the story of where Israelis came from, one country at a time. Follow @noamroz__ so you don't miss yours 🤍\n\n3. Natan Sharansky is arrested in 1977. He spends nine years in prison, and walks free over a bridge in Berlin on 11 February 1986.\n4. The gates open: about 13,000 people come to Israel in 1989, and 185,000 in 1990. More than 800,000 by the end of 1999.\n5. 1990 to 1993: 57,000 engineers arrive. Israel had 30,000 in 1989.\n6. The landing was hard. Families lived in trailers, many people worked far below their training, and about one in four wasn't counted as Jewish under religious law.\n\nToday you can hear Russian all over Israel.\n\nComment ETHIOPIA for the story of Ethiopia's Jews\nAnd where did your family come from?\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "רוצים לצאת? תאבדו את העבודה.\nמאיפה הגיעו הישראלים: ברית המועצות. ממסורבי העלייה ומבצע חתונה, דרך נתן שרנסקי שחצה את הגשר בברלין, ועד יותר מ-800,000 עולים בעשר שנים. הנחיתה הייתה קשה: קרוואנים, עבודות מזדמנות, ואחד מכל ארבעה לא נחשב יהודי לפי ההלכה.\nכתבו ETHIOPIA ואשלח לכם את הסיפור של יהודי אתיופיה. ומאיפה המשפחה שלכם?",
+ "caption_sources": "Sources: M. Tolts, Harvard Davis Center; Christian Science Monitor, 1991; Wikipedia (Refusenik, Natan Sharansky, 1990s post-Soviet aliyah).\nPhotos: Tsvika Israeli, GPO (CC BY-SA 3.0), via Wikimedia Commons. Vyacheslav Argenberg (CC BY 4.0). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Refusenik",
+  "#JewishHistory"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/pb_soviet_b.jpg",
+  "focus": [
+   0.7,
+   0.45
+  ],
+  "line1": "Why did they wait?",
+  "line2": "THE SOVIET JEWS",
+  "sub": "THEN 800,000 CAME",
+  "credit": "Tsvika Israeli, GPO, 1991, CC BY-SA 3.0"
+ }
+}

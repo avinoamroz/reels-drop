@@ -1,0 +1,424 @@
+{
+ "id": "origins_poland",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*1 in 10.*|Then, almost *nobody.*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/origins_poland_vo.wav",
+  "tempo": 1.1,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "One in ten": "1 in 10",
+  "nineteen thirty nine": "1939",
+  "Three point three million": "3.3 million",
+  "three million": "3 million",
+  "nineteen forty six": "1946",
+  "forty two": "42",
+  "sixty thousand": "60,000",
+  "nineteen forty eight": "1948",
+  "Nineteen sixty eight": "1968",
+  "thirteen thousand": "13,000",
+  "Comment Iran": "Comment IRAN"
+ },
+ "sources": [
+  {
+   "label": "Yad Vashem; USHMM; POLIN Museum",
+   "year": 2026
+  }
+ ],
+ "lines": [
+  {
+   "say": "One in ten. Then, almost nobody.",
+   "gap": 0.15
+  },
+  {
+   "say": "Poland, nineteen thirty nine. Three point three million Jews live here. One in ten people.",
+   "sub_he": "פולין, 1939.|3.3 מיליון יהודים חיים כאן.|אחד מכל עשרה אנשים."
+  },
+  {
+   "say": "A boy from the town of Plonsk will one day declare the State of Israel. David Ben-Gurion.",
+   "sub_he": "ילד מהעיירה פלונסק|יכריז יום אחד על הקמת מדינת ישראל.|דוד בן-גוריון."
+  },
+  {
+   "say": "But first, Nazi Germany invades. About three million Polish Jews are murdered.",
+   "sub_he": "אבל קודם, גרמניה הנאצית פולשת.|כשלושה מיליון יהודים מפולין נרצחים."
+  },
+  {
+   "say": "Some survivors go back home. Do they find a home?",
+   "sub_he": "חלק מהניצולים חוזרים הביתה.|האם נשאר להם בית?"
+  },
+  {
+   "say": "July, nineteen forty six. The town of Kielce. A mob murders forty two of them.",
+   "sub_he": "יולי 1946.|העיר קיילצה.|אספסוף רוצח 42 מהם."
+  },
+  {
+   "say": "The war was already over. And in the next three months, about sixty thousand Jews leave Poland.",
+   "sub_he": "המלחמה כבר נגמרה.|ובשלושת החודשים הבאים|כ-60,000 יהודים עוזבים את פולין."
+  },
+  {
+   "say": "Many try to reach the land of Israel. The British navy stops their ships.",
+   "sub_he": "רבים מנסים להגיע לארץ ישראל.|הצי הבריטי עוצר את האוניות."
+  },
+  {
+   "say": "May, nineteen forty eight. The boy from Plonsk reads the declaration, and the gates open.",
+   "sub_he": "מאי 1948.|הילד מפלונסק מקריא את ההכרזה,|והשערים נפתחים."
+  },
+  {
+   "say": "And the Jews who stayed in Poland? Nineteen sixty eight. The government turns on them. About thirteen thousand leave.",
+   "sub_he": "והיהודים שנשארו בפולין?|1968. השלטון פונה נגדם.|כ-13,000 עוזבים."
+  },
+  {
+   "say": "Their papers say, the owner of this document is not a citizen of Poland.",
+   "sub_he": "במסמך שלהם כתוב:|בעל התעודה אינו אזרח פולין."
+  },
+  {
+   "say": "So Israel wasn't their second home. It was the only one left.",
+   "sub_he": "אז ישראל לא הייתה הבית השני שלהם.|היא הייתה הבית היחיד שנשאר."
+  },
+  {
+   "say": "Next stop, Tehran. Comment Iran, and I'll send it to you.",
+   "screen": "Next stop: Tehran.|Comment *IRAN*",
+   "screen_he": "התחנה הבאה: טהרן. כתבו IRAN",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   26.0,
+   43.5,
+   34
+  ],
+  "hook_y": 800,
+  "highlight": [
+   {
+    "at": -2,
+    "until": "L11",
+    "code": "POL"
+   },
+   {
+    "at": "L12:tehran",
+    "until": "END-0.4",
+    "code": "IRN"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1",
+    "year": 1939,
+    "label": "1939"
+   },
+   {
+    "at": "L3:about",
+    "year": 1945,
+    "label": "1945"
+   },
+   {
+    "at": "L5",
+    "year": 1946,
+    "label": "1946"
+   },
+   {
+    "at": "L7",
+    "year": 1947,
+    "label": "1947"
+   },
+   {
+    "at": "L8",
+    "year": 1948,
+    "label": "1948"
+   },
+   {
+    "at": "L9:nineteen",
+    "year": 1968,
+    "label": "1968"
+   }
+  ],
+  "years_until": "L12",
+  "stops": [
+   {
+    "at": "L1",
+    "cam": [
+     20.5,
+     53.4,
+     76
+    ],
+    "lon": 21.01,
+    "lat": 52.23,
+    "nopath": true,
+    "fly": "L0e-0.2",
+    "place": "WARSAW",
+    "title": "1 IN 10",
+    "title_size": 170,
+    "he": "אחד מכל עשרה",
+    "cap": "3.3 million Jews",
+    "ref": "Yad Vashem"
+   },
+   {
+    "at": "L2:plonsk",
+    "cam": [
+     20.6,
+     53.4,
+     110
+    ],
+    "lon": 20.38,
+    "lat": 52.62,
+    "nopath": true,
+    "fly": "L2",
+    "place": "PLONSK",
+    "title": "A BOY FROM PLONSK",
+    "he": "ילד מפלונסק"
+   },
+   {
+    "at": "L4:back",
+    "lon": 20.38,
+    "lat": 52.62,
+    "nopath": true,
+    "labels": false,
+    "title": "GOING HOME",
+    "he": "חוזרים הביתה"
+   },
+   {
+    "at": "L5:kielce",
+    "cam": [
+     20.6,
+     52.0,
+     110
+    ],
+    "lon": 20.63,
+    "lat": 50.87,
+    "nopath": true,
+    "fly": "L5",
+    "place": "KIELCE",
+    "title": "42 MURDERED",
+    "he": "פוגרום קיילצה",
+    "ref": "USHMM, 4 July 1946"
+   },
+   {
+    "at": "L6:sixty",
+    "lon": 20.63,
+    "lat": 50.87,
+    "nopath": true,
+    "labels": false,
+    "title": "60,000 LEAVE",
+    "he": "עוזבים בשלושה חודשים",
+    "ref": "Yad Vashem"
+   },
+   {
+    "at": "L7:reach",
+    "fly": "L7",
+    "lon": 35.0,
+    "lat": 32.82,
+    "from": [
+     20.63,
+     50.87
+    ],
+    "via": [
+     [
+      13.5,
+      46.0
+     ],
+     [
+      9.8,
+      44.1
+     ],
+     [
+      14.5,
+      37.0
+     ],
+     [
+      25.0,
+      34.0
+     ]
+    ],
+    "cam": [
+     24.0,
+     43.0,
+     34
+    ],
+    "place": "HAIFA",
+    "title": "STOPPED AT SEA",
+    "he": "ההעפלה"
+   },
+   {
+    "at": "L8:boy",
+    "lon": 35.0,
+    "lat": 32.82,
+    "nopath": true,
+    "labels": false,
+    "title": "14 MAY 1948",
+    "he": "הכרזת העצמאות"
+   },
+   {
+    "at": "L9:nineteen",
+    "cam": [
+     20.5,
+     53.4,
+     76
+    ],
+    "lon": 21.01,
+    "lat": 52.23,
+    "nopath": true,
+    "fly": "L9",
+    "place": "WARSAW",
+    "title": "1968: OUT",
+    "title_size": 140,
+    "he": "מרץ 1968",
+    "ref": "POLIN Museum"
+   },
+   {
+    "at": "L11:only",
+    "cam": [
+     35.0,
+     32.8,
+     88
+    ],
+    "lon": 34.89,
+    "lat": 32.0,
+    "nopath": true,
+    "fly": "L11",
+    "labels": false,
+    "title": "THE ONLY HOME LEFT",
+    "he": "הבית היחיד שנשאר"
+   }
+  ],
+  "cards": [
+   {
+    "at": "L3:about",
+    "until": "L3e+0.1",
+    "title": "3,000,000",
+    "title_size": 130,
+    "he": "שלושה מיליון",
+    "y": 700,
+    "lines": [
+     {
+      "text": "Polish Jews *murdered*",
+      "he": "יהודי פולין שנרצחו",
+      "delay": 0.8
+     }
+    ],
+    "src": "1939 to 1945"
+   },
+   {
+    "at": "L10",
+    "until": "L10e",
+    "title": "TRAVEL DOCUMENT",
+    "title_size": 88,
+    "he": "תעודת מסע",
+    "y": 600,
+    "lines": [
+     {
+      "text": "The owner of this document",
+      "delay": 0.6
+     },
+     {
+      "text": "is *not a citizen*",
+      "he": "אינו אזרח",
+      "delay": 2.4
+     }
+    ],
+    "src": "Poland, 1968, translated"
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/bI_ej_warsaw34.jpg",
+    "at": -1,
+    "until": "L0e-0.1",
+    "credit": "Warsaw, 1934: W. van de Poll",
+    "kb": [
+     0.62,
+     0.55,
+     1.0,
+     0.62,
+     0.55,
+     1.12
+    ],
+    "dim": 0.8
+   },
+   {
+    "file": "photos/bI_ej_exodus47.jpg",
+    "at": "L7:british",
+    "until": "L7e+0.1",
+    "credit": "The ship Exodus, Haifa, 1947: H. Pinn",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/hic_decl.jpg",
+    "at": "L8",
+    "until": "L8e",
+    "credit": "Tel Aviv, 14 May 1948: R. Weissenstein",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.55,
+     1.2
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12",
+    "cam": [
+     42.0,
+     42.0,
+     32
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L12:send",
+    "cam": [
+     26.0,
+     43.5,
+     34
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ]
+ },
+ "caption_en": "1 in 10 people. Then, almost nobody.\n\nWhere Israelis came from: Poland.\n\n1. 1939: 3.3 million Jews live in Poland, about one in ten people. A boy from the town of Plonsk will one day declare the State of Israel: David Ben-Gurion.\n2. The Holocaust: about 3 million Polish Jews are murdered.\n\nBtw, I'm telling the story of where Israelis came from, one country at a time. Follow @noamroz__ so you don't miss yours 🤍\n\n3. 4 July 1946, Kielce: a mob murders 42 Jews, more than a year after the war ended in Europe. In three months about 60,000 Jews leave Poland.\n4. Many try to reach the land of Israel. The British navy stops their ships.\n5. 14 May 1948: Ben-Gurion reads the declaration, and the gates open.\n6. 1968: the government turns on the Jews who stayed. About 13,000 leave, with a paper that says they are not citizens of Poland. About 3,000 of them come to Israel.\n\nFor many of them, Israel was the only home left.\n\nComment IRAN for the story of Iran's Jews\nAnd where did your family come from?\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "אחד מכל עשרה אנשים. ואז כמעט אף אחד.\nמאיפה הגיעו הישראלים: פולין. מ-3.3 מיליון יהודים ב-1939, דרך השואה והפוגרום בקיילצה אחרי המלחמה, ועד 1968, כשהשלטון פנה נגד מי שנשאר. וילד אחד מפלונסק הכריז על המדינה: דוד בן-גוריון.\nכתבו IRAN ואשלח לכם את הסיפור של יהודי איראן. ומאיפה המשפחה שלכם?",
+ "caption_sources": "Sources: Yad Vashem; USHMM; POLIN Museum; JTA.\nPhotos: Willem van de Poll (CC0), Hans Pinn and Rudi Weissenstein (public domain), via Wikimedia Commons. Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Poland",
+  "#JewishHistory"
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bI_ej_warsaw34.jpg",
+  "focus": [
+   0.6,
+   0.5
+  ],
+  "line1": "Where did 1 in 10 go?",
+  "line2": "POLAND'S JEWS",
+  "sub": "THE ONLY HOME LEFT",
+  "credit": "Warsaw, 1934. W. van de Poll, CC0"
+ }
+}

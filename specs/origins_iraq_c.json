@@ -1,0 +1,610 @@
+{
+ "id": "origins_iraq_c",
+ "account": "noamroz__",
+ "template": "journey",
+ "hook": "*2,600* years.|Fewer than *5* left.",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "file": "voice/origins_iraq_c_vo.wav",
+  "tempo": 1.1,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0
+ },
+ "subs_replace": {
+  "Twenty six hundred": "2,600",
+  "nineteen nineteen": "1919",
+  "nineteen forty one": "1941",
+  "nineteen forty eight": "1948",
+  "nineteen fifty": "1950",
+  "a hundred and eighty": "180",
+  "a hundred and twenty thousand": "120,000",
+  "fifty dinars": "50 dinars",
+  "one in five": "1 in 5",
+  "Comment Poland": "Comment POLAND"
+ },
+ "sources": [
+  {
+   "label": "US National Archives, Iraqi Jewish Archive; Jewish Virtual Library",
+   "year": 2026
+  }
+ ],
+ "lines": [
+  {
+   "say": "Twenty six hundred years in Iraq. Fewer than five left.",
+   "gap": 0.15
+  },
+  {
+   "say": "It starts with an exile. Babylon destroys Jerusalem, and takes the Jews here.",
+   "sub_he": "זה מתחיל בגלות.|בבל מחריבה את ירושלים|ומביאה את היהודים לכאן."
+  },
+  {
+   "say": "They stay. They write the Babylonian Talmud, the book Jews still study today.",
+   "sub_he": "הם נשארים.|הם כותבים את התלמוד הבבלי,|שלומדים עד היום."
+  },
+  {
+   "say": "By nineteen nineteen, one in five people in the Baghdad district is Jewish.",
+   "sub_he": "ב-1919, אחד מכל חמישה|במחוז בגדאד הוא יהודי."
+  },
+  {
+   "say": "Iraq's first finance minister? A Jew from Baghdad.",
+   "sub_he": "שר האוצר הראשון של עיראק?|יהודי מבגדאד."
+  },
+  {
+   "say": "So what went wrong?",
+   "sub_he": "אז מה השתבש?"
+  },
+  {
+   "say": "June, nineteen forty one. Two days of murder and looting. The Farhud. About a hundred and eighty Jews are killed.",
+   "sub_he": "יוני 1941.|יומיים של רצח וביזה.|הפרהוד.|כ-180 יהודים נרצחים."
+  },
+  {
+   "say": "In nineteen forty eight, Iraq goes to war against Israel, and publicly hangs a Jewish businessman.",
+   "sub_he": "ב-1948 עיראק יוצאת למלחמה נגד ישראל,|ותולה בפומבי איש עסקים יהודי."
+  },
+  {
+   "say": "March, nineteen fifty. A new law. Jews may leave, but only if they give up their citizenship, for good.",
+   "sub_he": "מרץ 1950. חוק חדש.|ליהודים מותר לצאת,|רק אם יוותרו על האזרחות, לתמיד."
+  },
+  {
+   "say": "Guess how many sign up. Almost everyone.",
+   "sub_he": "נחשו כמה נרשמים.|כמעט כולם."
+  },
+  {
+   "say": "And then, the trap. A year later, Iraq freezes everything they own.",
+   "sub_he": "ואז, המלכודת.|שנה אחר כך עיראק מקפיאה|את כל הרכוש שלהם."
+  },
+  {
+   "say": "About a hundred and twenty thousand people fly to Israel. Each adult may take fifty dinars.",
+   "sub_he": "כ-120,000 איש טסים לישראל.|לכל מבוגר מותר לקחת 50 דינר."
+  },
+  {
+   "say": "They land in transit camps, in tents. And they start again.",
+   "sub_he": "הם מגיעים למעברות, לאוהלים.|ומתחילים מחדש."
+  },
+  {
+   "say": "And the first one to make this journey? Abraham. He set out from Ur, in today's Iraq.",
+   "sub_he": "ומי היה הראשון שעשה את הדרך הזאת?|אברהם.|הוא יצא מאור כשדים, בעיראק של היום."
+  },
+  {
+   "say": "Next stop, Warsaw. Comment Poland, and I'll send it to you.",
+   "screen": "Next stop: Warsaw.|Comment *POLAND*",
+   "screen_he": "התחנה הבאה: ורשה. כתבו POLAND",
+   "gap": 0.1
+  }
+ ],
+ "data": {
+  "map_style": "holo",
+  "borders": 0.28,
+  "year_he_below": true,
+  "cam0": [
+   40.0,
+   32.6,
+   46
+  ],
+  "hook_y": 800,
+  "highlight": [
+   {
+    "at": -2,
+    "until": "L1:destroys",
+    "code": "IRQ"
+   },
+   {
+    "at": "L1:takes",
+    "until": "L13:abraham",
+    "code": "IRQ"
+   },
+   {
+    "at": "L14:warsaw",
+    "until": "END-0.4",
+    "code": "POL"
+   }
+  ],
+  "years": [
+   {
+    "at": "L1:destroys",
+    "year": -586,
+    "he": "חורבן בית ראשון",
+    "label": "586 BCE"
+   },
+   {
+    "at": "L2:write",
+    "year": 500,
+    "label": "c. 500 CE"
+   },
+   {
+    "at": "L3",
+    "year": 1919,
+    "label": "1919"
+   },
+   {
+    "at": "L4",
+    "year": 1921,
+    "label": "1921"
+   },
+   {
+    "at": "L6",
+    "year": 1941,
+    "label": "1941"
+   },
+   {
+    "at": "L7",
+    "year": 1948,
+    "label": "1948"
+   },
+   {
+    "at": "L8",
+    "year": 1950,
+    "label": "1950"
+   },
+   {
+    "at": "L10:year",
+    "year": 1951,
+    "label": "1951"
+   }
+  ],
+  "years_until": "L13",
+  "stops": [
+   {
+    "at": "L1:exile",
+    "fly": "L1",
+    "nopath": true,
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     36.5,
+     31.9,
+     85
+    ],
+    "title": "EXILE",
+    "he": "גלות בבל",
+    "ref": "2 Kings 25",
+    "ref_he": "מלכים ב, כה"
+   },
+   {
+    "at": "L1:here",
+    "fly": "L1:takes",
+    "lon": 44.42,
+    "lat": 32.54,
+    "from": [
+     35.235,
+     31.778
+    ],
+    "via": [
+     [
+      36.3,
+      33.5
+     ],
+     [
+      38.4,
+      35.2
+     ],
+     [
+      41.0,
+      34.4
+     ]
+    ],
+    "cam": [
+     42.0,
+     33.0,
+     62
+    ],
+    "place": "BABYLON|today Iraq",
+    "title": "EXILE",
+    "he": "גלות בבל",
+    "ref": "2 Kings 25",
+    "ref_he": "מלכים ב, כה"
+   },
+   {
+    "at": "L2:write",
+    "nopath": true,
+    "lon": 44.42,
+    "lat": 32.54,
+    "labels": false,
+    "title": "THE TALMUD",
+    "he": "התלמוד הבבלי"
+   },
+   {
+    "at": "L3:one",
+    "fly": "L3",
+    "nopath": true,
+    "lon": 44.37,
+    "lat": 33.31,
+    "cam": [
+     43.6,
+     34.4,
+     82
+    ],
+    "place": "BAGHDAD",
+    "title": "1 IN 5",
+    "title_size": 170,
+    "he": "אחד מכל חמישה",
+    "cap": "Jews in the Baghdad district",
+    "ref": "Jewish Virtual Library, 1919"
+   },
+   {
+    "at": "L4:jew",
+    "fly": "L4",
+    "nopath": true,
+    "lon": 44.37,
+    "lat": 33.31,
+    "cam": [
+     43.9,
+     34.2,
+     100
+    ],
+    "place": "BAGHDAD",
+    "title": "SASSOON ESKELL",
+    "he": "ששון יחזקאל",
+    "cap": "Iraq's first finance minister",
+    "ref": "In office from 1920"
+   },
+   {
+    "at": "L5+0.1",
+    "nopath": true,
+    "lon": 44.37,
+    "lat": 33.31,
+    "labels": false,
+    "title": "WHAT WENT WRONG?",
+    "he": "מה השתבש?"
+   },
+   {
+    "at": "L6:farhud",
+    "nopath": true,
+    "lon": 44.37,
+    "lat": 33.31,
+    "title": "THE FARHUD",
+    "he": "הפרהוד",
+    "cap": "About 180 Jews killed in Baghdad",
+    "ref": "US National Archives"
+   },
+   {
+    "at": "L7:war",
+    "fly": "L7",
+    "nopath": true,
+    "lon": 47.82,
+    "lat": 30.51,
+    "cam": [
+     41.6,
+     33.6,
+     56
+    ],
+    "place": "BASRA",
+    "title": "HANGED IN PUBLIC",
+    "he": "נתלה בפומבי",
+    "cap": "Shafiq Ades, 23 September 1948",
+    "ref": "Jewish Virtual Library"
+   },
+   {
+    "at": "L9:guess",
+    "nopath": true,
+    "cam": [
+     43.6,
+     34.6,
+     76
+    ],
+    "fly": "L8e",
+    "lon": 44.37,
+    "lat": 33.31,
+    "labels": false,
+    "title": "HOW MANY LEFT?",
+    "he": "כמה עזבו?"
+   },
+   {
+    "at": "L9:almost",
+    "nopath": true,
+    "lon": 44.37,
+    "lat": 33.31,
+    "labels": false,
+    "title": "ALMOST ALL",
+    "he": "כמעט כולם",
+    "ref": "About 135,000 Jews in 1948"
+   },
+   {
+    "at": "L11:fly",
+    "fly": "L11",
+    "lon": 34.89,
+    "lat": 32.0,
+    "from": [
+     44.37,
+     33.31
+    ],
+    "via": [
+     [
+      40.0,
+      33.6
+     ]
+    ],
+    "cam": [
+     39.8,
+     32.6,
+     64
+    ],
+    "place": "LOD AIRPORT",
+    "icon": "✈️",
+    "icon_dx": 0,
+    "icon_dy": 130,
+    "title": "120,000",
+    "title_size": 150,
+    "he": "עלו לישראל, 1950 עד 1951",
+    "ref": "US National Archives"
+   },
+   {
+    "at": "L11:each",
+    "nopath": true,
+    "lon": 34.89,
+    "lat": 32.0,
+    "labels": false,
+    "title": "50 DINARS",
+    "title_size": 150,
+    "he": "50 דינר למבוגר",
+    "cap": "About $140 per adult",
+    "ref": "Jewish Virtual Library"
+   },
+   {
+    "at": "L12",
+    "nopath": true,
+    "cam": [
+     35.0,
+     32.2,
+     120
+    ],
+    "fly": "L12",
+    "lon": 34.89,
+    "lat": 32.0,
+    "labels": false,
+    "title": "TRANSIT CAMPS",
+    "he": "המעברות"
+   },
+   {
+    "at": "L13:abraham",
+    "fly": "L13",
+    "nopath": true,
+    "lon": 46.1,
+    "lat": 30.96,
+    "cam": [
+     40.6,
+     33.2,
+     50
+    ],
+    "place": "UR|today Iraq",
+    "title": "ABRAHAM",
+    "title_size": 150,
+    "he": "אברהם",
+    "ref": "Genesis 11:31",
+    "ref_he": "בראשית יא, לא"
+   },
+   {
+    "at": "L13e",
+    "fly": "L13:abraham",
+    "silent": true,
+    "lon": 35.28,
+    "lat": 32.21,
+    "from": [
+     46.1,
+     30.96
+    ],
+    "via": [
+     [
+      44.3,
+      33.0
+     ],
+     [
+      42.2,
+      34.3
+     ],
+     [
+      39.03,
+      36.86
+     ],
+     [
+      37.2,
+      34.4
+     ],
+     [
+      36.3,
+      33.5
+     ]
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "at": "L8:march",
+    "until": "L8e",
+    "title": "MARCH 1950",
+    "he": "מרץ 1950",
+    "y": 600,
+    "lines": [
+     {
+      "text": "Jews may *leave*",
+      "he": "ליהודים מותר לצאת",
+      "delay": 1.2
+     },
+     {
+      "text": "Price: their *citizenship*",
+      "he": "המחיר: האזרחות",
+      "delay": 2.6
+     }
+    ],
+    "src": "Iraqi law, 3 March 1950"
+   },
+   {
+    "at": "L10:trap",
+    "until": "L10e",
+    "title": "MARCH 1951",
+    "he": "המלכודת",
+    "y": 600,
+    "lines": [
+     {
+      "text": "Homes, shops, savings:",
+      "delay": 0.8
+     },
+     {
+      "text": "*FROZEN*",
+      "size": 130,
+      "he": "הכול מוקפא",
+      "delay": 1.6
+     }
+    ],
+    "src": "Iraqi law, 10 March 1951"
+   }
+  ],
+  "photos": [
+   {
+    "file": "photos/or_iq_immig1951.jpg",
+    "at": -1,
+    "until": "L0:fewer",
+    "dim": 0.9,
+    "credit": "From Iraq, Lod airport, 1951",
+    "kb": [
+     0.74,
+     0.5,
+     1.0,
+     0.7,
+     0.52,
+     1.1
+    ]
+   },
+   {
+    "file": "photos/or_iq_tissot.jpg",
+    "at": "L1:babylon",
+    "until": "L1:takes",
+    "credit": "James Tissot, c. 1900",
+    "kb": [
+     0.62,
+     0.5,
+     1.0,
+     0.55,
+     0.5,
+     1.12
+    ]
+   },
+   {
+    "file": "photos/or_iq_talmud.jpg",
+    "at": "L2:write",
+    "until": "L2e",
+    "credit": "Talmud, Munich, 1342",
+    "kb": [
+     0.5,
+     0.35,
+     1.0,
+     0.5,
+     0.45,
+     1.25
+    ]
+   },
+   {
+    "file": "photos/or_iq_immig1951.jpg",
+    "at": "L11:each",
+    "until": "L11e",
+    "credit": "From Iraq, Lod airport, 1951",
+    "kb": [
+     0.24,
+     0.5,
+     1.0,
+     0.3,
+     0.5,
+     1.1
+    ]
+   },
+   {
+    "file": "photos/or_iq_tira1951.jpg",
+    "at": "L12",
+    "until": "L12:and",
+    "credit": "Tira camp: T. Brauner, GPO, 1951",
+    "kb": [
+     0.3,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.08
+    ]
+   },
+   {
+    "file": "photos/or_iq_family1952.jpg",
+    "at": "L12:and",
+    "until": "L12e+0.1",
+    "credit": "Iraqi violinist, transit camp, 1952",
+    "kb": [
+     0.45,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L14",
+    "cam": [
+     23.0,
+     46.5,
+     34
+    ],
+    "dur": 1.3
+   },
+   {
+    "at": "L14:send",
+    "cam": [
+     40.0,
+     32.6,
+     46
+    ],
+    "dur": 1.2
+   }
+  ],
+  "path_fade": [
+   "L14",
+   "L14e"
+  ]
+ },
+ "cover": {
+  "style": "v2",
+  "photo": "photos/or_iq_immig1951.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "Where did they go?",
+  "line2": "IRAQ'S JEWS",
+  "sub": "2,600 YEARS. THEN A PLANE.",
+  "credit": "From Iraq, Lod airport, 1951. GPO, public domain"
+ },
+ "caption_en": "2,600 years in one country. Then a suitcase and a plane.\n\nWhere Israelis came from: Iraq.\n\n1. It starts with an exile. Babylon destroys Jerusalem in 586 BCE and takes Jews to what is today Iraq. The Babylonian Talmud is written there.\n2. By 1919 about 50,000 of the 250,000 people in the Baghdad district are Jewish. Sassoon Eskell, a Jew from Baghdad, is Iraq's first finance minister.\n\nBtw, I'm telling the story of where Israelis came from, one country at a time. Follow @noamroz__ so you don't miss yours 🤍\n\n3. June 1941, the Farhud: about 180 Jews are killed in two days.\n4. 1948: Iraq goes to war against Israel. The businessman Shafiq Ades is hanged in public.\n5. March 1950: Jews may leave if they give up their citizenship. March 1951: their property is frozen.\n6. About 120,000 people fly to Israel. Many start again in tents, in the transit camps.\n\nToday fewer than five Jews are left in Iraq.\n\nComment POLAND for the story of Poland's Jews\nAnd where did your family come from?\nJoin us: follow @noamroz__ and share.",
+ "caption_he": "2,600 שנה במדינה אחת. ואז מזוודה ומטוס.\nמאיפה הגיעו הישראלים: עיראק. מגלות בבל והתלמוד הבבלי, דרך הפרהוד ב-1941, ועד כ-120,000 איש שטסו לישראל ב-1950 וב-1951, אחרי שוויתרו על האזרחות והרכוש שלהם הוקפא. רבים התחילו מחדש באוהלים, במעברות.\nכתבו POLAND ואשלח לכם את הסיפור של יהודי פולין. ומאיפה המשפחה שלכם?",
+ "caption_sources": "Sources: US National Archives (Iraqi Jewish Archive); Jewish Virtual Library; Shafaq News, Nov 2025; 2 Kings 25; Genesis 11:31.\nPhotos: Wikimedia Commons. GPO and Y. Gyula (public domain), Teddy Brauner, GPO (CC BY 4.0). Made with AI tools.",
+ "hashtags": [
+  "#Israel",
+  "#Iraq",
+  "#JewishHistory"
+ ]
+}
