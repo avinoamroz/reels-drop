@@ -9,7 +9,7 @@
  },
  "voice": {
   "file": "voice/build_electricity_vo.wav",
-  "tempo": 1.05,
+  "tempo": 1.0,
   "lead": 0.1,
   "maxpause": 0.2,
   "gap": 0.13
@@ -30,69 +30,128 @@
  "lines": [
   {
    "say": "Israel helps keep the lights on in Jordan.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "ישראל עוזרת לירדן להשאיר את האור דולק"
+   ]
   },
   {
    "say": "But once, it was the other way around.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "אבל פעם זה היה הפוך"
+   ]
   },
   {
    "say": "Nineteen thirty two. A power plant opens on the Jordan River, on the Jordanian side, built to light up the land across the water.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "1932",
+    "תחנת כוח נפתחת על נהר הירדן|בצד הירדני|כדי להאיר את הארץ שמעבר למים"
+   ]
   },
   {
    "say": "Then, nineteen forty eight. War. The plant goes dark, for good.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "ואז 1948. מלחמה",
+    null,
+    "התחנה נדממת, ולא חוזרת לפעול"
+   ]
   },
   {
    "say": "The new country has no coal, and almost no oil.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "למדינה החדשה אין פחם, וכמעט אין נפט"
+   ]
   },
   {
-   "say": "In the nineteen fifties, heating water is banned, from ten in the morning to six in the evening.",
-   "gap": 0.12
+   "say": "In the nineteen fifties, heating water is banned.",
+   "gap": 0.45,
+   "sub_he": [
+    "בשנות ה-50 אסור לחמם מים במשך היום"
+   ]
   },
   {
    "say": "So one engineer looks up. The sun is free.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "אז מהנדס אחד מסתכל למעלה",
+    "השמש בחינם"
+   ]
   },
   {
    "say": "By nineteen sixty seven, one home in twenty heats water on the roof. Today, it's most of them.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "ב-1967, בית אחד מכל 20|מחמם מים על הגג",
+    "היום, רוב הבתים"
+   ]
   },
   {
    "say": "Then, two thousand nine. Deep under the sea: gas. Today it makes about seventy percent of Israel's electricity.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "ואז, 2009",
+    "עמוק מתחת לים: גז",
+    "היום הוא מייצר כ-70% מהחשמל בישראל"
+   ]
   },
   {
-   "say": "And it flows out, too. To Egypt. And to Jordan, where it makes about a third of the electricity.",
-   "gap": 0.12
+   "say": "And it flows out, too. To Egypt. And to Jordan.",
+   "gap": 1.2,
+   "sub_he": [
+    "והוא גם זורם החוצה",
+    "למצרים",
+    "וגם לירדן"
+   ]
   },
   {
    "say": "But before the light, there had to be water. Comment Water, and I'll send it to you.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "אבל לפני האור, היינו צריכים מים",
+    "כתבו WATER בתגובות, ואשלח לכם"
+   ]
   },
   {
    "say": "And that old power plant? Still there. In Jordan.",
-   "gap": 0.12
+   "gap": 0.12,
+   "sub_he": [
+    "ותחנת הכוח הישנה?",
+    "עדיין שם",
+    "בירדן"
+   ]
   }
  ],
  "sources": [
   {
-   "label": "BESA Center",
+   "label": "AGBI",
    "at": 0.0,
    "until": "L1e",
    "year": 2026
   },
   {
-   "label": "Wikipedia: First Jordan Power House",
+   "label": "JTA, 1932; US State Dept., 1949",
    "at": "L2",
    "until": "L3e"
   },
   {
-   "label": "Wikipedia: Solar power in Israel",
+   "label": "US Congressional Research Service",
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "J. Perlin, solar historian",
    "at": "L5",
-   "until": "L7e"
+   "until": "L7:roof"
+  },
+  {
+   "label": "Israel CBS",
+   "at": "L7:today",
+   "until": "L7e",
+   "year": 2021
   },
   {
    "label": "BDO, Calcalist",
@@ -101,7 +160,7 @@
    "year": 2024
   },
   {
-   "label": "BESA Center",
+   "label": "AGBI; BESA Center",
    "at": "L9",
    "until": "L9e",
    "year": 2026
@@ -196,7 +255,7 @@
     "at": "L9:and#2",
     "cam": [
      35.32,
-     32.4,
+     32.52,
      620
     ],
     "dur": 1.0
@@ -514,7 +573,7 @@
    {
     "lon": 35.8,
     "lat": 32.62,
-    "at": "L9:jordan",
+    "at": "L9:jordan+0.75",
     "until": "L10",
     "label": "JORDAN",
     "r": 0,
@@ -676,9 +735,9 @@
    {
     "at": "L5",
     "until": "L6",
-    "text": "*1950s*|No hot water, 10 to 6",
+    "text": "*1950s*|Banned by day, to save power",
     "size": 160,
-    "size2": 74
+    "size2": 68
    },
    {
     "at": "L6",
@@ -727,7 +786,7 @@
    },
    {
     "at": "L9",
-    "until": "L10",
+    "until": "L9:jordan+0.7",
     "text": "And it|*flows out, too*",
     "size": 112
    },
@@ -750,15 +809,15 @@
     "size": 190
    },
    {
-    "at": "L9:third",
+    "at": "L9:jordan",
     "until": "L10",
-    "value": 1,
-    "from": 1,
+    "value": 60,
+    "from": 0,
     "prefix": "~",
-    "suffix": "/3",
-    "label": "of Jordan's electricity",
-    "dur": 0.1,
-    "size": 180
+    "suffix": "%",
+    "label": "of Jordan's power: Israeli gas",
+    "dur": 0.5,
+    "size": 190
    }
   ],
   "comment": {

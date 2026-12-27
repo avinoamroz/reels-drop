@@ -20,13 +20,15 @@ data keys (times are anchors, see common.Timing):
   words    [{at, until, emoji, en, he}]           word cards over a photo
   comment  {at, until, word, tease}
   stickers [{at, until, emoji, x, y, size}]       emoji on top of a photo
+  (lines) sub_he  Hebrew subtitles, see he_chunks
   loop_at  anchor: everything resets to the frame 0 state
 """
-import os, sys, math
+import os, re, sys, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "core")); sys.path.insert(0, HERE)
 import numpy as np
 from common import *
 import common as CM
+from common import _draw_subs
 import journey as JN
 
 CYAN, ICE = "#35C3FF", "#D9F6FF"
@@ -75,6 +77,39 @@ def rich(cv, txt, cy, sz, a, hl=YEL, maxw=850):
 def fmtv(v, f):
     if f == "M1": return f"{v:,.1f}"
     return f"{v:,.0f}"
+
+
+def he_chunks(S, T):
+    """Hebrew subtitles: a line's "sub_he" is a list with one text per English sentence (null = the previous text stays on);
+    "|" splits a sentence's text into parts shown one after the other, by the share of English words"""
+    out = []
+    for i, L in enumerate(S["lines"]):
+        if not L.get("sub_he"): continue
+        sents, cur = [], []
+        for w in T.L[i]["words"]:
+            cur.append(w)
+            if re.search(r"[.?!]$", w["w"]): sents.append(cur); cur = []
+        if cur: sents.append(cur)
+        if len(sents) != len(L["sub_he"]): raise ValueError(f"line {i}: {len(sents)} English sentences, {len(L['sub_he'])} Hebrew texts")
+        for ws, he in zip(sents, L["sub_he"]):
+            if he is None: out[-1][2] = ws[-1]["t1"]; continue
+            parts = he.split("|"); n = len(parts); tot = sum(len(p) for p in parts); c = 0; cuts = [0]
+            for p in parts[:-1]: c += len(p); cuts.append(max(cuts[-1] + 1, round(len(ws) * c / tot)))
+            cuts.append(len(ws))
+            for j, p in enumerate(parts): out.append([p.strip(), ws[cuts[j]]["t0"], ws[cuts[j + 1] - 1]["t1"]])
+    for a, b in zip(out, out[1:]): a[2] = min(b[1] - 0.02, a[2] + 0.5)
+    if out: out[-1][2] += 0.4
+    return out
+
+
+def draw_he(cv, HEB, t, y=1460):
+    for txt, a, b in HEB:
+        if a - 0.05 <= t <= b:
+            al = min(1, (t - (a - 0.05)) / 0.1) * min(1, (b - t) / 0.1 + 1e-4); sz = 50; im = hebrew_img(txt, sz)
+            while im.shape[1] > SAFE["w"] - 30 and sz > 38: sz -= 2; im = hebrew_img(txt, sz)
+            w = min(SAFE["w"], im.shape[1] + 44)
+            cv.rrect(SAFE["cx"] - w / 2, y - 36, w, 72, 22, "#0B1730", 0.82 * al)
+            cv.image(im, SAFE["cx"], y, 1.0, al); lay_img(im, SAFE["cx"], y, 1.0, al, txt); return
 
 
 def run(S):
@@ -129,6 +164,8 @@ def run(S):
             else: q = (P[i][0], P[i][1])
             DP.append(q)
         DS = [(A(a), float(v)) for a, v in DT["steps"]]
+
+    HEB = he_chunks(S, T)
 
     def cam_at(t):
         cur = D["cam0"]
@@ -280,7 +317,9 @@ def run(S):
                 rich(cv, CM_["tease"], 790, 72, ca)
                 cv.rrect(110, 900, 760, 290, 60, YEL, ca * ka); cv.text("Comment", CX, 965, 60, "#0B1730", ca * ka, shadow=False); cv.text(CM_["word"], CX, 1085, 150, "#0B1730", ca * ka, shadow=False, maxw=700)
         draw_sources(cv, S, T, t)
-        draw_subs(cv, CH, t)
+        if HEB:                                          # two pills inside the safe box: English 1322 to 1418, Hebrew 1424 to 1496
+            with LAY.role("subtitle"): _draw_subs(cv, CH, t, 1370, 56); draw_he(cv, HEB, t)
+        else: draw_subs(cv, CH, t)
         out = cv.out()
         ht = 0.5 if lp else t
         if lp: out = paste_hook(out, HOOK, 0.5, 9, y=HY) if t > LOOP + 0.15 else out
