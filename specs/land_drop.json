@@ -1,0 +1,693 @@
+{
+ "id": "land_drop",
+ "account": "noamroz__",
+ "template": "land_flight",
+ "hook": "Follow *one* *drop*|of water",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/land_drop_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.08,
+  "maxpause": 0.2,
+  "gap": 0.14
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "two hundred meters": "200 meters",
+  "A hundred and thirty kilometers": "130 kilometers",
+  "ninety percent": "90%"
+ },
+ "lines": [
+  {
+   "say": "Follow one drop of water across Israel.",
+   "sub_he": [
+    "עוקבים אחרי טיפת מים אחת|לאורך כל ישראל."
+   ]
+  },
+  {
+   "say": "It starts as snow, on Mount Hermon.",
+   "sub_he": [
+    "היא מתחילה כשלג, על החרמון."
+   ]
+  },
+  {
+   "say": "It melts, sinks into the mountain, and comes out here. The Dan spring.",
+   "sub_he": [
+    "השלג נמס, מחלחל לתוך ההר,|ויוצא בדיוק כאן.",
+    "מעיין הדן."
+   ]
+  },
+  {
+   "say": "Now it runs down the Jordan, into the Sea of Galilee. More than two hundred meters below the ocean.",
+   "sub_he": [
+    "עכשיו היא זורמת בירדן,|עד לכינרת.",
+    "יותר ממאתיים מטר|מתחת לפני הים."
+   ]
+  },
+  {
+   "say": "So how does it get to the desert? It climbs.",
+   "sub_he": [
+    "אז איך היא מגיעה למדבר?",
+    "היא מטפסת."
+   ]
+  },
+  {
+   "say": "Pumps push it up, above the ocean, and into a pipe. A hundred and thirty kilometers, south.",
+   "sub_he": [
+    "משאבות מעלות אותה|אל מעל פני הים, לתוך צינור.",
+    "130 קילומטר דרומה."
+   ]
+  },
+  {
+   "say": "It comes out in Tel Aviv. In your shower. One second, and it's gone. Right?",
+   "sub_he": [
+    "היא יוצאת בתל אביב.",
+    "אצלכם במקלחת.",
+    "שנייה אחת, והיא איננה.",
+    "נכון?"
+   ]
+  },
+  {
+   "say": "Wrong. This is where it gets strange.",
+   "sub_he": [
+    "לא נכון.",
+    "וכאן זה נהיה מוזר."
+   ]
+  },
+  {
+   "say": "It gets cleaned, and poured onto the sand. It sinks, and it waits. Six months. Sometimes a year.",
+   "sub_he": [
+    "מנקים אותה, ושופכים על החול.",
+    "היא מחלחלת, ומחכה.",
+    "חצי שנה.",
+    "לפעמים שנה."
+   ]
+  },
+  {
+   "say": "Then it's pumped back up, and sent to the Negev. To a tree.",
+   "sub_he": [
+    "ואז שואבים אותה חזרה|ושולחים לנגב.",
+    "לעץ."
+   ]
+  },
+  {
+   "say": "Israel uses almost ninety percent of its treated wastewater again.",
+   "sub_he": [
+    "ישראל משתמשת שוב|בכמעט 90% ממי הביוב המטופלים."
+   ]
+  },
+  {
+   "say": "But today, most of the drinking water doesn't start as snow. It starts in the sea. Comment SALT, and I'll send it to you.",
+   "sub_he": [
+    "אבל היום, רוב מי השתייה|לא מתחילים כשלג.",
+    "הם מתחילים בים.",
+    "כתבו SALT בתגובות ואשלח לכם."
+   ]
+  },
+  {
+   "say": "And that drop? The sun takes it. And one day, it's snow again.",
+   "sub_he": [
+    "והטיפה שלנו?",
+    "השמש לוקחת אותה.",
+    "ויום אחד, היא שוב שלג."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pictures: Landsat 8, heights: NASA SRTM",
+   "at": "L0:across",
+   "until": "L1e",
+   "year": 2016
+  },
+  {
+   "label": "Israel Nature and Parks Authority",
+   "at": "L2",
+   "until": "L2e"
+  },
+  {
+   "label": "Israel Water Authority",
+   "at": "L3:more",
+   "until": "L3e",
+   "year": 2026
+  },
+  {
+   "label": "Israel Hayom (opened 1964)",
+   "at": "L5:hundred",
+   "until": "L5e"
+  },
+  {
+   "label": "Loftus, Israel Water Authority",
+   "at": "L8:six",
+   "until": "L8e",
+   "year": 2011
+  },
+  {
+   "label": "US EPA",
+   "at": "L10:almost",
+   "until": "L10e",
+   "year": 2023
+  },
+  {
+   "label": "Times of Israel (about 80%)",
+   "at": "L11:most",
+   "until": "L11:comment-0.3",
+   "year": 2026
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "covers/land_drop_bg.jpg",
+  "line1": "Follow",
+  "line2": "ONE DROP",
+  "sub": "OF WATER ACROSS ISRAEL",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "grounds": [
+   [
+    0,
+    "ter"
+   ]
+  ],
+  "hook_y": 400,
+  "loop_at": "L12:snow",
+  "hook_back": 0.6,
+  "subs_from": "L1",
+  "cams": [
+   [
+    0,
+    35.8,
+    33.32,
+    17,
+    26,
+    196
+   ],
+   [
+    "L0e",
+    35.8,
+    33.31,
+    21,
+    28,
+    193
+   ],
+   [
+    "L1e",
+    35.77,
+    33.3,
+    18,
+    30,
+    192
+   ],
+   [
+    "L2:here",
+    35.67,
+    33.25,
+    16,
+    36,
+    188
+   ],
+   [
+    "L3",
+    35.65,
+    33.2,
+    18,
+    34,
+    186
+   ],
+   [
+    "L3:sea",
+    35.6,
+    32.92,
+    34,
+    30,
+    183
+   ],
+   [
+    "L3e",
+    35.58,
+    32.83,
+    36,
+    32,
+    188
+   ],
+   [
+    "L4e",
+    35.5,
+    32.86,
+    24,
+    32,
+    215
+   ],
+   [
+    "L5:pipe",
+    35.33,
+    32.82,
+    26,
+    34,
+    215
+   ],
+   [
+    "L5e",
+    35.02,
+    32.35,
+    62,
+    38,
+    200
+   ],
+   [
+    "L6",
+    34.9,
+    32.14,
+    34,
+    36,
+    190
+   ],
+   [
+    "L6e",
+    34.81,
+    32.07,
+    18,
+    38,
+    184
+   ],
+   [
+    "L7e",
+    34.77,
+    31.97,
+    17,
+    42,
+    180
+   ],
+   [
+    "L9:sent",
+    34.75,
+    31.88,
+    22,
+    36,
+    176
+   ],
+   [
+    "L9:tree",
+    34.52,
+    31.36,
+    34,
+    34,
+    186
+   ],
+   [
+    "L10",
+    34.52,
+    31.33,
+    40,
+    40,
+    190
+   ],
+   [
+    "L10e",
+    34.62,
+    31.5,
+    90,
+    52,
+    186
+   ],
+   [
+    "L11:snow",
+    34.7,
+    31.9,
+    80,
+    44,
+    182
+   ],
+   [
+    "L11:sea",
+    34.6,
+    32.0,
+    60,
+    40,
+    176
+   ],
+   [
+    "L11e",
+    34.62,
+    32.1,
+    66,
+    40,
+    182
+   ],
+   [
+    "L12:sun",
+    34.95,
+    32.4,
+    70,
+    36,
+    188
+   ],
+   [
+    "L12:snow",
+    35.7,
+    33.22,
+    30,
+    28,
+    195
+   ],
+   [
+    "END",
+    35.8,
+    33.32,
+    17,
+    26,
+    196
+   ]
+  ],
+  "route": {
+   "pts": [
+    [
+     35.8,
+     33.33
+    ],
+    [
+     35.74,
+     33.29
+    ],
+    [
+     35.652,
+     33.248
+    ],
+    [
+     35.625,
+     33.15
+    ],
+    [
+     35.61,
+     33.03
+    ],
+    [
+     35.62,
+     32.93
+    ],
+    [
+     35.575,
+     32.85
+    ],
+    [
+     35.53,
+     32.86
+    ],
+    [
+     35.43,
+     32.86
+    ],
+    [
+     35.28,
+     32.8
+    ],
+    [
+     35.05,
+     32.5
+    ],
+    [
+     34.95,
+     32.09
+    ],
+    [
+     34.79,
+     32.08
+    ],
+    [
+     34.76,
+     31.93
+    ],
+    [
+     34.7,
+     31.65
+    ],
+    [
+     34.52,
+     31.36
+    ]
+   ],
+   "prog": [
+    [
+     "L1",
+     0
+    ],
+    [
+     "L2",
+     0.02
+    ],
+    [
+     "L2:here",
+     1.9
+    ],
+    [
+     "L3",
+     2.0
+    ],
+    [
+     "L3:sea",
+     5.0
+    ],
+    [
+     "L3:more",
+     6.0
+    ],
+    [
+     "L4",
+     6.02
+    ],
+    [
+     "L4:climbs",
+     6.9
+    ],
+    [
+     "L5:up",
+     7.2
+    ],
+    [
+     "L5:pipe",
+     8.6
+    ],
+    [
+     "L5e",
+     10.9
+    ],
+    [
+     "L6:aviv",
+     11.95
+    ],
+    [
+     "L7",
+     12.0
+    ],
+    [
+     "L8",
+     13.0
+    ],
+    [
+     "L9:sent",
+     13.02
+    ],
+    [
+     "L9:tree",
+     14.6
+    ],
+    [
+     "L9e",
+     15.0
+    ]
+   ],
+   "at": -1,
+   "until": "L10:uses",
+   "size": 30,
+   "tail": 3.2
+  },
+  "photos": [
+   {
+    "src": "photos/lf_dan2.jpg",
+    "at": "L2:here-0.1",
+    "until": "L3",
+    "focus": 0.45
+   }
+  ],
+  "drops": [
+   {
+    "at": "L12:sun",
+    "until": "L12:snow+0.6",
+    "p0": [
+     490,
+     980
+    ],
+    "p1": [
+     560,
+     330
+    ],
+    "size": 44
+   }
+  ],
+  "sand": {
+   "at": "L8",
+   "until": "L9:sent",
+   "sink": "L8:sinks",
+   "wait": "L8:waits",
+   "year": "L8e",
+   "pump": "L9:pumped"
+  },
+  "heads": [
+   {
+    "text": "The Dan",
+    "at": "L2:here+0.2",
+    "until": "L3",
+    "size": 130,
+    "y": 390
+   },
+   {
+    "text": "It climbs",
+    "at": "L4:climbs",
+    "until": "L5",
+    "size": 120,
+    "y": 380
+   },
+   {
+    "text": "*Wrong*",
+    "at": "L7",
+    "until": "L7e",
+    "size": 170,
+    "y": 390
+   },
+   {
+    "text": "Cleaned",
+    "at": "L8:cleaned",
+    "until": "L8:waits-0.15",
+    "size": 110,
+    "y": 390
+   }
+  ],
+  "bigs": [
+   {
+    "value": 213,
+    "from": 0,
+    "suffix": " m",
+    "label": "below the ocean",
+    "at": "L3:more",
+    "until": "L4",
+    "y": 370
+   },
+   {
+    "value": 130,
+    "suffix": " km",
+    "label": "of pipe, built by 1964",
+    "at": "L5:hundred",
+    "until": "L6",
+    "y": 370,
+    "dur": 1.6
+   },
+   {
+    "value": 90,
+    "prefix": "almost ",
+    "suffix": "%",
+    "label": "of treated wastewater used again",
+    "at": "L10:almost",
+    "until": "L11",
+    "y": 380,
+    "size": 150
+   }
+  ],
+  "emos": [
+   {
+    "emoji": "🚿",
+    "at": "L6:shower",
+    "until": "L7",
+    "y": 480,
+    "size": 260
+   },
+   {
+    "emoji": "🌳",
+    "at": "L9:tree",
+    "until": "L10:almost",
+    "y": 560,
+    "size": 300
+   }
+  ],
+  "places": [
+   {
+    "label": "Mount Hermon",
+    "lon": 35.8,
+    "lat": 33.33,
+    "at": "L1:mount",
+    "until": "L2",
+    "tag": 1,
+    "dy": -190,
+    "size": 60
+   },
+   {
+    "label": "Jordan River",
+    "lon": 35.62,
+    "lat": 33.03,
+    "at": "L3:jordan",
+    "until": "L3:galilee",
+    "tag": 1,
+    "dy": -150,
+    "dx": 150
+   },
+   {
+    "label": "Sea of Galilee",
+    "lon": 35.59,
+    "lat": 32.81,
+    "at": "L3:galilee",
+    "until": "L4",
+    "size": 56,
+    "dy": 90,
+    "dx": -40
+   },
+   {
+    "label": "Tel Aviv",
+    "lon": 34.79,
+    "lat": 32.08,
+    "at": "L5e-0.6",
+    "until": "L6:one",
+    "tag": 1,
+    "dy": -170,
+    "size": 60
+   },
+   {
+    "label": "Mediterranean Sea",
+    "lon": 34.5,
+    "lat": 32.05,
+    "at": "L11:sea",
+    "until": "L11:comment",
+    "size": 52,
+    "dy": 0
+   },
+   {
+    "label": "Negev desert",
+    "lon": 34.55,
+    "lat": 31.2,
+    "at": "L9:negev",
+    "until": "L10:almost",
+    "tag": 0,
+    "size": 56,
+    "dy": 90
+   }
+  ],
+  "comment": {
+   "at": "L11:comment-0.25",
+   "until": "L11e+0.1",
+   "word": "SALT",
+   "word_at": "L11:comment",
+   "tease": "How Israel drinks|*the sea*",
+   "emoji": "🌊",
+   "dim": 0.62
+  }
+ }
+}

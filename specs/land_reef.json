@@ -1,0 +1,690 @@
+{
+ "id": "land_reef",
+ "account": "noamroz__",
+ "template": "land_flight",
+ "hook": "*Snow* to *coral*|in one day",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/land_reef_vo.wav",
+  "tempo": 1.1,
+  "lead": 0.08,
+  "maxpause": 0.2,
+  "gap": 0.14
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "two thousand meters": "2,000 meters",
+  "two hundred meters": "200 meters",
+  "forty kilometers": "40 kilometers",
+  "twenty twenty four": "2024",
+  "five percent": "5%",
+  "Four hundred and thirty kilometers": "430 kilometers"
+ },
+ "lines": [
+  {
+   "say": "This morning, snow. Tonight, a coral reef. Same country.",
+   "sub_he": [
+    "בבוקר, שלג.",
+    "בערב, שונית אלמוגים.",
+    "אותה מדינה."
+   ]
+  },
+  {
+   "say": "We start at the top. Mount Hermon, more than two thousand meters up.",
+   "sub_he": [
+    "מתחילים מלמעלה.",
+    "החרמון, יותר מאלפיים מטר גובה."
+   ]
+  },
+  {
+   "say": "Now watch the height, and don't blink.",
+   "sub_he": [
+    "עכשיו תסתכלו על הגובה,|ואל תמצמצו."
+   ]
+  },
+  {
+   "say": "Down past the Golan, to the Sea of Galilee. We're already two hundred meters below the ocean.",
+   "sub_he": [
+    "יורדים מהגולן, עד לכינרת.",
+    "אנחנו כבר מאתיים מטר|מתחת לפני הים."
+   ]
+  },
+  {
+   "say": "And we keep going down. The Jordan Valley. Hotter. Drier.",
+   "sub_he": [
+    "וממשיכים לרדת.",
+    "בקעת הירדן.",
+    "חם יותר.",
+    "יבש יותר."
+   ]
+  },
+  {
+   "say": "Here. The Dead Sea. The lowest place on land, on Earth.",
+   "sub_he": [
+    "הנה.",
+    "ים המלח.",
+    "המקום הנמוך ביותר|ביבשה, בעולם."
+   ]
+  },
+  {
+   "say": "Your ears popped twice, and it's not even lunch.",
+   "sub_he": [
+    "האוזניים נסתמו לכם פעמיים,|ועוד לא הגענו לצהריים."
+   ]
+  },
+  {
+   "say": "Now, desert. A crater forty kilometers long. But nothing hit it. Water carved it.",
+   "sub_he": [
+    "עכשיו, מדבר.",
+    "מכתש באורך 40 קילומטר.",
+    "אבל שום דבר לא פגע בו.",
+    "מים חצבו אותו."
+   ]
+  },
+  {
+   "say": "Straight on, down the Arava, to one tiny beach.",
+   "sub_he": [
+    "ישר דרומה, לאורך הערבה,|עד לחוף אחד קטן."
+   ]
+  },
+  {
+   "say": "Put on a mask. Look down.",
+   "sub_he": [
+    "שימו מסכה.",
+    "תסתכלו למטה."
+   ]
+  },
+  {
+   "say": "A coral reef. And not just any reef. In twenty twenty four, one of the worst heat waves on Earth for corals hit right here.",
+   "sub_he": [
+    "שונית אלמוגים.",
+    "ולא סתם שונית.",
+    "ב-2024, אחד מגלי החום|הקשים בעולם לאלמוגים|פגע בדיוק כאן."
+   ]
+  },
+  {
+   "say": "Anywhere else, scientists say, a reef would have died. Here, about five percent of the corals turned white, and most of those came back.",
+   "sub_he": [
+    "מדענים אומרים שבכל מקום אחר|השונית הייתה מתה.",
+    "כאן, רק כ-5% מהאלמוגים הלבינו,|ורובם התאוששו."
+   ]
+  },
+  {
+   "say": "Four hundred and thirty kilometers. Snow, desert, coral.",
+   "sub_he": [
+    "430 קילומטר.",
+    "שלג, מדבר, אלמוגים."
+   ]
+  },
+  {
+   "say": "But that sea in the middle is disappearing. Comment DEAD SEA, and I'll send it to you.",
+   "sub_he": [
+    "אבל הים הזה באמצע הולך ונעלם.",
+    "כתבו DEAD SEA בתגובות|ואשלח לכם."
+   ]
+  },
+  {
+   "say": "And if you leave now, you're back in the snow by morning.",
+   "sub_he": [
+    "ואם תצאו עכשיו,|עד הבוקר תהיו שוב בשלג."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Pictures: Landsat 8, heights: NASA SRTM",
+   "at": "L0:tonight",
+   "until": "L1e",
+   "year": 2016
+  },
+  {
+   "label": "Israel Water Authority, Dec 2026",
+   "at": "L5:lowest",
+   "until": "L5e"
+  },
+  {
+   "label": "NASA Earth Observatory",
+   "at": "L7:forty",
+   "until": "L7e"
+  },
+  {
+   "label": "Mongabay",
+   "at": "L10:twenty",
+   "until": "L11e",
+   "year": 2025
+  },
+  {
+   "label": "Distance: our measure on the map",
+   "at": "L12",
+   "until": "L12e"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "covers/land_reef_bg.jpg",
+  "line1": "Snow to coral",
+  "line2": "ONE DAY",
+  "sub": "IN ONE SMALL COUNTRY",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "grounds": [
+   [
+    0,
+    "ter"
+   ]
+  ],
+  "hook_y": 400,
+  "loop_at": "L14:snow",
+  "hook_back": 0.7,
+  "subs_from": "L1",
+  "cams": [
+   [
+    0,
+    35.79,
+    33.33,
+    19,
+    23,
+    190
+   ],
+   [
+    "L0e",
+    35.79,
+    33.31,
+    24,
+    26,
+    187
+   ],
+   [
+    "L1e",
+    35.79,
+    33.32,
+    18,
+    24,
+    184
+   ],
+   [
+    "L2e",
+    35.75,
+    33.2,
+    24,
+    26,
+    184
+   ],
+   [
+    "L3:galilee",
+    35.6,
+    32.86,
+    32,
+    30,
+    181
+   ],
+   [
+    "L3e",
+    35.58,
+    32.76,
+    33,
+    28,
+    180
+   ],
+   [
+    "L4e",
+    35.55,
+    32.15,
+    42,
+    27,
+    180
+   ],
+   [
+    "L5:sea",
+    35.5,
+    31.66,
+    50,
+    29,
+    181
+   ],
+   [
+    "L5e",
+    35.46,
+    31.42,
+    48,
+    30,
+    183
+   ],
+   [
+    "L6e",
+    35.38,
+    31.08,
+    46,
+    32,
+    190
+   ],
+   [
+    "L7:crater",
+    34.86,
+    30.62,
+    58,
+    52,
+    205
+   ],
+   [
+    "L7e",
+    34.82,
+    30.6,
+    46,
+    58,
+    222
+   ],
+   [
+    "L8:down",
+    34.99,
+    30.3,
+    44,
+    34,
+    200
+   ],
+   [
+    "L8e",
+    34.945,
+    29.55,
+    24,
+    34,
+    194
+   ],
+   [
+    "L9e",
+    34.93,
+    29.5,
+    14,
+    62,
+    192
+   ],
+   [
+    "L11e",
+    34.95,
+    29.6,
+    40,
+    80,
+    200
+   ],
+   [
+    "L12+0.7",
+    35.1,
+    31.35,
+    345,
+    90,
+    360
+   ],
+   [
+    "L12e",
+    35.12,
+    31.45,
+    325,
+    90,
+    360
+   ],
+   [
+    "L13:middle",
+    35.47,
+    31.45,
+    120,
+    78,
+    362
+   ],
+   [
+    "L13e",
+    35.47,
+    31.45,
+    96,
+    72,
+    366
+   ],
+   [
+    "L14:back",
+    35.52,
+    32.3,
+    80,
+    50,
+    460
+   ],
+   [
+    "L14:snow",
+    35.76,
+    33.24,
+    28,
+    27,
+    540
+   ],
+   [
+    "END",
+    35.79,
+    33.33,
+    19,
+    23,
+    550
+   ]
+  ],
+  "heights": {
+   "at": "L1:mount",
+   "until": "L9:look",
+   "pts": [
+    [
+     35.8,
+     33.33
+    ],
+    [
+     35.76,
+     33.22
+    ],
+    [
+     35.7,
+     33.02
+    ],
+    [
+     35.645,
+     32.9
+    ],
+    [
+     35.59,
+     32.82
+    ],
+    [
+     35.57,
+     32.6
+    ],
+    [
+     35.56,
+     32.25
+    ],
+    [
+     35.53,
+     31.9
+    ],
+    [
+     35.49,
+     31.62
+    ],
+    [
+     35.46,
+     31.33
+    ],
+    [
+     35.36,
+     31.02
+    ],
+    [
+     35.0,
+     30.8
+    ],
+    [
+     34.83,
+     30.62
+    ],
+    [
+     35.02,
+     30.35
+    ],
+    [
+     35.08,
+     30.0
+    ],
+    [
+     35.0,
+     29.68
+    ],
+    [
+     34.945,
+     29.545
+    ]
+   ],
+   "prog": [
+    [
+     "L1",
+     0
+    ],
+    [
+     "L2",
+     0.02
+    ],
+    [
+     "L2e",
+     1.2
+    ],
+    [
+     "L3:golan",
+     2.0
+    ],
+    [
+     "L3:galilee",
+     3.9
+    ],
+    [
+     "L3:already",
+     4.1
+    ],
+    [
+     "L4",
+     4.4
+    ],
+    [
+     "L4e",
+     6.9
+    ],
+    [
+     "L5:here",
+     7.4
+    ],
+    [
+     "L5:sea",
+     8.2
+    ],
+    [
+     "L5e",
+     9.0
+    ],
+    [
+     "L6e",
+     9.9
+    ],
+    [
+     "L7:crater",
+     11.8
+    ],
+    [
+     "L7e",
+     12.2
+    ],
+    [
+     "L8:down",
+     13.4
+    ],
+    [
+     "L8e",
+     16.0
+    ]
+   ]
+  },
+  "photos": [
+   {
+    "src": "photos/mw_negev.jpg",
+    "at": "L7:crater-0.2",
+    "until": "L7e+0.1",
+    "focus": 0.5
+   },
+   {
+    "src": "photos/lf_reefa.jpg",
+    "at": "L9:look",
+    "until": "L10:in"
+   },
+   {
+    "src": "photos/lf_reefe.jpg",
+    "at": "L10:in-0.25",
+    "until": "L11"
+   },
+   {
+    "src": "photos/lf_reefb.jpg",
+    "at": "L11-0.25",
+    "until": "L12"
+   }
+  ],
+  "heads": [
+   {
+    "text": "Ramon *Crater*",
+    "at": "L7:crater",
+    "until": "L7e",
+    "size": 110,
+    "y": 380
+   },
+   {
+    "text": "Heat wave, *2024*",
+    "at": "L10:twenty",
+    "until": "L10e+0.1",
+    "size": 96,
+    "y": 350
+   }
+  ],
+  "borders": [
+   {
+    "at": "L12",
+    "until": "L13:middle",
+    "w": 4
+   }
+  ],
+  "bigs": [
+   {
+    "value": 5,
+    "from": 0,
+    "prefix": "about ",
+    "suffix": "%",
+    "label": "of the corals turned white",
+    "at": "L11:about",
+    "until": "L11e+0.2",
+    "y": 370,
+    "size": 160
+   },
+   {
+    "value": 430,
+    "from": 0,
+    "suffix": " km",
+    "label": "snow to coral",
+    "at": "L12",
+    "until": "L12e+0.2",
+    "y": 330,
+    "size": 150
+   }
+  ],
+  "places": [
+   {
+    "label": "Mount Hermon",
+    "lon": 35.8,
+    "lat": 33.33,
+    "at": "L1:mount",
+    "until": "L2:watch",
+    "tag": 1,
+    "dy": -150,
+    "size": 60
+   },
+   {
+    "label": "Sea of Galilee",
+    "lon": 35.59,
+    "lat": 32.81,
+    "at": "L3:galilee",
+    "until": "L3e",
+    "size": 60,
+    "dy": 0
+   },
+   {
+    "label": "Jordan Valley",
+    "lon": 35.56,
+    "lat": 32.2,
+    "at": "L4:jordan",
+    "until": "L4e",
+    "tag": 1,
+    "size": 58,
+    "dy": -110
+   },
+   {
+    "label": "Dead Sea",
+    "lon": 35.49,
+    "lat": 31.56,
+    "at": "L5:dead",
+    "until": "L5e",
+    "size": 72,
+    "dy": 0
+   },
+   {
+    "label": "Eilat",
+    "lon": 34.945,
+    "lat": 29.55,
+    "at": "L8:tiny",
+    "until": "L9:look",
+    "tag": 1,
+    "size": 64,
+    "dy": -140
+   },
+   {
+    "label": "Snow",
+    "lon": 35.8,
+    "lat": 33.33,
+    "at": "L12:snow",
+    "until": "L13",
+    "tag": 1,
+    "size": 60,
+    "dx": -260,
+    "dy": 0
+   },
+   {
+    "label": "Desert",
+    "lon": 34.83,
+    "lat": 30.62,
+    "at": "L12:desert",
+    "until": "L13",
+    "tag": 1,
+    "size": 60,
+    "dx": -230,
+    "dy": -40
+   },
+   {
+    "label": "Coral",
+    "lon": 34.93,
+    "lat": 29.5,
+    "at": "L12:coral",
+    "until": "L13",
+    "tag": 1,
+    "size": 60,
+    "dx": -230,
+    "dy": 0
+   },
+   {
+    "label": "Dead Sea",
+    "lon": 35.47,
+    "lat": 31.45,
+    "at": "L13",
+    "until": "L13:comment",
+    "tag": 1,
+    "dx": -250,
+    "dy": -120,
+    "size": 62
+   }
+  ],
+  "comment": {
+   "at": "L13:comment-0.25",
+   "until": "L13e+0.1",
+   "word": "DEAD SEA",
+   "word_at": "L13:comment",
+   "tease": "Watch it *disappear*|from space",
+   "emoji": "🌊",
+   "dim": 0.62
+  }
+ }
+}

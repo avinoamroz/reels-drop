@@ -1,0 +1,804 @@
+{
+ "id": "land_birds",
+ "account": "noamroz__",
+ "template": "land_flight",
+ "hook": "*500* *million* birds,|one tiny country",
+ "music": {
+  "bed": "journey",
+  "lufs": -16
+ },
+ "voice": {
+  "file": "voice/land_birds_vo.wav",
+  "tempo": 1.05,
+  "lead": 0.08,
+  "maxpause": 0.2,
+  "gap": 0.14
+ },
+ "layout": {
+  "safe": true,
+  "enforce": true
+ },
+ "is_ai_generated": true,
+ "subs_replace": {
+  "Five hundred million": "500 million",
+  "five hundred million": "500 million",
+  "three hundred thousand": "300,000",
+  "seventy percent": "70%"
+ },
+ "lines": [
+  {
+   "say": "Five hundred million birds fly over this tiny country. Twice a year.",
+   "sub_he": [
+    "500 מיליון ציפורים|עפות מעל המדינה הקטנה הזאת.",
+    "פעמיים בשנה."
+   ]
+  },
+  {
+   "say": "Watch the map. They come from Europe, and from Asia.",
+   "sub_he": [
+    "תסתכלו על המפה.",
+    "הן מגיעות מאירופה ומאסיה."
+   ]
+  },
+  {
+   "say": "And the big ones all have the same problem. This. The sea.",
+   "sub_he": [
+    "ולגדולות שבהן יש אותה בעיה.",
+    "זאת.",
+    "הים."
+   ]
+  },
+  {
+   "say": "They don't flap all the way. They ride warm air that rises from the land. No land, no lift.",
+   "sub_he": [
+    "הן לא מנפנפות כל הדרך.",
+    "הן רוכבות על אוויר חם|שעולה מהיבשה.",
+    "אין יבשה, אין מי שירים אותן."
+   ]
+  },
+  {
+   "say": "So they go around. And around the corner, there is one narrow road. Israel.",
+   "sub_he": [
+    "אז הן עוקפות.",
+    "ומעבר לפינה,|יש דרך צרה אחת.",
+    "ישראל."
+   ]
+  },
+  {
+   "say": "White storks. More than three hundred thousand in one autumn.",
+   "sub_he": [
+    "חסידות לבנות.",
+    "יותר מ-300,000 בסתיו אחד."
+   ]
+  },
+  {
+   "say": "Lesser spotted eagles. Almost every one on Earth.",
+   "sub_he": [
+    "עיט חורש.",
+    "כמעט כל העיטים האלה בעולם."
+   ]
+  },
+  {
+   "say": "Now look at the same sky, with fighter jets in it.",
+   "sub_he": [
+    "ועכשיו אותם שמיים,|עם מטוסי קרב."
+   ]
+  },
+  {
+   "say": "The air force lost more planes to birds than to enemies.",
+   "sub_he": [
+    "חיל האוויר איבד יותר מטוסים|לציפורים מאשר לאויב."
+   ]
+  },
+  {
+   "say": "So a scientist got into a glider, and flew with them. He mapped their roads in the sky.",
+   "sub_he": [
+    "אז מדען אחד עלה על דאון,|וטס יחד איתן.",
+    "הוא מיפה את הדרכים שלהן בשמיים."
+   ]
+  },
+  {
+   "say": "The jets moved. And crashes with birds fell by more than seventy percent.",
+   "sub_he": [
+    "המטוסים זזו.",
+    "וההתנגשויות עם ציפורים|ירדו ביותר מ-70%."
+   ]
+  },
+  {
+   "say": "The birds never knew.",
+   "sub_he": [
+    "הציפורים אף פעם לא ידעו."
+   ]
+  },
+  {
+   "say": "And at the bottom of the map, they fly right past a coral reef. Comment REEF, and I'll send it to you.",
+   "sub_he": [
+    "ובתחתית המפה,|הן עוברות מעל שונית אלמוגים.",
+    "כתבו REEF בתגובות ואשלח לכם."
+   ]
+  },
+  {
+   "say": "In spring, they turn around. All five hundred million.",
+   "sub_he": [
+    "באביב, הן מסתובבות חזרה.",
+    "כל ה-500 מיליון."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Tel Aviv University figure, Jewish Virtual Library",
+   "at": "L0:million",
+   "until": "L1e"
+  },
+  {
+   "label": "Moment magazine",
+   "at": "L3:ride",
+   "until": "L3e",
+   "year": 2011
+  },
+  {
+   "label": "Krumenacker, counts in Israel",
+   "at": "L5:more",
+   "until": "L6e"
+  },
+  {
+   "label": "Yossi Leshem in Moment magazine",
+   "at": "L8:lost",
+   "until": "L9e",
+   "year": 2011
+  },
+  {
+   "label": "Jerusalem Post (76%), Moment (88%)",
+   "at": "L10:fell",
+   "until": "L10e"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "covers/land_birds_bg.jpg",
+  "line1": "500 million birds",
+  "line2": "ONE ROAD",
+  "sub": "WHY THEY ALL FLY OVER ISRAEL",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "data": {
+  "grounds": [
+   [
+    0,
+    "wide"
+   ],
+   [
+    "L4:narrow",
+    "ter"
+   ],
+   [
+    "L13",
+    "wide"
+   ]
+  ],
+  "hook_y": 390,
+  "loop_at": "L13:all",
+  "hook_back": 0.4,
+  "subs_from": "L1",
+  "flow": [
+   {
+    "at": 0
+   }
+  ],
+  "flow_speed": 0.045,
+  "flow_back": "L13",
+  "wcams": [
+   [
+    0,
+    34.5,
+    31.5,
+    3300
+   ],
+   [
+    "L0e",
+    34.5,
+    32.5,
+    3900
+   ],
+   [
+    "L1:asia",
+    36,
+    35.5,
+    4500
+   ],
+   [
+    "L2",
+    33,
+    35.5,
+    4350
+   ],
+   [
+    "L2:sea",
+    26,
+    35.5,
+    4000
+   ],
+   [
+    "L4",
+    30,
+    35.5,
+    3800
+   ],
+   [
+    "L4:corner",
+    34.6,
+    34.5,
+    2100
+   ],
+   [
+    "L4:narrow+0.7",
+    35.1,
+    31.6,
+    1150
+   ],
+   [
+    "L13",
+    35,
+    30.5,
+    1900
+   ],
+   [
+    "L13:all",
+    34.7,
+    31,
+    2900
+   ],
+   [
+    "END",
+    34.5,
+    31.5,
+    3300
+   ]
+  ],
+  "cams": [
+   [
+    "L4:narrow",
+    35.1,
+    31.35,
+    345,
+    90,
+    0
+   ],
+   [
+    "L4e",
+    35.1,
+    31.45,
+    300,
+    84,
+    0
+   ],
+   [
+    "L5",
+    35.5,
+    32.75,
+    60,
+    40,
+    176
+   ],
+   [
+    "L5e",
+    35.53,
+    32.45,
+    44,
+    30,
+    181
+   ],
+   [
+    "L6e",
+    35.53,
+    31.95,
+    44,
+    28,
+    182
+   ],
+   [
+    "L7",
+    35.5,
+    31.75,
+    46,
+    28,
+    182
+   ],
+   [
+    "L8e",
+    35.36,
+    31.15,
+    50,
+    30,
+    190
+   ],
+   [
+    "L9:glider",
+    35.2,
+    30.95,
+    46,
+    34,
+    194
+   ],
+   [
+    "L9:mapped",
+    35.1,
+    31.3,
+    170,
+    70,
+    290
+   ],
+   [
+    "L9e",
+    35.05,
+    31.45,
+    330,
+    90,
+    360
+   ],
+   [
+    "L10e",
+    35.05,
+    31.4,
+    310,
+    90,
+    361
+   ],
+   [
+    "L11e",
+    35.05,
+    30.6,
+    180,
+    80,
+    361
+   ],
+   [
+    "L12:bottom",
+    35.0,
+    29.9,
+    80,
+    68,
+    361
+   ],
+   [
+    "L12:reef",
+    34.95,
+    29.56,
+    34,
+    60,
+    362
+   ],
+   [
+    "L12e",
+    34.945,
+    29.54,
+    30,
+    58,
+    364
+   ],
+   [
+    "L13+0.7",
+    34.94,
+    29.55,
+    60,
+    66,
+    364
+   ]
+  ],
+  "thermal": {
+   "at": "L3",
+   "until": "L4"
+  },
+  "borders": [
+   {
+    "at": "L4:narrow+0.4",
+    "until": "L5",
+    "w": 4
+   },
+   {
+    "at": "L9:roads",
+    "until": "L11",
+    "w": 4
+   }
+  ],
+  "flock": [
+   {
+    "at": "L5",
+    "until": "L6",
+    "scr": [
+     [
+      250,
+      1480
+     ],
+     [
+      420,
+      1000
+     ],
+     [
+      500,
+      700
+     ],
+     [
+      540,
+      540
+     ]
+    ],
+    "n": 230,
+    "size": 34,
+    "spread": 150
+   },
+   {
+    "at": "L6",
+    "until": "L7",
+    "scr": [
+     [
+      250,
+      1480
+     ],
+     [
+      420,
+      1000
+     ],
+     [
+      500,
+      700
+     ],
+     [
+      540,
+      540
+     ]
+    ],
+    "n": 120,
+    "size": 46,
+    "spread": 160,
+    "col": "#3A2413"
+   },
+   {
+    "at": "L7",
+    "until": "L9",
+    "scr": [
+     [
+      250,
+      1480
+     ],
+     [
+      420,
+      1000
+     ],
+     [
+      500,
+      700
+     ],
+     [
+      540,
+      540
+     ]
+    ],
+    "n": 170,
+    "size": 34,
+    "spread": 160
+   },
+   {
+    "at": "L9",
+    "until": "L9:mapped",
+    "scr": [
+     [
+      250,
+      1480
+     ],
+     [
+      420,
+      1000
+     ],
+     [
+      500,
+      700
+     ],
+     [
+      540,
+      540
+     ]
+    ],
+    "n": 150,
+    "size": 36,
+    "spread": 150
+   },
+   {
+    "at": "L11",
+    "until": "L12:comment",
+    "scr": [
+     [
+      540,
+      480
+     ],
+     [
+      520,
+      800
+     ],
+     [
+      500,
+      1300
+     ]
+    ],
+    "go": "flat",
+    "n": 200,
+    "size": 28,
+    "spread": 170
+   }
+  ],
+  "photos": [
+   {
+    "src": "photos/lf_stork2.jpg",
+    "at": "L5",
+    "until": "L5:more-0.1",
+    "focus": 0.45
+   },
+   {
+    "src": "photos/lf_eagle3.jpg",
+    "at": "L6",
+    "until": "L6e+0.1",
+    "focus": 0.45
+   }
+  ],
+  "jets": [
+   {
+    "at": "L7:fighter",
+    "until": "L9",
+    "paths": [
+     [
+      -150,
+      1250,
+      1250,
+      560,
+      0
+     ],
+     [
+      1250,
+      1180,
+      -150,
+      700,
+      0.8
+     ],
+     [
+      -150,
+      760,
+      1250,
+      1050,
+      1.6
+     ]
+    ],
+    "again": 2.4,
+    "size": 92,
+    "dur": 1.7
+   },
+   {
+    "at": "L9:glider",
+    "until": "L9:mapped",
+    "paths": [
+     [
+      330,
+      1080,
+      560,
+      760,
+      0
+     ]
+    ],
+    "kind": "glider",
+    "dur": 3.4,
+    "size": 120
+   },
+   {
+    "at": "L10",
+    "until": "L11",
+    "paths": [
+     [
+      860,
+      1330,
+      800,
+      480,
+      0
+     ],
+     [
+      930,
+      1500,
+      880,
+      480,
+      0.7
+     ]
+    ],
+    "again": 2.2,
+    "size": 70,
+    "dur": 1.8
+   }
+  ],
+  "skyroads": [
+   {
+    "at": "L9:roads-0.3",
+    "until": "L11",
+    "roads": [
+     [
+      [
+       35.6,
+       33.2
+      ],
+      [
+       35.55,
+       32.6
+      ],
+      [
+       35.45,
+       31.9
+      ],
+      [
+       35.3,
+       31.2
+      ],
+      [
+       34.95,
+       30.4
+      ],
+      [
+       34.75,
+       29.7
+      ]
+     ],
+     [
+      [
+       35.25,
+       33.0
+      ],
+      [
+       35.05,
+       32.4
+      ],
+      [
+       34.95,
+       31.8
+      ],
+      [
+       34.75,
+       31.2
+      ],
+      [
+       34.45,
+       30.6
+      ]
+     ]
+    ]
+   }
+  ],
+  "heads": [
+   {
+    "text": "No land, *no* *lift*",
+    "at": "L3:no",
+    "until": "L4",
+    "size": 100,
+    "y": 380
+   },
+   {
+    "text": "More planes lost|to *birds* than *enemies*",
+    "at": "L8:lost",
+    "until": "L9",
+    "size": 84,
+    "y": 330
+   }
+  ],
+  "bigs": [
+   {
+    "value": 300000,
+    "step": 1000,
+    "suffix": "+",
+    "label": "white storks in one autumn",
+    "at": "L5:more",
+    "until": "L6",
+    "y": 370,
+    "size": 170,
+    "dur": 1.6
+   },
+   {
+    "value": 100,
+    "from": 90,
+    "prefix": "almost ",
+    "suffix": "%",
+    "label": "of lesser spotted eagles on Earth",
+    "at": "L6:almost",
+    "until": "L7",
+    "y": 370,
+    "size": 150
+   },
+   {
+    "value": 70,
+    "from": 30,
+    "suffix": "%+",
+    "label": "fewer crashes with birds",
+    "at": "L10:fell",
+    "until": "L11",
+    "y": 340,
+    "size": 170
+   }
+  ],
+  "places": [
+   {
+    "label": "Israel",
+    "lon": 35.0,
+    "lat": 31.5,
+    "at": "L0:this",
+    "until": "L1",
+    "tag": 1,
+    "dy": 150,
+    "dx": -190,
+    "size": 64
+   },
+   {
+    "label": "Europe",
+    "lon": 23,
+    "lat": 50,
+    "at": "L1:europe",
+    "until": "L2",
+    "size": 72,
+    "dy": 0
+   },
+   {
+    "label": "Asia",
+    "lon": 49,
+    "lat": 47,
+    "at": "L1:asia",
+    "until": "L2",
+    "size": 72,
+    "dy": 0
+   },
+   {
+    "label": "Africa",
+    "lon": 25,
+    "lat": 23,
+    "at": "L1:europe",
+    "until": "L2:this",
+    "size": 72,
+    "dy": 0
+   },
+   {
+    "label": "Mediterranean Sea",
+    "lon": 24,
+    "lat": 34.6,
+    "at": "L2:this",
+    "until": "L3",
+    "size": 66,
+    "dy": 0
+   },
+   {
+    "label": "Israel",
+    "lon": 35.0,
+    "lat": 31.4,
+    "at": "L4:israel",
+    "until": "L5",
+    "tag": 1,
+    "dx": -230,
+    "dy": -60,
+    "size": 72
+   },
+   {
+    "label": "Eilat",
+    "lon": 34.945,
+    "lat": 29.55,
+    "at": "L12:right",
+    "until": "L12:comment",
+    "tag": 1,
+    "dy": -160,
+    "size": 64
+   }
+  ],
+  "comment": {
+   "at": "L12:comment-0.25",
+   "until": "L12e+0.1",
+   "word": "REEF",
+   "word_at": "L12:comment",
+   "tease": "From *snow* to *coral*|in one day",
+   "emoji": "🐠",
+   "dim": 0.62
+  }
+ }
+}

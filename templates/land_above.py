@@ -24,6 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.jo
 import numpy as np
 from common import *
 import common as CM
+import hesubs
 from build80 import rich, fmtv
 DATA = os.environ.get("LAND_DATA", "/home/user/land_data")
 CX = 490; FY = 900.0                                             # screen y of the camera target
@@ -147,6 +148,7 @@ def run(S):
     CM_ = D.get("comment"); DR = D.get("drop"); BR = D.get("borders"); BD = D.get("birds")
     HOOK = hook_make(S, size=D.get("hook_size", 112)); HE_ = A(D.get("hook_until"), T.E(0)); HY = D.get("hook_y", 400)
     CH = sub_chunks(T, S.get("subs_replace")); CH = [c for c in CH if c[1] >= A(D.get("subs_from"), 0.0) - 0.01]
+    CHE = [c for c in hesubs.he_chunks(S, T) if c[1] >= A(D.get("subs_from"), 0.0) - 0.01]
     PT = D.get("pits"); PITS = []
     if PT:
         g = np.random.default_rng(7); pp = np.array(PT["pts"], float)
@@ -314,7 +316,7 @@ def run(S):
                 ka = seg(t, A(CM_["word_at"]), A(CM_["word_at"]) + 0.3); WG.emo(cv, CM_["emoji"], CX, 560, 190, ca)
                 for i, l in enumerate(CM_["tease"].split("|")): rich(cv, l, 735 + i * 84, 72, ca)
                 cv.rrect(110, 900, 760, 290, 60, YEL, ca * ka); cv.text("Comment", CX, 965, 60, "#0B1730", ca * ka, shadow=False); cv.text(CM_["word"], CX, 1085, 150, "#0B1730", ca * ka, shadow=False, maxw=700)
-        draw_sources(cv, S, T, t); draw_subs(cv, CH, t); out = cv.out()
+        draw_sources(cv, S, T, t); hesubs.draw(cv, CH, CHE, t); out = cv.out()
         if lp: out = paste_hook(out, HOOK, 0.5, 9, y=HY) if t > LOOP + D.get("hook_back", 0.9) else out
         else: out = paste_hook(out, HOOK, t, HE_, y=HY)
         return out if out.dtype == np.uint8 else np.clip(out, 0, 255).astype(np.uint8)
