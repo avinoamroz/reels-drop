@@ -1,0 +1,344 @@
+{
+ "id": "facts_iraqi",
+ "account": "noamroz__",
+ "template": "he_facts",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/or_iq_immig1951.jpg",
+  "focus": [
+   0.7,
+   0.4
+  ],
+  "line1": "מי המציא",
+  "line2": "את הסביח?"
+ },
+ "hook": "מי המציא את|*הסביח?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "pron": {
+  "off": true
+ },
+ "voice": {
+  "file": "voice/facts_iraqi_vo.wav",
+  "lang": "he",
+  "tempo": 1.08,
+  "gap": 0.14,
+  "maxpause": 0.2,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "sources": [
+  {
+   "label": "Wikipedia; National Library of Israel",
+   "year": 2026
+  }
+ ],
+ "lines": [
+  {
+   "say": "מי המציא את הסביח?",
+   "sub_en": "Who invented the sabich?",
+   "scene": {
+    "visual": {
+     "type": "emoji",
+     "emoji": "🥙",
+     "at": 0,
+     "size": 420,
+     "y": 620
+    }
+   }
+  },
+  {
+   "say": "צבי חלבי, יליד בגדאד, עם קיוסק ברמת גן, ליד התחנה האחרונה של קו ששים ושלוש.",
+   "sub_en": "Tzvi Halabi, born in Baghdad.|His kiosk was in Ramat Gan,|by the last stop of bus 63.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": [
+     {
+      "text": "צבי חלבי",
+      "at": 0
+     },
+     {
+      "text": "רמת גן",
+      "at": "L1:ברמת"
+     },
+     {
+      "text": "קו 63",
+      "at": "L1:קו"
+     }
+    ],
+    "visual": [
+     {
+      "type": "emoji",
+      "emoji": "🥙",
+      "at": 0.1,
+      "size": 330,
+      "y": 760
+     },
+     {
+      "type": "emoji",
+      "emoji": "🚌",
+      "at": "L1:קו",
+      "size": 330,
+      "y": 1070
+     }
+    ]
+   }
+  },
+  {
+   "say": "ביצה וחציל, ארוחת הבקר של שבת של יהודי עיראק. הוא פשוט הכניס אותה לפיתה.",
+   "sub_en": "Egg and eggplant:|Shabbat breakfast in Iraq.|He just put it in a pita.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": "ארוחת הבוקר|של שבת",
+    "visual": {
+     "type": "chips",
+     "y": 880,
+     "items": [
+      {
+       "emoji": "🥚",
+       "text": "ביצה",
+       "at": "L2:ביצה"
+      },
+      {
+       "emoji": "🍆",
+       "text": "חציל",
+       "at": "L2:וחציל"
+      },
+      {
+       "emoji": "🥙",
+       "text": "לתוך פיתה",
+       "at": "L2:לפיתה-0.2"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "והעמבה? גם היא הגיעה אתם.",
+   "sub_en": "And the amba?|It came with them too.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": "והעמבה?",
+    "visual": {
+     "type": "emoji",
+     "emoji": "🥭",
+     "at": 0.1,
+     "size": 440,
+     "y": 880
+    }
+   }
+  },
+  {
+   "say": "אלף תשע מאות שלושים ושתים. עיראק שולחת נגנים לקונגרס המוזיקה הערבית בקהיר. כל הנגנים יהודים. רק הזמר לא.",
+   "sub_en": "1932.|Iraq sends musicians to Cairo.|All the players are Jewish.|Only the singer isn't.",
+   "scene": {
+    "src": "National Library of Israel",
+    "head": [
+     {
+      "text": "1932",
+      "at": 0
+     },
+     {
+      "text": "קונגרס המוזיקה|הערבית, קהיר",
+      "at": "L4:עיראק"
+     },
+     {
+      "text": "כל הנגנים יהודים",
+      "at": "L4:כל"
+     },
+     {
+      "text": "רק הזמר לא",
+      "at": "L4:רק"
+     }
+    ],
+    "photo": "photos/spl_baghdad1918.jpg",
+    "credit": "Baghdad, 1910s, public domain",
+    "kb": [
+     0.5,
+     0.42,
+     1.2,
+     0.56,
+     0.42,
+     1.3
+    ],
+    "dim": 0.45,
+    "visual": [
+     {
+      "type": "grid",
+      "emoji": "🎻",
+      "n": 6,
+      "cols": 3,
+      "at": "L4:כל",
+      "step": 0.1,
+      "y": 800
+     },
+     {
+      "type": "emoji",
+      "emoji": "🎤",
+      "at": "L4:רק",
+      "size": 230,
+      "y": 1130
+     }
+    ]
+   }
+  },
+  {
+   "say": "האחים אל כויתי הלחינו להיטים בעיראק. סדאם חוסיין מחק את השמות שלהם.",
+   "sub_en": "The Al-Kuwaity brothers|wrote hits in Iraq.|Saddam Hussein|erased their names.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": [
+     {
+      "text": "האחים|אל-כוויתי",
+      "at": 0
+     },
+     {
+      "text": "השמות נמחקו",
+      "at": "L5:סדאם"
+     }
+    ],
+    "visual": {
+     "type": "chips",
+     "y": 880,
+     "items": [
+      {
+       "emoji": "🎻",
+       "text": "סאלח",
+       "at": 0.4
+      },
+      {
+       "emoji": "🪕",
+       "text": "דאוד",
+       "at": 0.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "והנכד? דודו טסה. הוא לקח את השירים לסבוב הופעות עם רדיוהד.",
+   "sub_en": "The grandson?|Dudu Tassa.|He took the songs|on tour with Radiohead.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": [
+     {
+      "text": "והנכד?",
+      "at": 0
+     },
+     {
+      "text": "דודו טסה",
+      "at": "L6:דודו"
+     },
+     {
+      "text": "דודו טסה|עם רדיוהד",
+      "at": "L6:רדיוהד"
+     }
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "🎸",
+     "at": "L6:דודו",
+     "size": 420,
+     "y": 880
+    }
+   }
+  },
+  {
+   "say": "וילד אחד מבגדאד, שלמה הלל, עזר להטיס לישראל מאה ועשרים אלף יהודים. אחר כך הוא היה יושב ראש הכנסת.",
+   "sub_en": "A boy from Baghdad, Shlomo Hillel,|helped fly 120,000 Jews to Israel.|Later, Speaker of the Knesset.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": [
+     {
+      "text": "שלמה הלל",
+      "at": 0
+     },
+     {
+      "text": "120,000 יהודים",
+      "at": "L7:מאה"
+     },
+     {
+      "text": "יושב ראש הכנסת",
+      "at": "L7:יושב"
+     }
+    ],
+    "photo": "photos/or_iq_immig1951.jpg",
+    "credit": "From Iraq, 1951, GPO, public domain",
+    "kb": [
+     0.62,
+     0.5,
+     1.0,
+     0.5,
+     0.5,
+     1.1
+    ],
+    "dim": 0.15
+   }
+  },
+  {
+   "say": "אז בפעם הבאה ששואלים אתכם עמבה? תגידו תודה לבגדאד.",
+   "sub_en": "So next time they ask: \"Amba?\"|Say: thank you, Baghdad.",
+   "scene": {
+    "head": [
+     {
+      "text": "עמבה?",
+      "at": 0
+     },
+     {
+      "text": "תודה, בגדאד!",
+      "at": "L8:תגידו"
+     }
+    ],
+    "photo": "photos/spl_baghdad.jpg",
+    "credit": "US DoD, CC BY 2.0",
+    "kb": [
+     0.3,
+     0.5,
+     1.0,
+     0.6,
+     0.5,
+     1.0
+    ],
+    "dim": 0.15,
+    "visual": {
+     "type": "emoji",
+     "emoji": "🥙",
+     "at": 0.1,
+     "size": 330,
+     "y": 900
+    }
+   }
+  },
+  {
+   "say": "כתבו עיראק, ואשלח לכם איך הם הגיעו.",
+   "sub_en": "Comment IRAQ,|and I'll send you their story.",
+   "scene": {
+    "head": "כתבו: עיראק",
+    "photo": "photos/hb_maabara.jpg",
+    "credit": "Jewish Agency, 1950, public domain",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.45,
+     0.5,
+     1.08
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "💬",
+     "at": 0.2,
+     "size": 220,
+     "y": 640
+    }
+   }
+  }
+ ],
+ "data": {
+  "hook_y": 1010
+ }
+}

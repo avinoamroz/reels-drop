@@ -1,0 +1,295 @@
+{
+ "id": "facts_ethiopian",
+ "account": "noamroz__",
+ "template": "he_facts",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/fe_sigd2.jpg",
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "line1": "יהודים שלא הכירו",
+  "line2": "את חנוכה?"
+ },
+ "hook": "יהודים שלא הכירו|את *חנוכה?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "pron": {
+  "off": true
+ },
+ "voice": {
+  "file": "voice/facts_ethiopian_vo.wav",
+  "lang": "he",
+  "tempo": 1.08,
+  "gap": 0.14,
+  "maxpause": 0.2,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "sources": [
+  {
+   "label": "Ono Academic College; Guinness World Records",
+   "year": 2024
+  }
+ ],
+ "lines": [
+  {
+   "say": "יהודים שלא הכירו את חנכה?",
+   "sub_en": "Jews who didn't know Hanukkah?",
+   "scene": {
+    "photo": "photos/fe_sigd2.jpg",
+    "credit": "Lizi Shaanan, CC BY 2.5",
+    "kb": [
+     0.5,
+     0.45,
+     1.0,
+     0.5,
+     0.45,
+     1.1
+    ]
+   }
+  },
+  {
+   "say": "יהודי אתיופיה. הם חיו כל כך רחוק, שחנכה ופורים בכלל לא הגיעו אליהם.",
+   "sub_en": "The Jews of Ethiopia.|They lived so far away,|that Hanukkah and Purim|never reached them.",
+   "scene": {
+    "src": "Ono Academic College",
+    "head": "יהודי אתיופיה",
+    "visual": {
+     "type": "chips",
+     "y": 880,
+     "items": [
+      {
+       "emoji": "🕎",
+       "text": "חנוכה? לא הגיע",
+       "at": "L1:שחנכה"
+      },
+      {
+       "emoji": "🎭",
+       "text": "פורים? לא הגיע",
+       "at": "L1:ופורים"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "אבל היה להם חג אחר. סיגד. חמשים יום אחרי יום כפור. צום, תפלה, וגעגוע לירושלים.",
+   "sub_en": "But they had another holiday.|Sigd.|50 days after Yom Kippur.|A fast, a prayer, for Jerusalem.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": [
+     {
+      "text": "חג אחר",
+      "at": 0
+     },
+     {
+      "text": "סיגד",
+      "at": "L2:סיגד"
+     },
+     {
+      "text": "50 יום|אחרי יום כיפור",
+      "at": "L2:חמשים"
+     }
+    ],
+    "photo": "photos/fe_sigd.jpg",
+    "credit": "Lizi Shaanan, CC BY 2.5",
+    "kb": [
+     0.35,
+     0.5,
+     1.0,
+     0.65,
+     0.5,
+     1.1
+    ],
+    "dim": 0.1
+   }
+  },
+  {
+   "say": "ומאז אלפים ושמונה, זה חג לאמי של כלנו.",
+   "sub_en": "Since 2008, it's a national holiday|for all of us.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": "חג לאומי|מאז 2008",
+    "visual": {
+     "type": "chips",
+     "y": 880,
+     "items": [
+      {
+       "flag": "IL",
+       "text": "של כולנו",
+       "at": "L3:של"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "אלף תשע מאות תשעים ואחת. מטוס אחד, אלף שמונים ושמונה אנשים. שיא עולם. ושני תינוקות נולדו בדרך.",
+   "sub_en": "1991.|One plane, 1,088 people.|A world record.|And two babies born on the way.",
+   "scene": {
+    "src": "Guinness World Records",
+    "head": [
+     {
+      "text": "1991, מטוס אחד",
+      "at": 0
+     },
+     {
+      "text": "1,088 אנשים",
+      "at": "L4:אלף#2"
+     },
+     {
+      "text": "שיא עולם",
+      "at": "L4:שיא"
+     },
+     {
+      "text": "ועוד שני תינוקות",
+      "at": "L4:ושני"
+     }
+    ],
+    "photo": "photos/fe_solomon.jpg",
+    "credit": "Michael Zarfati, CC BY-SA 3.0",
+    "kb": [
+     0.35,
+     0.5,
+     1.0,
+     0.6,
+     0.5,
+     1.1
+    ],
+    "dim": 0.1,
+    "visual": [
+     {
+      "type": "emoji",
+      "emoji": "👶",
+      "at": "L4:ושני",
+      "size": 200,
+      "y": 1100
+     }
+    ]
+   }
+  },
+  {
+   "say": "אלפים עשרים ואחת. עדן אלנה שרה את התו הכי גבוה בתולדות האירוויזיון.",
+   "sub_en": "2021.|Eden Alene sings|the highest note in Eurovision.",
+   "scene": {
+    "src": "BBC Music Magazine",
+    "head": [
+     {
+      "text": "2021",
+      "at": 0
+     },
+     {
+      "text": "עדן אלנה",
+      "at": "L5:עדן"
+     },
+     {
+      "text": "התו הכי גבוה|באירוויזיון",
+      "at": "L5:התו"
+     }
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "🎤",
+     "at": "L5:עדן",
+     "size": 430,
+     "y": 880
+    }
+   }
+  },
+  {
+   "say": "אלפים עשרים ושלוש. מארו טפרי, שעלה בגיל ארבע עשרה, מסים שני בעולם במרתון.",
+   "sub_en": "2023.|Maru Teferi, here since 14,|is second in the world|in the marathon.",
+   "scene": {
+    "src": "Wikipedia",
+    "head": [
+     {
+      "text": "2023",
+      "at": 0
+     },
+     {
+      "text": "מארו טפרי",
+      "at": "L6:מארו"
+     },
+     {
+      "text": "שני בעולם|במרתון",
+      "at": "L6:שני"
+     }
+    ],
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.4,
+     1.1
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "🥈",
+     "at": "L6:שני",
+     "size": 240,
+     "y": 1100
+    }
+   }
+  },
+  {
+   "say": "היום הם יותר ממאה שבעים ושבעה אלף. וכמעט חצי כבר נולדו כאן.",
+   "sub_en": "Today they are more than 177,000.|Almost half were born here.",
+   "scene": {
+    "src": "Israel's CBS, 2024",
+    "head": "בישראל היום",
+    "photo": "photos/bh_solomon1.jpg",
+    "credit": "Tsvika Israeli, CC BY-SA 3.0",
+    "kb": [
+     0.5,
+     0.4,
+     1.0,
+     0.5,
+     0.42,
+     1.1
+    ],
+    "dim": 0.35,
+    "visual": {
+     "type": "count",
+     "to": 177000,
+     "at": 0.6,
+     "sub": "וכמעט חצי נולדו כאן",
+     "y": 930
+    }
+   }
+  },
+  {
+   "say": "כתבו אתיופיה, ואשלח לכם איך הם הגיעו.",
+   "sub_en": "Comment ETHIOPIA,|and I'll send you their story.",
+   "scene": {
+    "head": "כתבו: אתיופיה",
+    "photo": "photos/bh_ethold.jpg",
+    "credit": "Tsvika Israeli, CC BY-SA 3.0",
+    "kb": [
+     0.72,
+     0.5,
+     1.0,
+     0.66,
+     0.5,
+     1.08
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "💬",
+     "at": 0.2,
+     "size": 220,
+     "y": 640
+    }
+   }
+  }
+ ],
+ "data": {
+  "hook_y": 1010
+ }
+}
