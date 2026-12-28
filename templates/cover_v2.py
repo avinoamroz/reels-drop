@@ -34,6 +34,17 @@ def _cover_crop(im, w, h, fx, fy):
     return cv2.warpAffine(im, M, (w, h), flags=cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
 
 
+def _he(txt): return any("\u05d0" <= ch <= "\u05ea" for ch in txt)
+
+
+def _he_line(cv, txt, y, sz, col, maxw=900):
+    """a Hebrew cover line (Heebo, right to left), shrunk to fit; returns the size used"""
+    from common import hebrew_img
+    while hebrew_img(txt, sz, col).shape[1] > maxw and sz > 60: sz -= 4
+    cv.image(hebrew_img(txt, sz, col), 540, y, 1.0, 1.0)
+    return sz
+
+
 def make(S, final, out_jpg, frame_grab=None):
     C = S.get("cover") or {}
     base = np.zeros((H, W, 3), np.float32) + np.array([0x30, 0x17, 0x0B], np.float32)      # navy #0B1730 (BGR)
@@ -53,10 +64,13 @@ def make(S, final, out_jpg, frame_grab=None):
     cv = Canvas(base)
     cv.rrect(44, 262, 992, 1396, 18, None, 0, stroke=GOLD, lw=3, sa=0.9)          # gold frame inset
     l1, l2 = C.get("line1", ""), C.get("line2", "")
-    cv.text(l1, 540, 1200, 86, WHITE, 1.0, maxw=900, shadow=True)
+    if _he(l1): _he_line(cv, l1, 1200, 96, (255, 255, 255))
+    else: cv.text(l1, 540, 1200, 86, WHITE, 1.0, maxw=900, shadow=True)
     sz = 168
-    while cv.tw(l2, sz) > 900 and sz > 90: sz -= 4
-    cv.text(l2, 540, 1200 + 62 + sz * 0.5, sz, GOLD, 1.0, maxw=900, shadow=True)
+    if _he(l2): sz = _he_line(cv, l2, 1200 + 62 + sz * 0.5, sz, (255, 201, 77))
+    else:
+        while cv.tw(l2, sz) > 900 and sz > 90: sz -= 4
+        cv.text(l2, 540, 1200 + 62 + sz * 0.5, sz, GOLD, 1.0, maxw=900, shadow=True)
     dy = 1200 + 62 + sz + 30
     cv.line([(420, dy), (660, dy)], GOLD, 3, 0.95)
     if C.get("sub"): HO.mono(cv, C["sub"], 540, dy + 58, 36, "#C9D6EA", 1.0, 3.0, maxw=900)

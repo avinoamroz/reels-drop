@@ -1,0 +1,301 @@
+{
+ "id": "facts_russian",
+ "account": "noamroz__",
+ "template": "he_facts",
+ "cover": {
+  "style": "v2",
+  "photo": "photos/pb_soviet.jpg",
+  "focus": [
+   0.45,
+   0.4
+  ],
+  "line1": "מי כמעט שילש",
+  "line2": "את המהנדסים?"
+ },
+ "hook": "מי שילש את|*המהנדסים?*",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "pron": {
+  "off": true
+ },
+ "voice": {
+  "file": "voice/facts_russian_vo.wav",
+  "lang": "he",
+  "tempo": 1.08,
+  "gap": 0.1,
+  "maxpause": 0.2,
+  "lead": 0.0,
+  "chain": "plain"
+ },
+ "sources": [
+  {
+   "label": "Eckstein and Weiss; JTA, 2004; Maariv",
+   "year": 2004
+  }
+ ],
+ "lines": [
+  {
+   "say": "מי כמעט שילש את מספר המהנדסים בישראל?",
+   "sub_en": "Who almost tripled|Israel's engineers?",
+   "scene": {
+    "photo": "photos/pb_soviet.jpg",
+    "credit": "Tsvika Israeli, CC BY-SA 3.0",
+    "kb": [
+     0.42,
+     0.4,
+     1.0,
+     0.46,
+     0.42,
+     1.12
+    ]
+   }
+  },
+  {
+   "say": "הרוסים. באלף תשע מאות שמונים ותשע היו כאן שלושים אלף. תוך ארבע שנים הגיעו עוד חמישים ושבעה אלף.",
+   "sub_en": "The Russians.|1989: 30,000 engineers.|In 4 years, 57,000 more.",
+   "scene": {
+    "head": "הרוסים",
+    "src": "Eckstein and co-authors",
+    "visual": {
+     "type": "bars",
+     "bars": [
+      {
+       "v": 30000,
+       "label": "1989",
+       "at": "L1:באלף+0.3",
+       "col": "#45A4DD"
+      },
+      {
+       "v": 57000,
+       "label": "הגיעו עד 1993",
+       "at": "L1:תוך+0.2",
+       "col": "#E8505B",
+       "prefix": "+"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "ולא רק מרוסיה. גם מאוקראינה, מבלארוס ומאוזבקיסטן.",
+   "sub_en": "And not only from Russia.|Ukraine, Belarus, Uzbekistan.",
+   "scene": {
+    "head": "לא רק מרוסיה",
+    "visual": {
+     "type": "chips",
+     "y": 880,
+     "items": [
+      {
+       "flag": "UA",
+       "text": "אוקראינה",
+       "at": "L2:מאוקראינה"
+      },
+      {
+       "flag": "BY",
+       "text": "בלארוס",
+       "at": "L2:מבלארוס"
+      },
+      {
+       "flag": "UZ",
+       "text": "אוזבקיסטן",
+       "at": "L2:ומאוזבקיסטן"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "ומה עם המוזיקאים? בפילהרמונית התבדחו: עולה שירד מהמטוס בלי כלי נגינה? הוא פסנתרן.",
+   "sub_en": "And the musicians?|The Philharmonic joked:|Landed with no instrument?|That's a pianist.",
+   "scene": {
+    "head": [
+     {
+      "text": "והמוזיקאים?",
+      "at": 0
+     },
+     {
+      "text": "בלי כלי נגינה?",
+      "at": "L3:עולה"
+     },
+     {
+      "text": "פסנתרן!",
+      "at": "L3:הוא"
+     }
+    ],
+    "photo": "photos/prb_orch1936.jpg",
+    "fit": "contain",
+    "kb": [
+     0.42,
+     0.5,
+     2.1,
+     0.58,
+     0.5,
+     2.3
+    ],
+    "credit": "Unknown author, public domain (1936)",
+    "src": "Jewish Journal",
+    "visual": {
+     "type": "emoji",
+     "emoji": "🎹",
+     "size": 300,
+     "y": 1080,
+     "at": "L3:הוא"
+    }
+   }
+  },
+  {
+   "say": "באר שבע, אלפיים וארבע. שמונה רבי אמנים בשחמט. יותר לנפש מכל עיר בעולם.",
+   "sub_en": "Beersheba, 2004.|8 chess grandmasters.|The most per person on Earth.",
+   "scene": {
+    "src": "JTA, 2004",
+    "head": [
+     {
+      "text": "באר שבע, 2004",
+      "at": 0
+     },
+     {
+      "text": "8 רבי אמנים|בשחמט",
+      "at": "L4:שמונה"
+     }
+    ],
+    "visual": {
+     "type": "grid",
+     "emoji": "♟️",
+     "n": 8,
+     "cols": 4,
+     "at": "L4:שמונה",
+     "step": 0.12,
+     "y": 880
+    }
+   }
+  },
+  {
+   "say": "ומי הביא לישראל את המדליה האולימפית הראשונה בהתעמלות? ארטיום דולגופיאט. עלה מאוקראינה בגיל שתים עשרה, וחזר עם זהב.",
+   "sub_en": "First Olympic gymnastics medal?|Artem Dolgopyat.|From Ukraine at 12, to gold.",
+   "scene": {
+    "head": [
+     {
+      "text": "המדליה הראשונה|בהתעמלות?",
+      "at": 0
+     },
+     {
+      "text": "ארטיום|דולגופיאט",
+      "at": "L5:ארטיום"
+     }
+    ],
+    "photo": "photos/fr_dolgopyat.jpg",
+    "credit": "Aristoi, CC BY-SA 4.0 (2018)",
+    "kb": [
+     0.5,
+     0.5,
+     1.0,
+     0.5,
+     0.45,
+     1.12
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "🥇",
+     "size": 300,
+     "y": 1080,
+     "at": "L5:זהב"
+    }
+   }
+  },
+  {
+   "say": "רגע, אז מה זה העץ הזה בסוף דצמבר? לא חג המולד. נובי גוד. השנה החדשה.",
+   "sub_en": "So what's that tree in December?|Not Christmas.|Novy God.|New Year.",
+   "scene": {
+    "head": [
+     {
+      "text": "מה זה|העץ הזה?",
+      "at": 0
+     },
+     {
+      "text": "לא חג המולד",
+      "at": "L6:לא"
+     },
+     {
+      "text": "נובי גוד!",
+      "at": "L6:נובי"
+     }
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "🎄",
+     "size": 470,
+     "at": 0,
+     "y": 900
+    }
+   }
+  },
+  {
+   "say": "ואפילו דוגית נוסעת ורותי הגיעו מרוסיה.",
+   "sub_en": "Even these Hebrew songs|have Russian roots.",
+   "scene": {
+    "src": "Maariv",
+    "head": "גם השירים",
+    "visual": {
+     "type": "chips",
+     "y": 860,
+     "items": [
+      {
+       "emoji": "🎵",
+       "text": "דוגית נוסעת",
+       "at": "L7:דוגית"
+      },
+      {
+       "emoji": "🎵",
+       "text": "רותי",
+       "at": "L7:ורותי"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "אהוד מנור אמר: כולנו קצת רוסים.",
+   "sub_en": "Songwriter Ehud Manor:|We're all a little Russian.",
+   "scene": {
+    "src": "Maariv",
+    "visual": {
+     "type": "quote",
+     "text": "כולנו|קצת רוסים",
+     "who": "אהוד מנור",
+     "at": 0.1
+    }
+   }
+  },
+  {
+   "say": "כתבו סובייט, ואשלח לכם איך הם הגיעו.",
+   "sub_en": "Comment SOVIET,|and I'll send you their story.",
+   "scene": {
+    "head": "כתבו: סובייט",
+    "photo": "photos/pb_soviet_b.jpg",
+    "credit": "Tsvika Israeli, CC BY-SA 3.0",
+    "kb": [
+     0.62,
+     0.45,
+     1.0,
+     0.6,
+     0.45,
+     1.1
+    ],
+    "visual": {
+     "type": "emoji",
+     "emoji": "💬",
+     "size": 220,
+     "y": 640,
+     "at": 0.2
+    }
+   }
+  }
+ ],
+ "data": {
+  "hook_y": 1010
+ }
+}
