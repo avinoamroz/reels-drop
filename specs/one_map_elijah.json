@@ -1,0 +1,623 @@
+{
+ "id": "one_map_elijah",
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.13,
+  "maxpause": 0.22,
+  "lead": 0.0,
+  "file": "voice/one_map_elijah_vo.wav"
+ },
+ "lines": [
+  {
+   "say": "Elijah's whole story. One map.",
+   "gap": 0.2
+  },
+  {
+   "say": "He stops the rain. He outruns a chariot. And he never dies.",
+   "sub_he": "הוא עוצר את הגשם.|הוא עוקף מרכבה.|והוא לא מת אף פעם."
+  },
+  {
+   "say": "First, he hides by a stream near the Jordan. Ravens bring him bread.",
+   "sub_he": "קודם הוא מתחבא|בנחל ליד הירדן.|עורבים מביאים לו לחם."
+  },
+  {
+   "say": "The stream dries up. So he walks to Zarephath, in today's Lebanon. A widow shares her last flour, and it never runs out.",
+   "sub_he": "הנחל מתייבש. אז הוא הולך לצרפת, בלבנון.|אלמנה חולקת איתו את הקמח האחרון,|והוא לא נגמר."
+  },
+  {
+   "say": "Mount Carmel. 1 Elijah, against 450 prophets of Baal. And fire falls from the sky.",
+   "sub_he": "הר הכרמל. אליהו אחד,|מול 450 נביאי הבעל.|ואש יורדת מהשמים."
+  },
+  {
+   "say": "Then, finally, rain. And he runs ahead of the king's chariot, all the way to Jezreel.",
+   "sub_he": "ואז, סוף סוף, גשם.|והוא רץ לפני המרכבה של המלך,|כל הדרך ליזרעאל."
+  },
+  {
+   "say": "Happy ending? No. Queen Jezebel wants him dead.",
+   "sub_he": "סוף טוב? לא.|המלכה איזבל רוצה אותו מת."
+  },
+  {
+   "say": "So he runs. Beersheba. The desert. 40 days, to Mount Sinai.",
+   "sub_he": "אז הוא בורח. באר שבע. המדבר.|40 יום, עד הר סיני."
+  },
+  {
+   "say": "And God? Not in the wind. Not in the earthquake. Not in the fire. In a quiet voice.",
+   "sub_he": "ואלוהים? לא ברוח. לא ברעש.|לא באש. בקול דממה דקה."
+  },
+  {
+   "say": "Last stop. The Jordan, by Jericho. A chariot of fire. And he's gone.",
+   "sub_he": "תחנה אחרונה. הירדן, ליד יריחו.|מרכבת אש. והוא איננו."
+  },
+  {
+   "say": "So every Passover, Jews pour him a cup of wine. In case he walks in!",
+   "sub_he": "אז בכל פסח מוזגים לו כוס יין.|למקרה שהוא ייכנס!"
+  },
+  {
+   "say": "Follow, and comment JONAH for the prophet who ran the wrong way.",
+   "sub_he": "עקבו, וכתבו JONAH|לנביא שברח לכיוון ההפוך."
+  },
+  {
+   "say": "No grave. No ending. That's",
+   "sub_he": "בלי קבר. בלי סוף. וזה"
+  }
+ ],
+ "data": {
+  "golan": true,
+  "old_paths": {
+   "at": "L2",
+   "a": 0.0
+  },
+  "cam0": [
+   35.0,
+   31.2,
+   150
+  ],
+  "hook_y": 800,
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 30,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 26,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 24,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 9,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 24,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 24,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 9,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 24,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 9,
+    "prio": 16
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.9,
+    "lat": 31.4,
+    "kmin": 8,
+    "kmax": 60,
+    "prio": 0
+   },
+   {
+    "text": "IRAN",
+    "lon": 53.5,
+    "lat": 32.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "ETHIOPIA",
+    "lon": 39.5,
+    "lat": 9.3,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "SUDAN",
+    "lon": 30.5,
+    "lat": 15.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 6
+   },
+   {
+    "text": "SAUDI ARABIA",
+    "lon": 44.5,
+    "lat": 24.0,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 5
+   },
+   {
+    "text": "INDIA",
+    "lon": 78.5,
+    "lat": 22.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "AFGHANISTAN",
+    "lon": 65.8,
+    "lat": 33.3,
+    "kmin": 9,
+    "kmax": 120,
+    "prio": 1
+   },
+   {
+    "text": "PAKISTAN",
+    "lon": 68.5,
+    "lat": 28.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 4
+   },
+   {
+    "text": "MYANMAR",
+    "lon": 96.5,
+    "lat": 21.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "CHINA",
+    "lon": 100.0,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 40,
+    "prio": 6
+   }
+  ],
+  "note": {
+   "text": "The Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L2",
+   "until": "L10"
+  },
+  "stops": [
+   {
+    "at": "L1:rain+0.3",
+    "fly": "L1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.19,
+       32.28
+      ],
+      [
+       35.55,
+       32.25
+      ],
+      [
+       35.3,
+       33.45
+      ],
+      [
+       35.06,
+       32.7
+      ],
+      [
+       35.33,
+       32.56
+      ],
+      [
+       34.8,
+       31.25
+      ],
+      [
+       33.97,
+       28.54
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L2:hides",
+    "fly": "L1:dies",
+    "lon": 35.55,
+    "lat": 32.25,
+    "cam": [
+     35.4,
+     32.3,
+     300
+    ],
+    "title": "HIDING",
+    "he": "מתחבא",
+    "icon": "🐦‍⬛",
+    "from": [
+     35.19,
+     32.28
+    ],
+    "ref": "1 Kings 17:3",
+    "ref_he": "מלכים א יז, ג"
+   },
+   {
+    "at": "L3:zarephath",
+    "fly": "L3:so",
+    "lon": 35.3,
+    "lat": 33.45,
+    "cam": [
+     35.35,
+     32.95,
+     260
+    ],
+    "title": "ZAREPHATH",
+    "he": "צרפת",
+    "icon": "🏺",
+    "ref": "1 Kings 17:9",
+    "ref_he": "מלכים א יז, ט"
+   },
+   {
+    "at": "L4:carmel",
+    "fly": "L3e-0.2",
+    "lon": 35.06,
+    "lat": 32.7,
+    "cam": [
+     35.15,
+     32.8,
+     360
+    ],
+    "title": "1 VS 450",
+    "he": "1 מול 450",
+    "icon": "🔥",
+    "ref": "1 Kings 18",
+    "ref_he": "מלכים א יח"
+   },
+   {
+    "at": "L5:all",
+    "fly": "L5:runs",
+    "lon": 35.33,
+    "lat": 32.56,
+    "cam": [
+     35.2,
+     32.62,
+     520
+    ],
+    "title": "JEZREEL",
+    "he": "יזרעאל",
+    "icon": "🏃",
+    "ref": "1 Kings 18:46",
+    "ref_he": "מלכים א יח, מו"
+   },
+   {
+    "at": "L6:jezebel",
+    "fly": "L6",
+    "lon": 35.33,
+    "lat": 32.56,
+    "cam": [
+     35.3,
+     32.5,
+     420
+    ],
+    "title": "JEZEBEL",
+    "he": "איזבל",
+    "icon": "👸",
+    "nopath": true,
+    "ref": "1 Kings 19:2",
+    "ref_he": "מלכים א יט, ב"
+   },
+   {
+    "at": "L7:beersheba",
+    "fly": "L7",
+    "lon": 34.8,
+    "lat": 31.25,
+    "cam": [
+     35.1,
+     31.7,
+     240
+    ],
+    "title": "BEERSHEBA",
+    "he": "באר שבע",
+    "icon": "🏃",
+    "ref": "1 Kings 19:3",
+    "ref_he": "מלכים א יט, ג"
+   },
+   {
+    "at": "L7:mount",
+    "fly": "L7:desert",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     34.4,
+     29.6,
+     150
+    ],
+    "title": "MOUNT SINAI",
+    "he": "הר סיני",
+    "icon": "⛰",
+    "title_size": 104,
+    "ref": "1 Kings 19:8",
+    "ref_he": "מלכים א יט, ח"
+   },
+   {
+    "at": "L9:jordan",
+    "fly": "L9",
+    "lon": 35.545,
+    "lat": 31.84,
+    "cam": [
+     35.4,
+     31.6,
+     230
+    ],
+    "title": "THE JORDAN",
+    "he": "הירדן",
+    "icon": "🔥",
+    "via": [
+     [
+      34.9,
+      29.6
+     ],
+     [
+      35.2,
+      30.8
+     ]
+    ],
+    "until": "L10",
+    "ref": "2 Kings 2:11",
+    "ref_he": "מלכים ב ב, יא"
+   },
+   {
+    "at": "L10:passover,",
+    "fly": "L10",
+    "lon": 35.545,
+    "lat": 31.84,
+    "cam": [
+     35.2,
+     31.6,
+     180
+    ],
+    "title": "ELIJAH'S CUP",
+    "he": "כוס אליהו",
+    "icon": "🍷",
+    "nopath": true,
+    "until": "L11",
+    "title_size": 104
+   }
+  ],
+  "books": [
+   {
+    "at": "L11:comment",
+    "until": "L12",
+    "en": "COMMENT JONAH",
+    "he": "כתבו JONAH ואשלח לכם",
+    "size": 88
+   },
+   {
+    "at": "L12",
+    "until": "L12:that",
+    "en": "NO GRAVE. NO ENDING.",
+    "he": "בלי קבר. בלי סוף.",
+    "size": 80
+   }
+  ],
+  "photos": [
+   {
+    "at": "L2:ravens",
+    "until": "L2e",
+    "src": "photos/hn_elijah.jpg",
+    "credit": "Elijah fed by the raven",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "at": "L4:prophets",
+    "until": "L4e",
+    "src": "photos/oc_baal.jpg",
+    "credit": "Dura Europos synagogue, about 245 CE",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L9:chariot",
+    "until": "L9e",
+    "src": "photos/oc_chariot.jpg",
+    "credit": "Giuseppe Angeli, about 1750",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L10",
+    "cam": [
+     35.0,
+     31.2,
+     150
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L12",
+   "L12e"
+  ],
+  "he_sync": true
+ },
+ "hook": "*Elijah's whole story.*|One map.",
+ "sources": [
+  {
+   "label": "1 Kings 17 to 19; 2 Kings 2",
+   "year": ""
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bm_hebron.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Elijah's whole story.",
+  "line2": "ON ONE MAP",
+  "sub": "",
+  "credit": ""
+ },
+ "hashtags": [
+  "#Bible",
+  "#Israel",
+  "#History"
+ ],
+ "caption_full": "Elijah's whole story, on one map. 🗺\n\nComment JONAH for Jonah's whole story on one map\n\nSave it, it goes fast:\n\n1. A stream near the Jordan: ravens bring him bread (1 Kings 17)\n2. Zarephath, in today's Lebanon: the flour never runs out (1 Kings 17)\n3. Mount Carmel: 1 against 450 prophets of Baal (1 Kings 18)\n4. Jezreel: he outruns King Ahab's chariot (1 Kings 18:46)\n5. Beersheba: he runs from Queen Jezebel (1 Kings 19)\n6. Horeb, Mount Sinai: 40 days, then a quiet voice (1 Kings 19)\n7. The Jordan, by Jericho: a chariot of fire (2 Kings 2)\n\nDo you pour Elijah's cup at your Seder?\n\nכל הסיפור של אליהו הנביא על מפה אחת. גם אצלכם מוזגים לו כוס בסדר?\nכתבו JONAH בתגובות ואשלח לכם את כל הסיפור של יונה על מפה אחת 🤍\n\nSources: Hebrew Bible (verses above). The exact place of the stream (Kerith) isn't known, and Mount Sinai is shown at its traditional place.\nPictures: Giovanni Girolamo Savoldo. Dura Europos synagogue, about 245 CE. Giuseppe Angeli, about 1750. Wikimedia Commons. AI voice.\n\n#Bible #Israel #History"
+}

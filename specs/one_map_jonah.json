@@ -1,0 +1,664 @@
+{
+ "id": "one_map_jonah",
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.13,
+  "maxpause": 0.22,
+  "lead": 0.0,
+  "file": "voice/one_map_jonah_vo.wav"
+ },
+ "lines": [
+  {
+   "say": "Jonah's whole story. One map.",
+   "gap": 0.2
+  },
+  {
+   "say": "God says: go east. So he goes west. As far as he can.",
+   "sub_he": "אלוהים אומר: לך מזרחה.|אז הוא הולך מערבה.|הכי רחוק שאפשר."
+  },
+  {
+   "say": "He comes from here, a village near Nazareth.",
+   "sub_he": "הוא בא מכאן,|כפר ליד נצרת."
+  },
+  {
+   "say": "The mission? Warn Nineveh, a huge Assyrian city. Today, Mosul, in Iraq.",
+   "sub_he": "המשימה? להזהיר את נינוה,|עיר אשורית ענקית.|היום מוסול, בעיראק."
+  },
+  {
+   "say": "Jonah goes down to Jaffa, and gets on a ship to Tarshish. Maybe Spain!",
+   "sub_he": "יונה יורד ליפו,|ועולה על ספינה לתרשיש.|אולי ספרד!"
+  },
+  {
+   "say": "Then a storm. The sailors ask: whose fault is this? Mine, he says. Throw me in.",
+   "sub_he": "ואז סערה. המלחים שואלים: מי אשם?|אני, הוא אומר.|תזרקו אותי לים."
+  },
+  {
+   "say": "And a big fish swallows him. A fish. The Bible never says whale.",
+   "sub_he": "ודג גדול בולע אותו.|דג. התנ\"ך לא אומר לווייתן."
+  },
+  {
+   "say": "3 days later, it spits him out. And God says it again: Nineveh.",
+   "sub_he": "אחרי 3 ימים הדג פולט אותו.|ואלוהים אומר שוב: נינוה."
+  },
+  {
+   "say": "So he walks in, and says 5 words in Hebrew. 40 more days, and Nineveh falls.",
+   "sub_he": "אז הוא נכנס, ואומר 5 מילים:|עוד ארבעים יום ונינוה נהפכת."
+  },
+  {
+   "say": "And they listen. The whole city. Even the king.",
+   "sub_he": "והם מקשיבים. כל העיר.|אפילו המלך."
+  },
+  {
+   "say": "And Jonah? He's furious! He wanted them punished. God says: 120,000 people. Shouldn't I care?",
+   "sub_he": "ויונה? כועס! הוא רצה שייענשו.|אלוהים אומר: 120,000 איש.|ואני לא אחוס?"
+  },
+  {
+   "say": "That's why Jews read it every Yom Kippur. Anyone can turn around.",
+   "sub_he": "לכן קוראים את זה בכל יום כיפור.|כל אחד יכול להסתובב."
+  },
+  {
+   "say": "Follow, and comment COVENANT for the lost Ark's whole journey.",
+   "sub_he": "עקבו, וכתבו COVENANT|למסע של ארון הברית."
+  },
+  {
+   "say": "Run as far as you want. That's",
+   "sub_he": "תברחו כמה שתרצו. וזה"
+  }
+ ],
+ "data": {
+  "golan": true,
+  "map_style": "holo",
+  "borders": 0.3,
+  "old_paths": {
+   "at": "L2",
+   "a": 0.0
+  },
+  "cam0": [
+   19.0,
+   35.6,
+   18
+  ],
+  "hook_y": 800,
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 30,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.75,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 26,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 30,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 9,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 24,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 24,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 9,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 24,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 300,
+    "prio": 16
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.9,
+    "lat": 31.4,
+    "kmin": 8,
+    "kmax": 60,
+    "prio": 0
+   },
+   {
+    "text": "IRAN",
+    "lon": 53.5,
+    "lat": 32.5,
+    "kmin": 30,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "ETHIOPIA",
+    "lon": 39.5,
+    "lat": 9.3,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "SUDAN",
+    "lon": 30.5,
+    "lat": 15.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 6
+   },
+   {
+    "text": "SAUDI ARABIA",
+    "lon": 44.5,
+    "lat": 24.0,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 5
+   },
+   {
+    "text": "INDIA",
+    "lon": 78.5,
+    "lat": 22.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "AFGHANISTAN",
+    "lon": 65.8,
+    "lat": 33.3,
+    "kmin": 9,
+    "kmax": 120,
+    "prio": 1
+   },
+   {
+    "text": "PAKISTAN",
+    "lon": 68.5,
+    "lat": 28.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 4
+   },
+   {
+    "text": "MYANMAR",
+    "lon": 96.5,
+    "lat": 21.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "CHINA",
+    "lon": 100.0,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 40,
+    "prio": 6
+   }
+  ],
+  "note": {
+   "text": "The Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L2",
+   "until": "L11"
+  },
+  "stops": [
+   {
+    "at": "L1:east+0.3",
+    "fly": "L1:go",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.33,
+       32.74
+      ],
+      [
+       38.5,
+       35.8
+      ],
+      [
+       43.16,
+       36.35
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L1:far",
+    "fly": "L1:goes",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.33,
+       32.74
+      ],
+      [
+       34.75,
+       32.05
+      ],
+      [
+       24,
+       34.2
+      ],
+      [
+       11,
+       37.4
+      ],
+      [
+       0,
+       36.6
+      ],
+      [
+       -6.3,
+       36.9
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L2:from",
+    "fly": "L1:can",
+    "lon": 35.33,
+    "lat": 32.74,
+    "cam": [
+     35.2,
+     32.6,
+     260
+    ],
+    "title": "JONAH'S VILLAGE",
+    "he": "הכפר של יונה",
+    "icon": "🏠",
+    "nopath": true,
+    "title_size": 88,
+    "ref": "2 Kings 14:25",
+    "ref_he": "מלכים ב יד, כה"
+   },
+   {
+    "at": "L3:nineveh",
+    "fly": "L3-0.15",
+    "lon": 43.16,
+    "lat": 36.35,
+    "cam": [
+     39.8,
+     34.6,
+     70
+    ],
+    "title": "NINEVEH",
+    "he": "נינוה",
+    "icon": "🏰",
+    "nopath": true,
+    "ref": "Today: Mosul, Iraq",
+    "ref_he": "היום: מוסול, עיראק"
+   },
+   {
+    "at": "L4:jaffa",
+    "fly": "L4",
+    "lon": 34.75,
+    "lat": 32.05,
+    "cam": [
+     34.6,
+     32.4,
+     260
+    ],
+    "title": "JAFFA",
+    "he": "יפו",
+    "icon": "⛵",
+    "from": [
+     35.33,
+     32.74
+    ],
+    "ref": "Jonah 1:3",
+    "ref_he": "יונה א, ג"
+   },
+   {
+    "at": "L4:tarshish",
+    "fly": "L4:gets",
+    "lon": -6.3,
+    "lat": 36.9,
+    "cam": [
+     14.0,
+     36.5,
+     22
+    ],
+    "title": "TARSHISH?",
+    "he": "תרשיש?",
+    "icon": "🎯",
+    "nopath": true,
+    "ref": "Jonah 1:3",
+    "ref_he": "יונה א, ג"
+   },
+   {
+    "at": "L5:storm",
+    "fly": "L4e-0.1",
+    "lon": 31.6,
+    "lat": 33.4,
+    "cam": [
+     32.8,
+     33.0,
+     130
+    ],
+    "title": "STORM",
+    "he": "סערה",
+    "icon": "⛈",
+    "from": [
+     34.75,
+     32.05
+    ],
+    "ref": "Jonah 1:4",
+    "ref_he": "יונה א, ד"
+   },
+   {
+    "at": "L6:fish",
+    "fly": "L6",
+    "lon": 31.6,
+    "lat": 33.4,
+    "cam": [
+     32.6,
+     33.0,
+     150
+    ],
+    "title": "A BIG FISH",
+    "he": "דג גדול",
+    "icon": "🐟",
+    "nopath": true,
+    "ref": "Jonah 2:1",
+    "ref_he": "יונה ב, א"
+   },
+   {
+    "at": "L7:out",
+    "fly": "L7:spits",
+    "lon": 34.93,
+    "lat": 32.75,
+    "cam": [
+     34.2,
+     32.9,
+     170
+    ],
+    "title": "DRY LAND",
+    "he": "יבשה",
+    "icon": "🏖",
+    "ref": "Jonah 2:11",
+    "ref_he": "יונה ב, יא"
+   },
+   {
+    "at": "L8:walks",
+    "fly": "L7:nineveh-0.6",
+    "lon": 43.16,
+    "lat": 36.35,
+    "cam": [
+     40.0,
+     34.9,
+     75
+    ],
+    "title": "5 WORDS",
+    "he": "5 מילים",
+    "icon": "📣",
+    "via": [
+     [
+      36.4,
+      34.2
+     ],
+     [
+      38.2,
+      36.2
+     ],
+     [
+      40.8,
+      36.9
+     ]
+    ],
+    "ref": "Jonah 3:4",
+    "ref_he": "יונה ג, ד"
+   },
+   {
+    "at": "L10:furious",
+    "fly": "L10",
+    "lon": 43.16,
+    "lat": 36.35,
+    "cam": [
+     41.5,
+     35.6,
+     95
+    ],
+    "title": "HE'S FURIOUS",
+    "he": "הוא כועס",
+    "icon": "😡",
+    "nopath": true,
+    "title_size": 104,
+    "until": "L11",
+    "ref": "Jonah 4",
+    "ref_he": "יונה ד"
+   }
+  ],
+  "books": [
+   {
+    "at": "L12:comment",
+    "until": "L13",
+    "en": "COMMENT COVENANT",
+    "he": "כתבו COVENANT ואשלח לכם",
+    "size": 80
+   },
+   {
+    "at": "L13",
+    "until": "L13:that",
+    "en": "RUN AS FAR AS YOU WANT",
+    "he": "תברחו כמה שתרצו",
+    "size": 72
+   }
+  ],
+  "photos": [
+   {
+    "at": "L5:mine,",
+    "until": "L5e",
+    "src": "photos/oc_storm.jpg",
+    "credit": "Philip Joseph Tassaert, CC0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L6:swallows",
+    "until": "L6e",
+    "src": "photos/oc_whale.jpg",
+    "credit": "Pieter Lastman, 1621",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L9",
+    "until": "L9:even",
+    "src": "photos/oc_gate.jpg",
+    "credit": "Nineveh, Mosul. Fredarch, CC BY-SA 3.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L11",
+    "cam": [
+     37.0,
+     33.4,
+     58
+    ],
+    "dur": 1.4
+   },
+   {
+    "at": "L13",
+    "cam": [
+     19.0,
+     35.6,
+     18
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L13",
+   "L13e"
+  ],
+  "he_sync": true
+ },
+ "hook": "*Jonah's whole story.*|One map.",
+ "sources": [
+  {
+   "label": "Book of Jonah; 2 Kings 14:25; Wikipedia, Tarshish",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bm_hebron.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "Jonah's whole story.",
+  "line2": "ON ONE MAP",
+  "sub": "",
+  "credit": ""
+ },
+ "hashtags": [
+  "#Bible",
+  "#Israel",
+  "#History"
+ ],
+ "caption_full": "Jonah's whole story, on one map. 🗺\n\nComment COVENANT for the lost Ark's whole journey on one map\n\nSave it, it goes fast:\n\n1. Gath Hepher, near Nazareth: Jonah's village (2 Kings 14:25)\n2. The mission: Nineveh, today Mosul, in Iraq\n3. Jaffa: he takes a ship to Tarshish instead. Nobody is sure where that was: Spain, Sardinia and Turkey are all options\n4. A storm. \"Throw me in\" (Jonah 1)\n5. A big fish. The Hebrew says dag gadol, not whale (Jonah 2:1)\n6. Nineveh: 5 words in Hebrew, and the whole city listens (Jonah 3)\n7. Jonah is angry. God asks: shouldn't I care about 120,000 people? (Jonah 4)\n\nHave you ever run the other way?\n\nכל הסיפור של יונה הנביא על מפה אחת.\nכתבו COVENANT בתגובות ואשלח לכם את כל המסע של ארון הברית על מפה אחת 🤍\n\nSources: Book of Jonah. 2 Kings 14:25. Wikipedia, Tarshish.\nPictures: Philip Joseph Tassaert. Pieter Lastman, 1621. Nineveh gate: Fredarch, CC BY-SA 3.0. Wikimedia Commons. AI voice.\n\n#Bible #Israel #History"
+}

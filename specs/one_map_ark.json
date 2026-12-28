@@ -1,0 +1,807 @@
+{
+ "id": "one_map_ark",
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.13,
+  "maxpause": 0.22,
+  "lead": 0.0,
+  "file": "voice/one_map_ark_vo.wav"
+ },
+ "lines": [
+  {
+   "say": "The lost Ark's whole journey. One map.",
+   "gap": 0.2
+  },
+  {
+   "say": "A box covered in gold. Touch it, and you die. And then? It vanishes.",
+   "sub_he": "תיבה מצופה זהב.|מי שנוגע בה, מת.|ואז? היא נעלמת."
+  },
+  {
+   "say": "Mount Sinai. They build it for the stone tablets.",
+   "sub_he": "הר סיני. בונים אותה|כדי לשמור על לוחות הברית."
+  },
+  {
+   "say": "Jericho. They carry it around the city, 7 days. The walls fall.",
+   "sub_he": "יריחו. נושאים אותה סביב העיר, 7 ימים.|החומות נופלות."
+  },
+  {
+   "say": "It rests in Shiloh. Then someone says: let's take it to war.",
+   "sub_he": "היא נחה בשילה.|ואז מישהו אומר:|בואו ניקח אותה למלחמה."
+  },
+  {
+   "say": "Bad idea. The Philistines grab it, and bring it to Ashdod.",
+   "sub_he": "רעיון רע. הפלשתים חוטפים אותה,|ומביאים אותה לאשדוד."
+  },
+  {
+   "say": "Next morning? Their god is flat on his face. Then comes a plague.",
+   "sub_he": "למחרת בבוקר?|האל שלהם שרוע על הפנים.|ואז מגיעה מגפה."
+  },
+  {
+   "say": "So they pass it on. Gath. Ekron. Nobody wants it!",
+   "sub_he": "אז מעבירים אותה הלאה.|גת. עקרון. אף אחד לא רוצה אותה!"
+  },
+  {
+   "say": "After 7 months, they put it on a cart. 2 cows, no driver. They walk straight to Beth Shemesh.",
+   "sub_he": "אחרי 7 חודשים שמים אותה על עגלה.|2 פרות, בלי נהג.|והפרות הולכות ישר לבית שמש."
+  },
+  {
+   "say": "20 years on a hill. Then King David dances it into Jerusalem.",
+   "sub_he": "20 שנה על גבעה.|ואז דוד המלך מכניס אותה לירושלים, בריקודים."
+  },
+  {
+   "say": "Solomon builds a Temple around it. Babylon burns the Temple. And the list of what they took? No Ark.",
+   "sub_he": "שלמה בונה סביבה מקדש.|ואז בבל שורפת את המקדש.|וברשימה של מה שלקחו? אין ארון."
+  },
+  {
+   "say": "So where is it? Under Jerusalem? In a cave on Mount Nebo? In a church in Ethiopia?",
+   "sub_he": "אז איפה הוא?|מתחת לירושלים? במערה בהר נבו?|בכנסייה באתיופיה?"
+  },
+  {
+   "say": "Follow, and comment LOST for the 10 lost tribes.",
+   "sub_he": "עקבו, וכתבו LOST|לעשרת השבטים האבודים."
+  },
+  {
+   "say": "2,600 years. Still missing. That's",
+   "sub_he": "2,600 שנה. עדיין חסר. וזה"
+  }
+ ],
+ "data": {
+  "golan": true,
+  "old_paths": {
+   "at": "L2",
+   "a": 0.0
+  },
+  "cam0": [
+   35.0,
+   31.2,
+   150
+  ],
+  "hook_y": 800,
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 30,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 26,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 24,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 9,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 24,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 24,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 9,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 24,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 9,
+    "prio": 16
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.9,
+    "lat": 31.4,
+    "kmin": 8,
+    "kmax": 60,
+    "prio": 0
+   },
+   {
+    "text": "IRAN",
+    "lon": 53.5,
+    "lat": 32.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "ETHIOPIA",
+    "lon": 39.5,
+    "lat": 9.3,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "SUDAN",
+    "lon": 30.5,
+    "lat": 15.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 6
+   },
+   {
+    "text": "SAUDI ARABIA",
+    "lon": 44.5,
+    "lat": 24.0,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 5
+   },
+   {
+    "text": "INDIA",
+    "lon": 78.5,
+    "lat": 22.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "AFGHANISTAN",
+    "lon": 65.8,
+    "lat": 33.3,
+    "kmin": 9,
+    "kmax": 120,
+    "prio": 1
+   },
+   {
+    "text": "PAKISTAN",
+    "lon": 68.5,
+    "lat": 28.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 4
+   },
+   {
+    "text": "MYANMAR",
+    "lon": 96.5,
+    "lat": 21.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "CHINA",
+    "lon": 100.0,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 40,
+    "prio": 6
+   }
+  ],
+  "note": {
+   "text": "The Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L2",
+   "until": "L10:babylon"
+  },
+  "stops": [
+   {
+    "at": "L0:journey+0.9",
+    "fly": "L0:whole",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       33.97,
+       28.54
+      ],
+      [
+       34.5,
+       29.2
+      ],
+      [
+       35.0,
+       29.75
+      ],
+      [
+       35.35,
+       30.35
+      ],
+      [
+       35.7,
+       30.95
+      ],
+      [
+       35.8,
+       31.5
+      ],
+      [
+       35.68,
+       31.8
+      ],
+      [
+       35.44,
+       31.87
+      ],
+      [
+       35.29,
+       32.06
+      ],
+      [
+       34.95,
+       32.1
+      ],
+      [
+       34.65,
+       31.76
+      ],
+      [
+       34.847,
+       31.7
+      ],
+      [
+       34.85,
+       31.779
+      ],
+      [
+       34.975,
+       31.75
+      ],
+      [
+       35.1,
+       31.81
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L1:touch",
+    "fly": "L1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.0,
+     31.0,
+     140
+    ],
+    "title": "DON'T TOUCH IT",
+    "he": "אסור לגעת",
+    "icon": "⚡",
+    "nopath": true,
+    "title_size": 104,
+    "ref": "2 Samuel 6:7",
+    "ref_he": "שמואל ב ו, ז"
+   },
+   {
+    "at": "L2:sinai",
+    "fly": "L1:vanishes",
+    "lon": 33.97,
+    "lat": 28.54,
+    "cam": [
+     34.1,
+     28.75,
+     170
+    ],
+    "title": "MOUNT SINAI",
+    "he": "הר סיני",
+    "icon": "⛰",
+    "nopath": true,
+    "title_size": 104,
+    "ref": "Exodus 25:10",
+    "ref_he": "שמות כה, י"
+   },
+   {
+    "at": "L3:jericho",
+    "fly": "L2:tablets",
+    "lon": 35.44,
+    "lat": 31.87,
+    "cam": [
+     35.4,
+     31.85,
+     330
+    ],
+    "title": "JERICHO",
+    "he": "יריחו",
+    "icon": "🎺",
+    "via": [
+     [
+      34.5,
+      29.2
+     ],
+     [
+      35.0,
+      29.75
+     ],
+     [
+      35.35,
+      30.35
+     ],
+     [
+      35.7,
+      30.95
+     ],
+     [
+      35.8,
+      31.5
+     ],
+     [
+      35.68,
+      31.8
+     ]
+    ],
+    "from": [
+     33.97,
+     28.54
+    ],
+    "ref": "Joshua 6",
+    "ref_he": "יהושע ו"
+   },
+   {
+    "at": "L4:shiloh",
+    "fly": "L4",
+    "lon": 35.29,
+    "lat": 32.06,
+    "cam": [
+     35.25,
+     32.0,
+     380
+    ],
+    "title": "SHILOH",
+    "he": "שילה",
+    "icon": "⛺",
+    "ref": "Joshua 18:1",
+    "ref_he": "יהושע יח, א"
+   },
+   {
+    "at": "L5:ashdod",
+    "fly": "L5:grab",
+    "lon": 34.65,
+    "lat": 31.76,
+    "cam": [
+     34.9,
+     31.85,
+     520
+    ],
+    "title": "ASHDOD",
+    "he": "אשדוד",
+    "icon": "⚔",
+    "via": [
+     [
+      34.98,
+      32.1
+     ]
+    ],
+    "ref": "1 Samuel 5:1",
+    "ref_he": "שמואל א ה, א"
+   },
+   {
+    "at": "L7:gath",
+    "fly": "L7:pass",
+    "lon": 34.847,
+    "lat": 31.7,
+    "cam": [
+     34.85,
+     31.76,
+     900
+    ],
+    "title": "GATH",
+    "he": "גת",
+    "icon": "😱",
+    "ref": "1 Samuel 5:8",
+    "ref_he": "שמואל א ה, ח"
+   },
+   {
+    "at": "L7:ekron",
+    "fly": "L7:gath+0.25",
+    "lon": 34.85,
+    "lat": 31.779,
+    "cam": [
+     34.87,
+     31.77,
+     900
+    ],
+    "title": "EKRON",
+    "he": "עקרון",
+    "icon": "😱",
+    "ref": "1 Samuel 5:10",
+    "ref_he": "שמואל א ה, י"
+   },
+   {
+    "at": "L8:cows",
+    "fly": "L8:cart",
+    "lon": 34.975,
+    "lat": 31.75,
+    "cam": [
+     34.95,
+     31.77,
+     900
+    ],
+    "title": "BETH SHEMESH",
+    "he": "בית שמש",
+    "icon": "🐄",
+    "title_size": 96,
+    "ref": "1 Samuel 6",
+    "ref_he": "שמואל א ו"
+   },
+   {
+    "at": "L9:20+0.15",
+    "fly": "L8:shemesh",
+    "lon": 35.1,
+    "lat": 31.81,
+    "cam": [
+     35.05,
+     31.79,
+     900
+    ],
+    "title": "20 YEARS HERE",
+    "he": "20 שנה כאן",
+    "icon": "⏳",
+    "title_size": 100,
+    "ref": "Kiriath Yearim, 1 Samuel 7:2"
+   },
+   {
+    "at": "L9:jerusalem",
+    "fly": "L9:king",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.15,
+     31.79,
+     900
+    ],
+    "title": "JERUSALEM",
+    "he": "ירושלים",
+    "icon": "👑",
+    "ref": "2 Samuel 6",
+    "ref_he": "שמואל ב ו"
+   },
+   {
+    "at": "L10:babylon",
+    "fly": "L10:babylon-0.1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.2,
+     31.78,
+     430
+    ],
+    "title": "586 BCE",
+    "he": "586 לפני הספירה",
+    "icon": "🔥",
+    "nopath": true,
+    "ref": "2 Kings 25",
+    "ref_he": "מלכים ב כה"
+   },
+   {
+    "at": "L11:where",
+    "fly": "L10e",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.25,
+     31.75,
+     300
+    ],
+    "title": "SO WHERE IS IT?",
+    "he": "אז איפה הוא?",
+    "icon": "❓",
+    "nopath": true,
+    "title_size": 96,
+    "until": "L12"
+   },
+   {
+    "at": "L11:nebo+0.1",
+    "fly": "L11:cave",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.45,
+     31.8,
+     430
+    ],
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       35.5,
+       31.95
+      ],
+      [
+       35.725,
+       31.768
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L11:ethiopia+0.4",
+    "fly": "L11:nebo+0.35",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     37.0,
+     22.6,
+     38
+    ],
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       34.9,
+       29.0
+      ],
+      [
+       37.0,
+       21.0
+      ],
+      [
+       38.72,
+       14.13
+      ]
+     ]
+    ]
+   }
+  ],
+  "books": [
+   {
+    "at": "L12:comment",
+    "until": "L13",
+    "en": "COMMENT LOST",
+    "he": "כתבו LOST ואשלח לכם",
+    "size": 92
+   },
+   {
+    "at": "L13",
+    "until": "L13:that",
+    "en": "STILL MISSING",
+    "he": "עדיין חסר",
+    "size": 92
+   }
+  ],
+  "photos": [
+   {
+    "at": "L1:box",
+    "until": "L1:touch-0.1",
+    "src": "photos/oc_jordan.jpg",
+    "credit": "James Tissot, about 1900",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   {
+    "at": "L6:next",
+    "until": "L6e",
+    "src": "photos/oc_dagon.jpg",
+    "credit": "After Poussin. Wellcome Collection, CC BY 4.0",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "at": "L11:church+0.1",
+    "until": "L11e",
+    "src": "photos/oc_axum.jpg",
+    "credit": "A.Savin, Free Art License",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L12",
+    "cam": [
+     36.6,
+     23.6,
+     40
+    ],
+    "dur": 1.2
+   },
+   {
+    "at": "L13",
+    "cam": [
+     35.0,
+     31.2,
+     150
+    ],
+    "dur": 1.8
+   }
+  ],
+  "path_fade": [
+   "L13",
+   "L13e"
+  ],
+  "he_sync": true
+ },
+ "hook": "The *lost Ark's* journey.|One map.",
+ "sources": [
+  {
+   "label": "Hebrew Bible; 2 Maccabees 2; Wikipedia, Ark of the Covenant",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bm_hebron.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "The lost Ark's journey.",
+  "line2": "ON ONE MAP",
+  "sub": "",
+  "credit": ""
+ },
+ "hashtags": [
+  "#Bible",
+  "#Israel",
+  "#History"
+ ],
+ "caption_full": "The lost Ark's whole journey, on one map. 🗺\n\nComment LOST for the 10 lost tribes on one map\n\nSave it, it goes fast:\n\n1. Mount Sinai: built for the stone tablets (Exodus 25)\n2. Jericho: carried around the city, and the walls fall (Joshua 6)\n3. Shiloh: it rests (Joshua 18:1)\n4. Ashdod: the Philistines take it, and their god Dagon falls (1 Samuel 5)\n5. Gath, then Ekron: nobody wants it\n6. Beth Shemesh: 2 cows bring it back after 7 months (1 Samuel 6)\n7. Kiriath Yearim: 20 years on a hill (1 Samuel 7:2)\n8. Jerusalem: King David dances it in (2 Samuel 6)\n9. 586 BCE: Babylon burns the Temple. The list of what was taken doesn't mention the Ark (2 Kings 25)\n\nWhere is it now? A book from about 100 BCE says the prophet Jeremiah hid it in a cave, on the mountain Moses climbed, Mount Nebo (2 Maccabees 2). Other Jewish sources say it's under the Temple Mount. The Ethiopian Church says it's in Axum. Nobody has shown it.\n\nWhere do you think it is?\n\nכל המסע של ארון הברית על מפה אחת. איפה הוא היום, לדעתכם?\nכתבו LOST בתגובות ואשלח לכם את עשרת השבטים האבודים על מפה אחת 🤍\n\nSources: Hebrew Bible (verses above). 2 Maccabees 2:4 to 10. Wikipedia, Ark of the Covenant.\nPictures: James Tissot, about 1900. After Nicolas Poussin, Wellcome Collection, CC BY 4.0. Axum: A.Savin, Free Art License. Wikimedia Commons. AI voice.\n\n#Bible #Israel #History"
+}

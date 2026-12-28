@@ -100,6 +100,31 @@ DEF_LABELS = [
 ]
 
 
+def he_sync_times(words, parts, line_no=0):
+    """start time of every Hebrew subtitle part, matched to the English words sentence by sentence
+    (both sides must have the same number of sentences; a part that starts mid-sentence is placed by its share of the letters)"""
+    end = re.compile(r"[.?!:]$")
+    en = [[]]                                                # English sentences, as lists of words
+    for w in words:
+        en[-1].append(w)
+        if end.search(w["w"]): en.append([])
+    en = [x for x in en if x]
+    he = [[]]                                                # Hebrew sentences, as lists of (part index, word)
+    for j, p_ in enumerate(parts):
+        for w in p_.split():
+            he[-1].append((j, w))
+            if end.search(w): he.append([])
+    he = [x for x in he if x]
+    if len(en) != len(he): raise ValueError(f"he_sync, line {line_no}: {len(en)} English sentences, {len(he)} Hebrew: {parts}")
+    out = {}
+    for es, hs in zip(en, he):
+        tot = sum(len(w) for _, w in hs); pos = 0
+        for j, w in hs:
+            if j not in out: out[j] = es[min(len(es) - 1, round(pos / tot * len(es)))]["t0"]
+            pos += len(w)
+    return [out[j] for j in range(len(parts))]
+
+
 def _fbm(h, w, seed, base, octaves=6, gain=0.55):
     rng = np.random.default_rng(seed); acc = np.zeros((h, w), np.float32); amp, tot = 1.0, 0.0
     for o in range(octaves):
@@ -555,6 +580,10 @@ def run(S):
         parts = [p_.strip() for p_ in L["sub_he"].split("|") if p_.strip()]
         ch = [c for c in CH if T.S(i) - 0.08 <= c[1] <= T.E(i) + 0.08] or [[None, T.S(i), T.E(i)]]
         n, m = len(ch), len(parts)
+        if D.get("he_sync"):                                 # each Hebrew part starts with the English sentence it translates
+            ts_ = he_sync_times(T.L[i]["words"], parts, i)
+            for j, ptxt in enumerate(parts): HE.append([ptxt, ts_[j], ts_[j + 1] if j + 1 < m else ch[-1][2]])
+            continue
         for j, ptxt in enumerate(parts):
             k0 = min(n - 1, (j * n) // m); k1 = min(n - 1, max(k0, ((j + 1) * n) // m - 1))
             HE.append([ptxt, ch[k0][1], ch[k1][2]])

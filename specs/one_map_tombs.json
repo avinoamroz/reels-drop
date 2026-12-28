@@ -1,0 +1,684 @@
+{
+ "id": "one_map_tombs",
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.13,
+  "maxpause": 0.22,
+  "lead": 0.0,
+  "file": "voice/one_map_tombs_vo.wav"
+ },
+ "lines": [
+  {
+   "say": "The tombs of the Bible. One map.",
+   "gap": 0.2
+  },
+  {
+   "say": "One was blown up. One, nobody can find. Let's go.",
+   "sub_he": "אחד פוצצו.|ואחד אף אחד לא מוצא.|יוצאים לדרך."
+  },
+  {
+   "say": "Hebron. Abraham and Sarah. Isaac and Rebecca. Jacob and Leah. All in one cave.",
+   "sub_he": "חברון. אברהם ושרה. יצחק ורבקה.|יעקב ולאה. כולם במערה אחת."
+  },
+  {
+   "say": "But where's Rachel? Alone, near Bethlehem. She died on the road.",
+   "sub_he": "אבל איפה רחל?|לבד, ליד בית לחם.|היא מתה בדרך."
+  },
+  {
+   "say": "Joseph? He dies in Egypt. They carry his bones all the way to Shechem, today Nablus.",
+   "sub_he": "יוסף? מת במצרים.|נושאים את עצמותיו|עד שכם."
+  },
+  {
+   "say": "King David, in Jerusalem.",
+   "sub_he": "דוד המלך, בירושלים."
+  },
+  {
+   "say": "And Aaron, the brother of Moses? On top of a mountain, by Petra, in Jordan.",
+   "sub_he": "ואהרון, אחיו של משה?|על פסגת הר, ליד פטרה, בירדן."
+  },
+  {
+   "say": "Now go east. Ezekiel, in Iraq. Daniel, in Iran. And Queen Esther? Also Iran!",
+   "sub_he": "עכשיו מזרחה.|יחזקאל, בעיראק.|דניאל, באיראן.|ואסתר המלכה? גם באיראן!"
+  },
+  {
+   "say": "Jonah, in Mosul. In 2014, ISIS blew up his tomb. And under it? An Assyrian palace.",
+   "sub_he": "יונה, במוסול. ב-2014|דאעש פוצץ את הקבר שלו.|ומתחתיו? ארמון אשורי."
+  },
+  {
+   "say": "And Moses? The Bible says nobody knows. To this day.",
+   "sub_he": "ומשה? התנ\"ך אומר|שאף אחד לא יודע. עד היום."
+  },
+  {
+   "say": "But one of them has no tomb. He never died. Follow, and comment ELIJAH for his story.",
+   "sub_he": "אבל לאחד מהם אין קבר.|הוא לא מת אף פעם.|עקבו, וכתבו ELIJAH לסיפור שלו."
+  },
+  {
+   "say": "4 countries. One book. These are",
+   "sub_he": "4 מדינות. ספר אחד. ואלה"
+  }
+ ],
+ "data": {
+  "golan": true,
+  "old_paths": {
+   "at": "L2",
+   "a": 0.0
+  },
+  "cam0": [
+   40.5,
+   33.2,
+   62
+  ],
+  "hook_y": 800,
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 240,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 30,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 26,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 24,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 9,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 24,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 24,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 9,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 24,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 9,
+    "prio": 16
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.9,
+    "lat": 31.4,
+    "kmin": 8,
+    "kmax": 60,
+    "prio": 0
+   },
+   {
+    "text": "IRAN",
+    "lon": 53.5,
+    "lat": 32.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "ETHIOPIA",
+    "lon": 39.5,
+    "lat": 9.3,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "SUDAN",
+    "lon": 30.5,
+    "lat": 15.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 6
+   },
+   {
+    "text": "SAUDI ARABIA",
+    "lon": 44.5,
+    "lat": 24.0,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 5
+   },
+   {
+    "text": "INDIA",
+    "lon": 78.5,
+    "lat": 22.5,
+    "kmin": 9,
+    "kmax": 90,
+    "prio": 1
+   },
+   {
+    "text": "AFGHANISTAN",
+    "lon": 65.8,
+    "lat": 33.3,
+    "kmin": 9,
+    "kmax": 120,
+    "prio": 1
+   },
+   {
+    "text": "PAKISTAN",
+    "lon": 68.5,
+    "lat": 28.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 4
+   },
+   {
+    "text": "MYANMAR",
+    "lon": 96.5,
+    "lat": 21.0,
+    "kmin": 14,
+    "kmax": 90,
+    "prio": 2
+   },
+   {
+    "text": "CHINA",
+    "lon": 100.0,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 40,
+    "prio": 6
+   }
+  ],
+  "note": {
+   "text": "By tradition",
+   "he": "לפי המסורת",
+   "at": "L2",
+   "until": "L10"
+  },
+  "stops": [
+   {
+    "at": "L1:up",
+    "fly": "L1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       39.5,
+       33.6
+      ],
+      [
+       43.16,
+       36.35
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L1:find",
+    "fly": "L1:nobody",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       40,
+       31
+      ],
+      [
+       44.37,
+       32.23
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       42,
+       33.2
+      ],
+      [
+       48.244,
+       32.19
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       35.407,
+       30.317
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L2:hebron",
+    "fly": "L1:let's",
+    "lon": 35.11,
+    "lat": 31.53,
+    "cam": [
+     35.15,
+     31.55,
+     330
+    ],
+    "title": "HEBRON",
+    "he": "חברון",
+    "icon": "🪦",
+    "nopath": true,
+    "ref": "Genesis 23, 49:31",
+    "ref_he": "בראשית כג, מט"
+   },
+   {
+    "at": "L3:bethlehem",
+    "fly": "L3",
+    "lon": 35.2,
+    "lat": 31.72,
+    "cam": [
+     35.15,
+     31.65,
+     430
+    ],
+    "title": "RACHEL",
+    "he": "רחל",
+    "icon": "🪦",
+    "ref": "Genesis 35:19",
+    "ref_he": "בראשית לה, יט"
+   },
+   {
+    "at": "L4:shechem",
+    "fly": "L4:they",
+    "lon": 35.285,
+    "lat": 32.213,
+    "cam": [
+     35.2,
+     31.98,
+     300
+    ],
+    "title": "JOSEPH",
+    "he": "יוסף",
+    "icon": "🪦",
+    "ref": "Joshua 24:32",
+    "ref_he": "יהושע כד, לב"
+   },
+   {
+    "at": "L5:david",
+    "fly": "L5-0.2",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.2,
+     31.85,
+     330
+    ],
+    "title": "KING DAVID",
+    "he": "דוד המלך",
+    "icon": "👑",
+    "ref": "1 Kings 2:10",
+    "ref_he": "מלכים א ב, י"
+   },
+   {
+    "at": "L6:on",
+    "fly": "L6",
+    "lon": 35.407,
+    "lat": 30.317,
+    "cam": [
+     35.3,
+     30.9,
+     210
+    ],
+    "title": "AARON",
+    "he": "אהרון",
+    "icon": "⛰",
+    "ref": "Jabal Harun, Jordan"
+   },
+   {
+    "at": "L7:ezekiel",
+    "fly": "L6e-0.2",
+    "lon": 44.37,
+    "lat": 32.23,
+    "cam": [
+     41.0,
+     32.0,
+     62
+    ],
+    "title": "EZEKIEL",
+    "he": "יחזקאל",
+    "icon": "🪦",
+    "via": [
+     [
+      38.5,
+      31.0
+     ]
+    ],
+    "ref": "Al-Kifl, Iraq"
+   },
+   {
+    "at": "L7:daniel",
+    "fly": "L7:daniel-0.35",
+    "lon": 48.244,
+    "lat": 32.19,
+    "cam": [
+     44.0,
+     32.6,
+     62
+    ],
+    "title": "DANIEL",
+    "he": "דניאל",
+    "icon": "🪦",
+    "ref": "Susa, Iran"
+   },
+   {
+    "at": "L7:esther?",
+    "fly": "L7:esther?-0.3",
+    "lon": 48.51,
+    "lat": 34.8,
+    "cam": [
+     44.5,
+     33.4,
+     62
+    ],
+    "title": "ESTHER",
+    "he": "אסתר",
+    "icon": "👑",
+    "ref": "Hamadan, Iran"
+   },
+   {
+    "at": "L8:jonah",
+    "fly": "L7e-0.1",
+    "lon": 43.16,
+    "lat": 36.35,
+    "cam": [
+     43.5,
+     35.0,
+     80
+    ],
+    "title": "JONAH",
+    "he": "יונה",
+    "icon": "💥",
+    "ref": "Mosul, Iraq"
+   },
+   {
+    "at": "L9:moses",
+    "fly": "L9-0.3",
+    "lon": 35.725,
+    "lat": 31.768,
+    "cam": [
+     35.6,
+     31.75,
+     260
+    ],
+    "title": "MOSES",
+    "he": "משה",
+    "icon": "❓",
+    "nopath": true,
+    "until": "L10",
+    "ref": "Deuteronomy 34:6",
+    "ref_he": "דברים לד, ו"
+   }
+  ],
+  "books": [
+   {
+    "at": "L10:comment",
+    "until": "L11",
+    "en": "COMMENT ELIJAH",
+    "he": "כתבו ELIJAH ואשלח לכם",
+    "size": 86
+   },
+   {
+    "at": "L11",
+    "until": "L11:these",
+    "en": "4 COUNTRIES. 1 BOOK.",
+    "he": "4 מדינות. ספר אחד.",
+    "size": 80
+   }
+  ],
+  "photos": [
+   {
+    "at": "L2:isaac",
+    "until": "L2e",
+    "src": "photos/bm_hebron.jpg",
+    "credit": "Djampa, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L3:alone,",
+    "until": "L3e",
+    "src": "photos/oc_rachel.jpg",
+    "credit": "El Agora, CC BY-SA 3.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L4:shechem,+0.2",
+    "until": "L4e",
+    "src": "photos/oc_joseph.jpg",
+    "credit": "Tom Miller, CC BY-SA 2.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L6:mountain,+0.1",
+    "until": "L6:jordan.",
+    "src": "photos/oc_aaron.jpg",
+    "credit": "Bashar Tabbah, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   {
+    "at": "L8:in",
+    "until": "L8:2014,-0.1",
+    "src": "photos/oc_yunus.jpg",
+    "credit": "Matson Collection, 1932",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L8:blew",
+    "until": "L8e",
+    "src": "photos/oc_yunus3.jpg",
+    "credit": "Levi Clancy, 2019, CC0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L10",
+    "cam": [
+     40.5,
+     33.2,
+     62
+    ],
+    "dur": 1.6
+   }
+  ],
+  "path_fade": [
+   "L11",
+   "L11e"
+  ],
+  "he_sync": true
+ },
+ "hook": "*The Bible's tombs.*|One map.",
+ "sources": [
+  {
+   "label": "Hebrew Bible; My Jewish Learning; Wikipedia; NBC News, 2014",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/bm_hebron.jpg",
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "line1": "The Bible's tombs.",
+  "line2": "ON ONE MAP",
+  "sub": "",
+  "credit": ""
+ },
+ "hashtags": [
+  "#Bible",
+  "#Israel",
+  "#History"
+ ],
+ "caption_full": "The tombs of the Bible, on one map. 🗺\n\nComment ELIJAH for Elijah's whole story on one map\n\nSave it for later. By tradition:\n\n1. Hebron: Abraham and Sarah, Isaac and Rebecca, Jacob and Leah\n2. Near Bethlehem: Rachel (Genesis 35:19)\n3. Shechem, today Nablus: Joseph (Joshua 24:32)\n4. Jerusalem: King David (1 Kings 2:10)\n5. Jabal Harun, by Petra, Jordan: Aaron\n6. Al-Kifl, Iraq: Ezekiel\n7. Susa, Iran: Daniel\n8. Hamadan, Iran: Esther and Mordechai\n9. Mosul, Iraq: Jonah. ISIS blew the shrine up in July 2014. Under it, archaeologists found an Assyrian palace\n10. Moses: \"no one knows his burial place to this day\" (Deuteronomy 34:6)\n\nWhich of these have you visited?\n\nהקברים של גיבורי התנ\"ך על מפה אחת, לפי המסורת. באיזה מהם ביקרתם?\nכתבו ELIJAH בתגובות ואשלח לכם את כל הסיפור של אליהו על מפה אחת 🤍\n\nSources: Hebrew Bible (verses above). My Jewish Learning, nine tombs. Wikipedia, Tomb of Aaron and Al-Nabi Yunus Mosque. These are traditions, most can't be proven, and some have more than one site.\nPhotos: Djampa, CC BY-SA 4.0. El Agora, CC BY-SA 3.0. Tom Miller, CC BY-SA 2.0. Matson Collection, 1932. Bashar Tabbah, CC BY-SA 4.0. Levi Clancy, 2019, CC0. Wikimedia Commons. AI voice.\n\n#Bible #Israel #History"
+}
