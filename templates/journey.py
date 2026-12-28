@@ -17,6 +17,7 @@ Safe layout (14 Dec rules) is on: all text inside x 60 to 920, y 250 to 1500, la
 
 data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-2"):
   cam0      [lon, lat, k]  frame-0 view (k = px per degree of latitude); slow drift until the first flight
+  map_style "holo" (dark blue, cyan glow) | "parchment" (antique paper map, ink text, crimson route); default: dark satellite
   focus     [x, y] screen point the camera centres on (default [490, 860])
   stops     [{at, lon, lat, title, he, icon, flag, cap, cap_he, ref, ref_he, cam, via, from, fly, until, silent,
               branches, icon_dx, icon_dy, labels}]
@@ -37,7 +38,12 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   banners   [{at, until, text, he}]  time-jump ribbon in the map band ("Two generations later")
   cards     [{at, until, title, he, lines: [{text, he, size}], src}]  full-screen dated card over a dimmed map
   labels    [{text, lon, lat, kmin, kmax, prio}]  replaces the default modern labels ("|" = two lines)
+  photos    [{at, until, src, credit, focus: [fx, fy]}]  real photo card in the map band (y 640 to 1190, slow push in), credit
+            on the photo; the map dims behind it and its labels, pins and icons hide
+  fires     [{at, lon, lat, until, fake, size}]  a flame that lights at `at` and keeps burning (fake: red ring)
   end_cams  [{at, cam, dur}]  extra camera moves (e.g. back to cam0 for the loop)
+  golan     true: the Golan is tinted like the rest of the land of Israel, the Dead Sea and the Sea of Galilee stay blue (default false)
+  old_paths {at, a}  paths and branches that started before `at` dim to alpha a, so the new ones stand out
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
   hook_y    hook card centre (default 800)
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
@@ -205,8 +211,10 @@ class Geo:
             p = np.round(mt.apply(M, np.array(pts, float)) * mt.SC).astype(np.int32)
             cv2.polylines(cv, [p], False, (150, 120, 80), max(1, int(round(min(4.0, k / 45)))), cv2.LINE_AA, mt.SS)
         # the whole land of Israel: gold tint, Judea and Samaria (West Bank) + Gaza a different gold, Green Line green
+        if getattr(s, "gol", False): mt.fill(cv, M, s.m.golan, _hexf("E2B13E"), 0.42, vb, outline=_hexf("FFD877"), lw=max(1.5, min(k / 60, 3)), oalpha=0.75)
         mt.fill(cv, M, s.m.isr, _hexf("E2B13E"), 0.42, vb, outline=_hexf("FFD877"), lw=max(1.5, min(k / 60, 3)), oalpha=0.75)
         mt.fill(cv, M, s.m.terr, _hexf("A8803A"), 0.36, vb, outline=_hexf("3FBF7F"), lw=max(2.0, min(k / 40, 4.5)), oalpha=0.95)
+        if getattr(s, "gol", False): mt.fill(cv, M, lakes, _hexf("2E7FB0"), 0.9, vb)
         out = cv.astype(np.float32) * VIG * SHADE
         return out, M
 
@@ -252,6 +260,7 @@ class HoloGeo(Geo):
         coast = cv2.morphologyEx(mask, cv2.MORPH_GRADIENT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * er + 1, 2 * er + 1)))
         glow = (coast.astype(np.float32)[..., None] / 255.0) * HO.CYAN[None, None, :] * 0.9
         # the land of Israel: holo sky shade, territories a slightly different shade
+        if getattr(s, "gol", False): mt.fill(cv, M, s.m.golan, HO.ISR_FILL, 0.62, vb)
         mt.fill(cv, M, s.m.isr, HO.ISR_FILL, 0.62, vb)
         mt.fill(cv, M, s.m.terr, HO.TERR_FILL, 0.62, vb)
         isr_o = np.zeros_like(cv); mt.fill(isr_o, M, s.m.isr, np.zeros(3, np.float32), 1.0, vb, outline=HO.CYAN, lw=lw)
@@ -269,6 +278,76 @@ class HoloGeo(Geo):
         mt.fill(out, M, s.m.terr, np.zeros(3, np.float32), 0.0, vb, outline=HO.GREEN_LINE, lw=max(2, min(k / 40, 4)), oalpha=0.95)
         out = HO.scanlines(out, s.t)
         return out.astype(np.float32) * SHADE, M
+
+
+class ParchmentGeo(Geo):
+    """map_style "parchment" (26 Dec 2026, torah_map_scroll): an antique engraved map. Warm paper anchored to the ground, a faded
+    blue-green sea with engraved coast lines, ink borders, the whole land of Israel in gold with Judea and Samaria (West Bank) and
+    Gaza a slightly different gold and the Green Line in green. The light palette (ink text, crimson route) is PARCH_MAP."""
+    def __init__(s, borders=0.3):
+        super().__init__(); s.borders = float(borders); s.t = 0.0
+        n = 1024; rng = np.random.default_rng(33); f = np.zeros((n, n), np.float32); amp = 1.0
+        for g in (6, 12, 24, 48, 96, 192):                       # periodic noise: the tile wraps without a seam
+            q = np.pad(rng.standard_normal((g, g)).astype(np.float32), 2, mode="wrap"); k = n // g + 1
+            big = cv2.resize(q, None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)[2 * k:-2 * k, 2 * k:-2 * k]
+            f += cv2.resize(big, (n, n), interpolation=cv2.INTER_AREA) * amp; amp *= 0.62
+        s.paper = np.clip(128 + (f - f.mean()) / f.std() * 38, 0, 255).astype(np.uint8)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        d = np.sqrt((np.abs(xx - W / 2) / (W / 2)) ** 4 + (np.abs(yy - H / 2) / (H / 2)) ** 4)
+        s.edge = (1 - 0.30 * np.clip((d - 0.55) / 0.86, 0, 1) ** 1.7)[..., None]
+    def render(s, cam):
+        lon, lat, k = cam; M = s.view(cam); inv = np.linalg.inv(M)
+        c = mt.apply(inv, np.array([[-60, -60], [W + 60, -60], [-60, H + 60], [W + 60, H + 60]], float))
+        vb = (c[:, 0].min(), c[:, 1].min(), c[:, 0].max(), c[:, 1].max())
+        T0 = np.array([[0.022, 0, 0], [0, -0.022, 0], [0, 0, 1.0]])
+        pap = cv2.warpAffine(s.paper, (M @ T0)[:2].astype(np.float32), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP).astype(np.float32)
+        pap = ((pap - 128) / 128)[..., None]
+        mask = np.zeros((H, W), np.uint8); one = np.array([255.0])
+        for code in s.m.world:
+            if code not in ("ISR", "PSE"): mt.fill(mask, M, s.shape[code], one, 1.0, vb)
+        for r in (s.m.sinai, s.m.golan, s.m.isr, s.m.terr): mt.fill(mask, M, r, one, 1.0, vb)
+        mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))        # hairline gaps between neighbours are not coast
+        lakes = [(np.array(p, float), (min(x for x, _ in p), min(y for _, y in p), max(x for x, _ in p), max(y for _, y in p))) for p in LAKES]
+        mt.fill(mask, M, lakes, np.array([0.0]), 1.0, vb)
+        dist = cv2.distanceTransform(255 - mask, cv2.DIST_L2, 5)
+        m = (mask.astype(np.float32) / 255)[..., None]
+        land = _hexf("EFDDB4") * (1 + 0.075 * pap); sea = _hexf("B9C6B4") * (1 + 0.06 * pap)
+        for d0, a_ in ((7, .5), (16, .36), (27, .25), (40, .16), (55, .09)):      # engraved water lines along the coast
+            ln = np.clip(1.6 - np.abs(dist - d0), 0, 1)[..., None] * a_
+            sea = sea * (1 - ln) + _hexf("4F6B66") * ln
+        out = np.clip(sea * (1 - m) + land * m, 0, 255).astype(np.uint8)
+        lw = max(1.0, min(k / 45, 2.2))
+        bord = out.copy()
+        for code in s.m.world:
+            if code not in ("ISR", "PSE"): mt.fill(bord, M, s.shape[code], np.zeros(3, np.float32), 0.0, vb, outline=_hexf("5B4022"), lw=lw)
+        cv2.addWeighted(bord, s.borders, out, 1 - s.borders, 0, out)
+        for pts in RIVERS.values():
+            p = np.round(mt.apply(M, np.array(pts, float)) * mt.SC).astype(np.int32)
+            cv2.polylines(out, [p], False, (138, 132, 92), max(1, int(round(min(4.0, k / 42)))), cv2.LINE_AA, mt.SS)
+        mt.fill(out, M, s.m.isr, _hexf("E0A32E"), 0.62, vb); mt.fill(out, M, s.m.terr, _hexf("C98F2C"), 0.68, vb)
+        mt.fill(out, M, lakes, _hexf("8FA9A0"), 1.0, vb)
+        er = max(1, int(round(lw))); coast = cv2.morphologyEx(mask, cv2.MORPH_GRADIENT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * er + 1, 2 * er + 1)))
+        ca = cv2.GaussianBlur(coast, (0, 0), 0.8).astype(np.float32)[..., None] / 255 * 0.85
+        out = np.clip(out * (1 - ca) + _hexf("3B2817") * ca, 0, 255).astype(np.uint8)
+        mt.fill(out, M, s.m.terr, np.zeros(3, np.float32), 0.0, vb, outline=_hexf("2E8B57"), lw=max(2, min(k / 40, 4)), oalpha=0.95)
+        return out.astype(np.float32) * s.edge, M
+
+
+INK, CRIM, CREAM = "#2A1B0E", "#A3271C", "#FFF7E4"
+PARCH_MAP = {**{h: CRIM for h in ("#FFCD50", "#F2C14E", "#FFD23F", "#FFD93D", "#FFC94D", "#F2A93B")},
+             **{h: "#8E1B12" for h in ("#FFE7A8", "#FFF3D0")},
+             **{h: INK for h in ("#FFFFFF", "#F5F5F7", "#DDE3EC")},
+             "#E6EAF0": "#4A3420", "#BFE9FF": "#5A4028", "#56607A": "#B79F78", "#AEB6C6": "#6B5236",
+             "#0B1730": CREAM, "#000000": "#FFF3D6"}
+PARCH_RGB = {(255, 255, 255): (42, 27, 14), (242, 193, 78): (150, 36, 24), (174, 182, 198): (107, 82, 54)}
+
+
+def parchment_on():
+    """light palette for the whole reel: the literal colours are remapped where they are drawn (base.SKIN), Hebrew too"""
+    global hebrew_img
+    SKIN.update(on=True, family=None, map=dict(PARCH_MAP)); plain = hebrew_img
+    def ink(txt, sz, col=(255, 255, 255)): return plain(txt, sz, PARCH_RGB.get(tuple(col), col))
+    CM.hebrew_img = hebrew_img = ink
 
 
 def smooth(pts, n=14):
@@ -313,7 +392,11 @@ def run(S):
     if D.get("focus"): FOCUS = tuple(float(x) for x in D["focus"])
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     HOLO = D.get("map_style") == "holo"
-    G = HoloGeo(D.get("borders", 0.3)) if HOLO else Geo()
+    PARCH = D.get("map_style") == "parchment"
+    if PARCH: parchment_on()
+    G = HoloGeo(D.get("borders", 0.3)) if HOLO else ParchmentGeo(D.get("borders", 0.3)) if PARCH else Geo()
+    G.gol = bool(D.get("golan"))
+    OLD = D.get("old_paths"); OLD_T = A(OLD["at"]) if OLD else None
     # ---------------------------------------------------------------- stops, camera keys, paths
     cam0 = list(D.get("cam0", [38.0, 33.0, 55.0]))
     ST = []
@@ -359,7 +442,17 @@ def run(S):
     NOTE = D.get("note"); PROG = D.get("progress")
     ECAM = [dict(c, t0=A(c["at"])) for c in D.get("end_cams", [])]
     PF = [A(x) for x in D["path_fade"]] if D.get("path_fade") else None
-    hook_img = hook_make(S, size=118); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
+    PHO = []
+    for p in D.get("photos", []):
+        im = cv2.imread(os.path.join(REPO, p["src"]), cv2.IMREAD_COLOR)
+        if im is None: raise SystemExit(f"journey: cannot read photo {p['src']}")
+        fx, fy = p.get("focus", [0.5, 0.5]); ih, iw = im.shape[:2]; pw, ph = 840 * 1.12, 540 * 1.12
+        sc = max(pw / iw, ph / ih); cw, ch = pw / sc, ph / sc
+        x0 = min(max(fx * iw - cw / 2, 0), iw - cw); y0 = min(max(fy * ih - ch / 2, 0), ih - ch)
+        im = cv2.resize(im[int(y0):int(y0 + ch), int(x0):int(x0 + cw)], (int(pw), int(ph)), interpolation=cv2.INTER_AREA)
+        PHO.append(dict(p, t0=A(p["at"]), t1=A(p["until"]), img=np.dstack([im[:, :, ::-1], np.full(im.shape[:2], 255, np.uint8)])))
+    FIRES = [dict(f, t0=A(f["at"]), t1=A(f["until"]) if f.get("until") else None) for f in D.get("fires", [])]
+    hook_img = hook_make(S, size=118, **(dict(col=(42, 27, 14), gold=(163, 39, 28)) if PARCH else {})); HY = D.get("hook_y", 800); HOOK_END = T.E(0)
 
     # camera timeline: [(t0, t1, cam_from_fn, cam_to)] flights; hold = slow push
     KEYS = []                                      # (fly start, fly end, target cam)
@@ -492,10 +585,12 @@ def run(S):
         dimk = 0.0
         for c in BIG: dimk = max(dimk, win(t, c["t0"] - 0.2, c["t1"], 0.45, 0.45))
         endk = max([win(t, c["t0"] - 0.1, c["t1"], 0.35, 0.3) for c in CARDS_S] or [0.0])
+        phk = max([win(t, p["t0"] - 0.1, p["t1"], 0.25, 0.25) for p in PHO] or [0.0])
+        if phk > 0: base = base * (1 - 0.55 * phk)
         if dimk > 0: base = base * (1 - 0.8 * dimk)
         if endk > 0: base = base * (1 - 0.35 * endk)
         cv = Canvas(base)
-        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk)
+        pfa = (1.0 if not PF else 1 - seg(t, PF[0], PF[1])) * (1 - 0.85 * dimk) * (1 - 0.5 * endk) * (1 - 0.9 * phk)
         # ---------------- paths (gold, glowing), drawn in order
         for s in ST:
             if t < s["f0"]: continue
@@ -505,6 +600,7 @@ def run(S):
                 if len(sub) < 2: continue
                 pts = [geo2px(M, x, y) for x, y in sub]
                 age = 1.0 - 0.6 * seg(t, s["f1"] + 1.0, s["f1"] + 4.0)
+                if OLD and s["f0"] < OLD_T - 0.05: age = min(age, 1 - (1 - OLD.get("a", 0.3)) * seg(t, OLD_T - 0.3, OLD_T + 0.3))
                 cv.line(pts, GOLD, 20 * w0, 0.10 * pfa * age); cv.line(pts, GOLD, 9 * w0, 0.35 * pfa * age)
                 cv.line(pts, "#FFE7A8", 3.6 * w0, 0.95 * pfa * age)
                 if u < 1:
@@ -524,7 +620,7 @@ def run(S):
                 cv.circ(x, y, 14 + 34 * pr, None, 1, stroke=GOLD, lw=3); cv.c.new_path()
             cv.circ(x, y, 11 if act else 7, GOLD, pa, stroke="#FFFFFF", lw=2.5)
             if act and (s.get("icon") or s.get("flag")):
-                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk)
+                ia = win(t, s["t"] - 0.05, s["i1"], 0.25, 0.3) * (1 - endk) * (1 - dimk) * (1 - phk)
                 if s.get("icon_hold") is not None: ia *= 1 - seg(t, s["t"] + s["icon_hold"], s["t"] + s["icon_hold"] + 0.4)
                 pop = back(seg(t, s["t"] - 0.05, s["t"] + 0.4, lambda q: q)) if t < s["t"] + 0.4 else 1.0
                 bob = 6 * math.sin((t - s["t"]) * 2.2)
@@ -533,10 +629,21 @@ def run(S):
                     cv.circ(ix, iy, 64 * max(0.05, pop), "#0B1730", 0.55 * ia, stroke=GOLD, lw=2.5)
                     if s.get("flag"): WG.flag(cv, s["flag"], ix, iy, 84 * max(0.05, pop), ia)
                     else: WG.emo(cv, s["icon"], ix, iy, 84 * max(0.05, pop), ia)
+        # ---------------- fires that keep burning
+        for j, f in enumerate(FIRES):
+            fa = win(t, f["t0"], f["t1"] if f["t1"] is not None else END0, 0.12, 0.4) * pfa * (1 - dimk) * (1 - endk)
+            if fa <= 0.01: continue
+            x, y = geo2px(M, f["lon"], f["lat"])
+            if not (-60 < x < W + 60 and -60 < y < H + 60): continue
+            fl = 1 + 0.07 * math.sin(t * 9 + j * 2.1) + 0.05 * math.sin(t * 17 + j); z = f.get("size", 74) * fl * back(seg(t, f["t0"], f["t0"] + 0.35, lambda q: q))
+            col = "#FF4A4A" if f.get("fake") else "#FF9A2E"
+            for r_, a_ in ((1.5, 0.10), (1.0, 0.16), (0.62, 0.22)): cv.circ(x, y - z * 0.3, max(1, z * r_), col, a_ * fa)
+            WG.emo(cv, "🔥", x, y - z * 0.42, max(2, z), fa)
+            if f.get("fake"): cv.c.new_path(); WG.mark(cv, "N", x + z * 0.42, y - z * 0.05, 20, fa)
         # ---------------- modern map labels
         hook_a = 1 - seg(t, HOOK_END + 0.15, HOOK_END + 0.55)
         ban_a = max([win(t, b["t0"] - 0.1, b["t1"], 0.3, 0.3) for b in BAN] or [0.0])
-        la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk)) ** 2 * pfa
+        la = landed(t) * ((1 - hook_a) * (1 - ban_a) * (1 - endk) * (1 - dimk) * (1 - phk)) ** 2 * pfa
         if cur is not None and cur.get("labels") is False: la = 0.0
         if cur is not None and cur.get("icon_hold") is not None: la *= seg(t, cur["t"] + cur["icon_hold"] + 0.2, cur["t"] + cur["icon_hold"] + 0.6)
         if la > 0.01:
@@ -554,6 +661,20 @@ def run(S):
                         for j, ln in enumerate(p["lines"]):
                             z = szs[j]; yy += z * 0.56
                             cv.text(ln, cx, yy, z, cols[min(j, len(cols) - 1)], 0.95 * la, maxw=900, minsz=36); yy += z * 0.56
+        # ---------------- real photos
+        for p in PHO:
+            a = win(t, p["t0"] - 0.1, p["t1"], 0.25, 0.25)
+            if a <= 0.01: continue
+            z = (1 + 0.10 * seg(t, p["t0"] - 0.1, p["t1"], lambda q: q)) / 1.12
+            c_ = cv.c; c_.save(); x0, y0, w_, h_, r_ = 70, 650, 840, 540, 30
+            c_.new_sub_path(); c_.arc(x0 + w_ - r_, y0 + r_, r_, -math.pi / 2, 0); c_.arc(x0 + w_ - r_, y0 + h_ - r_, r_, 0, math.pi / 2)
+            c_.arc(x0 + r_, y0 + h_ - r_, r_, math.pi / 2, math.pi); c_.arc(x0 + r_, y0 + r_, r_, math.pi, 1.5 * math.pi); c_.close_path(); c_.clip()
+            cv.image(p["img"], x0 + w_ / 2, y0 + h_ / 2, z, a); c_.restore(); c_.new_path()
+            cv.rrect(x0, y0, w_, h_, r_, None, 0, stroke=GOLD, lw=3, sa=0.9 * a)
+            if p.get("credit"):
+                with LAY.role("credit"):
+                    tw_ = min(780, cv.tw(p["credit"], 36)); cv.rrect(x0 + 14, y0 + h_ - 62, tw_ + 36, 50, 22, "#0B1730", 0.72 * a)
+                    cv.text(p["credit"], x0 + 32, y0 + h_ - 37, 36, "#FFFFFF", 0.95 * a, align="l", shadow=False, maxw=780, minsz=36)
         # ---------------- progress bar (series)
         if PROG:
             pa = 0.0
@@ -678,7 +799,7 @@ def run(S):
                 WG.title(cv, c["text"].replace("|", " "), ty, a, 60, maxw=790)
                 if c.get("he"): hebrew(cv, c["he"], CXS(), ty + (118 if two else 82), 46, (242, 193, 78), a)
         out = cv.out().astype(np.float32)
-        out = paste_hook(out, hook_img, t, HOOK_END, HY)
+        out = paste_hook(out, hook_img, t, HOOK_END, HY, halo="light" if PARCH else "dark")
         c2 = Canvas(out)
         if HE:
             with LAY.role("subtitle"):

@@ -1,0 +1,1187 @@
+{
+ "id": "one_map_jewish_story",
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.13,
+  "maxpause": 0.22,
+  "lead": 0.0,
+  "file": "voice/one_map_jewish_story_vo.wav"
+ },
+ "lines": [
+  {
+   "say": "The whole Jewish story on one map.",
+   "gap": 0.2
+  },
+  {
+   "say": "It starts with one family, leaving Ur, in today's Iraq.",
+   "sub_he": "זה מתחיל במשפחה אחת,|שיוצאת מאור, בעיראק של היום."
+  },
+  {
+   "say": "And here, in Hebron, they settle.",
+   "sub_he": "וכאן, בחברון, הם מתיישבים."
+  },
+  {
+   "say": "Hunger pushes them to Egypt. Moses leads them out.",
+   "sub_he": "הרעב דוחף אותם למצרים.|משה מוציא אותם משם."
+  },
+  {
+   "say": "King David makes Jerusalem the capital.",
+   "sub_he": "דוד המלך הופך את ירושלים לבירה."
+  },
+  {
+   "say": "Then Babylon burns it, and marches them away.",
+   "sub_he": "ואז בבל שורפת אותה, ומגלה אותם."
+  },
+  {
+   "say": "Usually, that's where a people disappears. This one? Comes back, and rebuilds.",
+   "sub_he": "בדרך כלל, כאן עם נעלם.|העם הזה? חוזר, ובונה מחדש."
+  },
+  {
+   "say": "Then Rome burns it again. And the line breaks.",
+   "sub_he": "ואז רומא שורפת אותה שוב.|והקו נשבר."
+  },
+  {
+   "say": "A few never leave. The rest? Watch.",
+   "sub_he": "מעטים לא עוזבים לעולם.|והשאר? תראו."
+  },
+  {
+   "say": "Spain. A golden age. Then, 1492: convert, or get out.",
+   "sub_he": "ספרד. תור הזהב.|ואז, 1492: להתנצר, או לעזוב."
+  },
+  {
+   "say": "Poland. For centuries, the biggest Jewish community in the world.",
+   "sub_he": "פולין. במשך מאות שנים,|הקהילה היהודית הגדולה בעולם."
+  },
+  {
+   "say": "New York. Over 2 million run from poverty and pogroms.",
+   "sub_he": "ניו יורק.|יותר מ-2 מיליון בורחים מעוני ומפוגרומים."
+  },
+  {
+   "say": "And in Europe? 6 million are murdered.",
+   "sub_he": "ובאירופה? 6 מיליון נרצחים."
+  },
+  {
+   "say": "But look what happens next. 1948.",
+   "sub_he": "אבל תראו מה קורה עכשיו. 1948."
+  },
+  {
+   "say": "From Europe. From Baghdad, Yemen, Morocco. The lines turn around.",
+   "sub_he": "מאירופה. מבגדד, מתימן, ממרוקו.|הקווים מסתובבים בחזרה."
+  },
+  {
+   "say": "And today, more Jews live here than anywhere else on Earth.",
+   "sub_he": "והיום, כאן חיים יותר יהודים|מבכל מקום אחר בעולם."
+  },
+  {
+   "say": "Follow, and comment TORAH for the whole Torah on one map.",
+   "sub_he": "עקבו, וכתבו TORAH|לכל התורה על מפה אחת."
+  },
+  {
+   "say": "4,000 years. That's",
+   "sub_he": "4,000 שנה. וזה"
+  }
+ ],
+ "data": {
+  "golan": true,
+  "old_paths": {
+   "at": "L13e",
+   "a": 0.16
+  },
+  "map_style": "holo",
+  "borders": 0.3,
+  "cam0": [
+   38.6,
+   33.2,
+   44
+  ],
+  "hook_y": 800,
+  "labels": [
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1
+   },
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 30,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 26,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 9,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 24,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 9,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 24,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 24,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 9,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 24,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 9,
+    "prio": 16
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.9,
+    "lat": 31.4,
+    "kmin": 8,
+    "kmax": 60,
+    "prio": 0
+   },
+   {
+    "text": "UNITED STATES",
+    "lon": -84,
+    "lat": 38.5,
+    "kmin": 8,
+    "kmax": 40,
+    "prio": 1
+   },
+   {
+    "text": "YEMEN",
+    "lon": 46.5,
+    "lat": 15.6,
+    "kmin": 9,
+    "kmax": 60,
+    "prio": 3
+   }
+  ],
+  "note": {
+   "text": "The Bible",
+   "he": "לפי התנ\"ך",
+   "at": "L1:ur",
+   "until": "L4"
+  },
+  "years": [
+   {
+    "at": "L1:ur",
+    "year": -1800,
+    "label": "c. 1800 BCE"
+   },
+   {
+    "at": "L3:moses",
+    "year": -1250,
+    "label": "c. 1250 BCE"
+   },
+   {
+    "at": "L4:david",
+    "year": -1000,
+    "label": "c. 1000 BCE"
+   },
+   {
+    "at": "L5:babylon",
+    "year": -586
+   },
+   {
+    "at": "L6:comes",
+    "year": -538
+   },
+   {
+    "at": "L7:rome",
+    "year": 70
+   },
+   {
+    "at": "L9:spain",
+    "year": 1000,
+    "label": "c. 1000 CE"
+   },
+   {
+    "at": "L9:1492",
+    "year": 1492,
+    "label": "1492"
+   },
+   {
+    "at": "L10",
+    "year": 1600,
+    "label": "1500s on"
+   },
+   {
+    "at": "L11",
+    "year": 1881,
+    "label": "1881 to 1924"
+   },
+   {
+    "at": "L12",
+    "year": 1939,
+    "label": "1939 to 1945"
+   },
+   {
+    "at": "L13:1948",
+    "year": 1948,
+    "label": "1948"
+   },
+   {
+    "at": "L15:today",
+    "year": 2026,
+    "label": "Today"
+   }
+  ],
+  "years_until": "L16",
+  "stops": [
+   {
+    "at": "L1:ur",
+    "fly": "L1:it",
+    "lon": 46.1,
+    "lat": 30.96,
+    "cam": [
+     43.5,
+     31.8,
+     70
+    ],
+    "title": "UR",
+    "he": "אור כשדים",
+    "icon": "⭐",
+    "ref": "Today: Iraq",
+    "ref_he": "עיראק"
+   },
+   {
+    "at": "L2:hebron",
+    "fly": "L2:and",
+    "lon": 35.11,
+    "lat": 31.53,
+    "cam": [
+     35.3,
+     31.7,
+     120
+    ],
+    "title": "HEBRON",
+    "he": "חברון",
+    "icon": "⛺",
+    "via": [
+     [
+      44.3,
+      33.0
+     ],
+     [
+      40.9,
+      34.6
+     ],
+     [
+      39.0,
+      36.4
+     ],
+     [
+      37.2,
+      34.4
+     ],
+     [
+      35.8,
+      32.6
+     ]
+    ],
+    "ref": "Genesis 13:18",
+    "ref_he": "בראשית יג, יח"
+   },
+   {
+    "at": "L3:egypt",
+    "fly": "L3:hunger",
+    "lon": 31.25,
+    "lat": 30.05,
+    "cam": [
+     33.0,
+     30.8,
+     88
+    ],
+    "title": "EGYPT",
+    "he": "מצרים",
+    "icon": "🌾",
+    "via": [
+     [
+      34.0,
+      31.1
+     ]
+    ],
+    "skip_labels": [
+     "EGYPT"
+    ],
+    "ref": "Genesis 46, Exodus 12"
+   },
+   {
+    "at": "L4:jerusalem",
+    "fly": "L3:leads",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.0,
+     31.7,
+     120
+    ],
+    "title": "JERUSALEM",
+    "he": "ירושלים",
+    "icon": "👑",
+    "via": [
+     [
+      32.6,
+      29.9
+     ],
+     [
+      33.9,
+      28.6
+     ],
+     [
+      34.9,
+      29.6
+     ],
+     [
+      35.9,
+      30.9
+     ],
+     [
+      35.6,
+      31.85
+     ]
+    ],
+    "ref": "2 Samuel 5",
+    "ref_he": "שמואל ב ה"
+   },
+   {
+    "at": "L5:marches",
+    "fly": "L5:burns+0.2",
+    "lon": 44.42,
+    "lat": 32.54,
+    "cam": [
+     40.2,
+     33.2,
+     56
+    ],
+    "title": "BABYLON",
+    "he": "בבל",
+    "icon": "⛓",
+    "via": [
+     [
+      35.9,
+      33.2
+     ],
+     [
+      37.2,
+      35.3
+     ],
+     [
+      40.1,
+      35.2
+     ],
+     [
+      42.4,
+      34.1
+     ]
+    ],
+    "ref": "2 Kings 25",
+    "ref_he": "מלכים ב כה"
+   },
+   {
+    "at": "L6:comes+0.5",
+    "fly": "L6:comes",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     36.6,
+     32.3,
+     84
+    ],
+    "title": "THEY COME BACK",
+    "he": "חוזרים הביתה",
+    "icon": "🏠",
+    "via": [
+     [
+      41.9,
+      34.7
+     ],
+     [
+      39.9,
+      36.1
+     ],
+     [
+      37.0,
+      35.6
+     ],
+     [
+      35.7,
+      33.0
+     ]
+    ],
+    "title_size": 96,
+    "ref": "Ezra 1 to 6",
+    "ref_he": "עזרא א עד ו"
+   },
+   {
+    "at": "L7:rome+0.2",
+    "fly": "L7",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     35.1,
+     31.75,
+     125
+    ],
+    "title": "ROME, 70 CE",
+    "he": "רומא, שנת 70",
+    "icon": "🔥",
+    "nopath": true,
+    "title_size": 104
+   },
+   {
+    "at": "L8:watch",
+    "fly": "L8:rest",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     20.0,
+     36.0,
+     17
+    ],
+    "title": "SCATTERED",
+    "he": "מפוזרים בעולם",
+    "icon": "🌍",
+    "nopath": true,
+    "icon_dy": -90,
+    "branches": [
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       28,
+       34.5
+      ],
+      [
+       20,
+       37.5
+      ],
+      [
+       12.5,
+       41.9
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       30,
+       33.2
+      ],
+      [
+       12,
+       37.5
+      ],
+      [
+       2,
+       37.5
+      ],
+      [
+       -4.02,
+       39.86
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       29.9,
+       31.2
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       22,
+       32.8
+      ],
+      [
+       8,
+       36.2
+      ],
+      [
+       -5.0,
+       34.03
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       38,
+       34.2
+      ],
+      [
+       44.37,
+       33.31
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       37,
+       26
+      ],
+      [
+       41,
+       19
+      ],
+      [
+       44.2,
+       15.35
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       28,
+       35
+      ],
+      [
+       18,
+       41
+      ],
+      [
+       12,
+       45.5
+      ],
+      [
+       8.25,
+       50.0
+      ]
+     ],
+     [
+      [
+       35.23,
+       31.78
+      ],
+      [
+       32,
+       36
+      ],
+      [
+       28.98,
+       41.0
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L9:spain+0.25",
+    "fly": "L9",
+    "lon": -4.02,
+    "lat": 39.86,
+    "cam": [
+     -1.5,
+     39.6,
+     40
+    ],
+    "title": "SPAIN",
+    "he": "ספרד",
+    "icon": "📜",
+    "nopath": true,
+    "skip_labels": [
+     "SPAIN"
+    ]
+   },
+   {
+    "at": "L9:convert",
+    "fly": "L9:1492",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     8.0,
+     40.5,
+     24
+    ],
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -5.2,
+       36.5
+      ],
+      [
+       -5.0,
+       34.03
+      ]
+     ],
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       5,
+       38.5
+      ],
+      [
+       15,
+       37
+      ],
+      [
+       22.94,
+       40.64
+      ]
+     ],
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       5,
+       38
+      ],
+      [
+       16,
+       35.8
+      ],
+      [
+       24,
+       36.5
+      ],
+      [
+       28.98,
+       41.0
+      ]
+     ],
+     [
+      [
+       -4.02,
+       39.86
+      ],
+      [
+       -4,
+       44.5
+      ],
+      [
+       -2,
+       48.5
+      ],
+      [
+       4.9,
+       52.37
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L10:poland+0.3",
+    "fly": "L10",
+    "lon": 21.0,
+    "lat": 52.23,
+    "cam": [
+     17.5,
+     49.8,
+     36
+    ],
+    "title": "POLAND",
+    "he": "פולין",
+    "icon": "🕍",
+    "from": [
+     8.25,
+     50.0
+    ],
+    "skip_labels": [
+     "POLAND"
+    ]
+   },
+   {
+    "at": "L11:york",
+    "fly": "L10e-0.1",
+    "lon": -74.0,
+    "lat": 40.7,
+    "cam": [
+     -31.0,
+     44.0,
+     10.6
+    ],
+    "title": "NEW YORK",
+    "he": "ניו יורק",
+    "icon": "🗽",
+    "via": [
+     [
+      9.5,
+      54.0
+     ],
+     [
+      0,
+      51.0
+     ],
+     [
+      -20,
+      50
+     ],
+     [
+      -50,
+      45
+     ]
+    ],
+    "title_size": 112
+   },
+   {
+    "at": "L12:6",
+    "fly": "L12",
+    "lon": 21.0,
+    "lat": 52.23,
+    "cam": [
+     17.0,
+     49.6,
+     30
+    ],
+    "title": "6 MILLION",
+    "he": "שישה מיליון",
+    "icon": "🕯",
+    "nopath": true
+   },
+   {
+    "at": "L13:1948",
+    "fly": "L13",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     34.8,
+     31.8,
+     115
+    ],
+    "title": "1948",
+    "he": "תש\"ח",
+    "icon": "🇮🇱",
+    "nopath": true,
+    "flag": "IL",
+    "title_size": 150
+   },
+   {
+    "at": "L14:europe+0.1",
+    "fly": "L13e",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     21.0,
+     34.5,
+     17
+    ],
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       21.0,
+       52.23
+      ],
+      [
+       24,
+       46
+      ],
+      [
+       28,
+       39.5
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ],
+     [
+      [
+       8.25,
+       50.0
+      ],
+      [
+       14,
+       44
+      ],
+      [
+       22,
+       36.5
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L14:baghdad+0.3",
+    "fly": "L14:baghdad-0.15",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       44.37,
+       33.31
+      ],
+      [
+       40,
+       34.0
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L14:yemen+0.35",
+    "fly": "L14:yemen-0.1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       44.2,
+       15.35
+      ],
+      [
+       41,
+       20
+      ],
+      [
+       37.0,
+       27
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L14:morocco+0.5",
+    "fly": "L14:morocco-0.1",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": null,
+    "silent": true,
+    "nopath": true,
+    "branches": [
+     [
+      [
+       -5.0,
+       34.03
+      ],
+      [
+       6,
+       37.3
+      ],
+      [
+       20,
+       34.2
+      ],
+      [
+       35.23,
+       31.78
+      ]
+     ]
+    ]
+   },
+   {
+    "at": "L15:today+0.3",
+    "fly": "L15",
+    "lon": 35.23,
+    "lat": 31.78,
+    "cam": [
+     34.9,
+     31.55,
+     150
+    ],
+    "title": "7.3 MILLION JEWS",
+    "he": "7.3 מיליון יהודים",
+    "icon": "🏠",
+    "nopath": true,
+    "title_size": 90,
+    "until": "L16",
+    "ref": "Jewish Agency, 2024"
+   }
+  ],
+  "books": [
+   {
+    "at": "L16:comment",
+    "until": "L17",
+    "en": "COMMENT TORAH",
+    "he": "כתבו TORAH ואשלח לכם",
+    "size": 92
+   },
+   {
+    "at": "L17",
+    "until": "L17:that",
+    "en": "NEARLY 4,000 YEARS",
+    "he": "כמעט 4,000 שנה",
+    "size": 84
+   }
+  ],
+  "photos": [
+   {
+    "at": "L7:burns",
+    "until": "L7e-0.6",
+    "src": "photos/am_titus1.jpg",
+    "credit": "Arch of Titus, Rome",
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "at": "L9:convert+0.3",
+    "until": "L9e",
+    "src": "photos/jotm_sala.jpg",
+    "credit": "Emilio Sala, 1889",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "at": "L10:centuries",
+    "until": "L10e-0.5",
+    "src": "photos/bf_p_ej_warsaw.jpg",
+    "credit": "Warsaw, 1934",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L11:million",
+    "until": "L11e",
+    "src": "photos/jotm_ellis.jpg",
+    "credit": "Ellis Island",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "at": "L12:6+0.45",
+    "until": "L12e",
+    "src": "photos/nt_auschwitz.jpg",
+    "credit": "Oleg Yunakov, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L13:1948+0.45",
+    "until": "L13e",
+    "src": "photos/hic_decl.jpg",
+    "credit": "Tel Aviv, 14 May 1948",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L16:follow",
+    "cam": [
+     18.0,
+     36.0,
+     17
+    ],
+    "dur": 1.6
+   },
+   {
+    "at": "L17",
+    "cam": [
+     38.6,
+     33.2,
+     44
+    ],
+    "dur": 1.7
+   }
+  ],
+  "path_fade": [
+   "L17",
+   "L17e"
+  ]
+ },
+ "hook": "The whole *Jewish story.*|One map.",
+ "sources": [
+  {
+   "label": "Hebrew Bible; Library of Congress; Jewish Agency; Jewish Virtual Library",
+   "year": "2024"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/am_titus1.jpg",
+  "focus": [
+   0.42,
+   0.4
+  ],
+  "line1": "The whole Jewish story",
+  "line2": "ON ONE MAP",
+  "sub": "4,000 YEARS IN 1 MINUTE",
+  "credit": "Arch of Titus, Rome"
+ },
+ "hashtags": [
+  "#JewishHistory",
+  "#Israel",
+  "#History"
+ ],
+ "caption_full": "The whole Jewish story on one map. 🗺\n\nComment TORAH for the whole Torah on one map\n\nSave it, it goes fast:\n\n1. Ur, today Iraq: one family sets out (Genesis 11)\n2. Hebron: they settle (Genesis 13:18)\n3. Egypt, and out again (Genesis 46, Exodus 12)\n4. Jerusalem: King David's capital (2 Samuel 5)\n5. Babylon burns it, 586 BCE. They come back, 538 BCE\n6. Rome burns it again, 70 CE. The people are scattered. A few never leave\n7. Spain: a golden age, then 1492\n8. Poland: for centuries the biggest Jewish community in the world\n9. New York: over 2 million arrive, 1881 to 1924\n10. Europe, 1939 to 1945: 6 million are murdered\n11. 1948: the lines turn around, from Europe, Iraq, Yemen, Morocco\n12. Today: about 7.3 million Jews live in Israel, more than in any other country\n\nכל הסיפור היהודי על מפה אחת.\nכתבו TORAH בתגובות ואשלח לכם את כל התורה על מפה אחת 🤍\n\nSources: Hebrew Bible (verses above; early dates are approximate). Library of Congress, A Century of Immigration. Jewish Virtual Library, Jewish refugees from Arab countries. Jewish Agency, world Jewish population, October 2024.\nPhotos: Arch of Titus, Rome. Emilio Sala, 1889. Warsaw, 1934. Ellis Island. Auschwitz-Birkenau: Oleg Yunakov, CC BY-SA 4.0. Declaration of Independence, Tel Aviv, 1948. Wikimedia Commons. AI voice.\n\n#JewishHistory #Israel #History"
+}

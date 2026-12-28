@@ -1,0 +1,577 @@
+{
+ "id": "one_map_israel",
+ "account": "noamroz__",
+ "template": "journey",
+ "music": {
+  "bed": "journey",
+  "lufs": -16,
+  "bed_lufs": -26,
+  "duck_db": 14
+ },
+ "voice": {
+  "tempo": 1.09,
+  "gap": 0.13,
+  "maxpause": 0.22,
+  "lead": 0.0,
+  "file": "voice/one_map_israel_vo.wav"
+ },
+ "lines": [
+  {
+   "say": "All of Israel on one map.",
+   "gap": 0.2
+  },
+  {
+   "say": "Start at the top. Mount Hermon. Yes, people ski here.",
+   "sub_he": "מתחילים למעלה.|הר החרמון.|כן, עושים פה סקי."
+  },
+  {
+   "say": "Drive south. The Sea of Galilee, the lowest freshwater lake on Earth.",
+   "sub_he": "נוסעים דרומה.|הכנרת,|אגם המים המתוקים הנמוך בעולם."
+  },
+  {
+   "say": "Haifa. 19 garden terraces, and the world center of the Baha'i faith.",
+   "sub_he": "חיפה. 19 טרסות של גנים,|והמרכז העולמי של הדת הבהאית."
+  },
+  {
+   "say": "Caesarea. Herod built this theater 2,000 years ago. And it still sells tickets!",
+   "sub_he": "קיסריה. הורדוס בנה את התיאטרון|לפני 2,000 שנה.|ועדיין מוכרים אליו כרטיסים!"
+  },
+  {
+   "say": "Tel Aviv. In 1909, this was sand. Now? About 4,000 Bauhaus style buildings.",
+   "sub_he": "תל אביב.|ב-1909|היה פה חול.|והיום? כ-4,000 בניינים בסגנון באוהאוס."
+  },
+  {
+   "say": "Now climb. Jerusalem. The holy places of 3 religions, inside 1 square kilometer.",
+   "sub_he": "עכשיו עולים. ירושלים.|המקומות הקדושים של 3 דתות,|בתוך קילומטר רבוע אחד."
+  },
+  {
+   "say": "Then drop. The Dead Sea, the lowest land on Earth.",
+   "sub_he": "ואז צוללים. ים המלח,|המקום הנמוך ביותר ביבשה."
+  },
+  {
+   "say": "And this? It looks like a meteor hit. It didn't. Water did it. Ramon Crater, 40 kilometers long.",
+   "sub_he": "ומה זה? נראה כאילו נפל פה מטאור.|לא נפל. המים עשו את זה.|מכתש רמון, 40 קילומטר."
+  },
+  {
+   "say": "Last stop. Eilat. Stand here, and you can see 4 countries.",
+   "sub_he": "תחנה אחרונה. אילת.|עומדים כאן, ורואים 4 מדינות."
+  },
+  {
+   "say": "So how big is all of this? About the size of New Jersey!",
+   "sub_he": "אז כמה גדול כל זה? בערך כמו ניו ג'רזי!"
+  },
+  {
+   "say": "Follow, and comment STORY for the whole Jewish story on one map.",
+   "sub_he": "עקבו, וכתבו STORY|לכל הסיפור היהודי על מפה אחת."
+  },
+  {
+   "say": "9 stops. 1 road trip. That's",
+   "sub_he": "9 תחנות. טיול אחד. וזה"
+  }
+ ],
+ "data": {
+  "golan": true,
+  "cam0": [
+   35.0,
+   32.0,
+   205
+  ],
+  "hook_y": 440,
+  "stops": [
+   {
+    "at": "L1:hermon",
+    "fly": "L1",
+    "lon": 35.79,
+    "lat": 33.31,
+    "cam": [
+     35.5,
+     33.1,
+     300
+    ],
+    "title": "1. MOUNT HERMON",
+    "he": "הר החרמון",
+    "icon": "⛷",
+    "title_size": 100,
+    "ref": "Golan Heights",
+    "ref_he": "רמת הגולן"
+   },
+   {
+    "at": "L2:galilee",
+    "fly": "L2",
+    "lon": 35.59,
+    "lat": 32.82,
+    "cam": [
+     35.35,
+     32.8,
+     330
+    ],
+    "title": "2. SEA OF GALILEE",
+    "he": "הכנרת",
+    "icon": "🐟",
+    "title_size": 100,
+    "ref": "Over 200 m below sea level"
+   },
+   {
+    "at": "L3",
+    "fly": "L2e-0.2",
+    "lon": 34.99,
+    "lat": 32.81,
+    "cam": [
+     35.1,
+     32.75,
+     330
+    ],
+    "title": "3. HAIFA",
+    "he": "חיפה",
+    "icon": "🌷",
+    "title_size": 100,
+    "ref": "UNESCO World Heritage"
+   },
+   {
+    "at": "L4",
+    "fly": "L3e-0.2",
+    "lon": 34.89,
+    "lat": 32.5,
+    "cam": [
+     35.0,
+     32.5,
+     330
+    ],
+    "title": "4. CAESAREA",
+    "he": "קיסריה",
+    "icon": "🎭",
+    "title_size": 100,
+    "ref": "Built by King Herod",
+    "ref_he": "הורדוס"
+   },
+   {
+    "at": "L5",
+    "fly": "L4e-0.2",
+    "lon": 34.78,
+    "lat": 32.08,
+    "cam": [
+     34.9,
+     32.1,
+     330
+    ],
+    "title": "5. TEL AVIV",
+    "he": "תל אביב",
+    "icon": "🏖",
+    "title_size": 100,
+    "ref": "The White City",
+    "ref_he": "העיר הלבנה"
+   },
+   {
+    "at": "L6:jerusalem",
+    "fly": "L6",
+    "lon": 35.235,
+    "lat": 31.778,
+    "cam": [
+     35.15,
+     31.8,
+     330
+    ],
+    "title": "6. JERUSALEM",
+    "he": "ירושלים",
+    "icon": "🕍",
+    "title_size": 100,
+    "ref": "Judaism, Christianity, Islam"
+   },
+   {
+    "at": "L7:dead",
+    "fly": "L7",
+    "lon": 35.47,
+    "lat": 31.45,
+    "cam": [
+     35.35,
+     31.5,
+     330
+    ],
+    "title": "7. DEAD SEA",
+    "he": "ים המלח",
+    "icon": "🧂",
+    "title_size": 100,
+    "ref": "Over 430 m below sea level"
+   },
+   {
+    "at": "L8:meteor",
+    "fly": "L8",
+    "lon": 34.8,
+    "lat": 30.61,
+    "cam": [
+     34.8,
+     30.7,
+     330
+    ],
+    "title": "8. RAMON CRATER",
+    "he": "מכתש רמון",
+    "icon": "🏜",
+    "title_size": 100,
+    "ref": "40 km long"
+   },
+   {
+    "at": "L9:eilat",
+    "fly": "L9",
+    "lon": 34.95,
+    "lat": 29.55,
+    "cam": [
+     35.0,
+     29.65,
+     270
+    ],
+    "title": "9. EILAT",
+    "he": "אילת",
+    "icon": "🐠",
+    "title_size": 100,
+    "until": "L10",
+    "ref": "4 countries in one view"
+   }
+  ],
+  "labels": [
+   {
+    "text": "GAZA",
+    "lon": 34.4,
+    "lat": 31.45,
+    "kmin": 70,
+    "prio": 2
+   },
+   {
+    "text": "JUDEA AND|SAMARIA|(WEST BANK)",
+    "lon": 35.27,
+    "lat": 32.05,
+    "kmin": 70,
+    "prio": 0,
+    "dirs": [
+     0,
+     -30,
+     30,
+     -60,
+     60,
+     180,
+     -150,
+     150,
+     -90,
+     90
+    ],
+    "radii": [
+     85,
+     135,
+     190,
+     250
+    ]
+   },
+   {
+    "text": "EGYPT",
+    "lon": 30.4,
+    "lat": 27.0,
+    "kmin": 20,
+    "kmax": 85,
+    "prio": 5
+   },
+   {
+    "text": "LEBANON",
+    "lon": 35.9,
+    "lat": 33.85,
+    "kmin": 60,
+    "prio": 6
+   },
+   {
+    "text": "SYRIA",
+    "lon": 36.9,
+    "lat": 33.2,
+    "kmin": 95,
+    "prio": 7
+   },
+   {
+    "text": "SYRIA",
+    "lon": 38.3,
+    "lat": 35.0,
+    "kmin": 30,
+    "kmax": 95,
+    "prio": 7
+   },
+   {
+    "text": "MEDITERRANEAN|SEA",
+    "lon": 32.65,
+    "lat": 32.9,
+    "kmin": 85,
+    "prio": 3
+   },
+   {
+    "text": "MEDITERRANEAN SEA",
+    "lon": 18.0,
+    "lat": 35.0,
+    "kmin": 15,
+    "kmax": 85,
+    "prio": 8
+   },
+   {
+    "text": "IRAQ",
+    "lon": 43.6,
+    "lat": 33.0,
+    "kmin": 30,
+    "kmax": 140,
+    "prio": 9
+   },
+   {
+    "text": "TURKEY",
+    "lon": 35.0,
+    "lat": 39.0,
+    "kmin": 25,
+    "kmax": 110,
+    "prio": 10
+   },
+   {
+    "text": "SPAIN",
+    "lon": -3.7,
+    "lat": 40.2,
+    "kmin": 15,
+    "prio": 11
+   },
+   {
+    "text": "ITALY",
+    "lon": 12.8,
+    "lat": 42.6,
+    "kmin": 15,
+    "prio": 12
+   },
+   {
+    "text": "GREECE",
+    "lon": 22.0,
+    "lat": 39.4,
+    "kmin": 20,
+    "prio": 13
+   },
+   {
+    "text": "POLAND",
+    "lon": 19.4,
+    "lat": 52.1,
+    "kmin": 20,
+    "prio": 14
+   },
+   {
+    "text": "UKRAINE",
+    "lon": 31.5,
+    "lat": 49.2,
+    "kmin": 20,
+    "prio": 15
+   },
+   {
+    "text": "MOROCCO",
+    "lon": -6.2,
+    "lat": 31.8,
+    "kmin": 20,
+    "prio": 16
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 60,
+    "prio": 1,
+    "kmax": 255
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.85,
+    "lat": 30.95,
+    "kmin": 303,
+    "prio": 1
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 45,
+    "prio": 4,
+    "kmax": 255
+   },
+   {
+    "text": "JORDAN",
+    "lon": 36.55,
+    "lat": 31.0,
+    "kmin": 303,
+    "prio": 4
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 85,
+    "prio": 5,
+    "kmax": 255
+   },
+   {
+    "text": "EGYPT",
+    "lon": 33.6,
+    "lat": 30.2,
+    "kmin": 303,
+    "prio": 5
+   },
+   {
+    "text": "EGYPT",
+    "lon": 34.25,
+    "lat": 29.75,
+    "kmin": 255,
+    "kmax": 303,
+    "prio": 0
+   },
+   {
+    "text": "ISRAEL",
+    "lon": 34.95,
+    "lat": 30.2,
+    "kmin": 255,
+    "kmax": 303,
+    "prio": 1
+   },
+   {
+    "text": "JORDAN",
+    "lon": 35.65,
+    "lat": 29.75,
+    "kmin": 255,
+    "kmax": 303,
+    "prio": 0
+   },
+   {
+    "text": "SAUDI ARABIA",
+    "lon": 35.65,
+    "lat": 29.15,
+    "kmin": 255,
+    "kmax": 303,
+    "prio": 0
+   }
+  ],
+  "books": [
+   {
+    "at": "L10:how",
+    "until": "L10:about",
+    "en": "HOW BIG IS IT?",
+    "he": "כמה גדול כל זה?",
+    "size": 92
+   },
+   {
+    "at": "L10:about",
+    "until": "L11",
+    "en": "SIZE OF NEW JERSEY",
+    "he": "בגודל של ניו ג'רזי",
+    "size": 84
+   },
+   {
+    "at": "L11:comment",
+    "until": "L12",
+    "en": "COMMENT STORY",
+    "he": "כתבו STORY ואשלח לכם",
+    "size": 92
+   },
+   {
+    "at": "L12",
+    "until": "L12:that",
+    "en": "9 STOPS. 1 ROAD TRIP.",
+    "he": "9 תחנות. טיול אחד.",
+    "size": 80
+   }
+  ],
+  "photos": [
+   {
+    "at": "L1:yes",
+    "until": "L1e",
+    "src": "photos/gl_hermon.jpg",
+    "credit": "Someone35, CC BY-SA 3.0",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "at": "L3:19",
+    "until": "L3:world",
+    "src": "photos/om_bahai.jpg",
+    "credit": "Michael Paul Gollmer, CC BY-SA 3.0",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "at": "L4:herod",
+    "until": "L4e",
+    "src": "photos/om_caesarea.jpg",
+    "credit": "Zeev Stein, PikiWiki, CC BY 2.5",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L5:4",
+    "until": "L5e",
+    "src": "photos/the_bauhaus.jpg",
+    "credit": "Artem.G, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "at": "L6:holy",
+    "until": "L6e",
+    "src": "photos/om_oldcity.jpg",
+    "credit": "Godot13, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "at": "L8:water",
+    "until": "L8:40",
+    "src": "photos/mw_negev.jpg",
+    "credit": "Godot13, CC BY-SA 4.0",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  ],
+  "end_cams": [
+   {
+    "at": "L10",
+    "cam": [
+     35.0,
+     32.0,
+     205
+    ],
+    "dur": 1.4
+   }
+  ],
+  "path_fade": [
+   "L12",
+   "L12e"
+  ]
+ },
+ "hook": "*All of Israel*|on one map.",
+ "sources": [
+  {
+   "label": "UNESCO; Wikipedia; Jewish Virtual Library; Live Science",
+   "year": "2026"
+  }
+ ],
+ "cover": {
+  "style": "v2",
+  "photo": "photos/om_caesarea.jpg",
+  "focus": [
+   0.46,
+   0.5
+  ],
+  "line1": "All of Israel",
+  "line2": "ON ONE MAP",
+  "sub": "9 STOPS, 1 ROAD TRIP",
+  "credit": "Zeev Stein, PikiWiki, CC BY 2.5"
+ },
+ "hashtags": [
+  "#Israel",
+  "#Travel",
+  "#VisitIsrael"
+ ],
+ "caption_full": "All of Israel on one map. 🗺\n\nComment STORY for the whole Jewish story on one map\n\nSave it for your trip, north to south:\n\n1. Mount Hermon: skiing in winter\n2. Sea of Galilee: the lowest freshwater lake on Earth\n3. Haifa: 19 garden terraces, the world center of the Baha'i faith\n4. Caesarea: Herod's theater, about 2,000 years old, still hosting concerts\n5. Tel Aviv: about 4,000 buildings in the Bauhaus (International) style\n6. Jerusalem: holy places of Judaism, Christianity and Islam inside 1 square kilometer\n7. Dead Sea: the lowest land on Earth\n8. Ramon Crater: 40 km long, carved by water, not by a meteor\n9. Eilat: from Mount Yoash, just above the city, you see Israel, Egypt, Jordan and Saudi Arabia\n\nWhich stop would you start with?\n\nכל ישראל על מפה אחת, מהחרמון עד אילת. שמרו לטיול הבא.\nכתבו STORY בתגובות ואשלח לכם את כל הסיפור היהודי על מפה אחת 🤍\n\nSources: Wikipedia (Sea of Galilee, White City, Makhtesh Ramon). UNESCO World Heritage (White City, Baha'i Holy Places). Jewish Virtual Library (Old City). Live Science (Dead Sea).\nPhotos: Someone35, CC BY-SA 3.0. Michael Paul Gollmer, CC BY-SA 3.0. Zeev Stein, PikiWiki, CC BY 2.5. Artem.G, CC BY-SA 4.0. Godot13, CC BY-SA 4.0. Wikimedia Commons. AI voice.\n\n#Israel #Travel #VisitIsrael"
+}
