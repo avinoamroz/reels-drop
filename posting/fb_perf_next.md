@@ -102,3 +102,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 27 Dec 09:46: posted Express 18010247105610521 (why not translate English words to Hebrew) as FB 1485255526496647 (verified). Nothing skipped.
 27 Dec 12:41: posted advocacy 18042539195771224 (sales calls, spouse in state service, Hebrew) as FB 1538253348201914 (verified). Nothing skipped.
 28 Dec 09:50: posted Express 18015277622162936 (no caption, Mar 2024 reel) as FB 1956669168647920 (verified). Skipped 18135517594666122 (How do you say Jew in 15 languages, near duplicate of 25 Dec post) and 17992145513876314 (no media_url from Graph).
+28 Dec 12:42: posted advocacy 18190245076365517 (best place to be an Arab) as FB 1847749666455525 (verified). Nothing skipped.
