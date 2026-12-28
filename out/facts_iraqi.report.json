@@ -1,0 +1,68 @@
+{
+ "id": "facts_iraqi",
+ "account": "noamroz__",
+ "template": "he_facts",
+ "hook": "מי המציא את|*הסביח?*",
+ "duration": 47.9,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/facts_iraqi.mp4",
+  "cover": "covers/facts_iraqi_cover.jpg",
+  "preview": "previews/facts_iraqi_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/facts_iraqi_0.jpg",
+  "1": "out/frames/facts_iraqi_1.jpg",
+  "3": "out/frames/facts_iraqi_3.jpg",
+  "last": "out/frames/facts_iraqi_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Wikipedia; National Library of Israel",
+   "year": 2026
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/facts_iraqi.layout.json",
+  "igmask": "previews/facts_iraqi_igmask.jpg"
+ },
+ "voice": "pre-made voice file voice/facts_iraqi_vo.wav",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "photos": [
+  {
+   "file": "photos/spl_baghdad1918.jpg",
+   "credit": "Baghdad, 1910s, public domain"
+  },
+  {
+   "file": "photos/or_iq_immig1951.jpg",
+   "credit": "From Iraq, 1951, GPO, public domain"
+  },
+  {
+   "file": "photos/spl_baghdad.jpg",
+   "credit": "US DoD, CC BY 2.0"
+  },
+  {
+   "file": "photos/hb_maabara.jpg",
+   "credit": "Jewish Agency, 1950, public domain"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 171.4
+}

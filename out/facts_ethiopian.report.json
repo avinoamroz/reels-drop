@@ -1,0 +1,72 @@
+{
+ "id": "facts_ethiopian",
+ "account": "noamroz__",
+ "template": "he_facts",
+ "hook": "יהודים שלא הכירו|את *חנוכה?*",
+ "duration": 45.43,
+ "audio": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "outputs": {
+  "mp4": "out/facts_ethiopian.mp4",
+  "cover": "covers/facts_ethiopian_cover.jpg",
+  "preview": "previews/facts_ethiopian_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/facts_ethiopian_0.jpg",
+  "1": "out/frames/facts_ethiopian_1.jpg",
+  "3": "out/frames/facts_ethiopian_3.jpg",
+  "last": "out/frames/facts_ethiopian_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Ono Academic College; Guinness World Records",
+   "year": 2024
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/facts_ethiopian.layout.json",
+  "igmask": "previews/facts_ethiopian_igmask.jpg"
+ },
+ "voice": "pre-made voice file voice/facts_ethiopian_vo.wav",
+ "mix": {
+  "lufs": -16.1,
+  "true_peak": -2.0
+ },
+ "photos": [
+  {
+   "file": "photos/fe_sigd2.jpg",
+   "credit": "Lizi Shaanan, CC BY 2.5"
+  },
+  {
+   "file": "photos/fe_sigd.jpg",
+   "credit": "Lizi Shaanan, CC BY 2.5"
+  },
+  {
+   "file": "photos/fe_solomon.jpg",
+   "credit": "Michael Zarfati, CC BY-SA 3.0"
+  },
+  {
+   "file": "photos/bh_solomon1.jpg",
+   "credit": "Tsvika Israeli, CC BY-SA 3.0"
+  },
+  {
+   "file": "photos/bh_ethold.jpg",
+   "credit": "Tsvika Israeli, CC BY-SA 3.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 166.4
+}

@@ -1,0 +1,68 @@
+{
+ "id": "facts_russian",
+ "account": "noamroz__",
+ "template": "he_facts",
+ "hook": "מי שילש את|*המהנדסים?*",
+ "duration": 52.73,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "outputs": {
+  "mp4": "out/facts_russian.mp4",
+  "cover": "covers/facts_russian_cover.jpg",
+  "preview": "previews/facts_russian_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/facts_russian_0.jpg",
+  "1": "out/frames/facts_russian_1.jpg",
+  "3": "out/frames/facts_russian_3.jpg",
+  "last": "out/frames/facts_russian_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Eckstein and Weiss; JTA, 2004; Maariv",
+   "year": 2004
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/facts_russian.layout.json",
+  "igmask": "previews/facts_russian_igmask.jpg"
+ },
+ "voice": "pre-made voice file voice/facts_russian_vo.wav",
+ "mix": {
+  "lufs": -16.0,
+  "true_peak": -1.9
+ },
+ "photos": [
+  {
+   "file": "photos/pb_soviet.jpg",
+   "credit": "Tsvika Israeli, CC BY-SA 3.0"
+  },
+  {
+   "file": "photos/prb_orch1936.jpg",
+   "credit": "Unknown author, public domain (1936)"
+  },
+  {
+   "file": "photos/fr_dolgopyat.jpg",
+   "credit": "Aristoi, CC BY-SA 4.0 (2018)"
+  },
+  {
+   "file": "photos/pb_soviet_b.jpg",
+   "credit": "Tsvika Israeli, CC BY-SA 3.0"
+  }
+ ],
+ "lint_warnings": [
+  "hook has no number"
+ ],
+ "render_s": 101.0
+}
