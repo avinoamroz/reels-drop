@@ -69,6 +69,7 @@ def use_safe(S):
     label 1270 to 1310, subtitles 1330 to 1480. The layout check is enforced (CI red) for these renders."""
     L = S.get("layout") or {}
     SAFE["on"] = not L.get("legacy") and os.environ.get("LAYOUT_LEGACY", "") != "1"
+    if L.get("center"): SAFE.update(cx=540, w=760)       # 29 Dec 2026, Noam: text on the true middle, equal margins (x 160 to 920)
     return SAFE["on"]
 
 

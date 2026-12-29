@@ -45,6 +45,7 @@ data keys (times are anchors: 12.5, "L3", "L3e", "L3:word", "L3:word+0.2", "END-
   golan     true: the Golan is tinted like the rest of the land of Israel, the Dead Sea and the Sea of Galilee stay blue (default false)
   old_paths {at, a}  paths and branches that started before `at` dim to alpha a, so the new ones stand out
   path_fade [at, until]  the gold path fades out (for the loop back to frame 0)
+  (spec)    "layout": {"center": true} puts all text and photos on the true middle of the canvas (x 160 to 920)
   hook_y    hook card centre (default 800)
 lines[i].screen / screen_he   end cards (part 2, follow line, DEBUNK / IDEA): dark panel at y 800, map labels hidden
 """
@@ -414,6 +415,8 @@ def he_w(txt, sz):
 def run(S):
     D = S["data"]; work = workdir(S); use_safe(S)
     global FOCUS
+    CEN = bool((S.get("layout") or {}).get("center")); TW = 760 if CEN else 840       # centred layout: text and photos x 160 to 920
+    if CEN: FOCUS = (540.0, 860.0)
     if D.get("focus"): FOCUS = tuple(float(x) for x in D["focus"])
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     HOLO = D.get("map_style") == "holo"
@@ -695,15 +698,15 @@ def run(S):
             a = win(t, p["t0"] - 0.1, p["t1"], 0.25, 0.25)
             if a <= 0.01: continue
             z = (1 + 0.10 * seg(t, p["t0"] - 0.1, p["t1"], lambda q: q)) / 1.12
-            c_ = cv.c; c_.save(); x0, y0, w_, h_, r_ = 70, 650, 840, 540, 30
+            c_ = cv.c; c_.save(); x0, y0, w_, h_, r_ = (160 if CEN else 70), 650, TW, 540, 30
             c_.new_sub_path(); c_.arc(x0 + w_ - r_, y0 + r_, r_, -math.pi / 2, 0); c_.arc(x0 + w_ - r_, y0 + h_ - r_, r_, 0, math.pi / 2)
             c_.arc(x0 + r_, y0 + h_ - r_, r_, math.pi / 2, math.pi); c_.arc(x0 + r_, y0 + r_, r_, math.pi, 1.5 * math.pi); c_.close_path(); c_.clip()
             cv.image(p["img"], x0 + w_ / 2, y0 + h_ / 2, z, a); c_.restore(); c_.new_path()
             cv.rrect(x0, y0, w_, h_, r_, None, 0, stroke=GOLD, lw=3, sa=0.9 * a)
             if p.get("credit"):
                 with LAY.role("credit"):
-                    tw_ = min(780, cv.tw(p["credit"], 36)); cv.rrect(x0 + 14, y0 + h_ - 62, tw_ + 36, 50, 22, "#0B1730", 0.72 * a)
-                    cv.text(p["credit"], x0 + 32, y0 + h_ - 37, 36, "#FFFFFF", 0.95 * a, align="l", shadow=False, maxw=780, minsz=36)
+                    tw_ = min(TW - 60, cv.tw(p["credit"], 36)); cv.rrect(x0 + 14, y0 + h_ - 62, tw_ + 36, 50, 22, "#0B1730", 0.72 * a)
+                    cv.text(p["credit"], x0 + 32, y0 + h_ - 37, 36, "#FFFFFF", 0.95 * a, align="l", shadow=False, maxw=TW - 60, minsz=36)
         # ---------------- progress bar (series)
         if PROG:
             pa = 0.0
@@ -730,7 +733,7 @@ def run(S):
                             w_ = he_w(he, 36); hx = ax_ + w_ / 2 if al == "l" else (ax_ - w_ / 2 if al == "r" else ax_)
                             hebrew(cv, he, hx, yb + 92, 36, (242, 193, 78) if on else (174, 182, 198), pa)
         # ---------------- brand mark
-        with LAY.role("brand"): cv.text("ISRAEL FACTS", 70, 282, 36, "#DDE3EC", 0.85, align="l", shadow=True, maxw=300)
+        with LAY.role("brand"): cv.text("ISRAEL FACTS", 540 if CEN else 70, 282, 36, "#DDE3EC", 0.85, align="c" if CEN else "l", shadow=True, maxw=300)
         # ---------------- note pill (top left) and year counter (top right)
         top_a = 1.0
         if PROG:
@@ -740,7 +743,7 @@ def run(S):
         if NOTE and top_a > 0.01:
             na = win(t, A(NOTE.get("at", "L1")) - 0.1, A(NOTE.get("until")) if NOTE.get("until") else END0, 0.3, 0.3) * top_a
             if na > 0.01:
-                with LAY.role("note"): draw_pill(cv, NOTE.get("text"), NOTE.get("he"), 0, 350, na, left=62)
+                with LAY.role("note"): draw_pill(cv, NOTE.get("text"), NOTE.get("he"), 540, 350, na, left=None if CEN else 62)
         if YR and top_a > 0.01:
             ya = win(t, YR[0]["t0"] - 0.1, Y_END, 0.3, 0.3) * top_a * (1 - dimk)
             i = max([k for k, y in enumerate(YR) if t >= y["t0"]] or [0]); y = YR[i]
@@ -750,8 +753,9 @@ def run(S):
             if ya > 0.01:
                 with LAY.role("year"):
                     lab = y.get("label") if (u >= 1 and y.get("label")) else yr_txt(v)
-                    cv.text(lab, 905, 300, 60, "#FFFFFF", ya, align="r", shadow=True, maxw=420)
-                    if y.get("he") and u >= 1:
+                    if CEN: cv.text(lab, 540, 352, 60, "#FFFFFF", ya, align="c", shadow=True, maxw=420)
+                    else: cv.text(lab, 905, 300, 60, "#FFFFFF", ya, align="r", shadow=True, maxw=420)
+                    if y.get("he") and u >= 1 and not CEN:
                         hea = ya * seg(t, y["t0"] + 0.7, y["t0"] + 1.0) if i else ya
                         w_ = he_w(y["he"], 40)
                         if D.get("year_he_below"): hebrew(cv, y["he"], 905 - w_ / 2, 360, 40, (242, 193, 78), hea)
@@ -765,7 +769,7 @@ def run(S):
             pop = 0.88 + 0.12 * back(seg(t, bk["t0"] - 0.1, bk["t0"] + 0.35, lambda q: q))
             with LAY.role("title"):
                 cv.c.save(); cv.c.translate(CXS(), 470); cv.c.scale(pop, pop); cv.c.translate(-CXS(), -470)
-                cv.text(bk["en"], CXS(), 470, bk.get("size", 110), GOLD, a, maxw=840, shadow=True, minsz=60)
+                cv.text(bk["en"], CXS(), 470, bk.get("size", 110), GOLD, a, maxw=TW - 10 if CEN else TW, shadow=True, minsz=54 if CEN else 60)
                 cv.c.restore()
                 if bk.get("he"): hebrew(cv, bk["he"], CXS(), 560, 60, (255, 255, 255), a * seg(t, bk["t0"] + 0.05, bk["t0"] + 0.35))
         for s in INFO:
@@ -775,15 +779,15 @@ def run(S):
             with LAY.role("title"):
                 if s.get("title"):
                     cv.c.save(); cv.c.translate(CXS(), 480); cv.c.scale(pop, pop); cv.c.translate(-CXS(), -480)
-                    cv.text(s["title"], CXS(), 480, s.get("title_size", 118), GOLD, a, maxw=840, shadow=True, minsz=60)
+                    cv.text(s["title"], CXS(), 480, s.get("title_size", 118), GOLD, a, maxw=TW, shadow=True, minsz=60)
                     cv.c.restore()
                 if s.get("he"): hebrew(cv, s["he"], CXS(), 568, 60, (255, 255, 255), a * seg(t, s["i0"] + 0.1, s["i0"] + 0.4))
             ca = a * seg(t, s["i0"] + 0.2, s["i0"] + 0.5)
             if ca > 0.01:
                 with LAY.role("caption"):
-                    if s.get("cap"): cv.text(s["cap"], CXS(), 1092, 54, "#FFFFFF", ca, maxw=840, shadow=True, minsz=38)
+                    if s.get("cap"): cv.text(s["cap"], CXS(), 1092, 54, "#FFFFFF", ca, maxw=TW, shadow=True, minsz=38)
                     if s.get("cap_he"):
-                        im = hebrew_img(s["cap_he"], 46, (242, 193, 78)); sc_ = min(1.0, 840 / im.shape[1])
+                        im = hebrew_img(s["cap_he"], 46, (242, 193, 78)); sc_ = min(1.0, TW / im.shape[1])
                         cv.image(im, CXS(), 1162, sc_, ca); lay_img(im, CXS(), 1162, sc_, ca, s["cap_he"])
                 ra = a * seg(t, s["i0"] + 0.35, s["i0"] + 0.65)
                 if (s.get("ref") or s.get("ref_he")) and ra > 0.01:
@@ -803,7 +807,7 @@ def run(S):
             if a <= 0.01: continue
             with LAY.role("card"):
                 y = c.get("y", 560)
-                if c.get("title"): cv.text(c["title"], CXS(), y, c.get("title_size", 96), GOLD, a, maxw=840); y += 92
+                if c.get("title"): cv.text(c["title"], CXS(), y, c.get("title_size", 96), GOLD, a, maxw=TW); y += 92
                 if c.get("he"): hebrew(cv, c["he"], CXS(), y, 60, (255, 255, 255), a); y += 120
                 for ln in c.get("lines", []):
                     la_ = a * seg(t, c["t0"] + ln.get("delay", 0.3), c["t0"] + ln.get("delay", 0.3) + 0.4)
@@ -811,7 +815,7 @@ def run(S):
                         sz_ = ln.get("size", 70); n_ = 2 if cv.tw(ln["text"].replace("*", ""), sz_) > 830 else 1
                         WG.title(cv, ln["text"], y + (n_ - 1) * sz_ * 1.18 / 2, la_, sz_, maxw=830); y += n_ * sz_ * 1.18 + 24
                     if ln.get("he"):
-                        im = hebrew_img(ln["he"], ln.get("he_size", 48), (242, 193, 78)); sc_ = min(1.0, 840 / im.shape[1])
+                        im = hebrew_img(ln["he"], ln.get("he_size", 48), (242, 193, 78)); sc_ = min(1.0, TW / im.shape[1])
                         cv.image(im, CXS(), y, sc_, la_); lay_img(im, CXS(), y, sc_, la_, ln["he"]); y += ln.get("he_size", 48) * 1.5 + 22
                 if c.get("src"):
                     sa = a * seg(t, c["t0"] + 0.8, c["t0"] + 1.2)
@@ -837,8 +841,8 @@ def run(S):
                     if h0 - 0.05 <= t <= h1:
                         al = min(1, (t - (h0 - 0.05)) / 0.1) * min(1, (h1 - t) / 0.1 + 1e-4)
                         s2 = 40; im = hebrew_img(txt, s2, (242, 193, 78))
-                        while im.shape[1] > 800 and s2 > 36: s2 -= 2; im = hebrew_img(txt, s2, (242, 193, 78))
-                        sc_ = min(1.0, 800 / im.shape[1]); w_ = im.shape[1] * sc_ + 40
+                        while im.shape[1] > TW - 40 and s2 > 36: s2 -= 2; im = hebrew_img(txt, s2, (242, 193, 78))
+                        sc_ = min(1.0, (TW - 40) / im.shape[1]); w_ = im.shape[1] * sc_ + 40
                         c2.rrect(CXS() - w_ / 2, 1424, w_, 56, 24, "#0B1730", 0.78 * al)
                         c2.image(im, CXS(), 1452, sc_, al); lay_img(im, CXS(), 1452, sc_, al, txt)
                         break
