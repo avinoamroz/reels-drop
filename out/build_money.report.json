@@ -1,0 +1,76 @@
+{
+ "id": "build_money",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Israel's first money|didn't say *Israel*",
+ "duration": 50.13,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/build_money.mp4",
+  "cover": "covers/build_money_cover.jpg",
+  "preview": "previews/build_money_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/build_money_0.jpg",
+  "1": "out/frames/build_money_1.jpg",
+  "3": "out/frames/build_money_3.jpg",
+  "last": "out/frames/build_money_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Bank of Israel; JTA, Aug 1948",
+   "at": 0.0,
+   "until": "L1e"
+  },
+  {
+   "label": "Bank of Israel",
+   "at": "L2",
+   "until": "L5e"
+  },
+  {
+   "label": "Bank of Israel",
+   "at": "L7",
+   "until": "L9e"
+  },
+  {
+   "label": "CBS, Globes",
+   "at": "L10:in",
+   "until": "L10e",
+   "year": 2026
+  },
+  {
+   "label": "JNS, Reuters, May",
+   "at": "L11",
+   "until": "L11e",
+   "year": 2026
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/build_money.layout.json",
+  "igmask": "previews/build_money_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/build_money_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: Bank of Israel; JTA, Aug 1948",
+  "source without year: Bank of Israel",
+  "source without year: Bank of Israel"
+ ],
+ "render_s": 294.6
+}

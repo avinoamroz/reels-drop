@@ -1,0 +1,88 @@
+{
+ "id": "build_army",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Germany buys its|shield from *Israel*",
+ "duration": 52.53,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/build_army.mp4",
+  "cover": "covers/build_army_cover.jpg",
+  "preview": "previews/build_army_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/build_army_0.jpg",
+  "1": "out/frames/build_army_1.jpg",
+  "3": "out/frames/build_army_3.jpg",
+  "last": "out/frames/build_army_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Israel Ministry of Defense, Globes",
+   "at": 0.0,
+   "until": "L0e",
+   "year": 2025
+  },
+  {
+   "label": "Smithsonian Air & Space",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "IDF Archives",
+   "at": "L2",
+   "until": "L3e"
+  },
+  {
+   "label": "Smithsonian Air & Space",
+   "at": "L4",
+   "until": "L6e"
+  },
+  {
+   "label": "Times of Israel",
+   "at": "L7",
+   "until": "L8e",
+   "year": 2023
+  },
+  {
+   "label": "Center for Israel Education",
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "Israel Ministry of Defense",
+   "at": "L11",
+   "until": "L13e",
+   "year": 2025
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/build_army.layout.json",
+  "igmask": "previews/build_army_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/build_army_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: Smithsonian Air & Space",
+  "source without year: IDF Archives",
+  "source without year: Smithsonian Air & Space",
+  "source without year: Center for Israel Education"
+ ],
+ "render_s": 557.8
+}

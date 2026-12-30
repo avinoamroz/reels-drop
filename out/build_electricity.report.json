@@ -1,0 +1,88 @@
+{
+ "id": "build_electricity",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Israel lights up|*Jordan?*",
+ "duration": 48.97,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/build_electricity.mp4",
+  "cover": "covers/build_electricity_cover.jpg",
+  "preview": "previews/build_electricity_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/build_electricity_0.jpg",
+  "1": "out/frames/build_electricity_1.jpg",
+  "3": "out/frames/build_electricity_3.jpg",
+  "last": "out/frames/build_electricity_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "AGBI",
+   "at": 0.0,
+   "until": "L1e",
+   "year": 2026
+  },
+  {
+   "label": "JTA, 1932; US State Dept., 1949",
+   "at": "L2",
+   "until": "L3e"
+  },
+  {
+   "label": "US Congressional Research Service",
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "J. Perlin, solar historian",
+   "at": "L5",
+   "until": "L7:roof"
+  },
+  {
+   "label": "Israel CBS",
+   "at": "L7:today",
+   "until": "L7e",
+   "year": 2021
+  },
+  {
+   "label": "BDO, Calcalist",
+   "at": "L8:today",
+   "until": "L8e",
+   "year": 2024
+  },
+  {
+   "label": "AGBI; BESA Center",
+   "at": "L9",
+   "until": "L9e",
+   "year": 2026
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/build_electricity.layout.json",
+  "igmask": "previews/build_electricity_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/build_electricity_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: JTA, 1932; US State Dept., 1949",
+  "source without year: US Congressional Research Service",
+  "source without year: J. Perlin, solar historian"
+ ],
+ "render_s": 549.5
+}

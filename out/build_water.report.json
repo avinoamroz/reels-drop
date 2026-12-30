@@ -1,0 +1,82 @@
+{
+ "id": "build_water",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "Refilling a *lake*|from the *sea*",
+ "duration": 51.83,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/build_water.mp4",
+  "cover": "covers/build_water_cover.jpg",
+  "preview": "previews/build_water_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/build_water_0.jpg",
+  "1": "out/frames/build_water_1.jpg",
+  "3": "out/frames/build_water_3.jpg",
+  "last": "out/frames/build_water_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "Water Authority, JPost, Ynet",
+   "year": 2025,
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Seth M. Siegel, Let There Be Water",
+   "year": 2015,
+   "at": "L2",
+   "until": "L3e"
+  },
+  {
+   "label": "Center for Israel Education",
+   "at": "L4:inside",
+   "until": "L5e"
+  },
+  {
+   "label": "Netafim and Kibbutz Hatzerim, 1965",
+   "at": "L6:desert",
+   "until": "L6e"
+  },
+  {
+   "label": "Times of Israel",
+   "year": 2026,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "Jerusalem Post",
+   "year": 2025,
+   "at": "L9:israel",
+   "until": "L10e"
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/build_water.layout.json",
+  "igmask": "previews/build_water_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/build_water_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: Center for Israel Education",
+  "source without year: Netafim and Kibbutz Hatzerim, 1965"
+ ],
+ "render_s": 572.7
+}

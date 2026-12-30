@@ -1,0 +1,94 @@
+{
+ "id": "build_hebrew",
+ "account": "noamroz__",
+ "template": "build80",
+ "hook": "His best friend:|a *dog.* Why?",
+ "duration": 60.83,
+ "audio": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "outputs": {
+  "mp4": "out/build_hebrew.mp4",
+  "cover": "covers/build_hebrew_cover.jpg",
+  "preview": "previews/build_hebrew_540.mp4"
+ },
+ "frames": {
+  "0": "out/frames/build_hebrew_0.jpg",
+  "1": "out/frames/build_hebrew_1.jpg",
+  "3": "out/frames/build_hebrew_3.jpg",
+  "last": "out/frames/build_hebrew_last.jpg"
+ },
+ "caption_en": null,
+ "caption_he": null,
+ "hashtags": null,
+ "sources": [
+  {
+   "label": "National Geographic; I. Ben-Avi memoir",
+   "at": "L1",
+   "until": "L1e"
+  },
+  {
+   "label": "Academy of the Hebrew Language",
+   "at": "L3",
+   "until": "L3e"
+  },
+  {
+   "label": "C. Hagège, On the Death and Life of Languages",
+   "at": "L4",
+   "until": "L4e"
+  },
+  {
+   "label": "Jewish Virtual Library",
+   "at": "L6",
+   "until": "L6e"
+  },
+  {
+   "label": "National Library of Israel",
+   "at": "L7:new",
+   "until": "L7e"
+  },
+  {
+   "label": "British census",
+   "year": 1922,
+   "at": "L8",
+   "until": "L8e"
+  },
+  {
+   "label": "JTA",
+   "year": 1979,
+   "at": "L10",
+   "until": "L10e"
+  },
+  {
+   "label": "CBS estimates",
+   "at": "L11",
+   "until": "L11e"
+  }
+ ],
+ "transcript": null,
+ "status": "rendered, not posted",
+ "layout": {
+  "result": "pass",
+  "enforced": true,
+  "violations": [],
+  "warnings": [],
+  "file": "out/build_hebrew.layout.json",
+  "igmask": "previews/build_hebrew_igmask.jpg"
+ },
+ "audio_mix": {
+  "lufs": -16.0,
+  "true_peak": -2.2
+ },
+ "voice": "pre-made voice file voice/build_hebrew_vo.wav",
+ "lint_warnings": [
+  "hook has no number",
+  "source without year: National Geographic; I. Ben-Avi memoir",
+  "source without year: Academy of the Hebrew Language",
+  "source without year: C. Hagège, On the Death and Life of Languages",
+  "source without year: Jewish Virtual Library",
+  "source without year: National Library of Israel",
+  "source without year: CBS estimates"
+ ],
+ "render_s": 370.1
+}
