@@ -105,3 +105,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 28 Dec 12:42: posted advocacy 18190245076365517 (best place to be an Arab) as FB 1847749666455525 (verified). Nothing skipped.
 29 Dec 10:13: posted Express 18082962706929166 (how to get to know the new Express method, book a call) as FB 1744871597035799 (verified). Nothing skipped.
 30 Dec 09:43: posted advocacy 18113402978177745 (Is Israel perfect? Compared to what?) as FB 2156457432424573 (verified). Nothing skipped. (No post on 29 Dec 12:37: guard list this morning showed the last page video at 29 Dec 08:13 UTC.)
+30 Dec 12:39: posted Express 18062746364003735 (סבלנות, Apr 2025 reel) as FB 1703652058107247 (verified). Skipped 17902307055280078 (past Express X 9th birthday promo, no media_url).
