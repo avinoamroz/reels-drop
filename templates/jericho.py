@@ -103,7 +103,7 @@ def tower():
 TW=tower();GR=cv2.GaussianBlur(np.random.default_rng(2).normal(0,1,(H,W)).astype(np.float32),(0,0),1.4);GR=(GR/GR.std())[...,None]
 def scene_tower(t,u,fr):
   """u 0..1 how much is built"""
-  c,s,y,col,o,j=TW;k=o<u*1.02+.001;dz=np.clip((o[k]-(u*1.02-.05))/.05,0,1)**2*3.2*(u<1);a=-1.95+.10*(t-16);K=camera((19.5*math.cos(a),19.5*math.sin(a),9.2),(0,0,3.5),1420.)
+  c,s,y,col,o,j=TW;k=o<u*1.02+.001;dz=np.clip((o[k]-(u*1.02-.05))/.05,0,1)**2*1.5*(u<1);a=-1.95+.10*(t-16);K=camera((19.5*math.cos(a),19.5*math.sin(a),9.2),(0,0,3.5),1420.)
   sh=np.zeros((H,W),np.float32);th=np.linspace(0,6.28,50);X,Y,_=pj(K,np.stack([4.9*np.cos(th),4.9*np.sin(th),th*0],1));X2,Y2,_=pj(K,np.stack([4.2*np.cos(th)+5.5,4.2*np.sin(th)+4.5,th*0],1));cv2.fillPoly(sh,[np.stack([X,Y],1).astype(np.int32)],1.);cv2.fillConvexPoly(sh,cv2.convexHull(np.r_[np.stack([X,Y],1),np.stack([X2,Y2],1)].astype(np.float32)).astype(np.int32),1.);fr=fr*(1-.6*min(1,u*3)*cv2.GaussianBlur(sh,(0,0),16)[...,None]);b=fr.copy()
   X,Y,_=pj(K,np.stack([4.25*np.cos(th),4.25*np.sin(th),th*0+.0],1))
   cc=c[k].copy();cc[:,2]+=dz;
@@ -163,7 +163,7 @@ TI=[(0,3.3,'A city *258* *m*|below *sea* *level*','עיר 258 מטר מתחת ל
  (13.2,16.2,'*10,000* years ago,|they built this','לפני 10,000 שנה בנו כאן את זה.'),(16.2,19.4,'A stone tower,|*8.5* *m* high','מגדל אבן בגובה 8.5 מטר.'),(19.4,23.0,'The *pyramids* are closer|to *you* than to it','הפירמידות קרובות יותר אלינו מאשר אליו.'),
  (23.0,26.0,'Then, the Bible\'s|most famous *walls*','ואז, החומות הכי מפורסמות בתנ"ך.'),(26.0,29.0,'On day *seven* they|circled it *7* times','ביום השביעי הקיפו אותה 7 פעמים.'),(29.0,32.0,'And the walls *fell*','והחומות נפלו.'),(32.0,34.6,'Archaeologists still|*argue* about it','הארכאולוגים עדיין מתווכחים על זה.'),
  (34.6,37.4,'Today, *20,000* people|live down there','היום חיים שם למטה כ-20,000 איש.'),(37.4,43.0,'Which city next?|Write its *name*','איזו עיר הבאה? כתבו את השם שלה.'),(43.0,45.7,'Now, bring the|*sea* back in','ועכשיו, שהים יחזור.')]
-SC=[(0,3.3,'The water is a drawing'),(3.3,6.7,'258 m below sea level'),(6.7,10.0,'Heights: SRTM, NASA'),(10,13.2,'UNESCO, 2023'),(13.2,16.2,'The Tower of Jericho, real photo, 2010'),(16.2,19.4,'Tel Aviv University, 2011'),(19.4,23.0,'Tower: c. 8000 BC. Great Pyramid: c. 2560 BC'),(23,32,'Joshua 6. The town is a drawing.'),(32,34.6,'Kenyon, 1957; Wood, 1990'),(34.6,37.4,'PCBS census, 2017')]
+SC=[(0,3.3,'The water is a drawing'),(3.3,6.7,'Jericho: 258 m below sea level'),(6.7,10.0,'Heights: SRTM, NASA'),(10,13.2,'UNESCO, 2023'),(13.2,16.2,'The Tower of Jericho, real photo, 2010'),(16.2,19.4,'Tel Aviv University, 2011'),(19.4,23.0,'Tower: c. 8000 BC. Great Pyramid: c. 2560 BC'),(23,32,'Joshua 6. The town is a drawing.'),(32,34.6,'Kenyon, 1957; Wood, 1990'),(34.6,37.4,'PCBS census, 2017')]
 CK=P1([-3,0,3.3,6.7,8.4,10.0,11.4,13.4],np.array([(35.452,31.853,9.4,14,246),(35.452,31.854,8.6,14,252),(35.450,31.855,8.0,15,260),(35.440,31.850,9.6,18,254),(35.41,31.838,22.5,26,247),(35.405,31.836,23.5,27,246),(35.449,31.868,6.6,62,300),(35.4475,31.8705,4.4,72,318)]))
 def sea(t): return None if 6.4<t<43.0 else 0. if t<3.2 else -435*e((t-3.2)/3.1) if t<6.5 else -435*(1-e((t-43.0)/2.9)) if t<T else 0.
 _sx,_sy=TE.xy(*TELL);_sx+=75;_g5=np.random.default_rng(7);SPR=dict(a=np.radians(_g5.uniform(-75,80,1500))*-1+0.25,U=_g5.uniform(0,1,1500),Z=_g5.uniform(.5,1.3,1500),L=_g5.uniform(900,2600,1500),O=_g5.uniform(0,6.28,1500))
@@ -234,6 +234,8 @@ def prep():
 def base(t):
   for a,b,f in SEG:
     if a<=t<b: return f(t).astype(np.float32)
+# the picture is written on its own clock (T); WARP bends it to the recorded voice
+NEW=42.2;WARP=P1([0,3.9,6.5,9.45,13.5,16.5,19.4,23.1,26.1,29.05,30.95,33.1,35.85,39.6,NEW],[0,3.3,6.7,10.0,13.2,16.2,19.4,23.0,26.0,29.0,32.0,34.6,37.4,43.0,T])
 def frame(t):
   t=t%T if t>=0 else t+T
   fr=base(t)
@@ -248,7 +250,7 @@ def frame(t):
   if 39.6<t<43: put(fr,tag('Follow @noamroz__',54,GO,(8,14,32,255)),540,1485,pl(t,39.6,42.9))
   return fr
 def full(i):
-  t=i/30;N=int(T*30);fr=frame(t);X=10
+  N=int(NEW*30);fr=frame(float(WARP(i/30)));X=10
   if i>=N-X: a=(i-(N-X)+1)/(X+1);fr=cv2.addWeighted(fr,1-a,frame(0),a,0)
   return fr
 if __name__=='__main__':
