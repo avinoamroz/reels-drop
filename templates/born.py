@@ -51,7 +51,7 @@ def amt(k,t):
     if k not in s.split(): a=min(a,1-.80*seg(t,t0-.3,t0+.3)*(1-seg(t,t1-.3,t1+.3)))
   return a*(1-.8*seg(t,43.9,44.7)*(1-seg(t,58.9,59.5)))
 # name, value, when it fills (in step with the narration). Two lists, best first: investment per person, then GDP per person (World Bank, 2025)
-BAR=[(43.9,50.0,2600,10,[('Israel',2600,45.8),('Lebanon',350,48.1),('S. Korea',310,48.9),('Jordan',170,49.0),('Sri Lanka',48,49.1),('India',27,49.2),('Pakistan',7,49.3)]),
+BAR=[(43.9,50.0,2600,10,[('Israel',2600,45.8),('Lebanon',350,48.1),('S. Korea',310,48.15),('Jordan',170,48.2),('Sri Lanka',48,48.25),('India',27,48.3),('Pakistan',7,48.35)]),
      (50.0,59.2,60900,100,[('Israel',60900,54.2),('Emirates',53400,56.7),('S. Korea',36400,52.4),('Lebanon',6300,51.7),('Jordan',5300,51.5),('Sri Lanka',5000,51.3),('India',2700,51.1),('Pakistan',1600,50.9)])]
 g_=np.random.default_rng(3);BP=[g_.uniform(0,1,900),g_.normal(0,1,900),g_.uniform(.7,1.3,900)]
 def bars(fr,t):
