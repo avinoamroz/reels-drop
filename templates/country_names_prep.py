@@ -9,8 +9,9 @@ def ring(r): return np.vstack([(A[i] if i>=0 else A[~i][::-1])[(1 if k else 0):]
 out={}
 for g in d['objects']['countries']['geometries']:
     n=g['properties']['name']
-    if n in ('United States of America','Canada','Brazil','Argentina','Cameroon','Spain','Lebanon'):
+    if n in ('United States of America','Canada','Brazil','Argentina','Cameroon','Sierra Leone','Lebanon'):
         P=[g['arcs']] if g['type']=='Polygon' else g['arcs'];out[n]=[ring(p[0]) for p in P]
+out['Leone']=out.pop('Sierra Leone')
 out['USA']=[r for r in out.pop('United States of America') if r[:,0].max()<0 and len(r)>3]
 W='/mnt/project-files/reels/maps-that-move-27dec/source/web/';g=json.load(open(W+'geo.json'));g2=json.load(open(W+'geo2.json'))
 u=unary_union([Polygon(p).buffer(.012) for p in g['isr']+g['wb']+g['gaza']+g2['golan']]).buffer(-.01)
