@@ -9,7 +9,7 @@ from scipy.interpolate import PchipInterpolator as P1
 import lights as LI,stork as ST
 from lights import D,W,H,FY,C,e,seg,view,px,Stream,tag,put,title,NAVY,GO,WH
 from stork import halo,put2,LD
-mode=sys.argv[1];T=47.5;AF,IS,CA=(39.,0),(0,0),(35.628,33.005)
+mode=sys.argv[1] if len(sys.argv)>1 else '';T=47.5;AF,IS,CA=(39.,0),(0,0),(35.628,33.005)
 def patch(im,L0,T0,PX,fd,g=1.):
   a=im.astype(np.float32)*g;h,w=a.shape[:2];y,x=np.mgrid[0:h,0:w].astype(np.float32);f=np.clip(np.minimum.reduce([x,w-1-x,y,h-1-y])/fd,0,1);o=[]
   for d in (1,2,4): o.append((cv2.resize(a,None,fx=1/d,fy=1/d,interpolation=cv2.INTER_AREA).clip(0,255).astype(np.uint8),cv2.resize(f,None,fx=1/d,fy=1/d,interpolation=cv2.INTER_AREA),PX/d))
