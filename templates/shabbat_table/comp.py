@@ -23,6 +23,7 @@ def frame(k,im=None,lab=None):
   L=json.load(open(f'{DIR}/{k:05d}.json')) if lab is None else lab
   f=np.clip(bloom(f)*SH,0,255).astype(np.uint8)
   for n,key,a,b,dx,dy,z,col in TX['labels']:
+    b=min(b,T-.34)
     if a<=t<b and key in L and L[key][2]:
       tg=tag(n,z,PILL,GO if col else WH);h=tg.shape[1]/2+20;x,y=L[key][0]+dx,L[key][1]+dy
       if -80<x<W+80 and 250<y<1230: put(f,tg,min(max(x,h),W-h),y,min(seg(t,a,a+.2),1-seg(t,b-.2,b)))
@@ -35,7 +36,7 @@ def frame(k,im=None,lab=None):
   al=seg(t,T-.2,T-.05)
   if al>0: f=title(f,TX['titles'][0][2],360,TX['titles'][0][3],al)
   for (a,en,he),(b,_,_) in zip(SU,SU[1:]):
-    if a<=t<b: put(f,fit(en),540,1290);put(f,fit(he,True),540,1388)
+    if a<=t<min(b,T-.34): put(f,fit(en),540,1290);put(f,fit(he,True),540,1388)
   for a,b,s in TX['src']:
     if a<=t<b: put(f,tag(s,36,(0,0,0,0),(215,222,235,255)),540,1485,min(seg(t,a,a+.2),1-seg(t,b-.2,b)) if a>0 else 1)
   return f
