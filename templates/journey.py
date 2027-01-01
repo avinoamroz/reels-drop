@@ -353,6 +353,8 @@ def he_w(txt, sz):
 def run(S):
     D = S["data"]; work = workdir(S); use_safe(S)
     global FOCUS
+    TC = bool(D.get("true_center"))                 # Noam 29 Dec 2026: all text on the true middle (540), equal margins for Instagram's buttons
+    if TC: SAFE.update(cx=540, x0=160, x1=920, w=760); FOCUS = (540.0, 860.0)
     if D.get("focus"): FOCUS = tuple(float(x) for x in D["focus"])
     J = build_voice(S, work); T = Timing(J, D.get("tail", 0.75)); A = T.at
     HOLO = D.get("map_style") == "holo"
@@ -638,11 +640,11 @@ def run(S):
                             hebrew(cv, he, hx, yb + 92, 36, (242, 193, 78) if on else (174, 182, 198), pa)
         for p, a in phs:
             if p.get("credit") and a > 0.01:
-                with LAY.role("credit"): cv.text("Photo: " + p["credit"], CXS(), 1186, 36, "#D5DAE3", 0.85 * a, bold=False, maxw=840, minsz=36, shadow=True)
+                with LAY.role("credit"): cv.text("Photo: " + p["credit"], CXS(), 1186, 36, "#D5DAE3", 0.85 * a, bold=False, maxw=MAXW(840), minsz=36, shadow=True)
         # ---------------- series strip (one tick per part)
         if STRIP:
             with LAY.role("progress"):
-                it = STRIP["items"]; n = len(it); xs = [110 + (870 - 110) * j / (n - 1) for j in range(n)]; lit = STRIP["lit"]
+                it = STRIP["items"]; n = len(it); x0_, x1_ = (196, 884) if TC else (110, 870); xs = [x0_ + (x1_ - x0_) * j / (n - 1) for j in range(n)]; lit = STRIP["lit"]
                 cv.line([(xs[0], 336), (xs[-1], 336)], "#FFFFFF", 3, 0.25)
                 for j, x in enumerate(xs):
                     on = j == lit; nx = STRIP.get("next") == j and STRIP.get("next_at") is not None and t >= A(STRIP["next_at"])
@@ -651,7 +653,7 @@ def run(S):
                     cv.circ(x, 336, 12 if on or nx else 6, GOLD if on or nx else "#AEB6C6", 1.0 if on or nx else 0.7)
                     cv.text(it[j], x, 376, 40 if on or nx else 36, GOLD if on or nx else "#AEB6C6", 1.0 if on or nx else 0.75, shadow=True, maxw=90)
         # ---------------- brand mark
-        with LAY.role("brand"): cv.text("ISRAEL FACTS", 70, 282, 36, "#DDE3EC", 0.85, align="l", shadow=True, maxw=300)
+        with LAY.role("brand"): cv.text("ISRAEL FACTS", 540 if TC else 70, 282, 36, "#DDE3EC", 0.85, align="c" if TC else "l", shadow=True, maxw=300)
         # ---------------- note pill (top left) and year counter (top right)
         top_a = 1.0
         if PROG:
@@ -686,7 +688,7 @@ def run(S):
             pop = 0.88 + 0.12 * back(seg(t, bk["t0"] - 0.1, bk["t0"] + 0.35, lambda q: q))
             with LAY.role("title"):
                 cv.c.save(); cv.c.translate(CXS(), 470); cv.c.scale(pop, pop); cv.c.translate(-CXS(), -470)
-                cv.text(bk["en"], CXS(), 470, bk.get("size", 110), GOLD, a, maxw=840, shadow=True, minsz=60)
+                cv.text(bk["en"], CXS(), 470, bk.get("size", 110), GOLD, a, maxw=MAXW(840), shadow=True, minsz=60)
                 cv.c.restore()
                 if bk.get("he"): hebrew(cv, bk["he"], CXS(), 560, 60, (255, 255, 255), a * seg(t, bk["t0"] + 0.05, bk["t0"] + 0.35))
         for s in INFO:
@@ -696,13 +698,13 @@ def run(S):
             with LAY.role("title"):
                 if s.get("title"):
                     cv.c.save(); cv.c.translate(CXS(), 480); cv.c.scale(pop, pop); cv.c.translate(-CXS(), -480)
-                    cv.text(s["title"], CXS(), 480, s.get("title_size", 118), GOLD, a, maxw=840, shadow=True, minsz=60)
+                    cv.text(s["title"], CXS(), 480, s.get("title_size", 118), GOLD, a, maxw=MAXW(840), shadow=True, minsz=60)
                     cv.c.restore()
                 if s.get("he"): hebrew(cv, s["he"], CXS(), 568, 60, (255, 255, 255), a * seg(t, s["i0"] + 0.1, s["i0"] + 0.4))
             ca = a * seg(t, s["i0"] + 0.2, s["i0"] + 0.5)
             if ca > 0.01:
                 with LAY.role("caption"):
-                    if s.get("cap"): cv.text(s["cap"], CXS(), 1092, 54, "#FFFFFF", ca, maxw=840, shadow=True, minsz=38)
+                    if s.get("cap"): cv.text(s["cap"], CXS(), 1092, 54, "#FFFFFF", ca, maxw=MAXW(840), shadow=True, minsz=38)
                     if s.get("cap_he"):
                         im = hebrew_img(s["cap_he"], 46, (242, 193, 78)); sc_ = min(1.0, 840 / im.shape[1])
                         cv.image(im, CXS(), 1162, sc_, ca); lay_img(im, CXS(), 1162, sc_, ca, s["cap_he"])
@@ -716,7 +718,7 @@ def run(S):
             with LAY.role("banner"):
                 bs = b.get("size", 64); ww = max(cv.tw(b["text"], bs), he_w(b.get("he", ""), 46) if b.get("he") else 0) + 90
                 cv.rrect(CXS() - ww / 2, 700, ww, 190, 30, "#0B1730", 0.86 * ba, stroke=GOLD, lw=3, sa=0.9 * ba)
-                cv.text(b["text"], CXS(), 760, bs, GOLD, ba, maxw=820)
+                cv.text(b["text"], CXS(), 760, bs, GOLD, ba, maxw=MAXW(820))
                 if b.get("he"): hebrew(cv, b["he"], CXS(), 834, 46, (255, 255, 255), ba)
         # ---------------- full-screen dated cards (no imagery)
         for c in BIG:
@@ -724,7 +726,7 @@ def run(S):
             if a <= 0.01: continue
             with LAY.role("card"):
                 y = c.get("y", 560)
-                if c.get("title"): cv.text(c["title"], CXS(), y, c.get("title_size", 96), GOLD, a, maxw=840); y += 92
+                if c.get("title"): cv.text(c["title"], CXS(), y, c.get("title_size", 96), GOLD, a, maxw=MAXW(840)); y += 92
                 if c.get("he"): hebrew(cv, c["he"], CXS(), y, 60, (255, 255, 255), a); y += 120
                 for ln in c.get("lines", []):
                     la_ = a * seg(t, c["t0"] + ln.get("delay", 0.3), c["t0"] + ln.get("delay", 0.3) + 0.4)
@@ -742,11 +744,11 @@ def run(S):
             a = win(t, c["t0"] - 0.1, c["t1"], 0.3, 0.3)
             if a <= 0.01: continue
             with LAY.role("end card"):
-                two = cv.tw(c["text"].replace("*", "").replace("|", " "), 60) > 790
+                two = cv.tw(c["text"].replace("*", "").replace("|", " "), 60) > MAXW(790)
                 hh = (150 if not two else 230) + (80 if c.get("he") else 0)
-                WG.panel(cv, 70, 800 - hh / 2, 840, hh, a)
+                WG.panel(cv, 130 if TC else 70, 800 - hh / 2, 820 if TC else 840, hh, a)
                 ty = 800 - (40 if c.get("he") else 0)
-                WG.title(cv, c["text"].replace("|", " "), ty, a, 60, maxw=790)
+                WG.title(cv, c["text"].replace("|", " "), ty, a, 60, maxw=MAXW(790))
                 if c.get("he"): hebrew(cv, c["he"], CXS(), ty + (118 if two else 82), 46, (242, 193, 78), a)
         out = cv.out().astype(np.float32)
         out = paste_hook(out, hook_img, t, HOOK_END, HY)
