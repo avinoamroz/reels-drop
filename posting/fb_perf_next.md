@@ -108,3 +108,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 30 Dec 12:39: posted Express 18062746364003735 (סבלנות, Apr 2025 reel) as FB 1703652058107247 (verified). Skipped 17902307055280078 (past Express X 9th birthday promo, no media_url).
 31 Dec 10:07: posted advocacy 18089248301643699 (Russian weekday names, Hebrew) as FB 1222764093617485 (verified). Nothing skipped. First verify list run 9001c6c6 returned a one-off 401 "Cannot parse access token"; the retry 5181b5fc was fine, so no message sent.
 31 Dec 12:39: posted Express 18078436907741571 (Greenland is lying to you, Mercator map sizes) as FB 1701686455015084 (verified). Nothing skipped.
+1 Jan 2027 09:51: posted advocacy 18490006999118938 (persecution is economic suicide) as FB 1871987733951894 (verified). Nothing skipped. Repo note: the old depth 20 clone hung on fetch; a fresh blob:none clone with sparse checkout of posting/ worked.
