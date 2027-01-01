@@ -27,7 +27,7 @@ jobs:
           mkdir -p templates/clips/htj
           python3 - <<'PY'
           import json, os, re, subprocess, urllib.parse, urllib.request
-          UA = {"User-Agent": "reels-drop-clips/1.0 (https://github.com/avinoamroz/reels-drop)"}
+          UA = {"User-Agent": "reel-research/1.0"}
           def api(title):
               q = urllib.parse.urlencode(dict(action="query", format="json", titles=title, prop="imageinfo", iiprop="url|extmetadata"))
               r = urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers=UA), timeout=60)
