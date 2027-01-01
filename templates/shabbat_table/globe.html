@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><body style="margin:0;background:#000"><script type="module">
+import * as T from './three.module.js';
+const Q=new URLSearchParams(location.search),REEL=Q.get('reel'),S=+(Q.get('s')||1),W=1080*S|0,H=1920*S|0;
+const TM=await (await fetch(`./${REEL}.json`)).json(),st=TM.st,END=TM.T;
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.outputColorSpace=T.LinearSRGBColorSpace;document.body.appendChild(R.domElement);
+const sc=new T.Scene();sc.background=new T.Color(0x02040b);const cam=new T.PerspectiveCamera(35,W/H,.01,60);
+const D=Math.PI/180,V=(lo,la,r=1)=>new T.Vector3(Math.cos(la*D)*Math.cos(lo*D)*r,Math.sin(la*D)*r,-Math.cos(la*D)*Math.sin(lo*D)*r);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(x,a,b)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+let _s=7;const rnd=()=>{_s=(_s*16807)%2147483647;return _s/2147483647},gs=()=>Math.sqrt(-2*Math.log(rnd()+1e-9))*Math.cos(6.28318*rnd());
+const tex=async f=>{const t=await new T.TextureLoader().loadAsync(f);t.anisotropy=8;t.wrapS=T.RepeatWrapping;return t};
+const [day,night,wide]=await Promise.all(['day.jpg','night.jpg','wide.jpg'].map(tex));
+// ---- Earth
+const eu={day:{value:day},night:{value:night},wide:{value:wide},sun:{value:V(0,0)},dk:{value:0}};
+const earth=new T.Mesh(new T.SphereGeometry(1,192,128),new T.ShaderMaterial({uniforms:eu,vertexShader:`varying vec2 u;varying vec3 n,p;void main(){u=uv;n=normalize(position);p=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+fragmentShader:`uniform sampler2D day,night,wide;uniform vec3 sun;uniform float dk;varying vec2 u;varying vec3 n,p;void main(){
+ float lo=u.x*360.-180.,la=u.y*180.-90.;vec3 d=texture2D(day,u).rgb;vec2 w=vec2((lo+30.)/130.,(la+36.)/108.);float e=smoothstep(0.,.04,min(min(w.x,1.-w.x),min(w.y,1.-w.y)));d=mix(d,texture2D(wide,clamp(w,.002,.998)).rgb*1.05,e);
+ float g=dot(d,vec3(.33));d=g+(d-g)*.9;float s=dot(normalize(n),sun);float L=smoothstep(-.06,.22,s);vec3 v=normalize(cameraPosition-p);float f=pow(1.-max(0.,dot(v,normalize(n))),3.);
+ vec3 nt=texture2D(night,u).rgb;float city=smoothstep(.25,.9,dot(nt,vec3(.33)));
+ vec3 N=d*vec3(.19,.245,.40)+vec3(.004,.008,.022)+city*vec3(.20,.20,.24);
+ vec3 dayc=d*(.55+.5*max(0.,s));dayc*=mix(1.,.62,1.);
+ vec3 dusk=vec3(1.,.50,.20)*exp(-pow((s-.02)/.07,2.))*.24*(.35+g*1.6);
+ vec3 c=mix(N,dayc,L)+dusk;c*=1.-dk*.55;
+ c+=f*mix(vec3(.05,.12,.32),vec3(.22,.45,.9),L)*.9;gl_FragColor=vec4(c,1.);}`}));sc.add(earth);
+const at=new T.Mesh(new T.SphereGeometry(1.06,128,64),new T.ShaderMaterial({side:T.BackSide,transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{sun:eu.sun},vertexShader:`varying vec3 n,p;void main(){n=normalize(position);p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+fragmentShader:`uniform vec3 sun;varying vec3 n,p;void main(){vec3 v=normalize(p-cameraPosition);float b=length(cross(cameraPosition,v));float a=pow(clamp(1.-(b-1.)/.06,0.,1.),2.6);float s=smoothstep(-.35,.4,dot(normalize(cameraPosition+v*dot(-cameraPosition,v)),sun));gl_FragColor=vec4(mix(vec3(.05,.11,.28),vec3(.3,.55,1.),s)*a*.8,1.);}`}));sc.add(at);
+{const n=1400,p=new Float32Array(n*3),c=new Float32Array(n*3);for(let i=0;i<n;i++){const v=new T.Vector3(gs(),gs(),gs()).normalize().multiplyScalar(40);p.set([v.x,v.y,v.z],i*3);const b=.15+.5*rnd()**4;c.set([b,b,b*1.15],i*3)}const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(p,3));g.setAttribute('color',new T.BufferAttribute(c,3));sc.add(new T.Points(g,new T.PointsMaterial({size:2.2*S,sizeAttenuation:false,vertexColors:true})))}
+const spr=`float r=length(gl_PointCoord-.5)*2.;if(r>1.)discard;`;
+// ---- lights that switch on at sunset
+function candles(L){const n=L.length,p=new Float32Array(n*3),q=new Float32Array(n*4);L.forEach((l,i)=>{const v=V(l[0],l[1],1.0025+.002*rnd());p.set([v.x,v.y,v.z],i*3);q.set([l[0]>179?l[0]-360:l[0],l[1],rnd(),.7+.6*rnd()],i*4)});
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(p,3));g.setAttribute('q',new T.BufferAttribute(q,4));
+ const u={F:{value:0},dec:{value:5*D},wrap:{value:0},t:{value:0},sz:{value:1},A:{value:1},z:{value:1}};
+ const m=new T.Points(g,new T.ShaderMaterial({uniforms:u,transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:`attribute vec4 q;uniform float F,dec,wrap,t,sz,A,z;varying float a;varying float h;void main(){float X=F+degrees(acos(clamp(-tan(radians(q.y))*tan(dec),-1.,1.)))-90.+4.;float d=q.x-X+q.z*1.6;if(wrap>.5){d=mod(d,360.);d=d<250.?d:-1.;}
+ float on=smoothstep(0.,.5,d);float fl=exp(-max(d,0.)/4.)*on;a=A*on*(.55+.16*sin(t*(5.+5.*q.z)+q.z*40.))+fl*1.1*A;h=fl;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=(4.2+7.*fl)*sz*q.w*${S.toFixed(3)};}`,
+ fragmentShader:`varying float a;varying float h;void main(){${spr}gl_FragColor=vec4(mix(vec3(1.,.56,.15),vec3(1.,.86,.55),clamp(h,0.,1.))*a*.8*(exp(-r*r*5.)*.8+smoothstep(.42,.1,r)),1.);}`}));m.frustumCulled=false;sc.add(m);return u}
+// ---- lights that fly from A to B
+function flight(n,fA,fB,o={}){const a=new Float32Array(n*3),b=new Float32Array(n*3),q=new Float32Array(n*4);for(let i=0;i<n;i++){const A=fA(i),B=fB(i);a.set([A.x,A.y,A.z],i*3);b.set([B.x,B.y,B.z],i*3);q.set([rnd(),rnd(),(o.h||.3)*(.7+.6*rnd()),.75+.5*rnd()],i*4)}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(a,3));g.setAttribute('b',new T.BufferAttribute(b,3));g.setAttribute('q',new T.BufferAttribute(q,4));
+ const u={P:{value:0},t:{value:0},A:{value:1},sz:{value:1},flow:{value:o.flow||0},col:{value:new T.Color(...(o.col||[1,.66,.24]))},w:{value:o.w??.45}};
+ const mk=(lag,al)=>{const uu={...u,lag:{value:lag},al:{value:al}};const m=new T.Points(g,new T.ShaderMaterial({uniforms:uu,transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:`attribute vec3 b;attribute vec4 q;uniform float P,t,A,sz,flow,w,lag,al;varying float a;void main(){float k=flow>.5?fract(q.x+(t-lag*1.5)*.22*(.8+.4*q.y)):clamp((P-q.x*w)/(1.-w)-lag*.35,0.,1.);float e=flow>.5?k:k*k*(3.-2.*k);
+ vec3 x=normalize(position),y=normalize(b);float an=acos(clamp(dot(x,y),-1.,1.));vec3 d=an<.0001?x:(sin((1.-e)*an)*x+sin(e*an)*y)/sin(an);float r=mix(length(position),length(b),e)+q.z*an*sin(3.14159*e);vec3 sd=normalize(cross(x,y)+1e-5);d+=sd*(q.y-.5)*.16*an*sin(3.14159*e);
+ a=A*al*(.75+.2*sin(t*(6.+5.*q.y)+q.x*50.));if(flow>.5)a*=smoothstep(0.,.05,k)*smoothstep(1.,.96,k);else a*=smoothstep(0.,.02,k)*(lag>0.?smoothstep(1.,.9,k):1.);gl_Position=projectionMatrix*modelViewMatrix*vec4(normalize(d)*r,1.);gl_PointSize=6.4*sz*q.w*${S.toFixed(3)};}`,
+ fragmentShader:`uniform vec3 col;varying float a;void main(){${spr}gl_FragColor=vec4(mix(col,vec3(1.,.93,.78),smoothstep(.5,0.,r))*a*(exp(-r*r*5.)*.8+smoothstep(.45,.1,r)),1.);}`}));m.frustumCulled=false;sc.add(m);return m};
+ const ms=[mk(0,1),mk(.035,.5),mk(.07,.25)];u.show=v=>ms.forEach(m=>m.visible=v);return u}
+// ---- seats: ten people around every round table, tables in a sunflower, standing over the city
+function seats(lo,la,n,sp=.0062,alt=1.012){const c=V(lo,la),e=new T.Vector3(0,1,0).cross(c).normalize(),no=c.clone().cross(e).normalize(),o=[];for(let i=0;i<n;i++){const k=Math.floor(i/10),r=sp*Math.sqrt(k+.5),th=k*2.399963,ph=i%10/10*6.28318+k;const x=r*Math.cos(th)+sp*.34*Math.cos(ph),y=r*Math.sin(th)+sp*.34*Math.sin(ph);o.push(c.clone().multiplyScalar(alt).addScaledVector(e,x).addScaledVector(no,y))}return o}
+const C={TLV:[34.78,32.08],NY:[-74,40.75],BER:[13.4,52.5]};
+// camera keys: t, lon, lat, dist, tilt (how far south the camera sits), yshift
+const key=(K,t)=>{let i=0;while(i<K.length-2&&t>=K[i+1][0])i++;const a=K[i],b=K[i+1],u=sm(t,a[0],b[0]);return a.map((v,j)=>j==3?Math.exp(Math.log(a[3]-1)*(1-u)+Math.log(b[3]-1)*u)+1:v+(b[j]-v)*u)};
+function setcam(k){const [,lo,la,d,ti,ys]=k;const tg=V(lo,la,1),c=V(lo,la-ti,d);cam.position.copy(c);const far=sm(d,2.2,4.2);cam.up.set(0,1,0);cam.lookAt(tg.multiplyScalar(1-far));cam.setViewOffset(W,H,0,(ys||0)*S,W,H);cam.updateProjectionMatrix();cam.updateMatrixWorld()}
+const scr=(v)=>{const p=v.clone().project(cam),hid=(()=>{const d=v.clone().sub(cam.position),l=d.length();d.normalize();const b=cam.position.dot(d),q=b*b-cam.position.lengthSq()+.998;return q>0&&-b-Math.sqrt(q)<l-.02})();return [(p.x+1)/2*1080,(1-p.y)/2*1920,hid?0:1]};
+let upd;
+const people=(await (await fetch('people.json')).json());
+const spread=()=>{const L=[];for(const [lo,la,n,sg] of people)for(let i=0;i<n;i++)L.push([lo+gs()*sg/Math.cos(la*D),la+gs()*sg*.8]);return L};
+if(REEL=='wave'){
+ const cu=candles(spread());const [s0,nz,me,mu,il,pa,us,no,ty,ta,ap,bi,co,sh]=st;
+ const src=[];for(const [lo,la,n] of people)src.push([lo,la,n]);const tot=src.reduce((a,b)=>a+Math.sqrt(b[2]),0);const pick=()=>{let r=rnd()*tot;for(const s of src){r-=Math.sqrt(s[2]);if(r<0)return s}return src[0]};
+ const B=seats(...C.TLV,3000,.0026,1.02),fl=flight(3000,()=>{const s=pick();return V(s[0]+gs()*2,s[1]+gs()*1.5,1.003)},i=>B[i],{h:.16,w:.55});
+ // front of the sunset (longitude), falling = moving west
+ const F=[[0,33],[nz-.1,-12],[nz+.5,189],[nz+2.2,183],[me-.2,170],[me+.5,146],[mu-.1,138],[mu+.6,75],[il-.1,64],[il+1,34],[pa-.2,24],[pa+1.3,0],[pa+2.3,-46],[us-.1,-62],[us+.8,-76],[us+2.9,-120],[no+1,-150],[ty-.1,-175]];
+ const Fk=[[0,26,26,5.1,6,-60],[nz-.2,6,24,5.1,6,-60],[nz+.9,174,-39,1.75,-6,0],[me-.1,174.3,-39,1.6,-6,0],[me+.6,146,-33,2.3,8,0],[mu-.1,144,-31,2.35,8,0],[mu+.7,76,17,2.5,8,0],[il-.1,72,18,2.5,8,0],[il+1.1,36,31,1.62,14,0],[pa-.2,34.5,32,1.5,16,0],[pa+.9,6,46,2.3,10,0],[pa+1.7,-8,38,3.2,6,0],[us-.1,-58,-31,2.6,2,0],[us+1,-80,38,2.3,10,0],[no-.1,-98,37,2.5,10,0],[no+1.4,-118,22,5.1,8,-60],[ty-.1,-130,20,5.1,8,-60],[ta-.1,-430,20,5.1,8,-60],[ta+1,-358,45,2.2,12,0],[ap-.1,-352,47,2.15,12,0],[ap+1.4,-330,34,3.4,12,0],[ap+3.6,-326,31,1.75,20,0],[bi+2.2,-325.3,31.6,1.6,22,0],[co+.3,-325,32,1.66,22,0],[sh-.2,-324,31,2.0,16,0],[END,-334,26,5.1,6,-60]];
+ upd=t=>{let f,w=0;if(t<ty-.1)f=key(F.map(x=>[x[0],x[1],0,2]),t)[1];else{w=1;const u=(t-ty+.1);f=u<3.2?-175-330*u/1:-175-330*3.2-(u-3.2)*10;
+   if(t>ta+.3){f=-60+(-40)*sm(t,ta+.3,bi);w=0} if(t>sh-.5){f=-100+(412-260)*0;}
+   }
+  if(t>sh+.1){w=0;f=-100+133*sm(t,sh+.1,END-.15)} // rewinds to the opening pose
+  cu.F.value=f;cu.wrap.value=w;cu.t.value=t;cu.dec.value=5*D;eu.sun.value=V(f-90,5).normalize();const k=key(Fk,t);setcam(k);cu.sz.value=(1.9-.35*sm(3.2-k[3],0,1.4))*(1+1.6*sm(t,nz,nz+.8)*(1-sm(t,il-.3,il+.5)))*(1-.45*sm(t,il+.3,il+1)*(1-sm(t,pa-.1,pa+.5)))*(1-.5*sm(t,ap,ap+1)*(1-sm(t,sh,sh+1)));
+  const P=cl((t-ap-.9)/4.6);fl.P.value=P;fl.t.value=t;fl.A.value=sm(t,ap+.6,ap+1)*(1-sm(t,sh,sh+1));fl.sz.value=1.05;fl.show(t>ap+.5&&t<sh+1.1);cu.A.value=1-.86*sm(t,ap+.8,ap+2)*(1-sm(t,sh,sh+1));eu.dk.value=.35*sm(t,ap+.8,ap+2)*(1-sm(t,sh,sh+1));
+  const q={NZ:[174.8,-36.9],MEL:[145,-37.8],MUM:[72.9,19.1],IL:[35,31.6],PAR:[2.35,48.85],LON:[-.1,51.5],BA:[-58.4,-34.6],NY:C.NY,LA:[-118.2,34],TLV:C.TLV};return Object.fromEntries(Object.entries(q).map(([a,b])=>[a,scr(V(...b,1.003))]))}
+}else{
+ const [s0,ta,di,be,ny,mz,back,th,cu_,you,co,fr]=st;const sp=.0062;
+ const sT=seats(...C.TLV,3000,sp),sB=seats(...C.BER,2322,sp),sN=seats(...C.NY,2761,sp);
+ const near=(c,s)=>()=>V(c[0]+gs()*s,c[1]+gs()*s*.7,1.003);
+ const flow=flight(2761,near(C.TLV,.5),i=>sN[i],{h:.24,flow:1}),nyOp=flight(2761,i=>sN[i],i=>sN[i],{h:0});
+ const f1=flight(2226,near([35,31.6],4),i=>sT[i],{h:.15}),f2=flight(2322,i=>{const a=rnd()*6.28;return V(13.4+Math.cos(a)*(9+6*rnd()),51+Math.sin(a)*(6+5*rnd()),1.003)},i=>sB[i],{h:.12}),f3=flight(2761,near([-76,40],9),i=>sN[i],{h:.1});
+ const srcs=people.filter(p=>p[2]>3&&Math.abs(p[0]-35)>3);const f4=flight(2761,()=>{const s=srcs[Math.floor(rnd()*srcs.length)];return V(s[0]+gs()*2,s[1]+gs()*1.5,1.003)},i=>sT[i],{h:.12,w:.5});
+ const f5=flight(239,near([20,44],14),i=>sT[2761+i],{h:.14}),one=flight(1,()=>V(31.5,35.2,1.03),()=>sT[2761],{h:.2,w:0,col:[.35,.75,1]});
+ const K=[[0,-16,47,5.0,2,-70],[ta-.4,-10,47,4.9,2,-70],[ta+1.2,34.78,32.3,1.55,24,40],[be-.3,34.78,32.3,1.5,24,40],[be+.9,13.4,52.7,1.56,24,40],[ny-.3,13.4,52.7,1.5,24,40],[ny+1.5,-74,40.95,1.6,24,40],[back-.1,-74,40.95,1.5,24,40],[back+1.5,34,34,2.0,20,40],[th+3.2,34.78,32.4,1.72,24,40],[cu_-.1,34.78,32.3,1.58,24,40],[cu_+1.2,34.5,32.9,1.40,24,-60],[you+1.2,34.78,32.5,1.42,24,-60],[co+.8,34.78,32.3,1.6,24,40],[fr-.1,34.5,32.3,1.7,24,40],[END,-16,47,5.0,2,-70]];
+ upd=t=>{eu.sun.value=V(-150,0);eu.dk.value=0;const k=key(K,t);setcam(k);for(const f of [flow,nyOp,f1,f2,f3,f4,f5,one])f.t.value=t;
+  const L=sm(t,fr+.2,fr+1.2),O=Math.max(1-sm(t,ta,ta+.7),L);flow.A.value=O;flow.show(O>0);flow.sz.value=1.25;nyOp.P.value=1;nyOp.A.value=Math.max(1-sm(t,ta,ta+.7),0)*.8+.8*L;nyOp.show(nyOp.A.value>0);nyOp.sz.value=.8;
+  const z=1.75;f1.P.value=cl((t-ta-.5)/3.4);f1.A.value=sm(t,ta+.3,ta+.8)*(1-sm(t,be+.3,be+1));f2.P.value=cl((t-be-.1)/3.0);f2.A.value=sm(t,be,be+.5)*(1-sm(t,ny+.4,ny+1.2));f3.P.value=cl((t-ny-.5)/2.9);f3.A.value=sm(t,ny+.3,ny+.9)*(1-sm(t,back+.5,back+1.3));
+  f4.P.value=cl((t-back-.4)/5.6);f4.A.value=sm(t,back+.3,back+1)*(1-sm(t,fr+.9,fr+1.9));f5.P.value=cl((t-you-1.4)/2);f5.A.value=sm(t,you+1.3,you+1.5)*(1-sm(t,fr+.9,fr+1.9));one.P.value=cl((t-cu_-.5)/(you+1.3-cu_-.5));one.A.value=sm(t,cu_+.3,cu_+.6)*(1-sm(t,co,co+1))*1.6;one.sz.value=11-5*sm(t,you+.9,you+1.6)+1.2*Math.sin(t*5);
+  for(const f of [f1,f2,f3,f4,f5]){f.sz.value=z;f.show(f.A.value>0)}one.show(one.A.value>0);
+  const q={TLV:C.TLV,NY:C.NY,BER:C.BER};const r=Object.fromEntries(Object.entries(q).map(([a,b])=>[a,scr(V(...b,1.003))]));const i=one.P.value,A=V(31.5,35.2),B=sT[2761].clone().normalize(),an=A.angleTo(B),e=i*i*(3-2*i);r.ONE=scr(A.multiplyScalar(Math.sin((1-e)*an)).add(B.multiplyScalar(Math.sin(e*an))).divideScalar(Math.sin(an)).multiplyScalar(1.018+.2*an*Math.sin(3.14159*e)));return r}
+}
+window.fr=t=>{const l=upd(t);R.render(sc,cam);return {l,d:R.domElement.toDataURL('image/jpeg',.95)}};window.ok=1;
+</script></body></html>

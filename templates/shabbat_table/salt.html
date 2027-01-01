@@ -1,0 +1,108 @@
+<!DOCTYPE html><html><body style="margin:0;background:#000"><script type="module">
+import * as T from './three.module.js';
+const Q=new URLSearchParams(location.search),S=+(Q.get('s')||1),W=1080*S|0,H=1920*S|0;
+const TM=await (await fetch('./salt.json')).json(),st=TM.st,END=TM.T;
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.outputColorSpace=T.LinearSRGBColorSpace;document.body.appendChild(R.domElement);
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(50,W/H,.05,40000);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(x,a,b)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+let _s=11;const rnd=()=>{_s=(_s*16807)%2147483647;return _s/2147483647},pick=a=>a[Math.floor(rnd()*a.length)];
+// world: z runs along the table (0..900, north = +z), x: sea is negative, city positive, y up. Metres.
+const LEN=900,g={t:{value:0},lit:{value:1},fogc:{value:new T.Color(.10,.10,.20)}};
+const sky=`vec3 skyc(vec3 d){float h=max(d.y,0.);float w=.5+.5*normalize(vec3(d.x,0.,d.z)).x*-1.;vec3 top=vec3(.012,.03,.10),mid=vec3(.10,.10,.28),hor=mix(vec3(.22,.13,.24),vec3(1.05,.42,.12),w*w);vec3 c=mix(hor,mid,smoothstep(0.,.16,h));return mix(c,top,smoothstep(.10,.55,h));}`;
+const warm=`vec3 warml(vec3 p,vec3 n){float z=clamp(p.z,0.,900.);vec3 l=vec3(0.,1.02,z)-p;float d2=dot(l,l);float nd=max(0.,dot(n,normalize(l)))*.85+.15;return vec3(1.,.66,.34)*nd*.95/(1.+d2*1.3);}`;
+const VS=`attribute vec3 color2;varying vec3 c,n,p;void main(){vec4 q=vec4(position,1.);vec3 nn=normal;
+#ifdef USE_INSTANCING
+q=instanceMatrix*q;nn=mat3(instanceMatrix)*nn;
+#endif
+#ifdef USE_INSTANCING_COLOR
+c=instanceColor;
+#else
+c=vec3(1.);
+#endif
+q=modelMatrix*q;p=q.xyz;n=normalize(mat3(modelMatrix)*nn);gl_Position=projectionMatrix*viewMatrix*q;}`;
+const FS=`varying vec3 c,n,p;uniform float lit;uniform vec3 fogc,base;uniform float em;${warm}void main(){vec3 N=normalize(n);vec3 b=c*base;vec3 a=vec3(.20,.20,.31)*(.6+.4*N.y)+vec3(.42,.27,.17)*max(0.,-N.x)*.8+vec3(.46,.32,.18)*max(0.,dot(N,normalize(cameraPosition-p)))*.55;vec3 o=b*(a+warml(p,N)*lit)+b*em*lit;o=1.-exp(-o*1.25);float d=distance(p,cameraPosition);o=mix(o,fogc,1.-exp(-d/2600.));gl_FragColor=vec4(o,1.);}`;
+const mat=(col=[1,1,1],em=0)=>new T.ShaderMaterial({uniforms:{...g,base:{value:new T.Vector3(...col)},em:{value:em}},vertexShader:VS,fragmentShader:FS});
+// sky + ground (real satellite picture of Tel Aviv, sea shimmer, sand grain)
+sc.add(new T.Mesh(new T.SphereGeometry(30000,48,32),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,vertexShader:`varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*viewMatrix*vec4(position+cameraPosition,1.);}`,fragmentShader:`varying vec3 d;${sky}float h(vec2 p){return fract(sin(dot(p,vec2(12.9,78.2)))*43758.5);}void main(){vec3 q=normalize(d);vec3 c=skyc(q);gl_FragColor=vec4(c,1.);}`})));
+const sat=await new T.TextureLoader().loadAsync('tlv.jpg');sat.anisotropy=16;sat.wrapS=sat.wrapT=T.ClampToEdgeWrapping;
+const G=await (await fetch('tlv.json')).json();
+const grd=new T.Mesh(new T.PlaneGeometry(60000,60000).rotateX(-Math.PI/2),new T.ShaderMaterial({uniforms:{...g,sat:{value:sat},o:{value:new T.Vector2(...G.o)},ex:{value:new T.Vector2(...G.ex)},ez:{value:new T.Vector2(...G.ez)}},vertexShader:`varying vec3 p;void main(){p=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+fragmentShader:`uniform sampler2D sat;uniform vec2 o,ex,ez;uniform float t,lit;uniform vec3 fogc;varying vec3 p;${sky}${warm}
+float h(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.y);}float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+void main(){vec2 u=o+ex*p.x+ez*p.z;vec3 s=texture2D(sat,u).rgb;float e=smoothstep(0.,.03,min(min(u.x,1.-u.x),min(u.y,1.-u.y)));vec3 v=normalize(cameraPosition-p);float D=distance(cameraPosition,p);
+ float sea=smoothstep(-26.,-30.,p.x+2.*sin(p.z*.05)+1.3*sin(p.z*.17+t*.5));float seaTex=smoothstep(.06,.14,s.b-s.r);float near=1.-smoothstep(900.,2200.,abs(p.z-450.)+max(0.,abs(p.x)-60.));sea=mix(seaTex,sea,near);
+ float gs=ns(p.xz*9.)*.5+ns(p.xz*2.3)*.5;float fade=1.-smoothstep(20.,160.,D);vec3 sand=vec3(.62,.50,.36)*(1.+(gs-.5)*.5*fade);vec3 land=mix(s*1.25,sand,near*smoothstep(75.,55.,p.x)*.9);
+ vec3 c=land*mix(vec3(.30,.27,.34),vec3(.46,.42,.55),smoothstep(60.,300.,D))+land*warml(p,vec3(0,1,0))*lit*1.1;
+ float cty=smoothstep(40.,90.,p.x)*(1.-seaTex);vec2 cell=floor(p.xz/22.);float w=h(cell+3.);vec2 fp=fract(p.xz/22.)-.5;float win=step(.55,w)*smoothstep(.34,.0,length(fp-(vec2(h(cell),h(cell+9.))-.5)*.5))*smoothstep(.22,.5,dot(s,vec3(.33)));c+=vec3(1.,.72,.36)*win*cty*.85*smoothstep(250.,900.,D);
+ vec2 q=p.xz;float dt=1./(1.+D*.012);vec3 wn=normalize(vec3((ns(q*.35+vec2(t*.5,0))-.5+ .5*(ns(q*1.3+vec2(t*.9,t*.3))-.5))*.5*dt,1.,(ns(q*.35+vec2(9.,t*.4))-.5+.5*(ns(q*1.3-vec2(t*.6,t*.4))-.5))*.5*dt));vec3 rf=reflect(-v,wn);rf.y=abs(rf.y);float fr=.04+.96*pow(1.-max(0.,dot(v,wn)),4.);
+ vec3 sc2=mix(vec3(.01,.035,.085),skyc(rf),clamp(fr+.12,0.,1.)*.85);float foam=smoothstep(-36.,-29.,p.x+2.*sin(p.z*.05)+1.3*sin(p.z*.17+t*.5))*ns(q*1.2+t*.3)*near;sc2+=vec3(.35,.33,.40)*foam*.7;
+ c=mix(c,sc2,sea);c=mix(fogc*.55,c,e);c=mix(c,skyc(normalize(vec3(-v.x,.01,-v.z))),1.-exp(-pow(D/14000.,1.5)));gl_FragColor=vec4(c,1.);}`}));sc.add(grd);
+// city blocks behind the promenade
+{const n=1500,m=new T.InstancedMesh(new T.BoxGeometry(1,1,1).translate(0,.5,0),new T.ShaderMaterial({uniforms:g,vertexShader:`varying vec3 p,l,n;varying float k;void main(){vec4 q=modelMatrix*instanceMatrix*vec4(position,1.);p=q.xyz;n=normal;k=instanceMatrix[3][0]*7.+instanceMatrix[3][2];gl_Position=projectionMatrix*viewMatrix*q;}`,fragmentShader:`varying vec3 p,n;varying float k;uniform vec3 fogc;float h(vec2 p){return fract(sin(dot(p,vec2(12.9,78.2)))*43758.5);}void main(){vec3 b=vec3(.085,.09,.16)+vec3(.20,.09,.05)*max(0.,-n.x);vec2 u=abs(n.x)>.5?p.zy:p.xy;vec2 c=floor(u/vec2(3.6,3.4)),f=fract(u/vec2(3.6,3.4));float on=step(.62,h(c+floor(k)));float w=step(.2,f.x)*step(f.x,.8)*step(.25,f.y)*step(f.y,.8)*on*(1.-step(.5,abs(n.y)));vec3 o=b+mix(vec3(1.,.70,.34),vec3(.75,.85,1.),step(.85,h(c*1.7)))*w*mix(.20,.62,smoothstep(6.,70.,cameraPosition.y))*(.5+.5*h(c+2.));float d=distance(p,cameraPosition);o=mix(o,fogc*1.4,1.-exp(-d/3800.));gl_FragColor=vec4(o,1.);}`}),n);const M=new T.Matrix4();for(let i=0;i<n;i++){const x=95+rnd()**1.3*1500,z=-900+rnd()*3800,tall=x<190?rnd()<.45:rnd()<.09,h=tall?45+rnd()*85:12+rnd()*16;M.compose(new T.Vector3(x,0,z),new T.Quaternion(),new T.Vector3(16+rnd()*18,h,16+rnd()*22));m.setMatrixAt(i,M)}m.frustumCulled=false;sc.add(m)}
+// table
+const box=(w,h,d,x,y,z,mt)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,d),mt);m.position.set(x,y,z);sc.add(m);return m};
+box(1.3,.04,LEN,0,.76,LEN/2,mat([.62,.57,.52],.04));box(1.26,.42,LEN,0,.54,LEN/2,mat([.85,.82,.80],.02));
+const inst=(geo,mt,list)=>{const m=new T.InstancedMesh(geo,mt,list.length),M=new T.Matrix4(),q=new T.Quaternion(),e=new T.Euler(),c=new T.Color();list.forEach((l,i)=>{e.set(l.rx||0,l.ry||0,l.rz||0);q.setFromEuler(e);M.compose(new T.Vector3(l.x,l.y,l.z),q,new T.Vector3(...(l.s||[1,1,1])));m.setMatrixAt(i,M);m.setColorAt(i,c.setRGB(...(l.c||[1,1,1])))});m.computeBoundingSphere();sc.add(m);return m};
+
+const V2=a=>a.map(q=>new T.Vector2(...q));
+const pl=new T.LatheGeometry(V2([[0,0],[.07,0],[.125,.018],[.12,.02],[.07,.006],[0,.006]]),20),gl=new T.LatheGeometry(V2([[0,0],[.032,0],[.006,.01],[.006,.075],[.034,.10],[.036,.15],[.028,.165],[0,.14]]),12),cn=new T.CylinderGeometry(.013,.015,.26,10).translate(0,.15,0),cup=new T.LatheGeometry(V2([[0,0],[.035,0],[.008,.015],[.008,.05],[.035,.07],[.04,.13],[.034,.13],[0,.10]]),14),loaf=(()=>{const P=[],N=[],I=[];let o=0;const add=(x,y,z,a,b,c,ry,rz)=>{const g=new T.SphereGeometry(1,12,9);g.scale(a,b,c);g.rotateY(ry);g.translate(x,y,z);P.push(...g.attributes.position.array);N.push(...g.attributes.normal.array);for(const k of g.index.array)I.push(k+o);o+=g.attributes.position.count};
+for(let i=0;i<7;i++){const u=i/6*2-1,w=1-.55*u*u;for(const q of[-1,1])add(q*.050*w,.012*w,u*.108+q*.008,.072*w,.085*w,.027,q*-.75);}for(let i=0;i<6;i++){const u=(i+.5)/6*2-1,w=1-.55*u*u;add(0,.055*w,u*.108,.05*w,.052*w,.022,i%2?.7:-.7)}
+const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('normal',new T.Float32BufferAttribute(N,3));g.setIndex(I);return g})();
+const mP=mat([.97,.97,1],.05),mC=mat([1,.97,.88],.5),mS=mat([.80,.82,.90],.12);
+const eye=new T.SphereGeometry(.013,8,6),mouth=new T.TorusGeometry(.036,.006,5,10,2.3).rotateZ(-Math.PI/2-1.15),nose=new T.SphereGeometry(.016,8,6),hand=new T.SphereGeometry(.052,10,8);
+const CH=30,chunks=[];
+const body=new T.LatheGeometry([[0,0],[.20,0],[.215,.12],[.19,.30],[.225,.46],[.19,.56],[.08,.62],[.06,.70],[0,.70]].map(a=>new T.Vector2(...a)),14),head=new T.SphereGeometry(.118,16,12),hair=new T.SphereGeometry(.13,16,10,0,6.2832,0,1.75),arm=new T.CapsuleGeometry(.05,.30,3,8);
+const bodyL=new T.LatheGeometry([[0,0],[.21,0],[.22,.45],[.08,.62],[0,.7]].map(a=>new T.Vector2(...a)),7),headL=new T.SphereGeometry(.125,8,6);
+const skin=[[.86,.62,.47],[.74,.50,.36],[.93,.72,.58],[.52,.33,.22],[.36,.22,.15],[.82,.57,.40]],hr=[[.07,.045,.03],[.16,.09,.05],[.30,.18,.08],[.03,.03,.03],[.45,.30,.12],[.35,.33,.32]],cloth=[[.92,.92,.95],[.88,.90,.96],[.20,.42,.78],[.75,.22,.22],[.95,.78,.30],[.20,.55,.48],[.55,.35,.65],[.95,.93,.88],[.85,.45,.30],[.30,.35,.50]];
+// four guests to meet, near z=ZG on the city side (x>0), camera looks from the sea side
+const ZG=450,sp={};[0,4,8,12].forEach((k,i)=>sp[Math.round(ZG/.6)+k]=i);
+const hpos=[],flames=[],mB=mat(),mA=mat();
+for(let c=0;c<LEN/CH;c++){const hi={b:[],h:[],r:[],a:[],k:[],e:[],m:[],n:[],d:[]},lo={b:[],h:[]},food={ch:[],cu:[],wi:[],pl:[],ca:[],st:[]};
+ for(let i=c*50;i<(c+1)*50;i++)for(const sd of[-1,1]){const g5=sd>0&&sp[i]!==undefined,z=.3+i*.6+(g5?0:(rnd()-.5)*.08),x=sd*(.98+.05*rnd()),sk=g5?skin[[0,1,2,2][sp[i]]]:pick(skin);let cl_=pick(cloth),ha=pick(hr),s=.92+.16*rnd(),y=.46;const g4=sd>0?sp[i]:undefined;
+  if(g4===0){cl_=[.58,.36,.62];ha=[.86,.86,.90];s=.9}if(g4===1){cl_=[.30,.34,.16];ha=[.06,.045,.03]}if(g4===2){cl_=[.25,.60,.85];ha=[.42,.24,.09]}if(g4===3){cl_=[.90,.55,.20];ha=[.60,.34,.12]}
+  hi.b.push({x,y,z,c:cl_,s:[s*.85,s,s],rz:sd*.06});const hy=y+.80*s,hx=x-sd*.05,ry=(rnd()-.5)*.9;if(g4!==undefined)hpos.push({g:g4,x:hx,y:hy,z});hi.h.push({x:hx,y:hy,z,c:g4===3?[.95,.76,.64]:sk,s:[.95,1.12,.95]});hi.r.push({x:hx+sd*.022,y:hy+.022,z,c:ha,s:[1,1.06,1.02],rz:-sd*.42});
+  {const fx=hx-sd*.108;for(const q of[-1,1])hi.d.push({x:x-sd*.41,y:y+.37*s+.06,z:z+q*.20,c:sk});for(const q of[-1,1])hi.e.push({x:fx,y:hy+.02,z:z+q*.040,c:[.05,.04,.05]});hi.n.push({x:hx-sd*.118,y:hy-.008,z,c:sk.map(v=>v*(g4===3?1.05:.97))});hi.m.push({x:hx-sd*.103,y:hy-.028,z,ry:sd>0?Math.PI/2:-Math.PI/2,c:[.50,.13,.12]})}
+  if(g4===0)hi.r.push({x:hx+sd*.10,y:hy+.13,z,c:ha,s:[.5,.5,.5]});
+  for(const q of[-1,1])hi.a.push({x:x-sd*.20,y:y+.37*s,z:z+q*.17,c:cl_,rz:sd*1.25,ry:q*.25*sd});
+  lo.b.push({x,y,z,c:cl_});lo.h.push({x:hx,y:hy,z,c:ha.map((v,j)=>v*.5+sk[j]*.5)});
+  food.pl.push({x:sd*.43,y:.787,z});food.wi.push({x:sd*.27,y:.79,z:z+.17,c:rnd()<.6?[.45,.05,.10]:[.9,.8,.45]})}
+ for(let z=c*CH+.6;z<(c+1)*CH;z+=1.2){for(const q of[-.09,.09]){food.ca.push({x:q*.5,y:.78,z:z+q});flames.push([q*.5,1.075,z+q])}food.cu.push({x:-q0(z),y:.78,z:z+.32});food.ch.push({x:.02,y:.83,z:z+.6,c:[.86,.50,.17],s:[.85,.8,1.35]});}
+ const grp=[];const add=(...a)=>{const m=inst(...a);grp.push(m);return m};
+ const H_=[add(body,mB,hi.b),add(head,mB,hi.h),add(hair,mB,hi.r),add(arm,mB,hi.a),add(eye,mB,hi.e),add(nose,mB,hi.n),add(hand,mB,hi.d),add(mouth,mB,hi.m),add(pl,mP,food.pl),add(gl,mB,food.wi),add(cn,mC,food.ca),add(cup,mS,food.cu),add(loaf,mB,food.ch)],L_=[add(bodyL,mB,lo.b),add(headL,mB,lo.h)];chunks.push({z:(c+.5)*CH,H_,L_})}
+function q0(z){return .12*Math.sin(z*3.)}
+
+// props of the four guests
+const gp=i=>{const k=Math.round(ZG/.6)+i*4;return .3+k*.6},one=(geo,c,x,y,z,o={},em=0)=>{const m=new T.Mesh(geo,mat(c,em));m.position.set(x,y,z);if(o.r)m.rotation.set(...o.r);if(o.s)m.scale.set(...o.s);sc.add(m);return m};
+const sph=new T.SphereGeometry(1,20,14),bx=new T.BoxGeometry(1,1,1),tor=new T.TorusGeometry(.030,.0035,6,20);
+const HP={};hpos.forEach(h=>HP[h.g]=h);
+{let h=HP[0];for(const q of[-1,1])one(tor,[.85,.70,.25],h.x-.118,h.y+.02,h.z+q*.042,{r:[0,Math.PI/2,0]},.1);one(new T.TorusGeometry(.085,.011,8,24),[.95,.93,.90],h.x-.04,h.y-.155,h.z,{r:[Math.PI/2,0,0]},.1);
+one(sph,[.95,.55,.20],.42,.86,h.z,{s:[.10,.05,.10]});one(sph,[.9,.75,.35],.42,.89,h.z+.02,{s:[.06,.04,.07]});
+h=HP[1];one(sph,[.33,.36,.17],h.x+.02,h.y+.115,h.z+.01,{s:[.125,.045,.135],r:[.18,0,-.15]});one(bx,[.20,.24,.10],h.x-.205,h.y-.33,h.z+.085,{s:[.02,.10,.09]});one(bx,[.20,.24,.10],h.x-.205,h.y-.33,h.z-.085,{s:[.02,.10,.09]});one(bx,[.27,.31,.14],h.x+.42,.95,h.z+.05,{s:[.28,.75,.42]});
+h=HP[2];one(bx,[.95,.30,.25],h.x+.10,1.08,h.z+.36,{s:[.24,.62,.40]},.03);one(bx,[.15,.15,.18],h.x+.10,1.50,h.z+.36,{s:[.03,.22,.20]});one(bx,[1,1,1],h.x-.035,1.16,h.z+.30,{s:[.006,.12,.07]},.1);for(const q of[-1,1])one(sph,[.42,.24,.09],h.x+.03,h.y-.10,h.z+q*.105,{s:[.06,.17,.045]});
+h=HP[3];one(loaf,[.90,.54,.19],h.x-.33,h.y-.33,h.z,{s:[1,1,1.5],r:[0,0,.75]},.03);for(const q of[-1,1])one(sph,[.95,.76,.64],h.x-.30,h.y-.37,h.z+q*.17,{s:[.05,.05,.04]});one(sph,[.60,.34,.12],h.x-.055,h.y-.105,h.z,{s:[.065,.045,.085]})}
+// flames
+
+const FL=(()=>{const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(flames.flat(),3));const m=new T.Points(geo,new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{...g,H:{value:H}},vertexShader:`uniform float t,H;varying float k,D;void main(){vec4 q=viewMatrix*vec4(position,1.);D=-q.z;k=.88+.12*sin(t*9.+position.z*37.)*sin(t*6.3+position.z*11.);float s=.30*k*H*1.07/D;k*=min(1.6,max(.35,s/(H/480.)));gl_PointSize=clamp(s,H/210.,H*.16);gl_Position=projectionMatrix*q;}`,
+fragmentShader:`varying float k,D;uniform float lit;void main(){vec2 u=gl_PointCoord-.5;u.y+=.02;float r=length(u);float core=exp(-pow(length(u*vec2(26.,11.)),2.));float halo=exp(-r*r*34.)*.085+exp(-r*r*190.)*.20;halo*=smoothstep(.5,.3,r);float near=smoothstep(120.,8.,D);vec3 c=vec3(1.,.85,.50)*core*near*1.5+vec3(1.,.50,.14)*halo*mix(4.6,1.,near);gl_FragColor=vec4(c*k*lit,1.);}`}));m.frustumCulled=false;sc.add(m);return m})();
+// the salt
+const sh=new T.Group();{const a=(geo,c,y,em)=>{const m=new T.Mesh(geo,mat(c,em));m.position.y=y;sh.add(m)};a(new T.CylinderGeometry(.040,.052,.13,20),[.96,.97,1],0,.45);a(new T.CylinderGeometry(.043,.043,.012,20),[.5,.55,.65],.07,.1);a(new T.SphereGeometry(.043,20,12,0,6.3,0,1.57),[.80,.83,.90],.076,.25);for(let i=0;i<5;i++){const m=new T.Mesh(new T.SphereGeometry(.005,6,6),mat([.05,.05,.07]));const q=i/4*6.28;m.position.set(i==4?0:.018*Math.cos(q),i==4?.12:.114,i==4?0:.018*Math.sin(q));sh.add(m)}
+const cv=document.createElement('canvas');cv.width=256;cv.height=128;const x=cv.getContext('2d');x.fillStyle='#f4f6ff';x.fillRect(0,0,256,128);x.fillStyle='#15203c';x.font='bold 88px sans-serif';x.textAlign='center';x.fillText('SALT',128,96);const tx=new T.CanvasTexture(cv);const lb=new T.Mesh(new T.CylinderGeometry(.0465,.0505,.05,20,1,true,-.95,1.9),new T.MeshBasicMaterial({map:tx}));lb.position.y=-.002;sh.add(lb)}sc.add(sh);
+// salt trail
+const tr=(()=>{const n=420,ge=new T.BufferGeometry(),a=[];for(let i=0;i<n;i++)a.push(rnd(),rnd(),rnd());ge.setAttribute('position',new T.Float32BufferAttribute(a,3));const m=new T.Points(ge,new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{t:g.t,H:{value:H},c:{value:new T.Vector3()},a:{value:1}},vertexShader:`uniform float t,H;uniform vec3 c;varying float k;void main(){float u=fract(position.x+t*.7);vec3 p=c+vec3((position.y-.5)*.12*(.3+u),-.03-u*u*.28+(position.z-.5)*.05,.05+u*1.3);vec4 q=viewMatrix*vec4(p,1.);k=(1.-u)*smoothstep(0.,.05,u)*step(.25,-q.z);gl_PointSize=clamp(.009*H*1.07/-q.z,1.,H*.008);gl_Position=projectionMatrix*q;}`,fragmentShader:`varying float k;uniform float a;void main(){float r=length(gl_PointCoord-.5);gl_FragColor=vec4(vec3(.9,.95,1.)*k*a*smoothstep(.5,.1,r),1.);}`}));m.frustumCulled=false;sc.add(m);return m})();
+const [s0,ta,lo,wa,lk,gr,so,ld,nj,stn,re,bi,co,shs]=st;const A=(...a)=>a;
+const sz=t=>t<8?870-8*t:t<shs-3?470-8*(t-lk):870-8*(t-END);
+const chase=t=>{const z=sz(t);return{p:A(.20,1.52+.03*Math.sin(t*1.7),z+1.05),l:A(0,1.20,z-.6),f:52}};
+const whole=t=>({p:A(-70-3*t,150+4*(t-ta),1090),l:A(10,0,430),f:50});
+const ZS=[0,1,2,3].map(gp),gz=t=>{let z=ZS[0]-1.2*(1-sm(t,lk,gr+.1));[[so,0],[ld,1],[nj,2]].forEach(([q,i])=>z+=(ZS[i+1]-ZS[i])*sm(t,q-.25,q+.55));return z};
+const guest=t=>({p:A(-.42,1.50,gz(t)-.30+.05*(t-lk)/5),l:A(1.0,1.21,gz(t)+.0),f:44});
+const cand=t=>({p:A(-1.3,2.5,ZS[3]+4.6-.9*(t-stn)),l:A(.15,.85,ZS[3]-3-.9*(t-stn)),f:54});
+const aer=t=>({p:A(-330,430+14*(t-re),1500-16*(t-re)),l:A(70,0,420),f:50});
+const seq=[[0,chase],[ta+.05,whole,1.9],[wa-.5,chase,1.5],[lk-.15,guest,1.0],[stn-.2,cand,1.1],[re-.2,aer,2.2],[co+.6,chase,shs-co-.3]];
+window.fr=t=>{g.t.value=t;let P=seq[0][1](t);for(let i=1;i<seq.length;i++){const[a,f,d]=seq[i];if(t<=a)break;const u0=cl((t-a)/d),u=u0*u0*u0*(u0*(u0*6-15)+10),B=f(t),L=(x,y)=>x+(y-x)*u;const up=Math.exp(L(Math.log(P.p[1]),Math.log(B.p[1]))),w=Math.abs(B.p[1]-P.p[1])>8?(up-P.p[1])/(B.p[1]-P.p[1]):u;
+ P={p:[P.p[0]+(B.p[0]-P.p[0])*w,up,P.p[2]+(B.p[2]-P.p[2])*w],l:P.l.map((v,j)=>v+(B.l[j]-v)*(Math.abs(B.p[1]-P.p[1])>8?(w+u)/2:u)),f:L(P.f,B.f)}}
+ cam.position.set(...P.p);cam.fov=P.f;cam.near=P.p[1]>20?2:.05;cam.updateProjectionMatrix();cam.lookAt(...P.l);cam.updateMatrixWorld();
+ const z=sz(t);sh.position.set(0,1.27+.025*Math.sin(t*3.1),z);sh.rotation.set(-.30,.25*Math.sin(t*1.3),.10*Math.sin(t*2.2));const on=!(t>lk+.5&&t<co);sh.visible=tr.visible=on;tr.material.uniforms.c.value.copy(sh.position);
+ chunks.forEach(c=>{const n=P.p[1]<25&&Math.abs(c.z-P.p[2])<48;c.H_.forEach(m=>m.visible=n);c.L_.forEach(m=>m.visible=!n)});
+ R.render(sc,cam);const v=new T.Vector3(0,0,450).project(cam);return{d:R.domElement.toDataURL('image/jpeg',.93),l:{CITY:[(v.x+1)*540,(1-v.y)*960,v.z<1?1:0]}}};
+window.fr(0);window.ok=1;
+</script></body></html>
