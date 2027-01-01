@@ -124,7 +124,7 @@ def run(S):
         for k, h in enumerate(HD):
             h0 = s["at"](h.get("at")) if k else s["t0"]; h1 = s["at"](HD[k + 1].get("at")) if k + 1 < len(HD) else 1e9
             if h0 <= t < h1:
-                with LAY.role("title"): he_block(cv, h["text"], s.get("head_y", 400), s.get("head_size", 124), a * (seg(t, h0, h0 + 0.18) if k else 1.0), maxw=850)
+                with LAY.role("title"): he_block(cv, h["text"], s.get("head_y", 400), s.get("head_size", 124), a * (seg(t, h0, h0 + 0.18) if k else 1.0), maxw=min(850, MAXW()))
         if s.get("credit"):
             with LAY.role("photo credit"): WG.small(cv, "Photo: " + s["credit"], CX, 1300, 0.85 * a)
         if s.get("src"):                                        # source of the fact on screen (higher when a photo credit sits under it)
