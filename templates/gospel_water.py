@@ -120,16 +120,24 @@ def sky(kind,K):
     s=s+(L*np.clip(dz/.08,0,1)*(1 if kind==0 else .35))[...,None]*np.array([255,240,225],np.float32)
   return s
 def backdrop(kind,lon,lat,head,ex=2.9):
-  """the real hills from a real point on the lake, looking along head (degrees)"""
-  x,y=TE.xy(lon,lat);h=math.radians(head);K=lowcam(0,0,3.);M=np.array([[math.cos(h),math.sin(h),0],[-math.sin(h),math.cos(h),0],[0,0,1.]]);R=M@K[1];E=np.array([x,y,LAKE*ex+70.])
-  o=rend(E,R,F,900.,ex);hb=o.min(-1)>=0;r=int(HZ);cs=np.maximum.accumulate(hb,0);
-  for y in range(1,H):
-    k=cs[y]&~hb[y];o[y][k]=o[y-1][k]
-  hit=cs.astype(np.float32);q=rend(E,R,F,900.,ex,WT,0.)
-  for y in range(1,H): k=cs[y]&~hb[y];q[y][k]=q[y-1][k]
-  ds=40000*(-np.log(np.clip(q[...,0]/255,1e-6,1-1e-7)))**(2/3.)
-  s=sky(kind,K);o=np.clip(o,0,255);g=o.mean(-1,keepdims=True);tint={0:(.56,.38,.25),1:(.42,.33,.30),2:(.50,.58,.72)}[kind];o=(g*.6+o*.4)*np.array(tint,np.float32);hz={0:(104,70,42),1:(112,92,104),2:(150,176,214)}[kind]
-  k=np.clip(1-np.exp(-ds/({0:26000,1:17000,2:13000}[kind])),0,.9)[...,None];o=o*(1-k)+np.array(hz,np.float32)*k;hit=cv2.GaussianBlur(hit,(0,0),.9)[...,None]
+  """the real hills from a real point on the lake, looking along head (degrees): for every column of the picture the ground is walked from near to far"""
+  x,y=TE.xy(lon,lat);K=lowcam(0,0,3.);ez=LAKE+8.;SS=2;n=W*SS;az=math.radians(head)+np.arctan((np.arange(n)/SS-540)/F)
+  d=np.geomspace(1200,60000,2600);px_=(x+np.outer(d,np.sin(az))-712000)/15;py=(3658000-y-np.outer(d,np.cos(az)))/15
+  rm=lambda A,i=cv2.INTER_LINEAR:cv2.remap(A,px_.astype(np.float32),py.astype(np.float32),i,borderMode=cv2.BORDER_REPLICATE)
+  hs=cv2.GaussianBlur(cv2.morphologyEx(HT.astype(np.float32),cv2.MORPH_OPEN,np.ones((25,25),np.uint8)),(0,0),2.6) if kind==2 else cv2.GaussianBlur(HT.astype(np.float32),(0,0),2.2);far=(px_<4)|(px_>HT.shape[1]-5)|(py<4)|(py>HT.shape[0]-5)
+  h=rm(hs);h=np.where(far,-500,h);gy,gx=np.gradient(hs,15.);sh=np.clip(.62+2.1*(rm(gx.astype(np.float32))*-.75+rm(gy.astype(np.float32))*-.55),.25,1.35)
+  c=rm(cv2.GaussianBlur(COL,(0,0),1.5)).astype(np.float32);hz0=int(HZ);yy=(HZ-F*(h-ez)*ex/d[:,None]/math.cos(PT))*SS;wet=rm(LMF)>.5
+  top=np.full(n,(hz0+3)*SS,int);o=np.zeros((H*SS,n,3),np.float32);hit=np.zeros((H*SS,n),np.float32);ds=np.full((H*SS,n),6e4,np.float32);col=np.arange(n)
+  for i in range(len(d)):
+    yi=yy[i].astype(int);m=(yi<top)&~wet[i]&~far[i]
+    if not m.any(): continue
+    k=int((top-yi)[m].max());R=c[i]*sh[i][:,None]
+    for a in range(1,k+1):
+      q=m&(top-a>=yi);r=(top-a)[q];cc=col[q];o[r,cc]=R[q];hit[r,cc]=1;ds[r,cc]=d[i]
+    top=np.where(m,yi,top)
+  dn=lambda A:cv2.resize(A,(W,H),interpolation=cv2.INTER_AREA);hit=dn(hit);o=dn(cv2.GaussianBlur(o,(0,0),sigmaX=1.6,sigmaY=.8));ds=dn(ds);o/=np.maximum(hit,.05)[...,None]
+  s=sky(kind,K);g=o.mean(-1,keepdims=True);tint={0:(.62,.42,.28),1:(.46,.36,.33),2:(.50,.58,.72)}[kind];o=(g*.6+o*.4)*np.array(tint,np.float32);hz={0:(112,76,46),1:(112,92,104),2:(150,176,214)}[kind]
+  k=np.clip(1-np.exp(-ds/({0:24000,1:17000,2:13000}[kind])),0,.9)[...,None];o=np.clip(o,0,255)*(1-k)+np.array(hz,np.float32)*k;hit=hit[...,None]
   b=s*(1-hit)+o*hit;r=int(HZ);b[r+2:]=b[r-2:r-1];return b.astype(np.float32)
 # the boat: 8.2 x 2.3 m, like the one that was found
 def hull():
@@ -216,12 +224,13 @@ def wind(fr,P,t,al,tint,hot,n=NW,sp=.20):
   for b,ab in ((0,1.),(.012,.7),(.024,.45),(.036,.25)):
     q=np.clip(u-b,0,1);lo=35.40+.245*q;f=np.clip((lo-35.50)/.1,0,1);la=la0*(1-.0)+.010*np.sin(q*7+WO[:n]*2)+.010*f;x,y,z=onto(P,lo,la,120*(1-f)+35);v=WZ[:n]*al*ab*np.clip(q*6,0,1)*np.clip((1-q)*6,0,1)*(z>50);fr=glow(fr,x,y,v*.8,tint,hot,1 if b==0 else 0,1.5)
   return fr
-CK=P1([5.4,7.0,8.4,10.5,16.2],np.array([(35.585,32.80,62,86,0),(35.585,32.815,40,62,4),(35.600,32.835,26,44,10),(35.606,32.842,19.5,37,18),(35.600,32.847,16.0,34,26)]))
+CK=P1([5.4,7.0,8.4,10.5,16.2],np.array([(35.587,32.815,44,80,0),(35.589,32.822,35,62,4),(35.600,32.835,26,44,10),(35.606,32.842,19.5,37,18),(35.600,32.847,16.0,34,26)]))
+def s_wide(t):
+  if 1:
+    u=e(seg(t,4.2,6.12));c=(35.2+.385*u,31.6+1.215*u,560*(45/560)**u);fr,M=RI.ground(c);al=seg(t,4.3,4.6);x,y=px(M,35.585,32.81);halo(fr,x,y,30+50*u,(255,200,120),al*(1-.8*u))
+    put2(fr,tag('Israel',46,NAVY,WH),*(lambda a,b:(a+10,b))(*px(M,34.95,32.1)),al*(1-seg(t,5.0,5.3)));put2(fr,tag('Mediterranean Sea',42,NAVY,WH),*(lambda a,b:(max(a,235),b))(*px(M,33.6,32.35)),al*(1-seg(t,4.9,5.2)));put2(fr,tag('Sea of Galilee',46,NAVY,GO),min(x+20,800),y+100+80*u,al*(1-seg(t,5.5,5.75)));return fr
 def s_map(t):
-  if t<5.9:
-    u=e(seg(t,4.2,5.95));c=(35.2+.385*u,31.6+1.19*u,560*(70/560)**u);fr,M=RI.ground(c);al=seg(t,4.3,4.6);x,y=px(M,35.585,32.81);halo(fr,x,y,30+50*u,(255,200,120),al*(1-.8*u))
-    put2(fr,tag('Israel',46,NAVY,WH),*(lambda a,b:(a+10,b))(*px(M,34.95,32.1)),al*(1-seg(t,5.0,5.3)));put2(fr,tag('Mediterranean Sea',42,NAVY,WH),*(lambda a,b:(max(a,235),b))(*px(M,33.6,32.35)),al*(1-seg(t,4.9,5.2)));put2(fr,tag('Sea of Galilee',46,NAVY,GO),min(x+20,800),y+100+80*u,al);return fr
-  return s_lake(t)
+  k=e(seg(t,5.88,6.12));return s_wide(t) if k<=0 else s_lake(t) if k>=1 else s_wide(t)*(1-k)+s_lake(t)*k
 def s_lake(t):
   cam=tuple(float(v) for v in CK(t));n=e(seg(t,7.9,8.9));fr,P=ground3(cam,t,n,.86-.0*n);al=pl(t,6.2,8.3)
   if al>0:
@@ -274,7 +283,7 @@ def s_up(t):
   halo(fr,x[0],y[0],26,(120,215,255),1.);halo(fr,x[n-1],y[n-1],34,(140,225,255),1.);put2(fr,tag('Ginosar',44,NAVY,WH),max(150,min(930,x[0])),min(y[0]+70,1270),pl(t,47.7,50.2));put2(fr,tag('Capernaum',54,NAVY,GO),max(200,min(880,x[-1])),max(y[-1]-96,600),seg(t,49.0,49.3));return fr
 def s_cap(t): return photo(t,49.8,51.8,'cap',cx=.46,z0=1.03,z1=.07)
 def s_sun(t):
-  u=t-51.4;K=lowcam(0,.5*u,3.3);bx,by=-1.2,33.;z,sx,sy=surf(.12,t,bx,by);S=(-3.2,900.,55.);o,X,Y=sea(BGS['sun'],K,.12,t+40,[(S,(120,200,255),60.,0)],(70,50,18))
+  u=t-51.4;K=lowcam(0,.5*u,3.3);bx,by=-1.2,33.;z,sx,sy=surf(.12,t,bx,by);S=(-3.2,900.,90.);o,X,Y=sea(BGS['sun'],K,.12,t+40,[(S,(120,200,255),60.,0)],(70,50,18))
   boat(o,K,bx,by,.35,z*.5,sx*.4,sy*.4,0.,(.55,.75,1.),(.42,.44,.52),0,t,False);x,y,_=pj(K,S);o=o+np.exp(-((GX-x)**2+(GY-y)**2)/(2*150.**2))[...,None]*np.array([90,170,255],np.float32)*.75+np.exp(-((GX-x)**2+(GY-y)**2)/(2*40.**2))[...,None]*np.array([190,240,255],np.float32)*1.1;return np.clip(o,0,255)
 SEG=[(0,4.3,s_hook),(4.3,16.1,s_map),(16.1,20.05,s_come),(20.05,26.7,s_come),(26.7,31.35,s_wind),(31.35,39.7,s_dry),(39.7,44.1,s_boat),(44.1,47.8,s_boat),(47.8,49.85,s_up),(49.85,51.45,s_cap),(51.45,55.85,s_sun),(55.85,T+.01,s_hook)]
 TI=[(0,4.3,'Jesus walked on *water.*|Right *here*','לפי הברית החדשה, ישו הלך על המים. כאן.'),(4.35,6.15,'The Sea of *Galilee*','זו הכינרת.'),(6.15,8.35,'The *lowest* freshwater|lake on Earth','אגם המים המתוקים הנמוך בעולם.'),(8.4,11.0,'At night, his friends|row *across*','לילה. החברים שלו חותרים לצד השני.'),(11.0,12.9,'The wind turns|*against* them','והרוח מתחילה לנשוב נגדם.'),(12.9,16.1,'*3* *to* *4* miles out,|they\'re *stuck*','כ-5 קילומטר מהחוף, הם נתקעים.'),
