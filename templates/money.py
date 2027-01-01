@@ -46,7 +46,7 @@ def amt(k,t):
   return a*(1-.8*seg(t,31.7,32.5)*(1-seg(t,39,39.6)))
 BAR=[('Emirates',4200),('Sweden',2900),('Israel',2600),('UK',1100),('Germany',900),('France',330),('Egypt',140)]
 g_=np.random.default_rng(3);BP=[g_.uniform(0,1,900),g_.normal(0,1,900),g_.uniform(.7,1.3,900)]
-BT=[33.0+.45*i for i in range(7)]
+BT=[33.0,34.4,35.8,36.9,37.1,37.35,37.9]   # in step with the narration
 def bars(fr,t):
   al=seg(t,31.9,32.5)*(1-seg(t,38.9,39.3))
   if al<=0: return fr
