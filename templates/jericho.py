@@ -11,7 +11,7 @@ import lights as LI,stork as ST
 from lights import D,W,H,FY,C,e,seg,view,px,tag,put,title,NAVY,GO,WH
 from stork import halo,put2,LD
 from terrain import Terrain
-mode=sys.argv[1];T=46.0;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+mode=sys.argv[1] if len(sys.argv)>1 else '';T=46.0;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TELL=(35.4440,31.8711);JC=(35.4606,31.8560);JE=(35.2345,31.7780)
 pl=lambda t,a,b,i=.25,o=.25:min(seg(t,a,a+i),1-seg(t,b-o,b))
 # ---------------------------------------------------------------- the real ground, 15 m

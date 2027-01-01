@@ -9,7 +9,7 @@ from scipy.interpolate import PchipInterpolator as P1
 from lights import *
 import lights as LI
 LI.NAVY  # shared look
-mode=sys.argv[1];T=52.5;OUT=D+'one_stork.mp4';LD=os.environ.get('LAND_DATA','/tmp/land')
+mode=sys.argv[1] if len(sys.argv)>1 else '';T=52.5;OUT=D+'one_stork.mp4';LD=os.environ.get('LAND_DATA','/tmp/land')
 # ---- her road: Loburg, Balkans, Turkey, Israel, Egypt, Sudan, South Africa (NABU 2004)
 Q=np.array([(12.07,52.12),(16,50),(21,47),(25.5,44),(29,41.1),(33,38.3),(36.2,36.8),(36.1,34.2),(35.45,32),(34.7,29.7),(33.3,27.6),(32.6,23),(32.6,15),(31.5,8),(32.5,1),(33,-8),(31,-18),(26.2,-27.7)],float)
 _k=np.arange(len(Q));_fx,_fy=P1(_k,Q[:,0]),P1(_k,Q[:,1])
