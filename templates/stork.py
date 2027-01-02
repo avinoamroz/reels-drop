@@ -167,7 +167,6 @@ def frame(t):
   if t>=52.1: al=seg(t,52.1,52.3);fr=title(fr,TI[0][2],350,124,al);put(fr,hetag(TI[0][3]),540,1370,al)
   for a0,b0,s in SC:
     if a0<=t<b0: put(fr,tag(s,36,(8,14,32,150),WH),540,1480,min(1,seg(t,a0,a0+.2)))
-  if 47.3<t<50.4: put(fr,tag('Follow @noamroz__',54,GO,(8,14,32,255)),540,1262,min(seg(t,47.3,47.5),1-seg(t,50.2,50.4)))
   return fr
 def full(i):
   t=i/30;N=int(T*30);fr=frame(t);X=12
