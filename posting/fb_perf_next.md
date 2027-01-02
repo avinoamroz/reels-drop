@@ -111,3 +111,4 @@ A new video can take 2 to 3 minutes to show up in list; wait before verifying, n
 1 Jan 2027 09:51: posted advocacy 18490006999118938 (persecution is economic suicide) as FB 1871987733951894 (verified). Nothing skipped. Repo note: the old depth 20 clone hung on fetch; a fresh blob:none clone with sparse checkout of posting/ worked.
 1 Jan 2027 12:43: posted Express 17986357724670954 (no caption, Jun 2024 reel) as FB 2264259070794618 (verified). Nothing skipped. Repo note: fetch and fresh clones hung; the existing clone already matched remote main (checked via gh api).
 2 Jan 2027 09:39: posted Express 17894863821423744 (stop letting English insecurity hold you back, Hebrew) as FB 1319592680371976 (verified). Nothing skipped.
+2 Jan 2027 12:38: posted Express 18038269436727692 (silent B in English words, Hebrew) as FB 3718323574998194 (verified). Nothing skipped.
